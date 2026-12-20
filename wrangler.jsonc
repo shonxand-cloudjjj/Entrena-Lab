@@ -1,0 +1,10 @@
+{
+  // Entrena Lab: solo archivos estáticos (la app está en la carpeta public)
+  "name": "broad-block-450a",
+  "compatibility_date": "2026-12-19",
+  "assets": {
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  }
+}

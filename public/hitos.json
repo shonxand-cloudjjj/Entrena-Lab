@@ -1,0 +1,1867 @@
+{
+"ages": [
+{
+"a": "Recién nacido",
+"g": "🍼 Recién nacido y primer mes",
+"o": 0,
+"it": [
+"RN a 4 o 6 meses: lactancia materna o biberón; postura semiflexionada durante la toma; promoción lactante -padre",
+"La mielinización de la corteza comienza a los 7-8 meses de gestación y continúa durante la adolescencia y juventud",
+"En el RN: el dorso del tronco encefálico, pedúnculos cerebrales, brazos posteriores de la cápsula interna está mielinizada",
+"La mielinización comienza en la mitad del embarazo y continúa hasta el 2do año"
+],
+"nt": {},
+"tg": {
+"RN a 4 o 6 meses: lactancia materna o biberón; postura semiflexionada durante la toma; promoción lactante -padre": "🍼 Alimentación",
+"La mielinización de la corteza comienza a los 7-8 meses de gestación y continúa durante la adolescencia y juventud": "🧠 Cerebro y reflejos",
+"En el RN: el dorso del tronco encefálico, pedúnculos cerebrales, brazos posteriores de la cápsula interna está mielinizada": "🧠 Cerebro y reflejos",
+"La mielinización comienza en la mitad del embarazo y continúa hasta el 2do año": "🧠 Cerebro y reflejos"
+},
+"pt": [
+[
+"RN a 4 o 6 meses: lactancia materna o biberón",
+"🍼 Alimentación",
+"RN a 4 o 6 meses: lactancia materna o biberón; postura semiflexionada durante la toma; promoción lactante -padre"
+],
+[
+"Postura semiflexionada durante la toma",
+"🍼 Alimentación",
+"RN a 4 o 6 meses: lactancia materna o biberón; postura semiflexionada durante la toma; promoción lactante -padre"
+],
+[
+"Promoción lactante -padre",
+"😊 Social, emocional y conducta",
+"RN a 4 o 6 meses: lactancia materna o biberón; postura semiflexionada durante la toma; promoción lactante -padre"
+],
+[
+"La mielinización de la corteza comienza a los 7-8 meses de gestación y continúa durante la adolescencia y juventud",
+"🧠 Cerebro y reflejos",
+"La mielinización de la corteza comienza a los 7-8 meses de gestación y continúa durante la adolescencia y juventud"
+],
+[
+"En el RN: el dorso del tronco encefálico, pedúnculos cerebrales, brazos posteriores de la cápsula interna está mielinizada",
+"🧠 Cerebro y reflejos",
+"En el RN: el dorso del tronco encefálico, pedúnculos cerebrales, brazos posteriores de la cápsula interna está mielinizada"
+],
+[
+"La mielinización comienza en la mitad del embarazo y continúa hasta el 2do año",
+"🧠 Cerebro y reflejos",
+"La mielinización comienza en la mitad del embarazo y continúa hasta el 2do año"
+]
+]
+},
+{
+"a": "1 semana",
+"g": "🍼 Recién nacido y primer mes",
+"o": 1,
+"it": [
+"Primeras 4 semanas, reflejo MORO presente",
+"Relación (segmento superior/inferior) =1.7",
+"El RN a término pesa 3.4kg de media y longitud= 50cm y perímetro craneal 35cm",
+"1 semana: peso disminuye un 10% (vaginal) y un 12% cesárea",
+"Vérnix se descara 2-3 días",
+"1-2 meses el llanto se produce por estímulos obvios"
+],
+"nt": {},
+"tg": {
+"Primeras 4 semanas, reflejo MORO presente": "🧠 Cerebro y reflejos",
+"Relación (segmento superior/inferior) =1.7": "📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"El RN a término pesa 3.4kg de media y longitud= 50cm y perímetro craneal 35cm": "📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"1 semana: peso disminuye un 10% (vaginal) y un 12% cesárea": "📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Vérnix se descara 2-3 días": "📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"1-2 meses el llanto se produce por estímulos obvios": "😊 Social, emocional y conducta"
+},
+"pt": [
+[
+"Primeras 4 semanas, reflejo MORO presente",
+"🧠 Cerebro y reflejos",
+"Primeras 4 semanas, reflejo MORO presente"
+],
+[
+"Relación (segmento superior/inferior) =1.7",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Relación (segmento superior/inferior) =1.7"
+],
+[
+"El RN a término pesa 3.4kg de media y longitud= 50cm y perímetro craneal 35cm",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"El RN a término pesa 3.4kg de media y longitud= 50cm y perímetro craneal 35cm"
+],
+[
+"1 semana: peso disminuye un 10% (vaginal) y un 12% cesárea",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"1 semana: peso disminuye un 10% (vaginal) y un 12% cesárea"
+],
+[
+"Vérnix se descara 2-3 días",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Vérnix se descara 2-3 días"
+],
+[
+"1-2 meses el llanto se produce por estímulos obvios",
+"😊 Social, emocional y conducta",
+"1-2 meses el llanto se produce por estímulos obvios"
+]
+]
+},
+{
+"a": "2 semanas",
+"g": "🍼 Recién nacido y primer mes",
+"o": 2,
+"it": [
+"Los cólicos:regla del 3; aparecen en lactantes sanos entre la semana 2 y 3; duran 3 horas; 3dias/sem; duran más de 3 sem y se resuelven en 3-4 meses",
+"Recupera o supera el peso del nacimiento"
+],
+"nt": {},
+"tg": {
+"Los cólicos:regla del 3; aparecen en lactantes sanos entre la semana 2 y 3; duran 3 horas; 3dias/sem; duran más de 3 sem y se resuelven en 3-4 meses": "😊 Social, emocional y conducta",
+"Recupera o supera el peso del nacimiento": "📏 Crecimiento físico (peso, talla, perímetro, dientes)"
+},
+"pt": [
+[
+"Los cólicos:regla del 3",
+"😊 Social, emocional y conducta",
+"Los cólicos:regla del 3; aparecen en lactantes sanos entre la semana 2 y 3; duran 3 horas; 3dias/sem; duran más de 3 sem y se resuelven en 3-4 meses"
+],
+[
+"Aparecen en lactantes sanos entre la semana 2 y 3",
+"😊 Social, emocional y conducta",
+"Los cólicos:regla del 3; aparecen en lactantes sanos entre la semana 2 y 3; duran 3 horas; 3dias/sem; duran más de 3 sem y se resuelven en 3-4 meses"
+],
+[
+"Duran 3 horas",
+"😊 Social, emocional y conducta",
+"Los cólicos:regla del 3; aparecen en lactantes sanos entre la semana 2 y 3; duran 3 horas; 3dias/sem; duran más de 3 sem y se resuelven en 3-4 meses"
+],
+[
+"3dias/sem",
+"😊 Social, emocional y conducta",
+"Los cólicos:regla del 3; aparecen en lactantes sanos entre la semana 2 y 3; duran 3 horas; 3dias/sem; duran más de 3 sem y se resuelven en 3-4 meses"
+],
+[
+"Duran más de 3 sem y se resuelven en 3-4 meses",
+"😊 Social, emocional y conducta",
+"Los cólicos:regla del 3; aparecen en lactantes sanos entre la semana 2 y 3; duran 3 horas; 3dias/sem; duran más de 3 sem y se resuelven en 3-4 meses"
+],
+[
+"Recupera o supera el peso del nacimiento",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Recupera o supera el peso del nacimiento"
+]
+]
+},
+{
+"a": "1 mes",
+"g": "🍼 Recién nacido y primer mes",
+"o": 4,
+"it": [
+"Desaparece reflejo de búsqueda",
+"Los bebés lloran 2 horas/día y alcanza el máximo a las 6 sem de edad. los prematuros alcanzan el máximo a las 6 semanas corregidas",
+"1.5 sonríe en respuesta a cara o voz",
+"El volumen cerebral es 36% del volumen adulto",
+"Materia blanca cerebelosa se mieliniza",
+"Debe ganar 30 g/ día durante el primer mes ( período de crecimiento posnatal más rápido)",
+"Para ganar 25-30 g/día leche de fórmula: 140-200ml/kg/día"
+],
+"nt": {},
+"tg": {
+"Desaparece reflejo de búsqueda": "🧠 Cerebro y reflejos",
+"Los bebés lloran 2 horas/día y alcanza el máximo a las 6 sem de edad. los prematuros alcanzan el máximo a las 6 semanas corregidas": "😊 Social, emocional y conducta",
+"1.5 sonríe en respuesta a cara o voz": "😊 Social, emocional y conducta",
+"El volumen cerebral es 36% del volumen adulto": "🧠 Cerebro y reflejos",
+"Materia blanca cerebelosa se mieliniza": "🧠 Cerebro y reflejos",
+"Debe ganar 30 g/ día durante el primer mes ( período de crecimiento posnatal más rápido)": "📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Para ganar 25-30 g/día leche de fórmula: 140-200ml/kg/día": "📏 Crecimiento físico (peso, talla, perímetro, dientes)"
+},
+"pt": [
+[
+"Desaparece reflejo de búsqueda",
+"🧠 Cerebro y reflejos",
+"Desaparece reflejo de búsqueda"
+],
+[
+"Los bebés lloran 2 horas/día y alcanza el máximo a las 6 sem de edad. los prematuros alcanzan el máximo a las 6 semanas corregidas",
+"😊 Social, emocional y conducta",
+"Los bebés lloran 2 horas/día y alcanza el máximo a las 6 sem de edad. los prematuros alcanzan el máximo a las 6 semanas corregidas"
+],
+[
+"1.5 sonríe en respuesta a cara o voz",
+"😊 Social, emocional y conducta",
+"1.5 sonríe en respuesta a cara o voz"
+],
+[
+"El volumen cerebral es 36% del volumen adulto",
+"🧠 Cerebro y reflejos",
+"El volumen cerebral es 36% del volumen adulto"
+],
+[
+"Materia blanca cerebelosa se mieliniza",
+"🧠 Cerebro y reflejos",
+"Materia blanca cerebelosa se mieliniza"
+],
+[
+"Debe ganar 30 g/ día durante el primer mes ( período de crecimiento posnatal más rápido)",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Debe ganar 30 g/ día durante el primer mes ( período de crecimiento posnatal más rápido)"
+],
+[
+"Para ganar 25-30 g/día leche de fórmula: 140-200ml/kg/día",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Para ganar 25-30 g/día leche de fórmula: 140-200ml/kg/día"
+]
+]
+},
+{
+"a": "2 meses",
+"g": "👶 2 a 6 meses",
+"o": 5,
+"it": [
+"Cabeza firme sentado",
+"2-3 desaparece prensión palmar",
+"Sigue objetos en movimiento 180 grados",
+"2-4: mano en el biberón durante la toma",
+"Sonrisa social; mayor contacto ocular",
+"Discriminan entre los patrones del lenguaje nativo y no nativo"
+],
+"nt": {
+"2-3 desaparece prensión palmar": "Revisar: en tu tabla la desaparición de la prensión palmar figura a los 2-3 meses y también a los 4 meses."
+},
+"tg": {
+"Cabeza firme sentado": "🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"2-3 desaparece prensión palmar": "🧠 Cerebro y reflejos",
+"Sigue objetos en movimiento 180 grados": "👀 Visión y audición",
+"2-4: mano en el biberón durante la toma": "🍼 Alimentación",
+"Sonrisa social; mayor contacto ocular": "😊 Social, emocional y conducta",
+"Discriminan entre los patrones del lenguaje nativo y no nativo": "🗣️ Lenguaje"
+},
+"pt": [
+[
+"Cabeza firme sentado",
+"🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Cabeza firme sentado"
+],
+[
+"2-3 desaparece prensión palmar",
+"🧠 Cerebro y reflejos",
+"2-3 desaparece prensión palmar"
+],
+[
+"Sigue objetos en movimiento 180 grados",
+"👀 Visión y audición",
+"Sigue objetos en movimiento 180 grados"
+],
+[
+"2-4: mano en el biberón durante la toma",
+"🍼 Alimentación",
+"2-4: mano en el biberón durante la toma"
+],
+[
+"Sonrisa social",
+"😊 Social, emocional y conducta",
+"Sonrisa social; mayor contacto ocular"
+],
+[
+"Mayor contacto ocular",
+"😊 Social, emocional y conducta",
+"Sonrisa social; mayor contacto ocular"
+],
+[
+"Discriminan entre los patrones del lenguaje nativo y no nativo",
+"🗣️ Lenguaje",
+"Discriminan entre los patrones del lenguaje nativo y no nativo"
+]
+]
+},
+{
+"a": "3 meses",
+"g": "👶 2 a 6 meses",
+"o": 6,
+"it": [
+"3,5 meses: coge el sonajero",
+"Empuja para sentarse sin retraso de la cabeza",
+"Junta las manos en la línea media",
+"3-6 meses se vuelven más interesados y más interactivos",
+"Levanta cabeza y tórax con brazos extendidos; no persiste moro",
+"Materia blanca subcortical parietal, frontal, temporal parcialmente mielinizada",
+"Materia blanca cerebelosa totalmente mielinizada",
+"3-4 meses crece 20 g/día"
+],
+"nt": {
+"3,5 meses: coge el sonajero": "Cambiado: en tu tabla decía «3.5 sem»; lo pasé a 3,5 meses porque estaba en la columna de 3 meses."
+},
+"tg": {
+"3,5 meses: coge el sonajero": "✋ Motor fino (cubos, pinza, dibujos)",
+"Empuja para sentarse sin retraso de la cabeza": "🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Junta las manos en la línea media": "✋ Motor fino (cubos, pinza, dibujos)",
+"3-6 meses se vuelven más interesados y más interactivos": "😊 Social, emocional y conducta",
+"Levanta cabeza y tórax con brazos extendidos; no persiste moro": "🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Materia blanca subcortical parietal, frontal, temporal parcialmente mielinizada": "🧠 Cerebro y reflejos",
+"Materia blanca cerebelosa totalmente mielinizada": "🧠 Cerebro y reflejos",
+"3-4 meses crece 20 g/día": "📏 Crecimiento físico (peso, talla, perímetro, dientes)"
+},
+"pt": [
+[
+"3,5 meses: coge el sonajero",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"3,5 meses: coge el sonajero"
+],
+[
+"Empuja para sentarse sin retraso de la cabeza",
+"🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Empuja para sentarse sin retraso de la cabeza"
+],
+[
+"Junta las manos en la línea media",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"Junta las manos en la línea media"
+],
+[
+"3-6 meses se vuelven más interesados y más interactivos",
+"😊 Social, emocional y conducta",
+"3-6 meses se vuelven más interesados y más interactivos"
+],
+[
+"Levanta cabeza y tórax con brazos extendidos",
+"🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Levanta cabeza y tórax con brazos extendidos; no persiste moro"
+],
+[
+"No persiste moro",
+"🧠 Cerebro y reflejos",
+"Levanta cabeza y tórax con brazos extendidos; no persiste moro"
+],
+[
+"Materia blanca subcortical parietal, frontal, temporal parcialmente mielinizada",
+"🧠 Cerebro y reflejos",
+"Materia blanca subcortical parietal, frontal, temporal parcialmente mielinizada"
+],
+[
+"Materia blanca cerebelosa totalmente mielinizada",
+"🧠 Cerebro y reflejos",
+"Materia blanca cerebelosa totalmente mielinizada"
+],
+[
+"3-4 meses crece 20 g/día",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"3-4 meses crece 20 g/día"
+]
+]
+},
+{
+"a": "4 meses",
+"g": "👶 2 a 6 meses",
+"o": 7,
+"it": [
+"Desaparece reflejo cervical tónico asimétrico; desaparece la prensión palmar",
+"Tiene que comenzar a recibir hierro",
+"Extiende para coger objetos; fija la mirada en sus manos",
+"Mostrar desagrado si se rompe el contacto visual",
+"Ya no está centrado solo en la madre durante la alimentación",
+"Ceden los reflejos primitivos: cervico tónico asimétrico, prensión precoz,",
+"Se duplica el peso al nacer",
+"4 a 7 meses buscan una bola de hilo si se ha caído pero la olvidan rápidamente si no la ven"
+],
+"nt": {},
+"tg": {
+"Desaparece reflejo cervical tónico asimétrico; desaparece la prensión palmar": "🧠 Cerebro y reflejos",
+"Tiene que comenzar a recibir hierro": "🍼 Alimentación",
+"Extiende para coger objetos; fija la mirada en sus manos": "✋ Motor fino (cubos, pinza, dibujos)",
+"Mostrar desagrado si se rompe el contacto visual": "😊 Social, emocional y conducta",
+"Ya no está centrado solo en la madre durante la alimentación": "🍼 Alimentación",
+"Ceden los reflejos primitivos: cervico tónico asimétrico, prensión precoz,": "🧠 Cerebro y reflejos",
+"Se duplica el peso al nacer": "📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"4 a 7 meses buscan una bola de hilo si se ha caído pero la olvidan rápidamente si no la ven": "🧩 Cognitivo (Piaget, permanencia del objeto)"
+},
+"pt": [
+[
+"Desaparece reflejo cervical tónico asimétrico",
+"🧠 Cerebro y reflejos",
+"Desaparece reflejo cervical tónico asimétrico; desaparece la prensión palmar"
+],
+[
+"Desaparece la prensión palmar",
+"🧠 Cerebro y reflejos",
+"Desaparece reflejo cervical tónico asimétrico; desaparece la prensión palmar"
+],
+[
+"Tiene que comenzar a recibir hierro",
+"🍼 Alimentación",
+"Tiene que comenzar a recibir hierro"
+],
+[
+"Extiende para coger objetos",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"Extiende para coger objetos; fija la mirada en sus manos"
+],
+[
+"Fija la mirada en sus manos",
+"👀 Visión y audición",
+"Extiende para coger objetos; fija la mirada en sus manos"
+],
+[
+"Mostrar desagrado si se rompe el contacto visual",
+"😊 Social, emocional y conducta",
+"Mostrar desagrado si se rompe el contacto visual"
+],
+[
+"Ya no está centrado solo en la madre durante la alimentación",
+"🍼 Alimentación",
+"Ya no está centrado solo en la madre durante la alimentación"
+],
+[
+"Ceden los reflejos primitivos: cervico tónico asimétrico, prensión precoz,",
+"🧠 Cerebro y reflejos",
+"Ceden los reflejos primitivos: cervico tónico asimétrico, prensión precoz,"
+],
+[
+"Se duplica el peso al nacer",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Se duplica el peso al nacer"
+],
+[
+"4 a 7 meses buscan una bola de hilo si se ha caído pero la olvidan rápidamente si no la ven",
+"🧩 Cognitivo (Piaget, permanencia del objeto)",
+"4 a 7 meses buscan una bola de hilo si se ha caído pero la olvidan rápidamente si no la ven"
+]
+]
+},
+{
+"a": "5 meses",
+"g": "👶 2 a 6 meses",
+"o": 8,
+"it": [
+"5-6 meses reflejo de moro",
+"5.5 transfiere objeto de una mano a otra (7 meses)"
+],
+"nt": {},
+"tg": {
+"5-6 meses reflejo de moro": "🧠 Cerebro y reflejos",
+"5.5 transfiere objeto de una mano a otra (7 meses)": "✋ Motor fino (cubos, pinza, dibujos)"
+},
+"pt": [
+[
+"5-6 meses reflejo de moro",
+"🧠 Cerebro y reflejos",
+"5-6 meses reflejo de moro"
+],
+[
+"5.5 transfiere objeto de una mano a otra (7 meses)",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"5.5 transfiere objeto de una mano a otra (7 meses)"
+]
+]
+},
+{
+"a": "6 meses",
+"g": "👶 2 a 6 meses",
+"o": 9,
+"it": [
+"(6-12 MESES)erupción de los dientes que suele iniciar con los incisivos centrales inferiores a los 5-7 meses(si no aparece después de los 13 meses entonces es erupción tardía); ansiedad ante extraños, aparece por primera vez las rabietas; presenta voluntad e intenciones propias",
+"6.5 meses rueda de prono a supino",
+"Monosílabos; balbucea",
+"6-9: alimentación más erguido; usa cuchara; sujeta biberón con ambas manos; usa los dedos",
+"Ha descubierto sus manos, se lo lleva todo a la boca",
+"6-15 meses adquiere habilidades de autoalimentación",
+"Reflejo tónico cervical perdura hasta aquí",
+"Duerme 6 a 8 horas seguidas",
+"Sedestación; velocidad de crecimiento se frena",
+"Capacidad para sostenerse sin soporte, se sienta sin soporte"
+],
+"nt": {},
+"tg": {
+"(6-12 MESES)erupción de los dientes que suele iniciar con los incisivos centrales inferiores a los 5-7 meses(si no aparece después de los 13 meses entonces es erupción tardía); ansiedad ante extraños, aparece por primera vez las rabietas; presenta voluntad e intenciones propias": "📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"6.5 meses rueda de prono a supino": "🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Monosílabos; balbucea": "🗣️ Lenguaje",
+"6-9: alimentación más erguido; usa cuchara; sujeta biberón con ambas manos; usa los dedos": "🍼 Alimentación",
+"Ha descubierto sus manos, se lo lleva todo a la boca": "✋ Motor fino (cubos, pinza, dibujos)",
+"6-15 meses adquiere habilidades de autoalimentación": "🍼 Alimentación",
+"Reflejo tónico cervical perdura hasta aquí": "🧠 Cerebro y reflejos",
+"Duerme 6 a 8 horas seguidas": "😊 Social, emocional y conducta",
+"Sedestación; velocidad de crecimiento se frena": "🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Capacidad para sostenerse sin soporte, se sienta sin soporte": "🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)"
+},
+"pt": [
+[
+"(6-12 MESES)erupción de los dientes que suele iniciar con los incisivos centrales inferiores a los 5-7 meses(si no aparece después de los 13 meses entonces es erupción tardía)",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"(6-12 MESES)erupción de los dientes que suele iniciar con los incisivos centrales inferiores a los 5-7 meses(si no aparece después de los 13 meses entonces es erupción tardía); ansiedad ante extraños, aparece por primera vez las rabietas; presenta voluntad e intenciones propias"
+],
+[
+"Ansiedad ante extraños, aparece por primera vez las rabietas",
+"😊 Social, emocional y conducta",
+"(6-12 MESES)erupción de los dientes que suele iniciar con los incisivos centrales inferiores a los 5-7 meses(si no aparece después de los 13 meses entonces es erupción tardía); ansiedad ante extraños, aparece por primera vez las rabietas; presenta voluntad e intenciones propias"
+],
+[
+"Presenta voluntad e intenciones propias",
+"😊 Social, emocional y conducta",
+"(6-12 MESES)erupción de los dientes que suele iniciar con los incisivos centrales inferiores a los 5-7 meses(si no aparece después de los 13 meses entonces es erupción tardía); ansiedad ante extraños, aparece por primera vez las rabietas; presenta voluntad e intenciones propias"
+],
+[
+"6.5 meses rueda de prono a supino",
+"🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"6.5 meses rueda de prono a supino"
+],
+[
+"Monosílabos",
+"🗣️ Lenguaje",
+"Monosílabos; balbucea"
+],
+[
+"Balbucea",
+"🗣️ Lenguaje",
+"Monosílabos; balbucea"
+],
+[
+"6-9: alimentación más erguido",
+"🍼 Alimentación",
+"6-9: alimentación más erguido; usa cuchara; sujeta biberón con ambas manos; usa los dedos"
+],
+[
+"Usa cuchara",
+"🍼 Alimentación",
+"6-9: alimentación más erguido; usa cuchara; sujeta biberón con ambas manos; usa los dedos"
+],
+[
+"Sujeta biberón con ambas manos",
+"🍼 Alimentación",
+"6-9: alimentación más erguido; usa cuchara; sujeta biberón con ambas manos; usa los dedos"
+],
+[
+"Usa los dedos",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"6-9: alimentación más erguido; usa cuchara; sujeta biberón con ambas manos; usa los dedos"
+],
+[
+"Ha descubierto sus manos, se lo lleva todo a la boca",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"Ha descubierto sus manos, se lo lleva todo a la boca"
+],
+[
+"6-15 meses adquiere habilidades de autoalimentación",
+"🍼 Alimentación",
+"6-15 meses adquiere habilidades de autoalimentación"
+],
+[
+"Reflejo tónico cervical perdura hasta aquí",
+"🧠 Cerebro y reflejos",
+"Reflejo tónico cervical perdura hasta aquí"
+],
+[
+"Duerme 6 a 8 horas seguidas",
+"😊 Social, emocional y conducta",
+"Duerme 6 a 8 horas seguidas"
+],
+[
+"Sedestación",
+"🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Sedestación; velocidad de crecimiento se frena"
+],
+[
+"Velocidad de crecimiento se frena",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Sedestación; velocidad de crecimiento se frena"
+],
+[
+"Capacidad para sostenerse sin soporte, se sienta sin soporte",
+"🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Capacidad para sostenerse sin soporte, se sienta sin soporte"
+]
+]
+},
+{
+"a": "7 meses",
+"g": "🧸 7 a 12 meses",
+"o": 10,
+"it": [
+"Se inhibe ante el \"no\"; sigue órdenes de un solo paso con gestos",
+"Dominan comunicación no verbal",
+"Rueda sobre sí mismo; alcanza y sujeta objetos grandes; transfiere objetos de una mano a otra, usa palma para prensión, arrastra la uva pasa"
+],
+"nt": {},
+"tg": {
+"Se inhibe ante el \"no\"; sigue órdenes de un solo paso con gestos": "😊 Social, emocional y conducta",
+"Dominan comunicación no verbal": "😊 Social, emocional y conducta",
+"Rueda sobre sí mismo; alcanza y sujeta objetos grandes; transfiere objetos de una mano a otra, usa palma para prensión, arrastra la uva pasa": "🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)"
+},
+"pt": [
+[
+"Se inhibe ante el \"no\"",
+"😊 Social, emocional y conducta",
+"Se inhibe ante el \"no\"; sigue órdenes de un solo paso con gestos"
+],
+[
+"Sigue órdenes de un solo paso con gestos",
+"🗣️ Lenguaje",
+"Se inhibe ante el \"no\"; sigue órdenes de un solo paso con gestos"
+],
+[
+"Dominan comunicación no verbal",
+"😊 Social, emocional y conducta",
+"Dominan comunicación no verbal"
+],
+[
+"Rueda sobre sí mismo",
+"🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Rueda sobre sí mismo; alcanza y sujeta objetos grandes; transfiere objetos de una mano a otra, usa palma para prensión, arrastra la uva pasa"
+],
+[
+"Alcanza y sujeta objetos grandes",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"Rueda sobre sí mismo; alcanza y sujeta objetos grandes; transfiere objetos de una mano a otra, usa palma para prensión, arrastra la uva pasa"
+],
+[
+"Transfiere objetos de una mano a otra, usa palma para prensión, arrastra la uva pasa",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"Rueda sobre sí mismo; alcanza y sujeta objetos grandes; transfiere objetos de una mano a otra, usa palma para prensión, arrastra la uva pasa"
+]
+]
+},
+{
+"a": "8 meses",
+"g": "🧸 7 a 12 meses",
+"o": 11,
+"it": [
+"Prensión pulgar otro dedo",
+"Descubre el juguete (después de buscarlo), entrechoca 2 cubos",
+"Entrechoca 2 cubos",
+"(8-9 MESES) prensión con el pulgar",
+"Balbucea polisílabos (balbuceo canónico)",
+"Reptar y empujar para incorporarse (gatean e intentan levantarse)",
+"(8-10 meses) sonidos polisilábicos (balbuceo canónico)"
+],
+"nt": {},
+"tg": {
+"Prensión pulgar otro dedo": "✋ Motor fino (cubos, pinza, dibujos)",
+"Descubre el juguete (después de buscarlo), entrechoca 2 cubos": "🧩 Cognitivo (Piaget, permanencia del objeto)",
+"Entrechoca 2 cubos": "✋ Motor fino (cubos, pinza, dibujos)",
+"(8-9 MESES) prensión con el pulgar": "✋ Motor fino (cubos, pinza, dibujos)",
+"Balbucea polisílabos (balbuceo canónico)": "🗣️ Lenguaje",
+"Reptar y empujar para incorporarse (gatean e intentan levantarse)": "🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"(8-10 meses) sonidos polisilábicos (balbuceo canónico)": "🗣️ Lenguaje"
+},
+"pt": [
+[
+"Prensión pulgar otro dedo",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"Prensión pulgar otro dedo"
+],
+[
+"Descubre el juguete (después de buscarlo), entrechoca 2 cubos",
+"🧩 Cognitivo (Piaget, permanencia del objeto)",
+"Descubre el juguete (después de buscarlo), entrechoca 2 cubos"
+],
+[
+"Entrechoca 2 cubos",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"Entrechoca 2 cubos"
+],
+[
+"(8-9 MESES) prensión con el pulgar",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"(8-9 MESES) prensión con el pulgar"
+],
+[
+"Balbucea polisílabos (balbuceo canónico)",
+"🗣️ Lenguaje",
+"Balbucea polisílabos (balbuceo canónico)"
+],
+[
+"Reptar y empujar para incorporarse (gatean e intentan levantarse)",
+"🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Reptar y empujar para incorporarse (gatean e intentan levantarse)"
+],
+[
+"(8-10 meses) sonidos polisilábicos (balbuceo canónico)",
+"🗣️ Lenguaje",
+"(8-10 meses) sonidos polisilábicos (balbuceo canónico)"
+]
+]
+},
+{
+"a": "9 meses",
+"g": "🧸 7 a 12 meses",
+"o": 12,
+"it": [
+"Liberación voluntaria de objetos",
+"Bebida en taza; come alimentos grumosos; comida con los dedos de sólidos que se disuelven fácilmente; acción rotatoria mandibular",
+"Un hito fundamental es la percepción (constancia) de los objetos ( y en este momento aparece la primera palabra verdadera a los 12 meses)",
+"Se dan cuenta que las emociones pueden compartirse con las personas, muestran sus juguetes a los padres como forma de compartir su felicidad",
+"9-10 meses girar sentado"
+],
+"nt": {},
+"tg": {
+"Liberación voluntaria de objetos": "✋ Motor fino (cubos, pinza, dibujos)",
+"Bebida en taza; come alimentos grumosos; comida con los dedos de sólidos que se disuelven fácilmente; acción rotatoria mandibular": "🍼 Alimentación",
+"Un hito fundamental es la percepción (constancia) de los objetos ( y en este momento aparece la primera palabra verdadera a los 12 meses)": "🧩 Cognitivo (Piaget, permanencia del objeto)",
+"Se dan cuenta que las emociones pueden compartirse con las personas, muestran sus juguetes a los padres como forma de compartir su felicidad": "😊 Social, emocional y conducta",
+"9-10 meses girar sentado": "🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)"
+},
+"pt": [
+[
+"Liberación voluntaria de objetos",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"Liberación voluntaria de objetos"
+],
+[
+"Bebida en taza",
+"🍼 Alimentación",
+"Bebida en taza; come alimentos grumosos; comida con los dedos de sólidos que se disuelven fácilmente; acción rotatoria mandibular"
+],
+[
+"Come alimentos grumosos",
+"🍼 Alimentación",
+"Bebida en taza; come alimentos grumosos; comida con los dedos de sólidos que se disuelven fácilmente; acción rotatoria mandibular"
+],
+[
+"Comida con los dedos de sólidos que se disuelven fácilmente",
+"🍼 Alimentación",
+"Bebida en taza; come alimentos grumosos; comida con los dedos de sólidos que se disuelven fácilmente; acción rotatoria mandibular"
+],
+[
+"Acción rotatoria mandibular",
+"🍼 Alimentación",
+"Bebida en taza; come alimentos grumosos; comida con los dedos de sólidos que se disuelven fácilmente; acción rotatoria mandibular"
+],
+[
+"Un hito fundamental es la percepción (constancia) de los objetos ( y en este momento aparece la primera palabra verdadera a los 12 meses)",
+"🧩 Cognitivo (Piaget, permanencia del objeto)",
+"Un hito fundamental es la percepción (constancia) de los objetos ( y en este momento aparece la primera palabra verdadera a los 12 meses)"
+],
+[
+"Se dan cuenta que las emociones pueden compartirse con las personas, muestran sus juguetes a los padres como forma de compartir su felicidad",
+"😊 Social, emocional y conducta",
+"Se dan cuenta que las emociones pueden compartirse con las personas, muestran sus juguetes a los padres como forma de compartir su felicidad"
+],
+[
+"9-10 meses girar sentado",
+"🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"9-10 meses girar sentado"
+]
+]
+},
+{
+"a": "10 meses",
+"g": "🧸 7 a 12 meses",
+"o": 13,
+"it": [
+"Dice «mamá» y «papá»",
+"Señala objetos; se sienta solo espalda recta",
+"Sigue órdenes de un solo paso sin gestos"
+],
+"nt": {},
+"tg": {
+"Dice «mamá» y «papá»": "🗣️ Lenguaje",
+"Señala objetos; se sienta solo espalda recta": "🗣️ Lenguaje",
+"Sigue órdenes de un solo paso sin gestos": "🗣️ Lenguaje"
+},
+"pt": [
+[
+"Dice «mamá» y «papá»",
+"🗣️ Lenguaje",
+"Dice «mamá» y «papá»"
+],
+[
+"Señala objetos",
+"🗣️ Lenguaje",
+"Señala objetos; se sienta solo espalda recta"
+],
+[
+"Se sienta solo espalda recta",
+"🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Señala objetos; se sienta solo espalda recta"
+],
+[
+"Sigue órdenes de un solo paso sin gestos",
+"🗣️ Lenguaje",
+"Sigue órdenes de un solo paso sin gestos"
+]
+]
+},
+{
+"a": "12 meses",
+"g": "🧸 7 a 12 meses",
+"o": 14,
+"it": [
+"Camina solo; bebe de una taza",
+"Pasa página del libro",
+"Primera palabra real",
+"Finge juegos egocéntricos",
+"Eficaz prensión con pinza",
+"12-15 comienza a caminar de forma independiente; comenzar a retirar biberón; no dar biberón nocturno",
+"Volumen cerebral es 72% del adulto; volumen cerebral se duplica en el 1er año",
+"Aparecen las rabietas ( pérdida del control interno) y prevalencia máx. a los 2-4 años",
+"Peso se ha triplicado, longitud ha aumentado un 50% y perímetro craneal aumentó 10 cm; 24cm/ año",
+"(12 a 18) sujeta taza con 2 manos; bebe 4-5 tragos consecutivos; sujeta y vuelca el biberón"
+],
+"nt": {},
+"tg": {
+"Camina solo; bebe de una taza": "🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Pasa página del libro": "✋ Motor fino (cubos, pinza, dibujos)",
+"Primera palabra real": "🗣️ Lenguaje",
+"Finge juegos egocéntricos": "😊 Social, emocional y conducta",
+"Eficaz prensión con pinza": "✋ Motor fino (cubos, pinza, dibujos)",
+"12-15 comienza a caminar de forma independiente; comenzar a retirar biberón; no dar biberón nocturno": "📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Volumen cerebral es 72% del adulto; volumen cerebral se duplica en el 1er año": "🧠 Cerebro y reflejos",
+"Aparecen las rabietas ( pérdida del control interno) y prevalencia máx. a los 2-4 años": "😊 Social, emocional y conducta",
+"Peso se ha triplicado, longitud ha aumentado un 50% y perímetro craneal aumentó 10 cm; 24cm/ año": "📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"(12 a 18) sujeta taza con 2 manos; bebe 4-5 tragos consecutivos; sujeta y vuelca el biberón": "🍼 Alimentación"
+},
+"pt": [
+[
+"Camina solo",
+"🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Camina solo; bebe de una taza"
+],
+[
+"Bebe de una taza",
+"🍼 Alimentación",
+"Camina solo; bebe de una taza"
+],
+[
+"Pasa página del libro",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"Pasa página del libro"
+],
+[
+"Primera palabra real",
+"🗣️ Lenguaje",
+"Primera palabra real"
+],
+[
+"Finge juegos egocéntricos",
+"😊 Social, emocional y conducta",
+"Finge juegos egocéntricos"
+],
+[
+"Eficaz prensión con pinza",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"Eficaz prensión con pinza"
+],
+[
+"12-15 comienza a caminar de forma independiente",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"12-15 comienza a caminar de forma independiente; comenzar a retirar biberón; no dar biberón nocturno"
+],
+[
+"Comenzar a retirar biberón",
+"🍼 Alimentación",
+"12-15 comienza a caminar de forma independiente; comenzar a retirar biberón; no dar biberón nocturno"
+],
+[
+"No dar biberón nocturno",
+"🍼 Alimentación",
+"12-15 comienza a caminar de forma independiente; comenzar a retirar biberón; no dar biberón nocturno"
+],
+[
+"Volumen cerebral es 72% del adulto",
+"🧠 Cerebro y reflejos",
+"Volumen cerebral es 72% del adulto; volumen cerebral se duplica en el 1er año"
+],
+[
+"Volumen cerebral se duplica en el 1er año",
+"🧠 Cerebro y reflejos",
+"Volumen cerebral es 72% del adulto; volumen cerebral se duplica en el 1er año"
+],
+[
+"Aparecen las rabietas ( pérdida del control interno) y prevalencia máx. a los 2-4 años",
+"😊 Social, emocional y conducta",
+"Aparecen las rabietas ( pérdida del control interno) y prevalencia máx. a los 2-4 años"
+],
+[
+"Peso se ha triplicado, longitud ha aumentado un 50% y perímetro craneal aumentó 10 cm",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Peso se ha triplicado, longitud ha aumentado un 50% y perímetro craneal aumentó 10 cm; 24cm/ año"
+],
+[
+"24cm/ año",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Peso se ha triplicado, longitud ha aumentado un 50% y perímetro craneal aumentó 10 cm; 24cm/ año"
+],
+[
+"(12 a 18) sujeta taza con 2 manos",
+"🍼 Alimentación",
+"(12 a 18) sujeta taza con 2 manos; bebe 4-5 tragos consecutivos; sujeta y vuelca el biberón"
+],
+[
+"Bebe 4-5 tragos consecutivos",
+"🍼 Alimentación",
+"(12 a 18) sujeta taza con 2 manos; bebe 4-5 tragos consecutivos; sujeta y vuelca el biberón"
+],
+[
+"Sujeta y vuelca el biberón",
+"🍼 Alimentación",
+"(12 a 18) sujeta taza con 2 manos; bebe 4-5 tragos consecutivos; sujeta y vuelca el biberón"
+]
+]
+},
+{
+"a": "13 meses",
+"g": "🚶 13 a 24 meses",
+"o": 15,
+"it": [
+"Garabatea",
+"Si los dientes no aparecen a los 13 meses: erupción dental tardía",
+"Piernas relativamente cortas y torso relativamente largo; lordosis lumbar exagerada; genu varo (piernas en paréntesis); juegos simbólicos; el lenguaje receptivo precede al expresivo"
+],
+"nt": {},
+"tg": {
+"Garabatea": "✋ Motor fino (cubos, pinza, dibujos)",
+"Si los dientes no aparecen a los 13 meses: erupción dental tardía": "📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Piernas relativamente cortas y torso relativamente largo; lordosis lumbar exagerada; genu varo (piernas en paréntesis); juegos simbólicos; el lenguaje receptivo precede al expresivo": "📏 Crecimiento físico (peso, talla, perímetro, dientes)"
+},
+"pt": [
+[
+"Garabatea",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"Garabatea"
+],
+[
+"Si los dientes no aparecen a los 13 meses: erupción dental tardía",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Si los dientes no aparecen a los 13 meses: erupción dental tardía"
+],
+[
+"Piernas relativamente cortas y torso relativamente largo",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Piernas relativamente cortas y torso relativamente largo; lordosis lumbar exagerada; genu varo (piernas en paréntesis); juegos simbólicos; el lenguaje receptivo precede al expresivo"
+],
+[
+"Lordosis lumbar exagerada",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Piernas relativamente cortas y torso relativamente largo; lordosis lumbar exagerada; genu varo (piernas en paréntesis); juegos simbólicos; el lenguaje receptivo precede al expresivo"
+],
+[
+"Genu varo (piernas en paréntesis)",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Piernas relativamente cortas y torso relativamente largo; lordosis lumbar exagerada; genu varo (piernas en paréntesis); juegos simbólicos; el lenguaje receptivo precede al expresivo"
+],
+[
+"Juegos simbólicos",
+"🧩 Cognitivo (Piaget, permanencia del objeto)",
+"Piernas relativamente cortas y torso relativamente largo; lordosis lumbar exagerada; genu varo (piernas en paréntesis); juegos simbólicos; el lenguaje receptivo precede al expresivo"
+],
+[
+"El lenguaje receptivo precede al expresivo",
+"🗣️ Lenguaje",
+"Piernas relativamente cortas y torso relativamente largo; lordosis lumbar exagerada; genu varo (piernas en paréntesis); juegos simbólicos; el lenguaje receptivo precede al expresivo"
+]
+]
+},
+{
+"a": "15 meses",
+"g": "🚶 13 a 24 meses",
+"o": 17,
+"it": [
+"Responde a su nombre",
+"Camina solo; gatea para subir escaleras",
+"Mete pasas en un frasco",
+"Pinta una línea con una tiza",
+"Torre de 2-3 cubos; 4-6 palabras",
+"Obedece órdenes simples",
+"Señala las principales partes del cuerpo"
+],
+"nt": {},
+"tg": {
+"Responde a su nombre": "🗣️ Lenguaje",
+"Camina solo; gatea para subir escaleras": "🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Mete pasas en un frasco": "✋ Motor fino (cubos, pinza, dibujos)",
+"Pinta una línea con una tiza": "✋ Motor fino (cubos, pinza, dibujos)",
+"Torre de 2-3 cubos; 4-6 palabras": "✋ Motor fino (cubos, pinza, dibujos)",
+"Obedece órdenes simples": "🗣️ Lenguaje",
+"Señala las principales partes del cuerpo": "🗣️ Lenguaje"
+},
+"pt": [
+[
+"Responde a su nombre",
+"🗣️ Lenguaje",
+"Responde a su nombre"
+],
+[
+"Camina solo",
+"🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Camina solo; gatea para subir escaleras"
+],
+[
+"Gatea para subir escaleras",
+"🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Camina solo; gatea para subir escaleras"
+],
+[
+"Mete pasas en un frasco",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"Mete pasas en un frasco"
+],
+[
+"Pinta una línea con una tiza",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"Pinta una línea con una tiza"
+],
+[
+"Torre de 2-3 cubos",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"Torre de 2-3 cubos; 4-6 palabras"
+],
+[
+"4-6 palabras",
+"🗣️ Lenguaje",
+"Torre de 2-3 cubos; 4-6 palabras"
+],
+[
+"Obedece órdenes simples",
+"🗣️ Lenguaje",
+"Obedece órdenes simples"
+],
+[
+"Señala las principales partes del cuerpo",
+"🗣️ Lenguaje",
+"Señala las principales partes del cuerpo"
+]
+]
+},
+{
+"a": "16 meses",
+"g": "🚶 13 a 24 meses",
+"o": 18,
+"it": [
+"Corre"
+],
+"nt": {},
+"tg": {
+"Corre": "🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)"
+},
+"pt": [
+[
+"Corre",
+"🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Corre"
+]
+]
+},
+{
+"a": "17 meses",
+"g": "🚶 13 a 24 meses",
+"o": 19,
+"it": [
+"Usa una varilla para alcanzar objetos",
+"Finge juego con muñecas"
+],
+"nt": {},
+"tg": {
+"Usa una varilla para alcanzar objetos": "🧩 Cognitivo (Piaget, permanencia del objeto)",
+"Finge juego con muñecas": "😊 Social, emocional y conducta"
+},
+"pt": [
+[
+"Usa una varilla para alcanzar objetos",
+"🧩 Cognitivo (Piaget, permanencia del objeto)",
+"Usa una varilla para alcanzar objetos"
+],
+[
+"Finge juego con muñecas",
+"😊 Social, emocional y conducta",
+"Finge juego con muñecas"
+]
+]
+},
+{
+"a": "18 meses",
+"g": "🚶 13 a 24 meses",
+"o": 20,
+"it": [
+"(18 a 24) la ansiedad de separación se manifiesta a la hora de acostarse. muchos niños utilizan un paño o juguete especial como objeto transicional que funciona como un símbolo del padre ausente",
+"Corre rígido, sube escaleras andando, sujeto por una mano",
+"Explora cajones y papeleras",
+"Saca pasas de frasco",
+"Juego autoiniciado, permanencia de objetos firmemente establecida",
+"Predomina la autoalimentación; deglución con cierre de labios",
+"10-15 palabras; torre 4 cubos",
+"Come solo; identifica uno o más partes del cuerpo",
+"18-24 la transformación simbólica en el juego ya no esta unidas al propio cuerpo del niño, de forma que puede intentar dar de comer a una muñeca; percepción de la propia conciencia e interiorización de las normas de comportamiento aparecen por primera vez",
+"18-24 mejora equilibrio y agilidad"
+],
+"nt": {},
+"tg": {
+"(18 a 24) la ansiedad de separación se manifiesta a la hora de acostarse. muchos niños utilizan un paño o juguete especial como objeto transicional que funciona como un símbolo del padre ausente": "😊 Social, emocional y conducta",
+"Corre rígido, sube escaleras andando, sujeto por una mano": "🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Explora cajones y papeleras": "🧩 Cognitivo (Piaget, permanencia del objeto)",
+"Saca pasas de frasco": "✋ Motor fino (cubos, pinza, dibujos)",
+"Juego autoiniciado, permanencia de objetos firmemente establecida": "🧩 Cognitivo (Piaget, permanencia del objeto)",
+"Predomina la autoalimentación; deglución con cierre de labios": "🍼 Alimentación",
+"10-15 palabras; torre 4 cubos": "🗣️ Lenguaje",
+"Come solo; identifica uno o más partes del cuerpo": "🍼 Alimentación",
+"18-24 la transformación simbólica en el juego ya no esta unidas al propio cuerpo del niño, de forma que puede intentar dar de comer a una muñeca; percepción de la propia conciencia e interiorización de las normas de comportamiento aparecen por primera vez": "🧩 Cognitivo (Piaget, permanencia del objeto)",
+"18-24 mejora equilibrio y agilidad": "🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)"
+},
+"pt": [
+[
+"(18 a 24) la ansiedad de separación se manifiesta a la hora de acostarse. muchos niños utilizan un paño o juguete especial como objeto transicional que funciona como un símbolo del padre ausente",
+"😊 Social, emocional y conducta",
+"(18 a 24) la ansiedad de separación se manifiesta a la hora de acostarse. muchos niños utilizan un paño o juguete especial como objeto transicional que funciona como un símbolo del padre ausente"
+],
+[
+"Corre rígido, sube escaleras andando, sujeto por una mano",
+"🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Corre rígido, sube escaleras andando, sujeto por una mano"
+],
+[
+"Explora cajones y papeleras",
+"🧩 Cognitivo (Piaget, permanencia del objeto)",
+"Explora cajones y papeleras"
+],
+[
+"Saca pasas de frasco",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"Saca pasas de frasco"
+],
+[
+"Juego autoiniciado, permanencia de objetos firmemente establecida",
+"🧩 Cognitivo (Piaget, permanencia del objeto)",
+"Juego autoiniciado, permanencia de objetos firmemente establecida"
+],
+[
+"Predomina la autoalimentación",
+"🍼 Alimentación",
+"Predomina la autoalimentación; deglución con cierre de labios"
+],
+[
+"Deglución con cierre de labios",
+"🍼 Alimentación",
+"Predomina la autoalimentación; deglución con cierre de labios"
+],
+[
+"10-15 palabras",
+"🗣️ Lenguaje",
+"10-15 palabras; torre 4 cubos"
+],
+[
+"Torre 4 cubos",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"10-15 palabras; torre 4 cubos"
+],
+[
+"Come solo",
+"🍼 Alimentación",
+"Come solo; identifica uno o más partes del cuerpo"
+],
+[
+"Identifica uno o más partes del cuerpo",
+"🗣️ Lenguaje",
+"Come solo; identifica uno o más partes del cuerpo"
+],
+[
+"18-24 la transformación simbólica en el juego ya no esta unidas al propio cuerpo del niño, de forma que puede intentar dar de comer a una muñeca",
+"🧩 Cognitivo (Piaget, permanencia del objeto)",
+"18-24 la transformación simbólica en el juego ya no esta unidas al propio cuerpo del niño, de forma que puede intentar dar de comer a una muñeca; percepción de la propia conciencia e interiorización de las normas de comportamiento aparecen por primera vez"
+],
+[
+"Percepción de la propia conciencia e interiorización de las normas de comportamiento aparecen por primera vez",
+"😊 Social, emocional y conducta",
+"18-24 la transformación simbólica en el juego ya no esta unidas al propio cuerpo del niño, de forma que puede intentar dar de comer a una muñeca; percepción de la propia conciencia e interiorización de las normas de comportamiento aparecen por primera vez"
+],
+[
+"18-24 mejora equilibrio y agilidad",
+"🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"18-24 mejora equilibrio y agilidad"
+]
+]
+},
+{
+"a": "19 meses",
+"g": "🚶 13 a 24 meses",
+"o": 21,
+"it": [
+"Frases de 2 palabras (más de 50 palabras)"
+],
+"nt": {},
+"tg": {
+"Frases de 2 palabras (más de 50 palabras)": "🗣️ Lenguaje"
+},
+"pt": [
+[
+"Frases de 2 palabras (más de 50 palabras)",
+"🗣️ Lenguaje",
+"Frases de 2 palabras (más de 50 palabras)"
+]
+]
+},
+{
+"a": "21 meses",
+"g": "🚶 13 a 24 meses",
+"o": 22,
+"it": [
+"6 cubos",
+"21-24 meses usa posesivos, progresivos, preguntas y negacion"
+],
+"nt": {},
+"tg": {
+"6 cubos": "✋ Motor fino (cubos, pinza, dibujos)",
+"21-24 meses usa posesivos, progresivos, preguntas y negacion": "🗣️ Lenguaje"
+},
+"pt": [
+[
+"6 cubos",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"6 cubos"
+],
+[
+"21-24 meses usa posesivos, progresivos, preguntas y negacion",
+"🗣️ Lenguaje",
+"21-24 meses usa posesivos, progresivos, preguntas y negacion"
+]
+]
+},
+{
+"a": "24 meses",
+"g": "🚶 13 a 24 meses",
+"o": 23,
+"it": [
+"Corre bien; sube y baja escaleras de uno en uno; abre puertas; se sube a los muebles; salta",
+"24-36 autoalimentación total; usa tenedor; usa dedos para llenar cuchara; come amplia variedad de alimentos",
+"Garabatea circulos; imita trazo horizontal; pliega papel imitando",
+"Torre de 6 cubos (7 cubos) garabateo circular; une 3 palabras",
+"Coge bien la cuchara; la autoalimentación es la norma",
+"A los 2 años= miden la mitad de la talla adulta final; aumentan talla 12.7cm y 2.26kg; 10cm/año",
+"Peso se cuadruplica"
+],
+"nt": {
+"Peso se cuadruplica": "Revisar o cambiar: según Nelson el peso del nacimiento se cuadruplica a los 2,5 años (30 meses). En tu tabla figura también a los 24 meses."
+},
+"tg": {
+"Corre bien; sube y baja escaleras de uno en uno; abre puertas; se sube a los muebles; salta": "🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"24-36 autoalimentación total; usa tenedor; usa dedos para llenar cuchara; come amplia variedad de alimentos": "🍼 Alimentación",
+"Garabatea circulos; imita trazo horizontal; pliega papel imitando": "✋ Motor fino (cubos, pinza, dibujos)",
+"Torre de 6 cubos (7 cubos) garabateo circular; une 3 palabras": "✋ Motor fino (cubos, pinza, dibujos)",
+"Coge bien la cuchara; la autoalimentación es la norma": "🍼 Alimentación",
+"A los 2 años= miden la mitad de la talla adulta final; aumentan talla 12.7cm y 2.26kg; 10cm/año": "📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Peso se cuadruplica": "📏 Crecimiento físico (peso, talla, perímetro, dientes)"
+},
+"pt": [
+[
+"Corre bien",
+"🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Corre bien; sube y baja escaleras de uno en uno; abre puertas; se sube a los muebles; salta"
+],
+[
+"Sube y baja escaleras de uno en uno",
+"🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Corre bien; sube y baja escaleras de uno en uno; abre puertas; se sube a los muebles; salta"
+],
+[
+"Abre puertas",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"Corre bien; sube y baja escaleras de uno en uno; abre puertas; se sube a los muebles; salta"
+],
+[
+"Se sube a los muebles",
+"🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Corre bien; sube y baja escaleras de uno en uno; abre puertas; se sube a los muebles; salta"
+],
+[
+"Salta",
+"🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Corre bien; sube y baja escaleras de uno en uno; abre puertas; se sube a los muebles; salta"
+],
+[
+"24-36 autoalimentación total",
+"🍼 Alimentación",
+"24-36 autoalimentación total; usa tenedor; usa dedos para llenar cuchara; come amplia variedad de alimentos"
+],
+[
+"Usa tenedor",
+"🍼 Alimentación",
+"24-36 autoalimentación total; usa tenedor; usa dedos para llenar cuchara; come amplia variedad de alimentos"
+],
+[
+"Usa dedos para llenar cuchara",
+"🍼 Alimentación",
+"24-36 autoalimentación total; usa tenedor; usa dedos para llenar cuchara; come amplia variedad de alimentos"
+],
+[
+"Come amplia variedad de alimentos",
+"😊 Social, emocional y conducta",
+"24-36 autoalimentación total; usa tenedor; usa dedos para llenar cuchara; come amplia variedad de alimentos"
+],
+[
+"Garabatea circulos",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"Garabatea circulos; imita trazo horizontal; pliega papel imitando"
+],
+[
+"Imita trazo horizontal",
+"😊 Social, emocional y conducta",
+"Garabatea circulos; imita trazo horizontal; pliega papel imitando"
+],
+[
+"Pliega papel imitando",
+"😊 Social, emocional y conducta",
+"Garabatea circulos; imita trazo horizontal; pliega papel imitando"
+],
+[
+"Torre de 6 cubos (7 cubos) garabateo circular",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"Torre de 6 cubos (7 cubos) garabateo circular; une 3 palabras"
+],
+[
+"Une 3 palabras",
+"🗣️ Lenguaje",
+"Torre de 6 cubos (7 cubos) garabateo circular; une 3 palabras"
+],
+[
+"Coge bien la cuchara",
+"🍼 Alimentación",
+"Coge bien la cuchara; la autoalimentación es la norma"
+],
+[
+"La autoalimentación es la norma",
+"🍼 Alimentación",
+"Coge bien la cuchara; la autoalimentación es la norma"
+],
+[
+"A los 2 años= miden la mitad de la talla adulta final",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"A los 2 años= miden la mitad de la talla adulta final; aumentan talla 12.7cm y 2.26kg; 10cm/año"
+],
+[
+"Aumentan talla 12.7cm y 2.26kg",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"A los 2 años= miden la mitad de la talla adulta final; aumentan talla 12.7cm y 2.26kg; 10cm/año"
+],
+[
+"10cm/año",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"A los 2 años= miden la mitad de la talla adulta final; aumentan talla 12.7cm y 2.26kg; 10cm/año"
+],
+[
+"Peso se cuadruplica",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Peso se cuadruplica"
+]
+]
+},
+{
+"a": "2 a 5 años",
+"g": "🧒 2 a 5 años",
+"o": 24,
+"it": [
+"La emergencia del lenguaje y su exposicion a una esfera social son los hitos más importantes entre 2-5 años",
+"Sigue órdenes de 2 fases",
+"Los limites del comportamiento son sobre todo externos",
+"Niño tiene genu valgo y pie plano leve; el desarrollo del lenguaje ocurre con mayor rapidez. vocabulario llega hasta2000 palabras",
+"50-100 palabras a los 2 años",
+"El perímetro cefálico aumenta 2 cm a lo largo del 2do año",
+"Volumen cerebral aumenta un 15% más y es 83% del volumen adulto",
+"Se obtiene el 85% del perímetro craneal del adulto, en los siguientes años ganara solo 5 cm más",
+"Es esperable ganancia de 2 kg peso/año y 7-8 cm/año;. como regla general entre los 2 y 5 años el número de palabras que el niño incluye en una frase debería ser al menos equivalente a la edad del niño",
+"2-3 años emplean distribuciones de frecuencia para identificar unidades fonéticas y diferenciar asi las palabras en su idioma frente a otro",
+"2 a 3 años 8cm/año"
+],
+"nt": {},
+"tg": {
+"La emergencia del lenguaje y su exposicion a una esfera social son los hitos más importantes entre 2-5 años": "🗣️ Lenguaje",
+"Sigue órdenes de 2 fases": "🗣️ Lenguaje",
+"Los limites del comportamiento son sobre todo externos": "😊 Social, emocional y conducta",
+"Niño tiene genu valgo y pie plano leve; el desarrollo del lenguaje ocurre con mayor rapidez. vocabulario llega hasta2000 palabras": "📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"50-100 palabras a los 2 años": "🗣️ Lenguaje",
+"El perímetro cefálico aumenta 2 cm a lo largo del 2do año": "📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Volumen cerebral aumenta un 15% más y es 83% del volumen adulto": "🧠 Cerebro y reflejos",
+"Se obtiene el 85% del perímetro craneal del adulto, en los siguientes años ganara solo 5 cm más": "📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Es esperable ganancia de 2 kg peso/año y 7-8 cm/año;. como regla general entre los 2 y 5 años el número de palabras que el niño incluye en una frase debería ser al menos equivalente a la edad del niño": "📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"2-3 años emplean distribuciones de frecuencia para identificar unidades fonéticas y diferenciar asi las palabras en su idioma frente a otro": "🗣️ Lenguaje",
+"2 a 3 años 8cm/año": "📏 Crecimiento físico (peso, talla, perímetro, dientes)"
+},
+"pt": [
+[
+"La emergencia del lenguaje y su exposicion a una esfera social son los hitos más importantes entre 2-5 años",
+"🗣️ Lenguaje",
+"La emergencia del lenguaje y su exposicion a una esfera social son los hitos más importantes entre 2-5 años"
+],
+[
+"Sigue órdenes de 2 fases",
+"🗣️ Lenguaje",
+"Sigue órdenes de 2 fases"
+],
+[
+"Los limites del comportamiento son sobre todo externos",
+"😊 Social, emocional y conducta",
+"Los limites del comportamiento son sobre todo externos"
+],
+[
+"Niño tiene genu valgo y pie plano leve",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Niño tiene genu valgo y pie plano leve; el desarrollo del lenguaje ocurre con mayor rapidez. vocabulario llega hasta2000 palabras"
+],
+[
+"El desarrollo del lenguaje ocurre con mayor rapidez. vocabulario llega hasta2000 palabras",
+"🗣️ Lenguaje",
+"Niño tiene genu valgo y pie plano leve; el desarrollo del lenguaje ocurre con mayor rapidez. vocabulario llega hasta2000 palabras"
+],
+[
+"50-100 palabras a los 2 años",
+"🗣️ Lenguaje",
+"50-100 palabras a los 2 años"
+],
+[
+"El perímetro cefálico aumenta 2 cm a lo largo del 2do año",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"El perímetro cefálico aumenta 2 cm a lo largo del 2do año"
+],
+[
+"Volumen cerebral aumenta un 15% más y es 83% del volumen adulto",
+"🧠 Cerebro y reflejos",
+"Volumen cerebral aumenta un 15% más y es 83% del volumen adulto"
+],
+[
+"Se obtiene el 85% del perímetro craneal del adulto, en los siguientes años ganara solo 5 cm más",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Se obtiene el 85% del perímetro craneal del adulto, en los siguientes años ganara solo 5 cm más"
+],
+[
+"Es esperable ganancia de 2 kg peso/año y 7-8 cm/año",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Es esperable ganancia de 2 kg peso/año y 7-8 cm/año;. como regla general entre los 2 y 5 años el número de palabras que el niño incluye en una frase debería ser al menos equivalente a la edad del niño"
+],
+[
+". como regla general entre los 2 y 5 años el número de palabras que el niño incluye en una frase debería ser al menos equivalente a la edad del niño",
+"🗣️ Lenguaje",
+"Es esperable ganancia de 2 kg peso/año y 7-8 cm/año;. como regla general entre los 2 y 5 años el número de palabras que el niño incluye en una frase debería ser al menos equivalente a la edad del niño"
+],
+[
+"2-3 años emplean distribuciones de frecuencia para identificar unidades fonéticas y diferenciar asi las palabras en su idioma frente a otro",
+"🗣️ Lenguaje",
+"2-3 años emplean distribuciones de frecuencia para identificar unidades fonéticas y diferenciar asi las palabras en su idioma frente a otro"
+],
+[
+"2 a 3 años 8cm/año",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"2 a 3 años 8cm/año"
+]
+]
+},
+{
+"a": "30 meses",
+"g": "🧒 2 a 5 años",
+"o": 25,
+"it": [
+"Sube escaleras alternando los pies",
+"Finge en el juego",
+"9 cubos",
+"Usa pronombre \"yo\"",
+"Ayuda a recoger juguetes",
+"2-4 años prevalencia máx. de las rabietas ( las rabietas que duran más de 15 min o se repiten con regularidad más de 3/día pueden reflejar problemas de salud, emocionales, del desarrollo o sociales)",
+"Peso al nacer se cuadruplica"
+],
+"nt": {},
+"tg": {
+"Sube escaleras alternando los pies": "🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Finge en el juego": "😊 Social, emocional y conducta",
+"9 cubos": "✋ Motor fino (cubos, pinza, dibujos)",
+"Usa pronombre \"yo\"": "🗣️ Lenguaje",
+"Ayuda a recoger juguetes": "😊 Social, emocional y conducta",
+"2-4 años prevalencia máx. de las rabietas ( las rabietas que duran más de 15 min o se repiten con regularidad más de 3/día pueden reflejar problemas de salud, emocionales, del desarrollo o sociales)": "😊 Social, emocional y conducta",
+"Peso al nacer se cuadruplica": "📏 Crecimiento físico (peso, talla, perímetro, dientes)"
+},
+"pt": [
+[
+"Sube escaleras alternando los pies",
+"🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Sube escaleras alternando los pies"
+],
+[
+"Finge en el juego",
+"😊 Social, emocional y conducta",
+"Finge en el juego"
+],
+[
+"9 cubos",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"9 cubos"
+],
+[
+"Usa pronombre \"yo\"",
+"🗣️ Lenguaje",
+"Usa pronombre \"yo\""
+],
+[
+"Ayuda a recoger juguetes",
+"😊 Social, emocional y conducta",
+"Ayuda a recoger juguetes"
+],
+[
+"2-4 años prevalencia máx. de las rabietas ( las rabietas que duran más de 15 min o se repiten con regularidad más de 3/día pueden reflejar problemas de salud, emocionales, del desarrollo o sociales)",
+"😊 Social, emocional y conducta",
+"2-4 años prevalencia máx. de las rabietas ( las rabietas que duran más de 15 min o se repiten con regularidad más de 3/día pueden reflejar problemas de salud, emocionales, del desarrollo o sociales)"
+],
+[
+"Peso al nacer se cuadruplica",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Peso al nacer se cuadruplica"
+]
+]
+},
+{
+"a": "3 años",
+"g": "🧒 2 a 5 años",
+"o": 26,
+"it": [
+"Monta en triciclo, se mantiene momentaneamente sobre un pie",
+"10 cubos; copia un círculo e imita una cruz",
+"Juega a juegos sencillos (en paralelo con otros niños); juego cooperativo",
+"Sabe su sexo y edad; cuenta 3 objetos correctamente; repite 3 números o frase de 6 sílabas",
+"Debe haber brotado los 20 dientes primarios; diestro o zurdo se define a los 3 años",
+"Entre los 3 y 18 años la cabeza crecerá solo 5-6 cm; agudeza visual 20/30; relación S/I = 1.3"
+],
+"nt": {},
+"tg": {
+"Monta en triciclo, se mantiene momentaneamente sobre un pie": "🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"10 cubos; copia un círculo e imita una cruz": "✋ Motor fino (cubos, pinza, dibujos)",
+"Juega a juegos sencillos (en paralelo con otros niños); juego cooperativo": "😊 Social, emocional y conducta",
+"Sabe su sexo y edad; cuenta 3 objetos correctamente; repite 3 números o frase de 6 sílabas": "🗣️ Lenguaje",
+"Debe haber brotado los 20 dientes primarios; diestro o zurdo se define a los 3 años": "📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Entre los 3 y 18 años la cabeza crecerá solo 5-6 cm; agudeza visual 20/30; relación S/I = 1.3": "📏 Crecimiento físico (peso, talla, perímetro, dientes)"
+},
+"pt": [
+[
+"Monta en triciclo, se mantiene momentaneamente sobre un pie",
+"🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Monta en triciclo, se mantiene momentaneamente sobre un pie"
+],
+[
+"10 cubos",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"10 cubos; copia un círculo e imita una cruz"
+],
+[
+"Copia un círculo e imita una cruz",
+"😊 Social, emocional y conducta",
+"10 cubos; copia un círculo e imita una cruz"
+],
+[
+"Juega a juegos sencillos (en paralelo con otros niños)",
+"😊 Social, emocional y conducta",
+"Juega a juegos sencillos (en paralelo con otros niños); juego cooperativo"
+],
+[
+"Juego cooperativo",
+"😊 Social, emocional y conducta",
+"Juega a juegos sencillos (en paralelo con otros niños); juego cooperativo"
+],
+[
+"Sabe su sexo y edad",
+"🗣️ Lenguaje",
+"Sabe su sexo y edad; cuenta 3 objetos correctamente; repite 3 números o frase de 6 sílabas"
+],
+[
+"Cuenta 3 objetos correctamente",
+"🗣️ Lenguaje",
+"Sabe su sexo y edad; cuenta 3 objetos correctamente; repite 3 números o frase de 6 sílabas"
+],
+[
+"Repite 3 números o frase de 6 sílabas",
+"🗣️ Lenguaje",
+"Sabe su sexo y edad; cuenta 3 objetos correctamente; repite 3 números o frase de 6 sílabas"
+],
+[
+"Debe haber brotado los 20 dientes primarios",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Debe haber brotado los 20 dientes primarios; diestro o zurdo se define a los 3 años"
+],
+[
+"Diestro o zurdo se define a los 3 años",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"Debe haber brotado los 20 dientes primarios; diestro o zurdo se define a los 3 años"
+],
+[
+"Entre los 3 y 18 años la cabeza crecerá solo 5-6 cm",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Entre los 3 y 18 años la cabeza crecerá solo 5-6 cm; agudeza visual 20/30; relación S/I = 1.3"
+],
+[
+"Agudeza visual 20/30",
+"👀 Visión y audición",
+"Entre los 3 y 18 años la cabeza crecerá solo 5-6 cm; agudeza visual 20/30; relación S/I = 1.3"
+],
+[
+"Relación S/I = 1.3",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Entre los 3 y 18 años la cabeza crecerá solo 5-6 cm; agudeza visual 20/30; relación S/I = 1.3"
+]
+]
+},
+{
+"a": "4 años",
+"g": "🧒 2 a 5 años",
+"o": 27,
+"it": [
+"Salta a la pata coja",
+"Puerta con 5 cubos",
+"Juega con varios niños",
+"Cuenta 4 monedas",
+"Va solo al aseo",
+"Duerme solo de noche y ya no se toma siestas; cuenta hasta 4 y usa tiempo pasado",
+"Pesa 18kg y mide 101 cm; agudeza visual 20/20",
+"Se neumatiza el maxilar"
+],
+"nt": {},
+"tg": {
+"Salta a la pata coja": "🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Puerta con 5 cubos": "✋ Motor fino (cubos, pinza, dibujos)",
+"Juega con varios niños": "😊 Social, emocional y conducta",
+"Cuenta 4 monedas": "✋ Motor fino (cubos, pinza, dibujos)",
+"Va solo al aseo": "😊 Social, emocional y conducta",
+"Duerme solo de noche y ya no se toma siestas; cuenta hasta 4 y usa tiempo pasado": "😊 Social, emocional y conducta",
+"Pesa 18kg y mide 101 cm; agudeza visual 20/20": "📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Se neumatiza el maxilar": "📏 Crecimiento físico (peso, talla, perímetro, dientes)"
+},
+"pt": [
+[
+"Salta a la pata coja",
+"🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Salta a la pata coja"
+],
+[
+"Puerta con 5 cubos",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"Puerta con 5 cubos"
+],
+[
+"Juega con varios niños",
+"😊 Social, emocional y conducta",
+"Juega con varios niños"
+],
+[
+"Cuenta 4 monedas",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"Cuenta 4 monedas"
+],
+[
+"Va solo al aseo",
+"😊 Social, emocional y conducta",
+"Va solo al aseo"
+],
+[
+"Duerme solo de noche y ya no se toma siestas",
+"😊 Social, emocional y conducta",
+"Duerme solo de noche y ya no se toma siestas; cuenta hasta 4 y usa tiempo pasado"
+],
+[
+"Cuenta hasta 4 y usa tiempo pasado",
+"🗣️ Lenguaje",
+"Duerme solo de noche y ya no se toma siestas; cuenta hasta 4 y usa tiempo pasado"
+],
+[
+"Pesa 18kg y mide 101 cm",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Pesa 18kg y mide 101 cm; agudeza visual 20/20"
+],
+[
+"Agudeza visual 20/20",
+"👀 Visión y audición",
+"Pesa 18kg y mide 101 cm; agudeza visual 20/20"
+],
+[
+"Se neumatiza el maxilar",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Se neumatiza el maxilar"
+]
+]
+},
+{
+"a": "5 años",
+"g": "🧒 2 a 5 años",
+"o": 28,
+"it": [
+"Salta",
+"Copia un triángulo",
+"Muestran insatisfacción por su imagen corporal",
+"Se viste y desviste",
+"4 colores; frases 10 sílabas; 10 monedas",
+"Juega a interpretar papeles domésticos",
+"Usa tiempo futuro",
+"Es habitual mojar la cama hasta los 5 años. las niñas aprenden a usar el orinal mucho antes que los niños",
+"Se neumatiza el esfenoides"
+],
+"nt": {},
+"tg": {
+"Salta": "🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Copia un triángulo": "✋ Motor fino (cubos, pinza, dibujos)",
+"Muestran insatisfacción por su imagen corporal": "😊 Social, emocional y conducta",
+"Se viste y desviste": "😊 Social, emocional y conducta",
+"4 colores; frases 10 sílabas; 10 monedas": "🗣️ Lenguaje",
+"Juega a interpretar papeles domésticos": "😊 Social, emocional y conducta",
+"Usa tiempo futuro": "🗣️ Lenguaje",
+"Es habitual mojar la cama hasta los 5 años. las niñas aprenden a usar el orinal mucho antes que los niños": "😊 Social, emocional y conducta",
+"Se neumatiza el esfenoides": "📏 Crecimiento físico (peso, talla, perímetro, dientes)"
+},
+"pt": [
+[
+"Salta",
+"🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"Salta"
+],
+[
+"Copia un triángulo",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"Copia un triángulo"
+],
+[
+"Muestran insatisfacción por su imagen corporal",
+"😊 Social, emocional y conducta",
+"Muestran insatisfacción por su imagen corporal"
+],
+[
+"Se viste y desviste",
+"😊 Social, emocional y conducta",
+"Se viste y desviste"
+],
+[
+"4 colores",
+"🗣️ Lenguaje",
+"4 colores; frases 10 sílabas; 10 monedas"
+],
+[
+"Frases 10 sílabas",
+"🗣️ Lenguaje",
+"4 colores; frases 10 sílabas; 10 monedas"
+],
+[
+"10 monedas",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"4 colores; frases 10 sílabas; 10 monedas"
+],
+[
+"Juega a interpretar papeles domésticos",
+"😊 Social, emocional y conducta",
+"Juega a interpretar papeles domésticos"
+],
+[
+"Usa tiempo futuro",
+"🗣️ Lenguaje",
+"Usa tiempo futuro"
+],
+[
+"Es habitual mojar la cama hasta los 5 años. las niñas aprenden a usar el orinal mucho antes que los niños",
+"😊 Social, emocional y conducta",
+"Es habitual mojar la cama hasta los 5 años. las niñas aprenden a usar el orinal mucho antes que los niños"
+],
+[
+"Se neumatiza el esfenoides",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Se neumatiza el esfenoides"
+]
+]
+},
+{
+"a": "6 años",
+"g": "🎒 6 a 11 años",
+"o": 29,
+"it": [
+"Ocurre un crecimiento discontinuo 3-6 estirones/año",
+"Primeros dientes secundarios en salir son los incisivos inferiores",
+"Pérdida de los dientes de leche comienza a los 6 años y se sustituye a tasa de 4/año",
+"3-3.5 kg/año y 6-7cm/año la circunferencia de la cabeza solo aumenta 2 cm; la mielinización continúa hasta entrar en la adolescencia, con un pico de materia gris a los 12-14 años"
+],
+"nt": {},
+"tg": {
+"Ocurre un crecimiento discontinuo 3-6 estirones/año": "📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Primeros dientes secundarios en salir son los incisivos inferiores": "📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Pérdida de los dientes de leche comienza a los 6 años y se sustituye a tasa de 4/año": "📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"3-3.5 kg/año y 6-7cm/año la circunferencia de la cabeza solo aumenta 2 cm; la mielinización continúa hasta entrar en la adolescencia, con un pico de materia gris a los 12-14 años": "📏 Crecimiento físico (peso, talla, perímetro, dientes)"
+},
+"pt": [
+[
+"Ocurre un crecimiento discontinuo 3-6 estirones/año",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Ocurre un crecimiento discontinuo 3-6 estirones/año"
+],
+[
+"Primeros dientes secundarios en salir son los incisivos inferiores",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Primeros dientes secundarios en salir son los incisivos inferiores"
+],
+[
+"Pérdida de los dientes de leche comienza a los 6 años y se sustituye a tasa de 4/año",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Pérdida de los dientes de leche comienza a los 6 años y se sustituye a tasa de 4/año"
+],
+[
+"3-3.5 kg/año y 6-7cm/año la circunferencia de la cabeza solo aumenta 2 cm",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"3-3.5 kg/año y 6-7cm/año la circunferencia de la cabeza solo aumenta 2 cm; la mielinización continúa hasta entrar en la adolescencia, con un pico de materia gris a los 12-14 años"
+],
+[
+"La mielinización continúa hasta entrar en la adolescencia, con un pico de materia gris a los 12-14 años",
+"🧠 Cerebro y reflejos",
+"3-3.5 kg/año y 6-7cm/año la circunferencia de la cabeza solo aumenta 2 cm; la mielinización continúa hasta entrar en la adolescencia, con un pico de materia gris a los 12-14 años"
+]
+]
+},
+{
+"a": "7 a 9 años",
+"g": "🎒 6 a 11 años",
+"o": 30,
+"it": [
+"Relación S/I= 1.0",
+"9 años tendrá 8 incisivos y 4 molares permanentes",
+"(7 a 8 años) se neumatiza el seno frontal"
+],
+"nt": {},
+"tg": {
+"Relación S/I= 1.0": "📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"9 años tendrá 8 incisivos y 4 molares permanentes": "📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"(7 a 8 años) se neumatiza el seno frontal": "📏 Crecimiento físico (peso, talla, perímetro, dientes)"
+},
+"pt": [
+[
+"Relación S/I= 1.0",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"Relación S/I= 1.0"
+],
+[
+"9 años tendrá 8 incisivos y 4 molares permanentes",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"9 años tendrá 8 incisivos y 4 molares permanentes"
+],
+[
+"(7 a 8 años) se neumatiza el seno frontal",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"(7 a 8 años) se neumatiza el seno frontal"
+]
+]
+},
+{
+"a": "11 años",
+"g": "🎒 6 a 11 años",
+"o": 31,
+"it": [
+"11-12 años salen los premolares"
+],
+"nt": {},
+"tg": {
+"11-12 años salen los premolares": "📏 Crecimiento físico (peso, talla, perímetro, dientes)"
+},
+"pt": [
+[
+"11-12 años salen los premolares",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"11-12 años salen los premolares"
+]
+]
+}
+],
+"notes": {
+"Z3": "Preescolar: 2 a 5 años",
+"AE3": "Infancia media (escolar): 6 a 11 años"
+},
+"cats": [
+"🦵 Motor grueso (cabeza, sentarse, caminar, escaleras)",
+"✋ Motor fino (cubos, pinza, dibujos)",
+"🗣️ Lenguaje",
+"😊 Social, emocional y conducta",
+"🧩 Cognitivo (Piaget, permanencia del objeto)",
+"👀 Visión y audición",
+"🧠 Cerebro y reflejos",
+"📏 Crecimiento físico (peso, talla, perímetro, dientes)",
+"🍼 Alimentación",
+"📋 Otros datos"
+]
+}
