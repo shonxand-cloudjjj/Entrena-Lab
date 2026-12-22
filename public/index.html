@@ -3287,7 +3287,7 @@ function lrAfter(h){
   if(h==='repaso'&&RW&&LRGO&&LRGO.w===RW.wk){const g=LRGO;LRGO=null;setTimeout(()=>{const si=RVIEW==='semana'?g.si:RS;const e=document.querySelector(`#app .read p[data-rp="${si}|${g.pi}"]`);
     if(e){const top=(document.querySelector('header')?.offsetHeight||0)+12;window.scrollTo(0,e.getBoundingClientRect().top+window.scrollY-top)}pgUpd()},40)}
   else if(BACKY!=null&&h===BACKY.h){const y=BACKY.y;BACKY=null;setTimeout(()=>window.scrollTo(0,y),40)}
-  pgUpd();try{exAfter(h)}catch(e){}try{clvAfter(h)}catch(e){}try{glAfter(h)}catch(e){}try{syAfter(h)}catch(e){}try{hpAfter(h)}catch(e){}try{swAfter(h)}catch(e){}try{ordAfter(h)}catch(e){}try{cphAfter(h)}catch(e){}try{cpResetAfter(h)}catch(e){}try{srAfter(h)}catch(e){}}
+  pgUpd();try{exAfter(h)}catch(e){}try{clvAfter(h)}catch(e){}try{glAfter(h)}catch(e){}try{syAfter(h)}catch(e){}try{hpAfter(h)}catch(e){}try{swAfter(h)}catch(e){}try{ordAfter(h)}catch(e){}try{cphAfter(h)}catch(e){}try{cpResetAfter(h)}catch(e){}try{srAfter(h)}catch(e){}try{ixAfter(h)}catch(e){}}
 let pgEl=null,pgRaf=0,lrT=0;
 let PGO={on:1,pos:'b',op:100,show:'both',min:0};try{Object.assign(PGO,JSON.parse(localStorage.getItem('conarem-pgo')||'{}'))}catch(e){}
 function pgoSave(){try{localStorage.setItem('conarem-pgo',JSON.stringify(PGO))}catch(e){}pgoMark();pgUpd()}
@@ -3796,6 +3796,13 @@ document.addEventListener('click',e=>{const t=e.target;if(!t.closest)return;
   const g=t.closest('[data-ixgo]');if(g){const [w,i,pi]=g.dataset.ixgo.split('|').map(Number);ixClose();lrOpen({w,s:i,p:pi||0,ps:i});return}
   if(t.closest('[data-ixsrch]')){const q=IXQ;ixClose();const d=document.getElementById('srchdlg'),inp=document.getElementById('sq2');try{d.showModal()}catch(x){}inp.value=q;inp.dispatchEvent(new Event('input',{bubbles:true}))}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')ixClose()});
+/* botones al índice en más lugares */
+function ixAfter(h){const app=document.getElementById('app');if(!app)return;
+  if(['repaso','estudio','apartados','paraexamen','memorizar','temas','cronograma','progreso'].includes(h)&&!app.querySelector('.ixquick')){const h1=app.querySelector('h1');if(h1){const nx=h1.nextElementSibling&&h1.nextElementSibling.matches('p')?h1.nextElementSibling:h1;
+    nx.insertAdjacentHTML('afterend',`<div class="row ixquick" style="gap:8px;margin:8px 0 12px"><button class="chip small ixopen">📑 Índice de temas</button><button class="chip small" data-srdlg="1">🔍 Buscar un tema</button></div>`)}}
+  const d=document.getElementById('srchdlg');if(d&&!d.querySelector('.ixopen')){const inp=document.getElementById('sq2');if(inp)inp.insertAdjacentHTML('afterend','<div class="row" style="margin:0 0 8px"><button class="chip small ixopen">📑 Ver el índice de temas por materia</button></div>')}}
+document.addEventListener('click',e=>{if(!e.target.closest('[data-srdlg]'))return;const d=document.getElementById('srchdlg');try{d.showModal()}catch(x){}setTimeout(()=>document.getElementById('sq2')?.focus(),50)});
+setTimeout(()=>{try{ixAfter('')}catch(e){}},0);
 
 let DEFER=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();DEFER=e;$('#instbtn').style.display='inline-flex'});
 $('#instbtn').onclick=()=>{if(DEFER){DEFER.prompt();DEFER=null;$('#instbtn').style.display='none'}};
