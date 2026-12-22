@@ -3287,7 +3287,7 @@ function lrAfter(h){
   if(h==='repaso'&&RW&&LRGO&&LRGO.w===RW.wk){const g=LRGO;LRGO=null;setTimeout(()=>{const si=RVIEW==='semana'?g.si:RS;const e=document.querySelector(`#app .read p[data-rp="${si}|${g.pi}"]`);
     if(e){const top=(document.querySelector('header')?.offsetHeight||0)+12;window.scrollTo(0,e.getBoundingClientRect().top+window.scrollY-top)}pgUpd()},40)}
   else if(BACKY!=null&&h===BACKY.h){const y=BACKY.y;BACKY=null;setTimeout(()=>window.scrollTo(0,y),40)}
-  pgUpd();try{exAfter(h)}catch(e){}try{clvAfter(h)}catch(e){}try{glAfter(h)}catch(e){}try{syAfter(h)}catch(e){}try{hpAfter(h)}catch(e){}try{swAfter(h)}catch(e){}try{ordAfter(h)}catch(e){}try{cphAfter(h)}catch(e){}}
+  pgUpd();try{exAfter(h)}catch(e){}try{clvAfter(h)}catch(e){}try{glAfter(h)}catch(e){}try{syAfter(h)}catch(e){}try{hpAfter(h)}catch(e){}try{swAfter(h)}catch(e){}try{ordAfter(h)}catch(e){}try{cphAfter(h)}catch(e){}try{cpResetAfter(h)}catch(e){}}
 let pgEl=null,pgRaf=0,lrT=0;
 let PGO={on:1,pos:'b',op:100,show:'both',min:0};try{Object.assign(PGO,JSON.parse(localStorage.getItem('conarem-pgo')||'{}'))}catch(e){}
 function pgoSave(){try{localStorage.setItem('conarem-pgo',JSON.stringify(PGO))}catch(e){}pgoMark();pgUpd()}
@@ -3711,6 +3711,13 @@ document.addEventListener('click',e=>{const t=e.target.closest('#cpdtok,#cpdtx')
   if(t.id==='cpdtok'){const v=document.getElementById('cpdt').value;if(!v){toast('Elegí una hora.');return}CP.dt[td]=v;flash(`⏰ Hoy empezás a las ${v}. Los demás días, a las ${CP.t0||'08:00'}.`)}
   else{delete CP.dt[td];flash(`Hoy vuelve a empezar a las ${CP.t0||'08:00'}.`)}
   cpSave();render()});
+/* ---------- 🗑️ Empezar el plan de cero ---------- */
+function cpResetAfter(h){if(h!=='cronograma'||!CP)return;const g=document.getElementById('cpgen');if(!g||document.getElementById('cpzero'))return;
+  g.insertAdjacentHTML('afterend',`<button class="btn" id="cpzero" style="margin-top:4px">🗑️ Borrar el plan y empezar de cero</button><p class="small mute" style="margin:0">Borra el plan y todas las tareas que marcaste como hechas. Tu avance en las preguntas, lo que leíste y tus marcas no se tocan.</p>`)}
+document.addEventListener('click',e=>{if(!e.target.closest('#cpzero'))return;
+  if(!confirm('¿Borrar el plan de estudio y empezar de cero? Se pierden las tareas marcadas como hechas. Tu avance en las preguntas no se toca.'))return;
+  CP=null;CPCFG=null;CPV=null;CPOPEN=null;for(const k in CPDONE)delete CPDONE[k];try{localStorage.removeItem(CPK);localStorage.removeItem(CPD)}catch(x){}
+  render();window.scrollTo(0,0);flash('🗑️ Listo: el plan quedó vacío. Elegí las fechas y tocá «Generar mi plan».')});
 
 let DEFER=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();DEFER=e;$('#instbtn').style.display='inline-flex'});
 $('#instbtn').onclick=()=>{if(DEFER){DEFER.prompt();DEFER=null;$('#instbtn').style.display='none'}};
