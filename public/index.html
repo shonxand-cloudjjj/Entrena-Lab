@@ -3333,7 +3333,8 @@ let SKFAV=[];try{SKFAV=JSON.parse(localStorage.getItem(SKFK)||'[]')}catch(e){}
 const skAll=()=>[...document.querySelectorAll('#skindlg .skinopt[data-skin]')].map(b=>b.dataset.skin);
 const skName=k=>document.querySelector(`#skindlg .skinopt[data-skin="${k}"] b`)?.textContent||k;
 const skCur=()=>{try{return localStorage.getItem('conarem-skin')||'pixelc'}catch(e){return 'pixelc'}};
-const skRot=()=>get(SKRK,'all');
+const SKDEF='rojonegro';try{if(!localStorage.getItem('conarem-defrn')){localStorage.setItem(SKRK,'def');localStorage.setItem('conarem-defrn','1')}}catch(e){}
+const skRot=()=>get(SKRK,'def');
 function skFavSave(){try{localStorage.setItem(SKFK,JSON.stringify(SKFAV))}catch(e){}skFavPaint()}
 function skFavToggle(k){const i=SKFAV.indexOf(k);if(i>=0)SKFAV.splice(i,1);else SKFAV.push(k);skFavSave();return i<0}
 function skFavPaint(){
@@ -3344,10 +3345,10 @@ function skFavPaint(){
   const bf=document.getElementById('skbfav');if(bf){const on=SKFAV.includes(skCur());bf.textContent=on?'★ En favoritos':'☆ Me gusta';bf.setAttribute('aria-pressed',String(on))}}
 function skSetup(){const d=document.getElementById('skindlg');if(!d||d.querySelector('#skfavrow'))return;
   const cl=[...d.querySelectorAll('p')].find(p=>p.textContent.trim()==='Clásicos');if(!cl)return;
-  cl.insertAdjacentHTML('beforebegin',`<p class="small mute" style="margin:14px 0 6px;font-weight:700">Al abrir la app</p><div class="row" style="gap:8px"><button class="chip" data-skrot="off">Siempre el mismo diseño</button><button class="chip" data-skrot="all">🎲 Uno distinto cada vez</button><button class="chip" data-skrot="fav">🎲 Distinto, pero solo de mis favoritos</button></div><p class="small mute" style="margin:6px 0 0">Con «solo de mis favoritos» necesitás al menos 2 favoritos; si no, elige entre todos.</p>
+  cl.insertAdjacentHTML('beforebegin',`<p class="small mute" style="margin:14px 0 6px;font-weight:700">Al abrir la app</p><div class="row" style="gap:8px"><button class="chip" data-skrot="def">🎬 Empezar con Animación rojo y negro</button><button class="chip" data-skrot="off">Siempre el mismo diseño</button><button class="chip" data-skrot="all">🎲 Uno distinto cada vez</button><button class="chip" data-skrot="fav">🎲 Distinto, pero solo de mis favoritos</button></div><p class="small mute" style="margin:6px 0 0">Con «solo de mis favoritos» necesitás al menos 2 favoritos; si no, elige entre todos.</p>
   <p class="small mute" style="margin:14px 0 6px;font-weight:700">⭐ Mis favoritos</p><div class="row" id="skfavrow" style="gap:6px"></div>`);
   skFavPaint()}
-function skPick(){const m=skRot();if(m==='off')return null;const all=skAll();if(!all.length)return null;let pool=m==='fav'&&SKFAV.filter(k=>all.includes(k)).length>=2?SKFAV.filter(k=>all.includes(k)):all;
+function skPick(other){const m=skRot();if(m==='off'&&!other)return null;const all=skAll();if(!all.length)return null;if(m==='def'&&!other)return all.includes(SKDEF)?SKDEF:null;let pool=m==='fav'&&SKFAV.filter(k=>all.includes(k)).length>=2?SKFAV.filter(k=>all.includes(k)):all;
   const cur=skCur();if(pool.length>1)pool=pool.filter(k=>k!==cur);return pool[Math.floor(Math.random()*pool.length)]}
 let skBanT=0;
 function skBanner(k){let el=document.getElementById('skban');if(!el){el=document.createElement('div');el.id='skban';document.body.appendChild(el)}
@@ -3358,7 +3359,7 @@ document.addEventListener('click',e=>{const t=e.target;
   const g=t.closest('[data-skgo]');if(g){setSkin(g.dataset.skgo);skFavPaint();return}
   const r=t.closest('[data-skrot]');if(r){try{localStorage.setItem(SKRK,r.dataset.skrot)}catch(e){}skFavPaint();return}
   if(t.closest('#skbfav')){const k=skCur();const on=skFavToggle(k);clearTimeout(skBanT);skBanT=setTimeout(()=>document.getElementById('skban')?.classList.remove('on'),5000);flash(on?`★ ${skName(k)} guardado en favoritos`:`${skName(k)} quitado de favoritos`);return}
-  if(t.closest('#skbnext')){const k=skPick()||skAll().filter(x=>x!==skCur())[0];if(k){setSkin(k);skBanner(k)}return}
+  if(t.closest('#skbnext')){const k=skPick(true)||skAll().filter(x=>x!==skCur())[0];if(k){setSkin(k);skBanner(k)}return}
   if(t.closest('#skbkeep')){try{localStorage.setItem(SKRK,'off')}catch(e){}skFavPaint();document.getElementById('skban')?.classList.remove('on');flash(`📌 Te quedás con ${skName(skCur())}. Ya no cambia al abrir (lo podés volver a activar en Temas → Diseños).`);return}
   if(t.closest('#skbx')){document.getElementById('skban')?.classList.remove('on');return}
 },true);
