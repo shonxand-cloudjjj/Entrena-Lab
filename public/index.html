@@ -3613,7 +3613,7 @@ function hpOpen(){let el=document.getElementById('hpsheet');if(!el){el=document.
   const dots=r=>H.yrsAll.filter(y=>(H.subYears[r.s]||new Set()).has(y)).map(y=>`<i class="hpd ${r.ys.has(y)?'on':''}" title="${y}${r.ys.has(y)?': salió':': no salió'}"></i>`).join('');
   const lvl=p=>p>=78?'Muy alta':p>=56?'Alta':'Media';const row=r=>{const qs=hpQs(r.w,r.sec),rd=r.w+'|'+r.sec;return `<div class="hprow"><div class="row" style="justify-content:space-between;gap:8px;align-items:baseline"><b>${esc(r.t)}</b><span class="tag ${r.p>=78?'hot':''}">${lvl(r.p)} · ${r.p}%</span></div>
     <div class="small mute" style="margin:3px 0 6px">${WKL(r.w)} · salió en ${r.ys.size} de los últimos ${r.tot} exámenes${r.streak>=3?` · ${r.streak} años seguidos`:''} · ${r.n} preguntas</div><div class="hpdots" aria-hidden="true">${dots(r)}</div>
-    <div class="row" style="gap:6px;margin-top:8px">${qs.length?`<button class="chip small" data-hpgo="${r.w}|${r.sec}">✏️ Practicar (${qs.length})</button>`:''}${rd?`<button class="chip small" data-hprd="${rd}">📖 Leer en el material</button>`:''}</div></div>`};
+    ${hpSims(r.w,r.sec)}<div class="row" style="gap:6px;margin-top:8px">${qs.length?`<button class="chip small" data-hpgo="${r.w}|${r.sec}">✏️ Practicar (${qs.length})</button>`:''}${rd?`<button class="chip small" data-hprd="${rd}">📖 Leer en el material</button>`:''}</div></div>`};
   const top=hpTop();const simN=Math.min(50,hpPool(top).length);
   el.innerHTML=`<div class="card clvbox"><div class="row" style="justify-content:space-between;align-items:center;gap:8px"><h2 style="margin:0">🔥 Alta probabilidad de salir</h2><button class="btn" id="hpx" aria-label="Cerrar">✕</button></div>
    <p class="small mute" style="margin:6px 0 12px">Calculado con los exámenes CONAREM de ${H.Y0} a ${H.Y1}: los temas del cursillo que salieron más años. El simulacro toma los 6 más fuertes de cada materia. Es una estimación por lo que pasó antes, no una garantía.</p>
@@ -3638,6 +3638,10 @@ function hpAfter(h){if(h!=='inicio'&&h!=='')return;const app=document.getElement
 
 function hpTop(){const H=hpCalc();const out=[];[...new Set(H.rows.map(r=>r.s))].forEach(s=>out.push(...H.rows.filter(r=>r.s===s).slice(0,6)));return out}
 function hpPool(top){const ks=new Set(top.map(r=>r.w+'|'+r.sec));return B.filter(q=>ans(q)>=0&&((q.rv&&ks.has(q.rv[0]+'|'+q.rv[1]))||(q.wk&&ks.has(q.wk+'|'+q.sec))))}
+
+function hpSims(w,sec){const c={};B.forEach(q=>{if(q.sim&&q.rv&&q.rv[0]===w&&q.rv[1]===sec)c[q.src]=(c[q.src]||0)+1});const L=Object.entries(c).sort((a,b)=>SIMORD.indexOf(a[0])-SIMORD.indexOf(b[0]));
+  if(!L.length)return '<div class="small mute" style="margin-top:6px">No salió en los turbos ni en los simulacros intensivos.</div>';
+  return `<div class="small" style="margin-top:6px"><span class="mute">También en:</span> ${L.map(([src,n])=>`<span class="tag" style="margin:2px 4px 2px 0;display:inline-block">${esc(src.replace(' CONAREM','').replace('Simulacro Intensivo','Intensivo'))} · ${n}</span>`).join('')}</div>`}
 
 /* ---------- 📚 De qué semanas salen los simulacros, intensivos y turbos ---------- */
 function swCount(qs){const c={};qs.forEach(q=>{const w=q.rv?q.rv[0]:q.wk;if(!w)return;const o=c[w]||(c[w]={w,n:0,sec:{}});o.n++;const s=q.rv?q.rv[1]:q.sec;if(s!=null)o.sec[s]=(o.sec[s]||0)+1});
