@@ -3633,7 +3633,8 @@ document.addEventListener('click',e=>{const t=e.target;if(!t.closest)return;
 document.addEventListener('keydown',e=>{if(e.key==='Escape')hpClose()});
 function hpAfter(h){if(h!=='inicio'&&h!=='')return;const app=document.getElementById('app');if(!app||app.querySelector('.hpcard'))return;
   const c=`<div class="card hpcard" style="margin:18px 0 0;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between"><span><b>🔥 Alta probabilidad de salir</b><br><span class="mute small">Los temas que salieron casi todos los años en la CONAREM, las preguntas que se repiten y un simulacro solo con eso.</span></span><button class="btn pri hpopen">Ver</button></div>`;
-  app.insertAdjacentHTML('beforeend',c)}
+  const pe=[...app.querySelectorAll('.pet')].find(x=>/Para el examen/.test(x.textContent))?.closest('.card');
+  if(pe){pe.insertAdjacentHTML('afterend',c.replace('margin:18px 0 0;','margin:0;grid-column:1/-1;'))}else app.insertAdjacentHTML('beforeend',c)}
 
 function hpTop(){const H=hpCalc();const out=[];[...new Set(H.rows.map(r=>r.s))].forEach(s=>out.push(...H.rows.filter(r=>r.s===s).slice(0,6)));return out}
 function hpPool(top){const ks=new Set(top.map(r=>r.w+'|'+r.sec));return B.filter(q=>ans(q)>=0&&((q.rv&&ks.has(q.rv[0]+'|'+q.rv[1]))||(q.wk&&ks.has(q.wk+'|'+q.sec))))}
