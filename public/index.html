@@ -33,7 +33,7 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.08;text-wrap:balance;margin:0 0 .4em}
 h1{font-size:clamp(30px,5vw,46px);font-weight:800}h2{font-size:24px;font-weight:700}h3{font-size:18px;font-weight:700}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}#app details{display:block;max-width:100%;min-width:0;contain:inline-size}#app details>.pein,#app details>summary{width:auto;max-width:100%;min-width:0;box-sizing:border-box}#app .card{max-width:100%;overflow-x:clip}#app .grid>*{min-width:0;max-width:100%}@supports not (overflow:clip){html,body{overflow-x:hidden}}@media (max-width:640px){#app .btn,#app .chip,#app summary,#app h1,#app h2,#app h3,#app h4,#app p,#app li,#app td,#app th,#app label,#app .card,#app .tag,#app .peb,#app .hpill,#app .daycard,#skindlg .chip,#skindlg p{overflow-wrap:anywhere;word-break:normal}#app .btn,#app .chip{white-space:normal;height:auto;max-width:100%}#app .tag,#app .peb,#app .hpill,#app .daycard>.btn{white-space:normal;max-width:100%}#app .daycard>.btn{flex:1 1 auto}#app .row>*,#app .card,#app .card>*,#app details>*{min-width:0;max-width:100%}#app img,#app svg,#app canvas:not(#inkcv){max-width:100%}#pgpill{white-space:normal;flex-wrap:wrap;justify-content:center;text-align:center;max-width:94vw}#skban{max-width:96vw}}.skinopt{position:relative}.skfav{position:absolute;top:2px;right:4px;width:36px;height:36px;display:flex;align-items:center;justify-content:center;font-size:22px;line-height:1;color:#b8a400;cursor:pointer;border-radius:50%}.skfav.on{color:#f5b301}#skban{position:fixed;left:50%;top:12px;transform:translate(-50%,-160%);z-index:61;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:center;max-width:min(94vw,620px);background:#1f1630;color:#fff;padding:10px 14px;border-radius:18px;box-shadow:0 10px 28px rgba(0,0,0,.3);transition:transform .3s;font-size:14px}#skban.on{transform:translate(-50%,0)}#skban .chip{background:#fff;color:#1f1630;border-color:#fff}#pgpill{display:flex;gap:10px;align-items:center;white-space:nowrap;position:fixed;left:50%;bottom:14px;transform:translate(-50%,180%);z-index:31;background:#1f1630;color:#fff;padding:7px 14px;border-radius:999px;font-weight:700;font-size:13px;box-shadow:0 6px 18px rgba(0,0,0,.25);transition:transform .25s;pointer-events:auto;cursor:pointer;border:0;font-family:inherit}#pgpill.on{transform:translate(-50%,0)}#pgpill.top{bottom:auto;transform:translate(-50%,-300%)}#pgpill.top.on{transform:translate(-50%,0)}#pgpill.min{padding:6px 11px}#pgpill:not(.on){pointer-events:none}#pgpill i{width:1px;height:14px;background:rgba(255,255,255,.4)}header{background:var(--brandbg);color:#fff;position:sticky;top:0;z-index:5}
+#expov{position:fixed;inset:0;z-index:80;background:rgba(10,8,20,.55);display:flex;align-items:center;justify-content:center;padding:16px}#expov .card{max-width:420px;width:100%;text-align:center}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}#app details{display:block;max-width:100%;min-width:0;contain:inline-size}#app details>.pein,#app details>summary{width:auto;max-width:100%;min-width:0;box-sizing:border-box}#app .card{max-width:100%;overflow-x:clip}#app .grid>*{min-width:0;max-width:100%}@supports not (overflow:clip){html,body{overflow-x:hidden}}@media (max-width:640px){#app .btn,#app .chip,#app summary,#app h1,#app h2,#app h3,#app h4,#app p,#app li,#app td,#app th,#app label,#app .card,#app .tag,#app .peb,#app .hpill,#app .daycard,#skindlg .chip,#skindlg p{overflow-wrap:anywhere;word-break:normal}#app .btn,#app .chip{white-space:normal;height:auto;max-width:100%}#app .tag,#app .peb,#app .hpill,#app .daycard>.btn{white-space:normal;max-width:100%}#app .daycard>.btn{flex:1 1 auto}#app .row>*,#app .card,#app .card>*,#app details>*{min-width:0;max-width:100%}#app img,#app svg,#app canvas:not(#inkcv){max-width:100%}#pgpill{white-space:normal;flex-wrap:wrap;justify-content:center;text-align:center;max-width:94vw}#skban{max-width:96vw}}.skinopt{position:relative}.skfav{position:absolute;top:2px;right:4px;width:36px;height:36px;display:flex;align-items:center;justify-content:center;font-size:22px;line-height:1;color:#b8a400;cursor:pointer;border-radius:50%}.skfav.on{color:#f5b301}#skban{position:fixed;left:50%;top:12px;transform:translate(-50%,-160%);z-index:61;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:center;max-width:min(94vw,620px);background:#1f1630;color:#fff;padding:10px 14px;border-radius:18px;box-shadow:0 10px 28px rgba(0,0,0,.3);transition:transform .3s;font-size:14px}#skban.on{transform:translate(-50%,0)}#skban .chip{background:#fff;color:#1f1630;border-color:#fff}#pgpill{display:flex;gap:10px;align-items:center;white-space:nowrap;position:fixed;left:50%;bottom:14px;transform:translate(-50%,180%);z-index:31;background:#1f1630;color:#fff;padding:7px 14px;border-radius:999px;font-weight:700;font-size:13px;box-shadow:0 6px 18px rgba(0,0,0,.25);transition:transform .25s;pointer-events:auto;cursor:pointer;border:0;font-family:inherit}#pgpill.on{transform:translate(-50%,0)}#pgpill.top{bottom:auto;transform:translate(-50%,-300%)}#pgpill.top.on{transform:translate(-50%,0)}#pgpill.min{padding:6px 11px}#pgpill:not(.on){pointer-events:none}#pgpill i{width:1px;height:14px;background:rgba(255,255,255,.4)}header{background:var(--brandbg);color:#fff;position:sticky;top:0;z-index:5}
 .bar{max-width:1100px;margin:auto;display:flex;align-items:center;gap:6px;padding:8px max(3vw,12px);flex-wrap:wrap}
 .logo{font:800 19px Archivo,sans-serif;margin-right:auto;letter-spacing:-.01em}
 nav a{color:#fff;text-decoration:none;padding:10px 14px;border-radius:999px;font-weight:700;font-size:15px;display:inline-block}
@@ -1338,7 +1338,7 @@ function _start(qs,mode,secs,title,keepOrder,extra){secs=TM.per||secs;
   const list=keepOrder?qs:shuffle(qs);
   EX={title,mode,qs:list.map(q=>({q,order:CF.shuffleOpts&&!keepOrder?shuffle(q.o.map((_,i)=>i)):q.o.map((_,i)=>i),pick:-1,t:0,done:false})),i:0,total:TM.total?TM.total*60:list.length*secs,left:TM.total?TM.total*60:list.length*secs,qStart:Date.now(),fin:false,nolim:TM.nolim,qlim:TM.qlim,...(extra||{})};
   location.hash='examen';clearInterval(tick);
-  tick=setInterval(()=>{if(!EX||EX.fin)return;EX.left--;const c=$('#clock');if(c){c.textContent=EX.nolim?fmt(EX.total-EX.left):fmt(Math.max(0,EX.left));c.classList.toggle('low',!EX.nolim&&EX.left<300)}const it=EX.qs[EX.i],el=it.t+(Date.now()-EX.qStart)/1000;const qc=$('#qclock');if(qc)qc.textContent=EX.qlim&&!it.done?fmt(Math.max(0,EX.qlim-el)):fmt(el);
+  tick=setInterval(()=>{if(!EX||EX.fin||EX.paused)return;EX.left--;const c=$('#clock');if(c){c.textContent=EX.nolim?fmt(EX.total-EX.left):fmt(Math.max(0,EX.left));c.classList.toggle('low',!EX.nolim&&EX.left<300)}const it=EX.qs[EX.i],el=it.t+(Date.now()-EX.qStart)/1000;const qc=$('#qclock');if(qc)qc.textContent=EX.qlim&&!it.done?fmt(Math.max(0,EX.qlim-el)):fmt(el);
     if(EX.qlim&&!it.done&&el>=EX.qlim){stamp();it.done=EX.mode!=='simulacro';if(EX.i<EX.qs.length-1){EX.i++;EX.qStart=Date.now();flash('⏱️ Se acabó el tiempo de esa pregunta: pasamos a la siguiente.');render()}else finish();return}
     if(!EX.nolim&&EX.left<=0&&(EX.mode==='simulacro'||TM.total))finish()},1000);
   render();
@@ -1355,7 +1355,7 @@ function examView(){
     else fb=`<div class="fb"><div style="float:right;margin:-4px -4px 4px 8px">${spkBtn('spkx','Escuchar')}</div><b style="color:${it.pick===k?'var(--ok)':'var(--bad)'}">${it.pick===k?'Correcta.':'Incorrecta.'}</b> La respuesta es la ${L[it.order.indexOf(k)]}.${it.pick!==k?rvBox(q):''}${q.ex?`<br><span class="small">${q.exsrc?'Explicación ('+esc(q.exsrc)+')':q.y?'Notas del archivo':'Explicación'}: <span class="exl">${esc(q.ex)}</span></span>`:''}${!q.ex&&q.px?`<div class="pxn">· Posible explicación (${esc(q.pxs)}, verificala): ${esc(q.px)}</div>`:''}${q.nt?`<br><span class="small mute">${esc(q.nt)}</span>`:''}${srcBox(q,it.pick!==k)}</div>`;
   }
   return `<div class="top"><div><h2 style="margin:0">${esc(EX.title)}</h2><span class="mute small">${EX.mode==='simulacro'?'Simulacro: se corrige al final':EX.mode==='estudio'?'Rendir y repasar: si fallás, te muestra la respuesta y qué repasar':'Práctica: se corrige al responder'}</span>${EX.mode==='simulacro'&&!EX.fin?' <button class="chip small" id="corrnow">✔️ Corregir al instante</button>':EX.mode==='practica'&&!EX.fin?' <button class="chip small" id="corrend">Corregir al final</button>':''}</div>
-   <div class="row"><span class="mute small">${EX.qlim?'Te quedan':'Esta pregunta'} <b id="qclock">${EX.qlim?fmt(EX.qlim):'0:00'}</b></span><span class="clock" id="clock" title="${EX.nolim?'Tiempo que llevás':'Tiempo que queda'}">${EX.nolim?fmt(EX.total-EX.left):fmt(Math.max(0,EX.left))}</span><button class="btn" id="end">Terminar</button></div></div>
+   <div class="row"><span class="mute small">${EX.qlim?'Te quedan':'Esta pregunta'} <b id="qclock">${EX.qlim?fmt(EX.qlim):'0:00'}</b></span><span class="clock" id="clock" title="${EX.nolim?'Tiempo que llevás':'Tiempo que queda'}">${EX.nolim?fmt(EX.total-EX.left):fmt(Math.max(0,EX.left))}</span><button class="btn" id="expause" title="Pausar: el reloj se detiene y queda guardado">⏸ Pausar</button><button class="btn" id="end">Terminar</button></div></div>
   <div class="prog"><i style="width:${answered/EX.qs.length*100}%"></i></div>
   <div class="qbox"><div class="meta">Pregunta ${EX.i+1} de ${EX.qs.length} · <span class="subj s-${esc(q.s.split(' ')[0])}">${esc(SHORT[q.s])}</span> · ${origin(q)}
    ${spkBtn('spkq','Escuchar')} <button class="chip small" id="flag" aria-pressed="${!!ST.flags[q.id]}" style="min-height:36px;margin-left:8px">${ST.flags[q.id]?'Marcada':'Marcar para repasar'}</button></div>
@@ -1367,7 +1367,7 @@ function examView(){
 }
 function record(it){const q=it.q,k=ans(q);if(q.memo)return;if(k<0||it.pick<0)return;const h=ST.hist[q.id]||[0,0,0];if(it.pick===k){h[0]++;h[2]=1}else{h[1]++;h[2]=0}ST.hist[q.id]=h}
 function finish(){
-  stamp();EX.fin=true;clearInterval(tick);
+  stamp();EX.fin=true;clearInterval(tick);try{exClear();document.getElementById('expov')?.remove()}catch(e){}
   EX.qs.forEach(it=>{if(EX.mode==='simulacro'||!it.done){record(it);it.done=true}});
   const g=EX.qs.filter(it=>ans(it.q)>=0),ok=g.filter(it=>it.pick===ans(it.q)).length;
   ST.sess.push({d:Date.now(),title:EX.title,n:g.length,ok,secs:Math.round(EX.total-EX.left)});afterFinish(EX,ok,g.length);ST.sess=ST.sess.slice(-60);save();
@@ -3287,7 +3287,7 @@ function lrAfter(h){
   if(h==='repaso'&&RW&&LRGO&&LRGO.w===RW.wk){const g=LRGO;LRGO=null;setTimeout(()=>{const si=RVIEW==='semana'?g.si:RS;const e=document.querySelector(`#app .read p[data-rp="${si}|${g.pi}"]`);
     if(e){const top=(document.querySelector('header')?.offsetHeight||0)+12;window.scrollTo(0,e.getBoundingClientRect().top+window.scrollY-top)}pgUpd()},40)}
   else if(BACKY!=null&&h===BACKY.h){const y=BACKY.y;BACKY=null;setTimeout(()=>window.scrollTo(0,y),40)}
-  pgUpd()}
+  pgUpd();try{exAfter(h)}catch(e){}}
 let pgEl=null,pgRaf=0,lrT=0;
 let PGO={on:1,pos:'b',op:100,show:'both',min:0};try{Object.assign(PGO,JSON.parse(localStorage.getItem('conarem-pgo')||'{}'))}catch(e){}
 function pgoSave(){try{localStorage.setItem('conarem-pgo',JSON.stringify(PGO))}catch(e){}pgoMark();pgUpd()}
@@ -3390,6 +3390,47 @@ function inkSnapUI(){const d=document.getElementById('skindlg');if(!d||d.querySe
 function inkSnapMark(){document.querySelectorAll('[data-inksnap]').forEach(b=>b.setAttribute('aria-pressed',String((b.dataset.inksnap==='1')===INKSNAP)))}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-inksnap]');if(!b)return;INKSNAP=b.dataset.inksnap==='1';try{localStorage.setItem('conarem-inksnap',INKSNAP?'1':'0')}catch(x){}inkSnapMark();flash(INKSNAP?'📐 El resaltador y el subrayado se centran en el renglón':'El trazo queda tal cual lo hacés')});
 try{inkSnapUI()}catch(e){}
+
+/* ---------- ⏸ Pausar el examen y seguir donde quedé ---------- */
+const EXK='conarem-exsave';
+function exLoad(){try{return JSON.parse(localStorage.getItem(EXK)||'null')}catch(e){return null}}
+function exClear(){try{localStorage.removeItem(EXK)}catch(e){}}
+let BIDM=null;function bid(id){if(!BIDM||BIDM.size!==B.length){BIDM=new Map();B.forEach(q=>BIDM.set(q.id,q))}return BIDM.get(id)}
+function exSave(){if(!EX||EX.fin||!EX.qs||!EX.qs.length)return;
+  try{const it=EX.qs[EX.i];const extra=it&&!EX.paused?(Date.now()-EX.qStart)/1000:0;
+    const d={v:1,title:EX.title,mode:EX.mode,i:EX.i,total:EX.total,left:EX.left,nolim:!!EX.nolim,qlim:EX.qlim||0,when:Date.now(),
+      qs:EX.qs.map((x,j)=>{const o={id:x.q.id,o:x.order,p:x.pick,t:Math.round((x.t+(j===EX.i?extra:0))*10)/10,d:x.done?1:0};if(bid(x.q.id)!==x.q)o.q=x.q;return o})};
+    localStorage.setItem(EXK,JSON.stringify(d))}catch(e){}}
+function exPause(show){if(!EX||EX.fin||EX.paused)return;try{stamp()}catch(e){}EX.paused=true;exSave();if(show)exOverlay()}
+function exUnpause(){if(!EX||EX.fin)return;EX.paused=false;EX.qStart=Date.now();document.getElementById('expov')?.remove();exSave()}
+function exOverlay(){let ov=document.getElementById('expov');if(!ov){ov=document.createElement('div');ov.id='expov';document.body.appendChild(ov)}
+  const n=EX.qs.length,a=EX.qs.filter(x=>x.pick>=0).length;
+  ov.innerHTML=`<div class="card" role="dialog" aria-modal="true" aria-label="Examen en pausa"><div style="font-size:42px;line-height:1">⏸</div><h2 style="margin:8px 0 4px">En pausa</h2>
+   <p class="mute small" style="margin:0 0 4px">${esc(EX.title)}</p><p class="small" style="margin:0 0 14px">Pregunta ${EX.i+1} de ${n} · respondiste ${a} · ${EX.nolim?'llevás '+fmt(EX.total-EX.left):'te quedan '+fmt(Math.max(0,EX.left))}<br><span class="mute">El reloj está detenido. Queda guardado aunque cierres la app.</span></p>
+   <div class="row" style="justify-content:center;gap:10px"><button class="btn pri" id="exgo">▶ Seguir</button><button class="btn" id="exleave">Salir y seguir después</button></div></div>`}
+function exCard(){const d=exLoad();if(!d||!d.qs||!d.qs.length)return '';if(EX&&!EX.fin&&!EX.paused&&location.hash==='#examen')return '';
+  const n=d.qs.length,a=d.qs.filter(x=>x.p>=0).length,ago=Math.round((Date.now()-d.when)/60000);
+  const cuando=ago<1?'recién':ago<60?`hace ${ago} min`:ago<1440?`hace ${Math.round(ago/60)} h`:`hace ${Math.round(ago/1440)} día${Math.round(ago/1440)===1?'':'s'}`;
+  return `<div class="card excard" style="margin:0 0 16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;border-left:6px solid var(--brand)"><span><b>⏸ Examen sin terminar</b><br><span class="small">${esc(d.title)}</span><br><span class="mute small">Pregunta ${d.i+1} de ${n} · respondiste ${a} · ${d.nolim?'llevás '+fmt(d.total-d.left):'te quedan '+fmt(Math.max(0,d.left))} · ${cuando}</span></span><span class="row" style="gap:8px"><button class="btn pri" id="exresume">▶ Seguir donde quedé</button><button class="btn" id="exdrop">Descartar</button></span></div>`}
+function exResume(){const d=exLoad();if(!d)return;const items=d.qs.map(x=>({x,q:x.q||bid(x.id)})).filter(y=>y.q);
+  if(!items.length){exClear();toast('No pude recuperar ese examen.');return}
+  const T0={per:TM.per,total:TM.total,nolim:TM.nolim,qlim:TM.qlim};TM.total=0;TM.nolim=!!d.nolim;TM.qlim=d.qlim||0;
+  _start(items.map(y=>y.q),d.mode,72,d.title,true,{});Object.assign(TM,T0);
+  EX.qs=items.map(({x,q})=>({q,order:x.o&&x.o.length===q.o.length?x.o:q.o.map((_,i)=>i),pick:x.p,t:x.t||0,done:!!x.d}));
+  EX.i=Math.min(d.i,EX.qs.length-1);EX.total=d.total;EX.left=d.left;EX.nolim=!!d.nolim;EX.qlim=d.qlim||0;EX.paused=false;EX.qStart=Date.now();
+  render();flash('▶ Seguís donde quedaste.')}
+document.addEventListener('click',e=>{const t=e.target.closest('#expause,#exgo,#exleave,#exresume,#exdrop');if(!t)return;
+  if(t.id==='expause'){exPause(true);return}
+  if(t.id==='exgo'){exUnpause();return}
+  if(t.id==='exleave'){exSave();document.getElementById('expov')?.remove();location.hash='inicio';return}
+  if(t.id==='exresume'){e.stopImmediatePropagation();exResume();return}
+  if(t.id==='exdrop'){if(confirm('¿Descartar el examen sin terminar? Lo que respondiste no se guarda en tu avance.')){exClear();document.querySelectorAll('.excard').forEach(c=>c.remove())}return}
+},true);
+setInterval(()=>{if(EX&&!EX.fin&&!EX.paused&&location.hash==='#examen')exSave()},5000);
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&EX&&!EX.fin&&location.hash==='#examen')exPause(true)});
+window.addEventListener('pagehide',()=>{if(EX&&!EX.fin)exSave()});
+window.addEventListener('hashchange',()=>{if(location.hash!=='#examen'){document.getElementById('expov')?.remove();if(EX&&!EX.fin&&!EX.paused)exPause(false)}else if(EX&&!EX.fin&&EX.paused)exOverlay()});
+function exAfter(h){if(h!=='examen'&&EX&&!EX.fin&&!EX.paused)exPause(false);if(h==='inicio'||h==='practicar'||h===''){const app=document.getElementById('app');if(app&&!app.querySelector('.excard')){const c=exCard();if(c)app.insertAdjacentHTML('afterbegin',c)}}}
 
 let DEFER=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();DEFER=e;$('#instbtn').style.display='inline-flex'});
 $('#instbtn').onclick=()=>{if(DEFER){DEFER.prompt();DEFER=null;$('#instbtn').style.display='none'}};
