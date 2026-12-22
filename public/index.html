@@ -3733,9 +3733,10 @@ function srFind(q){const ws=srStem(q);if(!ws.length||ws.join('').length<3)return
   out.sort((a,b)=>(b.th-a.th)||b.n-a.n);
   const qs=B.filter(x=>ans(x)>=0&&has(srFold([x.q,...(x.o||[]),x.ex||'',x.nt||''].join(' '))));return {ws,out,qs}}
 function srBlock(q){const R=srFind(q);if(!R)return '';const {out,qs}=R;
-  if(!out.length&&!qs.length)return `<div class="card srbox"><b>📚 En el cursillo</b><p class="small mute" style="margin:6px 0 0">No aparece «${esc(q)}» en el texto del cursillo. Probá con otra palabra (por ejemplo, en singular o sin abreviar).</p></div>`;
+  const sg=srSuggest(q),sgH=sg.length?`<div class="row" style="gap:6px;margin:4px 0 10px;flex-wrap:wrap"><span class="small mute">Probá también:</span>${sg.map(w=>`<button class="chip small" data-srsug="${esc(w)}">${esc(w)}</button>`).join('')}</div>`:'';
+  if(!out.length&&!qs.length)return `<div class="card srbox"><b>📚 En el cursillo</b><p class="small mute" style="margin:6px 0 0">No aparece «${esc(q)}» en el texto del cursillo. Probá con otra palabra (por ejemplo, en singular o sin abreviar).</p>${sgH}</div>`;
   const tot=out.reduce((a,x)=>a+x.secs.length,0);
-  return `<div class="card srbox"><b>📚 En el cursillo: «${esc(q)}»</b><p class="small mute" style="margin:4px 0 8px">Aparece en ${tot} parte${tot===1?'':'s'} de ${out.length} semana${out.length===1?'':'s'}. Arriba, las que tienen el tema en el título o lo nombran más.</p>
+  return `<div class="card srbox"><b>📚 En el cursillo: «${esc(q)}»</b><p class="small mute" style="margin:4px 0 8px">Aparece en ${tot} parte${tot===1?'':'s'} de ${out.length} semana${out.length===1?'':'s'}. Arriba, las que tienen el tema en el título o lo nombran más.</p>${sgH}
    ${qs.length?`<button class="btn pri" data-srqs="1" style="margin-bottom:8px">✏️ Practicar las ${qs.length} preguntas que lo mencionan</button>`:''}
    ${out.slice(0,14).map(x=>`<div class="srwk"><div class="row" style="justify-content:space-between;gap:6px;align-items:baseline"><b>${WKL(x.w)}${x.th?' ⭐':''}</b><span class="small mute">${x.n} ${x.n===1?'mención':'menciones'}</span></div>
      ${x.secs.slice(0,4).map(s=>`<div class="row" style="gap:6px;align-items:center;margin:4px 0;flex-wrap:nowrap"><button class="chip small" data-srgo="${x.w}|${s.si}|${s.first}" style="flex:0 0 auto">📖 Leer</button><span class="small" style="min-width:0">${s.th?'<b>':''}${esc(s.h)}${s.th?'</b>':''}${s.n?` <span class="mute">(${s.n})</span>`:''}</span></div>`).join('')}${x.secs.length>4?`<div class="small mute">…y ${x.secs.length-4} partes más</div>`:''}</div>`).join('')}
@@ -3754,6 +3755,15 @@ function srAfter(h){if(h!=='inicio'&&h!=='')return;const app=document.getElement
   const hp=app.querySelector('.hpcard');if(hp)hp.insertAdjacentHTML('afterend',c);else app.insertAdjacentHTML('beforeend',c)}
 document.addEventListener('submit',e=>{const f=e.target.closest('.srform');if(!f)return;e.preventDefault();const q=f.querySelector('.srin').value.trim();if(!q)return;
   const d=document.getElementById('srchdlg'),inp=document.getElementById('sq2');if(!d||!inp)return;try{d.showModal()}catch(x){}inp.value=q;inp.dispatchEvent(new Event('input',{bubbles:true}))});
+
+function srSuggest(q){const ws=srStem(q);if(!ws.length)return [];const main=ws.reduce((a,b)=>b.length>a.length?b:a,'');if(main.length<4)return [];const pre=main.slice(0,Math.min(6,Math.max(4,main.length-2)));
+  const cnt={};const rx=new RegExp('(^|[^a-z0-9ñ])('+pre.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'[a-zñ]{0,14})','g');
+  Object.values(SRW).forEach(secs=>secs.forEach(sc=>{[sc.hf,...sc.p].forEach(t=>{let m;rx.lastIndex=0;while(m=rx.exec(t)){const w=m[2];if(w.length>=5)cnt[w]=(cnt[w]||0)+1}})}));
+  const own=new Set(ws.map(w=>w));const L=Object.entries(cnt).filter(([w])=>!own.has(w)&&!own.has(w.replace(/es$|s$/,''))&&!ws.some(x=>w.startsWith(x)&&w.length-x.length<=2)).sort((a,b)=>b[1]-a[1]).slice(0,8).map(x=>x[0]);
+  const ex={coagulopatia:['coagulacion','hemostasia','hemofilia','trombocitopenia','von willebrand'],convulsion:['crisis','epilepsia','status'],infarto:['iam','sindrome coronario'],hipertension:['hta','preeclampsia']};
+  Object.keys(ex).forEach(k=>{if(main.startsWith(k.slice(0,6)))ex[k].forEach(w=>{if(!L.includes(w))L.push(w)})});
+  return L.slice(0,10)}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-srsug]');if(!b)return;const inp=document.getElementById('sq2');if(!inp)return;inp.value=b.dataset.srsug;inp.dispatchEvent(new Event('input',{bubbles:true}))});
 
 let DEFER=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();DEFER=e;$('#instbtn').style.display='inline-flex'});
 $('#instbtn').onclick=()=>{if(DEFER){DEFER.prompt();DEFER=null;$('#instbtn').style.display='none'}};
