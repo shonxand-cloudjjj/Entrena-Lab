@@ -2677,7 +2677,7 @@ function cpTask(t,start){
   else if(t.ty==='sleep'){ti='😴 Descansá y dormí temprano';sub='Mañana es el examen. Mucha suerte 🍀'}
   return `<div class="cptask ${ok?'ok':''}"><button class="cpchk" data-cpx="${esc(t.id)}" aria-pressed="${ok}" aria-label="Marcar como hecha">${ok?'✓':''}</button><span class="sbody">${tm}<b>${ti}</b><br><span class="mute small">${sub}${t.m?` · ${durS(t.m)}`:''}</span></span>${btn}</div>`}
 const CPTY={lee:['📚','Lectura','#3b82f6'],rev:['🧪','Repaso','#f59e0b'],sim:['⏱️','Simulacros','#ef4444'],rep:['🔁','Repaso extra','#8b5cf6'],fin:['🍀','Último día','#10b981']};
-function cpDay(D,open,alt){const rg=CPV?cpRange(D.T,CPV):'';let cur=hmIn(CP.t0),acc=0,rows='';
+function cpDay(D,open,alt){const rg=CPV?cpRange(D.T,CPV):'';let cur=hmIn((CP.dt&&CP.dt[D.date])||CP.t0),acc=0,rows='';
   D.T.forEach(t=>{rows+=cpTask(t,cur);cur+=t.m;acc+=t.m;if(acc>=50&&t.m){rows+=`<div class="cpbreak">☕ ${hm(cur)}–${hm(cur+10)} · Descanso</div>`;cur+=10;acc=0}});
   const nd=D.T.filter(t=>CPDONE[t.id]).length,tot=D.T.length,T=CPTY[D.ty],td=D.date===today();
   return `<details class="cpday ${td?'today':''}" id="${alt?'cph-':'cpd-'}${D.date}" data-fk="cp:${D.date}" ${open?'open':''}><summary><span class="cpdot" style="background:${T[2]}"></span><b>${td&&!alt?'📌 Hoy · ':''}${fmtD(D.date)}</b> <span class="mute small">· ${T[0]} ${T[1]} · ${nd}/${tot}${nd===tot&&tot?' ✅':''}</span>${rg?`<span class="cprg small">📚 ${rg}</span>`:''}</summary><div class="cpin">${rows}</div></details>`}
@@ -3287,7 +3287,7 @@ function lrAfter(h){
   if(h==='repaso'&&RW&&LRGO&&LRGO.w===RW.wk){const g=LRGO;LRGO=null;setTimeout(()=>{const si=RVIEW==='semana'?g.si:RS;const e=document.querySelector(`#app .read p[data-rp="${si}|${g.pi}"]`);
     if(e){const top=(document.querySelector('header')?.offsetHeight||0)+12;window.scrollTo(0,e.getBoundingClientRect().top+window.scrollY-top)}pgUpd()},40)}
   else if(BACKY!=null&&h===BACKY.h){const y=BACKY.y;BACKY=null;setTimeout(()=>window.scrollTo(0,y),40)}
-  pgUpd();try{exAfter(h)}catch(e){}try{clvAfter(h)}catch(e){}try{glAfter(h)}catch(e){}try{syAfter(h)}catch(e){}try{hpAfter(h)}catch(e){}try{swAfter(h)}catch(e){}try{ordAfter(h)}catch(e){}}
+  pgUpd();try{exAfter(h)}catch(e){}try{clvAfter(h)}catch(e){}try{glAfter(h)}catch(e){}try{syAfter(h)}catch(e){}try{hpAfter(h)}catch(e){}try{swAfter(h)}catch(e){}try{ordAfter(h)}catch(e){}try{cphAfter(h)}catch(e){}}
 let pgEl=null,pgRaf=0,lrT=0;
 let PGO={on:1,pos:'b',op:100,show:'both',min:0};try{Object.assign(PGO,JSON.parse(localStorage.getItem('conarem-pgo')||'{}'))}catch(e){}
 function pgoSave(){try{localStorage.setItem('conarem-pgo',JSON.stringify(PGO))}catch(e){}pgoMark();pgUpd()}
@@ -3699,6 +3699,18 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')ordClose()});
 function ordAfter(h){if(!['simulacros','turbos','fcm'].includes(h))return;const app=document.getElementById('app');if(!app)return;
   app.querySelectorAll('[data-sim$="||practica"]').forEach(b=>{const card=b.closest('.card');if(!card||card.querySelector('[data-ordopen]'))return;const src=b.dataset.sim.split('|')[0];
     b.insertAdjacentHTML('afterend',`<button class="btn" data-ordopen="${esc(src)}">🗂️ Practicar ordenado</button>`)})}
+
+/* ---------- ⏰ Hoy empiezo a otra hora (solo hoy) ---------- */
+function cpTodayT0(){const td=today();return CP&&CP.dt&&CP.dt[td]}
+function cphAfter(h){if(h!=='cronograma'||!CP)return;const td=today();const app=document.getElementById('app');if(!app)return;
+  const card=document.getElementById('cph-'+td);if(!card||card.querySelector('.cphoy'))return;const sum=card.querySelector('summary');if(!sum)return;
+  const v=cpTodayT0()||CP.t0||'08:00';
+  sum.insertAdjacentHTML('afterend',`<div class="cphoy row" style="gap:8px;align-items:center;margin:10px 0 6px;flex-wrap:wrap"><span class="small">⏰ <b>Hoy</b> empiezo a las</span><input type="time" id="cpdt" value="${esc(v)}" style="padding:6px 8px;border-radius:10px;border:1px solid var(--line,#ccc);font:inherit;background:transparent;color:inherit"><button class="chip small" id="cpdtok">Aplicar solo hoy</button>${cpTodayT0()?`<button class="chip small" id="cpdtx">Volver a las ${esc(CP.t0||'08:00')}</button>`:''}<span class="small mute" style="flex-basis:100%">Cambia solo los horarios de hoy. Los demás días siguen empezando a las ${esc(CP.t0||'08:00')}.</span></div>`)}
+document.addEventListener('click',e=>{const t=e.target.closest('#cpdtok,#cpdtx');if(!t||!CP)return;const td=today();
+  CP.dt=Object.fromEntries(Object.entries(CP.dt||{}).filter(([d])=>d>=td));
+  if(t.id==='cpdtok'){const v=document.getElementById('cpdt').value;if(!v){toast('Elegí una hora.');return}CP.dt[td]=v;flash(`⏰ Hoy empezás a las ${v}. Los demás días, a las ${CP.t0||'08:00'}.`)}
+  else{delete CP.dt[td];flash(`Hoy vuelve a empezar a las ${CP.t0||'08:00'}.`)}
+  cpSave();render()});
 
 let DEFER=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();DEFER=e;$('#instbtn').style.display='inline-flex'});
 $('#instbtn').onclick=()=>{if(DEFER){DEFER.prompt();DEFER=null;$('#instbtn').style.display='none'}};
