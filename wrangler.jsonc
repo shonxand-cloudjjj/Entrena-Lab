@@ -1,10 +1,16 @@
 {
-  // Entrena Lab: solo archivos estáticos (la app está en la carpeta public)
+  // Entrena Lab: la app está en la carpeta public; src/index.js guarda el progreso en la nube
   "name": "broad-block-450a",
+  "main": "src/index.js",
   "compatibility_date": "2026-12-19",
   "assets": {
     "directory": "./public",
+    "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
-    "not_found_handling": "none"
-  }
+    "not_found_handling": "none",
+    "run_worker_first": ["/api/*"]
+  },
+  "kv_namespaces": [
+    { "binding": "PROGRESO", "id": "9183ce0d19014579a998bf1e3806c7e4" }
+  ]
 }
