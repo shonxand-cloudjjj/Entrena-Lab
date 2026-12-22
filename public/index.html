@@ -3632,8 +3632,8 @@ document.addEventListener('click',e=>{const t=e.target;if(!t.closest)return;
   if(t.closest('#hprep')){hpClose();start(shuffle(hpCalc().rep),'practica',72,'Preguntas que se repitieron en varios años',false);return}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')hpClose()});
 function hpAfter(h){if(h!=='inicio'&&h!=='')return;const app=document.getElementById('app');if(!app||app.querySelector('.hpcard'))return;
-  const c=`<div class="card hpcard" style="margin:0 0 16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;border-left:6px solid var(--brand)"><span><b>🔥 Alta probabilidad de salir</b><br><span class="mute small">Los temas que salieron casi todos los años en la CONAREM, las preguntas que se repiten y un simulacro solo con eso.</span></span><button class="btn pri hpopen">Ver</button></div>`;
-  const anchor=app.querySelector('.excard')||app.querySelector('h1 + p');if(anchor)anchor.insertAdjacentHTML('afterend',c);else app.insertAdjacentHTML('afterbegin',c)}
+  const c=`<div class="card hpcard" style="margin:18px 0 0;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between"><span><b>🔥 Alta probabilidad de salir</b><br><span class="mute small">Los temas que salieron casi todos los años en la CONAREM, las preguntas que se repiten y un simulacro solo con eso.</span></span><button class="btn pri hpopen">Ver</button></div>`;
+  app.insertAdjacentHTML('beforeend',c)}
 
 function hpTop(){const H=hpCalc();const out=[];[...new Set(H.rows.map(r=>r.s))].forEach(s=>out.push(...H.rows.filter(r=>r.s===s).slice(0,6)));return out}
 function hpPool(top){const ks=new Set(top.map(r=>r.w+'|'+r.sec));return B.filter(q=>ans(q)>=0&&((q.rv&&ks.has(q.rv[0]+'|'+q.rv[1]))||(q.wk&&ks.has(q.wk+'|'+q.sec))))}
