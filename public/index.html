@@ -3287,7 +3287,7 @@ function lrAfter(h){
   if(h==='repaso'&&RW&&LRGO&&LRGO.w===RW.wk){const g=LRGO;LRGO=null;setTimeout(()=>{const si=RVIEW==='semana'?g.si:RS;const e=document.querySelector(`#app .read p[data-rp="${si}|${g.pi}"]`);
     if(e){const top=(document.querySelector('header')?.offsetHeight||0)+12;window.scrollTo(0,e.getBoundingClientRect().top+window.scrollY-top)}pgUpd()},40)}
   else if(BACKY!=null&&h===BACKY.h){const y=BACKY.y;BACKY=null;setTimeout(()=>window.scrollTo(0,y),40)}
-  pgUpd();try{exAfter(h)}catch(e){}try{clvAfter(h)}catch(e){}try{glAfter(h)}catch(e){}try{syAfter(h)}catch(e){}try{hpAfter(h)}catch(e){}try{swAfter(h)}catch(e){}try{ordAfter(h)}catch(e){}try{cphAfter(h)}catch(e){}try{cpResetAfter(h)}catch(e){}}
+  pgUpd();try{exAfter(h)}catch(e){}try{clvAfter(h)}catch(e){}try{glAfter(h)}catch(e){}try{syAfter(h)}catch(e){}try{hpAfter(h)}catch(e){}try{swAfter(h)}catch(e){}try{ordAfter(h)}catch(e){}try{cphAfter(h)}catch(e){}try{cpResetAfter(h)}catch(e){}try{srAfter(h)}catch(e){}}
 let pgEl=null,pgRaf=0,lrT=0;
 let PGO={on:1,pos:'b',op:100,show:'both',min:0};try{Object.assign(PGO,JSON.parse(localStorage.getItem('conarem-pgo')||'{}'))}catch(e){}
 function pgoSave(){try{localStorage.setItem('conarem-pgo',JSON.stringify(PGO))}catch(e){}pgoMark();pgUpd()}
@@ -3748,6 +3748,12 @@ document.addEventListener('input',e=>{if(e.target.id!=='sq2')return;clearTimeout
 new MutationObserver(()=>{const res=document.getElementById('srchres');if(res&&SRQ.length>=3&&!res.querySelector('.srbox')&&document.getElementById('sq2')?.value.trim()===SRQ){clearTimeout(SRT);SRT=setTimeout(srRun,80)}}).observe(document.getElementById('srchres')||document.body,{childList:true});
 document.addEventListener('click',e=>{const g=e.target.closest('[data-srgo]');if(g){const [w,s,p]=g.dataset.srgo.split('|').map(Number);try{document.getElementById('srchdlg').close()}catch(x){}lrOpen({w,s,p,ps:s});return}
   if(e.target.closest('[data-srqs]')){const R=srFind(SRQ);if(!R)return;try{document.getElementById('srchdlg').close()}catch(x){}start(shuffle(R.qs),'practica',72,`Buscar · ${SRQ}`,false)}});
+function srAfter(h){if(h!=='inicio'&&h!=='')return;const app=document.getElementById('app');if(!app||app.querySelector('.srcard'))return;
+  const c=`<div class="card srcard" style="margin:0;grid-column:1/-1"><b>🔎 Buscar un tema en todo el cursillo</b><p class="mute small" style="margin:4px 0 10px">Escribí un tema (por ejemplo coagulopatías, preeclampsia o Kawasaki) y mirá en qué semanas y partes aparece, para leerlo o practicar sus preguntas.</p>
+   <form class="row srform" style="gap:8px;flex-wrap:nowrap"><input type="search" class="srin" placeholder="Escribí un tema…" autocomplete="off" style="flex:1 1 auto;min-width:0;min-height:46px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font:inherit;background:transparent;color:inherit"><button class="btn pri" type="submit">Buscar</button></form></div>`;
+  const hp=app.querySelector('.hpcard');if(hp)hp.insertAdjacentHTML('afterend',c);else app.insertAdjacentHTML('beforeend',c)}
+document.addEventListener('submit',e=>{const f=e.target.closest('.srform');if(!f)return;e.preventDefault();const q=f.querySelector('.srin').value.trim();if(!q)return;
+  const d=document.getElementById('srchdlg'),inp=document.getElementById('sq2');if(!d||!inp)return;try{d.showModal()}catch(x){}inp.value=q;inp.dispatchEvent(new Event('input',{bubbles:true}))});
 
 let DEFER=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();DEFER=e;$('#instbtn').style.display='inline-flex'});
 $('#instbtn').onclick=()=>{if(DEFER){DEFER.prompt();DEFER=null;$('#instbtn').style.display='none'}};
