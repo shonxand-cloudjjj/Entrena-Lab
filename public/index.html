@@ -1593,7 +1593,7 @@ function progreso(){
   for(const[id,h]of Object.entries(ST.hist)){const q=BYID[id];if(!q)continue;const b=by[q.s];b[0]+=h[0];b[1]+=h[1];b[2]++}
   const tp={};for(const[id,h]of Object.entries(ST.hist)){const q=BYID[id];if(!q)continue;q.t.forEach(t=>{const x=tp[t]||(tp[t]=[0,0]);x[0]+=h[0];x[1]+=h[0]+h[1]})}
   const weak=Object.entries(tp).filter(([,x])=>x[1]>=4).map(([t,x])=>[t,x[0]/x[1],x[1]]).sort((a,b)=>a[1]-b[1]).slice(0,6);
-  return `<h1>Mi progreso</h1><p class="mute small">Se guarda en este aparato. Para no perderlo si borrás la app, usá «☁️ Guardar mi progreso» en Temas.</p>${mejoraCard()}
+  return `<h1>Mi progreso</h1><p class="mute small">Se guarda en este aparato. Para no perderlo si borrás la app, usá «☁️ Guardar mi progreso», más abajo.</p>${mejoraCard()}
   <div class="grid" style="margin:16px 0"><div class="card"><h3>Aciertos por materia</h3>${SUBJ.map(s=>{const[a,w,n,tot]=by[s];return bar(SHORT[s],a+w?a/(a+w):0,a+w?Math.round(a/(a+w)*100)+'%':'—',true)+`<div class="small mute" style="margin:-4px 0 6px">${n} de ${tot} preguntas vistas</div>`}).join('')}</div>
   <div class="card"><h3>Temas para reforzar</h3>${weak.length?weak.map(([t,f,n])=>bar(t,f,Math.round(f*100)+'%',true)+`<div class="small mute" style="margin:-4px 0 6px">${n} respuestas · <a href="#" data-drill="${esc(t)}" style="color:var(--brand)">practicar</a></div>`).join(''):'<p class="mute">Respondé algunas preguntas y acá van a aparecer tus temas más flojos.</p>'}</div></div>
   <div class="card"><h3>Últimos intentos</h3>${ST.sess.length?`<div class="list">${ST.sess.slice().reverse().slice(0,15).map(s=>`<div class="item row" style="justify-content:space-between"><span>${esc(s.title)}<br><span class="small mute">${new Date(s.d).toLocaleDateString('es-PY')} · ${fmt(s.secs)}</span></span><b>${s.ok}/${s.n} · ${s.n?Math.round(s.ok/s.n*100):0}%</b></div>`).join('')}</div>`:'<p class="mute">Todavía no hiciste ningún intento.</p>'}
@@ -3545,7 +3545,7 @@ async function syRestore(code){code=(code||'').toUpperCase().replace(/[^A-Z0-9]/
 function syCard(){if(SY&&SY.code)return '';if(get('conarem-syncnag','0')==='1')return '';
   const nuevo=!ST||!ST.hist||!Object.keys(ST.hist).length;
   return `<div class="card sycard" style="margin:0 0 16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;border-left:6px solid var(--brand)"><span><b>☁️ ${nuevo?'¿Ya tenías progreso guardado?':'Guardá tu progreso en la nube'}</b><br><span class="mute small">${nuevo?'Si creaste un código en otro aparato o antes de borrar la app, recuperá todo con él.':'Así no lo perdés si borrás la app, y lo podés usar en el iPad y en el teléfono.'}</span></span><span class="row" style="gap:8px"><button class="btn pri" id="sygo">${nuevo?'Recuperar con mi código':'Crear mi código'}</button><button class="btn" id="synag">Ahora no</button></span></div>`}
-function syAfter(h){if(h==='progreso'){const app=document.getElementById('app');if(app&&!app.querySelector('#sypanel')){app.insertAdjacentHTML('beforeend',syPanel());if(location.search.includes('sy')||SYJUMP){SYJUMP=false;setTimeout(()=>document.getElementById('sypanel')?.scrollIntoView({block:'start'}),60)}}}return;const app=document.getElementById('app');if(!app||app.querySelector('.sycard'))return;const c=syCard();if(!c)return;const ex=app.querySelector('.excard');if(ex)ex.insertAdjacentHTML('afterend',c);else app.insertAdjacentHTML('afterbegin',c)}
+function syAfter(h){if(h==='progreso'){const app=document.getElementById('app');if(app&&!app.querySelector('#sypanel')){app.insertAdjacentHTML('beforeend',syPanel());try{pgFoldAll(app)}catch(e){}if(location.search.includes('sy')||SYJUMP){SYJUMP=false;setTimeout(()=>document.getElementById('sypanel')?.scrollIntoView({block:'start'}),60)}}}return;const app=document.getElementById('app');if(!app||app.querySelector('.sycard'))return;const c=syCard();if(!c)return;const ex=app.querySelector('.excard');if(ex)ex.insertAdjacentHTML('afterend',c);else app.insertAdjacentHTML('afterbegin',c)}
 let SYJUMP=false;function syOpenSec(){try{document.getElementById('skindlg')?.close()}catch(e){}SYJUMP=true;if(location.hash==='#progreso'){SYJUMP=false;document.getElementById('sypanel')?.scrollIntoView({block:'start'})}else location.hash='progreso'}
 document.addEventListener('click',async e=>{const t=e.target.closest('#synew,#sycopy,#sypush,#syoff,#syget,#syfile,#sygo,#synag,#sygoto,#syown,#syshare');if(!t)return;
   if(t.id==='synew'){SY={code:syNewCode(),last:0,err:''};sySaveMeta();syMark();const ok=await syPush(true);flash(ok?'☁️ Listo: tu progreso quedó guardado. Anotá tu código.':'Creé tu código, pero no pude guardar ahora (¿sin internet?). Se guarda solo cuando haya conexión.');document.querySelectorAll('.sycard').forEach(c=>c.remove());return}
@@ -3566,6 +3566,10 @@ document.addEventListener('change',e=>{if(e.target.id!=='syfin'||!e.target.files
 setInterval(()=>{if(SY&&SY.code&&!document.hidden)syPush(false)},120000);
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&SY&&SY.code)syPush(false)});
 setTimeout(()=>{try{syUI()}catch(e){}if(SY&&SY.code)setTimeout(()=>syPush(false),8000)},0);
+
+function pgFoldAll(app){const em={'Aciertos por materia':'🎯','Temas para reforzar':'🧱','Últimos intentos':'🕘','Pasar mi progreso a otro aparato':'📲'};
+  app.querySelectorAll('.card').forEach(c=>{if(c.querySelector(':scope > details.pedet'))return;const h=c.querySelector(':scope > h3');if(!h)return;
+    const t=h.textContent.trim();h.remove();const ic=em[t]?em[t]+' ':'';peFold(c,'pg:'+t,esc(ic+t),'',/mejorando/.test(t))})}
 
 /* ---------- 📈 Cómo vas mejorando ---------- */
 function mejoraCard(){const S=(ST.sess||[]).filter(s=>s&&s.n>=3);const H=Object.values(ST.hist||{});
