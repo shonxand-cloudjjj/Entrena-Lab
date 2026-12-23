@@ -3287,7 +3287,7 @@ function lrAfter(h){
   if(h==='repaso'&&RW&&LRGO&&LRGO.w===RW.wk){const g=LRGO;LRGO=null;setTimeout(()=>{const si=RVIEW==='semana'?g.si:RS;const e=document.querySelector(`#app .read p[data-rp="${si}|${g.pi}"]`);
     if(e){const top=(document.querySelector('header')?.offsetHeight||0)+12;window.scrollTo(0,e.getBoundingClientRect().top+window.scrollY-top)}pgUpd()},40)}
   else if(BACKY!=null&&h===BACKY.h){const y=BACKY.y;BACKY=null;setTimeout(()=>window.scrollTo(0,y),40)}
-  pgUpd();try{exAfter(h)}catch(e){}try{clvAfter(h)}catch(e){}try{glAfter(h)}catch(e){}try{syAfter(h)}catch(e){}try{hpAfter(h)}catch(e){}try{swAfter(h)}catch(e){}try{ordAfter(h)}catch(e){}try{cphAfter(h)}catch(e){}try{cpResetAfter(h)}catch(e){}try{srAfter(h)}catch(e){}try{ixAfter(h)}catch(e){}try{ecgAfter(h)}catch(e){}try{wtAfter(h)}catch(e){}try{mvAfter(h)}catch(e){}}
+  pgUpd();try{exAfter(h)}catch(e){}try{clvAfter(h)}catch(e){}try{glAfter(h)}catch(e){}try{syAfter(h)}catch(e){}try{hpAfter(h)}catch(e){}try{swAfter(h)}catch(e){}try{ordAfter(h)}catch(e){}try{cphAfter(h)}catch(e){}try{cpResetAfter(h)}catch(e){}try{srAfter(h)}catch(e){}try{ixAfter(h)}catch(e){}try{ecgAfter(h)}catch(e){}try{wtAfter(h)}catch(e){}try{clAfter(h)}catch(e){}try{mvAfter(h)}catch(e){}}
 let pgEl=null,pgRaf=0,lrT=0;
 let PGO={on:1,pos:'b',op:100,show:'both',min:0};try{Object.assign(PGO,JSON.parse(localStorage.getItem('conarem-pgo')||'{}'))}catch(e){}
 function pgoSave(){try{localStorage.setItem('conarem-pgo',JSON.stringify(PGO))}catch(e){}pgoMark();pgUpd()}
@@ -3985,6 +3985,31 @@ function wtAfter(h){if(h!=='cronograma'||!CP||!RI)return;const app=document.getE
   first.insertAdjacentHTML('beforebegin',`<details class="card wtcard" ${pend.length?'open':''} style="margin-bottom:12px"><summary><b>📝 Test de toda la semana</b> <span class="mute small">· ${pend.length?pend.length+' por rendir':'todas rendidas'}</span></summary>
    <p class="small mute" style="margin:6px 0">Cuando terminás de leer todos los temas de una semana, acá podés rendir un test con todas sus preguntas.</p>${pend.concat(done).map(row).join('')}</details>`)}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-wtest]');if(!b)return;e.preventDefault();e.stopPropagation();wtStart(+b.dataset.wtest)},true);
+
+/* Guardar lo hecho al volver a generar el plan + lectura en Mi progreso */
+const CLK='conarem-cplog';
+function clGet(){try{return JSON.parse(localStorage.getItem(CLK)||'{}')}catch(e){return{}}}
+function clSet(o){try{localStorage.setItem(CLK,JSON.stringify(o))}catch(e){}}
+document.addEventListener('click',e=>{const b=e.target.closest('.cpchk[data-cpx]');if(!b)return;const id=b.dataset.cpx,L=clGet();
+  if(CPDONE[id]){delete L[id]}else{const day=b.closest('.cpday'),row=b.closest('.cptask');const d=day?day.id.replace(/^cp[dh]-/,''):today();
+    L[id]={d,ti:(row?.querySelector('.sbody b')?.innerHTML||'').slice(0,300),at:today()}}
+  clSet(L)},true);
+function clRead(){const out={n:0,tot:0,wk:[]};if(!RI)return out;const has41=RI.some(W=>W.wk===41);
+  RI.filter(W=>!(has41&&W.wk===40)).forEach(W=>{let d=0;W.h.forEach((_,i)=>{if(CPDONE['t'+W.wk+'|'+i])d++});out.n+=d;out.tot+=W.h.length;if(d&&d===W.h.length)out.wk.push(W.wk)});return out}
+function clAfter(h){const app=document.getElementById('app');if(!app)return;
+  if(h==='cronograma'&&CP){const L=clGet();
+    app.querySelectorAll('.cpday').forEach(day=>{if(day.querySelector('.cpold'))return;const d=day.id.replace(/^cp[dh]-/,'');const have=new Set([...day.querySelectorAll('[data-cpx]')].map(x=>x.dataset.cpx));
+      const old=Object.entries(L).filter(([id,v])=>v.d===d&&CPDONE[id]&&!have.has(id));if(!old.length)return;
+      const html=old.map(([id,v])=>`<div class="cptask ok cpold"><span class="cpchk" aria-hidden="true" style="display:inline-grid;place-items:center">✓</span><span class="sbody"><b>${v.ti||'Tarea hecha'}</b><br><span class="mute small">Ya hecha · quedó guardada aunque cambiaste el plan</span></span></div>`).join('');
+      const last=[...day.querySelectorAll('.cptask')].pop();if(last)last.insertAdjacentHTML('afterend',html);else{const s=day.querySelector('summary');s&&s.insertAdjacentHTML('afterend',html)}});
+    const r=clRead();if(r.n&&!app.querySelector('.clsum')){const c=[...app.querySelectorAll('.card')].find(x=>/tareas hechas/.test(x.textContent));
+      if(c){const p=document.createElement('p');p.className='small clsum';p.style.margin='10px 0 0';p.innerHTML=`📚 En total ya leíste <b>${r.n} de ${r.tot} temas</b> del cursillo${r.wk.length?` · semanas completas: ${r.wk.map(w=>esc(WKL(w))).join(', ')}`:''}. Lo que ya marcaste no se pierde al cambiar las fechas: esos temas solo dejan de aparecer en los días que vienen.`;c.appendChild(p)}}}
+  if(h==='progreso'&&!app.querySelector('.clcard')){const r=clRead();const tgt=app.querySelector('.ixquick')||app.querySelector('h1');if(!tgt)return;
+    tgt.insertAdjacentHTML('afterend',`<details class="card clcard" style="margin:0 0 14px" ${r.n?'open':''}><summary><b>📚 Lectura del cursillo</b> <span class="mute small">· ${r.n} de ${r.tot} temas</span></summary>
+     <div class="prog" style="margin:10px 0"><i style="width:${r.tot?r.n/r.tot*100:0}%"></i></div>
+     <p class="small" style="margin:0">${r.n?`Ya leíste <b>${r.n}</b> temas (${r.tot?Math.round(r.n/r.tot*100):0}% del cursillo).`:'Todavía no marcaste temas leídos en el plan de estudio.'}${r.wk.length?` Semanas completas: ${r.wk.map(w=>esc(WKL(w))).join(', ')}.`:''}</p>
+     <p class="small mute" style="margin:6px 0 0">Se cuenta con los temas que marcás como hechos en el plan de estudio, lo leas en el libro o en la tablet.</p>
+     <div class="row" style="gap:6px;margin-top:8px"><a class="chip small" href="#cronograma" style="text-decoration:none">🗓️ Ir al plan de estudio</a></div></details>`)}}
 
 let DEFER=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();DEFER=e;$('#instbtn').style.display='inline-flex'});
 $('#instbtn').onclick=()=>{if(DEFER){DEFER.prompt();DEFER=null;$('#instbtn').style.display='none'}};
