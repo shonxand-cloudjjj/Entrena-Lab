@@ -1,0 +1,134 @@
+// Semana 11. Mismo formato que s1.txt
+# R | Resumen de la Semana 11
+== Semana 11: cuidar y perder un embarazo | ["amnio","normal"]
+¡Hola! Seguimos con Obstetricia: el líquido, el bienestar del bebé, el aborto, el ectópico y la mola.
+Vamos a lo que más toman. ~ Ginecobstetricia: líquido, aborto, ectópico, mola
+== Líquido y bienestar | ["scale",[["warn","Mucho líquido","atresia de esófago, diabetes"],["bad","Poco líquido","IECA, AINE, riñón, placenta"],["bad","Perfil biofísico 4","≥32 semanas: terminar"]]]
+Si no traga, se junta: la atresia esofágica da polihidramnios. ~ Polihidramnios: atresia esofágica ~ Conarem 2026
+Perfil biofísico de cuatro con más de treinta y dos semanas: se termina el embarazo. ~ PBF 4 y ≥32 semanas: finalizar ~ Conarem 2026
+== Aborto | ["scale",[["ok","Cuello cerrado, vive","amenaza"],["bad","Cuello cerrado, no vive","retenido"],["warn","Cuello abierto","incompleto o inevitable"]]]
+Cuello cerrado con bebé vivo: amenaza de aborto. ~ Amenaza: cuello cerrado y vitalidad ~ FCM-UNA 2023
+La causa cromosómica más frecuente es la trisomía. ~ Aneuploide: trisomía autosómica ~ Conarem Sub 2023
+== Ectópico | ["ecto",{}]
+El lugar más común es la ampolla de la trompa. ~ Ampolla: 70 % ~ Conarem 2018 y FCM-UNA 2023
+Progesterona mayor a veinticinco lo descarta. ~ Progesterona >25 ng/ml: lo excluye ~ Conarem 2025
+== Mola | ["mola",{}]
+La completa es cuarenta y seis, equis equis, todo del padre. ~ Completa: 46,XX ~ Conarem 2020, 2025 y 2026
+Después se controla la beta h C G todos los meses, seis meses. ~ β-hCG mensual por 6 meses ~ Conarem 2024
+== ¡Listo! | ["cards",[["🤰","8 clases cortas"],["🐾","Un tema a la vez"]]]
+Ese fue el resumen. Elegí una clase y la vemos tranqui.
+
+# 💦 | Líquido amniótico
+== De dónde sale | ["amnio","normal"]
+En la segunda mitad, el líquido es sobre todo la orina del bebé. Y se va porque el bebé lo traga. ~ Entra: orina fetal · Sale: deglución
+Índice normal: entre cinco y veinticuatro centímetros. Bolsillo único: entre dos y ocho. ~ ILA 5–24 cm; bolsillo 2–8 cm
+== Mucho | ["amnio","poli"]
+Si no lo traga, sobra. Atresia de esófago o problema del sistema nervioso. ~ Atresia esofágica ~ Conarem 2026
+También por diabetes, porque el bebé orina de más. Pero hasta siete de cada diez son sin causa. ~ Diabetes 15–20 %; idiopático hasta 70 %
+Riesgos: parto prematuro, desprendimiento y hemorragia después del parto. ~ Parto prematuro, desprendimiento, hemorragia
+== Poco | ["amnio","oligo"]
+Si no orina, falta. Riñones, placenta que no alcanza, o bolsa rota. ~ Primero descartar bolsa rota
+Fármacos: I E C A, A R A dos y antiinflamatorios. ~ IECA, ARA-II y AINE ~ Conarem 2022
+El cursillo pone a los antiinflamatorios como bloqueadores del sistema renina. No lo son, pero igual bajan el líquido, y es la respuesta que tomaron. ~ 📝 Nota: los AINE no bloquean el SRA; reducen el líquido por otra vía
+Antes de las veintidós semanas, lo que preocupa es el pulmón. ~ <20–22 semanas: hipoplasia pulmonar
+La placenta insuficiente también lo baja, con el bebé que no crece. ~ Restricción del crecimiento ~ FCM-UNA 2022
+
+# 📈 | Bienestar fetal
+== Prueba sin esfuerzo | ["cards",[["2 o más","aceleraciones en 20 min"],["😴","No reactiva: puede dormir"],["90 min","sin reactividad: malo"]]]
+Reactiva es la normal: dos o más aceleraciones en veinte minutos. ~ Reactiva: ≥2 aceleraciones en 20 min
+Si no reacciona, puede estar dormido. Esperá cuarenta minutos. ~ No reactiva: esperar ≥40 min
+Ojo con un dato del cursillo: dice que las desaceleraciones de menos de un minuto son peores. Es de un minuto o más. ~ 📝 Nota: las graves duran ≥1 min; el PDF dice «menos»
+== Perfil biofísico | ["cards",[["📈","Aceleraciones"],["🫁","Respiración"],["🤸","Movimientos"],["💪","Tono"],["💧","Líquido"]]]
+Son cinco cosas, dos puntos cada una. ~ Cinco variables ~ FCM-UNA 2026
+Reactividad, respiración, movimiento, tono y líquido. ~ 2 puntos cada una; máximo 10
+== ¿Qué hago con el puntaje? | ["scale",[["ok","8–10, líquido normal","repetir según protocolo"],["warn","6","≥37 semanas: terminar; si no, repetir en 24 h"],["bad","4","≥32 semanas: terminar"],["bad","0–2","terminar siempre"]]]
+Cuatro puntos y más de treinta y dos semanas: finalizar. ~ 4/10 y ≥32 semanas: finalizar ~ Conarem 2026
+Cero o dos: se termina, sin mirar la semana. ~ 0–2: finalizar
+Ocho puntos pero con poco líquido no es tranquilizador. ~ 8 con líquido bajo: ≥36 semanas, terminar
+== Doppler | ["scale",[["warn","Arteria uterina","riesgo de insuficiencia placentaria"],["bad","Cerebral media","anemia fetal"],["bad","Conducto venoso","falla cardíaca"]]]
+La uterina, en la primera mitad, avisa el riesgo de insuficiencia placentaria. ~ Uterina: riesgo uteroplacentario ~ Conarem 2019 y 2020
+La cerebral media es para la anemia. ~ Cerebral media: anemia fetal
+
+# 🧬 | Diagnóstico prenatal
+== Primer trimestre | ["time",[["11–14 semanas","translucidez nucal + hCG + PAPP-A"],["15–20 semanas","prueba cuádruple"],["Desde las 10","ADN fetal: el mejor tamizaje"]]]
+Entre las once y catorce semanas: translucencia nucal, h C G y proteína A. ~ 11–14 semanas
+En el Down, la h C G está alta y la proteína A baja. ~ Trisomía 21: hCG alta, PAPP-A baja
+En la dieciocho y la trece, las dos bajas. ~ Trisomías 18 y 13: ambas bajas
+== Medir la nuca | ["scale",[["ok","Bien","cuello neutro, plano sagital"],["bad","Mal","cuello en hiperextensión"],["warn","3 mm o más","ecografía detallada"]]]
+El cuello tiene que estar neutro. En hiperextensión, la medida sale mal. ~ Hiperextensión: medición incorrecta ~ Conarem 2025
+Tres milímetros o más: buscar malformaciones, sobre todo del corazón. ~ ≥3 mm: riesgo de anomalías
+== Alfafetoproteína | ["scale",[["bad","Alta","tubo neural, gastrosquisis, gemelos"],["warn","Baja","Down, obesidad"]]]
+Alta: algo abierto por donde se escapa. ~ Alta: tubo neural, pared abdominal
+Baja: síndrome de Down, y también obesidad materna. ~ Baja: obesidad ~ Conarem 2024
+== La edad | ["cards",[["📏","Corona-rabadilla"],["5–7 días","de margen antes de 14 semanas"],["7–10 días","hasta las 22"]]]
+Para fechar, la longitud corona rabadilla es lo mejor. ~ Corona-rabadilla: la más exacta
+
+# 🩸 | Aborto: los tipos
+== La definición | ["cards",[["<20","semanas"],["<500 g","de peso"],["80 %","antes de las 12 semanas"]]]
+Antes de las veinte semanas, o menos de quinientos gramos. ~ <20 semanas o <500 g
+La mitad tiene un problema cromosómico. Lo más frecuente, trisomía. ~ Cromosómico: trisomía ~ Conarem Sub 2023
+La monosomía X es la anomalía específica más frecuente. La triploidía se asocia a la mola parcial. ~ Triploidía: degeneración molar ~ Conarem 2019
+== Mirá el cuello | ["scale",[["ok","Amenaza","cerrado, sangra, está vivo"],["warn","Incompleto","abierto, quedaron restos"],["ok","Completo","ya cerró, endometrio fino"],["bad","Retenido","cerrado, no hay vida"]]]
+Amenaza: sangra, cuello cerrado, y el bebé vive. ~ Amenaza ~ FCM-UNA 2023
+Completo: salió todo y el cuello se cierra. ~ Completo: cuello cerrado ~ FCM-UNA 2022
+Retenido o diferido: no hay vida, y el cuerpo no se enteró. ~ Retenido: cuello cerrado, sin vitalidad ~ Conarem 2021
+== Confirmar que no hay vida | ["cards",[["≥7 mm","corona-rabadilla sin latido"],["≥25 mm","saco sin embrión"],["7 días","repetir si hay duda"]]]
+Embrión de siete milímetros o más sin latido, o saco de veinticinco sin embrión. ~ ≥7 mm sin latido o saco ≥25 mm vacío
+En el examen de dos mil veintidós, la opción más cercana era diez milímetros. ~ En el examen marcaron 10 mm ~ Conarem 2022
+Si hay dudas, dos ecografías con siete días de diferencia. ~ Sin latido en 2 ecos, 7 días ~ FCM-UNA 2026
+
+# 🏥 | Aborto: qué se hace
+== Vaciar | ["scale",[["ok","Menos de 13 semanas","aspiración manual, AMEU"],["warn","13 a 22 semanas","legrado, después de la expulsión"]]]
+Hasta las trece semanas, aspiración manual. Después, legrado. ~ <13 semanas: AMEU · 13–22: legrado
+En el diferido, antes se prepara el cuello con misoprostol. En el examen: ochocientos microgramos vaginal cada tres horas, dos dosis. ~ Diferido: misoprostol 800 µg vaginal c/3 h, 2 dosis ~ Conarem 2026
+Si está inestable o infectada, evacuación inmediata. ~ Inestable o infectada: evacuar ya
+== Séptico | ["steps",["Fiebre y dolor","Antibiótico de amplio espectro","Evacuar los restos"]]
+Fiebre después de un aborto: antibióticos y evacuar. ~ Antibiótico amplio + evacuación
+== Se repite | ["scale",[["bad","Antifosfolípido","anticuerpos + trombosis o pérdidas"],["warn","Útero tabicado","la malformación más ligada al aborto"],["warn","Asherman","adherencias"],["warn","Diabetes, tiroides","controlar"]]]
+Recurrente son tres o más seguidos. La mitad queda sin causa. ~ Recurrente: ≥3; 50 % sin causa
+Siempre buscá síndrome antifosfolípido. ~ Buscar antifosfolípido
+== Cuello que se abre solo | ["cards",[["🤫","Dilatación sin dolor"],["2.º","trimestre"],["🪡","Cerclaje: 12–14 semanas"],["37","semanas: se retira"]]]
+Se dilata sin dolor en el segundo trimestre: insuficiencia cervical. ~ Dilatación indolora, 2.º trimestre
+Cerclaje entre las doce y catorce, y se retira a las treinta y siete. ~ Cerclaje 12–14; retirar a las 37
+
+# 📍 | Embarazo ectópico
+== Dónde | ["ecto",{}]
+Noventa y cinco por ciento en la trompa, y de esos, la ampolla. ~ Ampolla 70 %, istmo 12 %, fimbria 11 % ~ Conarem 2018 y FCM-UNA 2023
+El mayor riesgo es haber tenido una cirugía de trompas. ~ Riesgo: cirugía tubaria ~ Conarem 2019
+== Sospecha | ["steps",["Atraso + dolor + sangrado","Prueba positiva","Ecografía transvaginal","Rota o inestable: quirófano"]]
+Atraso, dolor y sangrado. Si además le duele el hombro, hay sangre en el abdomen. ~ Tríada: amenorrea, dolor, sangrado
+== Los números | ["cards",[[">25","progesterona: lo descarta"],["β-hCG","no distingue ectópico de aborto"],["Masa anexial","separada del ovario"]]]
+Progesterona mayor a veinticinco: embarazo dentro del útero y vivo. ~ >25 ng/ml: excluye ectópico ~ Conarem 2025
+La beta seriada no diferencia un ectópico de un embarazo que no evoluciona. ~ β-hCG seriada: no distingue ~ FCM-UNA 2025
+== Tratamiento | ["scale",[["ok","Metotrexato","estable, masa chica, sin latido, β baja"],["warn","Laparoscopia","estable y necesita cirugía"],["bad","Laparotomía","inestable"]]]
+Dosis única, cincuenta por metro cuadrado. Múltiple, uno por kilo, los días uno, tres, cinco y siete. ~ Única 50 mg/m² · Múltiple 1 mg/kg ~ Conarem 2025
+Masa de hasta cuatro centímetros en la pregunta del examen. ~ Masa no >40 mm ~ Conarem 2021
+La beta se controla los días cuatro y siete. Tiene que bajar más de quince por ciento. ~ Días 4 y 7: baja >15 %
+La salpingostomía es para conservar la fertilidad. ~ Salpingostomía: desea fertilidad ~ Conarem Sub 2023
+== Los raros | ["scale",[["bad","Intersticial","rompe tarde: 8–16 semanas, sangra mucho"],["warn","Ovárico","criterios de Spiegelberg"],["warn","Cervical","metotrexato"],["warn","Cicatriz de cesárea","cada vez más común"]]]
+Ovárico: criterios de Spiegelberg. ~ Ovárico: Spiegelberg ~ Conarem 2026
+
+# 🍇 | Mola
+== Completa o parcial | ["scale",[["bad","Completa","46,XX, todo paterno, sin embrión, hCG altísima"],["warn","Parcial","69,XXX o XXY, con algo de tejido fetal"]]]
+Completa: diploide, todo del padre, sin bebé. ~ Completa: 46,XX, sin embrión ~ Conarem 2020, 2025 y 2026
+Parcial: triploide, sesenta y nueve cromosomas. ~ Parcial: triploide, 69 ~ Conarem 2025
+== Cómo se ve | ["mola",{}]
+Útero más grande de lo que toca, sangrado, muchos vómitos, y a veces preeclampsia temprana. ~ Útero grande, sangrado, hiperémesis
+En la ecografía, copos de nieve. ~ Eco: copos o tormenta de nieve ~ Conarem 2021
+Al microscopio, vellosidades hinchadas y trofoblasto que prolifera. ~ Micro: vellosidades edematosas ~ Conarem 2021
+== Tratar y seguir | ["steps",["Radiografía de tórax","Aspiración y legrado","Anti-D si es Rh negativo","β-hCG hasta que sea indetectable","Y cada mes, 6 meses más"]]
+Se vacía con aspiración. La quimio preventiva no es de rutina. ~ Aspiración; sin quimio profiláctica
+La beta se sigue seriada. ~ Seguimiento: β-hCG seriada ~ Conarem 2026
+Ya negativa, una vez por mes, seis meses, y sin embarazarse. ~ Cada 30 días por 6 meses ~ Conarem 2024
+
+# 🎗️ | Neoplasia trofoblástica
+== Cuándo sospechar | ["cards",[["🩸","Sangra después del parto o aborto"],["📈","β-hCG que no baja"],["🫁","Pulmón: la metástasis más común"]]]
+La beta que no baja o vuelve a subir hace el diagnóstico, sin biopsia. ~ β-hCG persistente: diagnóstico
+== Los cuatro | ["scale",[["warn","Mola invasora","sale de una mola, invade cerca"],["bad","Coriocarcinoma","tras parto o aborto; pulmón y vagina"],["warn","Del sitio placentario","hCG baja: histerectomía"],["warn","Epitelioide","hCG baja: histerectomía"]]]
+La más común después de un parto o un aborto es el coriocarcinoma. ~ Coriocarcinoma: tras término o aborto ~ Conarem 2023
+Va por sangre al pulmón y a la vagina. ~ Vía hematógena
+Los dos raros no responden a quimio: histerectomía. ~ Sitio placentario y epitelioide: histerectomía
+== Tratamiento | ["scale",[["ok","Bajo riesgo","un solo fármaco: metotrexato"],["bad","Alto riesgo","poliquimioterapia: 90 % se cura"]]]
+Es de los cánceres que mejor se curan con quimio. ~ Curación cercana al 90 %
+Después, un año de controles y de anticoncepción. ~ 1 año de β-hCG y anticoncepción
+Con esto cerramos la semana once. ¡Muy bien, doc!

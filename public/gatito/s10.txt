@@ -1,0 +1,164 @@
+// Semana 10. Mismo formato que s1.txt
+# R | Resumen de la Semana 10
+== Semana 10: panza, agua y sales | ["gut","normal"]
+¡Hola! Hoy toca Pediatría: vómitos, diarrea, alergias y líquidos.
+Te cuento lo que más se repite. ~ Pediatría: digestivo, alergia y medio interno
+== Los dos del vómito | ["gut","piloro"]
+Bebé de un mes que vomita leche en chorro y quiere volver a comer: estenosis del píloro. ~ Vómito no bilioso, 3.ª semana ~ Conarem 2018 y 2024
+Niño menor de dos años, llanto que va y viene, y masa: invaginación. ~ Dolor en crisis + masa + sangre: invaginación ~ Conarem 2018, 2020 y 2023
+== Diarrea | ["steps",["Plan A: en la casa","Plan B: 75 ml/kg en 4 horas","Plan C: vía intravenosa"]]
+Plan A es en casa: más líquido, comida, zinc y signos de alarma. ~ Plan A: líquidos, alimento, zinc, alarma, control ~ Conarem 2026
+El zinc acorta la diarrea y la hace más leve. ~ Zinc: menos duración y gravedad ~ Conarem Sub 2023
+== Celíaca | ["cards",[["🌾","Gluten: trigo, cebada, centeno"],["🩸","Anemia que no mejora con hierro"],["🧪","Anti-TG2 IgA + IgA total"]]]
+La manifestación fuera del intestino más frecuente es la anemia ferropénica. ~ Anemia ferropénica refractaria ~ Conarem 2020
+== Anafilaxia | ["cards",[["💉","Adrenalina intramuscular"],["🦵","Cara lateral del muslo"],["0,01","mg por kilo"]]]
+Adrenalina intramuscular, en el muslo, cero coma cero uno por kilo. ~ Adrenalina IM 0,01 mg/kg ~ Conarem 2022 y 2024
+== Potasio | ["ecg","hik"]
+Hipotónico, con la panza hinchada y globo vesical: potasio bajo. ~ Hipotonía + íleo + globo vesical: hipopotasemia ~ Conarem 2018
+== ¡Listo! | ["cards",[["💧","12 clases cortas"],["🐾","Un tema a la vez"]]]
+Ese fue el resumen. Elegí una clase y la vemos despacio.
+
+# 🤮 | Vómitos: píloro y duodeno
+== Estenosis del píloro | ["gut","piloro"]
+Varón, primer hijo, de un mes. Vomita leche en chorro, sin bilis, y queda con hambre. ~ No bilioso, en escopetazo, con hambre ~ Conarem 2018, 2024 y FCM-UNA 2021
+Pierde ácido y cloro: alcalosis metabólica hipoclorémica. ~ Alcalosis metabólica hipoclorémica
+Se confirma con ecografía, y se opera: piloromiotomía. ~ Ecografía → piloromiotomía
+== ¿Con bilis o sin bilis? | ["scale",[["ok","Sin bilis","antes de la 2.ª porción del duodeno: píloro"],["bad","Con bilis","después: atresia, malrotación"]]]
+El color te dice la altura. Verde quiere decir que está más abajo de la segunda porción del duodeno. ~ Bilioso: debajo de la 2.ª porción
+== Duodeno | ["gut","doble"]
+Recién nacido con vómito verde el primer día y sin panza hinchada: atresia duodenal. ~ Bilioso el 1.er día, sin distensión
+La placa muestra la doble burbuja. ~ Rx: doble burbuja
+En el yeyuno o íleon sí hay distensión y muchos niveles. ~ Yeyunoileal: distensión y niveles
+
+# 🌀 | Invaginación
+== El cuadro | ["gut","invag"]
+Un pedazo de intestino se mete dentro del otro, como un telescopio. ~ La obstrucción más frecuente de 5 meses a 3 años
+Llora fuerte, encoge las piernas, se calma, y vuelve a empezar. ~ Dolor en crisis con piernas flexionadas ~ Conarem 2018, 2020, 2023 y Sub 2025
+Entre crisis puede quedar letárgico. Ese dato engaña mucho. ~ Letargo desproporcionado ~ Conarem 2023
+== Signos y tratamiento | ["cards",[["🌭","Masa en salchicha"],["🍇","Heces en grosella"],["🎯","Eco: donut o diana"],["⏱️","Reducir ya"]]]
+La tríada completa está en menos de un tercio. No la esperes. ~ Tríada completa: <30 %
+El diagnóstico es por ecografía: imagen en diana. ~ Ecografía: sensibilidad 98–100 %
+Reducirla es urgente, porque el intestino se infarta. ~ Reducción urgente
+
+# 🦠 | Diarrea aguda: ¿quién fue?
+== ¿Cuánto dura? | ["time",[["Hasta 14 días","aguda"],["7–13 días","prolongada"],["14 días o más","persistente"],["4 semanas","crónica"]]]
+Aguda es de menos de catorce días. ~ Aguda: <14 días
+== Los culpables | ["scale",[["ok","Rotavirus","vómitos y luego agua, sin sangre"],["bad","Shigella","disentería: sangre, fiebre, pujo"],["warn","Campylobacter","pollo crudo, leche sin pasteurizar"],["warn","Parásitos","dos semanas o más, heces grasosas"]]]
+Rotavirus: acuosa y sin sangre. ~ Rotavirus: acuosa, no sanguinolenta ~ FCM-UNA 2025
+Campylobacter viene del pollo mal cocido. ~ Pollo crudo o leche sin pasteurizar: C. jejuni ~ Conarem 2020
+Los parásitos duran más. ~ Parásitos: 2 semanas o más ~ FCM-UNA 2025
+== Lo que viene después | ["cards",[["🫘","E. coli Shiga: SHU"],["🦵","C. jejuni: Guillain-Barré"],["🩹","Yersinia: falsa apendicitis"]]]
+Campylobacter jejuni dispara el Guillain Barré. ~ Guillain-Barré: C. jejuni ~ Conarem 2022
+La E. coli con toxina Shiga, el síndrome urémico hemolítico, entre dos y catorce días después. ~ SHU: 5–10 % de E. coli Shiga
+Por eso el antibiótico no es de rutina: puede empeorar. ~ Antibiótico: limitado ~ FCM-UNA 2023
+
+# 🏠 | Planes A, B y C
+== ¿Cómo está? | ["scale",[["ok","Sin deshidratación","plan A"],["warn","Algo: irritable, ojos hundidos, sediento","plan B"],["bad","Grave: letárgico, no puede beber, pliegue >2 s","plan C"]]]
+Con dos signos ya clasificás. ~ 2 signos alcanzan para clasificar
+Irritable y con sed: algo de deshidratación. Letárgico y no bebe: grave. ~ Sediento: B · No puede beber: C
+== Plan A | ["steps",["Más líquidos","Seguir comiendo","Zinc 10–14 días","Cuándo volver enseguida","Cuándo volver a control"]]
+Son cinco reglas para la casa. ~ Plan A: 5 reglas ~ Conarem 2026
+Por cada diarrea, si pesa menos de diez kilos, cincuenta a cien mililitros de suero oral. ~ <10 kg: 50–100 ml por episodio ~ Conarem 2023
+Si pesa más de diez, cien a doscientos. ~ >10 kg: 100–200 ml por episodio
+== Plan B | ["cards",[["× 75","peso por 75 ml"],["4 h","y se reevalúa"],["🤱","seguir con el pecho"]]]
+Peso por setenta y cinco, en cuatro horas. Ocho kilos: seiscientos mililitros. ~ SRO: 75 ml/kg en 4 h
+El Nelson lo da como cincuenta a cien por kilo, en tres a cuatro horas. ~ SRO 50–100 ml/kg en 3–4 h ~ Conarem Sub 2024
+== Plan C | ["steps",["Vía intravenosa","Fisiológico o Ringer","Bolos y reevaluar","Pasar a suero oral apenas beba"]]
+En la grave, vía y bolos de cristaloide. ~ Bolos de cristaloide IV ~ Conarem 2026
+El desnutrido grave va más lento, y por boca si está consciente: cinco mililitros por kilo cada treinta minutos, las primeras dos horas. ~ Desnutrido grave: 5 ml/kg cada 30 min, 2 h ~ Conarem Sub 2025
+== Zinc y lo que no | ["scale",[["ok","Zinc","acorta y evita que repita"],["bad","Loperamida","no en menores de 6 años ni con sangre"]]]
+El zinc va en mayores de seis meses, por diez a catorce días. ~ Zinc: menos duración y gravedad ~ Conarem Sub 2023
+Loperamida, no en menores de seis años. ~ Loperamida: no en <6 años ~ Conarem Sub 2025
+Para prevenir: pecho exclusivo, vacuna de rotavirus y lavado de manos. El zinc es tratamiento. ~ Previenen: pecho, vacuna, higiene ~ FCM-UNA 2026
+
+# 🧮 | Cuentas de líquidos
+== Holliday | ["steps",["Primeros 10 kg: 100 ml por kilo","De 11 a 20: 50 ml por kilo","Más de 20: 20 ml por kilo"]]
+Cien, cincuenta y veinte. Por kilo y por día. ~ 100 – 50 – 20 ml/kg/día
+Trece kilos: mil, más tres por cincuenta. Mil ciento cincuenta. ~ 13 kg: 1.150 ml ~ Conarem 2018
+Ocho kilos sin deshidratación: ochocientos, más suero oral por cada deposición. ~ 8 kg: 800 ml + SRO por deposición ~ Conarem 2023
+El objetivo es evitar deshidratación, desorden de sales, cetosis y perder proteína. ~ Objetivo del mantenimiento ~ Conarem Sub 2026
+
+# ⏳ | Diarrea crónica
+== Osmótica o secretora | ["scale",[["ok","Osmótica","mejora con el ayuno: algo no se absorbió"],["warn","Secretora","sigue igual en ayunas, mucho volumen"]]]
+Sacale la comida y mirá. Si para, es osmótica. ~ Osmótica: cede con el ayuno
+La osmótica puede ser por menos superficie de absorción, como en la celíaca. ~ Osmótica: menos superficie absortiva ~ Conarem 2022
+== Las causas | ["scale",[["warn","Menores de 2 años","infección, postenteritis, celíaca, alergia"],["warn","Mayores de 2","infección, celíaca, lactosa, inflamatoria"],["ok","Crece bien","funcional"]]]
+En mayores de dos años: infecciones, celíaca e intolerancia a la lactosa. ~ >2 años: infección, celíaca, lactosa ~ FCM-UNA 2022, 2023 y 2025
+En países ricos, la infecciosa crónica suele ser por rotavirus. ~ Países industrializados: rotavirus ~ Conarem 2020
+Si crece y pesa bien, casi siempre es funcional. ~ Peso normal: funcional
+== Lactosa | ["cards",[["💥","Diarrea explosiva y ácida"],["pH <5","en heces"],["💨","Hidrógeno en el aliento"]]]
+Después de una diarrea, el intestino queda sin lactasa por un tiempo. ~ Lactosa: secundaria a postenteritis ~ FCM-UNA 2023 y 2025
+Heces ácidas y explosivas, con la cola irritada. ~ Heces pH <5, sustancias reductoras >2+ ~ Conarem Sub 2026
+El test de hidrógeno en el aliento dice qué azúcar es. ~ Test de hidrógeno: identifica el azúcar ~ Conarem 2021
+== Colitis ulcerosa | ["gut","cu"]
+Diez años, un año con sangre, moco y pujo, y crece bien: colitis ulcerosa. ~ Sangre + moco + tenesmo: colitis ulcerosa ~ Conarem Sub 2026
+Antes de tratar, buscá Clostridium difficile y parásitos. ~ Descartar C. difficile y parásitos ~ Conarem Sub 2026
+
+# 🌾 | Enfermedad celíaca
+== El cuadro | ["cards",[["📉","No crece"],["🎈","Panza hinchada"],["💩","Diarrea crónica"],["🩸","Anemia ferropénica"]]]
+Es una respuesta inmune al gluten, en personas con HLA DQ dos o DQ ocho. ~ HLA-DQ2 (>90 %) o DQ8
+Fuera del intestino, lo más frecuente es la anemia ferropénica que no responde al hierro. ~ Anemia ferropénica refractaria ~ Conarem 2020
+Es la forma más grave de la enteropatía por proteínas de los alimentos. ~ Forma más grave de enteropatía ~ Conarem 2024
+== El diagnóstico | ["steps",["Anti-TG2 IgA + IgA total","IgA baja: pedir TG2 IgG","Menos de 10 veces: biopsia","10 veces o más: antiendomisio + HLA"]]
+Siempre con I g A total. Si le falta I g A, el resultado sale falsamente negativo. ~ Negativos: pedir IgA total y TG2 IgG ~ Conarem Sub 2026
+Si está diez veces más alto, con antiendomisio y HLA positivos, se confirma sin biopsia. ~ ≥10 veces + EMA + HLA: sin biopsia ~ Conarem Sub 2025
+El antiendomisio es el más específico. ~ Antiendomisio: el más sensible y específico ~ Conarem 2019
+== Tratamiento | ["cards",[["🚫","Sin gluten, de por vida"],["📉","Los anticuerpos bajan"]]]
+Dieta sin gluten para siempre. Los anticuerpos bajan, y sirven para ver si la cumple. ~ Anti-TG2 baja con la dieta ~ Conarem Sub 2025
+
+# 🥜 | Alergias
+== Anafilaxia | ["steps",["Adrenalina IM ya","Repetir cada 5–15 minutos","Oxígeno, líquidos, salbutamol","Observar al menos 4 horas"]]
+Comió algo, se llenó de ronchas y está hipotenso. Adrenalina primero. ~ Adrenalina IM: primera línea ~ Conarem 2022 y 2024
+En la cara lateral del muslo, cero coma cero uno miligramos por kilo. ~ 0,01 mg/kg, 1:1.000, muslo lateral ~ Conarem 2022
+Uno de cada diez no tiene nada en la piel. ~ 10 %: sin síntomas cutáneos
+Observalo por lo menos cuatro horas, porque puede volver. ~ Bifásica: observar ≥4 h
+== Las causas | ["scale",[["warn","En la calle","alimentos: el maní es el más grave"],["warn","En el hospital","medicamentos y látex"]]]
+Fuera del hospital, alimentos. Dentro, medicamentos y látex. ~ Casa: alimentos · Hospital: fármacos y látex
+Si además tiene asma, el riesgo es mayor. ~ Asma: factor de riesgo
+== Alergia alimentaria | ["scale",[["ok","Se superan","leche y huevo"],["bad","Suelen quedar","maní, frutos secos, mariscos"]]]
+Leche y huevo suelen pasar. Maní y mariscos, casi nunca. ~ Leche y huevo se superan
+Hoy se recomienda dar huevo temprano, no retrasarlo. ~ Introducir el huevo temprano ~ Conarem Sub 2026
+Bebé sano, con hilitos de sangre en las heces: proctocolitis alérgica. ~ Sano + hebras de sangre: proctocolitis
+
+# 🏜️ | Deshidratación
+== El grado | ["bars",[["Leve",5,"<5 % lactante, <3 % niño"],["Moderada",10,"5–10 %, 3–6 %"],["Grave",14,">10 %, >6 %"]]]
+El niño mayor aguanta menos: cuatro por ciento ya es moderada. ~ 4 años, perdió 4 %: moderada ~ Conarem 2019 y Sub 2025
+La presión baja recién en la grave. ~ Hipotensión: signo tardío, grave
+Después de los dos años la fontanela ya no sirve: está cerrada. ~ 3 años: fontanela no evaluable ~ FCM-UNA 2025
+== Tratar | ["scale",[["ok","Bolo","20 ml/kg de isotónico en 20 min"],["bad","Alcalosis","no usar Ringer lactato"],["bad","Hipernatrémica","fisiológico, bajar <10 mEq por día"]]]
+Bolo de veinte por kilo, en veinte minutos. ~ 20 ml/kg de cristaloide isotónico
+La hipernatrémica es la más peligrosa. Líquido isotónico y despacio. ~ Hipernatrémica: líquidos isotónicos ~ FCM-UNA 2021
+Si el sodio baja muy rápido, se hincha el cerebro. ~ Descenso rápido: edema cerebral
+
+# 🧂 | Sodio
+== Alto y bajo | ["scale",[["bad","Más de 145","irritable, letárgico; hemorragia cerebral"],["bad","Menos de 135","náuseas, convulsión, herniación"]]]
+El sodio alto encoge el cerebro y puede romper vasos: hemorragia. ~ Hipernatremia: hemorragia cerebral ~ Conarem 2025
+El sodio bajo lo hincha. ~ Hiponatremia: edema cerebral
+== Corregir | ["scale",[["warn","Alto: si bajás rápido","edema cerebral"],["warn","Bajo: si subís rápido","mielinólisis pontina"],["bad","Bajo con convulsión","salino hipertónico"]]]
+Todo despacio. El apuro tiene castigo en los dos sentidos. ~ Bajar rápido: edema · Subir rápido: mielinólisis
+Si convulsiona con sodio bajo, salino hipertónico. ~ Convulsión: salino hipertónico
+== SIADH | ["cards",[["<280","osmolaridad en sangre"],[">100","osmolaridad en orina"],[">30","sodio en orina"],["🚫💧","Restringir agua"]]]
+Guarda agua sin necesidad. La sangre queda diluida y la orina concentrada. ~ Suero <280, orina >100, Na urinario >30 ~ Conarem Sub 2025
+No puede haber diuréticos, ni falla renal, tiroidea o suprarrenal. ~ Excluir renal, tiroides, suprarrenal, diuréticos
+Y un consejo: antes de los seis meses, el bebé no toma agua. ~ <6 meses: no dar agua
+Hay un error en el cursillo: donde dice hipernatremia hipervolémica, es hiponatremia. ~ 📝 Nota: dice «hipernatremia hipervolémica»; es hiponatremia
+
+# ⚡ | Potasio
+== Alto | ["ecg","hik"]
+Primero mirá si la muestra se hemolizó. ~ Muestra hemolizada: falsa hiperpotasemia
+Onda T picuda, después P R largo y Q R S ancho. ~ T picuda → PR largo → QRS ancho
+Calcio para proteger el corazón. Insulina con glucosa, bicarbonato y salbutamol para meterlo a la célula. ~ Calcio; insulina + glucosa, bicarbonato, salbutamol
+Sacarlo del cuerpo: diuréticos de asa o diálisis. ~ Eliminar: furosemida, diálisis
+== Bajo | ["ecg","lok"]
+Desnutrido con diarrea, flojito, panza distendida y no orina: potasio bajo. ~ Hipotonía, íleo, globo vesical ~ Conarem 2018
+Onda T plana y onda U. ~ T plana + onda U
+Intravenoso, cero coma cinco a uno por kilo, en una hora. ~ KCl IV: 0,5–1 mEq/kg en 1 h ~ Conarem 2019
+
+# ⚖️ | Ácido y base
+== Las cuatro | ["scale",[["bad","Acidosis metabólica","diarrea: la más común en niños"],["warn","Alcalosis metabólica","vómitos y diuréticos"],["bad","Acidosis respiratoria","bronquiolitis grave, opiáceos"],["warn","Alcalosis respiratoria","ansiedad, fiebre, hipoxia"]]]
+La diarrea pierde bicarbonato: acidosis. El vómito pierde ácido: alcalosis. ~ Diarrea: acidosis · Vómito: alcalosis
+Los diuréticos de asa y tiazídicos dan alcalosis metabólica. ~ Diuréticos: alcalosis metabólica ~ Conarem 2019
+== Pistas | ["cards",[["Cl⁻","en orina: separa las alcalosis"],["3–4 días","tarda el riñón"],["pH <7,2","el corazón se debilita"]]]
+El pulmón compensa rápido. El riñón tarda tres o cuatro días. ~ Compensación renal: 3–4 días
+En la alcalosis, pedí cloro en orina. Si está bajo, responde al volumen. ~ Cloro urinario bajo: responde a volumen
+Con esto cerramos la semana diez. ¡Vas volando, doc!

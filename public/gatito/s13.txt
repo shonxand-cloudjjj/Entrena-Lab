@@ -1,0 +1,179 @@
+// Semana 13. Mismo formato que s1.txt
+# R | Resumen de la Semana 13
+== Semana 13: sales, tubo digestivo e hígado | ["liver","normal"]
+¡Hola! Hoy toca Medicina Interna: electrolitos, digestivo e hígado. Cae muchísimo.
+Vamos directo a lo que toman. ~ Medicina Interna: electrolitos, digestivo, hígado
+== Potasio alto | ["ecg","hik"]
+Onda T picuda con Q R S ancho: calcio intravenoso primero. ~ Hiperpotasemia con ECG alterado: calcio IV ~ Conarem 2018 y 2020
+== Esófago y estómago | ["eso","aca"]
+Disfagia a sólidos y líquidos, regurgita y baja de peso: acalasia. ~ Acalasia ~ Conarem 2018
+Helicobacter: úlcera, linfoma MALT y cáncer. ~ H. pylori: linfoma MALT ~ Conarem 2019
+== Intestino | ["gut","cu"]
+Colitis ulcerosa: continua, desde el recto. ~ Continua, sin mucosa sana en medio ~ Conarem 2025
+Con displasia grave: colectomía. ~ Displasia grave: colectomía ~ Conarem 2022 y FCM-UNA 2023
+== Cirrosis | ["liver","cirr"]
+Más de doscientos cincuenta neutrófilos en la ascitis: peritonitis bacteriana espontánea. ~ PBE: >250 PMN ~ Conarem 2019 y 2025
+Confuso y con temblor de manos: lactulosa y rifaximina. ~ Encefalopatía: lactulosa + rifaximina ~ Conarem 2025 y Sub 2026
+== Páncreas | ["cards",[["🧪","Lipasa: la más específica"],["×3","veces el límite"],["🪨","Causa n.º 1: cálculos"]]]
+Para pancreatitis aguda, la lipasa. ~ Lipasa >3 veces: la más específica ~ Conarem 2026
+== ¡Listo! | ["cards",[["🫀","12 clases cortas"],["🐾","Un tema a la vez"]]]
+Ese fue el resumen. Elegí la clase que más te cueste y la vemos despacio.
+
+# 🧂 | Sodio y volumen
+== ¿Le falta volumen? | ["cards",[["🧍","Taquicardia y presión baja al pararse"],["⬇️","Yugulares planas"],["<25","cloro en orina"]]]
+Al pararse se marea y se acelera: le falta volumen. ~ Hipovolemia: signos ortostáticos
+Se repone con salino isotónico. ~ Salino 0,9 %
+== Sodio bajo | ["scale",[["warn","Hipovolémica","vómito, diarrea, tiazidas: salino"],["warn","Euvolémica","SIADH, hipotiroidismo"],["warn","Hipervolémica","corazón, cirrosis, nefrótico"]]]
+Primero mirá el volumen. Seco, normal o hinchado. ~ Clasificar por volumen
+Con volumen normal, la causa más común es el S I A D H. ~ Euvolémica: SIADH ~ Conarem 2019
+El S I A D H viene del pulmón, del cerebro, de un tumor de células pequeñas o de antidepresivos. ~ Pulmón, SNC, microcítico, ISRS
+== Corregir | ["scale",[["bad","Aguda con síntomas","salino al 3 %"],["warn","Crónica","despacio: riesgo de desmielinización"],["warn","Sodio alto","en 48 h: riesgo de edema cerebral"]]]
+Si convulsiona, salino al tres por ciento. Si es crónica, despacio. ~ Aguda: salino 3 % · Crónica: lento
+
+# ⚡ | Potasio
+== Alto | ["ecg","hik"]
+Primero la T picuda, después se pierde la P, se ensancha el Q R S, y al final onda sinusoidal. ~ T picuda → sin P → QRS ancho → sinusoidal
+Causa más frecuente: el riñón que no elimina. También I E C A y espironolactona. ~ Causa: menor excreción renal
+== Los tres pasos | ["steps",["Proteger el corazón: calcio IV","Meterlo a la célula: insulina 10 U + glucosa","Sacarlo: diuréticos, resinas, diálisis"]]
+Calcio primero. No baja el potasio, pero protege el corazón. ~ Calcio IV: antagoniza el efecto cardíaco ~ Conarem 2020
+Gluconato de calcio, pasando en diez minutos. ~ Gluconato de calcio en 10 min ~ Conarem 2018
+Lo más eficaz para sacarlo es la hemodiálisis. ~ Más eficaz: hemodiálisis
+== Bajo | ["ecg","lok"]
+Diarrea o diuréticos. T plana, S T bajo y onda U. ~ T plana, ST bajo, onda U
+Si no corrige, falta magnesio. ~ No responde: corregir magnesio
+Y aumenta la toxicidad de la digoxina. ~ Predispone a toxicidad por digoxina
+
+# 🦴 | Calcio
+== Alto y bajo | ["scale",[["bad","Alto","estreñimiento, poliuria, letargo; QT corto"],["bad","Bajo","hormigueo, espasmos; QT largo"]]]
+El Q T va al revés del calcio. ~ Calcio alto: QT corto · Bajo: QT largo
+== Calcio alto | ["ecg","hica"]
+En la calle, hiperparatiroidismo. En el hospital, cáncer. ~ Hiperparatiroidismo primario; 2.º, cáncer
+Nunca pienses en Q T largo con calcio alto: es corto. ~ Hipercalcemia: QT corto ~ Conarem 2009
+== Calcio bajo | ["ecg","loca"]
+Chvostek es golpear la cara. Trousseau es inflar el manguito. ~ Chvostek y Trousseau
+La causa típica es haber operado la tiroides. ~ Con PTH baja: poscirugía de tiroides
+Con P T H alta: falta de vitamina D, pancreatitis o rabdomiólisis. ~ Con PTH alta: rabdomiólisis ~ Conarem 2024
+
+# ⚖️ | Ácido y base
+== Metabólicas | ["scale",[["bad","Anión gap alto","lactato, cetonas, tóxicos, riñón"],["warn","Anión gap normal","diarrea, acidosis tubular"],["warn","Alcalosis","vómitos y diuréticos"]]]
+Con gap alto, cuatro causas: láctica, cetoacidosis, tóxicos e insuficiencia renal. ~ Gap alto: láctica, ceto, tóxicos, renal
+Gap normal: diarrea o acidosis tubular. Esa sí lleva bicarbonato. ~ Gap normal: tratar con álcalis ~ FCM-UNA 2024
+Internado por insuficiencia cardíaca y con alcalosis: son los diuréticos. ~ Alcalosis metabólica: diuréticos ~ Conarem 2025
+== Respiratorias | ["scale",[["bad","Acidosis","respira poco: opiáceos, EPOC"],["warn","Alcalosis","respira mucho: ansiedad, salicilatos, sepsis"]]]
+En el paciente crítico, lo más frecuente es la alcalosis respiratoria. ~ Crítico: alcalosis respiratoria
+Fármaco clásico: los salicilatos. ~ Fármaco: salicilatos
+
+# 🍽️ | Esófago
+== Disfagia | ["scale",[["warn","Sólidos y líquidos","motor: acalasia"],["bad","Solo sólidos, y progresa","tumor o estenosis"],["warn","Sólidos, a veces","anillo de Schatzki"]]]
+¿Le cuestan los líquidos desde el principio? Es motor. ¿Solo sólidos? Algo tapa. ~ Líquidos y sólidos: motor · Sólidos: obstrucción
+Con anemia ferropénica en una mujer: Plummer Vinson. ~ Membrana + ferropenia: Plummer-Vinson
+== Acalasia | ["eso","aca"]
+El esfínter no se abre, porque se perdieron las neuronas del plexo mientérico. ~ Pérdida de células ganglionares
+Disfagia, regurgitación, dolor y pérdida de peso. ~ Acalasia ~ Conarem 2018
+Se confirma con manometría. Se trata con dilatación o miotomía de Heller. ~ Manometría → dilatación o Heller
+== Reflujo y Barrett | ["eso","barrett"]
+El reflujo cambia el epitelio: Barrett. De ahí, adenocarcinoma. ~ Barrett → adenocarcinoma
+Con displasia de alto grado, tratamiento endoscópico: ablación o resección de la mucosa. ~ Displasia alto grado: ablación endoscópica ~ Conarem Sub 2026
+== Los demás | ["cards",[["🟢","Benigno más frecuente: leiomioma"],["👶","Congénito: atresia"],["🤮","Mallory-Weiss: vómito y sangre"],["🌀","Sacacorchos: espasmo"]]]
+Tumor benigno: leiomioma. ~ Benigno más frecuente: leiomioma ~ Conarem 2022
+Anomalía congénita: atresia esofágica. ~ Congénita más común: atresia ~ FCM-UNA 2024 y Conarem Sub 2024
+Dolor al tragar con sida: Candida, herpes o C M V. ~ Odinofagia + CD4 <100: infecciosa
+
+# 🔥 | Úlcera y Helicobacter
+== Duodenal o gástrica | ["scale",[["ok","Duodenal","duele en ayunas y de noche, calma al comer"],["bad","Gástrica","duele al comer; biopsia siempre"]]]
+La duodenal te despierta de noche y mejora comiendo. ~ Duodenal: 90 min–3 h después de comer, nocturna
+La gástrica puede ser cáncer: biopsia. ~ Gástrica: biopsiar
+La causa: Helicobacter o antiinflamatorios. ~ Úlcera duodenal: H. pylori ~ Conarem Sub 2025
+== Helicobacter | ["cards",[["💨","Urea en aliento: control"],["💩","Antígeno en heces: control"],["🧫","Cultivo: lento y caro"],["🩸","Serología: no sirve de control"]]]
+También causa linfoma MALT, que se cura con antibiótico. ~ Linfoma MALT ~ Conarem 2019
+El cultivo es lento, costoso y depende de la experiencia. ~ Cultivo ~ Conarem 2023
+Para ver si se fue: aliento o heces, cuatro semanas después. ~ Erradicación: urea en aliento o antígeno ~ FCM-UNA 2026
+== Los protectores | ["cards",[["💪","Dexlansoprazol: el más potente"],["🫁","Uso largo: neumonía"],["🦠","Y C. difficile"]]]
+Usados mucho tiempo, más neumonía de la comunidad. ~ IBP prolongado: neumonía extrahospitalaria ~ Conarem 2020
+En el examen, el más potente fue dexlansoprazol. ~ Más potente: dexlansoprazol ~ Conarem 2021
+== Úlceras raras | ["scale",[["bad","Zollinger-Ellison","gastrinoma, MEN 1"],["warn","Gastritis A","autoinmune, cuerpo, anemia perniciosa"],["warn","Gastritis B","H. pylori, antro"]]]
+Muchas úlceras que no curan: gastrinoma. ~ Zollinger-Ellison: gastrinoma ~ Conarem Sub 2024
+
+# 🌾 | Malabsorción
+== Celíaca del adulto | ["cards",[["🔬","Biopsia: necesaria"],["🧬","Sin DQ2 ni DQ8: descartada"],["🖐️","Dermatitis herpetiforme"],["🎗️","Riesgo: linfoma"]]]
+En el adulto se necesita la biopsia. ~ Biopsia de intestino delgado ~ Conarem 2018
+Se asocia a dermatitis herpetiforme, que responde a dapsona. ~ Dermatitis herpetiforme ~ Conarem 2024
+Si no responde a la dieta, puede ser esprúe colágeno. ~ Complicación: esprúe colágeno ~ Conarem 2019
+== Las otras | ["scale",[["warn","Sobrecrecimiento bacteriano","B12 baja, folato alto"],["bad","Whipple","macrófagos PAS +, artralgias, SNC"],["warn","Intestino corto","cálculos de oxalato"]]]
+Bacterias de más: diarrea, esteatorrea y anemia macrocítica. ~ Sobrecrecimiento: anemia macrocítica ~ Conarem 2020
+Whipple: diarrea, dolor articular y macrófagos P A S positivos. ~ Whipple: PAS positivos
+
+# 🌀 | Crohn, colitis ulcerosa e intestino irritable
+== Colitis ulcerosa | ["gut","cu"]
+Empieza en el recto y sube sin saltearse nada. Solo mucosa. ~ Continua desde el recto ~ Conarem 2025
+En la biopsia, neutrófilos, linfocitos y macrófagos. ~ Infiltrado mixto; abscesos de criptas ~ FCM-UNA 2021
+Grave es más de seis deposiciones por día. ~ Grave: >6 deposiciones ~ Conarem Sub 2024
+== Crohn | ["gut","crohn"]
+De la boca al ano, salteado, y de todo el espesor. El recto suele estar sano. ~ Segmentaria, transmural; respeta el recto ~ Conarem Sub 2024
+Úlceras, empedrado, granulomas y fístulas. ~ Empedrado, granulomas, fístulas
+Con fístula perianal: anti T N F, como infliximab. ~ Fistulizante grave: anti-TNF ~ Conarem Sub 2026
+== Fuera del intestino | ["cards",[["🦵","Eritema nodoso"],["🦴","Artritis"],["👁️","Uveítis"],["🫀","Colangitis esclerosante"],["🩸","Trombosis"]]]
+Piel, articulaciones, ojos e hígado. ~ Extraintestinales: la epilepsia no ~ FCM-UNA 2021
+== Cáncer | ["steps",["Colitis de 8–10 años","Colonoscopia con biopsias","Displasia grave: colectomía"]]
+Diez años de colitis y displasia grave: colectomía. ~ Colectomía electiva ~ Conarem 2022 y FCM-UNA 2023
+== Intestino irritable | ["scale",[["ok","Irritable","mejora al defecar, sin alarma"],["bad","Alarma","sangre, baja de peso, de noche"]]]
+Lo más constante es el cambio en el hábito intestinal. ~ Más constante: alteración del hábito ~ Conarem 2021
+La calprotectina lo separa de la enfermedad inflamatoria. ~ Calprotectina normal
+
+# 🦠 | Hepatitis virales
+== Quién es quién | ["scale",[["ok","A y E","por agua y alimentos; no se hacen crónicas"],["bad","B","sexo, sangre, parto; es ADN"],["bad","C","sangre; casi siempre crónica"],["warn","D","necesita a la B"]]]
+A y E entran por la boca. B, C y D, por sangre. ~ A y E: fecal-oral · B, C, D: sangre
+En la B, preguntá por la vida sexual. ~ Hepatitis aguda: actividad sexual ~ Conarem 2019
+Todas son A R N, menos la B. ~ Solo la B es ADN
+== Leer la B | ["scale",[["bad","HBsAg +","tiene el virus"],["warn","Anti-HBc IgM +","es aguda"],["bad","HBeAg +","se replica, contagia mucho"],["ok","Anti-HBs solo","vacunado"],["ok","Anti-HBs + anti-HBc","la tuvo y curó"]]]
+Antígeno de superficie: está infectado. La I g M del core dice que es reciente. ~ HBsAg: infección · IgM core: aguda
+El antígeno e significa que se está replicando. ~ HBeAg: replicación activa ~ Conarem 2011
+Solo anti superficie: vacunado. ~ Vacuna: solo anti-HBs
+== B y C crónicas | ["scale",[["bad","B adquirida al nacer","90 % se hace crónica"],["ok","B en el adulto","95 % se cura"],["warn","C","mejor pronóstico: la histología"]]]
+La B se trata con tenofovir. ~ Hepatitis B crónica: tenofovir ~ Conarem Sub 2025
+En la C, lo que mejor indica la gravedad es la biopsia. ~ Hepatitis C: histología ~ Conarem 2022
+El cursillo dice interferón con ribavirina para la C. Hoy se usan antivirales directos, que curan más del noventa y cinco por ciento. ~ 📝 Nota: hoy, antivirales de acción directa; interferón ya no es la base
+
+# ☠️ | Tóxicos, autoinmune y Gilbert
+== Dos formas de dañar | ["scale",[["bad","Directa","depende de la dosis: paracetamol, tetracloruro"],["warn","Idiosincrásica","impredecible: amoxicilina-clavulánico"]]]
+Tóxico directo clásico: tetracloruro de carbono. ~ Directo: tetracloruro de carbono ~ Conarem 2023
+Si aparece ictericia, es grave. ~ Ictericia: hepatotoxicidad grave ~ Conarem 2021
+Lo primero es suspender el fármaco. ~ Suspender el fármaco ~ Conarem Sub 2026
+== Paracetamol | ["cards",[["25 g","puede matar"],["2 g","límite en alcohólicos"],["💉","N-acetilcisteína"]]]
+Es la primera causa de falla hepática aguda. Antídoto: acetilcisteína. ~ Antídoto: N-acetilcisteína
+== Autoinmune y Gilbert | ["scale",[["warn","Autoinmune","mujer, ANA, IgG alta: corticoides"],["ok","Gilbert","bilirrubina indirecta <3, con ayuno o estrés"],["bad","Budd-Chiari","trombosis de venas suprahepáticas"]]]
+Autoinmune tipo uno: mujer con anticuerpos antinucleares. ~ Autoinmune tipo 1: mujeres ~ Conarem Sub 2024
+Gilbert: se pone amarillo en ayunas. El fenobarbital lo normaliza. ~ Gilbert: fenobarbital normaliza ~ Conarem 2018
+Budd Chiari es de los vasos. ~ Vascular: Budd-Chiari ~ Conarem 2023
+
+# 🍺 | Alcohol y cirrosis
+== Alcohol | ["steps",["Hígado graso: >90 %","Hepatitis alcohólica","Cirrosis"]]
+La A S T es más alta que la A L T, y no pasa de cuatrocientos. ~ AST/ALT >1, <400
+Grave: prednisolona, cuarenta miligramos por día, cuatro semanas. ~ Hepatitis grave: 40 mg/día, 4 semanas ~ Conarem Sub 2023
+La pentoxifilina también la tomaron. ~ Pentoxifilina ~ Conarem 2020
+== Hipertensión portal | ["liver","cirr"]
+El hígado duro traba la sangre: várices, ascitis y bazo grande. ~ Gradiente >5 mmHg
+Child B es de siete a nueve puntos. ~ Child-Pugh B: 7–9 ~ Conarem Sub 2023
+== Várices | ["scale",[["ok","Prevenir","propranolol o nadolol, o ligadura"],["bad","Sangra","terlipresina u octreótido + ceftriaxona + ligadura"]]]
+Para prevenir: betabloqueante no selectivo. ~ Prevención: betabloqueante no selectivo ~ Conarem Sub 2025
+Si sangra: vasoconstrictor más antibiótico. ~ Sangrado: terlipresina + ceftriaxona ~ Conarem Sub 2026
+== Ascitis infectada | ["cards",[[">250","neutrófilos"],["💉","Cefotaxima"],["🛡️","Profilaxis si sangró"]]]
+Ascitis con fiebre: punzá. Más de doscientos cincuenta neutrófilos, peritonitis espontánea. ~ PBE: >250 PMN/µl ~ Conarem 2019 y 2025
+Si sangró por várices, antibiótico para prevenirla. ~ Hemorragia: profilaxis antibiótica ~ Conarem 2019
+== Encefalopatía | ["cards",[["🖐️","Asterixis"],["🌙","Duerme de día"],["🥤","Lactulosa"],["💊","Rifaximina"]]]
+Confuso, con aleteo de manos y amonio alto. ~ Amonio + neurotoxinas ~ Conarem Sub 2026
+Lactulosa más rifaximina. ~ Lactulosa + rifaximina ~ Conarem 2025
+El antibiótico con menos efectos es la rifaximina. ~ Rifaximina ~ Conarem Sub 2024
+== Las biliares | ["scale",[["warn","Biliar primaria","mujer, prurito, antimitocondriales: ursodesoxicólico"],["warn","Esclerosante primaria","con colitis ulcerosa: trasplante"]]]
+Mujer con picazón y antimitocondriales: biliar primaria. ~ AMA 90 %: biliar primaria
+
+# 🔥 | Pancreatitis
+== Aguda | ["scale",[["warn","Causas","1.º cálculos, 2.º alcohol"],["ok","Diagnóstico","dolor + lipasa ×3"],["bad","Grave","falla de órgano >48 h"]]]
+Dolor en cinturón, con lipasa más del triple. ~ Lipasa >3 veces: la más específica ~ Conarem 2026
+Grave es si la falla de órgano dura más de cuarenta y ocho horas. ~ Grave: falla persistente >48 h
+Sin antibiótico preventivo. Nutrición por boca o sonda, temprano. ~ Enteral precoz; intervenir solo la necrosis infectada ~ Conarem Sub 2026
+== Crónica | ["cards",[["🍺","Adulto: alcohol"],["🧒","Niño: fibrosis quística"],["⚪","Calcificaciones: patognomónico"],["🧪","Secretina: la prueba"]]]
+Dolor, grasa en las heces, baja de peso y diabetes. ~ Dolor, esteatorrea, diabetes
+La prueba más sensible y específica es la estimulación con secretina. ~ Estimulación con secretina ~ Conarem 2021
+Se tratan con enzimas pancreáticas. ~ Enzimas pancreáticas
+Con esto cerramos la semana trece. ¡Tremendo trabajo, doc!

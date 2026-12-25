@@ -1,0 +1,118 @@
+// Semana 12. Mismo formato que s1.txt
+# R | Resumen de la Semana 12
+== Semana 12: cáncer, trasplantes y seguridad | ["cell","inv"]
+¡Hola! Hoy toca Cirugía: oncología, trasplantes y seguridad del paciente.
+Es una semana larga, pero cae poquito. Vamos a eso. ~ Cirugía: oncología, trasplantes, seguridad
+== Cáncer | ["cards",[["RET","carcinoma medular de tiroides"],["CA 15-3","mama avanzada"],["CEA","colon"],["AFP","hígado"]]]
+Neoplasia endocrina múltiple tipo dos: carcinoma medular. ~ MEN 2A y 2B: carcinoma medular ~ Conarem 2018
+Para seguir el cáncer de mama avanzado: C A quince tres. ~ CA 15-3: mama avanzada ~ Conarem Sub 2025
+== Rechazo | ["time",[["Minutos u horas","hiperagudo: anticuerpos ya formados"],["Días o semanas","agudo: células y anticuerpos"],["Meses o años","crónico: fibrosis"]]]
+El hiperagudo es por anticuerpos que ya estaban, y termina en coagulación. ~ Hiperagudo: anticuerpos preformados ~ Conarem 2026
+El agudo es celular y humoral. ~ Agudo: celular y humoral ~ Conarem 2020
+== Seguridad | ["scale",[["ok","Cuasi error","no llegó a lesionar"],["warn","Evento adverso","lesión por el tratamiento"],["bad","Evento centinela","muerte o lesión grave inesperada"]]]
+Si no lesionó al paciente, es un cuasi error. ~ Cuasi error: sin lesión ~ Conarem 2025
+== ¡Listo! | ["cards",[["🎗️","9 clases cortas"],["🐾","Un tema a la vez"]]]
+Ese fue el resumen. Elegí una clase y la vemos despacio.
+
+# 🧬 | Cómo nace un cáncer
+== Lo que aprende la célula | ["cards",[["♾️","Se copia sin fin"],["🙉","No escucha los frenos"],["💀","No se muere"],["🩸","Hace vasos nuevos"],["🚀","Invade y viaja"],["🥷","Esquiva defensas"]]]
+Una sola célula junta mutaciones y se vuelve cada vez más agresiva. ~ Progresión clonal
+Oncogén es un acelerador trabado. Supresor es un freno roto. ~ Oncogén: acelera · Supresor: freno perdido
+El gen que más veces aparece mutado es el p cincuenta y tres. ~ p53: el más mutado
+== In situ o invasor | ["cell","inv"]
+Mientras no cruza la membrana basal, es in situ. Si la cruza, es invasor. ~ Límite: la membrana basal
+Y el primer ganglio al que llega es el centinela. ~ Ganglio centinela: primer drenaje
+== Las causas | ["cards",[["🚬","60–90 %: ambiente"],["🦠","15 %: virus"],["☀️","Sol: piel"],["🧫","H. pylori: estómago"],["🌽","Aflatoxina: hígado"],["🏗️","Asbesto: mesotelioma"]]]
+La mayoría es por el ambiente. Los virus causan quince de cada cien. ~ Ambiente 60–90 %; virus 15 %
+Heridas, inflamación y radiación también. ~ Radiación: el físico mejor conocido
+
+# 👨‍👩‍👧 | Cáncer que se hereda
+== ¿Cuándo sospechar? | ["cards",[["👶","Muy joven"],["↔️","En los dos lados"],["🔢","Varios tumores"],["👨","Mama en un varón"],["👨‍👩‍👧","Repetido en la familia"]]]
+Joven, bilateral, múltiple o repetido en la familia. ~ Joven, bilateral, múltiple, familiar
+== Gen por gen | ["scale",[["bad","p53","Li-Fraumeni: sarcoma, mama, cerebro"],["bad","BRCA1 y 2","mama y ovario; BRCA2: mama en varón"],["bad","APC","miles de pólipos en la adolescencia"],["bad","PTEN","Cowden: hamartomas, tiroides, mama"]]]
+B R C A uno: ochenta y siete por ciento de riesgo de mama, y cuarenta y cuatro de ovario. ~ BRCA1: mama 87 %, ovario 44 %
+A P C sin operar termina en cáncer de colon. ~ APC: poliposis adenomatosa familiar
+== Lynch y RET | ["scale",[["bad","Lynch 1","colon temprano, cerca de los 44"],["bad","Lynch 2","colon + endometrio, uréter, ovario"],["bad","MEN 2A","medular + feocromocitoma + paratiroides"],["bad","MEN 2B","medular + marfanoide + neuromas"]]]
+Lynch: colon sin poliposis, con inestabilidad de microsatélites. ~ Lynch: inestabilidad de microsatélites
+R E T: carcinoma medular de tiroides. Está en las dos, la A y la B. ~ RET: carcinoma medular, MEN 2A y 2B ~ Conarem 2018
+
+# 🔎 | Biopsia, TNM y marcadores
+== La biopsia | ["scale",[["ok","Aguja fina","rápida, pero no muestra la arquitectura"],["warn","Incisional","saca un pedazo: lesiones grandes"],["ok","Escisional","saca todo con margen"]]]
+Sin biopsia no hay cáncer. ~ Diagnóstico definitivo: biopsia
+En tiroides, la punción se informa con Bethesda, seis grupos. ~ Tiroides: PAAF, criterios de Bethesda ~ Conarem 2024
+== TNM | ["cards",[["T","tamaño del tumor"],["N","ganglios"],["M","metástasis"]]]
+T es tumor, N ganglios y M metástasis. ~ Solo con confirmación microscópica
+== Marcadores | ["scale",[["ok","CEA","colon: seguir, no buscar"],["ok","CA 15-3","mama avanzada"],["ok","CA 19-9","páncreas"],["ok","AFP","hígado, células germinales"],["ok","PSA","próstata; sube también en lo benigno"]]]
+Sirven más para seguir que para diagnosticar. ~ Uso principal: seguimiento
+Mama avanzada: C A quince tres. ~ CA 15-3 ~ Conarem Sub 2025
+Alfafetoproteína en tumores germinales: saco vitelino. ~ AFP: tumor del saco vitelino ~ Conarem 2020
+== Nódulo pulmonar | ["chest","normal"]
+La mayoría aparece por casualidad en una placa. ~ Nódulo solitario: hallazgo incidental ~ Conarem Sub 2024
+
+# 💊 | Tratar el cáncer
+== Las piezas | ["scale",[["ok","Cirugía y radio","control local"],["ok","Quimio, hormonas, inmuno","control a distancia"],["warn","Neoadyuvante","antes de operar"],["warn","Adyuvante","después de operar"]]]
+Cirugía y radio, para lo local. Lo sistémico, para lo que viajó. ~ Local: cirugía, radio · Sistémico: quimio
+Neoadyuvante va antes. Adyuvante, después. ~ Neo: antes · Adyuvante: después
+== Los quimios | ["scale",[["warn","Alquilantes","ciclofosfamida, cisplatino: rompen ADN"],["warn","Antimetabolitos","metotrexato: fase S"],["warn","Vinca","vincristina: no arma el huso"],["warn","Taxanos","paclitaxel: no lo desarma"]]]
+Los alquilantes matan en cualquier fase. Los antimetabolitos, en la S. ~ Alquilantes: cualquier fase · Antimetabolitos: S
+Pegan donde las células se dividen rápido: médula, mucosas y pelo. ~ Tóxicos: médula, mucosas, pelo
+== Prevenir | ["cards",[["💊","Tamoxifeno: mama"],["💉","Vacuna de hepatitis B"],["🔪","Cirugía profiláctica: APC, BRCA"]]]
+Tamoxifeno en mujeres de alto riesgo. ~ Tamoxifeno: quimioprevención de mama
+Radioterapia después de operar: esperar tres o cuatro semanas. ~ Radio posoperatoria: 3–4 semanas
+
+# 🛡️ | Rechazo
+== El reloj | ["time",[["Minutos a horas","hiperagudo"],["Días a semanas","agudo: el más común"],["Después, lento","crónico: fibrosis"]]]
+El tiempo te da el tipo. ~ Hiperagudo, agudo, crónico
+== Hiperagudo | ["steps",["Anticuerpos que ya estaban","Activan el complemento","Coagulación intravascular","El injerto se necrosa"]]
+Se pone negro en la mesa de operaciones: anticuerpos preformados contra HLA o grupo sanguíneo. ~ Anti-HLA o ABO preformados
+Lo que mata al injerto es la coagulación intravascular. ~ Evento final: coagulación intravascular ~ Conarem 2026
+== Agudo y crónico | ["scale",[["warn","Agudo","linfocitos T y anticuerpos"],["bad","Crónico","fibrosis, pérdida lenta"]]]
+El agudo mezcla células y anticuerpos. ~ Agudo: celular + humoral ~ Conarem 2020
+== Las palabras | ["cards",[["Auto","de vos mismo"],["Alo","de otra persona"],["Xeno","de otra especie"],["Ortotópico","mismo lugar"],["Heterotópico","otro lugar"]]]
+Alotrasplante es entre personas. El hígado va en su lugar, y el riñón en otro. ~ Hígado: ortotópico · Riñón: heterotópico
+
+# 💊 | Inmunosupresores e infecciones
+== Cada uno con su problema | ["scale",[["warn","Tacrolimus","diabetes nueva, riñón"],["warn","Ciclosporina","riñón, potasio alto"],["warn","Micofenolato","diarrea; teratógeno"],["warn","Azatioprina","médula; cuidado con alopurinol"],["warn","Sirolimus","triglicéridos"]]]
+Los inhibidores de calcineurina, tacrolimus y ciclosporina, dañan el riñón. ~ Calcineurina: nefrotóxicos
+Si quiere embarazarse, azatioprina en lugar de micofenolato. ~ Embarazo: azatioprina, no micofenolato
+Azatioprina con alopurinol: pancitopenia. ~ + alopurinol: pancitopenia
+== Las infecciones | ["time",[["Primer mes","las de la cirugía"],["Después","CMV, Epstein-Barr, herpes"],["Más de 6 meses","hongos, según el ambiente"]]]
+Al principio, las quirúrgicas: E. coli y Enterococcus en el abdomen. ~ Temprana abdominal: E. coli y Enterococcus ~ Conarem Sub 2024
+Trimetoprima sulfa previene Pneumocystis. ~ TMP-SMX: previene Pneumocystis
+== Los cánceres | ["cards",[["🧴","Piel no melanoma"],["🩸","Linfoma: Epstein-Barr"],["🟣","Kaposi"]]]
+Con tanta inmunosupresión aparecen cáncer de piel, linfoma y Kaposi. ~ Piel, linfoma no Hodgkin, Kaposi
+
+# 🫘 | Órgano por órgano
+== Riñón | ["scale",[["ok","Dónde","fosa ilíaca derecha"],["bad","No","infección activa, cáncer activo, drogas"],["ok","Sí se puede","VIH controlado, CD4 >200; hepatitis crónica"]]]
+Va en la fosa ilíaca derecha, y no se saca el propio. ~ Fosa ilíaca derecha
+Se vigila por la orina. Si se corta de golpe, pensá en trombosis. ~ Diuresis que cae: trombosis
+La causa más común de perder el injerto es que se muera el paciente, por el corazón. ~ Pérdida: muerte cardiovascular con injerto sano
+== Hígado | ["scale",[["warn","Adulto","alcohol: 6 meses sin beber; hepatitis C"],["warn","Niño","atresia de vías biliares"],["bad","Vaso que falla","arteria hepática"]]]
+En el niño, la causa es la atresia de vías biliares. ~ Niños: atresia biliar
+La complicación vascular es la de la arteria hepática, con mortalidad de cincuenta por ciento en el examen. ~ Arteria hepática: mortalidad 50 % ~ Conarem Sub 2024
+== Los otros | ["cards",[["🫀","Corazón: isquémica; mata la coronariopatía"],["🫁","Pulmón: bronquiolitis obliterante"],["🍬","Páncreas: cura la diabetes tipo 1"],["🌀","Intestino: el que más se rechaza"]]]
+El intestino es el que más se rechaza, porque tiene mucho tejido linfoide. ~ Mayor rechazo: intestino
+En el pulmón, el rechazo crónico es la bronquiolitis obliterante. ~ Pulmón: bronquiolitis obliterante
+
+# ✅ | Seguridad del paciente
+== Las palabras del examen | ["scale",[["ok","Cuasi error","casi pasa, no lesionó"],["warn","Evento adverso","lesión por el tratamiento, no por la enfermedad"],["bad","Negligencia","por debajo del estándar"],["bad","Centinela","muerte o daño grave inesperado"]]]
+Cuasi error: no hubo lesión. Sirve para arreglar el sistema antes de que pase. ~ Cuasi error ~ Conarem 2025
+La causa más frecuente de los centinelas son los factores humanos. ~ Centinela: factores humanos ~ Conarem Sub 2024
+== La lista de la OMS | ["steps",["Antes de la anestesia: identidad, alergias, vía aérea","Antes del corte: equipo, sitio y antibiótico profiláctico","Antes de salir: conteo y muestras"]]
+Antes de cortar se confirma el antibiótico profiláctico. ~ Pausa antes de la incisión: profilaxis ~ Conarem Sub 2024
+== Nunca debería pasar | ["cards",[["🧽","Dejar una compresa"],["↔️","Operar el lado equivocado"],["🩸","Sangre incompatible"]]]
+Lo que más se olvida son las compresas. Más riesgo en urgencias y en obesos. ~ Más olvidado: compresas de abdomen
+El lado equivocado casi siempre es por mala comunicación. ~ Sitio equivocado: >70 % comunicación
+
+# ⚠️ | Complicaciones que tenés que conocer
+== Procedimientos | ["scale",[["warn","Vía central","neumotórax: placa siempre"],["bad","Traqueostomía","fístula con el tronco braquiocefálico"],["bad","Endoscopia","perforación"],["warn","Contraste","hidratar antes y después"]]]
+Después de una vía central, radiografía de tórax, tenga o no síntomas. ~ Vía central: Rx de tórax siempre
+== Nervios y tiroides | ["cards",[["🗣️","Tiroides: laríngeo recurrente"],["🙂","Parótida: facial"],["🖐️","Tiroides: calcio bajo"]]]
+Después de la tiroides, ronquera es el recurrente, y hormigueo es calcio bajo. ~ Ronquera: recurrente · Parestesias: hipocalcemia
+== En la sala | ["scale",[["warn","Arritmia","fibrilación auricular, días 3–5"],["warn","Infección n.º 1","urinaria, por sonda"],["warn","Neumonía","la más común con respirador"],["bad","Fiebre en 6 h","fascitis por estreptococo"]]]
+La infección de hospital más frecuente es la urinaria. ~ Nosocomial n.º 1: urinaria
+Transfundir con hemoglobina menor a siete. ~ Transfusión: Hb <7
+== Temperatura | ["scale",[["bad","Hipertermia maligna","succinilcolina o gases: dantroleno"],["warn","Menos de 35 °C","arritmias"]]]
+Sube la fiebre de golpe en la anestesia, con rigidez: dantroleno. ~ Hipertermia maligna: dantroleno
+El cursillo tiene un error: dice que la hiponatremia es por falta de líquidos. Esa es la hipernatremia. ~ 📝 Nota: poco líquido: hipernatremia · Sobrecarga: hiponatremia
+Con esto cerramos la semana doce. ¡Una menos, doc!

@@ -1,0 +1,152 @@
+// Semana 9. Mismo formato que s1.txt
+# R | Resumen de la Semana 9
+== Semana 9: el riñón | ["kidney","normal"]
+¡Hola! Hoy toca Medicina Interna: el riñón de punta a punta.
+Vamos con lo que más toman. ~ Medicina Interna: nefrología
+== Lesión aguda | ["kidney","ira"]
+Orina concentrada y con poco sodio: el riñón está bien, le falta sangre. Es prerrenal. ~ Prerrenal: FeNa <1 %, BUN/Cr >20, orina >500 mOsm/kg ~ FCM-UNA 2023 y Conarem 2024
+Con el contraste, la creatinina sube a las veinticuatro a cuarenta y ocho horas. ~ Contraste: sube a las 24–48 h ~ Conarem 2021 y 2023
+== Crónica | ["cards",[["🫀","Pericarditis urémica: diálisis urgente"],["🖥️","Primer estudio: ecografía"],["🩸","Anemia: falta eritropoyetina"]]]
+La pericarditis urémica es indicación absoluta de diálisis. ~ Pericarditis urémica: diálisis urgente ~ Conarem 2022 y 2024
+La imagen inicial es la ecografía. ~ Ecografía: la más útil al inicio ~ Conarem 2021
+En la hemodiálisis, lo agudo más frecuente es la hipotensión. ~ Hemodiálisis: hipotensión ~ Conarem Sub 2023 y 2025
+== El glomérulo | ["scale",[["bad","Nefrítico","hematuria, hipertensión, cilindros eritrocíticos"],["warn","Nefrótico","más de 3 g de proteínas, edema, lípidos altos"]]]
+Nefrítico es sangre y presión. Nefrótico es proteína y edema. ~ Nefrítico: hematuria + hipertensión ~ FCM-UNA 2025
+Anticuerpo contra el receptor de fosfolipasa A dos: membranosa. ~ Anti-PLA2R: glomerulonefritis membranosa ~ Conarem 2020
+== Cálculos | ["kidney","stone"]
+Tres de cada cuatro son de oxalato de calcio. ~ Más común: oxalato de calcio ~ Conarem 2022 y 2023
+== ¡Listo! | ["cards",[["🫘","10 clases cortas"],["🐾","Un tema a la vez"]]]
+Ese fue el resumen. Elegí la clase que más te cueste y la vemos despacio.
+
+# 🚱 | Lesión aguda: prerrenal
+== Las tres causas | ["kidney","ira"]
+Antes del riñón, en el riñón o después del riñón. Ese es todo el esquema. ~ Prerrenal, intrínseca, posrenal
+En la calle, las causas más comunes son falta de volumen, insuficiencia cardíaca, fármacos y obstrucción. ~ Extrahospitalaria: hipovolemia, IC, fármacos, obstrucción ~ Conarem 2019
+Se define por la creatinina que sube cero coma tres en dos días, o cincuenta por ciento en una semana. ~ Creatinina +0,3 en 48 h o +50 % en 7 días
+O por orinar menos de cero coma cinco mililitros por kilo por hora, más de seis horas. ~ Diuresis <0,5 ml/kg/h por >6 h
+== Prerrenal | ["cards",[["FeNa <1 %","guarda el sodio"],["BUN/Cr >20",""],[">1.018","densidad"],[">500","mOsm/kg en orina"]]]
+Es la más común. El riñón está sano, pero no le llega sangre, y entonces guarda agua y sodio. ~ La más común; se revierte rápido
+Sodio en orina de cuatro y osmolaridad de quinientos: prerrenal. ~ Na urinario 4, 500 mOsm: prerrenal ~ FCM-UNA 2023, Conarem 2024 y Sub 2025
+El combo peligroso es antiinflamatorio más I E C A. ~ AINE + IECA o ARA-II: alto riesgo
+
+# 🧫 | Lesión aguda: renal y posrenal
+== Necrosis tubular | ["cards",[["🦠","Sepsis"],["🩸","Isquemia"],["💊","Aminoglucósidos, anfotericina B"],["🟤","Cilindros pardos terrosos"]]]
+Si la falta de sangre dura mucho, el túbulo se muere. ~ Necrosis tubular aguda
+En el sedimento aparecen cilindros granulosos, pardos. ~ Cilindros granulosos pardos ~ Conarem Sub 2025
+Los aminoglucósidos dañan después de cinco a siete días. ~ Aminoglucósidos: tras 5–7 días
+== Contraste | ["time",[["24–48 h","empieza a subir la creatinina"],["3–5 días","máximo"],["1 semana","se resuelve"]]]
+Empieza a las veinticuatro horas, y en una semana ya pasó. ~ Inicio: 24–48 h ~ Conarem 2021 y 2023
+El cursillo dice que sube la depuración. Es al revés: sube la creatinina y la depuración baja. ~ 📝 Nota: sube la creatinina; la depuración baja
+Más riesgo si ya tiene nefropatía, sobre todo diabética. ~ Riesgo: nefropatía diabética previa
+== Lisis tumoral | ["cards",[["⬆️","Potasio"],["⬆️","Fósforo"],["⬆️","Ácido úrico"],["⬇️","Calcio"]]]
+Empezó quimio por un linfoma y dejó de orinar: lisis tumoral. ~ Lisis tumoral: hiperpotasemia ~ Conarem 2020
+Todo sube, menos el calcio. ~ ↑K, ↑P, ↑ácido úrico, ↓Ca
+== Posrenal y anuria | ["scale",[["warn","Posrenal","próstata, vejiga neurógena, sonda tapada"],["bad","Anuria total de entrada","obstrucción completa u oclusión de arteria renal"]]]
+En la obstruida, el sedimento puede ser normal, o tener sangre y leucocitos. ~ Posrenal: sedimento normal, hematuria o piuria ~ FCM-UNA 2022
+Anuria completa desde el inicio es rara. Pensá en obstrucción total o en la arteria renal tapada. ~ Anuria inicial: arteria renal ocluida ~ Conarem 2024
+== ¿Cuándo diálisis? | ["steps",["Potasio que no baja","Acidosis que no corrige","Volumen: edema pulmonar","Uremia: pericarditis, encefalopatía, sangrado","Algunos tóxicos"]]
+Cuando lo médico no alcanza: potasio, acidosis, volumen o uremia. ~ Refractarios: K, acidosis, volumen, uremia
+
+# 📉 | Enfermedad renal crónica
+== Los estadios | ["bars",[["1",100,"≥90"],["2",75,"60–89"],["3",45,"30–59"],["4",22,"15–29"],["5",10,"<15"]]]
+Se clasifica por el filtrado glomerular. En el uno y el dos no hay síntomas. ~ Estadio 2: 60–89 ml/min ~ Conarem 2011
+La causa más frecuente es la diabetes. ~ Primera causa: nefropatía diabética
+Para seguirla, relación albúmina creatinina en la primera orina. ~ Albúmina/creatinina en la primera orina
+== El hueso | ["steps",["Baja el calcitriol","Baja el calcio, sube el fósforo","Sube la PTH","Osteítis fibrosa: dolor y fracturas"]]
+Sin calcitriol baja el calcio, y la paratiroides trabaja de más. ~ Hiperparatiroidismo secundario ~ Conarem 2025
+Empieza cuando el filtrado baja de sesenta. ~ Cambios óseos: TFG <60 ~ FCM-UNA 2025
+== Sangre y nervio | ["scale",[["warn","Desde estadio 3","anemia normocítica"],["warn","Desde estadio 4","neuropatía periférica"],["bad","Avanzada","asterixis, convulsiones, coma"]]]
+La anemia es por falta de eritropoyetina. ~ Anemia: falta eritropoyetina ~ Conarem Sub 2026
+La neuropatía periférica aparece en la etapa cuatro. ~ Neuropatía periférica: etapa IV ~ Conarem 2019
+== Corazón y piel | ["cards",[["🫀","1.ª causa de muerte: cardiovascular"],["🔥","Pericarditis: diálisis urgente"],["🖐️","Prurito: persiste"]]]
+Se mueren del corazón, no del riñón. ~ Muerte: enfermedad cardiovascular
+Pericarditis urémica: diálisis ya. No es aspirina. ~ Pericarditis urémica: diálisis ~ Conarem 2022 y 2024
+Lo que suele persistir con la diálisis es la picazón. ~ Persiste: prurito ~ Conarem 2018
+Ojo: el cursillo marca gastroenteritis en esa pregunta, pero su propio texto y el Harrison dicen prurito. ~ 📝 Nota: el banco marca «gastroenteritis»; el texto dice prurito
+
+# 💉 | Tratar y dializar
+== Frenar el daño | ["scale",[["ok","Ayudan","IECA o ARA-II, glifozinas, presión 130/80"],["bad","Evitar","AINE, metformina, meperidina, gadolinio si TFG <30"]]]
+Los I E C A bajan la presión dentro del glomérulo y frenan la caída. ~ IECA/ARA-II: menos proteinuria
+Nada de antiinflamatorios. ~ Sin AINE
+Gadolinio, no si el filtrado es menor a treinta. ~ Gadolinio: evitar en estadios 4–5
+== Ecografía y biopsia | ["scale",[["warn","Riñones chicos","crónica: no biopsiar"],["warn","Grandes a pesar de todo","diabetes, amiloidosis, VIH"]]]
+Primero, ecografía. Riñones chiquitos: es crónico. ~ Ecografía: estudio inicial ~ Conarem 2021
+La excepción es la diabetes, que los agranda. ~ Diabetes, amiloide y VIH: tamaño normal o grande
+== Diálisis | ["scale",[["ok","Hemodiálisis","fístula: el acceso que más dura"],["ok","Peritoneal","complicación: peritonitis por estafilococo"]]]
+Se empieza con síntomas urémicos o filtrado menor a diez. ~ TFG <10, uremia o refractarios ~ Conarem Sub 2026
+En la hemodiálisis, la complicación aguda más frecuente es la hipotensión, sobre todo en diabéticos. ~ Aguda más frecuente: hipotensión ~ Conarem Sub 2023 y 2025
+En la peritoneal, más de cien leucocitos, la mitad polimorfonucleares: peritonitis. ~ Peritonitis: >100 células, 50 % PMN
+
+# 🔬 | Leer la orina
+== El nefrón | ["kidney","neph"]
+El glomérulo filtra y el túbulo recupera. Según qué se rompa, cambia la orina. ~ Glomérulo: filtra · Túbulo: reabsorbe
+Cilindros eritrocíticos o glóbulos rojos deformados: glomérulo inflamado. ~ Cilindros eritrocíticos: glomerulonefritis
+== Los dos síndromes | ["scale",[["bad","Nefrítico","1–2 g de proteínas, hematuria, hipertensión, creatinina alta"],["warn","Nefrótico",">3 g de proteínas, albúmina baja, edema, colesterol alto"]]]
+Nefrítico: orina oscura, presión alta y cara hinchada. ~ Nefrítico: hipertensión y cilindros ~ FCM-UNA 2025
+Nefrótico: pierde más de tres gramos de proteína por día. ~ Nefrótico: >3 g/24 h, edema, trombosis ~ FCM-UNA 2022
+== Albúmina | ["bars",[["Normal",15,"<30 mg"],["Micro",55,"30–300 mg"],["Franca",100,">300 mg"]]]
+Microalbuminuria, de treinta a trescientos miligramos por día. ~ Micro: 30–300 mg/24 h
+Es el primer signo del riñón diabético, y también avisa riesgo cardíaco. ~ Primer signo de nefropatía diabética
+
+# 🔴 | Síndromes nefríticos
+== Postestreptocócica | ["time",[["1–3 semanas","después de la faringitis"],["2–6 semanas","después de la piel"],["3–6 semanas","se resuelve en niños"]]]
+Niño con orina color coca cola, semanas después de una faringitis o de un impétigo. ~ 2–14 años; faringitis 1–3, piel 2–6 semanas
+C tres bajo, C cuatro normal. ~ C3 bajo, C4 normal
+== IgA | ["cards",[["🤧","Durante el resfrío"],["🔴","Hematuria"],["👨","Varón, 20–30 años"]]]
+Si orina sangre en los mismos días del resfrío, no semanas después, es I g A. ~ IgA: hematuria con la infección respiratoria
+Es de las más comunes del mundo, y suele ser benigna. ~ De las más comunes; suele ser benigna
+== Lupus | ["layers",["I y II: mesangio","III: focal, menos del 50 %","IV: difusa, más del 50 %. La peor","V: membranosa. Trombosis","VI: esclerosis, más del 90 %"]]
+Seis clases. La cuatro es la peor. La cinco es membranosa y hace trombosis. ~ Clases I a VI; IV: peor pronóstico ~ Conarem Sub 2025
+Se necesita biopsia para saber cuál es. ~ Biopsia: guía el tratamiento
+== Pulmón y riñón | ["scale",[["bad","Goodpasture","anti-membrana basal: hemoptisis + nefritis"],["bad","ANCA anti-PR3","granulomatosis: senos, pulmón, riñón"],["bad","ANCA anti-MPO","poliangeítis microscópica, Churg-Strauss"]]]
+Tose sangre y orina sangre: Goodpasture o ANCA. ~ Síndrome pulmonar-renal
+En la biopsia del Goodpasture, necrosis focal o segmentaria. ~ Goodpasture: necrosis focal o segmentaria ~ Conarem 2021
+Pérdida rápida de función con ANCA: rápidamente progresiva. Corticoide más ciclofosfamida o rituximab. ~ ANCA: rápidamente progresiva ~ Conarem 2019
+
+# 💧 | Síndrome nefrótico
+== En el niño | ["cards",[["👶","70–90 % del nefrótico infantil"],["🔬","Óptica normal"],["🦶","Podocitos sin pies"],["💊","Prednisona"]]]
+Niño hinchado con proteinuria: cambios mínimos. ~ Cambios mínimos: 70–90 % en niños
+Con el microscopio común no se ve nada. Con el electrónico, los pies de los podocitos borrados. ~ Electrónica: borramiento de podocitos
+Responde a corticoides. ~ Prednisona
+== En el adulto | ["scale",[["bad","Membranosa","anti-PLA2R en 70 %; la que más trombosa"],["warn","Focal y segmentaria","VIH: forma colapsante"],["warn","Diabética","la más común de enfermedad terminal"]]]
+Membranosa: el anticuerpo es contra el receptor de fosfolipasa A dos. ~ Anti-PLA2R tipo M: membranosa ~ Conarem 2020
+Y es la que más trombosis hace, sobre todo de la vena renal. ~ Trombosis de la vena renal
+En el V I H, focal y segmentaria. ~ VIH: focal y segmentaria colapsante
+== Diabetes | ["time",[["Tipo 1","buscar albúmina desde los 5 años"],["Tipo 2","buscar al diagnóstico"],["Después","todos los años"]]]
+En la tipo dos se busca desde el primer día, porque nadie sabe cuándo empezó. ~ DM2: al diagnóstico · DM1: a los 5 años
+Tipo uno con proteinuria y sin retinopatía: buscá otra causa. ~ DM1 sin retinopatía: otra causa
+
+# 🧬 | Alport, membrana fina y SHU
+== Membrana basal | ["scale",[["bad","Alport","hematuria + sordera + ojo; ligado a X"],["ok","Membrana delgada","solo hematuria, familiar y benigna"]]]
+Hematuria con sordera: Alport. ~ Alport: sordera, lenticono, colágeno IV
+Hematuria sola, sin proteinuria ni hipertensión, en varios de la familia: membrana delgada. ~ Membrana fina: sin proteinuria ni hipertensión ~ Conarem 2022
+== Microangiopatías | ["scale",[["bad","SHU","niño, E. coli O157:H7, manda el riñón"],["bad","PTT","adulto, ADAMTS13, manda el cerebro"]]]
+Niño con diarrea con sangre que deja de orinar: síndrome hemolítico urémico. ~ SHU: E. coli O157:H7
+Adulto con síntomas neurológicos: púrpura trombótica. Se trata con plasmaféresis. ~ PTT: déficit de ADAMTS13; plasmaféresis
+== Infecciones | ["cards",[["Hepatitis B","membranosa"],["Hepatitis C","crioglobulinémica"],["Sífilis","membranosa"],["VIH","focal colapsante"]]]
+Cada infección tiene su lesión preferida. ~ Hep. B y sífilis: membranosa · Hep. C: crioglobulinas
+
+# 💊 | Nefritis intersticial
+== Por fármacos | ["steps",["Betalactámico, 7–10 días antes","Fiebre, exantema, eosinofilia","Piuria estéril y cilindros leucocitarios","Suspender el fármaco"]]
+Tomó un antibiótico, y a la semana tiene fiebre, manchas y la creatinina alta. ~ Aguda: reacción alérgica a un fármaco ~ FCM-UNA 2024
+En la orina hay leucocitos, cilindros leucocitarios y sangre. ~ Piuria, cilindros de leucocitos, hematuria ~ Conarem Sub 2023
+Los eosinófilos en orina ya no se recomiendan. ~ Eosinofiluria: ni sensible ni específica
+Primero se saca el fármaco. ~ Suspender el fármaco
+== Corticoides sí o sí | ["cards",[["💧","Sjögren"],["🫁","Sarcoidosis"],["🦋","Lupus"],["👁️","Con uveítis"],["🧬","IgG4"],["🔵","Granulomatosa"]]]
+Estas seis llevan corticoides de entrada. ~ Indicación absoluta de corticoides ~ Conarem Sub 2025
+== Crónicas | ["scale",[["warn","Litio","diabetes insípida nefrógena: amilorida"],["warn","Analgésicos","riesgo de cáncer urotelial"],["warn","Reflujo","infecciones en la infancia, hipertensión"],["warn","Mieloma","cilindros de cadenas ligeras"]]]
+Toma litio y orina muchísimo: diabetes insípida nefrógena. ~ Litio: diabetes insípida nefrógena
+Anciano con falla renal sin explicación: pensá en mieloma. ~ Anciano sin causa clara: mieloma
+
+# 🪨 | Cálculos renales
+== De qué son | ["bars",[["Oxalato de calcio",75,"75 %"],["Fosfato de calcio",15,"15 %"],["Ácido úrico",8,"8 %"],["Estruvita",2,"1 %"],["Cistina",1,"<1 %"]]]
+Hombre joven, cólico y elimina piedritas: oxalato de calcio. ~ Oxalato de calcio: 75 % ~ Conarem 2022 y 2023
+El de ácido úrico se forma con orina ácida: pH de cinco coma cinco o menos. ~ Ácido úrico: pH ≤5,5 ~ Conarem Sub 2023
+== Estruvita | ["steps",["Proteus, Klebsiella, Providencia","Ureasa: pH mayor a 8","Crece rápido","Cálculo coraliforme"]]
+La estruvita es la piedra de la infección. ~ Bacterias con ureasa: Proteus, Klebsiella ~ Conarem Sub 2025
+== Qué hacer | ["kidney","stone"]
+Se confirma con tomografía sin contraste. ~ TC sin contraste
+Si mide menos de seis milímetros, suele salir solo. ~ >6 mm: difícil que pase solo
+Obstrucción más infección es urgencia: hay que drenar ya. ~ Obstrucción + infección: drenaje inmediato
+Y para que no vuelva, orinar dos litros por día. ~ Prevención: ≥2 L de orina al día
+Con esto cerramos la semana nueve. ¡Tomate un vaso de agua, doc!
