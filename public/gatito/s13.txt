@@ -20,9 +20,14 @@ Para diagnosticar una pancreatitis aguda, la mejor enzima es la lipasa. ~ Lipasa
 Ese fue el resumen. Elegí la clase que más te cueste y la vemos despacio.
 
 # 🧂 | Sodio y volumen
-== De qué hablamos | ["steps", ["¿Le falta volumen?", "Sodio bajo", "Corregir", "Un caso para pensar", "Tres preguntas"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "¿Le falta volumen?", "Sodio bajo", "Corregir", "Un caso para pensar", "Tres preguntas"]]
 Hay dos cosas que se confunden: cuánto líquido tiene el paciente, y qué tan concentrado está el sodio. Un paciente puede estar seco con el sodio alto, bajo o normal. ~ Na⁺: el agua · Volumen: la sal
 Por eso, primero se examina si le falta volumen, y después se mira el número. Vemos ese orden, y cómo se corrige.
+== Entenderlo a fondo | ["steps", ["Sodio bajo = agua de más", "¿Cuánto líquido tiene?", "Seco: reponer sal", "Normal: menos agua", "Hinchado: menos agua y sal"]]
+El sodio es una concentración. Que esté bajo no quiere decir que falte sal, sino que hay demasiada agua para esa sal. ~ Hiponatremia: exceso relativo de agua
+La hormona antidiurética hace que el riñón guarde agua. Sube cuando falta volumen, y también, sin motivo, por un tumor de pulmón, una neumonía o un remedio. ~ ADH: guarda agua
+Por eso se mira la orina. Si está concentrada cuando la sangre está diluida, la hormona está actuando cuando no debería. ~ Orina concentrada con sangre diluida: ADH
+En el que está seco, el suero salado corrige las dos cosas. En la secreción inadecuada, ese mismo suero puede empeorarlo, y lo que sirve es que tome menos agua. ~ SIADH: restricción de agua
 == ¿Le falta volumen? | ["cards",[["🧍","Taquicardia y presión baja al pararse"],["⬇️","Yugulares planas"],["<25","cloro en orina"]]]
 Al pararse se marea y se acelera: le falta volumen. ~ Hipovolemia: signos ortostáticos
 Si le falta volumen, se repone con solución salina isotónica. ~ Salino 0,9 %
@@ -43,9 +48,14 @@ Con glucosa muy alta el sodio parece bajo: corregí uno coma seis por cada cien.
 Y siempre pedí T S H y cortisol antes de decir S I A D H. ~ SIADH: descartar tiroides y suprarrenal
 
 # ⚡ | Potasio
-== De qué hablamos | ["steps", ["Alto", "Los tres pasos", "Bajo", "Un caso para pensar", "Por qué el calcio", "Bajo, según la presión"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Alto", "Los tres pasos", "Bajo", "Y 2 temas más", "Bajo, según la presión"]]
 El potasio normal está entre tres coma cinco y cinco. Fuera de ese rango, el corazón puede hacer una arritmia mortal, y los músculos se debilitan. ~ K⁺: 3,5–5 mEq/L
 Vemos los cambios del electro, los tres pasos para tratar el alto, y cómo encontrar la causa del bajo usando la presión arterial.
+== Entenderlo a fondo | ["steps", ["98 % está adentro", "Un poco afuera manda", "Se escapa: arritmia", "El riñón lo elimina"]]
+Casi todo el potasio está dentro de las células. Por eso la sangre no te dice cuánto hay en el cuerpo. ~ En sangre: solo el 2 %
+Lo eliminan el riñón y la aldosterona. Si el potasio está alto de verdad, casi siempre falla uno de los dos, o hay un remedio que los frena, como el enalapril o la espironolactona. ~ Alto: riñón, aldosterona o fármacos
+Si está bajo, preguntate por dónde se pierde. Si la orina tiene mucho potasio, es el riñón. Si tiene poco, es el intestino. ~ Bajo: potasio en orina
+Y mirá la presión. Potasio bajo con presión alta hace pensar en exceso de aldosterona. Con presión normal, en diuréticos o vómitos. ~ Bajo + HTA: aldosterona
 == Alto | ["ecg","hik"]
 Primero la T picuda, después se pierde la P, se ensancha el Q R S, y al final onda sinusoidal. ~ T picuda → sin P → QRS ancho → sinusoidal
 Causa más frecuente: el riñón que no elimina. También I E C A y espironolactona. ~ Causa: menor excreción renal
@@ -70,9 +80,14 @@ Joven con hipertensión y potasio bajo: hiperaldosteronismo primario. ~ HTA + hi
 Cloro en orina bajo, vómitos. Alto, diuréticos. ~ Cl urinario bajo: vómitos · Alto: diuréticos
 
 # 🦴 | Calcio
-== De qué hablamos | ["steps", ["Alto y bajo", "Calcio alto", "Calcio bajo", "Un caso para pensar", "PTH: la pregunta clave"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Alto y bajo", "Calcio alto", "Calcio bajo", "Un caso para pensar", "PTH: la pregunta clave"]]
 El calcio de la sangre está controlado por la paratohormona, que lo sube, y por la vitamina D. Cuando está alterado, casi siempre el problema es de esas dos, o es un cáncer. ~ Ca²⁺: lo manda la paratohormona
 Vemos los síntomas del alto y del bajo, cómo se tratan, y por qué el primer análisis que se pide es la paratohormona.
+== Entenderlo a fondo | ["steps", ["Baja el calcio", "Sube la PTH", "Saca calcio del hueso", "El riñón lo guarda", "Activa la vitamina D"]]
+La paratohormona trabaja en tres lugares a la vez: saca calcio del hueso, hace que el riñón lo guarde y elimine el fósforo, y activa la vitamina D para absorberlo en el intestino. ~ PTH: hueso, riñón, intestino
+Con el calcio alto, la hormona tendría que estar apagada. Si está alta o normal, el culpable es la paratiroides. Si está baja, buscá un cáncer. ~ Calcio alto + PTH alta: paratiroides · PTH baja: cáncer
+El calcio alto hace orinar mucho. El paciente se deshidrata, y eso sube todavía más el calcio. Por eso lo primero es suero. ~ Calcio alto: poliuria, deshidratación
+La mitad del calcio viaja pegada a la albúmina. Si está baja, el calcio total baja pero el que funciona está normal. Por eso se corrige el número, o se mide el iónico. ~ Corregir por albúmina o medir el iónico
 == Alto y bajo | ["scale",[["bad","Alto","estreñimiento, poliuria, letargo; QT corto"],["bad","Bajo","hormigueo, espasmos; QT largo"]]]
 El Q T va al revés del calcio. ~ Calcio alto: QT corto · Bajo: QT largo
 == Calcio alto | ["ecg","hica"]
@@ -92,9 +107,14 @@ Si el calcio está alto, la P T H debería dormir. Si está despierta, ella es l
 Y corregí por la albúmina: cero coma ocho por cada gramo que falta. ~ Ca corregido: +0,8 por cada g de albúmina <4
 
 # ⚖️ | Ácido y base
-== De qué hablamos | ["steps", ["Metabólicas", "Respiratorias", "Un caso para pensar", "Gap alto: los tóxicos"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Metabólicas", "Respiratorias", "Un caso para pensar", "Gap alto: los tóxicos"]]
 Los trastornos ácido base se dividen en dos. Si cambió el bicarbonato, son metabólicos. Si cambió el dióxido de carbono, son respiratorios. ~ Ácido-base: metabólico o respiratorio
 En la acidosis metabólica hay un cálculo que ayuda mucho, el anión gap, porque te dice si hay un ácido de más en la sangre. Vemos las causas de cada una.
+== Entenderlo a fondo | ["steps", ["Sube un ácido", "El bicarbonato lo neutraliza y baja", "Respira más", "Baja el CO₂", "El pH se acerca a normal"]]
+El cuerpo siempre compensa con el otro órgano. Si el problema es metabólico, compensa el pulmón, en minutos. Si es respiratorio, compensa el riñón, y tarda días. ~ Pulmón: minutos · Riñón: días
+Por eso, en una retención de dióxido de carbono con el bicarbonato alto, sabés que lleva tiempo así. ~ CO₂ alto con bicarbonato alto: crónico
+El anión gap es una resta que detecta ácidos que no se miden, como el lactato o las cetonas. ~ Gap alto: ácido no medido
+La aspirina en exceso hace dos cosas: estimula la respiración y además es un ácido. Si encontrás esos dos trastornos juntos, pensá en ella. ~ Salicilatos: alcalosis respiratoria + acidosis metabólica
 == Metabólicas | ["scale",[["bad","Anión gap alto","lactato, cetonas, tóxicos, riñón"],["warn","Anión gap normal","diarrea, acidosis tubular"],["warn","Alcalosis","vómitos y diuréticos"]]]
 Con gap alto, cuatro causas: láctica, cetoacidosis, tóxicos e insuficiencia renal. ~ Gap alto: láctica, ceto, tóxicos, renal
 Gap normal: diarrea o acidosis tubular. Esa sí lleva bicarbonato. ~ Gap normal: tratar con álcalis ~ FCM-UNA 2024
@@ -114,9 +134,14 @@ Con cristales de oxalato y falla renal: etilenglicol. ~ Etilenglicol: oxalato, I
 Los salicilatos hacen dos cosas a la vez: alcalosis respiratoria y acidosis metabólica. ~ Salicilatos: alcalosis resp. + acidosis metab.
 
 # 🍽️ | Esófago
-== De qué hablamos | ["steps", ["Disfagia", "Acalasia", "Reflujo y Barrett", "Los demás", "Un caso para pensar", "Reflujo: cuándo mirar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Disfagia", "Acalasia", "Reflujo y Barrett", "Y 2 temas más", "Reflujo: cuándo mirar"]]
 El esófago es un tubo de músculo que lleva la comida al estómago. Su síntoma principal es la disfagia, que es la dificultad para tragar. ~ Esófago: ¿no se mueve o está tapado?
 Puede ser porque el músculo no se mueve bien, o porque algo lo tapa. La forma de preguntar ya te da el diagnóstico. Después vemos el reflujo y su complicación, el Barrett.
+== Entenderlo a fondo | ["steps", ["Traga", "La onda empuja", "El esfínter se abre", "La comida pasa", "Se cierra para que no vuelva"]]
+Si le cuestan los sólidos y los líquidos desde el principio, el tubo está abierto, pero no se mueve: es un problema motor. ~ Sólidos y líquidos: motor
+Si primero le costó la carne, después el puré y al final el agua, el tubo se está cerrando. Si fue rápido y adelgazó, es cáncer hasta que demuestres lo contrario. ~ Sólidos y después líquidos: obstrucción
+En el reflujo, el problema es un esfínter que se abre cuando no debe. El omeprazol no evita que suba el contenido: hace que no queme. ~ IBP: quita el ácido, no el reflujo
+El Barrett es un cambio de piel. El esófago reemplaza su mucosa por una parecida a la del intestino, que tolera el ácido pero puede volverse maligna. ~ Barrett: metaplasia intestinal
 == Disfagia | ["scale",[["warn","Sólidos y líquidos","motor: acalasia"],["bad","Solo sólidos, y progresa","tumor o estenosis"],["warn","Sólidos, a veces","anillo de Schatzki"]]]
 ¿Le cuestan los líquidos desde el principio? Es motor. ¿Solo sólidos? Algo tapa. ~ Líquidos y sólidos: motor · Sólidos: obstrucción
 Con anemia ferropénica en una mujer: Plummer Vinson. ~ Membrana + ferropenia: Plummer-Vinson
@@ -142,9 +167,14 @@ Si hay signos de alarma, primero se hace una endoscopia. ~ Alarma: endoscopia
 Mallory Weiss es un rasguño. Boerhaave es que se rompió todo: dolor y aire en el cuello. ~ Boerhaave: rotura completa, enfisema subcutáneo
 
 # 🔥 | Úlcera y Helicobacter
-== De qué hablamos | ["steps", ["Duodenal o gástrica", "Helicobacter", "Los protectores", "Úlceras raras", "Un caso para pensar", "Y 2 temas más"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Duodenal o gástrica", "Helicobacter", "Los protectores", "Úlceras raras", "Y 3 temas más"]]
 Una úlcera es una herida en la pared del estómago o del duodeno. Aparece cuando el ácido le gana a la capa que protege, casi siempre por una bacteria, el Helicobacter, o por antiinflamatorios. ~ Úlcera: el ácido le gana a la defensa
 Vemos cómo se diferencian, cómo se elimina la bacteria, y qué hacer cuando la úlcera sangra o se perfora.
+== Entenderlo a fondo | ["steps", ["Ácido contra moco", "El Helicobacter daña el moco", "Los AINE también", "Gana el ácido", "Úlcera"]]
+El estómago fabrica un ácido capaz de digerir carne, y no se digiere a sí mismo porque tiene una capa de moco y bicarbonato. ~ Barrera: moco y bicarbonato
+Las prostaglandinas mantienen esa capa. Los antiinflamatorios las bloquean, y por eso causan úlceras aunque se den en inyección. No es por el contacto con el estómago. ~ AINE: ↓ prostaglandinas, por cualquier vía
+El Helicobacter sobrevive porque fabrica amoníaco y neutraliza el ácido a su alrededor. El test del aliento detecta justamente eso. ~ Ureasa: base del test del aliento
+Antes de hacer ese test hay que suspender el omeprazol dos semanas y los antibióticos cuatro, porque esconden a la bacteria y sale falsamente negativo. ~ Suspender IBP 2 semanas, antibióticos 4
 == Duodenal o gástrica | ["scale",[["ok","Duodenal","duele en ayunas y de noche, calma al comer"],["bad","Gástrica","duele al comer; biopsia siempre"]]]
 La duodenal te despierta de noche y mejora comiendo. ~ Duodenal: 90 min–3 h después de comer, nocturna
 La úlcera del estómago siempre se biopsia, porque puede ser un cáncer. ~ Gástrica: biopsiar
@@ -170,9 +200,14 @@ La triple es con amoxicilina y claritromicina. Si es alérgico, metronidazol. ~ 
 Dolor de puñalada y abdomen en tabla: placa de pie. Aire bajo el diafragma, cirugía. ~ Neumoperitoneo: cirugía
 
 # 🌾 | Malabsorción
-== De qué hablamos | ["steps", ["Celíaca del adulto", "Las otras", "Dónde se absorbe", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Celíaca del adulto", "Las otras", "Dónde se absorbe", "Un caso para pensar"]]
 En la malabsorción, el paciente come pero el intestino no absorbe. Adelgaza, tiene diarrea con grasa, y le faltan vitaminas y hierro. ~ Malabsorción: come, pero no aprovecha
 La causa más conocida es la celíaca. Vemos cómo se confirma en el adulto, qué otras enfermedades lo hacen, y qué se absorbe en cada tramo del intestino.
+== Entenderlo a fondo | ["steps", ["Digerir: páncreas y bilis", "Absorber: vellosidades", "Transportar: linfa", "Falla uno: diarrea con grasa"]]
+Para aprovechar la comida hacen falta tres pasos. El páncreas y la bilis la deshacen, el intestino la absorbe, y los vasos linfáticos se la llevan. ~ Digerir, absorber, transportar
+La grasa es la más difícil, y por eso es lo primero que se pierde. La materia fecal flota, brilla y huele fuerte. ~ Esteatorrea
+Con la grasa se van las vitaminas que se disuelven en ella: A, D, E y K. Por eso puede haber huesos débiles, mala visión de noche o sangrados. ~ Déficit de A, D, E y K
+Cada tramo absorbe lo suyo. El duodeno, el hierro. El íleon terminal, la vitamina B doce y las sales biliares. Según lo que falta, sabés dónde está el daño. ~ Duodeno: hierro · Íleon: B12
 == Celíaca del adulto | ["cards",[["🔬","Biopsia: necesaria"],["🧬","Sin DQ2 ni DQ8: descartada"],["🖐️","Dermatitis herpetiforme"],["🎗️","Riesgo: linfoma"]]]
 En el adulto se necesita la biopsia. ~ Biopsia de intestino delgado ~ Conarem 2018
 Se asocia a dermatitis herpetiforme, que responde a dapsona. ~ Dermatitis herpetiforme ~ Conarem 2024
@@ -191,9 +226,14 @@ Si no fueran celíacas las serologías, HLA negativo la descarta. ~ HLA-DQ2/DQ8 
 Si después de años bien vuelve a perder peso, pensá en linfoma. ~ Recae con dieta estricta: linfoma
 
 # 🌀 | Crohn, colitis ulcerosa e intestino irritable
-== De qué hablamos | ["steps", ["Colitis ulcerosa", "Crohn", "Fuera del intestino", "Cáncer", "Intestino irritable", "Y 2 temas más"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Colitis ulcerosa", "Crohn", "Fuera del intestino", "Cáncer", "Y 3 temas más"]]
 La enfermedad inflamatoria intestinal es una inflamación que dura toda la vida, con épocas malas y buenas. Tiene dos formas: la colitis ulcerosa y la enfermedad de Crohn. ~ EII: inflamación crónica del intestino
 Se parecen, pero se comportan distinto, y todo el examen gira en compararlas. Al final vemos el intestino irritable, que duele pero no tiene inflamación.
+== Entenderlo a fondo | ["steps", ["Bacterias del intestino", "Defensas que no se calman", "Inflamación por años", "Brotes", "Riesgo de cáncer"]]
+El intestino convive con millones de bacterias, y normalmente las tolera. En estas enfermedades, las defensas las atacan como si fueran enemigas. ~ Pérdida de tolerancia a la flora
+En la ulcerosa se inflama solo la capa de adentro, por eso sangra pero no hace fístulas. En el Crohn se inflama toda la pared, y por eso la perfora y la une con otros órganos. ~ Ulcerosa: mucosa · Crohn: toda la pared
+El tratamiento tiene dos momentos. El corticoide apaga el brote, pero no sirve para mantener. Para eso están la mesalazina, los inmunosupresores y los biológicos. ~ Corticoide: brote, no mantenimiento
+En el intestino irritable, los estudios son normales. El dolor es real, y se debe a un intestino más sensible. Si despierta de noche o sangra, no es irritable. ~ Irritable: sin alarma, estudios normales
 == Colitis ulcerosa | ["gut","cu"]
 Empieza en el recto y sube sin saltearse nada. Solo mucosa. ~ Continua desde el recto ~ Conarem 2025
 En la biopsia, neutrófilos, linfocitos y macrófagos. ~ Infiltrado mixto; abscesos de criptas ~ FCM-UNA 2021
@@ -220,9 +260,14 @@ Por eso en el Crohn se corta lo mínimo. ~ Crohn: resección mínima
 Antes de un anti T N F: tuberculosis y hepatitis B. ~ Antes de anti-TNF: PPD/IGRA y HBsAg
 
 # 🦠 | Hepatitis virales
-== De qué hablamos | ["steps", ["Quién es quién", "Leer la B", "B y C crónicas", "Un caso para pensar", "La ventana", "Me pinché"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Quién es quién", "Leer la B", "B y C crónicas", "Y 2 temas más", "Me pinché"]]
 Hay cinco virus que inflaman el hígado, y se nombran con letras. Dos se contagian por la boca, con agua o comida, y no se hacen crónicos en la persona sana. Los otros van por la sangre y pueden quedarse años. ~ Hepatitis viral: 5 virus, 2 formas de contagio
 Lo más difícil es leer los análisis de la hepatitis B. Lo vemos paso a paso.
+== Entenderlo a fondo | ["steps", ["El virus entra al hígado", "No lo mata", "Las defensas atacan esas células", "Se inflama", "Se cura o se cronifica"]]
+El virus casi no lastima la célula. Lo que la destruye es la respuesta del propio cuerpo. Por eso, el que reacciona fuerte se pone amarillo pero suele curarse. ~ El daño lo hace la respuesta inmune
+El bebé casi no reacciona, y por eso, si se contagia al nacer, nueve de cada diez quedan crónicos. En el adulto pasa al revés. ~ Al nacer: 90 % crónico · Adulto: <5 %
+Para leer la B, pensá así: el antígeno de superficie es el virus presente, y el anticuerpo contra la superficie es la protección. No suelen estar juntos. ~ HBsAg: infectado · Anti-HBs: protegido
+El anticuerpo contra el core dice que tuvo contacto con el virus de verdad. La vacuna no lo genera, y así separás al vacunado del curado. ~ Anti-HBc: contacto real, no vacuna
 == Quién es quién | ["scale",[["ok","A y E","por agua y alimentos; no se hacen crónicas"],["bad","B","sexo, sangre, parto; es ADN"],["bad","C","sangre; casi siempre crónica"],["warn","D","necesita a la B"]]]
 A y E entran por la boca. B, C y D, por sangre. ~ A y E: fecal-oral · B, C, D: sangre
 En la B, preguntá por la vida sexual. ~ Hepatitis aguda: actividad sexual ~ Conarem 2019
@@ -249,9 +294,14 @@ Si estás vacunado y con anticuerpos, la B no te preocupa. ~ Anti-HBs ≥10: pro
 En la embarazada, la E es la más peligrosa. ~ Hepatitis E: grave en el embarazo
 
 # ☠️ | Tóxicos, autoinmune y Gilbert
-== De qué hablamos | ["steps", ["Dos formas de dañar", "Paracetamol", "Autoinmune y Gilbert", "Un caso para pensar", "Mirá el patrón", "Wilson y hierro"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Dos formas de dañar", "Paracetamol", "Autoinmune y Gilbert", "Y 2 temas más", "Wilson y hierro"]]
 No toda hepatitis es por un virus. El hígado también se daña por remedios, por las propias defensas, o por metales que se acumulan. ~ Hígado dañado sin virus
 El remedio más importante es el paracetamol, porque tiene antídoto. Al final vemos el síndrome de Gilbert, que pone amarillo al paciente pero no es una enfermedad.
+== Entenderlo a fondo | ["steps", ["El hígado procesa el remedio", "Sale un producto tóxico", "El glutatión lo neutraliza", "Se agota", "Mueren las células"]]
+El paracetamol es seguro en dosis normales, porque el glutatión limpia el poquito de tóxico que se forma. ~ Glutatión: neutraliza el tóxico
+En una sobredosis, el glutatión se termina, y el tóxico destruye la célula. La acetilcisteína repone ese glutatión, y por eso es el antídoto. ~ Acetilcisteína: repone glutatión
+El peligro es que el primer día el paciente se siente bien. Cuando aparecen los síntomas, el hígado ya está dañado. No esperes a que esté mal para tratarlo. ~ Primer día: engañosamente bien
+En el Gilbert, la enzima trabaja más lento. Con ayuno, fiebre o cansancio, sube la bilirrubina indirecta, y se pone un poco amarillo. No hay nada que tratar. ~ Gilbert: ↑ indirecta con ayuno; benigno
 == Dos formas de dañar | ["scale",[["bad","Directa","depende de la dosis: paracetamol, tetracloruro"],["warn","Idiosincrásica","impredecible: amoxicilina-clavulánico"]]]
 El ejemplo clásico de tóxico directo del hígado es el tetracloruro de carbono. ~ Directo: tetracloruro de carbono ~ Conarem 2023
 Si el paciente se pone amarillo, el daño del remedio es grave. ~ Ictericia: hepatotoxicidad grave ~ Conarem 2021
@@ -276,9 +326,14 @@ Joven con hígado enfermo y movimientos raros: Wilson. ~ Wilson: Kayser-Fleische
 Diabético bronceado con artritis: hemocromatosis. Se trata con sangrías. ~ Hemocromatosis: HFE, flebotomías
 
 # 🍺 | Alcohol y cirrosis
-== De qué hablamos | ["steps", ["Alcohol", "Hipertensión portal", "Várices", "Ascitis infectada", "Encefalopatía", "Y 4 temas más"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Alcohol", "Hipertensión portal", "Várices", "Ascitis infectada", "Y 5 temas más"]]
 La cirrosis es el final de cualquier daño crónico del hígado, y el alcohol es una de las causas principales. El hígado se llena de cicatrices, y la sangre ya no puede atravesarlo. ~ Cirrosis: el hígado se vuelve cicatriz
 Esa sangre trabada sube la presión en la vena porta, y de ahí salen todas las complicaciones: várices, líquido en el abdomen y confusión.
+== Entenderlo a fondo | ["steps", ["Daño repetido", "Cicatriz", "La sangre no atraviesa el hígado", "Sube la presión portal", "Busca otros caminos"]]
+Toda la sangre del intestino pasa por el hígado. Si está duro, busca un desvío por las venas del esófago, que son finas y no están hechas para eso. ~ Várices: circulación colateral
+Esa presión empuja líquido al abdomen. Y como los vasos del intestino se abren, el riñón cree que falta sangre, y guarda más sal. ~ Ascitis: presión portal + retención de sodio
+El amonio que fabrica el intestino ya no se limpia, llega al cerebro y lo confunde. Suele haber un disparador: una infección, un sangrado, el estreñimiento o un sedante. ~ Encefalopatía: buscar el desencadenante
+Por eso, a todo cirrótico internado que se descompensa se le punza la ascitis. Una infección ahí puede no dar fiebre ni dolor. ~ Ascitis + descompensación: paracentesis
 == Alcohol | ["steps",["Hígado graso: >90 %","Hepatitis alcohólica","Cirrosis"]]
 La A S T es más alta que la A L T, y no pasa de cuatrocientos. ~ AST/ALT >1, <400
 Grave: prednisolona, cuarenta miligramos por día, cuatro semanas. ~ Hepatitis grave: 40 mg/día, 4 semanas ~ Conarem Sub 2023
@@ -314,9 +369,14 @@ El Child B va de siete a nueve puntos. ~ Child B: 7–9 ~ Conarem Sub 2023
 Qué dispara la encefalopatía: sangrado, infección, constipación, sedantes o potasio bajo. ~ Buscar siempre el desencadenante
 
 # 🔥 | Pancreatitis
-== De qué hablamos | ["steps", ["Aguda", "Crónica", "Un caso para pensar", "Los primeros dos días", "Gravedad y colecciones"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Aguda", "Crónica", "Un caso para pensar", "Los primeros dos días", "Gravedad y colecciones"]]
 El páncreas fabrica enzimas para digerir la comida. En la pancreatitis, esas enzimas se activan antes de tiempo y lo digieren a él. Las dos causas principales son las piedras de la vesícula y el alcohol. ~ Pancreatitis: el páncreas se digiere a sí mismo
 Vemos cómo se diagnostica, qué se hace en las primeras horas, y en qué se diferencia de la forma crónica.
+== Entenderlo a fondo | ["steps", ["Se activan las enzimas", "Digieren el páncreas", "Se inflama todo el cuerpo", "Pierde líquido a los tejidos"]]
+La piedra tapa la salida, o el alcohol daña las células, y las enzimas se activan adentro en vez de activarse en el intestino. ~ Activación prematura de la tripsina
+La inflamación abre los vasos, y el paciente pierde litros hacia los tejidos. Por eso lo más importante del primer día es el líquido, con control, sin exagerar. ~ Primer día: reposición con Ringer lactato, controlada
+El número de la lipasa sirve para diagnosticar, no para saber la gravedad. Una muy alta puede ser una pancreatitis leve. ~ Lipasa: no mide gravedad
+La gravedad la marcan los órganos: si fallan el pulmón, el riñón o la presión por más de dos días, es grave. ~ Grave: falla orgánica >48 h
 == Aguda | ["scale",[["warn","Causas","1.º cálculos, 2.º alcohol"],["ok","Diagnóstico","dolor + lipasa ×3"],["bad","Grave","falla de órgano >48 h"]]]
 Dolor en cinturón, con lipasa más del triple. ~ Lipasa >3 veces: la más específica ~ Conarem 2026
 Grave es si la falla de órgano dura más de cuarenta y ocho horas. ~ Grave: falla persistente >48 h

@@ -22,9 +22,14 @@ Y la creatinina baja a cero coma cinco. ~ Creatinina: 0,5 mg/100 mL ~ Conarem 20
 Ese fue el resumen. Elegí la clase que más te cueste y la vemos tranqui.
 
 # 📖 | Definiciones que toman
-== De qué hablamos | ["steps", ["El tiempo", "El peso", "Muerte del bebé", "Los denominadores", "Y 3 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El tiempo", "El peso", "Muerte del bebé", "Y 4 temas más", "Un caso para pensar"]]
 Esta clase es de definiciones: aborto, parto prematuro, mortalidad neonatal, muerte materna. Parece aburrida, pero son preguntas seguras, porque se contestan con un número o una palabra exacta. ~ Definiciones exactas = puntos seguros
 Vamos en orden: primero los tiempos del embarazo, después los pesos, y al final las tasas y contra qué se calculan.
+== Entenderlo a fondo | ["steps", ["¿Cuántas semanas?", "¿Cuánto pesa?", "¿Nació vivo?", "¿Cuántos días vivió?", "Ahí está el nombre"]]
+Las definiciones existen para poder comparar países. Si cada uno contara distinto, los números no servirían. ~ Definir para comparar
+Antes de las veintidós semanas se llama aborto. Después, si nace sin vida, es una muerte fetal. ~ Aborto: <22 semanas o <500 g
+En la muerte materna importan dos cosas: que haya pasado durante el embarazo o hasta los cuarenta y dos días, y que tenga relación. Un accidente no cuenta. ~ Hasta 42 días; excluye accidentes
+Directa es por el embarazo mismo, como una hemorragia. Indirecta, por una enfermedad que el embarazo empeoró, como una del corazón. ~ Directa: obstétrica · Indirecta: previa agravada
 == El tiempo | ["time",[["Menos de 20 semanas","aborto, o menos de 500 g"],["Menos de 37","pretérmino"],["37 a 42","a término"],["Más de 42","postérmino"]]]
 La línea que separa aborto de nacimiento son veinte semanas, o quinientos gramos. ~ Aborto: ≤20 semanas o <500 g
 Pretérmino es antes de las treinta y siete. Postérmino, después de las cuarenta y dos cumplidas. ~ Pretérmino <37 · Término 37–42 · Postérmino >42
@@ -53,9 +58,14 @@ Indirecta. ~ Muerte materna indirecta
 Si hubiera sido una hemorragia del parto, directa. Un choque de autos, no materna. ~ Hemorragia: directa ~ Conarem 2021
 
 # 🧍‍♀️ | Pared abdominal y periné
-== De qué hablamos | ["steps", ["La pared", "Los niveles", "Vulva y vagina", "Músculos", "Y 3 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "La pared", "Los niveles", "Vulva y vagina", "Y 4 temas más", "Un caso para pensar"]]
 Para operar una cesárea, poner una anestesia o reparar un desgarro, hay que conocer las capas y los nervios de la pared del abdomen y del periné. ~ Anatomía que se usa al operar y al anestesiar
 Vamos de afuera hacia adentro: la pared, después qué nervio da sensibilidad a cada zona, y al final los músculos del piso de la pelvis.
+== Entenderlo a fondo | ["steps", ["Piel y grasa", "Fascia", "Músculo", "Peritoneo", "Abajo: el periné sostiene"]]
+La fascia es lo que da la fuerza. Si se cierra mal, aparece una hernia. La piel es solo la terminación. ~ Resistencia: la fascia
+Arriba de la línea arqueada, el músculo recto tiene fascia por delante y por detrás. Debajo, solo por delante. ~ Línea arqueada: sin hoja posterior
+El cuerpo perineal es el nudo donde se juntan los músculos del piso. Si se rompe y no se repara, después hay prolapso e incontinencia. ~ Cuerpo perineal: punto de unión
+Por eso, después de cada parto hay que revisar con buena luz, y hacer un tacto rectal, para no dejar pasar un desgarro del esfínter. ~ Tacto rectal: buscar desgarro de 3.º–4.º grado
 == La pared | ["layers",["Piel: líneas de Langer transversales","Camper: grasa","Scarpa: membranosa","Aponeurosis y músculos rectos","Peritoneo"]]
 De afuera hacia adentro: piel, Camper que es grasa, Scarpa que es membranosa, y después músculo. ~ Camper: grasa · Scarpa: membrana
 Pfannenstiel sigue las líneas de Langer, por eso deja mejor cicatriz. ~ Pfannenstiel: sigue a Langer, mejor estética
@@ -87,9 +97,14 @@ En la cesárea se toca el peritoneo, y eso duele más arriba. ~ Peritoneo: neces
 Hay que subirla hasta T cuatro, a la altura de los pezones. ~ Cesárea: T4 (pezones)
 
 # 🌸 | Útero, trompas y ovarios
-== De qué hablamos | ["steps", ["El conjunto", "Los ligamentos", "Las arterias", "Signos de embarazo", "Y 4 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El conjunto", "Los ligamentos", "Las arterias", "Y 5 temas más", "Un caso para pensar"]]
 Ahora vamos a los órganos de adentro: el útero, las trompas y los ovarios, con los ligamentos que los sostienen y las arterias que los alimentan. ~ Órganos internos y sus vecinos peligrosos
 Lo más importante es saber qué pasa cerca de qué, sobre todo el uréter, que es lo que se lesiona en una operación. Al final vemos la pelvis ósea.
+== Entenderlo a fondo | ["steps", ["Ovario: óvulos y hormonas", "Trompa: encuentro", "Útero: nido", "Cuello: puerta", "Ligamentos: sostén y vasos"]]
+El óvulo se fecunda en la ampolla de la trompa, y tarda casi una semana en llegar al útero. Si algo lo demora, se implanta en el camino. ~ Ampolla: fecundación y ectópico
+La sangre llega por dos lados: la uterina, que viene de la ilíaca interna, y la ovárica, que viene directo de la aorta. ~ Uterina: hipogástrica · Ovárica: aorta
+Por eso, al ligar la uterina para parar un sangrado, el útero no se muere. ~ Doble irrigación: ligadura segura
+El ligamento que de verdad sostiene es el cardinal, junto con el uterosacro. El redondo casi no sostiene. ~ Sostén: cardinal y uterosacro
 == El conjunto | ["uterus","anat"]
 El útero es como una pera: arriba el cuerpo, abajo el cuello, y en el medio, el istmo. ~ Cuerpo + istmo + cérvix
 En el embarazo crece por hipertrofia, no por hiperplasia. Esa es la trampa. ~ Crece por hipertrofia muscular ~ FCM-UNA 2022
@@ -124,9 +139,14 @@ Dolor lumbar y riñón dilatado después de sacar el útero: uréter ligado. ~ L
 Urotomografía, y liberarlo o derivarlo. ~ UroTC + reparación
 
 # 🧬 | Cómo se forma
-== De qué hablamos | ["steps", ["Dos conductos", "La línea de tiempo", "El varón", "Turner y Klinefelter", "Y 2 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Dos conductos", "La línea de tiempo", "El varón", "Y 3 temas más", "Un caso para pensar"]]
 En las primeras semanas, todos los embriones tienen los dos juegos de conductos: los de Müller y los de Wolff. Según los genes y las hormonas, uno se desarrolla y el otro desaparece. ~ Al inicio, todos los embriones son iguales
 Si entendés ese paso, las malformaciones y los síndromes que preguntan se deducen solos.
+== Entenderlo a fondo | ["steps", ["Cromosomas deciden la gónada", "SRY: testículo", "Sin SRY: ovario", "Hormonas deciden los conductos", "Y los genitales de afuera"]]
+El camino hacia mujer es el que sigue el embrión si nadie le da otra orden. Para formar un varón hacen falta varias señales. ~ Vía femenina: por defecto
+El testículo manda dos mensajes. Uno borra los conductos de Müller, y el otro, la testosterona, conserva los de Wolff. ~ AMH: borra Müller · Testosterona: Wolff
+Los genitales de afuera necesitan una versión más fuerte, la dihidrotestosterona. Si falta la enzima que la fabrica, un varón puede nacer con aspecto de nena. ~ DHT: genitales externos; 5-α-reductasa
+Pensando en qué mensaje faltó, podés resolver cualquier caso sin memorizarlo. ~ ¿Gónada, hormona o receptor?
 == Dos conductos | ["scale",[["ok","Müller (paramesonéfrico)","trompas, útero, vagina superior"],["warn","Wolff (mesonéfrico)","vías urinarias al inicio, genital masculino"]]]
 En la mujer mandan los de Müller. Forman las trompas, el útero y la parte superior de la vagina. ~ Müller: trompas, útero, vagina superior ~ Conarem 2026
 Como el ovario tiene otro origen, en las malformaciones de Müller los ovarios suelen andar bien. ~ Defectos de Müller: ovarios normales
@@ -152,9 +172,14 @@ Vello normal, sin útero: Rokitansky. ~ Rokitansky (46,XX)
 Y mirale los riñones, porque se forman al mismo tiempo. ~ Estudiar vía urinaria
 
 # 🔀 | Malformaciones de Müller
-== De qué hablamos | ["steps", ["Himen y clítoris", "Las siete clases", "Verlas", "Unicorne", "Y 5 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Himen y clítoris", "Las siete clases", "Verlas", "Y 6 temas más", "Un caso para pensar"]]
 El útero se forma de dos tubos, los conductos de Müller, que se juntan en el medio y después borran la pared que quedó entre ellos. ~ Müller: dos tubos que se unen en uno
 Cada malformación es un paso que falló. Por eso algunas mujeres tienen medio útero, dos úteros, o un útero con un tabique en el medio.
+== Entenderlo a fondo | ["steps", ["Dos tubos que deben unirse", "No se forma uno: agenesia", "No se unen: dobles", "No se borra la pared: tabique", "Buscar el riñón"]]
+El tabicado es el que más abortos causa, porque el embrión se implanta en una pared con poca sangre. Y es el más fácil de corregir. ~ Tabicado: más abortos, histeroscopia
+El bicorne por fuera tiene una hendidura en el fondo. El tabicado por fuera es normal. Por eso hay que ver el contorno de afuera. ~ Fondo externo: los distingue
+Se ven bien con resonancia o ecografía en tres dimensiones. La histerosalpingografía muestra solo la cavidad, y no alcanza. ~ RM o eco 3D
+En el embarazo aumentan los partos prematuros y los bebés atravesados, porque hay menos espacio. ~ Prematurez y presentación anómala
 == Himen y clítoris | ["cards",[["Himen imperforado","no se canaliza la placa vaginal"],["Clítoris bífido","con extrofia vesical"]]]
 El himen imperforado es una falla en la canalización de la parte de abajo de la placa vaginal. ~ Himen: falla de canalización de la placa vaginal ~ Conarem 2022
 El clítoris bífido casi siempre viene con extrofia vesical. ~ Clítoris bífido: extrofia vesical ~ Conarem Sub 2022
@@ -193,9 +218,14 @@ El embrión se implanta en una pared con poca sangre, y se pierde. ~ Tabique mal
 Histeroscopia, y se corta el tabique. ~ Resección histeroscópica
 
 # 🤰 | Embarazo: útero, mamas y piel
-== De qué hablamos | ["steps", ["El útero", "Ovario", "Vagina y mamas", "Piel", "Y 3 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El útero", "Ovario", "Vagina y mamas", "Y 4 temas más", "Un caso para pensar"]]
 En el embarazo, el cuerpo de la madre cambia por completo, y muchos de esos cambios parecen enfermedades. Hay que conocerlos para no tratar lo que es normal. ~ El embarazo cambia el cuerpo: esto es lo normal
 Empezamos por lo que más se nota: cuánto crece el útero, qué hace el ovario, y qué pasa con las mamas y la piel.
+== Entenderlo a fondo | ["steps", ["Suben las hormonas", "Las fibras del útero crecen", "Le llega más sangre", "Las mamas se preparan", "La piel se oscurece"]]
+El útero casi no fabrica células nuevas. Las que tiene se estiran y engordan. Así pasa de setenta gramos a más de un kilo. ~ Hipertrofia más que hiperplasia
+Las contracciones de Braxton Hicks son irregulares, no duelen, y no abren el cuello. Las del parto aumentan y no se van con reposo. ~ Braxton Hicks: irregulares, sin cambios del cuello
+El cuello se ablanda y se pone azulado porque tiene mucha más sangre. Son signos clásicos: Hegar, Goodell y Chadwick. ~ Hegar: istmo · Goodell: cuello · Chadwick: azul
+El flujo aumenta y es normal si es blanco y no pica ni huele. ~ Leucorrea fisiológica
 == El útero | ["bars",[["Sin embarazo",70,"70 g"],["Al término",1100,"1.100 g"]]]
 Pasa de setenta gramos a más de un kilo. ~ De 70 a 1.100 g
 Las primeras doce semanas crece por estrógenos. Después, por la presión del contenido. ~ Hasta la semana 12: estrógenos; luego, presión
@@ -227,9 +257,14 @@ Progesterona, hasta la semana diez. ~ Progesterona hasta la semana 10
 Si fuera en la semana catorce, no haría falta. ~ Después de la 10: no necesaria
 
 # ⚖️ | Embarazo: metabolismo
-== De qué hablamos | ["steps", ["Peso y agua", "El azúcar", "Las grasas", "Las hormonas de la grasa", "Y 3 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Peso y agua", "El azúcar", "Las grasas", "Y 4 temas más", "Un caso para pensar"]]
 Durante el embarazo, el metabolismo de la madre se reorganiza con un solo objetivo: que al bebé nunca le falte glucosa. ~ La madre ahorra azúcar para el bebé
 Para eso, el cuerpo de la madre se vuelve resistente a la insulina. Cuando esa resistencia es demasiada, aparece la diabetes gestacional.
+== Entenderlo a fondo | ["steps", ["Primera mitad: guardar", "Segunda mitad: soltar", "La placenta frena la insulina", "El azúcar va al bebé", "La madre usa grasa"]]
+En la primera mitad, la madre ahorra: come y guarda grasa. En la segunda, empieza a gastar, porque el bebé crece rápido. ~ Anabólica → catabólica
+El azúcar pasa al bebé, y la insulina no. Si la madre tiene el azúcar alta, el bebé fabrica su propia insulina, y crece de más. ~ La insulina no cruza: macrosomía
+Por eso el estudio de diabetes se hace entre las semanas veinticuatro y veintiocho, que es cuando la placenta más frena la insulina. ~ Tamizaje: semanas 24–28
+Comer por dos es un mito. En el primer trimestre no necesita casi nada extra. ~ Extra: 0 · 340 · 450 kcal por trimestre
 == Peso y agua | ["cards",[["12,5 kg","aumento promedio"],["6,5 L","agua extra"],["+20 %","metabolismo basal"]]]
 El aumento promedio es de doce kilos y medio. ~ Aumento promedio: 12,5 kg
 Retiene unos seis litros y medio de agua, por eso el edema de tobillos a la tarde. ~ Agua extra: 6,5 L; osmolaridad −10
@@ -257,9 +292,14 @@ Le cortaron el azúcar con el cordón, pero la insulina sigue alta. ~ Hipoglucem
 Pecho temprano, y glucosa si está bajo. ~ Alimentar pronto; glucosa IV si hace falta
 
 # 🩸 | Embarazo: sangre y defensas
-== De qué hablamos | ["steps", ["Volumen", "Anemia", "Coagulación", "Defensas", "Y 2 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Volumen", "Anemia", "Coagulación", "Y 3 temas más", "Un caso para pensar"]]
 La embarazada tiene casi la mitad más de sangre que antes. La necesita para alimentar la placenta y para soportar lo que va a perder en el parto. ~ Más sangre, más diluida y coagula más
 Eso cambia los análisis: baja la hemoglobina, suben los glóbulos blancos y sube la coagulación. Vemos qué valores son normales y cuáles no.
+== Entenderlo a fondo | ["steps", ["Aumenta el plasma", "Aumentan los glóbulos, pero menos", "La sangre se diluye", "Coagula más", "Lista para el parto"]]
+El plasma sube cerca de la mitad, y los glóbulos un cuarto. Por eso baja la hemoglobina, aunque tenga más sangre que antes. ~ Plasma +45 % · Glóbulos +20–30 %
+Que esté más diluida es bueno: circula mejor por la placenta. Preocupa más una hemoglobina muy alta que una un poco baja. ~ Hb >13,2: riesgo placentario
+El hierro hace falta sobre todo en la segunda mitad, y ninguna dieta alcanza. Por eso se da a todas. ~ Hierro total: ≈1.000 mg
+Las defensas no se apagan: cambian. Toleran al bebé, pero responden peor a la gripe y a algunas infecciones. Por eso se vacuna. ~ Vacunar: influenza y dTpa
 == Volumen | ["cards",[["⬆️⬆️","Plasma: sube mucho"],["⬆️","Glóbulos rojos: suben menos"],["=","Sangre más diluida"]]]
 La sangre aumenta de cuarenta a cuarenta y cinco por ciento, hacia las treinta y dos semanas. ~ +40–45 % a las 32–34 semanas ~ Conarem 2026
 Pero sube más el plasma que los glóbulos rojos. ~ Más plasma que eritrocitos (+450 mL)
@@ -289,9 +329,14 @@ Trece mil quinientos leucocitos: normal en el embarazo. ~ Leucocitos hasta 15.00
 La tranquilizás, y seguís con el hierro de siempre. ~ Continuar hierro preventivo
 
 # ❤️ | Embarazo: corazón y pulmón
-== De qué hablamos | ["steps", ["El corazón", "La presión", "Boca arriba", "El pulmón", "Y 3 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El corazón", "La presión", "Boca arriba", "Y 4 temas más", "Un caso para pensar"]]
 El corazón de la embarazada tiene que mover mucha más sangre, y el útero que crece empuja al diafragma hacia arriba. Por eso cambian el pulso, la presión y la respiración. ~ Corazón más rápido, presión más baja
 Vemos qué es normal, por qué se marea acostada boca arriba, y en qué momento corre más peligro una mujer con el corazón enfermo.
+== Entenderlo a fondo | ["steps", ["Los vasos se relajan", "Baja la presión", "El corazón late más y expulsa más", "Respira más hondo", "Más oxígeno para el bebé"]]
+La progesterona relaja las arterias. Entonces la presión baja a mitad del embarazo, y vuelve al nivel de antes al final. ~ Mínima: 2.º trimestre
+Una presión de ciento treinta, que en otra persona no dice nada, puede ser un aviso si antes tenía cien. ~ Comparar con su presión previa
+Ella respira más hondo y no más rápido. Si respira rápido, no le eches la culpa al embarazo. ~ ↑ volumen corriente; FR casi igual
+Una enferma del corazón corre más peligro en tres momentos: cerca de la semana treinta y dos, en el parto, y justo después. ~ Críticos: 28–32 s, parto, puerperio inmediato
 == El corazón | ["heart",{"hi":["lv"]}]
 El gasto cardíaco sube desde el principio, y el pulso, unos diez latidos. ~ Gasto cardíaco alto; pulso +10
 La punta se corre al costado, así que en la placa se ve más grande sin estar enfermo. ~ Silueta más grande; eje un poco a la izquierda
@@ -318,9 +363,14 @@ Ponela de costado, a la izquierda. Se le pasa en segundos. ~ Decúbito lateral i
 Y en una reanimación, corré el útero a la izquierda. ~ En el paro: desplazar el útero a la izquierda
 
 # 🫘 | Embarazo: riñón, hígado y digestivo
-== De qué hablamos | ["steps", ["Riñón", "Uréteres", "Digestivo", "Hígado", "Y 3 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Riñón", "Uréteres", "Digestivo", "Y 4 temas más", "Un caso para pensar"]]
 El riñón de la embarazada filtra mucho más que antes. Por eso, una creatinina que en otra persona sería normal, en ella puede ser señal de enfermedad. ~ El riñón filtra más: los valores normales bajan
 Vemos también por qué se dilatan los uréteres, por qué tiene acidez, y qué valores del hígado cambian y cuáles no deberían cambiar.
+== Entenderlo a fondo | ["steps", ["El riñón filtra más", "Baja la creatinina", "El uréter se dilata", "El intestino va lento", "El hígado cambia los análisis"]]
+Como filtra la mitad más, su creatinina baja. Un valor de cero coma nueve, que parece normal, en ella ya es alto. ~ Creatinina ≥0,9: anormal
+Perder un poco de azúcar por la orina puede ser normal. Perder proteínas, no. ~ Glucosuria: posible · Proteinuria >300 mg: no
+Como la orina queda quieta, una bacteria sin síntomas puede llegar al riñón. Por eso a la embarazada sí se le trata. ~ Bacteriuria asintomática: tratar
+La fosfatasa alcalina sube por la placenta. Las transaminasas no suben. Si están altas, buscá una enfermedad. ~ FA ↑: placenta · Transaminasas altas: patológico
 == Riñón | ["bars",[["No embarazada",0.7,"0,7"],["Embarazada",0.5,"0,5"],["Sospechar",0.9,"0,9"]]]
 El riñón filtra más, así que la creatinina baja de cero coma siete a cero coma cinco. ~ Creatinina: 0,5 mg/100 mL ~ Conarem 2025
 Un cero coma nueve, que parece normal, ya es sospechoso. ~ ≥0,9: sospechar enfermedad renal
@@ -348,9 +398,14 @@ Cero coma nueve es casi el doble. ~ 0,9: casi el doble de lo esperado
 Con esa presión, buscá preeclampsia: proteínas en orina, plaquetas y transaminasas. ~ HTA + creatinina alta: preeclampsia
 
 # 🦋 | Embarazo: hormonas
-== De qué hablamos | ["steps", ["Hipófisis", "Tiroides", "Calcio y suprarrenal", "Lo demás", "Y 2 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Hipófisis", "Tiroides", "Calcio y suprarrenal", "Y 3 temas más", "Un caso para pensar"]]
 En el embarazo, la placenta funciona como una glándula gigante, y todas las demás glándulas de la madre se adaptan a ella. ~ La placenta es una glándula más
 Vemos qué pasa con la hipófisis, con la tiroides y con el calcio. Lo más preguntado es la tiroides, porque la hormona del embarazo se le parece y la estimula.
+== Entenderlo a fondo | ["steps", ["hCG sostiene el cuerpo lúteo", "La placenta toma el mando", "Estimula la tiroides", "Crece la hipófisis", "Al final: prolactina y oxitocina"]]
+La h C G se parece a la T S H. Por eso, en el primer trimestre la tiroides se acelera un poco, y la T S H baja sin ser enfermedad. ~ hCG: ↓TSH en el 1.er trimestre
+El bebé no fabrica hormona tiroidea hasta la mitad del embarazo. Mientras tanto, depende de la madre para formar su cerebro. ~ Feto: depende de T4 materna
+Por eso, una mujer que toma levotiroxina tiene que subir la dosis apenas sabe que está embarazada. ~ Levotiroxina: +25–30 %
+La hipófisis crece, pero no aumenta tanto su riego. Si hay una hemorragia grande en el parto, puede morirse. Es el síndrome de Sheehan, y el primer signo es que no baja la leche. ~ Sheehan: no hay lactancia
 == Hipófisis | ["bars",[["Antes",1,"normal"],["Embarazo",2.35,"+135 %"]]]
 La hipófisis crece más del cien por ciento, por las células que producen prolactina. ~ Hipófisis: +135 %, por los lactotropos
 La prolactina llega a ser diez veces mayor al término. Es para la lactancia. ~ Prolactina: ×10 al término

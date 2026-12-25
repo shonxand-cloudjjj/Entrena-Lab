@@ -19,9 +19,14 @@ La amebiasis, causada por la Entamoeba, se trata con metronidazol. ~ Amebiasis: 
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 📏 | Medir y clasificar
-== De qué hablamos | ["steps", ["Qué índice para qué edad", "Qué significa cada una", "Los escalones", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Qué índice para qué edad", "Qué significa cada una", "Los escalones", "Un caso para pensar"]]
 Para saber si un niño está bien nutrido no alcanza con mirarlo. Se lo pesa, se lo mide, y se compara con lo esperado para su edad en una curva. ~ Nutrición: comparar al niño con su curva
 La distancia hasta lo normal se cuenta en desvíos estándar. Vemos qué curva se usa a cada edad, y qué significa estar por debajo o por encima.
+== Entenderlo a fondo | ["steps", ["Pesar y medir bien", "Marcar en la curva", "Comparar con la edad", "Contar los desvíos", "Mirar la tendencia"]]
+Un desvío estándar es una forma de decir cuánto se aleja un niño de la mayoría. Casi todos los niños sanos están entre menos dos y más dos. ~ Entre −2 y +2: 95 % de los sanos
+El peso para la talla habla del presente: si está bajo, está perdiendo peso ahora. La talla para la edad habla del pasado: si está baja, le faltó comida o salud durante mucho tiempo. ~ Peso/talla: ahora · Talla/edad: historia
+Por eso, un niño puede ser bajito y tener un peso perfecto para su altura. Fue desnutrido, y hoy ya no lo está. ~ Bajo pero armónico: secuela
+Y un solo punto no alcanza. Un niño que siempre fue menudo y sigue su línea está bien. El que cae de una línea a otra preocupa, aunque todavía esté en lo normal. ~ Lo que preocupa: cruzar carriles
 == Qué índice para qué edad | ["scale",[["ok","0 a 2 años","peso/edad, talla/edad, perímetro cefálico"],["ok","2 a 5 años","peso/talla, talla/edad, PC hasta los 3"],["ok","5 a 19 años","IMC/edad, talla/edad"]]]
 Cada edad tiene su curva. De dos a cinco años, peso para la talla. ~ 2–5 años: P/T, T/E y PC hasta los 3 ~ Conarem Sub 2025 y FCM-UNA 2026
 El perímetro cefálico se mide hasta los tres años, porque muestra cómo crece el cerebro. ~ PC: hasta los 3 años ~ Conarem 2025 y 2026
@@ -43,9 +48,14 @@ Talla en menos dos: talla baja. Cabeza normal. ~ T/E −2 a −3: talla baja
 Se dice todo junto: riesgo de desnutrición, talla baja, normocéfala. ~ Riesgo de desnutrición + talla baja + normocéfalo ~ Conarem 2025
 
 # 🐣 | Edad corregida
-== De qué hablamos | ["steps", ["A quién y cómo", "Hasta cuándo", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "A quién y cómo", "Hasta cuándo", "Un caso para pensar"]]
 Un bebé que nació dos meses antes no se puede comparar con uno que nació a tiempo, porque le faltaron esos dos meses de crecer adentro. ~ Edad corregida: descontar lo que se adelantó
 Por eso se usa la edad corregida: a su edad se le restan las semanas que se adelantó. Vemos a quién se le aplica y hasta cuándo.
+== Entenderlo a fondo | ["steps", ["Edad desde que nació", "Restar las semanas que faltaron", "Usar esa edad en la curva", "Hasta los 2 años"]]
+Un bebé que nació a las treinta y dos semanas se adelantó ocho. A los cuatro meses de vida, su edad corregida es de dos meses. ~ 4 meses, nacido a las 32 semanas: 2 meses corregidos
+Si no lo corregís, vas a decir que está desnutrido y atrasado, cuando en realidad está bien. ~ Sin corregir: falso atraso
+Se usa para el peso, la talla, la cabeza y el desarrollo. Las vacunas, en cambio, van por la edad real, porque sus defensas aprenden desde que nació. ~ Vacunas: edad cronológica
+La cabeza es la primera en alcanzar a los demás, después el peso y por último la talla. Si la cabeza crece demasiado rápido, hay que pensar en una hidrocefalia. ~ Recupera: cabeza → peso → talla
 == A quién y cómo | ["steps",["Nació antes de las 37 semanas","Y pesó menos de 2.500 gramos","40 menos semanas de gestación","Restar eso de la edad"]]
 Tienen que cumplirse las dos cosas: prematuro y menos de dos kilos y medio. ~ <37 semanas y <2.500 g ~ Conarem Sub 2025
 Un bebé de término con bajo peso no se corrige. ~ De término: edad cronológica
@@ -58,9 +68,14 @@ Seis menos dos: cuatro meses. En la curva lo ubicás en cuatro. ~ Edad corregida
 Pesó mil cuatrocientos: se corrige hasta los dos años. ~ 1.400 g: hasta los 2 años ~ Conarem 2018
 
 # 🥣 | Desnutrición grave
-== De qué hablamos | ["steps", ["Las dos caras", "Con una cinta", "El orden del tratamiento", "Vitamina A", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las dos caras", "Con una cinta", "El orden del tratamiento", "Vitamina A", "Un caso para pensar"]]
 La desnutrición grave tiene dos caras. En el marasmo, el niño es piel y hueso. En el kwashiorkor está hinchado, porque le falta proteína, y eso engaña. ~ Marasmo: flaco · Kwashiorkor: hinchado
 Lo peligroso es alimentarlo rápido, porque se puede morir por eso. El tratamiento tiene un orden, y ese orden es lo que preguntan.
+== Entenderlo a fondo | ["steps", ["El cuerpo ahorra", "Baja la insulina", "Los órganos trabajan al mínimo", "Si come mucho de golpe", "Fósforo y potasio se desploman"]]
+El niño desnutrido apagó casi todo para sobrevivir. Su corazón es chico, su riñón trabaja poco, y casi no tiene defensas. ~ Adaptación: todo reducido
+Por eso se muere de cosas que no se ven: el azúcar baja, el frío y las infecciones. Los primeros días se tratan esas tres, no el peso. ~ Primero: hipoglucemia, hipotermia, infección
+La fiebre puede faltar aunque esté muy infectado, así que se le dan antibióticos a todos. Y el hierro se espera, porque al inicio alimenta a las bacterias. ~ Antibiótico a todos; hierro recién después
+En el kwashiorkor, la hinchazón esconde lo flaco que está. Al mejorar, primero baja de peso, y eso es buena señal: está perdiendo el agua. ~ Kwashiorkor que mejora: primero baja de peso
 == Las dos caras | ["scale",[["bad","Marasmo","piel y hueso, irritable, con hambre"],["bad","Kwashiorkor","edema, apático, no quiere comer"],["bad","Mixto","las dos cosas"]]]
 El marasmo se adapta: se come su propia grasa y músculo. ~ Marasmo: falta de energía, adaptado
 El kwashiorkor no se adapta: se hincha, y el hígado se llena de grasa. ~ Kwashiorkor: edema, hígado graso
@@ -83,9 +98,14 @@ Volver atrás con la comida, y reponer. ~ Reducir aporte + reponer
 La alarma es un pulso y una respiración que suben de golpe. ~ Alerta: ↑FC y ↑FR
 
 # 👁️ | Vitamina A y D
-== De qué hablamos | ["steps", ["Vitamina A", "Vitamina D", "Dar y no pasarse", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Vitamina A", "Vitamina D", "Dar y no pasarse", "Un caso para pensar"]]
 Las vitaminas A y D se disuelven en grasa y se guardan en el cuerpo. Por eso pueden faltar, pero también pueden sobrar y ser tóxicas. ~ A: ojos y defensas · D: huesos
 La A cuida los ojos y las defensas. La D permite absorber el calcio, y si falta, los huesos del niño se ablandan: es el raquitismo.
+== Entenderlo a fondo | ["steps", ["Sol en la piel", "El hígado la transforma", "El riñón la activa", "Absorbe calcio", "Hueso duro"]]
+La vitamina D es casi una hormona. La piel la fabrica con el sol, y necesita pasar por el hígado y por el riñón para funcionar. ~ Piel → hígado (25-OH) → riñón (1,25)
+La leche materna trae poca. Por eso se les da gotas a todos los bebés, también a los que toman pecho y están sanos. ~ Suplemento: 400 UI/día
+Si falta, el hueso en crecimiento no se endurece y se dobla con el peso. Las piernas se arquean, y se engrosan las muñecas y las costillas. ~ Raquitismo: hueso blando en crecimiento
+La vitamina A mantiene sanas las superficies: el ojo, el intestino y los bronquios. Por eso, al faltar, el niño ve mal de noche y se enferma más. En el sarampión se da siempre. ~ Vitamina A: visión y epitelios; dar en sarampión
 == Vitamina A | ["time",[["Primero","ve mal de noche"],["Después","ojo seco, manchas de Bitot"],["Al final","úlcera y ceguera"]]]
 Es la primera causa de ceguera infantil evitable. ~ 1.ª causa de ceguera prevenible
 Manchas de Bitot: como espuma blanca en la conjuntiva. ~ Bitot: placas espumosas
@@ -105,9 +125,14 @@ Radiografía de muñeca: metáfisis en copa y deshilachada. ~ Rx: metáfisis en 
 Si con vitamina D no mejora, pensá en el riñón o en la forma hereditaria. ~ No responde: raquitismo hipofosfatémico
 
 # 🍊 | Vitaminas B, C y minerales
-== De qué hablamos | ["steps", ["Las B", "Biotina, folato y B12", "Vitamina C", "Zinc y yodo", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las B", "Biotina, folato y B12", "Vitamina C", "Zinc y yodo", "Un caso para pensar"]]
 Las vitaminas del grupo B, la C y los minerales se necesitan en cantidades muy chicas, pero sin ellas el cuerpo se enferma de una forma característica. ~ Cada vitamina que falta deja su huella
 El examen te describe a un niño y vos tenés que decir qué le falta. Vamos una por una, con la pista que la delata.
+== Entenderlo a fondo | ["steps", ["Enzimas que necesitan ayuda", "Falta la vitamina", "Falla ese paso", "Sufre lo que más se renueva"]]
+Las vitaminas B ayudan a sacar energía de la comida. Por eso, al faltar, sufren primero los tejidos que más gastan: los nervios, el corazón y la piel. ~ Complejo B: energía
+La tiamina, B uno, es la del que come solo arroz blanco o toma mucho alcohol. Le fallan los nervios y el corazón. ~ B1: beriberi
+El folato y la B doce sirven para copiar el A D N. Si faltan, la sangre no puede dividirse y salen glóbulos grandes. La diferencia es que solo la B doce daña los nervios. ~ Folato y B12: macrocitosis; nervios, solo B12
+La vitamina C arma el colágeno. Sin ella, sangran las encías y duelen los huesos, y el niño no quiere que lo muevan. ~ C: escorbuto
 == Las B | ["scale",[["bad","B1 tiamina","beriberi: corazón y nervios; ronquera"],["warn","B2","boca y ojos: queilosis"],["bad","B3 niacina","pelagra: diarrea, dermatitis, demencia"],["bad","B6","convulsiones del lactante; isoniazida"]]]
 Beriberi: corazón, nervios, y ronquera por el nervio laríngeo. ~ B1: beriberi, Wernicke
 Pelagra son las tres D, en pueblos que comen maíz. ~ B3: diarrea, dermatitis, demencia
@@ -128,9 +153,14 @@ La mancha en el cuello es el collar de Casal. ~ Collar de Casal: niacina
 Es pelagra, por falta de niacina. Se trata con niacina y una comida variada. ~ Pelagra: B3
 
 # 🩸 | Anemia: por dónde empezar
-== De qué hablamos | ["steps", ["El número", "El camino", "Cómo se adapta", "Las que confunden", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El número", "El camino", "Cómo se adapta", "Las que confunden", "Un caso para pensar"]]
 Anemia quiere decir que hay poca hemoglobina, que es la que lleva el oxígeno. En el niño, el valor normal cambia con la edad, así que siempre hay que mirar cuántos años tiene. ~ Anemia: poca hemoglobina para su edad
 Una vez que sabés que está anémico, el camino es siempre el mismo: primero el tamaño del glóbulo rojo, y después si la médula está respondiendo.
+== Entenderlo a fondo | ["steps", ["Hemoglobina baja", "¿Tamaño del glóbulo?", "¿Trabaja la médula?", "Fabrica poco, rompe o pierde"]]
+Todas las anemias entran en tres grupos: fabrica pocos glóbulos, los rompe, o los pierde sangrando. ~ Fabrica poco, destruye o pierde
+Los reticulocitos son glóbulos rojos recién nacidos. Si están altos, la médula trabaja bien, y el problema es que se rompen o se pierden. Si están bajos, el problema es la fábrica. ~ Reticulocitos altos: hemólisis o sangrado
+A los dos o tres meses, todos los bebés tienen una anemia normal. Dentro de la panza había poco oxígeno, y necesitaban muchos glóbulos. Al respirar, la médula se toma un descanso. ~ Anemia fisiológica: 2–3 meses
+En el prematuro baja más y antes, porque nació con menos reservas y crece más rápido. ~ Prematuro: más temprana y profunda
 == El número | ["bars",[["6–59 meses",80,"<11"],["5–11 años",85,"<11,5"],["12–14 años",92,"<12"]]]
 El corte depende de la edad: once, once y medio, doce. ~ 11 – 11,5 – 12 g/dl ~ Conarem 2024
 Los primeros tres estudios: hemograma, frotis y reticulocitos. ~ Hemograma, frotis, reticulocitos ~ Conarem Sub 2026
@@ -150,9 +180,14 @@ La leche de cabra casi no tiene folato. ~ Leche de cabra: déficit de folato ~ C
 Antes de dar folato, asegurate de que no falte B doce. El folato corrige la sangre, pero no el nervio. ~ Medir B12 antes de dar folato
 
 # 🧲 | Anemia ferropénica
-== De qué hablamos | ["steps", ["Por qué pasa", "El laboratorio", "Prevenir y tratar", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por qué pasa", "El laboratorio", "Prevenir y tratar", "Un caso para pensar"]]
 Sin hierro no se puede fabricar hemoglobina. La anemia por falta de hierro es la más frecuente en los niños, sobre todo entre los seis meses y los dos años. ~ Ferropénica: la anemia más común
 Vemos por qué aparece a esa edad, cómo se ve en el laboratorio, y cómo se previene y se trata con hierro.
+== Entenderlo a fondo | ["steps", ["Se gasta el depósito", "Baja la ferritina", "Baja el hierro en sangre", "Glóbulos chicos y pálidos", "Anemia"]]
+La falta de hierro avanza por etapas. Primero se vacía el depósito, sin ningún síntoma. La anemia es lo último que aparece. ~ Ferritina baja: primer cambio
+Eso importa, porque el hierro también hace falta en el cerebro. La falta temprana puede dejar problemas de aprendizaje, aunque después se corrija la anemia. ~ Afecta el desarrollo cerebral
+La leche de vaca tiene la culpa por tres razones: trae poco hierro, no deja absorber el de otras comidas, y hace sangrar un poquito el intestino. ~ Leche de vaca: poco hierro, lo bloquea, microsangrado
+El hierro se da lejos de la leche, y con algo que tenga vitamina C. A la semana suben los reticulocitos: así comprobás que lo está tomando y que funciona. ~ Reticulocitos suben en 7–10 días
 == Por qué pasa | ["time",[["0–6 meses","vive de las reservas"],["9–24 meses","pico: poca carne, mucha leche"],["Adolescente","crece y menstrúa"]]]
 Nace con hierro para unos cuatro a seis meses. Después depende de la comida. ~ Reservas: 4–6 meses
 La leche de vaca tiene poco hierro y hace sangrar el intestino. ~ Leche de vaca: poco hierro + microsangrado
@@ -172,9 +207,14 @@ Al mes, la hemoglobina subió un punto o más. ~ 1 mes: +1 g/dl o más
 Si no, casi siempre es que no lo toma, o sigue con tanta leche. ~ No responde: adherencia, leche, celíaca, sangrado
 
 # 🔴 | Anemias hemolíticas
-== De qué hablamos | ["steps", ["Las pistas", "Drepanocítica", "Esferocitosis y G6PD", "Parvovirus", "Talasemia mayor"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las pistas", "Drepanocítica", "Esferocitosis y G6PD", "Parvovirus", "Talasemia mayor"]]
 Un glóbulo rojo vive unos ciento veinte días. En las anemias hemolíticas se rompe mucho antes, y la médula no alcanza a reponerlos. ~ Hemolítica: los glóbulos rojos se rompen antes de tiempo
 Al romperse, sueltan bilirrubina, y el niño se pone amarillo. Vemos las pistas generales, y después cada enfermedad: la drepanocítica, la esferocitosis, el déficit de G seis P D y la talasemia.
+== Entenderlo a fondo | ["steps", ["El glóbulo se rompe", "Sale bilirrubina", "Amarillo", "El bazo crece", "La médula acelera"]]
+El glóbulo rojo puede romperse por un defecto propio, como la membrana, la enzima o la hemoglobina, o porque algo de afuera lo ataca. ~ Defecto propio o ataque externo
+En la drepanocítica, la hemoglobina se endurece cuando falta oxígeno, y el glóbulo toma forma de hoz. Se traba en los vasos, y por eso duele. ~ Drepanocitosis: se traba, dolor
+Ese niño pierde el bazo antes de los cinco años, de tantos infartos chiquitos. Queda sin defensa contra el neumococo, y por eso toma penicilina y se vacuna. ~ Asplenia funcional: penicilina + vacunas
+En el déficit de G seis P D el niño está sano, hasta que toma ciertos remedios o come habas. Ahí los glóbulos se rompen de golpe. ~ G6PD: crisis por habas, sulfas, primaquina
 == Las pistas | ["cards",[["⬆️","Reticulocitos"],["🟡","Bilirrubina indirecta"],["⬆️","LDH"],["⬇️","Haptoglobina"],["🫃","Bazo grande"]]]
 Se rompe la célula, y se derrama todo. ~ ↑Retis, ↑BI, ↑LDH, ↓haptoglobina
 Coombs positivo, autoinmune. Negativo, mirá la forma. ~ Coombs: separa la inmune
@@ -195,9 +235,14 @@ Vive de transfusiones, y el hierro acumulado daña el corazón. ~ Transfusión +
 En el síndrome urémico hemolítico, esquistocitos y plaquetas bajas. ~ SHU: esquistocitos + trombocitopenia ~ Conarem Sub 2025
 
 # 🪱 | Gusanos del intestino
-== De qué hablamos | ["steps", ["Ascaris", "Los que entran por la piel", "Oxiuros y Trichuris", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Ascaris", "Los que entran por la piel", "Oxiuros y Trichuris", "Un caso para pensar"]]
 Los gusanos intestinales son muy comunes donde faltan agua limpia y baños. Algunos entran por la boca, y otros atraviesan la piel de los pies descalzos. ~ Helmintos: gusanos que viven en el intestino
 Cada uno tiene un síntoma que lo delata. Vemos cuál es, y con qué se trata.
+== Entenderlo a fondo | ["steps", ["Huevo en la tierra o las manos", "Entra por boca o por la piel", "Algunos pasan por el pulmón", "Llegan al intestino", "Ponen huevos"]]
+Cada gusano tiene su viaje, y ese viaje explica los síntomas. El Ascaris pasa por el pulmón, y puede dar tos y silbidos antes de llegar al intestino. ~ Löffler: tos con eosinófilos
+La uncinaria entra por la piel del pie descalzo, se agarra del intestino, y chupa sangre. Por eso causa anemia. ~ Uncinarias: anemia ferropénica
+El Strongyloides es el único que se multiplica dentro de la persona. Puede quedarse décadas, y si le dan corticoides, invade todo el cuerpo. ~ Strongyloides: autoinfección; peligro con corticoides
+El oxiuro pone los huevos de noche, alrededor del ano. Por eso pica a esa hora, y se busca con una cinta adhesiva a la mañana, y no en la materia fecal. ~ Oxiuros: test de la cinta; tratar a toda la familia
 == Ascaris | ["steps",["Traga los huevos","La larva pasa por el pulmón","Vuelve y crece en el intestino","Muchos: se hace un ovillo"]]
 En el pulmón da tos con eosinófilos. En el intestino, puede tapar. ~ Löffler → obstrucción ~ Conarem 2023 y 2024
 También se mete en la vía biliar. ~ Obstrucción intestinal o biliar ~ FCM-UNA 2023
@@ -219,9 +264,14 @@ Cuidado: al matarlos todos juntos se puede tapar peor. ~ Albendazol en obstrucci
 Ayuno, sonda, suero y piperazina. Si hay peritonitis, cirugía. ~ Sonda + hidratación + piperazina
 
 # 🔬 | Protozoos y tejidos
-== De qué hablamos | ["steps", ["Ameba y Giardia", "Toxocara", "Taenia solium"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Ameba y Giardia", "Toxocara", "Taenia solium"]]
 Ahora vemos parásitos distintos a los gusanos comunes. Los protozoos son de una sola célula y dan diarrea. Otros salen del intestino y se instalan en el ojo, el hígado o el cerebro. ~ Protozoos: una célula · Otros viajan a los tejidos
 Lo importante es reconocer qué cuadro da cada uno, porque el tratamiento cambia.
+== Entenderlo a fondo | ["steps", ["Agua o comida con quistes", "Se abren en el intestino", "Unos se pegan", "Otros invaden", "Pueden llegar al hígado"]]
+La Giardia tapiza el intestino delgado y no deja absorber la grasa. No invade, y por eso no hay sangre ni fiebre. ~ Giardia: malabsorción sin sangre
+La ameba sí invade: hace úlceras en el colon, sangra, y puede viajar por la sangre y formar un absceso en el hígado. ~ Ameba: disentería, absceso hepático
+El Toxocara es un gusano del perro. En el niño se pierde, porque no es su lugar, y da vueltas por el hígado, el pulmón o el ojo. ~ Toxocara: larva migrans, eosinofilia
+Con la Taenia solium hay dos cosas distintas. Si come carne de cerdo cruda, tiene la lombriz en el intestino. Si traga los huevos, las larvas van al cerebro. ~ Carne: teniasis · Huevos: cisticercosis
 == Ameba y Giardia | ["scale",[["bad","Entamoeba","sangre y moco; absceso en el hígado"],["warn","Giardia","sin sangre, grasosa, gases, no crece"]]]
 Ameba: colon y sangre. Metronidazol, y después un amebicida luminal. ~ Metronidazol + paromomicina ~ Conarem 2021
 La Giardia vive en el duodeno, y causa materia fecal con grasa y muchos gases. ~ Diarrea, hinchazón, flatulencia ~ FCM-UNA 2024
@@ -237,9 +287,14 @@ Primera convulsión en un niño de zona rural: neurocisticercosis. ~ Neurocistic
 Albendazol con corticoide y anticonvulsivante. Primero mirá el fondo de ojo. ~ Albendazol + corticoide
 
 # 🦟 | Sarna y piojos
-== De qué hablamos | ["steps", ["Escabiosis", "Tratamiento", "Piojos"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Escabiosis", "Tratamiento", "Piojos"]]
 La sarna y los piojos son parásitos que viven en la piel y en el pelo. No son peligrosos, pero pican mucho y se contagian a toda la familia. ~ Ectoparásitos: viven sobre la piel
 Por eso el error más común es tratar solo al niño. Vemos cómo se reconocen y cómo se tratan bien.
+== Entenderlo a fondo | ["steps", ["El ácaro cava un túnel", "Deja huevos", "El cuerpo se vuelve alérgico", "Pica, sobre todo de noche", "Se contagia por contacto"]]
+En la sarna, la picazón es una alergia al parásito. Por eso tarda semanas en aparecer la primera vez, y sigue unas semanas más después de curarse. ~ Prurito: persiste 2–4 semanas tras tratar
+Que siga picando no quiere decir que el tratamiento falló. Repetirlo sin motivo irrita más la piel. ~ Picazón posterior: no es fracaso
+Se trata a todos los convivientes el mismo día, aunque no les pique, porque pueden estar incubándola. Y se repite a la semana, para matar lo que nació de los huevos. ~ Tratar a todos el mismo día; repetir a los 7 días
+Los piojos no saltan ni vuelan, y no tienen que ver con la suciedad. El niño puede volver a la escuela después del primer tratamiento. ~ Piojos: no excluir de la escuela
 == Escabiosis | ["cards",[["🌙","Pica de noche"],["👨‍👩‍👧","Toda la familia"],["🖐️","Entre los dedos, muñecas"],["👶","Lactante: palmas, plantas, cabeza"]]]
 Pica de noche y a todos en la casa: sarna. ~ Prurito nocturno + convivientes
 La lesión típica es el surco, que es el túnel que cava el parásito en la piel. ~ Lesión clásica: túnel o surco

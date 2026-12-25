@@ -18,9 +18,14 @@ La tríada de Whipple es la del insulinoma: síntomas de azúcar baja, azúcar b
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🟤 | Hígado: falla y cirrosis
-== De qué hablamos | ["steps", ["Child-Pugh", "Presión portal", "Falla aguda", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Child-Pugh", "Presión portal", "Falla aguda", "Un caso para pensar"]]
 El hígado fabrica proteínas, limpia la sangre y elimina tóxicos. Cuando se llena de cicatrices, es una cirrosis, y va perdiendo esas funciones de a poco. ~ El hígado deja de funcionar
 Antes de operar a un cirrótico hay que saber cuánta reserva le queda. Vemos cómo se mide, qué pasa cuando sube la presión de la vena porta, y la falla que aparece de golpe.
+== Entenderlo a fondo | ["steps", ["Hígado con cicatriz", "No fabrica albúmina ni factores", "No limpia tóxicos", "Sube la presión portal", "Riesgo al operar"]]
+El Child usa dos análisis de fábrica, albúmina y coagulación, uno de limpieza, la bilirrubina, y dos signos, la ascitis y la confusión. ~ Child: 3 análisis + 2 signos
+Operar a un Child C mata a más de la mitad. Muchas veces, lo mejor es no operar, o mejorar al paciente antes. ~ Mortalidad: A 10 % · B 30 % · C >70 %
+El TIPS es un puente que une dos venas dentro del hígado. Baja la presión y para el sangrado, pero la sangre ya no se filtra, y puede dar confusión. ~ TIPS: riesgo de encefalopatía
+En la falla aguda, el hígado estaba sano y se murió en días. Lo que mata es el edema del cerebro, y puede necesitar un trasplante urgente. ~ Falla aguda: edema cerebral
 == Child-Pugh | ["cards",[["🟡","Bilirrubina"],["🥚","Albúmina"],["🩸","INR"],["💧","Ascitis"],["🧠","Encefalopatía"]]]
 Cinco cosas, de uno a tres puntos cada una. ~ 5 variables, 1–3 puntos
 A: cinco a seis. B: siete a nueve. C: diez a quince. ~ A 5–6 · B 7–9 · C 10–15 ~ Conarem 2020
@@ -39,9 +44,14 @@ B con hipertensión portal: riesgo alto. Mejorar primero, y si se opera, laparos
 Si no tiene síntomas, no la toques. ~ Asintomático: no operar
 
 # 🫧 | Quistes, abscesos y tumores benignos
-== De qué hablamos | ["steps", ["Abscesos", "Quistes", "Tumores buenos", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Abscesos", "Quistes", "Tumores buenos", "Un caso para pensar"]]
 Con la ecografía es muy común encontrar algo en el hígado que nadie esperaba. Muchas veces es un quiste o un tumor benigno, y no hay que hacer nada. ~ Manchas en el hígado que no son cáncer
 Vemos primero las infecciones, que son los abscesos, después los quistes, incluido el del parásito, y por último los tumores benignos: cuál se deja y cuál se opera.
+== Entenderlo a fondo | ["steps", ["Mancha en el hígado", "¿Fiebre?: absceso", "¿Agua?: quiste", "¿Contraste?: hemangioma o adenoma", "¿Cirrosis?: cáncer"]]
+El absceso por bacterias suele venir de la vía biliar o del intestino. Se drena, y se busca de dónde vino. ~ Piógeno: drenar + buscar el origen
+El de la ameba es de alguien joven, de zona endémica. Casi siempre se cura con metronidazol, sin drenarlo. ~ Amebiano: metronidazol, sin drenaje
+El quiste hidatídico no se punza sin preparación. Si se derrama puede causar una anafilaxia y sembrar el abdomen. ~ Hidatídico: albendazol antes
+El hemangioma no se biopsia, porque sangra, y no se opera porque no se transforma. El adenoma sí preocupa, porque puede romperse o volverse maligno. ~ Hemangioma: dejar · Adenoma >5 cm: operar
 == Abscesos | ["scale",[["bad","Piógeno","varios gérmenes, derecho: drenar"],["warn","Amebiano","joven, pasta de anchoa: metronidazol, sin drenar"]]]
 Los dos van más al lado derecho. ~ Lóbulo derecho ~ Conarem 2023
 En Estados Unidos, el piógeno. En el mundo, el amebiano. ~ EE. UU.: piógeno · Mundo: amebiano ~ Conarem 2025
@@ -60,9 +70,14 @@ Reanimar y embolizar. Se saca después, en frío. ~ Embolización → resección
 Y no puede volver a tomar estrógenos. ~ Suspender ACO
 
 # 🎗️ | Cáncer de hígado y vía biliar
-== De qué hablamos | ["steps", ["Hepatocarcinoma", "Metástasis", "Colangiocarcinoma", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Hepatocarcinoma", "Metástasis", "Colangiocarcinoma", "Un caso para pensar"]]
 El tumor maligno más común en el hígado es una metástasis, sobre todo del colon. El que nace en el propio hígado es el hepatocarcinoma, y casi siempre aparece sobre una cirrosis. ~ Tumores malignos del hígado y de la vía biliar
 Vemos cómo se reconoce por la forma en que toma el contraste, y qué se le ofrece. Después, el cáncer de los conductos de la bilis.
+== Entenderlo a fondo | ["steps", ["Cirrosis", "Nódulos que se regeneran", "Uno se vuelve maligno", "Se alimenta de arteria", "Brilla y se lava"]]
+El hígado sano recibe la mayor parte de su sangre de la vena porta. El tumor la recibe de la arteria. Por eso brilla primero y se apaga antes. ~ Realce arterial + lavado: diagnóstico
+A todo cirrótico se le hace una ecografía cada seis meses. Encontrarlo chico es la diferencia entre curarlo y no. ~ Ecografía cada 6 meses
+El trasplante cura dos enfermedades a la vez, el tumor y la cirrosis. Se hace si es uno de hasta cinco, o hasta tres de tres centímetros. ~ Criterios de Milán
+El colangiocarcinoma tapa la bilis. Amarillo, picazón y sin dolor. Aparece más en el que tiene colangitis esclerosante. ~ Colangiocarcinoma: ictericia indolora
 == Hepatocarcinoma | ["cards",[["🫀","Cirrosis"],["🦠","Hepatitis B sin cirrosis"],["🩻","Brilla y se lava"],["🔎","Eco cada 6 meses"]]]
 Se llena rápido y se vacía rápido: no hace falta biopsia en el cirrótico. ~ Realce arterial + lavado: diagnóstico
 Si se puede, el mejor tratamiento es sacarlo. ~ Resección ~ Conarem 2020
@@ -81,9 +96,14 @@ Con piedras la vesícula está arrugada, y no se estira. ~ Litiasis: vesícula e
 Se le pide una tomografía, y si hace falta, una ecoendoscopia. ~ TC pancreática ± ecoendoscopía
 
 # 🟢 | Vesícula
-== De qué hablamos | ["steps", ["Piedras", "Se inflama", "Se parece", "Bouveret", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Piedras", "Se inflama", "Se parece", "Bouveret", "Un caso para pensar"]]
 La vesícula guarda la bilis, y ahí pueden formarse piedras. La mayoría de la gente que las tiene no siente nada, y no se opera. ~ Vesícula: piedras que tapan
 El cólico aparece cuando una piedra tapa la salida por un rato. Si queda trabada, la vesícula se inflama, y eso es la colecistitis. Vemos esa diferencia y las formas raras.
+== Entenderlo a fondo | ["steps", ["Bilis con mucho colesterol", "Se hacen cristales", "Piedra", "Tapa el cístico: cólico", "Se queda: colecistitis"]]
+El cólico dura menos de seis horas, y después desaparece por completo. Si sigue doliendo, tiene fiebre, o el examen duele, ya es una colecistitis. ~ Cólico <6 h · Colecistitis: persiste
+El signo de Murphy es que deja de respirar cuando le apretás bajo las costillas a la derecha. La vesícula inflamada baja y choca con tu mano. ~ Murphy: detiene la inspiración
+Operar en los primeros días es mejor que esperar semanas. Está menos pegada, y el paciente no vuelve con otro ataque. ~ Colecistectomía temprana
+El paso más peligroso es confundir el colédoco con el cístico. Por eso hay que ver bien los dos tubos que entran a la vesícula antes de cortar. ~ Visión crítica de seguridad
 == Piedras | ["bili","lit"]
 Más de la mitad colesterol: piedra de colesterol. ~ Colesterol: >50 % ~ FCM-UNA 2025
 Las piedras que no dan síntomas no se operan. ~ Asintomática: observar
@@ -109,9 +129,14 @@ Las lesiones de la vía biliar son casi todas nuestras. ~ Lesión: iatrogénica 
 Por eso, la visión crítica antes de cortar. ~ Visión crítica de seguridad
 
 # 🚰 | Colédoco, colangitis y quistes
-== De qué hablamos | ["steps", ["Piedra en el colédoco", "Colangitis", "Quistes del colédoco", "Esclerosante", "Cáncer de vesícula", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Piedra en el colédoco", "Colangitis", "Quistes del colédoco", "Y 2 temas más", "Un caso para pensar"]]
 Cuando la piedra sale de la vesícula y se traba en el colédoco, que es el conducto principal, la bilis no pasa. El paciente se pone amarillo, con orina oscura. ~ La piedra en el conducto principal
 Si esa bilis detenida se infecta, es una colangitis, y es una urgencia. Vemos cómo se destapa. Después, los quistes, la colangitis esclerosante y el cáncer de vesícula.
+== Entenderlo a fondo | ["steps", ["Piedra en el colédoco", "La bilis no pasa", "Amarillo y orina oscura", "Suben bacterias", "Pasan a la sangre"]]
+La bilis detenida es un caldo de cultivo a presión. Las bacterias pasan directo a la sangre, y el paciente entra en shock en horas. ~ Colangitis: sepsis rápida
+Por eso, el antibiótico solo no alcanza. Lo que salva es destapar, y se hace por endoscopia, la CPRE. ~ Antibiótico + drenaje por CPRE
+La CPRE puede causar una pancreatitis, así que hoy no se usa para diagnosticar. Para eso está la resonancia. ~ Diagnóstico: colangiorresonancia
+Una vesícula dura y con calcio en la pared, o un pólipo de más de un centímetro, se sacan por el riesgo de cáncer. ~ Pólipo >10 mm: colecistectomía
 == Piedra en el colédoco | ["scale",[["ok","Primero","ecografía"],["ok","Duda","resonancia o ecoendoscopía"],["ok","Segura","CPRE para sacarla"]]]
 El primer estudio es la ecografía. ~ 1.º ecografía ~ Conarem 2021
 La piedra del colédoco se saca aunque no dé síntomas, a diferencia de la de la vesícula. ~ Asintomática: CPRE programada ~ Conarem 2018
@@ -138,9 +163,14 @@ C P R E en horas. Si no se puede, drenaje por la piel. ~ CPRE <12–24 h; altern
 La piedra puede esperar: alcanza con un stent. ~ Inestable: solo stent
 
 # 🔥 | Pancreatitis aguda
-== De qué hablamos | ["steps", ["Diagnóstico", "Qué tan grave", "Las colecciones", "Tratar", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Diagnóstico", "Qué tan grave", "Las colecciones", "Tratar", "Un caso para pensar"]]
 En la pancreatitis aguda, las enzimas del páncreas se activan antes de tiempo y lo inflaman. La mayoría se cura en unos días, pero una parte se complica, y puede morir. ~ Pancreatitis aguda: por piedras o alcohol
 Vemos cómo se confirma, cómo se sabe qué tan grave es, qué colecciones de líquido se forman, y por qué casi nunca se opera al principio.
+== Entenderlo a fondo | ["steps", ["Primera semana: inflamación", "Pierde líquido", "Fallan órganos", "Semanas después: necrosis", "Puede infectarse"]]
+Hay dos momentos en los que se muere. Al principio, por la falla de órganos. Más tarde, por la infección de lo que se necrosó. ~ Muerte: temprana por SIRS, tardía por infección
+La tomografía en el primer día no sirve, porque la necrosis todavía no se ve. Se pide a los tres o cuatro días si no mejora. ~ TC: a las 72–96 h
+No se da antibiótico para prevenir. Se da si hay infección demostrada. ~ Sin antibiótico profiláctico
+Y si fue por piedras, se saca la vesícula en la misma internación. Si se va sin operar, uno de cada tres vuelve. ~ Biliar leve: colecistectomía en la misma internación
 == Diagnóstico | ["bili","panc"]
 Dos de tres: dolor, enzimas tres veces, o imagen. ~ 2 de 3: dolor, amilasa/lipasa ×3, TC
 Con triglicéridos altísimos la amilasa puede dar normal. ~ Hiperlipidemia: amilasa normal ~ Conarem 2023
@@ -166,9 +196,14 @@ Meropenem, drenaje, y tratar de llegar a la cuarta semana. ~ Carbapenem + drenaj
 Uno de cada tres no necesita nada más. ~ 35 % cura solo con drenaje
 
 # 🧂 | Pancreatitis crónica
-== De qué hablamos | ["steps", ["Qué queda", "Operar", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Qué queda", "Operar", "Un caso para pensar"]]
 En la pancreatitis crónica, la inflamación se repite durante años, casi siempre por el alcohol, y el páncreas se llena de cicatrices y calcio. Eso ya no vuelve atrás. ~ Pancreatitis crónica: el páncreas se seca
 Queda dolor, no digiere las grasas, y aparece diabetes. Vemos cómo se reemplaza lo que falta, y cuándo se opera por el dolor.
+== Entenderlo a fondo | ["steps", ["Inflamación que se repite", "Fibrosis", "Se tapan los conductos", "Se pierden las enzimas", "Se pierde la insulina"]]
+El páncreas tiene mucha reserva. La grasa aparece en la materia fecal recién cuando se perdió el noventa por ciento. ~ Esteatorrea: >90 % perdido
+La diabetes de estos pacientes es difícil, porque también les falta el glucagón. Se les baja el azúcar con facilidad. ~ Diabetes frágil: falta glucagón
+Las amilasas y lipasas pueden estar normales, porque ya no queda páncreas que las fabrique. ~ Enzimas normales: no la descartan
+El dolor se debe a la presión en los conductos y al daño de los nervios. Si el conducto está dilatado, se lo abre y se lo conecta al intestino. ~ Conducto >7 mm: derivación (Puestow)
 == Qué queda | ["cards",[["😖","Dolor"],["🧈","Heces con grasa"],["🍬","Diabetes"],["🪨","Calcio en la imagen"]]]
 Las dos causas principales son el alcohol y el tabaco. ~ Alcohol + tabaco
 Cuando pierde el noventa por ciento, aparece la grasa. ~ Esteatorrea: >90 % perdido
@@ -185,9 +220,14 @@ Como el problema es la vena del bazo tapada, se cura sacando el bazo. ~ Esplenec
 Sangre por la ampolla: seudoaneurisma que sangra al conducto. ~ Hemosuccus pancreaticus: angiografía
 
 # 🎯 | Cáncer y tumores del páncreas
-== De qué hablamos | ["steps", ["Adenocarcinoma", "Neuroendocrinos", "Quistes", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Adenocarcinoma", "Neuroendocrinos", "Quistes", "Un caso para pensar"]]
 El cáncer de páncreas es de los más agresivos, porque da síntomas tarde. Si está en la cabeza del páncreas, tapa la bilis, y el paciente se pone amarillo. ~ Cáncer de páncreas y otros tumores
 Hay otros tumores que fabrican hormonas, y dan cuadros muy llamativos. Y también hay quistes, donde lo difícil es decidir cuál puede volverse cáncer.
+== Entenderlo a fondo | ["steps", ["Tumor en la cabeza", "Tapa la bilis", "Amarillo sin dolor", "Vesícula grande que se palpa", "Pérdida de peso"]]
+Una vesícula que se toca y no duele, en un paciente amarillo, es el signo de Courvoisier. Habla de un tumor y no de piedras, porque una vesícula con piedras está dura y no se estira. ~ Courvoisier: tumor
+Una diabetes nueva en un mayor delgado, o una trombosis sin causa, pueden ser el primer aviso. ~ Diabetes nueva + adelgaza: TC
+Se opera si no toma las arterias grandes. La cirugía es el Whipple, y su complicación más temida es la fuga del páncreas. ~ Resecable: Whipple
+El insulinoma da azúcar baja en ayunas. La forma de demostrarlo es un ayuno de setenta y dos horas en el hospital. ~ Insulinoma: ayuno de 72 h
 == Adenocarcinoma | ["bili","tum"]
 Los dos síntomas principales son el dolor y el color amarillo. ~ Dolor + ictericia ~ Conarem Sub 2024
 Diabetes nueva en un flaco mayor: buscalo. ~ Diabetes de reciente inicio

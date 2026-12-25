@@ -18,9 +18,14 @@ Cambió la forma de ser antes que la memoria: frontotemporal. ~ Frontotemporal: 
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # ⚡ | Convulsiones
-== De qué hablamos | ["steps", ["Tipos", "¿Desmayo o convulsión?", "El fármaco según la persona", "El estado", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Tipos", "¿Desmayo o convulsión?", "El fármaco según la persona", "El estado", "Un caso para pensar"]]
 Una convulsión es una descarga eléctrica anormal de un grupo de neuronas. Si empieza en una zona del cerebro se llama focal, y si toma los dos lados desde el inicio, generalizada. ~ Convulsión: descarga eléctrica desordenada
 Vemos cómo se diferencia de un desmayo, qué remedio conviene a cada persona, y qué se hace si la convulsión no para.
+== Entenderlo a fondo | ["steps", ["Neuronas que se disparan juntas", "Focal: una zona", "Se extiende: todo el cerebro", "Se agotan", "Queda confuso"]]
+Lo que siente al principio te dice dónde empezó. Un olor raro o un miedo súbito vienen del lóbulo temporal. Un temblor en una mano, de la zona motora. ~ El aura indica el origen
+Para separarlo de un desmayo, preguntá por el después. El desmayado se recupera en segundos. El que convulsionó queda confuso y cansado. ~ Confusión posterior: convulsión
+Una sola crisis no siempre se trata. Primero hay que buscar qué la provocó: alcohol, azúcar o sodio bajos, un remedio, una infección. ~ Primera crisis: buscar causa
+A la mujer en edad fértil se le evita el valproico, y se le da ácido fólico. ~ Mujer fértil: lamotrigina o levetiracetam
 == Tipos | ["scale",[["warn","Focal","un lado; puede estar despierto o no"],["bad","Tónico-clónica","todo el cuerpo"],["ok","Ausencia","segundos, no se cae, sin confusión"]]]
 Focal puede ser con o sin conciencia, y puede extenderse. ~ Focal: ± conciencia, puede generalizar ~ FCM-UNA 2022
 Ausencia: se apaga unos segundos, y vuelve como si nada. ~ Ausencia: sin confusión posterior ~ Conarem 2018 y Sub 2025
@@ -43,9 +48,14 @@ En esta mujer, la causa es la eclampsia. ~ PRES: eclampsia ~ Conarem Sub 2025
 Magnesio, bajar la presión y nacimiento. Suele volver a ver. ~ Magnesio + antihipertensivo + parto
 
 # 🧠 | Isquemia cerebral
-== De qué hablamos | ["steps", ["Qué arteria", "Los minutos", "La presión", "Después", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Qué arteria", "Los minutos", "La presión", "Después", "Un caso para pensar"]]
 En el A C V isquémico, un coágulo tapa una arteria del cerebro, y la zona que dependía de ella empieza a morirse. Cada minuto se pierden casi dos millones de neuronas. ~ ACV isquémico: se tapa una arteria del cerebro
 Según qué arteria se tapa, cambian los síntomas. Vemos cómo reconocerla, hasta qué hora se puede destapar, y cómo se maneja la presión.
+== Entenderlo a fondo | ["steps", ["Se tapa la arteria", "El centro muere en minutos", "Alrededor queda una zona que duerme", "Si se destapa, se salva"]]
+Esa zona dormida se llama penumbra. Todavía no murió, y es lo que intentamos salvar. Cada minuto se achica. ~ Penumbra: lo que se salva
+La pregunta más importante es a qué hora se lo vio bien por última vez. No a qué hora lo encontraron. ~ Última vez visto normal
+No hay que bajarle la presión enseguida. Está alta porque el cerebro la necesita para alimentar la penumbra. Solo se baja si pasa de ciento ochenta y cinco y se va a dar alteplase. ~ Tolerar hasta 220/120 si no hay trombólisis
+Y antes que nada, el azúcar. Una hipoglucemia puede dar la misma parálisis, y se arregla en un minuto. ~ Descartar hipoglucemia
 == Qué arteria | ["cereb",{}]
 Media: cara y brazo. Anterior: pierna. Posterior: la vista. ~ Media: cara-brazo · Anterior: pierna · Posterior: visión
 Izquierda se lleva el habla. Derecha, ignora el lado izquierdo. ~ Izquierda: afasia · Derecha: negligencia
@@ -66,9 +76,14 @@ Pero hay una salida: resonancia o perfusión, para ver cuánto se puede salvar. 
 Y angiotomografía: si tapó la media, trombectomía hasta las veinticuatro horas. ~ Vaso grande: trombectomía 6–24 h
 
 # 🩸 | Hemorragia en la cabeza
-== De qué hablamos | ["steps", ["Dos tipos", "Subaracnoidea", "Lo que viene después", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Dos tipos", "Subaracnoidea", "Lo que viene después", "Un caso para pensar"]]
 En la hemorragia cerebral se rompe un vaso. Si la sangre queda dentro del cerebro, la causa más común es la presión alta. Si queda alrededor, suele ser un aneurisma que se rompió. ~ ACV hemorrágico: se rompe un vaso
 Por fuera puede parecerse a un A C V isquémico, pero el tratamiento es opuesto. Por eso, antes de tratar, siempre se hace una tomografía.
+== Entenderlo a fondo | ["steps", ["Se rompe el vaso", "La sangre ocupa lugar", "Sube la presión", "El hematoma crece en horas"]]
+El hematoma puede seguir creciendo durante las primeras horas. Por eso acá sí se baja la presión pronto, a unos ciento cuarenta. ~ Bajar la sistólica a ≈140
+Si toma anticoagulantes, revertirlos es lo primero. Cada minuto sangra más. ~ Revertir la anticoagulación
+En la subaracnoidea, el paciente dice que es el peor dolor de su vida y que empezó de golpe. Aunque la tomografía salga normal, si pasaron horas se hace una punción. ~ Trueno: TC, y si es normal, punción
+Entre el cuarto y el décimo día, las arterias se cierran por espasmo, y puede tener un infarto encima. Se previene con nimodipina. ~ Vasoespasmo: días 4–14, nimodipina
 == Dos tipos | ["scale",[["bad","En el cerebro","hipertensión: putamen"],["bad","Alrededor","aneurisma: trueno"]]]
 El lugar más común de la hipertensiva es el putamen. ~ HTA: putamen
 Si un joven tiene una hemorragia cerebral, preguntale por cocaína. ~ <45 años: cocaína, anfetaminas
@@ -85,9 +100,14 @@ Cerebelo de más de tres centímetros se opera: aprieta el tronco. ~ Cerebelo >3
 Si el anticoagulante fuera dabigatrán, el antídoto sería el idarucizumab. ~ Dabigatrán: idarucizumab
 
 # 🤕 | Cefaleas
-== De qué hablamos | ["steps", ["Las tres primarias", "Cortar y prevenir", "Las raras", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las tres primarias", "Cortar y prevenir", "Las raras", "Un caso para pensar"]]
 La mayoría de los dolores de cabeza no tienen una lesión detrás: el dolor es la enfermedad. Son tres los principales: la tensional, la migraña y la cefalea en racimos. ~ Cefalea primaria: el dolor ES la enfermedad
 Se separan por cómo es el dolor, cuánto dura y qué hace el paciente mientras le duele. Vemos cómo se corta cada uno, y cómo se previene.
+== Entenderlo a fondo | ["steps", ["Tensional: aprieta, sigue con su día", "Migraña: late, se acuesta", "Racimos: atroz, camina"]]
+Mirá qué hace el paciente. El de tensional sigue trabajando. El de migraña busca un cuarto oscuro. El de racimos no puede quedarse quieto. ~ La conducta orienta
+El triptán corta la migraña si se toma al principio. No se usa si tiene enfermedad del corazón, porque cierra las arterias. ~ Triptanes: no en cardiopatía isquémica
+Se previene si tiene más de cuatro días por mes. No es para cortar el dolor, sino para tener menos. ~ Prevención: ≥4 días al mes
+Hay señales que obligan a estudiar: dolor súbito, primera vez después de los cincuenta, fiebre, un déficit, o que empeore al acostarse. ~ Alarma: súbita, >50 años, fiebre, déficit
 == Las tres primarias | ["scale",[["ok","Tensional","banda, los dos lados: la más común"],["warn","Migraña","4–72 h, un lado, late, luz"],["bad","Racimos","ojo rojo, 15–180 min, camina"]]]
 De las tres, la más común es la cefalea tensional. ~ Tensional ~ FCM-UNA 2025
 Migraña: cuatro a setenta y dos horas, de un lado, y empeora al moverse. ~ Migraña: 4–72 h ~ Conarem 2021
@@ -106,9 +126,14 @@ Heparina, aunque haya un poco de sangre. ~ Heparina, aun con hemorragia
 Y se suspende el anticonceptivo, porque favoreció el coágulo. ~ Suspender estrógenos
 
 # 🗝️ | Demencias
-== De qué hablamos | ["steps", ["Quién es quién", "Lo que se puede arreglar", "Wernicke", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Quién es quién", "Lo que se puede arreglar", "Wernicke", "Un caso para pensar"]]
 La demencia es la pérdida de la memoria y de otras funciones del cerebro, al punto de que la persona ya no puede manejarse sola. La causa más común es el Alzheimer. ~ Demencia: pierde memoria y autonomía
 Hay otras que se distinguen por cómo empiezan. Y algunas se pueden curar, por eso siempre hay que buscarlas antes de resignarse.
+== Entenderlo a fondo | ["steps", ["Se juntan proteínas anormales", "Mueren neuronas", "Se pierde memoria reciente", "Después el resto", "Pierde autonomía"]]
+En el Alzheimer se pierde primero lo nuevo. Se acuerda de su infancia, pero no de lo que desayunó, porque la enfermedad empieza en el hipocampo. ~ Memoria reciente: hipocampo
+Otras empiezan distinto. Si primero cambió la personalidad, es la frontotemporal. Si ve cosas y fluctúa, cuerpos de Lewy. Si empeora en escalones, vascular. ~ Personalidad: FT · Visiones: Lewy · Escalones: vascular
+A todos se les piden T S H, vitamina B doce y una imagen, porque un hipotiroidismo, un hematoma o una hidrocefalia se pueden arreglar. ~ Reversibles: B12, TSH, hematoma, hidrocefalia
+Si se confundió en días, no es demencia: es un delirio. Buscá una infección, un remedio o retención de orina. ~ Agudo y fluctuante: delirium
 == Quién es quién | ["scale",[["warn","Alzheimer","memoria reciente; hipocampo"],["warn","Vascular","escalones, infartos"],["warn","Lewy","ve cosas, parkinson, fluctúa"],["warn","Frontotemporal","apático, desinhibido, come de más"]]]
 Al principio, la imagen del Alzheimer puede ser normal. ~ Alzheimer precoz: imagen normal ~ Conarem 2021
 Si la causa son muchos infartos chiquitos, la demencia es vascular. ~ Vascular ~ Conarem 2020
@@ -126,9 +151,14 @@ Estos pacientes son muy sensibles a los antipsicóticos, y pueden empeorar mucho
 Suspender, y rivastigmina. Quetiapina mínima, si no queda otra. ~ Rivastigmina; quetiapina en dosis baja
 
 # 🫨 | Parkinson y movimientos
-== De qué hablamos | ["steps", ["Parkinson", "Otros", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Parkinson", "Otros", "Un caso para pensar"]]
 En la enfermedad de Parkinson se mueren las neuronas que fabrican dopamina, que es la que permite iniciar y suavizar los movimientos. Por eso el paciente se mueve lento, está rígido y tiembla en reposo. ~ Parkinson: falta dopamina
 Vemos cómo se diagnostica, cómo se trata, y otros problemas del movimiento que se le parecen.
+== Entenderlo a fondo | ["steps", ["Mueren neuronas de la sustancia negra", "Falta dopamina", "Cuesta empezar a moverse", "Rigidez y temblor"]]
+Cuando aparece el temblor, ya se perdió más de la mitad de esas neuronas. Años antes puede haber estreñimiento, pérdida del olfato y sueños agitados. ~ Antes: anosmia, estreñimiento, sueño REM
+El temblor es en reposo, y mejora al usar la mano. En el temblor esencial es al revés: aparece al servir agua. ~ Parkinson: reposo · Esencial: acción
+La dopamina no pasa al cerebro, por eso se da levodopa. La carbidopa evita que se transforme antes de llegar, y así da menos náuseas. ~ Levodopa + carbidopa
+Con los años el efecto dura menos, y aparecen movimientos de más. Por eso, en los jóvenes a veces se empieza con otros remedios. ~ Fluctuaciones y discinesias
 == Parkinson | ["cards",[["🤏","Tiembla en reposo"],["🐢","Lento"],["⚙️","Rueda dentada"],["🚶","Se desequilibra"]]]
 Para diagnosticarlo tiene que haber lentitud, y además temblor o rigidez. ~ Bradicinesia + temblor o rigidez
 La inestabilidad es cardinal, pero llega tarde. ~ Inestabilidad postural ~ Conarem Sub 2025
@@ -143,9 +173,14 @@ Devolverle la levodopa, aunque sea por sonda, y enfriar. ~ Reiniciar levodopa + 
 Si es grave, se usan dantroleno o bromocriptina. ~ Dantroleno, bromocriptina
 
 # 🧤 | Nervios
-== De qué hablamos | ["steps", ["Guante y calcetín", "La cara", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Guante y calcetín", "La cara", "Un caso para pensar"]]
 Las neuropatías son enfermedades de los nervios que van a los brazos, las piernas y la cara. Dan hormigueo, dolor, falta de sensibilidad o debilidad. ~ Neuropatía: se dañan los nervios de brazos y piernas
 Primero vemos las que empiezan en los pies y suben, donde la causa más común es la diabetes. Después la parálisis de la cara, y cómo saber si viene del nervio o del cerebro.
+== Entenderlo a fondo | ["steps", ["Los nervios más largos se dañan primero", "Empieza en los pies", "Sube como una media", "Llega a las manos"]]
+El nervio del pie mide un metro, y es el más difícil de alimentar. Por eso las enfermedades de todo el cuerpo empiezan por ahí, de los dos lados. ~ Depende de la longitud: pies primero
+Si toma un solo nervio, pensá en que está atrapado, como el mediano en la muñeca. ~ Un solo nervio: compresión
+En la cara, fijate en la frente. Si no puede arrugarla, el daño es del nervio, y es un Bell. Si puede, el daño es del cerebro, y es un A C V. ~ Frente paralizada: periférica · Conservada: central
+En el Bell, lo más importante es proteger el ojo que no se cierra, con gotas de día y un parche de noche. ~ Proteger la córnea
 == Guante y calcetín | ["cards",[["🍬","Diabetes: la más común"],["🍷","Alcohol"],["💊","Isoniazida, quimio"],["💉","B12"]]]
 La primera causa de esta neuropatía es la diabetes. ~ Polineuropatía: DM2 ~ FCM-UNA 2021
 Pregabalina, duloxetina o amitriptilina para el dolor. ~ Dolor neuropático: duloxetina, pregabalina
@@ -160,9 +195,14 @@ Se le da aciclovir o valaciclovir, junto con prednisona. ~ Valaciclovir + predni
 Se recupera peor que Bell. Empezá antes de tres días. ~ Peor pronóstico; tratar <72 h
 
 # 🎯 | Esclerosis múltiple
-== De qué hablamos | ["steps", ["Brotes", "Tratar", "Neuromielitis", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Brotes", "Tratar", "Neuromielitis", "Un caso para pensar"]]
 Los nervios del cerebro están cubiertos por una capa llamada mielina, como el plástico de un cable. En la esclerosis múltiple, las defensas la atacan por zonas, y la señal se corta. ~ EM: las defensas atacan la mielina
 Le da sobre todo a mujeres jóvenes, y viene por brotes. Vemos cómo se diagnostica, cómo se trata, y una enfermedad parecida que hay que separar.
+== Entenderlo a fondo | ["steps", ["Las defensas entran al cerebro", "Atacan la mielina", "La señal se corta", "Se repara un poco", "Queda una cicatriz"]]
+Para diagnosticarla hay que demostrar dos cosas: lesiones en distintos lugares, y en distintos momentos. ~ Diseminación en espacio y tiempo
+Muchas veces empieza por el ojo: pierde la visión de un lado en días, y le duele al moverlo. ~ Neuritis óptica: inicio frecuente
+Los síntomas empeoran con el calor, después de un baño caliente o con fiebre. No es un brote nuevo, sino que la mielina dañada conduce peor. ~ Uhthoff: empeora con el calor
+El corticoide acorta el brote, pero no cambia el futuro. Lo que cambia el futuro son los remedios que se toman todos los días, y cuanto antes, mejor. ~ Corticoide: brote · Modificadores: pronóstico
 == Brotes | ["cards",[["👁️","Neuritis: duele y no ve"],["🖐️","Hormigueo"],["⚡","Lhermitte al bajar la cabeza"],["🔥","Empeora con calor"]]]
 Lesiones en distintos lugares, y en distintos momentos. ~ Diseminación en espacio y tiempo
 Lo primero no suele ser la debilidad: es lo sensitivo o la vista. ~ Inicio: sensitivo u óptico ~ FCM-UNA 2024
@@ -179,9 +219,14 @@ Metilprednisolona en vena, un gramo, tres días. ~ Metilprednisolona 1 g IV × 3
 Y con esas manchas, seguimiento por esclerosis. ~ Placas en RM: alto riesgo de EM
 
 # 💪 | Guillain-Barré y miastenia
-== De qué hablamos | ["steps", ["Guillain-Barré", "Miastenia", "Botulismo y Lambert", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Guillain-Barré", "Miastenia", "Botulismo y Lambert", "Un caso para pensar"]]
 En esta clase vemos enfermedades que quitan la fuerza. En el Guillain Barré se dañan los nervios, y la debilidad sube desde los pies en días. En la miastenia falla la unión entre el nervio y el músculo, y el paciente se cansa a medida que usa la fuerza. ~ Debilidad: ¿el nervio o la unión con el músculo?
 En las dos, el peligro es que se debiliten los músculos que respiran.
+== Entenderlo a fondo | ["steps", ["Guillain: se daña la mielina, sube", "Miastenia: faltan receptores, se cansa", "Los dos: cuidar la respiración"]]
+En el Guillain Barré, los reflejos desaparecen. Es el dato que más ayuda a reconocerlo. ~ Arreflexia ascendente
+La respiración puede fallar aunque la saturación esté normal. Hay que medir cuánto aire puede soplar, varias veces por día. ~ Capacidad vital <20 ml/kg: intubar
+En la miastenia, los párpados caen a la tarde y mejoran al descansar. Los reflejos y la sensibilidad son normales. ~ Fatiga: peor a la tarde; reflejos normales
+Muchos remedios comunes empeoran la miastenia: algunos antibióticos, betabloqueantes y el magnesio. Hay que revisar siempre antes de indicarle algo. ~ Evitar: aminoglucósidos, quinolonas, magnesio
 == Guillain-Barré | ["steps",["Diarrea o resfrío","1–3 semanas","Piernas flojas que sube","Sin reflejos","Puede dejar de respirar"]]
 En el líquido cefalorraquídeo hay muchas proteínas, pero casi no hay células. ~ Disociación albuminocitológica ~ Conarem 2021
 Sin fiebre al inicio. Si hay, dudá. ~ Fiebre al inicio: dudar

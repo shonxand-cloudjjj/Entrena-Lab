@@ -19,9 +19,14 @@ Hipotónico, con la panza hinchada y globo vesical: potasio bajo. ~ Hipotonía +
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🤮 | Vómitos: píloro y duodeno
-== De qué hablamos | ["steps", ["Estenosis del píloro", "¿Con bilis o sin bilis?", "Duodeno", "Un caso para pensar", "Signos que preguntan", "El vómito verde"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Estenosis del píloro", "¿Con bilis o sin bilis?", "Duodeno", "Y 2 temas más", "El vómito verde"]]
 En un bebé que vomita, la primera pregunta es de qué color es el vómito. Si es blanco, el problema está antes de donde entra la bilis. Si es verde, está después, y es una urgencia. ~ Vómito verde = obstrucción hasta demostrar otra cosa
 Con esa sola pregunta separamos la estenosis del píloro, que es la más preguntada, de las obstrucciones del duodeno.
+== Entenderlo a fondo | ["steps", ["Vomita ácido", "Pierde cloro y potasio", "El riñón guarda sodio", "Alcalosis", "No operar hasta corregir"]]
+El músculo del píloro no está grueso al nacer. Se va engrosando en las primeras semanas, y por eso el bebé estuvo bien, y empieza a vomitar cerca de la tercera semana. ~ Empieza a las 3–6 semanas
+Vomita con fuerza, y queda con hambre, porque el problema es solo mecánico. Un bebé enfermo no tiene hambre. ~ Vómito en proyectil + hambre
+Al perder ácido queda alcalino, y el cerebro responde respirando menos. Si lo operás así, puede no respirar al despertar de la anestesia. ~ Operar solo con la alcalosis corregida
+Por eso la estenosis del píloro no es una urgencia quirúrgica, sino médica: primero se corrigen las sales. El vómito verde, en cambio, sí es una urgencia, porque puede ser un vólvulo. ~ Píloro: urgencia médica · Bilis: urgencia quirúrgica
 == Estenosis del píloro | ["gut","piloro"]
 Varón, primer hijo, de un mes. Vomita leche en chorro, sin bilis, y queda con hambre. ~ No bilioso, en escopetazo, con hambre ~ Conarem 2018, 2024 y FCM-UNA 2021
 Pierde ácido y cloro: alcalosis metabólica hipoclorémica. ~ Alcalosis metabólica hipoclorémica
@@ -45,9 +50,14 @@ Vómito verde en un recién nacido es vólvulo hasta demostrar lo contrario. ~ B
 Doble burbuja: buscá síndrome de Down y cardiopatía. ~ Atresia duodenal: asociada a trisomía 21
 
 # 🌀 | Invaginación
-== De qué hablamos | ["steps", ["El cuadro", "Signos y tratamiento", "Un caso para pensar", "Por qué pasa"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El cuadro", "Signos y tratamiento", "Un caso para pensar", "Por qué pasa"]]
 La invaginación es cuando un pedazo de intestino se mete dentro del pedazo que sigue, como un telescopio que se cierra. Arrastra sus vasos, se queda sin sangre, y puede morirse. ~ Un tramo del intestino se mete en el siguiente
 Es la causa más común de obstrucción en el bebé de pocos meses. Vemos el cuadro típico, y por qué muchas veces se arregla sin operar.
+== Entenderlo a fondo | ["steps", ["Un ganglio inflamado hace de punta", "El intestino lo empuja", "Se mete en el tramo siguiente", "Se aplastan las venas", "Sangra y se necrosa"]]
+En el bebé suele venir después de un virus. Los ganglios de la pared se inflaman, y el movimiento del intestino los empuja hacia adelante. ~ Punto guía: ganglios inflamados
+El dolor viene en ataques, cada vez que el intestino se contrae. Encoge las piernas, llora, y entre un ataque y otro parece sano. Eso engaña. ~ Dolor intermitente, entre crisis parece bien
+Primero se aplastan las venas, que tienen poca presión. La mucosa se congestiona, y suelta sangre con moco, que parece jalea de grosella. Es un signo tardío. ~ Jalea de grosella: tardío
+El enema de aire o de contraste empuja el intestino hacia atrás, así que diagnostica y cura a la vez. No se hace si hay perforación o shock. ~ Enema: diagnostica y trata; no si hay peritonitis
 == El cuadro | ["gut","invag"]
 Un pedazo de intestino se mete dentro del otro, como un telescopio. ~ La obstrucción más frecuente de 5 meses a 3 años
 Llora fuerte, encoge las piernas, se calma, y vuelve a empezar. ~ Dolor en crisis con piernas flexionadas ~ Conarem 2018, 2020, 2023 y Sub 2025
@@ -67,9 +77,14 @@ En mayores de dos años, buscá una causa: Meckel, pólipo, linfoma. ~ >2 años:
 La forma más frecuente es la ileocólica, donde el final del intestino delgado se mete en el colon. ~ Más frecuente: ileocólica
 
 # 🦠 | Diarrea aguda: ¿quién fue?
-== De qué hablamos | ["steps", ["¿Cuánto dura?", "Los culpables", "Lo que viene después", "Dos formas de hacer diarrea", "Un caso para pensar", "Pistas por la comida"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "¿Cuánto dura?", "Los culpables", "Lo que viene después", "Y 2 temas más", "Pistas por la comida"]]
 La diarrea aguda es la que dura menos de catorce días, y casi siempre es por un virus. Se cura sola: lo que mata al niño es la deshidratación. ~ Diarrea aguda: menos de 14 días
 Aun así, el examen pregunta qué germen fue. La pista está en si hay sangre, en qué comió, y en lo que aparece después.
+== Entenderlo a fondo | ["steps", ["El virus daña las vellosidades", "No absorbe agua ni azúcar", "El azúcar atrae más agua", "Diarrea líquida"]]
+Hay dos formas de enfermar. Unos gérmenes hacen que el intestino largue agua, sin lastimarlo: la diarrea es mucha y sin sangre. ~ Secretora: abundante, sin sangre
+Otros invaden y lastiman la pared del colon: la diarrea es poca, con sangre, moco, fiebre y pujo. ~ Invasiva: sangre, fiebre, pujo
+En la Escherichia coli que produce toxina Shiga no se da antibiótico, porque al romperse suelta más toxina, y puede desencadenar el síndrome urémico hemolítico. ~ E. coli con toxina Shiga: sin antibiótico
+Y nada de remedios que frenen el intestino. La diarrea es la manera de expulsar el germen. ~ Antidiarreicos: no en niños
 == ¿Cuánto dura? | ["time",[["Hasta 14 días","aguda"],["7–13 días","prolongada"],["14 días o más","persistente"],["4 semanas","crónica"]]]
 Aguda es de menos de catorce días. ~ Aguda: <14 días
 == Los culpables | ["scale",[["ok","Rotavirus","vómitos y luego agua, sin sangre"],["bad","Shigella","disentería: sangre, fiebre, pujo"],["warn","Campylobacter","pollo crudo, leche sin pasteurizar"],["warn","Parásitos","dos semanas o más, heces grasosas"]]]
@@ -92,9 +107,14 @@ Si vomita a las pocas horas de comer, es toxina ya formada. ~ <6 h: toxina prefo
 Si la diarrea aparece después de tomar antibióticos, pensá en Clostridium difficile. ~ Posantibiótico: C. difficile
 
 # 🏠 | Planes A, B y C
-== De qué hablamos | ["steps", ["¿Cómo está?", "Plan A", "Plan B", "Plan C", "Zinc y lo que no", "Y 3 temas más"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "¿Cómo está?", "Plan A", "Plan B", "Plan C", "Y 4 temas más"]]
 Todo niño con diarrea se clasifica según cuánta agua perdió. Se mira cómo está, si tiene los ojos hundidos, si toma con sed, y cómo vuelve la piel al pellizcarla. ~ Primero clasificar la deshidratación, después el plan
 De ahí sale el plan: el A se hace en la casa, el B en el centro de salud con suero oral, y el C es suero en la vena, de urgencia.
+== Entenderlo a fondo | ["steps", ["La glucosa entra a la célula", "Arrastra al sodio", "El sodio arrastra al agua", "Se hidrata aunque siga la diarrea"]]
+El intestino enfermo pierde agua, pero conserva una puerta que funciona: la que mete juntos al sodio y a la glucosa. ~ Cotransporte sodio-glucosa intacto
+El suero oral usa esa puerta. Por eso tiene azúcar: no es para dar energía, sino para que entre la sal, y con la sal, el agua. ~ La glucosa es para que entre el sodio
+Las gaseosas y los jugos tienen demasiada azúcar y poca sal. Atraen agua hacia el intestino, y empeoran la diarrea. ~ Gaseosas: empeoran
+Si vomita, se espera diez minutos y se sigue, a cucharaditas. Vomitar no es motivo para pasar a la vena. ~ Vómitos: esperar 10 min y seguir despacio
 == ¿Cómo está? | ["scale",[["ok","Sin deshidratación","plan A"],["warn","Algo: irritable, ojos hundidos, sediento","plan B"],["bad","Grave: letárgico, no puede beber, pliegue >2 s","plan C"]]]
 No hace falta que tenga todos los signos: con dos ya podés clasificarlo. ~ 2 signos alcanzan para clasificar
 Irritable y con sed: algo de deshidratación. Letárgico y no bebe: grave. ~ Sediento: B · No puede beber: C
@@ -126,9 +146,14 @@ Cualquiera de estos cuatro, en cualquier niño de dos meses a cinco años, es re
 Volver enseguida si hay sangre, fiebre o bebe mal. ~ Volver: sangre, fiebre, bebe mal
 
 # 🧮 | Cuentas de líquidos
-== De qué hablamos | ["steps", ["Holliday", "Practicá", "Qué suero"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Holliday", "Practicá", "Qué suero"]]
 A un niño internado no se le puede poner el suero a ojo, porque un error de cantidad lo puede matar. Se calcula según su peso. ~ Calcular el suero de un niño
 La fórmula se llama Holliday Segar, y es una pregunta fija. La explicamos y después la practicamos con números.
+== Entenderlo a fondo | ["steps", ["Los primeros 10 kilos gastan más", "Los siguientes 10, la mitad", "Cada kilo extra, menos", "Se suma todo"]]
+Un bebé gasta mucha más energía por kilo que un adulto. Por eso la fórmula da más líquido a los primeros kilos. ~ Más gasto por kilo en el pequeño
+Hagamos un ejemplo con un niño de veintidós kilos. Por los primeros diez, mil mililitros. Por los otros diez, quinientos. Y por los dos que sobran, cuarenta. ~ 22 kg: 1.000 + 500 + 40
+Son mil quinientos cuarenta mililitros en el día. Lo dividís por veinticuatro, y te da unos sesenta y cuatro por hora. ~ 1.540 ml/día ≈ 64 ml/h
+Hoy se usan sueros con sodio parecido al de la sangre. El niño internado retiene agua, y un suero pobre en sal le baja el sodio y puede hincharle el cerebro. ~ Suero isotónico: evita hiponatremia
 == Holliday | ["steps",["Primeros 10 kg: 100 ml por kilo","De 11 a 20: 50 ml por kilo","Más de 20: 20 ml por kilo"]]
 Cien, cincuenta y veinte. Por kilo y por día. ~ 100 – 50 – 20 ml/kg/día
 Trece kilos: mil, más tres por cincuenta. Mil ciento cincuenta. ~ 13 kg: 1.150 ml ~ Conarem 2018
@@ -144,9 +169,14 @@ Con fiebre necesita más: doce por ciento por cada grado. ~ Fiebre: +12 % por °
 Se le agrega potasio recién cuando orina. ~ Potasio: después de confirmar diuresis
 
 # ⏳ | Diarrea crónica
-== De qué hablamos | ["steps", ["Osmótica o secretora", "Las causas", "Lactosa", "Colitis ulcerosa", "Un caso para pensar", "Pensá por edad"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Osmótica o secretora", "Las causas", "Lactosa", "Y 2 temas más", "Pensá por edad"]]
 Cuando una diarrea dura más de dos semanas, ya no alcanza con pensar en una infección. Hay que preguntarse si el intestino no absorbe, o si está largando líquido de más. ~ Crónica: más de 14 días
 Eso se averigua fácil, viendo qué pasa cuando el niño deja de comer. Después vemos las causas según la edad.
+== Entenderlo a fondo | ["steps", ["¿Para al ayunar?", "Sí: osmótica", "No: secretora", "Con grasa: malabsorción", "Con sangre: inflamatoria"]]
+En la diarrea osmótica, algo que comió no se absorbió, y atrae agua. Si deja de comerlo, se corta. ~ Osmótica: cede con el ayuno
+En la secretora, el intestino larga agua por su cuenta. Sigue de noche, y aunque no coma. ~ Secretora: sigue en ayunas y de noche
+El niño que crece bien, juega y tiene diarrea con pedacitos de comida suele tener la diarrea funcional, muchas veces por exceso de jugos. No necesita estudios. ~ Funcional: crece bien, mucho jugo
+En cambio, si no aumenta de peso, sangra, tiene fiebre, o se despierta de noche para ir al baño, hay que estudiarlo siempre. ~ Alarma: no crece, sangra, nocturna
 == Osmótica o secretora | ["scale",[["ok","Osmótica","mejora con el ayuno: algo no se absorbió"],["warn","Secretora","sigue igual en ayunas, mucho volumen"]]]
 Sacale la comida y mirá. Si para, es osmótica. ~ Osmótica: cede con el ayuno
 La osmótica puede ser por menos superficie de absorción, como en la celíaca. ~ Osmótica: menos superficie absortiva ~ Conarem 2022
@@ -170,9 +200,14 @@ Diarrea crónica, tos y sudor salado: fibrosis quística. Test del sudor. ~ Gras
 Esteatorrea con pancitos que flotan: páncreas o celíaca. ~ Esteatorrea: páncreas o mucosa
 
 # 🌾 | Enfermedad celíaca
-== De qué hablamos | ["steps", ["El cuadro", "El diagnóstico", "Tratamiento", "Un caso para pensar", "A quién buscarla aunque esté bien"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El cuadro", "El diagnóstico", "Tratamiento", "Un caso para pensar", "A quién buscarla aunque esté bien"]]
 En la enfermedad celíaca, las defensas reaccionan contra el gluten, que es una proteína del trigo, la cebada y el centeno. Esa reacción aplana las vellosidades del intestino, y el niño deja de absorber. ~ Celíaca: el gluten daña el intestino
 Necesita dos cosas: tener los genes, y comer gluten. Vemos cómo se manifiesta, cómo se diagnostica, y por qué la dieta es para toda la vida.
+== Entenderlo a fondo | ["steps", ["Come gluten", "Una enzima lo modifica", "Las defensas lo atacan", "Se aplanan las vellosidades", "No absorbe"]]
+Las vellosidades son como los pelos de una toalla: dan mucha superficie para absorber. En la celíaca se aplanan, y la toalla queda lisa. ~ Atrofia de vellosidades
+Lo primero que se pierde es el hierro, porque se absorbe en el duodeno, que es la parte más dañada. Por eso, una anemia que no mejora puede ser el único síntoma. ~ Anemia ferropénica refractaria
+El análisis busca anticuerpos I g A. Pero algunos celíacos no fabrican I g A, y les sale falsamente normal. Por eso se pide también la I g A total. ~ Pedir siempre IgA total
+El niño no tiene que dejar el gluten antes de estudiarse, porque la biopsia se normaliza y se pierde el diagnóstico. ~ No quitar el gluten antes de la biopsia
 == El cuadro | ["cards",[["📉","No crece"],["🎈","Panza hinchada"],["💩","Diarrea crónica"],["🩸","Anemia ferropénica"]]]
 Es una respuesta inmune al gluten, en personas con HLA DQ dos o DQ ocho. ~ HLA-DQ2 (>90 %) o DQ8
 Fuera del intestino, lo más frecuente es la anemia ferropénica que no responde al hierro. ~ Anemia ferropénica refractaria ~ Conarem 2020
@@ -192,9 +227,14 @@ En estos grupos se pide aunque no tengan síntomas. ~ Tamizar grupos de riesgo
 Y en baja talla sin explicación, también. ~ Baja talla inexplicada
 
 # 🥜 | Alergias
-== De qué hablamos | ["steps", ["Anafilaxia", "Las causas", "Alergia alimentaria", "Un caso para pensar", "IgE o no IgE"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Anafilaxia", "Las causas", "Alergia alimentaria", "Un caso para pensar", "IgE o no IgE"]]
 Una alergia es una reacción exagerada de las defensas contra algo que no hace daño, como una comida, un remedio o una picadura. ~ Alergia: la defensa exagera ante algo inofensivo
 La forma más grave es la anafilaxia, que cierra la vía aérea y baja la presión en minutos. Empezamos por ahí, porque es donde el tratamiento a tiempo salva.
+== Entenderlo a fondo | ["steps", ["Primer contacto: fabrica IgE", "La IgE se pega al mastocito", "Segundo contacto", "Se suelta histamina", "Ronchas, silbido, shock"]]
+La primera vez que come maní no pasa nada: el cuerpo solo se prepara. La reacción aparece en el segundo contacto, y en minutos. ~ Sensibilización y después reacción
+La histamina abre los vasos y deja escapar líquido. Por eso hay ronchas, hinchazón, y cae la presión. En el bronquio, cierra el músculo. ~ Histamina: vasodilata y cierra bronquios
+La adrenalina hace justo lo contrario: cierra los vasos, abre los bronquios y frena al mastocito. Por eso es el único remedio que salva, y va en el muslo. ~ Adrenalina IM en el muslo: 0,01 mg/kg
+El antihistamínico y el corticoide ayudan con la piel, pero son lentos. Darlos en lugar de la adrenalina es el error que mata. ~ Antihistamínico: no reemplaza a la adrenalina
 == Anafilaxia | ["steps",["Adrenalina IM ya","Repetir cada 5–15 minutos","Oxígeno, líquidos, salbutamol","Observar al menos 4 horas"]]
 Comió algo, se llenó de ronchas y está hipotenso. Adrenalina primero. ~ Adrenalina IM: primera línea ~ Conarem 2022 y 2024
 En la cara lateral del muslo, cero coma cero uno miligramos por kilo. ~ 0,01 mg/kg, 1:1.000, muslo lateral ~ Conarem 2022
@@ -218,9 +258,14 @@ A las horas y digestiva: no I g E. Se prueba sacando el alimento y volviéndolo 
 Si toma pecho, la mamá deja la leche de vaca, no el pecho. ~ APLV con pecho: dieta materna sin lácteos
 
 # 🏜️ | Deshidratación
-== De qué hablamos | ["steps", ["El grado", "Tratar", "Un caso para pensar", "El sodio cambia el cuadro"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El grado", "Tratar", "Un caso para pensar", "El sodio cambia el cuadro"]]
 Un niño se deshidrata mucho más rápido que un adulto, porque su cuerpo tiene más agua y la pierde con facilidad. ~ Deshidratación: perder agua y sales
 Vemos cómo se calcula el grado por el peso que perdió, cómo se trata, y cómo cambia el cuadro según el sodio esté bajo, normal o alto.
+== Entenderlo a fondo | ["steps", ["Pierde agua y sal", "Baja el volumen", "Pulso rápido", "Llenado lento", "Presión baja al final"]]
+Pesarlo antes y después es la mejor manera de saber cuánto perdió. Un kilo menos es un litro de agua. ~ 1 kg perdido = 1 litro
+Si no tenés el peso anterior, los signos que más valen son tres: el llenado capilar lento, el pliegue de la piel, y la respiración rápida y profunda. ~ Llenado, pliegue y respiración
+Si el sodio está alto, el agua sale de las células para mantener la sangre. Por eso el niño parece menos seco de lo que está, y la piel se siente pastosa. ~ Hipernatrémica: subestima la gravedad
+En ese caso, el cerebro se acostumbró. Si le das agua rápido, se hincha y convulsiona. Se corrige en cuarenta y ocho horas o más. ~ Corregir en ≥48 h
 == El grado | ["bars",[["Leve",5,"<5 % lactante, <3 % niño"],["Moderada",10,"5–10 %, 3–6 %"],["Grave",14,">10 %, >6 %"]]]
 El niño mayor aguanta menos: cuatro por ciento ya es moderada. ~ 4 años, perdió 4 %: moderada ~ Conarem 2019 y Sub 2025
 La presión baja recién en la grave. ~ Hipotensión: signo tardío, grave
@@ -238,9 +283,14 @@ Con el sodio alto, el agua sale de la célula y mantiene la presión. Engaña. ~
 Con el sodio bajo, el agua entra a la célula y el volumen se cae antes. ~ Hiponatrémica: shock precoz
 
 # 🧂 | Sodio
-== De qué hablamos | ["steps", ["Alto y bajo", "Corregir", "SIADH", "Un caso para pensar", "SIADH o cerebro perdedor"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Alto y bajo", "Corregir", "SIADH", "Un caso para pensar", "SIADH o cerebro perdedor"]]
 El sodio maneja el agua del cuerpo. Si baja, el agua entra a las células del cerebro y lo hincha. Si sube, el agua sale y el cerebro se encoge. ~ Na⁺: controla cuánta agua hay en el cerebro
 En los dos casos el niño está irritable, dormido, o convulsiona. Vemos las causas de cada uno, y a qué velocidad se corrige.
+== Entenderlo a fondo | ["steps", ["El sodio cambia", "El agua se mueve", "El cerebro se hincha o se encoge", "Se adapta en dos días", "Corregir despacio"]]
+El cerebro está encerrado en el cráneo, así que es el que más sufre cuando el agua se mueve. ~ Síntomas: cerebrales
+Un error frecuente es preparar la mamadera con agua de más, o darle agua sola a un bebé. Su riñón no puede eliminarla, y el sodio se desploma. ~ Agua sola en el lactante: hiponatremia y convulsión
+Si convulsiona con sodio bajo, el anticonvulsivante no alcanza. Lo que necesita es sal: solución al tres por ciento, en bolo. ~ Convulsión: NaCl 3 %
+Y para separar las causas sirve mirar cuánta agua tiene en el cuerpo. En la secreción inadecuada está normal o de más. En el cerebro perdedor de sal está deshidratado. ~ SIADH: volumen normal · Perdedor de sal: seco
 == Alto y bajo | ["scale",[["bad","Más de 145","irritable, letárgico; hemorragia cerebral"],["bad","Menos de 135","náuseas, convulsión, herniación"]]]
 El sodio alto encoge el cerebro y puede romper vasos: hemorragia. ~ Hipernatremia: hemorragia cerebral ~ Conarem 2025
 El sodio bajo hace lo contrario: el agua entra a las células y el cerebro se hincha. ~ Hiponatremia: edema cerebral
@@ -262,9 +312,14 @@ Los dos vienen de una meningitis o un golpe en la cabeza, y los dos orinan sodio
 La diferencia es el volumen. Si está seco, no le restrinjas agua. ~ Seco: pérdida cerebral de sal
 
 # ⚡ | Potasio
-== De qué hablamos | ["steps", ["Alto", "Bajo", "Un caso para pensar", "Potasio y ácido"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Alto", "Bajo", "Un caso para pensar", "Potasio y ácido"]]
 El potasio controla la electricidad del corazón y la fuerza de los músculos. En el niño, el alto suele venir de una falla del riñón, y el bajo, de la diarrea y los vómitos. ~ K⁺: el que para el corazón
 Vemos cómo se reconoce cada uno en el electro, y en qué orden se trata.
+== Entenderlo a fondo | ["steps", ["Sube el potasio afuera", "La célula queda excitada", "El corazón conduce lento", "QRS ancho", "Paro"]]
+El músculo y el corazón funcionan por la diferencia de potasio entre adentro y afuera de la célula. Un cambio chico afuera la altera muchísimo. ~ Importa la diferencia adentro-afuera
+Los pasos tienen una lógica: primero protegés el corazón con calcio, después escondés el potasio dentro de la célula, y al final lo sacás del cuerpo. ~ Proteger, esconder, sacar
+El ácido saca potasio de las células. Por eso, un niño con cetoacidosis tiene el potasio normal en la sangre, pero le falta en el cuerpo. Al darle insulina, se le desploma. ~ Cetoacidosis: potasio total bajo
+Y antes de tratar un potasio alto sin síntomas, repetí la muestra. Si costó sacarle sangre, los glóbulos se rompieron y el número es falso. ~ Muestra hemolizada: falso alto
 == Alto | ["ecg","hik"]
 Primero mirá si la muestra se hemolizó. ~ Muestra hemolizada: falsa hiperpotasemia
 Onda T picuda, después P R largo y Q R S ancho. ~ T picuda → PR largo → QRS ancho
@@ -285,9 +340,14 @@ Cuando das insulina, se desploma. Hay que reponer. ~ Con insulina baja: reponer
 Y si no sube con nada, falta magnesio. ~ No sube: medir magnesio
 
 # ⚖️ | Ácido y base
-== De qué hablamos | ["steps", ["Las cuatro", "Pistas", "Leer los gases", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las cuatro", "Pistas", "Leer los gases", "Un caso para pensar"]]
 El cuerpo del niño produce ácidos todo el tiempo, y los elimina por el pulmón y por el riñón. Cuando pierde base o junta ácido, aparece una acidosis. Cuando pierde ácido, una alcalosis. ~ ¿Falta ácido o falta base?
 En Pediatría hay dos ejemplos que se repiten: la diarrea y el vómito. Con esos dos entendés casi todo.
+== Entenderlo a fondo | ["steps", ["La diarrea pierde bicarbonato", "Queda ácido", "Respira rápido para compensar", "El vómito pierde ácido", "Queda alcalino"]]
+El intestino tiene bicarbonato, y el estómago tiene ácido. Según por dónde pierde, queda un trastorno o el contrario. ~ Diarrea: acidosis · Vómito: alcalosis
+Si está ácido, respira hondo y rápido para eliminar dióxido de carbono. A veces lo traen por una supuesta neumonía, y tiene los pulmones limpios. ~ Respira rápido con pulmón limpio: acidosis
+El anión gap te dice si perdió base o si hay un ácido nuevo. En la diarrea es normal, porque el cloro ocupa el lugar del bicarbonato. ~ Diarrea: anión gap normal
+Si está alto hay un ácido de más: láctico por shock, cetonas por diabetes, o un tóxico. ~ Gap alto: lactato, cetonas, tóxicos
 == Las cuatro | ["scale",[["bad","Acidosis metabólica","diarrea: la más común en niños"],["warn","Alcalosis metabólica","vómitos y diuréticos"],["bad","Acidosis respiratoria","bronquiolitis grave, opiáceos"],["warn","Alcalosis respiratoria","ansiedad, fiebre, hipoxia"]]]
 La diarrea pierde bicarbonato: acidosis. El vómito pierde ácido: alcalosis. ~ Diarrea: acidosis · Vómito: alcalosis
 Los diuréticos de asa y tiazídicos dan alcalosis metabólica. ~ Diuréticos: alcalosis metabólica ~ Conarem 2019

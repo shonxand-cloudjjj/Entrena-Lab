@@ -16,9 +16,14 @@ Folicular: el que menos va a los ganglios. ~ Folicular ~ Conarem 2021 y FCM-UNA 
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🧱 | La pared y lo de atrás
-== De qué hablamos | ["steps", ["Eventración", "Otras hernias", "Bultos y evisceración", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Eventración", "Otras hernias", "Bultos y evisceración", "Un caso para pensar"]]
 Una hernia es la salida de un órgano o de grasa por un punto débil de la pared del abdomen. Ese punto puede ser natural, como el ombligo, o quedar después de una operación, y entonces se llama eventración. ~ Hernia: algo sale por un punto débil
 Vemos por qué aparece, cuáles son las hernias con nombre propio, y qué se hace si una herida se abre y salen las tripas.
+== Entenderlo a fondo | ["steps", ["Punto débil", "Presión que empuja", "Sale un saco", "Entra intestino", "Se atrapa"]]
+En una hernia hay dos culpables: una pared que cede, y algo que empuja, como la tos, la obesidad, el embarazo o el estreñimiento. ~ Pared débil + presión
+Si no se corrige lo que empuja, vuelve. Por eso, antes de operar una eventración conviene bajar de peso y dejar de fumar. ~ Corregir obesidad y tabaco antes
+El tamaño del agujero engaña. Uno chico es más peligroso, porque el intestino entra y no puede salir. ~ Anillo chico: más estrangulación
+En una evisceración, los días previos suele salir un líquido rosado por la herida. Es el aviso de que la fascia se abrió. ~ Líquido serohemático día 4–5: dehiscencia
 == Eventración | ["scale",[["bad","Infección de la herida","la principal"],["warn","Obesidad, tabaco, tos",""],["ok","Cierre","puntos chicos, 4 a 1"]]]
 Lo que más favorece una eventración es que se haya infectado la herida. ~ Infección de sitio quirúrgico ~ Conarem 2023
 Muchas veces no se encuentra una causa única. ~ Causa: difícil de precisar ~ Conarem 2024
@@ -40,9 +45,14 @@ Se le hace una tomografía, se revierte la warfarina, y se le calma el dolor. ~ 
 Si sigue sangrando, se tapa la arteria epigástrica por cateterismo. ~ Persiste: embolización
 
 # 🩲 | Hernia inguinal: el mapa
-== De qué hablamos | ["steps", ["Dónde salen", "Nyhus", "¿Y si no entra?", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Dónde salen", "Nyhus", "¿Y si no entra?", "Un caso para pensar"]]
 La hernia de la ingle es la más frecuente. Para entenderla hay que imaginar un canal que atraviesa la pared, por donde en el varón pasa el cordón del testículo. ~ Ingle: directa, indirecta y femoral
 Según por dónde sale respecto de unos vasos, los epigástricos, es directa o indirecta. Vemos ese mapa, y qué hacer cuando la hernia ya no vuelve adentro.
+== Entenderlo a fondo | ["steps", ["Anillo profundo: indirecta", "Triángulo de Hesselbach: directa", "Debajo del ligamento: femoral", "Los epigástricos son la frontera"]]
+La indirecta sigue el camino que hizo el testículo al bajar. Por eso aparece en niños y jóvenes, y puede llegar al escroto. ~ Indirecta: congénita, llega al escroto
+La directa empuja la pared que se debilitó con los años. Tiene un cuello ancho, y casi nunca se estrangula. ~ Directa: adquirida, cuello ancho
+La femoral es más común en la mujer, pero en ella la más frecuente sigue siendo la inguinal indirecta. Es una trampa del examen. ~ Más común en AMBOS sexos: indirecta
+La femoral tiene un cuello rígido y estrecho. Cerca de la mitad se estrangula, y por eso se opera siempre. ~ Femoral: operar siempre
 == Dónde salen | ["hern","ing"]
 Triángulo de Hesselbach: recto, epigástricos y ligamento inguinal. ~ Hesselbach: recto, epigástricos, ligamento inguinal
 Directa: por adentro. Es de pared floja. ~ Directa: medial ~ Conarem 2021
@@ -62,9 +72,14 @@ Hay que operarla hoy, y revisar si el intestino está vivo. ~ Cirugía urgente �
 Sin malla si hay que cortar: McVay. ~ Contaminada: McVay ~ Conarem 2023
 
 # 🔧 | Hernia inguinal: el arreglo
-== De qué hablamos | ["steps", ["Con o sin malla", "Por laparoscopia", "Problemas", "Riesgo antes de operar", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Con o sin malla", "Por laparoscopia", "Problemas", "Riesgo antes de operar", "Un caso para pensar"]]
 Ya sabemos por dónde sale la hernia. Ahora vemos cómo se repara. La idea es reforzar la pared, y hoy casi siempre se usa una malla, porque la hernia vuelve menos. ~ Reparar: cerrar el agujero, casi siempre con malla
 Vemos las técnicas que preguntan, abiertas y por laparoscopia, y las complicaciones, sobre todo el dolor que queda por un nervio atrapado.
+== Entenderlo a fondo | ["steps", ["Volver a meter el contenido", "Reforzar la pared", "Malla sin tensión", "El tejido crece adentro", "Queda firme"]]
+Antes se cosía músculo con músculo, y quedaba tirante. La tensión rompía los puntos, y la hernia volvía. La malla solucionó eso. ~ Malla: reparación sin tensión
+Por laparoscopia duele menos, y conviene si la hernia es de los dos lados o si volvió. ~ Laparoscopia: bilateral o recidivada
+Al fijarla hay zonas donde no se ponen grapas. En una pasan los vasos, y en la otra los nervios. Se las llama triángulos de la muerte y del dolor. ~ Triángulos de la muerte y del dolor
+Un hombre con una hernia que no molesta puede esperar, si sabe reconocer cuándo se estrangula. ~ Hernia poco sintomática: observar es válido
 == Con o sin malla | ["scale",[["ok","Lichtenstein","malla, sin tensión: la de siempre"],["ok","Shouldice","sin malla, 4 capas: la mejor sin malla"],["warn","Bassini","músculos al ligamento"],["warn","McVay","al ligamento de Cooper: femoral"]]]
 La técnica de Shouldice se hace por cirugía abierta. ~ Shouldice: abierta ~ FCM-UNA 2025
 Bassini cose oblicuo interno, transverso y fascia. ~ Bassini ~ Conarem 2019
@@ -87,9 +102,14 @@ Analgésico, hielo y elevar. Puede achicarse con los meses. ~ Conservador; riesg
 Si no hay nada de flujo, volver a mirar. ~ Sin flujo: explorar
 
 # 🦋 | Tiroides: lo que ve el cirujano
-== De qué hablamos | ["steps", ["Origen", "Nervios y paratiroides", "Graves y bocio", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Origen", "Nervios y paratiroides", "Graves y bocio", "Un caso para pensar"]]
 La tiroides está en el cuello, delante de la tráquea, y tiene muy cerca dos cosas que no se pueden lastimar: los nervios que mueven las cuerdas vocales, y las paratiroides, que controlan el calcio. ~ Tiroides: anatomía que evita desastres
 Vemos de dónde viene la glándula, por dónde pasan esos nervios, y cuándo se opera un Graves o un bocio.
+== Entenderlo a fondo | ["steps", ["Nace en la base de la lengua", "Baja por el medio", "Queda delante de la tráquea", "Pasan nervios y paratiroides al lado"]]
+El quiste tirogloso queda en ese camino, y por eso sube cuando el paciente saca la lengua. Se saca junto con un pedazo del hueso hioides, porque si no, vuelve. ~ Quiste tirogloso: operación de Sistrunk
+El nervio recurrente mueve las cuerdas vocales. Si se lesiona uno, queda ronco. Si se lesionan los dos, no puede respirar. ~ Un recurrente: ronquera · Los dos: asfixia
+El laríngeo superior da los tonos agudos. Es lo primero que nota una cantante o una maestra. ~ Laríngeo superior: pierde los agudos
+Las paratiroides reciben la sangre de la arteria tiroidea inferior. Si se liga lejos de la glándula, se mueren, y el calcio cae a las veinticuatro horas. ~ Ligar cerca de la cápsula; calcio bajo a las 24–72 h
 == Origen | ["cards",[["👅","Nace en la lengua"],["⬇️","Baja por el medio"],["🔵","Quiste tirogloso: sube al sacar la lengua"],["✂️","Sistrunk"]]]
 El quiste tirogloso está en la línea media del cuello. ~ Tirogloso: línea media ~ FCM-UNA 2021
 Se saca con el centro del hioides. ~ Sistrunk: con hioides
@@ -110,9 +130,14 @@ Después hay que intubarla, y llevarla al quirófano. ~ Intubar → quirófano
 Cada minuto sin abrir hace más difícil intubar. ~ No demorar por estudios
 
 # 🎗️ | Cáncer de tiroides: operar
-== De qué hablamos | ["steps", ["La aguja", "Cuánto sacar", "Los malos", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "La aguja", "Cuánto sacar", "Los malos", "Un caso para pensar"]]
 Cuando un nódulo de la tiroides resulta sospechoso, se lo punza con una aguja fina. El resultado dice qué probabilidad hay de que sea cáncer, y qué paso sigue. ~ Cáncer de tiroides: cuánto sacar
 La mayoría son cánceres con muy buen pronóstico, y la discusión es si sacar la mitad o toda la glándula. Al final vemos los que sí son agresivos.
+== Entenderlo a fondo | ["steps", ["Punción", "Bethesda", "¿Tamaño?", "¿Ganglios?", "Mitad o toda", "Yodo si hace falta"]]
+La aguja ve células, pero no ve la cápsula. En el folicular, la diferencia entre bueno y malo está en si la atraviesa. Por eso hay que sacar ese lóbulo para saberlo. ~ Folicular: el diagnóstico es la cápsula
+Sacar la mitad alcanza en los chicos, y evita tomar hormona a muchos pacientes. Sacar toda permite dar yodo y controlar con tiroglobulina. ~ Lobectomía <4 cm sin riesgo · Total: permite yodo
+En el papilar de un joven, tener ganglios casi no cambia el pronóstico. La edad pesa más que los ganglios. ~ Edad <55: máximo estadio II
+El medular se opera con vaciamiento del centro del cuello, y se controla con calcitonina. ~ Medular: tiroidectomía total + ganglios centrales
 == La aguja | ["scale",[["ok","Bethesda II","control"],["warn","III–IV","genes o lobectomía"],["bad","V–VI","operar"]]]
 Folicular en la aguja: no distingue bueno de malo. ~ Bethesda IV: folicular
 En el examen le dan hasta cincuenta por ciento de malignidad, y cirugía. ~ Folicular: valorar cirugía ~ Conarem 2020
@@ -133,9 +158,14 @@ Asegurar la vía aérea, y buscar B R A F. ~ BRAF V600E: dabrafenib + trametinib
 Y hablar temprano con ella de qué quiere. ~ Paliativos desde el inicio
 
 # 🏁 | Cierre: antes del examen
-== De qué hablamos | ["steps", ["Lo que se repite siempre", "Cómo repasar", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Lo que se repite siempre", "Cómo repasar", "Un caso para pensar"]]
 Llegamos a la última clase del cursillo. No hay una enfermedad nueva: juntamos las ideas que aparecen una y otra vez en las preguntas de todas las materias. ~ Repaso final: patrones que se repiten
 Si reconocés esos patrones, vas a poder contestar aunque no te acuerdes del dato exacto. Después vemos cómo organizar el repaso de los últimos días.
+== Entenderlo a fondo | ["steps", ["¿Está estable?", "¿Qué lo mata primero?", "¿Qué dato no encaja?", "Descartar opciones", "Elegir y seguir"]]
+Leé primero la pregunta final, y después el caso. Así sabés qué dato estás buscando. ~ Leer la pregunta antes que el caso
+Cuando dudes entre dos, buscá la palabra que las separa: agudo o crónico, con dolor o sin dolor, estable o inestable. ~ Buscar la palabra que decide
+Las opciones con «siempre» o «nunca» suelen ser falsas. Las que son más prudentes suelen ser verdaderas. ~ Cuidado con los absolutos
+Repasar preguntándote y no releyendo es lo que más fija. Y lo que fallaste, repasalo al otro día, a la semana y al mes. ~ Recuperación activa y repaso espaciado
 == Lo que se repite siempre | ["cards",[["🩸","Inestable: primero estabilizar"],["🤰","Mujer fértil: test de embarazo"],["🍬","Confuso: glucemia"],["🩹","Obstruido: mirar ingles"]]]
 Si está inestable, la respuesta casi nunca es «pedir una tomografía». ~ Inestable: tratar antes de estudiar
 Mirá bien si pregunta el primer paso, el mejor estudio o el tratamiento definitivo. ~ Leer qué pide: inicial, mejor o definitivo

@@ -21,9 +21,14 @@ Boca arriba, colchón firme, sin colecho y sin humo. ~ Muerte súbita: boca arri
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🌙 | Muerte súbita del lactante
-== De qué hablamos | ["steps", ["Qué es", "Riesgo y protección", "Por qué pasa", "Qué decirle a la familia"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Qué es", "Riesgo y protección", "Por qué pasa", "Qué decirle a la familia"]]
 El síndrome de muerte súbita es la muerte de un bebé menor de un año, que parecía sano, mientras duerme. Se llega a ese diagnóstico recién cuando la autopsia y la investigación no encuentran una causa. ~ SMSL: muerte de un bebé dormido, sin explicación
 No se puede predecir, pero sí se puede bajar mucho el riesgo. Lo más importante es cómo y dónde duerme el bebé.
+== Entenderlo a fondo | ["steps", ["Bebé vulnerable", "Edad crítica: 2 a 4 meses", "Factor externo: boca abajo", "No se despierta"]]
+Se piensa que hacen falta tres cosas al mismo tiempo: un bebé vulnerable, una edad crítica, y algo del ambiente. ~ Modelo del triple riesgo
+Boca abajo, el bebé respira otra vez el aire que él mismo soltó, que tiene poco oxígeno y mucho dióxido de carbono. ~ Boca abajo: reinhala su aire
+Un bebé sano se despertaría y movería la cabeza. El vulnerable no se despierta, porque la zona de su cerebro que da esa alarma todavía no funciona bien. ~ Falla el despertar
+No podemos cambiar la edad ni saber cuál es vulnerable. Lo único que podemos cambiar es el ambiente. Por eso el consejo de dormir boca arriba salvó tantas vidas. ~ Lo modificable: cómo duerme
 == Qué es | ["time",[["1–4 meses","mayor riesgo"],["6 meses","la mayoría ocurre antes"]]]
 Es la muerte de un lactante que queda sin explicación, incluso después de la autopsia. ~ Sin explicación tras autopsia completa
 Es la causa más frecuente de muerte después del primer mes. El pico es entre uno y cuatro meses. ~ Pico: 1–4 meses
@@ -40,9 +45,14 @@ Una frase para cada mamá: boca arriba, solo, en su cuna. ~ Boca arriba · solo 
 Si toma el pecho y usa chupete, mejor todavía. ~ Pecho y chupete protegen
 
 # 😮‍💨 | Apnea del prematuro
-== De qué hablamos | ["steps", ["¿Pausa o apnea?", "Tipos", "Tratamiento", "Un caso para pensar", "Buscá otra causa"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "¿Pausa o apnea?", "Tipos", "Tratamiento", "Un caso para pensar", "Buscá otra causa"]]
 El bebé prematuro tiene el cerebro inmaduro, y a veces se olvida de respirar. Cuando esa pausa es larga, o le baja el pulso o el oxígeno, se llama apnea. ~ Apnea: deja de respirar ≥20 segundos
 Vemos cómo se distingue de una pausa normal, cómo se trata, y por qué una apnea nueva te obliga a buscar otra causa, como una infección.
+== Entenderlo a fondo | ["steps", ["Cerebro inmaduro", "Sube el dióxido de carbono", "No responde respirando más", "Deja de respirar", "Baja el pulso"]]
+En nosotros, si sube el dióxido de carbono, el cerebro ordena respirar más. En el prematuro esa respuesta es débil, y la falta de oxígeno, en vez de estimularlo, lo deprime. ~ Respuesta inmadura al CO₂ y a la hipoxia
+A eso se le suma que su garganta es blanda y se cierra. Por eso la mayoría de las apneas son mixtas: falla la orden y también se cierra el paso. ~ Mixta: central + obstructiva
+La cafeína estimula ese centro del cerebro y mejora la fuerza del diafragma. Por eso es el tratamiento de elección. ~ Cafeína: estimula el centro respiratorio
+Se le va pasando al madurar, más o menos cuando llega a la fecha en que tenía que nacer. Si aparece en un bebé de término, nunca se la atribuye a inmadurez. ~ A término: siempre buscar causa
 == ¿Pausa o apnea? | ["scale",[["ok","Respiración periódica","pausas de 5–10 s, sin cambios: normal"],["bad","Apnea","20 s o más, o menos con cianosis o bradicardia"]]]
 Las pausas cortitas, sin cambio de color, son normales. ~ Respiración periódica: normal
 Apnea es veinte segundos o más, o menos si se pone azul o baja el pulso. ~ Apnea: ≥20 s, o menos con cianosis o bradicardia ~ FCM-UNA 2023
@@ -60,9 +70,14 @@ Si fuera de término, o apareciera de golpe en la tercera semana, sería sepsis 
 La apnea es un síntoma. Antes de culpar a la prematurez, repasá esta lista. ~ Descartar infección, SNC, metabólico, anemia
 
 # 🫁 | Dificultad respiratoria
-== De qué hablamos | ["steps", ["Membrana hialina", "Prevenir y tratar", "Taquipnea transitoria", "Aspiración de meconio", "Compará", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Membrana hialina", "Prevenir y tratar", "Taquipnea transitoria", "Y 2 temas más", "Un caso para pensar"]]
 Un recién nacido con dificultad para respirar es una de las consultas más urgentes. Respira rápido, se queja y hunde las costillas. ~ Tres causas: inmaduro, mojado o con meconio
 Hay tres causas que hay que saber separar: el pulmón inmaduro del prematuro, el pulmón que quedó con líquido, y el que aspiró meconio. La edad gestacional y el parto te orientan.
+== Entenderlo a fondo | ["steps", ["Falta surfactante", "Los alvéolos se pegan", "Cada respiración cuesta", "Se queja para mantenerlos abiertos", "Se cansa"]]
+El surfactante es como un jabón que evita que las paredes mojadas del alvéolo se peguen. El pulmón lo fabrica en cantidad recién cerca de las treinta y cinco semanas. ~ Surfactante: suficiente ≈35 semanas
+Sin él, cada respiración es como inflar un globo nuevo desde cero. El quejido del bebé es útil: cierra la garganta al soltar el aire, para que no se le vacíe el pulmón. ~ Quejido: mantiene presión en el alvéolo
+El corticoide que se le da a la madre acelera esa maduración, y por eso se da antes del parto prematuro. ~ Corticoide prenatal: madura el pulmón
+En la taquipnea transitoria el pulmón está maduro, pero quedó líquido sin absorber. Pasa más en la cesárea sin trabajo de parto, porque son las hormonas del parto las que secan el pulmón. ~ Taquipnea transitoria: líquido retenido, cesárea electiva
 == Membrana hialina | ["cards",[["🧴","Falta surfactante"],["📷","Vidrio esmerilado"],["🌳","Broncograma aéreo"],["⬇️","Volumen bajo"]]]
 Al pulmón inmaduro le falta surfactante, y los alvéolos se pegan. ~ Déficit de surfactante; menos edad, más riesgo ~ Conarem Sub 2024
 Más riesgo si la madre es diabética, si es cesárea o si son gemelos. ~ Más riesgo: diabetes materna, cesárea ~ FCM-UNA 2021 y 2023
@@ -86,9 +101,14 @@ Ya tiene C P A P y no alcanza: surfactante por la tráquea. ~ CPAP insuficiente:
 Y como la neumonía por estreptococo se ve igual, se cubre con antibiótico hasta tener cultivos. ~ Cubrir con antibiótico hasta descartar
 
 # 🧠 | Falta de oxígeno al nacer
-== De qué hablamos | ["steps", ["Los estadios", "Mal pronóstico", "Enfriar", "Por qué hay que apurarse", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los estadios", "Mal pronóstico", "Enfriar", "Por qué hay que apurarse", "Un caso para pensar"]]
 A veces, alrededor del parto, al bebé le llega poco oxígeno y poca sangre. El órgano que más sufre es el cerebro, y a ese daño se lo llama encefalopatía hipóxico isquémica. ~ Asfixia: faltó oxígeno alrededor del parto
 Vemos cómo se clasifica en leve, moderada y grave, y el único tratamiento que cambia el pronóstico, que es enfriar al bebé en las primeras horas.
+== Entenderlo a fondo | ["steps", ["Falta oxígeno", "Las neuronas se quedan sin energía", "Recuperan un rato", "6 a 24 horas después: mueren muchas más"]]
+El daño ocurre en dos tiempos. En el primero faltan oxígeno y energía. Después, con la reanimación, el cerebro se recupera por unas horas. ~ Daño en dos fases
+Esa pausa se llama fase latente, y dura unas seis horas. Es una ventana de oportunidad, porque después viene una segunda ola de muerte de neuronas, más grande que la primera. ~ Fase latente: ≈6 horas
+Enfriar al bebé hace que las neuronas gasten menos y frena esa segunda ola. Por eso tiene que empezar antes de las seis horas. Más tarde, el daño ya está hecho. ~ Hipotermia: antes de las 6 horas
+Y la sangre se reparte entre lo más importante: el cerebro, el corazón y la suprarrenal. Por eso también sufren el riñón, el intestino y el hígado, y hay que vigilarlos. ~ Vigilar riñón, hígado, intestino
 == Los estadios | ["scale",[["ok","1","hiperalerta, tono normal: evoluciona bien"],["warn","2","letárgico, hipotónico, en flexión: variable"],["bad","3","coma, flácido, descerebrado: grave"]]]
 El dos es el que toman: letárgico, hipotónico y en flexión. ~ Estadio 2: letárgico, hipotónico, flexión ~ Conarem 2020
 == Mal pronóstico | ["cards",[["pH <6,7","90 % muere o queda dañado"],[">25","déficit de base"],["0–3","Apgar a los 5 minutos"]]]
@@ -106,9 +126,14 @@ Tiene dos horas de vida, así que está a tiempo: hipotermia. ~ <6 h: hipotermia
 Si llega a convulsionar, se le da fenobarbital. ~ Convulsiones: fenobarbital
 
 # 🐣 | Prematuridad
-== De qué hablamos | ["steps", ["Las categorías", "Los riesgos", "Chico para la edad", "Seguimiento", "Un caso para pensar", "Qué controlar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las categorías", "Los riesgos", "Chico para la edad", "Y 2 temas más", "Qué controlar"]]
 Un bebé es prematuro cuando nace antes de las treinta y siete semanas. Cuanto antes nace, más inmaduros están sus órganos, y más complicaciones puede tener. ~ Prematuro: nace antes de las 37 semanas
 Vemos cómo se clasifica, qué problemas aparecen en cada órgano, la diferencia entre ser prematuro y ser chico para la edad, y qué controles necesita después.
+== Entenderlo a fondo | ["steps", ["Nace antes de tiempo", "Pulmón sin surfactante", "Cerebro con vasos frágiles", "Intestino inmaduro", "Retina a medio hacer"]]
+Cada complicación del prematuro se explica por un órgano que no terminó de formarse. ~ Cada complicación = un órgano inmaduro
+En el cerebro hay una zona llena de vasos muy frágiles, la matriz germinal, que desaparece al final del embarazo. Si nace antes, un cambio de presión los rompe y sangra. ~ Matriz germinal: hemorragia intraventricular
+En el ojo, los vasos de la retina todavía están creciendo. El exceso de oxígeno los frena, y después crecen de forma desordenada. Por eso el oxígeno se da con medida. ~ Retinopatía: exceso de O₂
+Y como tiene poca grasa y la piel fina, pierde calor y azúcar muy rápido. El contacto piel con piel con la mamá ayuda a todo eso junto. ~ Método canguro: calor, lactancia, menos infección
 == Las categorías | ["time",[["34–36 semanas","tardío o leve"],["30–33","moderado"],["26–29","extremo"],["22–25","muy extremo"]]]
 Esta es la clasificación del Ministerio de Salud, que es la que tomaron. ~ Extremo: 26–29 semanas ~ Conarem Sub 2025
 Prematuro es menos de treinta y siete semanas. ~ Prematuro: <37 semanas
@@ -129,9 +154,14 @@ La retinopatía viene por vasos que crecen mal con el oxígeno. Por eso se dosif
 Hierro, vitaminas y prevención del virus sincitial. ~ Hierro, vitaminas, palivizumab
 
 # 🦠 | Infecciones del recién nacido
-== De qué hablamos | ["steps", ["Sepsis", "Con factores de riesgo", "Antibióticos", "TORCH y sífilis", "Enterocolitis", "Y 2 temas más"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Sepsis", "Con factores de riesgo", "Antibióticos", "TORCH y sífilis", "Y 3 temas más"]]
 El recién nacido casi no tiene defensas, así que una infección se le puede ir a la sangre en pocas horas. Lo difícil es que no da signos claros: muchas veces ni siquiera tiene fiebre. ~ En el recién nacido, la infección no avisa
 Vemos cómo sospechar una sepsis, qué antibióticos se usan, las infecciones que vienen de la madre, y la enterocolitis del prematuro.
+== Entenderlo a fondo | ["steps", ["Pocas defensas", "Bacterias del canal del parto", "Pasan a la sangre", "Signos vagos", "Shock en horas"]]
+Los anticuerpos de la madre pasan sobre todo en el último trimestre. Por eso el prematuro nace casi sin defensas, y se infecta más. ~ IgG materna: pasa al final del embarazo
+Cuando la infección aparece en los primeros días, las bacterias vienen del canal del parto: estreptococo B y Escherichia coli. Si aparece después, suelen ser del hospital o de la casa. ~ Precoz: canal del parto · Tardía: ambiente
+De ahí salen los antibióticos. La ampicilina cubre el estreptococo y la Listeria, y la gentamicina cubre la Escherichia coli. ~ Ampicilina + gentamicina
+El bebé no puede contarte lo que siente, y su respuesta es pobre. Por eso, una mamá que dice «lo noto raro, no quiere comer» es un signo de sepsis hasta que demuestres otra cosa. ~ «No quiere comer»: tomarlo en serio
 == Sepsis | ["scale",[["bad","Temprana","antes de las 72 h: del parto"],["warn","Tardía","después de las 72 h: del ambiente"]]]
 Los signos son vagos: no come, está dormido, temperatura inestable. ~ Rechazo, letargo, temperatura inestable
 Bacterias: estreptococo del grupo B, E. coli y Listeria. ~ EGB, E. coli, Listeria
@@ -160,9 +190,14 @@ Cada uno cubre algo. La cefalosporina no cubre Listeria, por eso la ampicilina s
 La ceftriaxona se evita: desplaza la bilirrubina. ~ Ceftriaxona: evitar en el recién nacido
 
 # 🟡 | Ictericia
-== De qué hablamos | ["steps", ["¿Desde cuándo?", "Kramer", "Las dos del pecho", "Las que no son inocentes", "Kernicterus", "Y 2 temas más"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "¿Desde cuándo?", "Kramer", "Las dos del pecho", "Las que no son inocentes", "Y 3 temas más"]]
 La ictericia es el color amarillo de la piel por exceso de bilirrubina, que sale de los glóbulos rojos viejos. La mayoría de los recién nacidos se ponen un poco amarillos, y es normal. ~ Ictericia: piel amarilla por bilirrubina
 El desafío es reconocer a los que no son normales, porque la bilirrubina muy alta puede dañar el cerebro. La primera pregunta siempre es desde cuándo está amarillo.
+== Entenderlo a fondo | ["steps", ["Se rompen glóbulos rojos", "Sale bilirrubina", "El hígado la une al azúcar", "Se va por la materia fecal", "Si algo falla: amarillo"]]
+El recién nacido tiene muchos glóbulos rojos y viven menos, así que produce mucha bilirrubina. ~ Más producción
+Y su hígado todavía no tiene suficiente enzima para procesarla. Además, en el intestino, parte de la bilirrubina se vuelve a absorber si come poco. ~ Menos enzima + reabsorción intestinal
+La que daña es la indirecta, porque se disuelve en grasa y entra al cerebro. La directa no entra, pero avisa que la bilis no está saliendo, y eso siempre es enfermedad. ~ Indirecta: tóxica · Directa alta: siempre patológica
+La luz de la fototerapia cambia la forma de la bilirrubina en la piel, y así puede salir por la orina y la bilis sin pasar por el hígado. ~ Fototerapia: la hace eliminable
 == ¿Desde cuándo? | ["time",[["Primeras 24 h","nunca fisiológica: hemólisis, sepsis"],["Día 2–7","fisiológica"],["Después del día 7","leche materna, hipotiroidismo"],["Más de 2 semanas","atresia biliar"]]]
 La fecha te da el diagnóstico. En las primeras veinticuatro horas, siempre es patológica. ~ <24 h: bilirrubina, grupo, Coombs, hemograma ~ Conarem 2023
 La fisiológica empieza al segundo o tercer día, con la directa menor a uno coma cinco. ~ Fisiológica: directa <1,5 mg/dl ~ Conarem Sub 2023
@@ -190,9 +225,14 @@ Si come poco, no hace caca, y la bilirrubina vuelve a la sangre. ~ Poca ingesta:
 La fototerapia la cambia de forma, para que salga sin pasar por el hígado. ~ Luz azul: isómeros solubles
 
 # 🩸 | Hemólisis y policitemia
-== De qué hablamos | ["steps", ["Rh", "ABO", "Policitemia", "Un caso para pensar", "Rh y ABO"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Rh", "ABO", "Policitemia", "Un caso para pensar", "Rh y ABO"]]
 A veces la madre tiene anticuerpos contra los glóbulos rojos de su bebé. Esos anticuerpos cruzan la placenta y los rompen: es la enfermedad hemolítica, por Rh o por grupo. ~ Hemólisis: la sangre de la madre ataca la del bebé
 El bebé nace anémico y se pone amarillo enseguida. Después vemos el problema contrario, la policitemia, que es tener demasiados glóbulos rojos.
+== Entenderlo a fondo | ["steps", ["Madre Rh negativo", "Recibe sangre Rh positivo", "Fabrica anticuerpos", "Siguiente embarazo", "Cruzan y rompen glóbulos"]]
+En el primer embarazo con un bebé Rh positivo casi no pasa nada, porque las sangres se mezclan recién en el parto. La madre se sensibiliza ahí. ~ Primer hijo: sensibiliza
+En el siguiente ya tiene anticuerpos de memoria, que son I g G y cruzan la placenta. Rompen los glóbulos del bebé, y si es muy grave, el corazón le falla y se hincha: es la hidropesía. ~ Segundo hijo: hemólisis, hidropesía
+La inmunoglobulina anti D tapa los glóbulos del bebé que pasaron a la madre, antes de que sus defensas los vean. Por eso solo sirve para prevenir, y no si ya está sensibilizada. ~ Anti-D: solo previene
+En el grupo A B O es distinto. La madre O ya tiene esos anticuerpos desde siempre, así que puede afectar al primer hijo, pero suele ser más leve. ~ ABO: puede ser el primer hijo; más leve
 == Rh | ["steps",["Madre Rh negativo, bebé Rh positivo","Se sensibiliza en el parto","El siguiente bebé sufre la hemólisis","Se previene con anti-D"]]
 El primer bebé casi siempre se salva, porque la madre recién se sensibiliza en el parto. ~ No suele afectar al primer embarazo ~ Conarem Sub 2026
 La anti D va antes de las setenta y dos horas: parto, aborto, ectópico o amniocentesis. ~ Anti-D: dentro de las 72 h
@@ -212,9 +252,14 @@ En A B O la madre ya tiene los anticuerpos de antes. Por eso puede tocar al prim
 En Rh los fabrica recién después del primer contacto. ~ Rh: necesita sensibilización previa
 
 # 🚨 | Reanimación
-== De qué hablamos | ["steps", ["El minuto de oro", "Ventilar", "MR SOPA", "Menos de 60", "Casos especiales", "Y 2 temas más"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El minuto de oro", "Ventilar", "MR SOPA", "Menos de 60", "Y 3 temas más"]]
 Uno de cada diez recién nacidos necesita ayuda para empezar a respirar, y muy pocos necesitan algo más que eso. A diferencia del adulto, el problema casi nunca es el corazón: es que no entra aire. ~ Lo que salva al recién nacido es VENTILAR
 Por eso toda la reanimación gira alrededor de ventilar bien. Vemos los pasos en orden, con los tiempos.
+== Entenderlo a fondo | ["steps", ["Líquido en los pulmones", "La primera respiración los llena de aire", "Se abren sus vasos", "El corazón mejora solo"]]
+Dentro de la panza, los pulmones están llenos de líquido, y la sangre casi no pasa por ellos. ~ Feto: pulmón sin circulación
+Con las primeras respiraciones entra aire, se abren los vasos del pulmón, y todo el circuito cambia. Si no respira, ese cambio no ocurre. ~ El aire abre los vasos del pulmón
+El corazón del bebé está lento porque le falta oxígeno, no porque esté enfermo. Si lo ventilás bien, el pulso sube solo. Es el mejor signo de que lo estás haciendo bien. ~ Mejor signo: sube la frecuencia cardíaca
+Por eso, antes de pasar a los masajes, hay que asegurarse de que el pecho se mueve con cada ventilación. Si no se mueve, se corrige la técnica primero. ~ Sin ventilación eficaz no sirve el masaje
 == El minuto de oro | ["steps",["Calor, secar, estimular, posición de olfateo","Aspirar solo si hay secreciones","Evaluar respiración y frecuencia","Ventilar antes de los 60 segundos"]]
 Tenés sesenta segundos para los pasos iniciales y para empezar a ventilar. ~ Minuto de oro: 60 s ~ Conarem Sub 2026
 Para estimular: golpecitos en las plantas, o frotar la espalda. Nunca sacudir. ~ Plantas de los pies o espalda ~ Conarem 2023 y Sub 2024
@@ -239,9 +284,14 @@ Tres compresiones, una ventilación. En total, ciento veinte eventos por minuto.
 Adrenalina, solo después de ventilar y comprimir bien. ~ Adrenalina: después de 60 s de compresiones
 
 # 🍬 | Azúcar, calcio y magnesio
-== De qué hablamos | ["steps", ["Hipoglucemia", "Qué hacer", "Calcio y magnesio", "Un caso para pensar", "Qué más mirar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Hipoglucemia", "Qué hacer", "Calcio y magnesio", "Un caso para pensar", "Qué más mirar"]]
 Dentro de la panza, el bebé recibe azúcar y calcio todo el tiempo por la placenta. Al cortar el cordón, eso se termina de golpe, y tiene que mantenerlos solo. ~ Al cortar el cordón se corta el azúcar
 Algunos no lo logran: el prematuro, el chico, y sobre todo el hijo de madre diabética. Vemos cómo se detecta y qué se hace.
+== Entenderlo a fondo | ["steps", ["La madre tiene azúcar alta", "Pasa al bebé", "El bebé fabrica mucha insulina", "Se corta el cordón", "Cae el azúcar"]]
+El cerebro del recién nacido vive de glucosa, y es muy grande en relación con el cuerpo. Por eso gasta mucho, y tiene poca reserva. ~ Alto consumo, poca reserva
+En las primeras horas es normal que baje un poco. El cuerpo responde sacando azúcar del hígado y usando grasa. ~ Baja fisiológica: primeras horas
+El hijo de madre diabética no puede hacer eso, porque su insulina alta lo bloquea. El prematuro y el chico para la edad tampoco, porque no guardaron reservas. ~ Hijo de diabética: hiperinsulinismo · Chico: sin reservas
+Con el calcio pasa parecido. La placenta se lo daba, y sus paratiroides tardan un par de días en ponerse a trabajar. ~ Calcio: paratiroides lentas
 == Hipoglucemia | ["cards",[["🤰","Hijo de madre diabética"],["🤲","Temblor, apatía, cianosis"],["⚡","Convulsiones"]]]
 El hijo de madre diabética viene con mucha insulina, y al cortar el cordón se queda sin azúcar. ~ Hiperinsulinismo transitorio
 Bebé grande, con temblor o convulsión: glucemia ya. ~ Grande + convulsión: glucemia ~ Conarem 2023

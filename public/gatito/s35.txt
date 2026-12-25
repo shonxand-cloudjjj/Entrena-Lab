@@ -18,9 +18,14 @@ Se saca todo lo que se pueda, para que la quimio funcione. ~ Citorreducción ~ C
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🔬 | Lesiones antes del cáncer
-== De qué hablamos | ["steps", ["El virus", "Los grados", "La colposcopía", "Tratar", "Vulva", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El virus", "Los grados", "La colposcopía", "Y 2 temas más", "Un caso para pensar"]]
 El cáncer de cuello del útero lo causa el virus del papiloma, y tarda muchos años en aparecer. Antes pasa por lesiones que todavía no son cáncer y que se curan. ~ El cáncer de cuello avisa años antes
 Por eso es uno de los pocos cánceres que se puede evitar. Vemos cómo el virus daña la célula, cómo se clasifican esas lesiones, y qué se hace con cada resultado.
+== Entenderlo a fondo | ["steps", ["Virus en la zona de transformación", "Apaga los frenos de la célula", "Lesión leve: se va", "Lesión alta: persiste", "Años: cáncer"]]
+En el cuello hay una zona donde la mucosa de adentro se transforma en la de afuera. Ahí las células se dividen mucho, y es donde entra el virus. ~ Zona de transformación
+El virus fabrica dos proteínas que apagan los frenos de la célula, el P cincuenta y tres y el R B. ~ E6: p53 · E7: Rb
+El Papanicolaou es un colador: dice quién necesita más estudio. La colposcopia mira, y la biopsia confirma. Nunca se trata un cáncer por un Papanicolaou solo. ~ Tamizar → mirar → confirmar
+El cigarrillo ayuda a que el virus se quede. Dejar de fumar forma parte del tratamiento. ~ Tabaco: persistencia del VPH
 == El virus | ["steps",["Se contagia por contacto","90 % se va en 2 años","16 o 18 que se queda","CIN 2–3","10–15 años: cáncer"]]
 El virus se contagia por el contacto directo, piel con piel. ~ Contacto directo ~ Conarem Sub 2023
 La mayoría de las mujeres lo elimina sola. ~ 90 % aclara en 2 años
@@ -45,9 +50,14 @@ Colposcopía cada trimestre, y otra a las seis semanas del parto. ~ Control c/12
 Solo se hace cono si se sospecha que invade. ~ Cono: solo si sospecha invasión
 
 # 🌷 | Cáncer de cuello
-== De qué hablamos | ["steps", ["Cómo se ve", "FIGO", "Tratar", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cómo se ve", "FIGO", "Tratar", "Un caso para pensar"]]
 Cuando la lesión atraviesa la membrana y se mete en el tejido, ya es un cáncer. El síntoma típico es el sangrado después de las relaciones. ~ Cáncer de cuello: la etapa decide
 Todo el tratamiento depende de hasta dónde llegó. Si está en el cuello, se puede operar. Si salió de ahí, se trata con radioterapia y quimioterapia. Vemos dónde está ese límite.
+== Entenderlo a fondo | ["steps", ["Rompe la membrana", "Crece en el cuello", "Va al parametrio", "Tapa el uréter", "Ganglios"]]
+El cuello tiene los uréteres al lado. Cuando el tumor avanza hacia los costados los tapa, y la mujer puede llegar con el riñón fallando sin saber por qué. ~ Parametrio: uréteres
+Si está solo en el cuello, operar o dar radio curan igual. En la joven se prefiere operar, para conservar los ovarios. ~ Temprano: cirugía = radioterapia
+No se hacen las dos si se puede evitar, porque se suman los daños. Por eso se estadifica bien antes. ~ Evitar cirugía + radio
+En una lesión muy chica, a una mujer que quiere hijos se le puede sacar solo el cuello, y conservar el útero. ~ Conización o traquelectomía
 == Cómo se ve | ["cards",[["🩸","Sangra después de relaciones"],["💧","Flujo feo"],["🦵","Pierna hinchada, espalda, riñón: avanzado"]]]
 Sangrado con las relaciones: mirá el cuello. ~ Sangrado poscoital
 Epidermoide, el más común. Es de mujeres más jóvenes. ~ Edad más joven ~ FCM-UNA 2023
@@ -72,9 +82,14 @@ Con el riñón dañado no puede recibir cisplatino. ~ Cisplatino: requiere funci
 Si sangra mucho: taponar, y radio de urgencia. ~ Sangrado: taponamiento + radioterapia hemostática
 
 # 🌿 | Vulva y vagina
-== De qué hablamos | ["steps", ["Vulva", "Tratar", "Paget y otros", "Vagina", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Vulva", "Tratar", "Paget y otros", "Vagina", "Un caso para pensar"]]
 El cáncer de vulva es poco frecuente, y le da sobre todo a mujeres mayores que se rascan hace años. Se puede ver y tocar, y aun así se diagnostica tarde porque nadie la examina. ~ Vulva y vagina: raros, pero se ven a simple vista
 Vemos cómo se trata, otras lesiones de la vulva, y el cáncer de vagina, que la mayoría de las veces viene de otro lado.
+== Entenderlo a fondo | ["steps", ["Años de picazón", "Piel dañada", "Lesión precursora", "Úlcera o bulto", "Ganglios de la ingle"]]
+Hay dos caminos. En las jóvenes, por el virus del papiloma. En las mayores, por un liquen escleroso de muchos años. ~ VPH en jóvenes · Liquen en mayores
+El promedio de demora es de más de un año, entre que ella consulta y alguien toma la biopsia. Mucho tiempo con cremas, y sin mirar. ~ Lesión que no cura: biopsia
+El estado de los ganglios es lo que más pesa en el pronóstico. Por eso se busca el ganglio centinela, y se evita vaciar toda la ingle. ~ Ganglio centinela
+En una mujer que tuvo cáncer de cuello, un tumor en la vagina suele ser el mismo que volvió. ~ Vagina: la mayoría es metástasis
 == Vulva | ["scale",[["warn","Joven","papiloma"],["warn","Mayor","liquen escleroso"],["bad","Pica años","y nadie miró"]]]
 Mayor que se rasca hace años: mirala y biopsiá. ~ Prurito crónico: biopsia
 Suele nacer en la línea de Hart, donde la piel se junta con la mucosa. ~ Línea de Hart ~ Conarem 2023
@@ -98,9 +113,14 @@ Parece un racimo de uvas y es una nena: es un sarcoma botrioide. ~ Rabdomiosarco
 Se hace la biopsia, se empieza con quimio, y después una cirugía que conserve lo más posible. ~ Quimioterapia → cirugía conservadora
 
 # 🧱 | Endometrio
-== De qué hablamos | ["steps", ["El riesgo", "Los dos tipos", "Diagnóstico y etapa", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El riesgo", "Los dos tipos", "Diagnóstico y etapa", "Un caso para pensar"]]
 El endometrio es la capa interna del útero. El estrógeno lo hace crecer, y la progesterona lo frena. Si hay estrógeno solo, durante años, crece de más y puede volverse cáncer. ~ Endometrio: sangrado después de la menopausia
 La ventaja es que avisa temprano: una mujer que sangra después de la menopausia tiene que estudiarse siempre.
+== Entenderlo a fondo | ["steps", ["Estrógeno solo", "El endometrio crece", "Hiperplasia", "Con atipia", "Cáncer"]]
+La progesterona es la que ordena al endometrio y lo hace descamar. Sin ovulación no hay progesterona, y crece sin parar. ~ Progesterona: el freno
+Por eso el riesgo aumenta con la obesidad, el ovario poliquístico, y el estrógeno sin progesterona. Y baja con los anticonceptivos. ~ Obesidad, SOP, estrógeno solo
+Ocho de cada diez se encuentran cuando todavía está en el útero, porque sangra pronto. Es de los de mejor pronóstico. ~ 80 %: estadio I
+Si en la ecografía el endometrio mide cuatro milímetros o menos, un cáncer es muy poco probable. Pero si vuelve a sangrar, se biopsia igual. ~ ≤4 mm: baja probabilidad; si repite, biopsia
 == El riesgo | ["steps",["Grasa fabrica estrógeno","No ovula: sin progesterona","Crece sin freno","Hiperplasia","Atipia: 29 %"]]
 El riesgo principal es recibir estrógeno durante años sin progesterona que lo frene. ~ Estrógeno sin oposición
 La obesidad aumenta el riesgo, porque la grasa fabrica estrógeno. ~ Obesidad ~ Conarem 2020
@@ -124,9 +144,14 @@ Como es joven, hay que buscar un síndrome de Lynch. ~ Tamizar Lynch
 Cuando ya tenga sus hijos, conviene sacarle el útero. ~ Completada paridad: histerectomía
 
 # 🥚 | Ovario epitelial
-== De qué hablamos | ["steps", ["Por qué no se detecta", "Riesgo", "Tratar", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por qué no se detecta", "Riesgo", "Tratar", "Un caso para pensar"]]
 El cáncer de ovario es el que más muertes causa entre los ginecológicos. El ovario está suelto en el abdomen, y el tumor crece sin molestar hasta que ya se extendió. ~ Ovario: el que más mata, porque se detecta tarde
 Los síntomas son vagos, como hinchazón o llenarse rápido al comer. Vemos por qué no sirve buscarlo en todas, quién tiene más riesgo, y cómo se opera.
+== Entenderlo a fondo | ["steps", ["Nace en la trompa o el ovario", "Se sueltan células", "Flotan en el abdomen", "Se pegan al epiplón", "Líquido y panza grande"]]
+El ovario está suelto en la cavidad. El tumor no necesita vasos para viajar: las células caen y se siembran. Por eso se extiende tan rápido. ~ Diseminación peritoneal
+Los síntomas son vagos: hinchazón, se llena rápido, orina seguido. Si son nuevos y casi diarios en una mujer mayor, hay que hacerle una ecografía. ~ Síntomas nuevos >12 días al mes: ecografía
+El objetivo de la cirugía es no dejar ni un nódulo visible. Eso cambia la supervivencia más que cualquier quimio. ~ Citorreducción completa
+A toda paciente con este cáncer se le estudia el BRCA, porque cambia su tratamiento y puede salvar a sus hermanas y a sus hijas. ~ BRCA a todas
 == Por qué no se detecta | ["cards",[["🤰","Panza hinchada"],["🍽️","Se llena rápido"],["🚽","Orina seguido"],["📅","Todos los días, hace poco"]]]
 Hinchazón nueva todos los días en una mayor de cincuenta: ecografía. ~ Distensión nueva persistente: ecografía
 Tres de cada cuatro mujeres se diagnostican cuando ya está avanzado. ~ 75 %: estadio III–IV
@@ -146,9 +171,14 @@ Biopsia del epiplón, y tres ciclos de quimio primero. ~ Neoadyuvancia × 3 cicl
 Después se opera, y se completan tres ciclos más de quimio. ~ Cirugía de intervalo + 3 ciclos
 
 # 🌀 | Ovario: jóvenes y hormonas
-== De qué hablamos | ["steps", ["Germinales", "De los cordones", "Los que vinieron de otro lado", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Germinales", "De los cordones", "Los que vinieron de otro lado", "Un caso para pensar"]]
 No todos los tumores del ovario son iguales. El más común nace de la superficie, y es de mujeres mayores. Los de esta clase nacen de otras células. ~ Tumores de ovario poco comunes
 Unos nacen de los óvulos, y aparecen en chicas jóvenes. Otros fabrican hormonas, y por eso dan síntomas llamativos. Lo que los separa es la edad y los marcadores en sangre.
+== Entenderlo a fondo | ["steps", ["Célula del óvulo: germinal, joven", "Célula que fabrica hormonas: cordones", "Célula de otro órgano: metástasis"]]
+Los germinales fabrican sustancias que se miden en sangre, y así sabés cuál es antes de operar. ~ LDH, hCG, AFP
+Aunque sean malignos, se curan con quimio, y se conserva el otro ovario y el útero. La mayoría puede tener hijos después. ~ Germinales: conservar fertilidad
+El de la granulosa fabrica estrógeno. En la niña adelanta la pubertad, y en la mayor hace sangrar. ~ Granulosa: pubertad precoz o sangrado
+Si están tomados los dos ovarios y son sólidos, pensá que vinieron de otro lado, sobre todo del estómago. ~ Bilateral sólido: buscar tumor digestivo
 == Germinales | ["scale",[["ok","Teratoma maduro","pelo, dientes; se tuerce"],["bad","Disgerminoma","LDH; se cura"],["bad","Seno endodérmico","alfafetoproteína"],["bad","Coriocarcinoma","hCG"],["bad","Teratoma inmaduro","tejido nervioso"]]]
 Joven con masa que crece rápido: marcadores. ~ LDH, AFP, hCG
 El teratoma es inmaduro cuando tiene tejido nervioso embrionario. ~ Inmaduro: neuroectodermo ~ Conarem Sub 2026
@@ -165,9 +195,14 @@ Hay que sacar el teratoma, y darle corticoides e inmunoglobulina. ~ Resecar + me
 La mayoría se recupera, aunque tarda meses. ~ Buena recuperación en ≈75–80 %
 
 # 🎯 | Sarcomas del útero
-== De qué hablamos | ["steps", ["Los tres", "Sospechar", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los tres", "Sospechar", "Un caso para pensar"]]
 El sarcoma uterino es un cáncer que nace del músculo o del tejido de sostén del útero, no de su capa interna. Es raro, pero muy agresivo. ~ Sarcoma: maligno del músculo del útero
 El problema es que se parece a un mioma, que es benigno y muy común. Vemos sus tipos, y qué datos te tienen que hacer sospechar.
+== Entenderlo a fondo | ["steps", ["Célula del músculo se vuelve maligna", "Crece rápido", "Parece un mioma", "Va por la sangre", "Pulmón"]]
+No es un mioma que se transformó. Nace maligno desde el inicio, y eso tranquiliza a la mujer que tiene miomas de siempre. ~ No proviene del mioma
+Ningún estudio lo separa con seguridad antes de operar. Lo que guía es la sospecha: crece después de la menopausia, sangra, o duele. ~ Sin prueba segura preoperatoria
+Por eso no se pica un mioma dentro del abdomen en una mujer con riesgo. Si era un sarcoma, se siembra por todas partes. ~ No morcelar
+No suele ir a los ganglios. Lo que hay que mirar es el tórax. ~ TC de tórax
 == Los tres | ["scale",[["bad","Leiomiosarcoma","sangre: pulmón"],["warn","Del estroma","gusanos en las venas"],["bad","Carcinosarcoma","mixto; se trata como endometrio"]]]
 El leiomiosarcoma viaja por la sangre, y llega al pulmón. ~ Hematógena ~ Conarem 2022
 Estroma: parece un mioma en las venas. ~ Simula leiomiomatosis intravenosa ~ Conarem 2021

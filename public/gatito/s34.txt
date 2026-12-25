@@ -20,9 +20,14 @@ Si está atrasado, no se empieza de nuevo: se sigue desde donde quedó. ~ No rei
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 👀 | Mirar en treinta segundos
-== De qué hablamos | ["steps", ["El triángulo", "Después", "Oxígeno", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El triángulo", "Después", "Oxígeno", "Un caso para pensar"]]
 Cuando entra un niño grave a la guardia, no se empieza por el estetoscopio. En unos segundos, mirándolo desde la puerta, podés saber si está grave y qué sistema está fallando. ~ Evaluar a un niño grave antes de tocarlo
 Eso se llama triángulo de evaluación pediátrica. Después se sigue con el orden de letras A, B, C, D y E, y se elige cómo darle oxígeno.
+== Entenderlo a fondo | ["steps", ["Aspecto: cerebro", "Respiración: pulmón", "Color: circulación", "Uno mal: actuar", "Los tres: paro inminente"]]
+Cada lado del triángulo habla de un órgano. Aspecto alterado con respiración y color normales orienta a un problema del cerebro o del metabolismo. ~ Solo aspecto: neurológico o metabólico
+Si respira con esfuerzo pero te mira y tiene buen color, es una dificultad respiratoria. Si además está apagado, ya es una falla. ~ Dificultad → falla: cambia el aspecto
+Un niño que estaba agitado y se queda tranquilo no siempre mejoró. Mirá si te sigue con los ojos. ~ Se calma de golpe: agotamiento
+Dejalo en brazos de la mamá mientras lo evaluás. Si llora, gasta más oxígeno, y vos ves peor. ~ Evaluar en brazos
 == El triángulo | ["scale",[["warn","Aspecto mal, lo demás bien","cerebro, azúcar, tóxico"],["warn","Solo respiración","dificultad"],["bad","Aspecto + respiración","falla respiratoria"],["bad","Solo piel","shock compensado"],["bad","Todo","por parar"]]]
 En este paso no lo tocás: solamente mirás y escuchás. ~ Sin tocar al niño
 Aspecto: tono, reacción, consuelo, mirada y llanto. ~ TICLS: aspecto
@@ -41,9 +46,14 @@ Se cansó de respirar, y está por hacer un paro. ~ Fatiga: paro inminente
 Ventilar con bolsa ya, y preparar el tubo. ~ Ventilación + intubación
 
 # 🫀 | Reanimación
-== De qué hablamos | ["steps", ["Por qué paran", "De calidad", "Ritmos", "Con pulso", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por qué paran", "De calidad", "Ritmos", "Con pulso", "Un caso para pensar"]]
 El adulto suele tener un paro porque el corazón falla de golpe. El niño, en cambio, llega al paro porque dejó de respirar o porque estaba en shock. ~ RCP pediátrica: ventilar importa tanto como comprimir
 Por eso en el niño ventilar es fundamental. Vemos cómo se hacen bien las compresiones, qué ritmos se descargan, y qué se hace si todavía tiene pulso.
+== Entenderlo a fondo | ["steps", ["Falta oxígeno", "Pulso lento", "Se detiene", "Comprimir fuerte y rápido", "Ventilar"]]
+El corazón del niño suele estar sano. Se detiene porque le faltó oxígeno durante minutos. Si solo comprimís, movés sangre sin oxígeno. ~ Paro por hipoxia: ventilar
+Si el pulso está por debajo de sesenta y se lo ve mal, se empieza a comprimir aunque tenga pulso. ~ FC <60 con mala perfusión: comprimir
+Hay que dejar que el pecho vuelva a su lugar después de cada compresión, porque ahí es cuando el corazón se llena. ~ Permitir la reexpansión
+La adrenalina se da cada tres a cinco minutos. En un ritmo que no se descarga, cuanto antes. ~ Adrenalina 0,01 mg/kg cada 3–5 min
 == Por qué paran | ["steps",["Se ahoga o shock","Bradicardia","Asistolia","Rara vez es el corazón solo"]]
 Al niño lo mata el oxígeno, no el infarto. ~ Paro: asfíctico
 Por eso, menos de sesenta con mala perfusión: comprimir. ~ FC <60 + mala perfusión: RCP
@@ -68,9 +78,14 @@ No pierdas tiempo tratando de sacarle agua. ~ No intentar drenar agua
 Aunque se recupere del todo, igual se lo interna para observarlo. ~ Recuperado: internar ≥8 h
 
 # ☠️ | Intoxicaciones
-== De qué hablamos | ["steps", ["Los cuatro cuadros", "Sacar o no sacar", "Antídotos", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los cuatro cuadros", "Sacar o no sacar", "Antídotos", "Un caso para pensar"]]
 Los niños chicos se llevan todo a la boca, y muchas veces nadie sabe qué tomaron. Pero los tóxicos se agrupan en unos pocos cuadros, y mirando las pupilas, la piel y el pulso podés adivinar el grupo. ~ Intoxicación: ¿qué tomó?
 Vemos esos cuadros, cuándo sirve el carbón activado y cuándo es peligroso, y qué antídoto tiene cada tóxico.
+== Entenderlo a fondo | ["steps", ["¿Pupilas?", "¿Piel seca o mojada?", "¿Pulso?", "¿Respira?", "Ahí está el grupo"]]
+Pupilas chiquitas, respira poco y está dormido: opioides, y el antídoto es la naloxona. ~ Miosis + bradipnea: opioides
+Pupilas chiquitas, pero babea, llora, transpira y silba: insecticida. Se da atropina hasta que se sequen los pulmones, no hasta que suba el pulso. ~ Organofosforado: atropina hasta secar secreciones
+Pupilas grandes, piel seca y roja, y no orina: anticolinérgico. ~ Midriasis + piel seca: anticolinérgico
+Hay remedios que con una sola pastilla pueden matar a un niño chico: antidiabéticos, calcioantagonistas, opioides. Se lo observa aunque se vea bien. ~ Una pastilla mata: observar 24 h
 == Los cuatro cuadros | ["scale",[["bad","Colinérgico","moja todo, pupila chica: organofosforado"],["warn","Anticolinérgico","seco, rojo, loco, pupila grande"],["bad","Opiáceo","no respira, pupila chica"],["warn","Simpático","sudado, pupila grande"]]]
 Si está con la piel seca, es un cuadro anticolinérgico. Si está sudado, es simpático. ~ Seco: anticolinérgico · Sudado: adrenérgico
 Si estuvo con insecticidas y transpira mucho, el antídoto es la atropina. ~ Organofosforado: atropina ~ Conarem 2023
@@ -88,9 +103,14 @@ Miel en el camino, si es mayor de un año, y endoscopía ya. ~ Miel + endoscopí
 Si perfora la aorta, sangra días después. ~ Riesgo: fístula aortoesofágica
 
 # 🤕 | Trauma y maltrato
-== De qué hablamos | ["steps", ["Trauma", "Cabeza", "Maltrato", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Trauma", "Cabeza", "Maltrato", "Un caso para pensar"]]
 El trauma es la primera causa de muerte en los niños mayores de un año. Se lo atiende con el mismo orden que al adulto, pero su cuerpo es distinto: la cabeza pesa más, y los huesos se doblan antes de romperse. ~ Trauma: ¿la historia coincide con la lesión?
 Y siempre hay que preguntarse si lo que cuentan explica la lesión. Vemos qué señales obligan a pensar en maltrato.
+== Entenderlo a fondo | ["steps", ["Cabeza grande: golpea primero", "Costillas blandas", "Órganos sin protección", "Se enfría rápido"]]
+Sus costillas se doblan sin quebrarse. Puede tener un golpe grave del pulmón sin ninguna fractura. Y si hay una costilla rota, el golpe fue enorme. ~ Contusión pulmonar sin fracturas
+En la cabeza, no a todos se les hace una tomografía. Se observa al que está bien, y se estudia al que perdió la conciencia, vomita mucho, o tiene un hundimiento. ~ PECARN: evitar TC innecesaria
+Para el maltrato, buscá lo que no encaja: una historia que cambia, una demora en consultar, o una lesión que el niño no puede hacerse a esa edad. ~ Historia que no encaja
+Un moretón en un bebé que todavía no se mueve solo no es un accidente hasta que se demuestre. Tu obligación es notificar la sospecha, no probarla. ~ «Si no camina, no se golpea»: notificar
 == Trauma | ["scale",[["ok","La mayoría","cerrado; cabeza"],["bad","Shock","taquicardia; la presión cae al final"],["ok","Sin vena","tibia: 1–2 cm debajo de la tuberosidad"]]]
 Si no hay vena, se pone una aguja en la tibia, que es la vía intraósea. ~ Intraósea ~ Conarem Sub 2023
 Se le dan veinte mililitros por kilo de suero, y si sigue mal, sangre. ~ 20 ml/kg → sangre 10 ml/kg
@@ -113,9 +133,14 @@ Se lo interna, para protegerlo y para tratarle las lesiones. ~ Internar + notifi
 Y también hay que revisar a los hermanos. ~ Evaluar hermanos
 
 # 🔥 | Quemaduras y apéndice
-== De qué hablamos | ["steps", ["Cuánto", "Líquido", "Sospechá maltrato", "Apéndice", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cuánto", "Líquido", "Sospechá maltrato", "Apéndice", "Un caso para pensar"]]
 Primero vemos las quemaduras. En el niño la cabeza es más grande en proporción, así que la superficie no se calcula igual que en el adulto. El líquido también tiene su propia cuenta. ~ Dos temas de cirugía en el niño
 Después vemos la apendicitis, que en los más chiquitos es difícil de reconocer, y por eso muchas veces se la encuentra ya perforada.
+== Entenderlo a fondo | ["steps", ["Más piel por kilo", "Pierde más calor y líquido", "Cuenta según superficie", "Más el mantenimiento", "Mirar la orina"]]
+El niño tiene más superficie por cada kilo. Por eso, a la cuenta de la quemadura se le suma el mantenimiento con glucosa, porque se queda sin azúcar rápido. ~ Parkland + mantenimiento con dextrosa
+La quemadura en guante o en media, con el borde recto, aparece cuando lo sumergieron. Un accidente deja salpicaduras. ~ Guante o media: inmersión
+En la apendicitis del menor de cinco años, el epiplón todavía es corto y no puede tapar la perforación. La infección se extiende rápido. ~ Epiplón corto: peritonitis generalizada
+El dato que más sirve en un niño es que no quiera saltar ni caminar derecho, porque le duele al moverse. ~ Dolor al saltar: irritación peritoneal
 == Cuánto | ["body","nueves"]
 Esta regla es de adultos. En el niño, desde los catorce años. ~ Regla de los nueve: ≥14 años ~ Conarem 2023
 El niño tiene la cabeza más grande y las piernas más cortas. ~ Lund-Browder: niños
@@ -139,9 +164,14 @@ Dos litros: mil en ocho horas, más el mantenimiento. ~ 4 × 20 × 25 = 2.000 ml
 Lactato muy alto: pensá en cianuro. Hidroxocobalamina. ~ Lactato >8–10: hidroxocobalamina
 
 # 🧩 | Desarrollo
-== De qué hablamos | ["steps", ["Los hitos", "Banderas rojas", "Autismo", "Déficit de atención", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los hitos", "Banderas rojas", "Autismo", "Déficit de atención", "Un caso para pensar"]]
 El desarrollo es lo que el niño va aprendiendo a hacer. Hay edades esperadas para cada cosa, con un margen, y pasado ese margen hay que estudiarlo. ~ Desarrollo: qué hace a cada edad y qué alarma
 Vemos los hitos que más preguntan, las señales de alarma, y dos diagnósticos frecuentes: el autismo y el déficit de atención.
+== Entenderlo a fondo | ["steps", ["Mirar qué hace", "Comparar con su edad", "¿Un área o todas?", "¿Perdió algo?", "Estudiar temprano"]]
+Mirá si el atraso es en una sola cosa o en todas. Si es solo el habla, primero el oído. Si es en todo, hay que buscar una causa del cerebro. ~ Una área o global
+La regla más importante es que perder lo que ya sabía nunca es normal, a ninguna edad. ~ Regresión: siempre estudiar
+En el autismo, lo que falta es compartir. El niño puede señalar para pedir, pero no para mostrarte algo que le gustó. ~ No comparte intereses
+En el déficit de atención, los síntomas tienen que estar en dos lugares, y desde antes de los doce años. Si solo pasa en la escuela, buscá un problema en la escuela. ~ Dos ambientes, antes de los 12 años
 == Los hitos | ["time",[["2 meses","sonríe"],["4","sostiene la cabeza"],["6–7","se sienta, gira"],["9","pinza, gatea, extraña"],["12","camina, papá mamá"],["24","2–3 palabras, corre"]]]
 A los siete meses, el bebé se da vuelta solo. ~ 7 meses: gira ~ Conarem 2025
 Miedo a extraños: seis a ocho meses. ~ Extraños: 6–8 meses ~ Conarem 2026
@@ -167,9 +197,14 @@ Se le pide una audiometría, y se lo deriva ahora, sin esperar. ~ Audiometría +
 La estimulación empieza sin esperar el diagnóstico. ~ Intervención temprana inmediata
 
 # 💛 | Salud mental
-== De qué hablamos | ["steps", ["Ansiedad", "El adolescente en riesgo", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Ansiedad", "El adolescente en riesgo", "Un caso para pensar"]]
 Los problemas de ánimo también son enfermedades de la infancia, y muchas veces no se dicen con palabras: aparecen como dolor de panza, malas notas o enojo. ~ Salud mental del niño y del adolescente
 Vemos la ansiedad, que es lo más frecuente, y cómo acompañar a un adolescente en riesgo. Es una clase corta, y muy importante para la práctica.
+== Entenderlo a fondo | ["steps", ["Algo cambia", "Duerme mal, come distinto", "Se aísla", "Baja en la escuela", "Preguntar a solas"]]
+Un poco de ansiedad es normal y útil. Es un trastorno cuando le impide hacer su vida: ir a la escuela, dormir solo o tener amigos. ~ Trastorno: interfiere con la vida
+El tratamiento con más evidencia es la terapia cognitivo conductual. Le enseña a acercarse de a poco a lo que teme, en vez de evitarlo. ~ TCC: primera línea
+Evitar lo que da miedo alivia ese día, y lo agranda para el siguiente. Por eso los papás también necesitan orientación. ~ La evitación lo mantiene
+Al adolescente que preocupa se le habla a solas, con calma, sin juzgarlo, y no se lo deja solo hasta que lo vea un especialista. ~ Escuchar, acompañar, derivar
 == Ansiedad | ["scale",[["ok","Separación","chico; no quiere ir a la escuela"],["warn","Pánico","adolescente: miedo a morir"],["ok","Terapia","cognitivo-conductual; sertralina"]]]
 Es lo más común en salud mental infantil. ~ Ansiedad: la más frecuente
 Dolor de panza los lunes, y nada los sábados. ~ Somatización: dolor en días de escuela
@@ -184,9 +219,14 @@ Avisar a la familia, evaluación psiquiátrica hoy, y casa segura. ~ Familia + p
 Si vos o alguien cercano pasa por esto, pedí ayuda. Acompañar también es medicina. ~ Pedir ayuda siempre
 
 # 💉 | Esquema de vacunas
-== De qué hablamos | ["steps", ["Del nacimiento al año", "Después", "Atrasado", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Del nacimiento al año", "Después", "Atrasado", "Un caso para pensar"]]
 El esquema de vacunación dice qué vacuna recibe cada niño y a qué edad. El de Paraguay tiene sus propias fechas, y el examen pregunta ese, no el de otros países. ~ Vacunas: qué toca y cuándo
 Vamos por edad, desde el nacimiento. Al final vemos qué hacer con un niño atrasado, que es una pregunta muy repetida.
+== Entenderlo a fondo | ["steps", ["Las defensas aprenden", "Cada dosis refuerza", "El calendario sigue el riesgo", "Atrasado: continuar"]]
+Cada vacuna está puesta un poco antes de la edad en que esa enfermedad es más peligrosa. ~ Fecha = antes del riesgo
+Las de virus vivos esperan hasta el año, porque los anticuerpos de la madre las anularían. ~ Vivas: desde los 12 meses
+El refuerzo funciona porque hay memoria. Por eso no importa si se atrasó meses: el cuerpo se acuerda, y se continúa. ~ Memoria: no reiniciar
+Se pueden poner varias el mismo día, en lugares distintos. Lo que no se puede es poner dos vivas inyectables con pocos días de diferencia: o juntas, o con cuatro semanas. ~ Vivas inyectables: juntas o ≥4 semanas
 == Del nacimiento al año | ["time",[["Al nacer","BCG, hepatitis B"],["2 y 4 meses","rotavirus, hexavalente, neumococo 13"],["6 meses","hexavalente, influenza"],["12 meses","neumococo, SPR, fiebre amarilla, influenza"]]]
 Es el esquema regular de Paraguay, dos mil veintiséis. ~ PAI Paraguay 2026
 A los doce: triple viral, amarilla y neumococo. ~ 12 meses: SPR, AA, PCV13 ~ Conarem 2020
@@ -209,9 +249,14 @@ Rotavirus ya no: se pasó la edad. ~ Rotavirus: ya no
 Y la próxima dosis va por lo menos cuatro semanas después. ~ Próxima: ≥4 semanas
 
 # 🛡️ | Vacunas: quién no y por qué
-== De qué hablamos | ["steps", ["Vivas o no", "Quién no recibe vivas", "Situaciones", "Herida y tétanos", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Vivas o no", "Quién no recibe vivas", "Situaciones", "Herida y tétanos", "Un caso para pensar"]]
 Hay vacunas hechas con el germen vivo pero debilitado, y otras con el germen muerto o con un pedacito. Las vivas pueden causar la enfermedad en alguien sin defensas. ~ Contraindicaciones: verdaderas y falsas
 De ahí salen casi todas las contraindicaciones. Vemos cuáles son verdaderas, cuáles son mitos, y qué se hace con una herida y el tétanos.
+== Entenderlo a fondo | ["steps", ["Viva: germen debilitado", "Se multiplica un poco", "Sin defensas: puede enfermar", "Muerta: no puede", "Esas sí se dan"]]
+Las falsas contraindicaciones hacen perder muchas vacunas: un resfrío, tomar antibióticos, haber sido prematuro o estar en contacto con una embarazada. ~ Falsas: resfrío, antibiótico, prematuro
+Las verdaderas para cualquier vacuna son dos: una anafilaxia previa a esa vacuna, y una enfermedad aguda grave. ~ Verdaderas: anafilaxia previa, enfermedad grave
+La alergia al huevo no impide la vacuna triple viral, ni la de la gripe. ~ Alergia al huevo: puede recibir SPR e influenza
+Después de vacunar se lo observa quince a treinta minutos, con adrenalina a mano. Es muy raro, pero si pasa, es en ese rato. ~ Observar 15–30 min
 == Vivas o no | ["scale",[["bad","Vivas","SPR, varicela, amarilla, rotavirus, BCG"],["ok","No vivas","hepatitis A y B, VPH, IPV, tétanos, gripe"]]]
 Las vacunas de sarampión, paperas, rubéola y varicela tienen virus vivos. ~ Vivas atenuadas ~ Conarem Sub 2026
 La vacuna del papiloma no tiene virus vivo. ~ VPH: no viva ~ Conarem 2025

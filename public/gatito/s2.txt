@@ -23,9 +23,14 @@ La leche de vaca entera, recién a los doce meses. ~ Leche entera de vaca: desde
 Ese fue el resumen. Si algo te costó, abrí la clase y lo vemos despacio.
 
 # 🌍 | De qué se mueren los niños
-== De qué hablamos | ["steps", ["Menores de 5 años", "Lesiones y violencia", "Según la edad", "Cada edad, su peligro", "¿Accidente? No tanto", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Menores de 5 años", "Lesiones y violencia", "Según la edad", "Y 2 temas más", "Un caso para pensar"]]
 Antes de aprender a tratar niños hay que saber de qué se enferman y de qué mueren, porque eso cambia con la edad, y casi todo se puede prevenir. ~ Epidemiología: saber qué los mata para prevenirlo
 Vemos primero a los menores de cinco años, después las lesiones, que son la gran causa evitable, y qué consejo dar según la edad.
+== Entenderlo a fondo | ["steps", ["La edad cambia el peligro", "Recién nacido: parto e infección", "1 a 4 años: accidentes", "Adolescente: tránsito y violencia", "Todo se puede prevenir"]]
+Cada edad tiene su riesgo porque cambia lo que el niño puede hacer. Empieza a gatear y alcanza el enchufe. Empieza a manejar y aparece el choque. ~ El riesgo sigue al desarrollo
+Casi la mitad de las muertes de menores de cinco años pasa en el primer mes. Por eso, cuidar el embarazo y el parto salva más que cualquier otra cosa. ~ ≈47 %: período neonatal
+Lo que más funciona no es decirles que tengan cuidado, sino cambiar el ambiente: cerco en la pileta, silla en el auto, remedios bajo llave. ~ Prevención pasiva: la más eficaz
+En cada control se aconseja para la etapa que viene, y no para la que ya pasó. ~ Guía anticipada
 == Menores de 5 años | ["cards",[["🤰","Parto prematuro y asfixia"],["🫁","Neumonía 15 %"],["💧","Diarrea 10 %"],["🦟","Paludismo"]]]
 Empezamos por la epidemiología, que es cortita. En menores de cinco años pesan mucho el parto prematuro y la asfixia al nacer. ~ <5 años: prematuridad, asfixia del parto, neumonía, diarrea, paludismo
 En los países en desarrollo, más de la mitad de esas muertes son por infecciones. ~ Países en desarrollo: más de la mitad, infecciones y parásitos
@@ -50,9 +55,14 @@ Cerco en los cuatro lados, con portón que se cierre solo. ~ Cerco de 4 lados
 Y un adulto que mire, al alcance del brazo. El flotador no alcanza. ~ Vigilancia al alcance del brazo
 
 # 👶 | Recién nacido: signos y piel
-== De qué hablamos | ["steps", ["Los números", "Colores de la piel", "Granitos que no preocupan", "Lo que sí preocupa", "Y 2 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los números", "Colores de la piel", "Granitos que no preocupan", "Y 3 temas más", "Un caso para pensar"]]
 El recién nacido tiene muchas cosas que asustan a los padres y son normales, y unas pocas que parecen menores y son graves. En esta clase aprendemos a separarlas. ~ Aprender lo normal para reconocer lo que no lo es
 Empezamos por los signos vitales y las medidas, y después recorremos la piel: los colores, los granitos, y las señales que sí hay que estudiar.
+== Entenderlo a fondo | ["steps", ["Sale del líquido", "La piel se adapta", "Manchas que van y vienen", "¿Está bien y come?", "Tranquilizar o estudiar"]]
+Que las manos y los pies estén azules es normal, porque su circulación todavía es lenta. Que la lengua esté azul nunca lo es. ~ Periférica: normal · Central: urgente
+El eritema tóxico se ve feo, pero cambia de lugar en horas, y el bebé está bien. Las pústulas que no cambian o un bebé decaído hacen pensar en infección. ~ Tóxico: migra, bebé sano
+Las ampollas en racimo son herpes hasta demostrar lo contrario, y se empieza aciclovir sin esperar. ~ Vesículas agrupadas: aciclovir ya
+El amarillo avanza de la cabeza a los pies. Pero a ojo uno se equivoca, así que siempre se mide. ~ Progresión cefalocaudal; medir bilirrubina
 == Los números | ["cards",[["120–160","latidos/min"],["30–60","respiraciones/min"],["3,4 kg","peso medio"],["50 / 35 cm","talla / perímetro cefálico"]]]
 Un recién nacido va rápido: ciento veinte a ciento sesenta latidos, y treinta a sesenta respiraciones. ~ FC 120–160 · FR 30–60
 La respiración se cuenta un minuto entero, tranquilo y mejor dormido. ~ Contar 1 minuto completo
@@ -83,9 +93,14 @@ Aparece en la mitad de los de término, y se va solo. ~ ≈50 % de los de térmi
 Tranquilizás a la mamá. Nada de antibióticos. ~ Sin tratamiento
 
 # 🧠 | Cráneo y cara
-== De qué hablamos | ["steps", ["Fontanelas", "Caput", "Cefalohematoma", "Hemorragia subgaleal", "Y 3 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Fontanelas", "Caput", "Cefalohematoma", "Y 4 temas más", "Un caso para pensar"]]
 La cabeza del recién nacido está hecha de huesos separados por suturas, con dos ventanas blandas que son las fontanelas. Eso le permite pasar por el canal del parto y dejar crecer al cerebro. ~ La cabeza cuenta cómo fue el parto
 Vemos qué significa una fontanela grande o chica, los tres bultos que deja el parto, y qué mirar en los ojos.
+== Entenderlo a fondo | ["steps", ["La cabeza se moldea al salir", "Se junta líquido o sangre", "¿Dónde?: piel, hueso o en medio", "¿Pasa las suturas?", "Ahí está el nombre"]]
+Los huesos están separados para que la cabeza se achique al pasar, y para que el cerebro pueda crecer después. ~ Suturas: parto y crecimiento
+El cefalohematoma no cruza la sutura porque la sangre está pegada a un hueso. Al reabsorberse, esa sangre puede ponerlo amarillo. ~ Cefalohematoma: riesgo de ictericia
+La subgaleal es la peligrosa. Es un espacio enorme, donde entra casi toda la sangre del bebé. Está pálido, con el pulso rápido, y la cabeza le crece. ~ Subgaleal: choque hipovolémico
+El reflejo rojo se mira a todos. Si se ve blanco puede ser una catarata o un tumor de la retina, y va al oftalmólogo enseguida. ~ Leucocoria: catarata o retinoblastoma
 == Fontanelas | ["skull","font"]
 Palpá las suturas y las dos fontanelas. La anterior mide unos veinte milímetros, más o menos diez. ~ Fontanela anterior: 20 ± 10 mm
 Si es muy grande: acondroplasia, hidrocefalia, rubéola congénita, raquitismo, osteogénesis imperfecta o trisomías. ~ Grande: acondroplasia, hidrocefalia, rubéola, trisomías ~ Conarem 2020
@@ -117,9 +132,14 @@ Ahí puede entrar casi toda la sangre del bebé. ~ Espacio enorme: shock
 Terapia intensiva, volumen y sangre. No esperes el hematocrito. ~ UCI, volumen y transfusión
 
 # 🫀 | Tórax, abdomen y genitales
-== De qué hablamos | ["steps", ["Respiración", "Corazón", "Abdomen", "Genitales y ano", "Y 2 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Respiración", "Corazón", "Abdomen", "Y 3 temas más", "Un caso para pensar"]]
 Seguimos con el examen del recién nacido, ahora del tórax para abajo. Acá se descubren problemas que por fuera no se ven, como una cardiopatía o una hernia del diafragma. ~ Revisar de arriba hacia abajo, sin saltear
 En cada parte vemos qué es lo normal, y cuál es el signo que obliga a estudiar.
+== Entenderlo a fondo | ["steps", ["Primer respiro: entra aire", "Sale el líquido", "Baja la presión del pulmón", "Se cierra el ductus", "Circula como un adulto"]]
+El recién nacido respira irregular, y puede hacer pausas cortas. Es normal si duran menos de diez segundos y no cambia de color. ~ Periódica: <10 s · Apnea: ≥20 s
+Quejarse al soltar el aire es su forma de mantener abiertos los alvéolos. Es un signo de alarma, no un llanto. ~ Quejido: dificultad respiratoria
+Los pulsos de la ingle se palpan siempre. Si están débiles, pensá en una coartación de la aorta, que se descompensa cuando se cierra el ductus. ~ Femorales débiles: coartación
+Un abdomen hundido con mucha dificultad para respirar es una hernia del diafragma. No se ventila con máscara, porque se infla el intestino: se intuba. ~ Hernia diafragmática: intubar, no máscara
 == Respiración | ["scale",[["ok","Normal","30–60 por minuto, diafragmática"],["warn","Vigilar","quejido que se va en 30–60 minutos"],["bad","Alarma","más de 60 por más de 1 hora, tiraje, apnea en término"]]]
 El recién nacido respira con el diafragma. ~ Respiración casi toda diafragmática
 Más de sesenta por minuto durante más de una hora hace pensar en corazón, pulmón o metabolismo. ~ >60/min por >1 h: cardíaca, pulmonar o metabólica
@@ -149,9 +169,14 @@ Bolsa y máscara no: inflás el intestino y aplastás más el pulmón. ~ Contrai
 Intubar de entrada, y sonda para vaciar el estómago. ~ Intubar + sonda gástrica
 
 # 🤲 | Reflejos y edad gestacional
-== De qué hablamos | ["steps", ["Los reflejos", "Moro", "Cuándo se van", "Edad gestacional", "Y 2 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los reflejos", "Moro", "Cuándo se van", "Y 3 temas más", "Un caso para pensar"]]
 Los reflejos primitivos son respuestas automáticas con las que nace el bebé. Sirven para saber si su sistema nervioso funciona, y si los dos lados del cuerpo se mueven igual. ~ Reflejos primitivos: están al nacer y después se van
 Vemos cuáles son, cuándo tienen que desaparecer, y cómo se calcula la edad gestacional examinando al bebé.
+== Entenderlo a fondo | ["steps", ["El tronco cerebral manda primero", "Reflejos automáticos", "La corteza madura", "Los apaga", "Aparecen los movimientos voluntarios"]]
+Los reflejos son un programa que ya viene instalado. Si no están, algo falla. Si siguen cuando deberían irse, la corteza no está tomando el mando. ~ Ausentes o persistentes: anormal
+Un reflejo de Moro de un solo lado no habla del cerebro, sino de ese brazo: una clavícula rota o un plexo lesionado. ~ Moro asimétrico: clavícula o plexo
+Tiene que perder la prensión para poder soltar las cosas, y perder el de esgrima para poder darse vuelta. Una etapa abre la otra. ~ Irse permite el siguiente hito
+La edad gestacional se ve en la piel, las orejas, los pliegues de los pies y la postura. Un prematuro está estirado. Uno de término está encogido. ~ Prematuro: extendido · Término: flexionado
 == Los reflejos | ["cards",[["👄","Búsqueda: gira y abre la boca"],["✊","Prensión: cierra la mano"],["🤺","Tónico cervical: esgrimista"],["👁️","Glabelar: parpadea"],["🍼","Succión"],["🦶","Marcha automática"]]]
 Estos reflejos son normales en el recién nacido. El glabelar también: que esté presente no es signo de daño. ~ Glabelar presente: normal ~ Conarem 2025
 La succión ya es fuerte y coordinada con la deglución desde las treinta y cuatro semanas. ~ Succión sincronizada: 34 semanas ~ FCM-UNA 2026
@@ -180,9 +205,14 @@ Palpá la clavícula, que se rompe seguido en estos partos. ~ Buscar fractura de
 La mayoría se recupera sola, con movilización suave. ~ Mayoría: recuperación espontánea
 
 # 🏥 | Cuidados en la sala de partos
-== De qué hablamos | ["steps", ["Los primeros segundos", "El cordón", "Apgar", "Perder calor", "Y 2 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los primeros segundos", "El cordón", "Apgar", "Y 3 temas más", "Un caso para pensar"]]
 Al nacer, el bebé tiene que hacer en segundos algo enorme: dejar la placenta y empezar a respirar solo. La mayoría lo logra sin ayuda, pero hay que saber quién la necesita. ~ Los primeros minutos: calor, respirar, cordón
 Vemos qué se le hace a todos, cuándo se corta el cordón, para qué sirve el Apgar, y por qué es tan importante que no se enfríe.
+== Entenderlo a fondo | ["steps", ["Nace", "¿Respira y tiene tono?", "Sí: con la mamá", "No: calor, secar, posición", "Sigue mal: ventilar en el primer minuto"]]
+La mayoría no necesita nada: secarlo, ponerlo sobre la mamá, y esperar para cortar el cordón. ~ 85–90 %: solo cuidados de rutina
+El cordón todavía le está pasando sangre. Esperar entre uno y tres minutos le deja hierro para los próximos meses. ~ Pinzamiento tardío: 1–3 min
+Si no respira, lo que salva es ventilarlo. No hay que perder tiempo aspirando, ni esperar el Apgar. ~ Ventilación: antes de los 60 s
+El Apgar sirve para contar cómo respondió, y no para decidir si reanimar. Tampoco predice por sí solo cómo va a ser su inteligencia. ~ Apgar: no decide la reanimación
 == Los primeros segundos | ["steps",["Calor, secado y estimulación","Mirar respiración, frecuencia y color","Vigoroso: sobre el abdomen de la madre","Sin respirar, FC <100 o cianosis central: reanimar"]]
 Todo bebé recibe calor, secado y estímulo. ~ A todos: calor, secado, estimulación
 Si llora fuerte, tiene buen tono y más de cien latidos, va piel con piel. ~ Vigoroso: piel con piel con la madre ~ Conarem 2026
@@ -212,9 +242,14 @@ Cuna de calor, vía aérea, y ventilación a presión positiva. ~ Ventilación a
 Lo que salva es ventilar, en el primer minuto de vida. ~ Minuto de oro: ventilar
 
 # 💉 | Profilaxis y cuidados en casa
-== De qué hablamos | ["steps", ["Lo que recibe", "El cordón en casa", "Dormir", "Cosas normales que asustan", "Y 2 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Lo que recibe", "El cordón en casa", "Dormir", "Y 3 temas más", "Un caso para pensar"]]
 Hay cuidados que reciben todos los recién nacidos, aunque estén sanos, porque previenen enfermedades graves que aparecen días o semanas después. ~ Lo que se hace a TODOS los recién nacidos
 Vemos qué recibe en la maternidad y por qué, y después qué hay que explicarle a la familia para la casa, incluidas las señales de alarma.
+== Entenderlo a fondo | ["steps", ["Nace sin reservas", "Vitamina K: no sangrar", "Ojos: no infectarse", "Vacunas: BCG y hepatitis B", "Boca arriba: no morir dormido"]]
+La vitamina K la fabrican bacterias del intestino, y él todavía no las tiene. La leche materna aporta muy poca. Una sola inyección alcanza. ~ Vitamina K: 1 mg IM
+Sin ella puede sangrar en el cerebro semanas después, cuando ya está en su casa y parece sano. ~ Forma tardía: 2–12 semanas
+La cama tiene que ser aburrida: boca arriba, colchón firme, sin almohada, sin peluches, y nadie fumando. ~ Boca arriba, superficie firme, sin objetos
+Un recién nacido con fiebre no se queda en casa. Tampoco el que no come, duerme demasiado, o respira rápido. ~ Fiebre ≥38 °C: urgencias
 == Lo que recibe | ["steps",["Ojos: eritromicina 0,5 % o tetraciclina 1 %","Vitamina K1: 0,5–1 mg intramuscular","Hepatitis B: antes del alta si pesa más de 2 kg","Test del piecito, audición y caderas"]]
 Los ojos se protegen contra la oftalmía gonocócica. ~ Pomada ocular: oftalmía gonocócica
 La vitamina K es intramuscular y evita la enfermedad hemorrágica. ~ Vitamina K1: intramuscular ~ FCM-UNA 2025
@@ -245,9 +280,14 @@ Dale vitamina K ya, y plasma si el sangrado es grave. ~ Vitamina K ± plasma fre
 Y aprovechá: hepatitis B, test del piecito y audición. ~ Completar vacuna y tamizajes
 
 # 📏 | Crecimiento: los números
-== De qué hablamos | ["steps", ["El peso", "Talla y cabeza", "Cerebro", "Dientes, ojos y piernas", "Y 2 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El peso", "Talla y cabeza", "Cerebro", "Y 3 temas más", "Un caso para pensar"]]
 El crecimiento es la mejor señal de que un niño está sano. Se controla con tres medidas: el peso, la talla y la cabeza, y siempre comparando con las anteriores. ~ Crecimiento: peso, talla y perímetro de la cabeza
 El examen pregunta muchos números, pero siguen un orden. Vemos cuánto tiene que crecer a cada edad, y cómo se lee una curva.
+== Entenderlo a fondo | ["steps", ["Medir bien", "Marcar en la curva", "Comparar con él mismo", "¿Sigue su carril?", "¿Se cayó?: buscar por qué"]]
+Un solo punto no dice mucho. Lo que importa es el camino. Un niño en el percentil cinco que siempre estuvo ahí puede ser sano. ~ Importa la tendencia
+El orden en que se afecta orienta. Si falta comida, primero baja el peso, después la talla, y al final la cabeza. ~ Peso → talla → perímetro cefálico
+Si la talla se frena y el peso no, pensá en hormonas. Un niño bajo y gordito no está sobrealimentado: puede faltarle tiroides u hormona de crecimiento. ~ Baja talla + peso conservado: endocrino
+La cabeza que crece muy rápido hace pensar en hidrocefalia. La que no crece, en un problema del cerebro. ~ Perímetro: hasta los 3 años
 == El peso | ["bars",[["Nace",1,"×1"],["4 meses",2,"×2"],["1 año",3,"×3"],["2½ años",4,"×4"]]]
 La primera semana puede bajar hasta diez por ciento. Lo recupera a las dos semanas. ~ Baja hasta 10 %, lo recupera a las 2 semanas ~ Conarem 2020
 Después sube treinta gramos por día el primer mes, y veinte entre los tres y cuatro meses. ~ 30 g/día el 1.er mes; 20 g/día a los 3–4 meses ~ FCM-UNA 2021 y Conarem Sub 2026
@@ -278,9 +318,14 @@ Seis pañales mojados: está tomando bien. ~ 6 pañales: buena ingesta
 Nada de fórmula. Mirás cómo se prende y lo pesás en unos días. ~ Revisar técnica y controlar
 
 # 🚼 | Desarrollo: primer año
-== De qué hablamos | ["steps", ["De 0 a 4 meses", "De 6 a 9 meses", "Los 12 meses", "Alarmas del primer año", "El orden", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "De 0 a 4 meses", "De 6 a 9 meses", "Los 12 meses", "Y 2 temas más", "Un caso para pensar"]]
 Crecer es aumentar de tamaño. Desarrollarse es aprender a hacer cosas nuevas: sostener la cabeza, sentarse, agarrar, sonreír, hablar. ~ Desarrollo: lo que el bebé aprende a hacer
 En el primer año todo pasa muy rápido. Vemos qué esperar a cada edad, y qué cosas avisan que algo no va bien.
+== Entenderlo a fondo | ["steps", ["Primero la cabeza", "Después el tronco", "Después las piernas", "De los brazos a los dedos", "Del ruido a la palabra"]]
+El cerebro va forrando sus cables con mielina de arriba hacia abajo. Por eso sostiene la cabeza antes de sentarse, y se sienta antes de caminar. ~ Cefalocaudal y proximodistal
+Cada niño tiene su ritmo, y hay un margen. Lo que preocupa es que pase el límite de ese margen, y no que el vecino lo haya hecho antes. ~ Alarma: pasó el límite, no el promedio
+Preferir una sola mano antes del año no es ser zurdo temprano. Puede ser que la otra no funcione bien. ~ Mano dominante <12–18 meses: estudiar
+En el prematuro se corrige la edad hasta los dos años, restando las semanas que le faltaron. ~ Edad corregida: hasta 2 años
 == De 0 a 4 meses | ["time",[["Recién nacido","ve a 20–30 cm, prefiere caras"],["2 meses","sonrisa social"],["4 meses","sostén cefálico, manos a la línea media"]]]
 El recién nacido es miope: ve bien a unos veinte o treinta centímetros, justo la cara de quien lo alza. ~ Foco fijo: 20–30 cm
 Si llora cuando escucha llorar a otro bebé, es un signo temprano de empatía. ~ Llora con el llanto de otro: empatía ~ Conarem 2020
@@ -307,9 +352,14 @@ Edad corregida, cuatro meses y medio. ~ Edad corregida: 4½ meses
 A esa edad sostiene la cabeza, y todavía no se sienta. Está bien. ~ Desarrollo normal para su edad corregida
 
 # 🧸 | Desarrollo: de 1 a 5 años
-== De qué hablamos | ["steps", ["El lenguaje", "Los 2 años", "De 3 a 5 años", "Rabietas", "Y 2 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El lenguaje", "Los 2 años", "De 3 a 5 años", "Y 3 temas más", "Un caso para pensar"]]
 Después del año, el gran salto es el lenguaje y la independencia. El niño camina, se separa de los padres y empieza a decir que no. ~ De 1 a 5: camina, habla y quiere hacerlo solo
 Vemos cómo avanza el habla, qué esperar a los dos, tres y cinco años, cuándo una rabieta deja de ser normal, y cómo sospechar autismo.
+== Entenderlo a fondo | ["steps", ["Camina: explora", "Señala: comparte", "Nombra: pide", "Junta palabras", "Juega con otros"]]
+Entender viene antes que hablar. Un niño que no habla, pero entiende órdenes y señala, preocupa menos que uno que no se comunica. ~ Comprensión antes que expresión
+Señalar para mostrar algo es uno de los pasos más importantes. Quiere decir que sabe que el otro también tiene una mente. ~ Señalar: atención conjunta
+Las rabietas aparecen porque quiere mucho más de lo que puede decir. No es maldad. Calma, límites claros, y no ceder después del grito. ~ Rabieta: normal entre 1 y 3–4 años
+Hay tres números fáciles: al año, una palabra. A los dos, frases de dos palabras. A los tres, oraciones de tres. ~ 1 → 1 · 2 → 2 · 3 → 3
 == El lenguaje | ["bars",[["15 meses",6,"4–6"],["18 meses",15,"10–15"],["2 años",75,"50–100"]]]
 Primero entiende y después habla: el lenguaje receptivo precede al expresivo. ~ Receptivo antes que expresivo ~ Conarem 2021
 A los dieciocho meses tiene diez a quince palabras, y a los dos años, entre cincuenta y cien. ~ 18 m: 10–15 · 24 m: 50–100 palabras ~ Conarem 2023
@@ -342,9 +392,14 @@ Pero seis palabras es poco. Audiometría y evaluación del lenguaje ahora. ~ Aud
 El «ya va a hablar» hace perder el mejor momento. ~ Intervención temprana
 
 # 🧑 | Adolescencia y Tanner
-== De qué hablamos | ["steps", ["Dos motores", "Mujeres", "Varones", "Temprana o tardía", "La consulta", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Dos motores", "Mujeres", "Varones", "Y 2 temas más", "Un caso para pensar"]]
 La pubertad es el paso del cuerpo de niño al de adulto. Se enciende por dos caminos distintos: la glándula suprarrenal, y el eje que va del cerebro a los ovarios o los testículos. ~ Pubertad: dos sistemas que se encienden
 Los cambios siguen siempre el mismo orden, y ese orden se mide con la escala de Tanner. Vemos primero a la mujer y después al varón.
+== Entenderlo a fondo | ["steps", ["El cerebro despierta el eje", "FSH y LH", "Ovario o testículo", "Cambia el cuerpo", "Estirón y maduración"]]
+El primer signo no es la regla ni la voz. En la nena es el botón mamario, y en el varón, que crecen los testículos. ~ Inicio: telarquia · testículo ≥4 ml
+La nena da el estirón al principio, y la regla llega cuando ya casi terminó. Después le quedan pocos centímetros. ~ Tras la menarca: ≈5–7 cm
+El varón lo da más tarde y por más tiempo, y por eso termina más alto. ~ Varón: estirón en Tanner 3–4
+Adelantada en un varón preocupa más que en una nena, porque es más probable encontrar un tumor. ~ Precoz: <8 años nena · <9 años varón, RM
 == Dos motores | ["cards",[["Adrenarquia","6–8 años: olor y vello tenue"],["Gonadarquia","se prende el eje: LH y FSH"]]]
 La pubertad tiene dos motores. La adrenarquia es la suprarrenal: da olor corporal y vello. ~ Adrenarquia: andrógenos suprarrenales, 6–8 años
 La gonadarquia es el eje hipotálamo, hipófisis y gónada, que se despierta primero de noche. ~ Gonadarquia: GnRH pulsátil → LH y FSH
@@ -370,9 +425,14 @@ Y el papá también fue tardío: retraso constitucional. ~ Retraso constituciona
 Lo tranquilizás y lo controlás en seis meses. ~ Control de velocidad de crecimiento
 
 # 🤱 | Lactancia materna
-== De qué hablamos | ["steps", ["Cómo funciona", "Calostro", "Técnica", "Cuándo no", "Y 4 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cómo funciona", "Calostro", "Técnica", "Y 5 temas más", "Un caso para pensar"]]
 La leche materna es el mejor alimento para el bebé, y el único que necesita hasta los seis meses. Lo que más se pregunta es cómo se produce y cuándo no se puede dar. ~ Leche materna: única hasta los 6 meses
 Vemos las dos hormonas que la controlan, la técnica correcta, las contraindicaciones verdaderas, y los problemas más comunes.
+== Entenderlo a fondo | ["steps", ["El bebé succiona", "Prolactina fabrica", "Oxitocina expulsa", "Se vacía", "Se fabrica más"]]
+La mama funciona a pedido. Cuanto más se vacía, más fabrica. Dar un biberón para ayudar le quita estímulo, y baja la leche. ~ Producción: según el vaciado
+El miedo y el dolor frenan la oxitocina. La leche está, pero no sale. Tranquilizarla y corregir la posición es parte del tratamiento. ~ Estrés: frena la eyección
+Si duele, casi siempre está mal prendido. Tiene que tener en la boca buena parte de la areola, y no solo el pezón. ~ Dolor: revisar el agarre
+Sabés que toma bien si moja seis o más pañales por día, y si recupera el peso del nacimiento antes de las dos semanas. ~ ≥6 pañales; peso al nacer a los 10–14 días
 == Cómo funciona | ["steps",["El bebé succiona","Prolactina: produce la leche","Oxitocina: la hace salir","Mama llena: se frena la producción"]]
 El principal estímulo es la succión, o la extracción. Cuanto más mama, más leche hay. ~ Estímulo principal: succión o extracción ~ Conarem 2026
 Prolactina produce. Oxitocina expulsa. ~ Prolactina: produce · Oxitocina: salida ~ FCM-UNA 2025
@@ -410,9 +470,14 @@ La leche no le hace daño al bebé. ~ Segura para el bebé
 Si en dos días no mejora, ecografía para buscar un absceso. ~ Sin mejoría en 48 h: ecografía
 
 # 🍼 | Fórmulas y otras leches
-== De qué hablamos | ["steps", ["La fórmula", "Cuál elegir", "Leche de vaca y vitamina D", "Alergia o intolerancia", "¿Por qué no leche de vaca antes del año?", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "La fórmula", "Cuál elegir", "Leche de vaca y vitamina D", "Y 2 temas más", "Un caso para pensar"]]
 Cuando el bebé no puede tomar pecho, se usa una fórmula preparada, que imita a la leche humana. No todas son iguales, y elegir mal puede enfermarlo. ~ Fórmula: cuando la leche materna no es posible
 Vemos cuánto toma, qué fórmula corresponde a cada problema, y por qué la leche de vaca entera se espera hasta el año.
+== Entenderlo a fondo | ["steps", ["La leche materna es la guía", "La fórmula la imita", "La de vaca es para el ternero", "Mucha proteína y sal", "Poco hierro"]]
+La leche de vaca tiene tres veces más proteínas y sales. El riñón del bebé no puede con esa carga, y se deshidrata. ~ Carga renal de solutos
+Además irrita el intestino, y sangra un poquito cada día sin que se vea. Junto con el poco hierro que trae, causa anemia. ~ Microsangrado + poco hierro
+La alergia es de las defensas contra la proteína. La intolerancia es que falta la enzima para el azúcar. En un bebé, casi siempre es la primera. ~ Proteína: alergia · Lactosa: enzima
+La fórmula se prepara con la medida exacta. Aguarla para que rinda puede darle una convulsión, por sodio bajo. ~ Fórmula diluida: hiponatremia
 == La fórmula | ["cards",[["67","kcal por dl"],["140–200","ml/kg por día"],["2 h","fuera de la heladera"],["24 h","una vez preparada"]]]
 Tanto la fórmula como la leche humana dan unas sesenta y siete kilocalorías por decilitro. ~ 67 kcal/dl
 En los primeros tres meses toma de ciento cuarenta a doscientos mililitros por kilo por día. ~ 140–200 ml/kg/día en los primeros 3 meses ~ Conarem 2019
@@ -440,9 +505,14 @@ La soja se guarda para la galactosemia. Muchos alérgicos chicos también reacci
 Si tomara pecho, no lo suspendés: la mamá deja los lácteos. ~ Con pecho: dieta materna sin lácteos
 
 # 🥣 | Alimentación complementaria
-== De qué hablamos | ["steps", ["Por qué a los 6 meses", "Cómo empezar", "Mes a mes", "No le gusta", "Y 5 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por qué a los 6 meses", "Cómo empezar", "Mes a mes", "Y 6 temas más", "Un caso para pensar"]]
 A los seis meses el bebé necesita más energía y más hierro de los que le da la leche. Por eso se le suma comida. Se llama complementaria porque completa a la leche, no la reemplaza. ~ Complementaria: sumar comida, sin dejar el pecho
 Vemos cómo se empieza, cuánto y qué darle a cada edad, qué está prohibido, y cómo se controla que esté creciendo bien.
+== Entenderlo a fondo | ["steps", ["A los 6 meses se acaban las reservas", "Hierro primero", "De a un alimento", "Más espeso", "A la mesa familiar"]]
+Está listo cuando sostiene la cabeza, se sienta con ayuda, y deja de empujar con la lengua. No se mira solo el almanaque. ~ Signos de madurez + 6 meses
+La comida tiene que ser espesa. Una sopa llena la panza, pero no alimenta. Si se cae de la cuchara, le falta. ~ Consistencia espesa; no sopas
+El huevo y el maní no se atrasan por miedo. Darlos temprano ayuda a que no se haga alérgico. ~ Alérgenos: no retrasar
+El papá decide qué, cuándo y dónde. El niño decide cuánto. Obligarlo hace que coma peor. ~ Alimentación perceptiva
 == Por qué a los 6 meses | ["cards",[["🥛","La leche sola ya no alcanza"],["🪑","Se sienta con apoyo"],["👅","Se va el reflejo de extrusión"],["🫘","Riñón e intestino maduros"]]]
 A los seis meses la leche sola ya no cubre todo. Esa es la razón principal. ~ A los 6 meses: la leche ya no alcanza ~ FCM-UNA 2024 y 2025
 Además se va el reflejo de extrusión, que empujaba la comida con la lengua. ~ Extrusión: empuja la comida con la lengua ~ FCM-UNA 2022

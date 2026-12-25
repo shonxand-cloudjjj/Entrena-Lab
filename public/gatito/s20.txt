@@ -17,9 +17,14 @@ Pantorrilla que duele al caminar: femoral superficial. ~ Claudicación: femoral 
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🌬️ | Tráquea y pared torácica
-== De qué hablamos | ["steps", ["Estenosis traqueal", "Fístula con la arteria", "Pared", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Estenosis traqueal", "Fístula con la arteria", "Pared", "Un caso para pensar"]]
 En esta clase vemos problemas de la tráquea y de la pared del tórax. Los de la tráquea casi siempre vienen de haber tenido un tubo o una traqueostomía, que lastiman la pared por la presión del manguito. ~ Tráquea y pared del tórax
 Uno la va cerrando de a poco. El otro la comunica con una arteria, y es una hemorragia mortal. Al final vemos los tumores de la pared.
+== Entenderlo a fondo | ["steps", ["El manguito aprieta", "La mucosa se queda sin sangre", "Se muere", "Cicatriza y se cierra", "O perfora una arteria"]]
+El globo del tubo tiene que tener menos presión que los capilares de la tráquea. Si pasa de treinta, los aplasta, y la mucosa se muere. ~ Presión del manguito: 20–30 cmH₂O
+La estenosis aparece semanas después de sacar el tubo. El paciente hace un ruido al respirar, y muchas veces lo tratan como asma. ~ Estridor tras intubación: no es asma
+En la fístula con la arteria innominada suele haber un sangrado chico de aviso. No hay que tomarlo a la ligera, porque el siguiente es masivo. ~ Sangrado centinela
+Se infla más el globo para comprimir, o se aprieta con el dedo contra el esternón, y así va al quirófano. ~ Hiperinflar o comprimir con el dedo
 == Estenosis traqueal | ["steps",["Estuvo intubado","El manguito aprieta la mucosa","Se muere la mucosa","Cicatriza","Semanas después: estridor"]]
 Estuvo intubado, salió bien, y a las semanas silba al inspirar. ~ Estridor semanas después de intubación
 No mejora con salbutamol, porque el problema no está en los bronquios. ~ No responde a salbutamol: estenosis traqueal ~ Conarem 2020
@@ -37,9 +42,14 @@ Duele el hombro porque comparten las raíces C tres a C cinco. ~ Frénico: C3–
 Se confirma haciéndolo olfatear: ese lado sube en vez de bajar. ~ Prueba del olfateo: movimiento paradójico
 
 # 🎯 | Nódulo y cáncer de pulmón
-== De qué hablamos | ["steps", ["El nódulo", "Los tipos", "Pancoast", "¿Se opera?", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El nódulo", "Los tipos", "Pancoast", "¿Se opera?", "Un caso para pensar"]]
 Un nódulo es una mancha redonda de menos de tres centímetros en el pulmón, que suele encontrarse por casualidad. La pregunta es si es una cicatriz o un cáncer que recién empieza. ~ Nódulo: <3 cm · El cáncer que más mata
 El cáncer de pulmón es el que más muertes causa, y el cigarrillo es su principal culpable. Vemos sus tipos, sus síntomas a distancia, y a quién se puede operar.
+== Entenderlo a fondo | ["steps", ["Mancha en el pulmón", "¿Estaba en placas viejas?", "¿Creció?", "Bajo riesgo: controlar", "Alto: biopsia o sacar"]]
+Lo primero, y lo más barato, es buscar una placa vieja. Si hace dos años estaba igual, casi seguro es benigno. ~ Estable 2 años: benigno
+Los bordes lisos y el calcio en el centro tranquilizan. Los bordes con puntas, el tamaño y el cigarrillo preocupan. ~ Espiculado, grande, fumador: maligno
+El de células chicas crece muy rápido, y casi siempre ya viajó cuando lo encontrás. Por eso se trata con quimio y no con cirugía. ~ Células pequeñas: quimio, no cirugía
+Antes de operar hay que saber si el paciente aguanta con menos pulmón. Por eso se le pide una espirometría. ~ Operar: estadio + reserva pulmonar
 == El nódulo | ["scale",[["ok","Tranquilo","calcio central, liso, 2 años igual"],["bad","Sospechoso","espículas, >2 cm, crece, fumador"]]]
 Menos de tres centímetros, rodeado de pulmón sano, sin atelectasia. ~ <3 cm, sin atelectasia ~ Conarem 2021
 Casi siempre se lo encuentra por casualidad, en un estudio pedido por otra cosa. ~ Hallazgo incidental ~ Conarem Sub 2024
@@ -64,9 +74,14 @@ Como está confuso, se le da solución salina hipertónica, pero despacio. ~ Sin
 El tumor no se opera. Quimio, que además corrige el sodio. ~ Quimioterapia ± radio
 
 # 🦠 | Infecciones y mediastino
-== De qué hablamos | ["steps", ["Absceso", "Mediastino, por compartimentos", "Mediastinitis", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Absceso", "Mediastino, por compartimentos", "Mediastinitis", "Un caso para pensar"]]
 El absceso de pulmón es un pozo de pus dentro del pulmón, casi siempre porque el paciente aspiró secreciones de la boca. Se cura con antibióticos, sin operar. ~ Absceso de pulmón y mediastino
 Después pasamos al mediastino, que es el espacio entre los dos pulmones. Ahí puede haber tumores, según el compartimento, y una infección gravísima.
+== Entenderlo a fondo | ["steps", ["Aspira saliva", "Bacterias sin aire", "El tejido se muere", "Se forma un hueco con pus", "Drena por el bronquio"]]
+Aparece en quien perdió la conciencia o tiene mala dentadura: alcohólicos, epilépticos, sedados. El aliento huele muy mal. ~ Aspiración + mala dentadura
+Suele estar en las partes que quedan más abajo cuando uno está acostado, sobre todo del lado derecho, porque ese bronquio es más recto. ~ Segmentos declives del derecho
+Drena solo hacia el bronquio, así que casi nunca se opera. Necesita semanas de antibiótico, hasta que la placa se limpia. ~ Antibiótico 4–8 semanas
+La mediastinitis es otra cosa. Puede venir de una infección de una muela que baja por el cuello, o de un esófago roto. Ahí el antibiótico solo no alcanza: hay que abrir y drenar. ~ Mediastinitis: drenaje quirúrgico urgente
 == Absceso | ["steps",["Aspira","Se necrosa","Se llena de pus","Rompe al bronquio: vómica"]]
 La mayoría es por aspiración: alcohólico, convulsión, mala dentadura. ~ Absceso: broncoaspiración ~ Conarem 2024
 Se cura con antibiótico, semanas. No se opera de entrada. ~ Antibiótico prolongado; drena solo
@@ -86,9 +101,14 @@ Toracotomía izquierda, limpiar, cerrar la perforación y desviar. ~ Toracotomí
 Antibiótico, nada por boca, y alimentar por yeyuno. ~ Antibiótico + yeyunostomía
 
 # 💧 | Pleura
-== De qué hablamos | ["steps", ["Derrame", "Empiema", "Neumotórax", "Mesotelioma", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Derrame", "Empiema", "Neumotórax", "Mesotelioma", "Un caso para pensar"]]
 La pleura son las dos hojas que envuelven al pulmón. En ese espacio puede juntarse líquido, pus o aire, y en todos los casos el pulmón se aplasta. ~ Pleura: líquido, pus o aire
 Vemos cómo se analiza el líquido, cuándo hace falta poner un tubo, cuándo se opera un neumotórax, y el tumor propio de la pleura, que es el mesotelioma.
+== Entenderlo a fondo | ["steps", ["Se junta líquido", "Se punza", "Claro: trasudado", "Con pus: tubo", "Tabicado: cirugía"]]
+El empiema pasa por tres etapas. Primero el líquido es claro, después se llena de fibrina y tabiques, y al final forma una cáscara que atrapa al pulmón. ~ Exudativa → fibrinopurulenta → organizada
+En la primera alcanza con un tubo. En la segunda hay que romper los tabiques, con fibrinolíticos o por videotoracoscopia. En la tercera hay que pelar esa cáscara. ~ Tubo → VATS → decorticación
+Un neumotórax se opera si se repite, si el aire no para de salir en varios días, o si trabaja en algo peligroso, como piloto o buzo. ~ Operar: recidiva, fuga persistente, profesión
+El mesotelioma aparece treinta o cuarenta años después de trabajar con asbesto. Por eso hay que preguntar por trabajos muy viejos. ~ Mesotelioma: latencia 30–40 años
 == Derrame | ["chest","derrame"]
 Uno solo de los tres criterios ya es exudado. ~ Light: basta un criterio
 Proteína mayor a cero coma cinco. L D H mayor a cero coma seis, o mayor a dos tercios del normal. ~ >0,5 / >0,6 / >2/3 ~ Conarem 2026
@@ -111,9 +131,14 @@ Triglicéridos mayores a ciento diez lo confirman. ~ Triglicéridos >110 mg/dl
 Nada por boca, nutrición en vena y octreótido. Si no cierra, ligar el conducto. ~ Ayuno + NPT + octreótido → ligadura
 
 # 🏺 | Aorta torácica y disección
-== De qué hablamos | ["steps", ["Aneurisma", "Disección", "Las clasificaciones", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Aneurisma", "Disección", "Las clasificaciones", "Un caso para pensar"]]
 La aorta torácica es la parte que está dentro del pecho. Cuando su pared se debilita, puede dilatarse de a poco, y es un aneurisma, o rasgarse de golpe, y es una disección. ~ Aorta torácica: se dilata o se rasga
 Vemos desde qué tamaño se opera, y cómo se clasifica la disección, porque de esa letra depende si el paciente va al quirófano o a terapia.
+== Entenderlo a fondo | ["steps", ["La pared se debilita", "Se dilata", "Más diámetro: más tensión", "Se rasga por dentro", "La sangre abre otro camino"]]
+Cuanto más ancha es la aorta, más tensión soporta su pared. Es como un globo: cuando ya está muy inflado, un poquito más lo rompe. ~ Ley de Laplace
+Se opera cerca de los cinco centímetros y medio, y antes en el Marfan, porque su pared es más débil. ~ Ascendente ≥5,5 cm; Marfan antes
+En la disección, la sangre entra en la pared y la separa en dos capas. Puede tapar cualquier rama: por eso un paciente viene con dolor de pecho y otro con una pierna sin pulso. ~ Tapa ramas: ACV, IAM, isquemia de pierna
+Si toma la ascendente, el riesgo de morir sube cerca de uno por ciento por hora. Por eso no se espera. ~ Tipo A: ≈1 % de mortalidad por hora
 == Aneurisma | ["aorta","tor"]
 Es que mida al menos cincuenta por ciento más de lo normal. ~ Aneurisma: ≥50 % del diámetro ~ Conarem Sub 2024
 El aneurisma puede tomar un solo segmento de la aorta, o varios. ~ Uno o varios segmentos ~ Conarem 2021
@@ -134,9 +159,14 @@ Meta: pulso de sesenta, y sistólica de cien a ciento veinte. ~ FC <60, PAS 100�
 Angiotomografía, y si es la ascendente, quirófano. ~ AngioTC → A: cirugía
 
 # 🎈 | Aneurisma abdominal y carótida
-== De qué hablamos | ["steps", ["Aorta abdominal", "Cuándo operar", "Carótida", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Aorta abdominal", "Cuándo operar", "Carótida", "Un caso para pensar"]]
 El aneurisma abdominal crece en silencio durante años, y muchas veces se descubre por casualidad. Si se rompe, la mayoría muere antes de llegar al hospital. ~ Aorta abdominal · Carótida: la arteria del cerebro
 Después vemos la carótida, que lleva la sangre al cerebro. Si se tapa por una placa, puede causar un A C V. En las dos, la pregunta es cuándo conviene operar.
+== Entenderlo a fondo | ["steps", ["Cigarrillo, edad y presión", "La aorta se dilata", "Crece despacio", "5,5 cm: reparar", "Dolor + shock: roto"]]
+Cuando se rompe, la mitad de los pacientes no llega al hospital. Por eso, a los hombres de más de sesenta y cinco que fumaron se les hace una ecografía una vez. ~ Tamizaje: varón 65–75 fumador
+La tríada de la rotura es dolor de espalda, hipotensión y una masa que late. Muchas veces se confunde con un cólico renal. ~ Se confunde con cólico renal
+Un hombre mayor con un primer cólico renal tiene un aneurisma hasta que lo descartes. ~ Primer cólico >60 años: descartar AAA
+En la carótida, se opera sobre todo si ya dio síntomas y está tapada más de un setenta por ciento. Conviene hacerlo en las primeras dos semanas, que es cuando más se repite. ~ Sintomática 70–99 %: <2 semanas
 == Aorta abdominal | ["aorta","abd"]
 Nueve de cada diez están debajo de las renales. ~ Infrarrenal: 90 %
 Hombre, mayor y fumador. La diabetes, curiosamente, protege. ~ Riesgo: varón, tabaco, edad; no diabetes
@@ -156,9 +186,14 @@ Está inestable, así que va directo al quirófano, sin tomografía. ~ Inestable
 Poco líquido. Con ochenta de presión alcanza, porque si subís más, lo reventás. ~ Hipotensión permisiva: PAS 70–90
 
 # 🦵 | Arterias de las piernas
-== De qué hablamos | ["steps", ["Claudicación", "Índice tobillo-brazo", "Isquemia aguda", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Claudicación", "Índice tobillo-brazo", "Isquemia aguda", "Un caso para pensar"]]
 Las arterias de las piernas pueden taparse de a poco, por placas, o de golpe, por un coágulo. Son dos situaciones muy distintas. ~ Piernas sin sangre: de a poco o de golpe
 En la primera, al paciente le duele al caminar, y hay tiempo. En la segunda, la pierna se muere en horas. Vemos cómo se clasifican y qué se hace en cada una.
+== Entenderlo a fondo | ["steps", ["Placa en la arteria", "En reposo alcanza", "Al caminar no alcanza", "Duele", "Para y se le pasa"]]
+El dolor aparece en el músculo que está por debajo de donde se tapó. Pantorrilla: femoral. Glúteo y muslo: ilíaca. ~ Duele un nivel por debajo
+Caminar hasta que duele, parar y seguir, hace crecer vasos nuevos. Funciona casi tan bien como operar. ~ Caminata supervisada: 1.ª línea
+Si duele de noche en reposo y mejora colgando la pierna de la cama, está en peligro de perderla. ~ Dolor en reposo: isquemia crítica
+En la isquemia aguda, el nervio es lo primero que sufre. Si siente hormigueo pero mueve los dedos, hay tiempo. Si no los mueve, quedan pocas horas. ~ Sensibilidad primero, movimiento después
 == Claudicación | ["scale",[["warn","Fontaine II","duele al caminar"],["bad","III","duele en reposo"],["bad","IV","úlcera, gangrena"]]]
 Dolor en reposo: tres. Con úlcera: cuatro. ~ Fontaine III: reposo · IV: úlcera
 Rutherford: claudicación grave es grado uno, categoría tres. ~ Rutherford I-3: claudicación grave ~ Conarem 2021
@@ -180,9 +215,14 @@ El pulso se pierde al final. No lo esperes. ~ El pulso no lo descarta
 Fasciotomía de los cuatro compartimentos, y cuidar el riñón y el potasio. ~ Fasciotomía; vigilar K y mioglobina
 
 # 🍝 | Intestino y riñón sin sangre
-== De qué hablamos | ["steps", ["Mesentérica aguda", "Crónica", "Arteria renal", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Mesentérica aguda", "Crónica", "Arteria renal", "Un caso para pensar"]]
 Las placas y los coágulos no solo tapan el corazón y las piernas. También pueden tapar las arterias del intestino y las del riñón. ~ El intestino y el riñón también se quedan sin sangre
 La del intestino es una de las urgencias más difíciles de reconocer, porque el paciente se queja muchísimo y al examinarlo casi no encontrás nada.
+== Entenderlo a fondo | ["steps", ["Se tapa la mesentérica", "El intestino duele muchísimo", "Examen casi normal", "Horas después: se necrosa", "Peritonitis"]]
+Al principio solo sufre la capa de adentro, y el peritoneo está sano. Por eso el dolor es enorme y el abdomen está blando. ~ Dolor desproporcionado al examen
+Cuando el abdomen se pone duro, el intestino ya está muerto. Hay que sospecharla antes, en un paciente mayor con fibrilación auricular. ~ FA + dolor súbito: angioTC
+Un lactato normal no la descarta. Sube tarde. ~ Lactato normal no descarta
+La forma crónica es distinta. Le duele después de comer, y por eso le tiene miedo a la comida y adelgaza. ~ Crónica: dolor posprandial, pérdida de peso
 == Mesentérica aguda | ["steps",["Fibrilación auricular","Un coágulo a la mesentérica superior","Dolor terrible, panza blanda","Lactato","Horas después: peritonitis"]]
 Le duele muchísimo y el abdomen está blando. Esa diferencia es la clave. ~ Dolor desproporcionado
 La causa más común es un émbolo que viaja desde el corazón. ~ Embolia: la más frecuente
@@ -201,9 +241,14 @@ Cada hora cuenta: después de doce, se muere la mayoría. ~ Demora: mortalidad >
 Necesita la angiotomografía y la cirugía hoy mismo. ~ AngioTC → revascularizar
 
 # 🟣 | Venas y linfa
-== De qué hablamos | ["steps", ["Trombosis", "Alba y cerúlea", "Várices", "Linfedema", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Trombosis", "Alba y cerúlea", "Várices", "Linfedema", "Un caso para pensar"]]
 Hasta ahora vimos arterias, que llevan la sangre. Las venas la traen de vuelta, y para eso necesitan válvulas que funcionen y que nada las tape. ~ Venas: la sangre no vuelve bien
 Si se forma un coágulo, es una trombosis. Si fallan las válvulas, aparecen las várices. Y si lo que falla son los vasos linfáticos, la pierna se hincha y se endurece.
+== Entenderlo a fondo | ["steps", ["La sangre sube contra la gravedad", "El músculo la empuja", "Las válvulas no la dejan bajar", "Si fallan: se acumula", "Várices y úlceras"]]
+La pantorrilla es el corazón de las venas: al caminar, exprime la sangre hacia arriba. Quedarse quieto apaga esa bomba. ~ Bomba muscular de la pantorrilla
+Una trombosis puede dejar las válvulas dañadas para siempre. Años después, la pierna sigue hinchada, manchada, y con úlceras. ~ Síndrome postrombótico
+La ecografía muestra que la vena no se aplasta al apretarla. Eso es lo que diagnostica el coágulo. ~ Vena que no se comprime: trombosis
+En el linfedema, el líquido tiene proteínas y se endurece. No mejora con diuréticos, sino con compresión, masajes y cuidado de la piel. ~ Linfedema: no a los diuréticos
 == Trombosis | ["cards",[["🛑","Quieto"],["🩹","Vena lastimada"],["🧪","Sangre espesa"],["🦵","Pierna hinchada"]]]
 Virchow: quietud, lesión y sangre que coagula fácil. ~ Tríada de Virchow
 Eco Doppler: la vena no se aplasta. ~ Eco: vena no compresible

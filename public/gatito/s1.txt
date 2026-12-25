@@ -26,9 +26,14 @@ Dolor desgarrante de golpe, que va a la espalda: disección. Si es tipo A, betab
 Ese fue el resumen. Si algún tema te costó, abrí la clase y lo vemos despacio. ¡Vos podés!
 
 # 🩺 | El paciente cardiovascular
-== De qué hablamos | ["steps", ["Por qué importa", "Los síntomas", "Los soplos", "Dolor de pecho: ¿es el corazón?", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por qué importa", "Los síntomas", "Los soplos", "Dolor de pecho: ¿es el corazón?", "Un caso para pensar"]]
 En esta clase aprendemos a sospechar que un paciente está enfermo del corazón, solo con hablar con él y escucharlo con el estetoscopio. ~ Orden: síntomas → soplos → dolor de pecho
 Vamos a ver qué síntomas da, qué soplos son inocentes y cuáles hay que estudiar, y cómo distinguir un dolor de pecho que viene del corazón de uno que no.
+== Entenderlo a fondo | ["steps", ["Se tapa o falla algo", "Llega menos sangre", "El órgano se queja", "Dolor, ahogo o desmayo", "Escuchar y preguntar"]]
+El dolor del corazón se siente en el brazo o en la mandíbula porque esos nervios entran a la médula en el mismo lugar. El cerebro no sabe de cuál viene. ~ Dolor referido: misma entrada medular
+El anciano, la mujer y el diabético pueden no tener dolor. En ellos, el infarto puede aparecer como falta de aire, cansancio o vómitos. ~ Equivalentes: disnea, fatiga, vómitos
+La falta de aire al acostarse aparece porque la sangre de las piernas vuelve al pecho, y el corazón no puede con esa carga extra. ~ Ortopnea: aumenta el retorno
+Un soplo es sangre que hace remolino. Para ubicarlo, primero fijate si coincide con el pulso: si coincide, es sistólico. ~ Con el pulso: sistólico
 == Por qué importa | ["cards",[["🫀","Causa más común de muerte"],["♀ 43 %","de los decesos"],["♂ 37 %","de los decesos"]]]
 Empezamos por lo básico: cómo se presenta un paciente con el corazón enfermo.
 Las enfermedades cardiovasculares son la causa más común de muerte, y pesan un poco más en las mujeres. ~ Causa más común de muerte; más en mujeres (43 %) que en varones (37 %)
@@ -52,9 +57,14 @@ Es un soplo inocente: no hace falta el eco. ~ Benigno: no necesita eco
 ¿Y si el mismo soplo fuera diastólico? Ahí sí, siempre se estudia. ~ Diastólico: siempre eco
 
 # 📈 | Electrocardiograma
-== De qué hablamos | ["steps", ["Las ondas", "Crecen las cámaras", "Bloqueos de rama", "Wolff-Parkinson-White", "Y 6 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las ondas", "Crecen las cámaras", "Bloqueos de rama", "Y 7 temas más", "Un caso para pensar"]]
 El electrocardiograma es un dibujo de la electricidad del corazón. Cada onda corresponde a una parte que se activa: primero las aurículas y después los ventrículos. ~ ECG: la electricidad del corazón en papel
 Si entendés qué representa cada onda, podés deducir qué está mal cuando cambia. Primero vemos un latido normal, y después las alteraciones que más preguntan.
+== Entenderlo a fondo | ["steps", ["Sale del nódulo sinusal", "Aurícula: onda P", "Espera en el nodo: PR", "Ventrículo: QRS", "Se recarga: onda T"]]
+El trazado es una misma corriente mirada desde doce lugares. Si viene hacia el electrodo, se dibuja para arriba. Si se aleja, para abajo. ~ Hacia el electrodo: positivo
+La pausa del P R tiene un sentido: le da tiempo a la aurícula de terminar de llenar el ventrículo. ~ PR: tiempo de llenado
+El Q R S es finito porque la corriente va por cables rápidos. Si es ancho, está pasando de célula a célula, por un camino lento. ~ Ancho: fuera del sistema de conducción
+En el infarto, el S T sube en las caras que miran la zona dañada, y baja en las opuestas. Esos cambios en espejo ayudan a confirmarlo. ~ Cambios recíprocos: apoyan IAM
 == Las ondas | ["ecg","normal"]
 Miremos un latido normal. La onda P es la aurícula que se despolariza. ~ P: despolarización auricular
 El complejo Q R S es el ventrículo que se despolariza. ~ QRS: despolarización ventricular
@@ -102,9 +112,14 @@ Primero calcio intravenoso, que protege al corazón pero no baja el potasio. ~ 1
 Después insulina con glucosa, para meterlo en la célula, y diálisis para sacarlo. ~ 2.º Insulina + glucosa · 3.º Diálisis
 
 # 🐢 | Bradiarritmias
-== De qué hablamos | ["steps", ["Dos culpables", "Nódulo sinusal enfermo", "Bloqueo de primer grado", "Mobitz uno", "Y 3 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Dos culpables", "Nódulo sinusal enfermo", "Bloqueo de primer grado", "Y 4 temas más", "Un caso para pensar"]]
 Una bradiarritmia es un corazón que late demasiado lento, por debajo de sesenta por minuto. El problema aparece cuando esa lentitud no alcanza para llevar sangre al cerebro, y el paciente se marea o se desmaya. ~ Bradicardia: <60 latidos por minuto
 El impulso nace en el nódulo sinusal y pasa por el nódulo aurículo ventricular. Entonces, el corazón va lento porque el impulso no nace, o porque no pasa.
+== Entenderlo a fondo | ["steps", ["Falla la chispa o el cable", "El corazón va lento", "Llega menos sangre al cerebro", "Mareo o desmayo", "Marcapasos si no se arregla"]]
+Primero se pregunta si el paciente lo tolera. Un deportista a cuarenta y cinco está perfecto. Un anciano a cuarenta que se desmaya, no. ~ Se tratan los síntomas, no el número
+Después se busca algo que se pueda corregir: betabloqueantes, digoxina, potasio alto, hipotiroidismo o un infarto. ~ Causas reversibles primero
+Si el daño está en el nodo, hay un respaldo bastante confiable. Si está más abajo, el respaldo es lento y puede apagarse. Por eso ahí se pone marcapasos aunque no tenga síntomas. ~ Infranodal: marcapasos
+La atropina ayuda en el nodo, pero no más abajo. Si no responde, se usa un marcapasos externo, o adrenalina o dopamina en goteo. ~ Sin respuesta: marcapasos transcutáneo
 == Dos culpables | ["ecg","brad"]
 Cuando el corazón va lento por enfermedad, casi siempre hay dos culpables.
 O falla el nódulo sinusal, que marca el ritmo, o se bloquea el paso por el nódulo A V. ~ Causas más frecuentes: disfunción del nódulo SA y bloqueo AV ~ FCM-UNA 2024
@@ -136,9 +151,14 @@ Marcapasos definitivo. Mientras tanto, uno transitorio. ~ Marcapasos transitorio
 Y antes de cerrar, revisá los remedios: digoxina, betabloqueantes, calcioantagonistas. ~ Descartar fármacos que frenan el nódulo
 
 # ⚡ | Taquicardias supraventriculares
-== De qué hablamos | ["steps", ["Sinusal", "Paroxística", "Vía accesoria", "Tratamiento, paso a paso", "¿Por qué sirve la adenosina?", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Sinusal", "Paroxística", "Vía accesoria", "Y 2 temas más", "Un caso para pensar"]]
 Una taquicardia supraventricular es un corazón acelerado por un impulso que nace por encima de los ventrículos. Como después baja por el camino normal, el complejo Q R S sale angosto. ~ Nacen arriba de los ventrículos: QRS angosto
 Vamos de la más inocente, que es la sinusal, a las que forman un circuito y se repiten. Al final vemos cómo se cortan, paso a paso.
+== Entenderlo a fondo | ["steps", ["Dos caminos: uno rápido, uno lento", "Llega un latido adelantado", "Baja por uno y sube por otro", "Da vueltas", "Taquicardia"]]
+La mayoría es un circuito, como un perro que se muerde la cola. Si cortás el círculo en un punto, se termina de golpe. ~ Reentrada: empieza y termina de golpe
+El punto más fácil de cortar es el nodo. Por eso sirven las maniobras vagales, soplar fuerte con la nariz tapada, y la adenosina. ~ Cortar en el nodo AV
+La sinusal es distinta. Sube y baja de a poco, y es la respuesta a otra cosa: fiebre, dolor, sangrado. Se trata la causa, y no el número. ~ Sinusal: tratar la causa
+A quien se le repite se le ofrece la ablación, que quema ese caminito y lo cura en más del noventa por ciento. ~ Ablación: cura >90 %
 == Sinusal | ["cards",[["🏃","Fisiológica: ejercicio, estrés"],["🛋️","Inapropiada: en reposo"],["🧍","Postural: al ponerse de pie"]]]
 La taquicardia sinusal casi siempre es una respuesta normal al ejercicio, al estrés o a una enfermedad. ~ Fisiológica: >100 lpm con motivo
 La inapropiada es rara: mujeres de veinte a cuarenta años, con el corazón acelerado en reposo. Ahí sirve la ivabradina. ~ Inapropiada: responde a ivabradina ~ Conarem 2022
@@ -168,9 +188,14 @@ Maniobra vagal. Si no cede, adenosina en bolo rápido. ~ Vagal → adenosina IV 
 Si le bajara la presión o se confundiera, cardioversión. ~ Inestable: cardioversión
 
 # 🌀 | Fibrilación auricular
-== De qué hablamos | ["steps", ["Cómo se ve", "El peligro", "Según cuánto dura", "La regla de las 48 horas", "Y 5 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cómo se ve", "El peligro", "Según cuánto dura", "Y 6 temas más", "Un caso para pensar"]]
 En la fibrilación auricular, la aurícula recibe cientos de impulsos desordenados por minuto. En vez de contraerse, tiembla, y los ventrículos laten de forma irregular. ~ FA: la aurícula tiembla en vez de contraerse
 Eso trae dos problemas: el corazón rinde menos, y la sangre quieta forma coágulos que pueden ir al cerebro. Todo el tratamiento gira alrededor de esos dos problemas.
+== Entenderlo a fondo | ["steps", ["La aurícula se estira", "Aparecen muchos focos", "Tiembla y no se contrae", "La sangre se queda quieta", "Coágulo al cerebro"]]
+La aurícula se agranda por presión alta, válvulas, edad u obesidad. En un músculo estirado, la corriente se desordena. ~ HTA, edad, valvulopatía, obesidad, apnea
+Además se pierde la patada final de la aurícula, que completa el llenado. Un corazón rígido lo nota mucho, y se descompensa. ~ Se pierde 15–25 % del llenado
+El riesgo de embolia es igual si la tiene todo el tiempo o si va y viene. Por eso se anticoagula por el puntaje, y no por cuánto dura. ~ Paroxística: mismo criterio de anticoagulación
+Y aunque vuelva al ritmo normal, muchos siguen anticoagulados, porque puede repetirse sin que lo sientan. ~ Recuperar el ritmo no quita el riesgo
 == Cómo se ve | ["ecg","fa"]
 Esta es la arritmia sostenida más frecuente. No hay ondas P y los Q R S caen a cualquier distancia. ~ Sin P y RR irregular; la arritmia sostenida más frecuente
 Un varón de cuarenta años tiene casi veinticinco por ciento de riesgo de tenerla en su vida. Pusieron diez por ciento como trampa. ~ Riesgo de por vida en varón de 40: ~25 % ~ FCM-UNA 2024
@@ -211,9 +236,14 @@ Empezá el anticoagulante: tiene dos puntos, por la edad y la presión. ~ CHA₂
 Y lo revertís después de tres semanas, o antes si el eco transesofágico no muestra trombo. ~ 3 semanas, o eco transesofágico
 
 # 🚨 | Arritmias ventriculares
-== De qué hablamos | ["steps", ["Taquicardia ventricular", "Fibrilación ventricular", "Brugada", "QT largo y torsades", "Y 3 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Taquicardia ventricular", "Fibrilación ventricular", "Brugada", "Y 4 temas más", "Un caso para pensar"]]
 Estas arritmias nacen en el propio ventrículo. Son las más peligrosas, porque el ventrículo es el que bombea la sangre al cuerpo, y si late demasiado rápido no alcanza a llenarse. ~ Nacen en el ventrículo: QRS ancho
 Primero aprendemos a reconocerlas en el electro, después vemos las que vienen por herencia, y por último cuándo se usan remedios y cuándo un desfibrilador.
+== Entenderlo a fondo | ["steps", ["Cicatriz de un infarto", "La corriente da vueltas", "El ventrículo late solo", "No se llena", "Baja la presión o para"]]
+Una cicatriz no conduce, y la corriente la rodea. Ese círculo es la taquicardia ventricular. Por eso, lo que más pesa es si tuvo un infarto. ~ Cicatriz: reentrada ventricular
+Latiendo tan rápido no hay tiempo para llenarse. El corazón se mueve, pero expulsa muy poco. ~ Sin tiempo de llenado
+En la fibrilación, cada fibra va por su lado, y no hay latido. El choque apaga todo un instante, para que el nódulo sinusal vuelva a mandar. ~ Desfibrilar: reinicia el ritmo
+A quien sobrevivió a un paro sin causa que se pueda corregir, se le pone un desfibrilador implantable. ~ Prevención secundaria: DAI
 == Taquicardia ventricular | ["ecg","tv"]
 Cuando la arritmia nace en el ventrículo, el Q R S es ancho. ~ QRS ancho, >0,12 s
 Tres latidos seguidos a más de cien por minuto ya son taquicardia ventricular. ~ TV: ≥3 latidos seguidos a >100 lpm
@@ -247,9 +277,14 @@ Desfibrilador implantable, si se espera que viva al menos un año. ~ CDI si expe
 Y si no puede recibirlo, amiodarona. ~ No apto para CDI: amiodarona ~ Conarem 2019
 
 # 💧 | Insuficiencia cardíaca
-== De qué hablamos | ["steps", ["Qué es", "Los síntomas", "Diagnóstico", "Lo que baja la mortalidad", "Y 3 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Qué es", "Los síntomas", "Diagnóstico", "Y 4 temas más", "Un caso para pensar"]]
 La insuficiencia cardíaca no es una enfermedad única: es el final común de muchas. El corazón quedó dañado, y ya no puede llenarse o vaciarse como hace falta. ~ IC: el corazón no cubre lo que el cuerpo necesita
 Vamos a ver qué la causa, qué siente el paciente, cómo se confirma, y qué remedios alargan la vida y cuáles solo alivian. Esa diferencia es la que más toman.
+== Entenderlo a fondo | ["steps", ["El corazón se debilita o se endurece", "Sale menos sangre", "El riñón guarda agua", "Se llena el pulmón", "Falta el aire"]]
+El riñón recibe menos sangre y cree que el cuerpo está seco. Entonces guarda sal y agua, justo lo que ese corazón no necesita. ~ Activa renina-angiotensina y simpático
+Hay dos formas. En una, el músculo no aprieta. En la otra aprieta bien, pero está rígido y no se llena. Las dos dan los mismos síntomas. ~ FE reducida ≤40 % · FE conservada ≥50 %
+Los diuréticos lo alivian, pero no le alargan la vida. Los que la alargan son los que frenan las hormonas del círculo vicioso. ~ Diurético: alivia · Los 4 pilares: supervivencia
+Pesarse todas las mañanas es un gran aviso. Si sube dos kilos en tres días es agua, y hay que ajustar el tratamiento antes de que se interne. ~ +2 kg en 3 días: retención
 == Qué es | ["heart",{"hi":["lv"],"lv":"dil"}]
 El corazón no se llena bien o no expulsa bien. El resultado es disnea, fatiga y edema. ~ Falla del llenado o de la expulsión
 En el mundo la causa principal es la coronaria, pero en Sudamérica acordate del Chagas. ~ Causa principal: coronariopatía · Sudamérica: Chagas
@@ -288,9 +323,14 @@ Pero no lo empieces con los pulmones llenos: primero, furosemida para secarlo. ~
 Sumá I E C A y espironolactona, mirando el potasio y la creatinina. ~ IECA + espironolactona; vigilar K⁺ y creatinina
 
 # 🫁 | Cor pulmonale
-== De qué hablamos | ["steps", ["El derecho sufre", "Diagnóstico", "Por qué el pulmón cansa al corazón", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El derecho sufre", "Diagnóstico", "Por qué el pulmón cansa al corazón", "Un caso para pensar"]]
 Cor pulmonale quiere decir corazón enfermo por culpa del pulmón. El lado derecho del corazón manda la sangre a los pulmones, y si el pulmón está dañado, tiene que empujar contra una presión alta. ~ Cor pulmonale: corazón derecho enfermo por el pulmón
 Con el tiempo ese ventrículo se agranda y falla. La clave es que el corazón izquierdo está sano.
+== Entenderlo a fondo | ["steps", ["Pulmón enfermo", "Poco oxígeno", "Se cierran sus arterias", "Sube la presión", "El derecho se agranda y falla"]]
+El ventrículo derecho es una pared delgada, hecha para trabajar con poca presión. Si le sube la presión de golpe, como en una embolia, no aguanta. ~ Agudo: embolia pulmonar
+Si sube de a poco, se engruesa y resiste años, hasta que se agota. ~ Crónico: EPOC
+Cuando falla, la sangre se junta hacia atrás: cuello, hígado, piernas. El pulmón puede no tener líquido, porque el problema está antes. ~ Yugulares, hígado, edemas; sin edema de pulmón
+El oxígeno es el tratamiento más importante en el EPOC con hipoxemia grave, porque abre esas arterias y alarga la vida. ~ Oxígeno ≥15 h/día
 == El derecho sufre | ["heart",{"hi":["rv"],"rv":"hip"}]
 Acá el problema empieza en el pulmón. La presión pulmonar sube y el ventrículo derecho se agranda. ~ VD alterado por neumopatía crónica e hipertensión pulmonar
 La mitad de los casos viene del E P O C y la bronquitis crónica. ~ EPOC y bronquitis crónica: 50 %
@@ -311,9 +351,14 @@ Años de cigarrillo, más corazón derecho: cor pulmonale por E P O C. ~ EPOC + 
 Tratás el pulmón: dejar de fumar, broncodilatadores y oxígeno. ~ Tratar la enfermedad pulmonar + O₂
 
 # 💪 | Miocardiopatías y miocarditis
-== De qué hablamos | ["steps", ["Dilatada", "Miocarditis y Chagas", "Periparto", "Takotsubo", "Y 3 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Dilatada", "Miocarditis y Chagas", "Periparto", "Y 4 temas más", "Un caso para pensar"]]
 Una miocardiopatía es una enfermedad del propio músculo del corazón, que no se explica por la presión, por las válvulas ni por las coronarias. ~ Miocardiopatía: el problema es el músculo
 Hay tres formas principales: la dilatada, donde el corazón es una bolsa floja; la restrictiva, donde está rígido; y la hipertrófica, donde está demasiado grueso.
+== Entenderlo a fondo | ["steps", ["Se daña el músculo", "Se estira: dilatada", "Se endurece: restrictiva", "Se engrosa: hipertrófica", "Todas fallan distinto"]]
+En la dilatada, el corazón es una bolsa grande y floja. Buscá alcohol, virus, quimioterapia, embarazo y Chagas. ~ Dilatada: buscar la causa
+En la restrictiva tiene tamaño normal, pero parece de cuero y no se llena. La amiloidosis es la causa más típica. ~ Restrictiva: amiloidosis
+En la hipertrófica, el tabique tapa la salida. Cuanto más vacío está el corazón, más se tapa. Por eso no conviene deshidratarlo, ni darle nitratos. ~ Obstrucción: evitar diuréticos y nitratos
+Por esa misma razón, el soplo aumenta al ponerse de pie, y baja al agacharse. Es la pista más preguntada. ~ De pie: ↑ soplo · Cuclillas: ↓ soplo
 == Dilatada | ["heart",{"hi":["lv"],"lv":"dil"}]
 Hay tres formas. En la dilatada, el ventrículo izquierdo es una bolsa grande que se contrae poco. ~ Dilatada: VI grande y sístole disminuida
 Causas para acordarse: virus, Chagas, alcohol y quimioterapia. ~ Virus, Chagas, alcohol, quimioterapia
@@ -349,9 +394,14 @@ Hoy mismo deja el deporte, y va al eco. ~ Suspender deporte + eco
 Tiene dos factores de riesgo: se piensa en el desfibrilador. Y hay que estudiar a la familia. ~ ≥2 factores: CDI · Estudiar familiares
 
 # 🚪 | Valvulopatías
-== De qué hablamos | ["steps", ["Estenosis aórtica", "Insuficiencia aórtica", "Estenosis mitral", "Insuficiencia mitral", "El truco de los soplos", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Estenosis aórtica", "Insuficiencia aórtica", "Estenosis mitral", "Y 2 temas más", "Un caso para pensar"]]
 El corazón tiene cuatro válvulas, que son como puertas de un solo sentido. Una válvula se enferma de dos maneras: no abre bien, y eso es estenosis, o no cierra bien, y eso es insuficiencia. ~ Estenosis: no abre · Insuficiencia: no cierra
 Vemos las dos del lado izquierdo, que son las que más toman: primero la aórtica y después la mitral.
+== Entenderlo a fondo | ["steps", ["Se estrecha: trabaja a presión", "Se engrosa", "Se escapa: trabaja a volumen", "Se dilata", "Un día falla"]]
+Una válvula cerrada obliga a apretar más fuerte, y el músculo se engrosa. Una que se escapa obliga a mover sangre dos veces, y el corazón se agranda. ~ Estenosis: hipertrofia · Insuficiencia: dilatación
+El corazón compensa por años sin dar síntomas. Cuando aparecen, la reserva se terminó, y ese es el momento de operar. ~ Síntomas: momento de intervenir
+En la estenosis aórtica con síntomas, los remedios no cambian el futuro. Solo sirve cambiar la válvula. ~ EAo sintomática: reemplazo o TAVI
+Si la insuficiencia aparece de golpe, por una endocarditis o un infarto, no hubo tiempo de adaptarse. El paciente se ahoga, y el soplo puede ser suave. ~ Aguda: edema de pulmón, soplo corto
 == Estenosis aórtica | ["heart",{"valve":"ea"}]
 Pensá en las válvulas como puertas. La estenosis es una puerta que no abre bien.
 En la aórtica, la causa habitual es la calcificación, muchas veces sobre una válvula bicúspide. ~ Calcificación degenerativa, a menudo sobre válvula bicúspide
@@ -388,9 +438,14 @@ No hay remedio que abra esa puerta: reemplazo, por cirugía o por catéter. ~ Re
 Cuidado con los nitratos: necesita llenarse bien. ~ Precaución con vasodilatadores
 
 # 🎈 | Enfermedades del pericardio
-== De qué hablamos | ["steps", ["Pericarditis aguda", "Tratamiento", "Taponamiento", "Constrictiva", "¿Pericarditis o infarto?", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Pericarditis aguda", "Tratamiento", "Taponamiento", "Y 2 temas más", "Un caso para pensar"]]
 El corazón está dentro de una bolsa de dos capas que se llama pericardio, con un poquito de líquido en el medio. ~ Pericardio: la bolsa que envuelve al corazón
 A esa bolsa le pueden pasar tres cosas: que se inflame, que se llene de líquido y apriete al corazón, o que se vuelva dura como una cáscara. Las vemos en ese orden.
+== Entenderlo a fondo | ["steps", ["Se inflama la bolsa", "Roza: duele", "Junta líquido", "Aprieta al corazón", "O cicatriza y lo encierra"]]
+El dolor mejora al sentarse hacia adelante, porque así las dos hojas inflamadas se separan un poco. ~ Mejora inclinado hacia adelante
+En el taponamiento importa más la velocidad que la cantidad. Doscientos mililitros de golpe matan. Dos litros juntados en meses pueden tolerarse. ~ Importa la velocidad
+El pulso paradójico aparece porque, dentro de una bolsa llena, al inspirar se llena el lado derecho y aplasta al izquierdo. ~ Pulso paradójico: cae >10 mmHg
+Hasta que se drene, se le da líquido y no se le dan diuréticos, porque necesita presión para poder llenarse. ~ Líquidos sí, diuréticos no
 == Pericarditis aguda | ["ecg","peri"]
 El pericardio es la bolsa que envuelve al corazón. Cuando se inflama, duele. ~ Aguda <6 semanas · Subaguda hasta 6 meses · Crónica >6 meses
 El dolor mejora al sentarse e inclinarse hacia adelante, y empeora acostado. ~ Dolor que mejora inclinado hacia adelante
@@ -422,9 +477,14 @@ Eco rápido y pericardiocentesis ya. ~ Eco + pericardiocentesis
 Mientras tanto, suero. Nada de diuréticos: ese corazón necesita llenarse. ~ Volumen sí · Diuréticos no
 
 # 🧱 | Angina y aterosclerosis
-== De qué hablamos | ["steps", ["La placa", "Angina estable", "Estudios", "Tratamiento", "Y 2 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "La placa", "Angina estable", "Estudios", "Y 3 temas más", "Un caso para pensar"]]
 Las arterias coronarias son las que alimentan al propio corazón. Cuando se estrechan por una placa de grasa, en el esfuerzo no llega suficiente sangre, y el paciente siente una opresión en el pecho. Eso es la angina. ~ Angina: falta sangre, pero el músculo no muere
 Es un aviso: el músculo sufre, pero todavía no se muere. Vemos por qué se forma la placa, cómo se estudia y cómo se trata.
+== Entenderlo a fondo | ["steps", ["Colesterol en la pared", "Se inflama", "Crece la placa", "Falta sangre en el esfuerzo", "Si se rompe: infarto"]]
+En reposo la arteria alcanza, aunque esté tapada a la mitad. En el esfuerzo hace falta mucho más, y ahí aparece el dolor. ~ Síntoma: estenosis ≥70 %
+La placa que más mata no siempre es la más grande, sino la que tiene mucha grasa y una tapa finita. Esa se rompe. ~ Placa vulnerable: tapa fina
+Por eso la estatina sirve aunque el colesterol no esté tan alto: endurece la tapa y desinflama. ~ Estatina: estabiliza la placa
+Los nitratos y los betabloqueantes quitan el dolor. La aspirina y la estatina evitan el infarto. Se necesitan los dos grupos. ~ Aliviar + prevenir
 == La placa | ["art",{"p":0.55}]
 La isquemia aparece cuando el músculo pide más oxígeno del que recibe. La causa más frecuente es la aterosclerosis. ~ Causa más frecuente: aterosclerosis coronaria
 Factores de riesgo: L D L alto, tabaco, hipertensión y diabetes. ~ LDL alto, tabaco, HTA, diabetes
@@ -457,9 +517,14 @@ Si empezara a dar en reposo, o más seguido, ya sería inestable y se interna. ~
 Tres vasos y diabetes: bypass. ~ 3 vasos + diabetes: bypass
 
 # 💔 | Infarto y síndrome coronario agudo
-== De qué hablamos | ["steps", ["Sin elevación del ST", "Antiplaquetarios", "Con elevación del ST", "Reperfundir", "Y 5 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Sin elevación del ST", "Antiplaquetarios", "Con elevación del ST", "Y 6 temas más", "Un caso para pensar"]]
 En el infarto, una placa de la coronaria se rompe y encima se forma un coágulo. Si el coágulo tapa la arteria, el músculo que dependía de ella empieza a morirse en minutos. ~ Infarto: el músculo se muere por falta de sangre
 Todo depende de cuánto tapa. Si tapa a medias, el S T no sube. Si tapa por completo, el S T sube y hay que abrir la arteria cuanto antes.
+== Entenderlo a fondo | ["steps", ["Se rompe la placa", "Se forma un coágulo", "Tapa parcial: sin elevación", "Tapa total: con elevación", "El músculo muere por horas"]]
+La muerte del músculo empieza adentro y avanza hacia afuera, como una ola. Destapar temprano salva la parte que falta. ~ Frente de onda: endocardio → epicardio
+Si el S T está elevado no se esperan las troponinas, porque la arteria está cerrada en este momento. ~ ST elevado: no esperar troponina
+Si no está elevado, un solo resultado normal al principio no alcanza. Se repite, y se compara. ~ Troponina seriada
+Al irse, sale con cinco cosas: dos antiplaquetarios, estatina en dosis alta, y según el caso, betabloqueante e inhibidor de la enzima. Y dejar de fumar vale tanto como un remedio. ~ Alta: AAS + P2Y12, estatina, BB, IECA
 == Sin elevación del ST | ["art",{"p":0.6,"clot":0.5}]
 Se rompe la placa y se forma un trombo. Si tapa a medias, es un síndrome sin elevación del S T.
 La troponina separa los dos cuadros: si está alta es infarto, si no, angina inestable. ~ Troponina alta: infarto · Normal: angina inestable
@@ -506,9 +571,14 @@ Nitroglicerina no: la hunde. ~ Nitratos: contraindicados ~ Conarem 2024
 Suero para llenar ese ventrículo, y correr a abrir la arteria. ~ Volumen + reperfusión ~ Conarem Sub 2026
 
 # 🩸 | Hipertensión arterial
-== De qué hablamos | ["steps", ["Los números", "El daño", "¿Primaria o secundaria?", "Renovascular", "Y 6 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los números", "El daño", "¿Primaria o secundaria?", "Y 7 temas más", "Un caso para pensar"]]
 La hipertensión arterial es la presión elevada de forma sostenida. Casi nunca da síntomas, y mientras tanto va dañando al corazón, al cerebro, al riñón y a los ojos. ~ HTA: 130/80 o más, sostenida
 Vemos los números para clasificarla, cuándo sospechar que hay una causa escondida, qué remedio conviene a cada paciente, y qué es una emergencia.
+== Entenderlo a fondo | ["steps", ["Arterias rígidas o mucho volumen", "Sube la presión", "El corazón se engrosa", "Se dañan los vasos chicos", "Cerebro, riñón y ojos"]]
+La presión depende de dos cosas: cuánta sangre se bombea, y qué tan cerradas están las arterias. Todos los remedios actúan sobre una de las dos. ~ PA = gasto × resistencia
+No duele, y por eso la gente abandona el tratamiento. Hay que explicar que la pastilla no es para sentirse mejor, sino para no tener un A C V. ~ Asintomática: baja adherencia
+Hay que confirmarla fuera del consultorio. Hay gente a la que le sube solo por ver un guardapolvo, y otra a la que le pasa lo contrario. ~ MAPA o en casa: bata blanca y enmascarada
+Sospechá una causa escondida si es menor de treinta, si aparece de golpe, si tiene potasio bajo, o si no baja con tres remedios. ~ Secundaria: <30 años, K⁺ bajo, resistente
 == Los números | ["scale",[["ok","Normal","<120 y <80"],["warn","Elevada","120–129 y <80"],["warn","Etapa 1","130–139 o 80–89"],["bad","Etapa 2","≥140 o ≥90"]]]
 Aprendete la tabla. Normal es menos de ciento veinte ochenta. ~ Normal: <120 y <80
 Elevada, de ciento veinte a ciento veintinueve, con la diastólica todavía normal. ~ Elevada: 120–129 y <80
@@ -556,9 +626,14 @@ Mujer joven: displasia fibromuscular, no placa. ~ Mujer joven: displasia fibromu
 Suspendé el enalapril, pedí imagen de las arterias renales, y angioplastia. ~ Suspender IECA · Imagen · Angioplastia
 
 # 🎋 | Enfermedades de la aorta
-== De qué hablamos | ["steps", ["Aneurisma torácico", "Aneurisma abdominal", "Disección", "Qué hacer", "Tipo A o tipo B", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Aneurisma torácico", "Aneurisma abdominal", "Disección", "Y 2 temas más", "Un caso para pensar"]]
 La aorta es la arteria más grande del cuerpo, y recibe toda la fuerza de cada latido. Con los años, su pared puede debilitarse. ~ Aneurisma: se dilata · Disección: se rasga
 Pueden pasar dos cosas distintas: que se dilate como un globo, y eso es un aneurisma, o que se rasgue por dentro, y eso es una disección, que es una emergencia.
+== Entenderlo a fondo | ["steps", ["La pared se debilita", "Se dilata sin avisar", "O se rasga por dentro", "La sangre tapa ramas", "O se rompe"]]
+El aneurisma y la disección no son lo mismo. En uno, la pared se estira de a poco. En la otra se rasga de golpe, y puede pasar en una aorta de tamaño normal. ~ Aneurisma ≠ disección
+El dolor de la disección es máximo desde el primer segundo. El del infarto va creciendo en minutos. ~ Disección: máximo al inicio
+Si das anticoagulantes pensando en un infarto, lo podés matar. Con dolor desgarrante, pulsos distintos o mediastino ancho, primero la tomografía. ~ Descartar disección antes de anticoagular
+Se empieza por frenar el corazón con un betabloqueante, y recién después se baja más la presión. Al revés, el pulso se acelera y el desgarro avanza. ~ Betabloqueante primero: FC <60
 == Aneurisma torácico | ["aorta","tor"]
 Un aneurisma verdadero dilata las tres capas de la pared. Si falta alguna, es un pseudoaneurisma. ~ Verdadero: las 3 capas · Pseudo: solo adventicia
 En la aorta ascendente la causa es la degeneración de la capa media. Pensá en Marfan. ~ Ascendente: degeneración de la media
@@ -588,9 +663,14 @@ Betabloqueante intravenoso, después nitroprusiato, y angiotomografía. ~ Betabl
 Si toma la ascendente, quirófano ya. ~ Tipo A: cirugía urgente ~ Conarem 2026
 
 # 🦵 | Enfermedad arterial periférica
-== De qué hablamos | ["steps", ["La claudicación", "Índice tobillo-brazo", "Tratamiento", "Cuando es una urgencia", "Los números del índice", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "La claudicación", "Índice tobillo-brazo", "Tratamiento", "Y 2 temas más", "Un caso para pensar"]]
 En la enfermedad arterial periférica, las mismas placas que tapan el corazón tapan las arterias de las piernas. Al caminar, el músculo pide más sangre, no la recibe, y duele. ~ EAP: placas en las arterias de las piernas
 Vemos cómo se reconoce ese dolor, cómo se confirma midiendo la presión del tobillo, y cómo se diferencia de una urgencia donde la arteria se tapa de golpe.
+== Entenderlo a fondo | ["steps", ["Placa en la pierna", "Alcanza en reposo", "No alcanza al caminar", "Con los años: ni en reposo", "Úlcera y gangrena"]]
+La pierna es un aviso del resto del cuerpo. La mayoría de estos pacientes no pierde la pierna: muere del corazón o del cerebro. ~ Riesgo: IAM y ACV
+Por eso todos necesitan antiplaquetario, estatina y dejar de fumar, aunque les duela poco. ~ Antiplaquetario + estatina + no fumar
+El dolor de la arteria obliga a parar y se pasa en minutos, aun de pie. Si para aliviarse necesita sentarse o inclinarse, puede venir de la columna. ~ Mejora de pie: arterial · Mejora sentado: canal estrecho
+La úlcera arterial está en la punta de los dedos, es pálida y duele mucho. La venosa está en el tobillo, es húmeda y duele menos. ~ Arterial: dedos · Venosa: maléolo interno
 == La claudicación | ["art",{"p":0.6,"label":"arteria de la pierna"}]
 Es la misma aterosclerosis, pero en las piernas. ~ >40 años: aterosclerosis
 El síntoma típico es la claudicación: duele al caminar y se alivia al parar. ~ Claudicación intermitente: duele al caminar, cede al parar

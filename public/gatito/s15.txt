@@ -17,9 +17,14 @@ Músculos sin tocar el esfínter: segundo grado. ~ 2.º grado ~ Conarem 2024
 Ese fue el resumen. Elegí una clase y la vemos tranqui.
 
 # 🌀 | Qué dispara el parto
-== De qué hablamos | ["steps", ["Las cuatro fases", "El cuello", "El bebé avisa", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las cuatro fases", "El cuello", "El bebé avisa", "Un caso para pensar"]]
 Durante nueve meses el útero está quieto, y de pronto tiene que contraerse con fuerza. En esta clase vemos qué señal lo despierta. ~ El útero pasa de dormido a contraerse
 Pasa por cuatro fases, en las que cambian las hormonas, el músculo y el cuello del útero. El propio bebé avisa cuando está listo.
+== Entenderlo a fondo | ["steps", ["La progesterona mantiene quieto al útero", "Al final cambia el equilibrio", "Aparecen receptores de oxitocina", "Se ablanda el cuello", "Contracciones"]]
+Durante el embarazo, la progesterona mantiene al músculo dormido. Al final no baja su cantidad, pero el útero deja de responderle. ~ Retirada funcional de progesterona
+Las células del músculo se conectan entre sí, para contraerse todas juntas. Antes de eso hay contracciones, pero sueltas y sin fuerza: son las de Braxton Hicks. ~ Uniones entre células: contracción coordinada
+El cuello tiene que pasar de ser firme como la nariz a blando como los labios. Lo hacen las prostaglandinas, y por eso el misoprostol sirve para madurarlo. ~ Prostaglandinas: maduran el cuello
+El bebé también avisa. Su suprarrenal fabrica cortisol, que madura los pulmones y al mismo tiempo ayuda a iniciar el parto. ~ Cortisol fetal: madura el pulmón y avisa
 == Las cuatro fases | ["steps",["1 · Quietud: 95 % del embarazo","2 · Preparación: madura el cuello","3 · Trabajo de parto","4 · Puerperio"]]
 Casi todo el embarazo el útero está dormido, por la progesterona. ~ Fase 1: quietud, progesterona
 Las contracciones de Braxton Hicks son de esa fase: no dilatan. ~ Braxton Hicks: no dilatan
@@ -37,9 +42,14 @@ El verdadero es regular, cada vez más fuerte, y modifica el cuello. ~ Verdadero
 Se va a casa con signos de alarma: sangrado, pérdida de líquido, o que no se mueva. ~ Alarma: líquido, sangre, menos movimientos
 
 # 🕐 | Las etapas del parto
-== De qué hablamos | ["steps", ["Primera etapa", "Segunda y tercera", "La placenta sale de dos formas", "Activo o pasivo", "Anillo de Bandl"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Primera etapa", "Segunda y tercera", "La placenta sale de dos formas", "Activo o pasivo", "Anillo de Bandl"]]
 El parto se divide en tres etapas. En la primera se abre el cuello, en la segunda sale el bebé, y en la tercera sale la placenta. ~ Parto: dilatar, salir el bebé, salir la placenta
 Vemos cuándo empieza y termina cada una, cuánto dura lo normal, y qué signos avisan que algo va mal.
+== Entenderlo a fondo | ["steps", ["Latente: lento", "Activa: desde 6 cm", "Completo: 10 cm", "Sale el bebé", "Sale la placenta"]]
+La fase latente puede durar muchas horas, y es normal. El error más común es internarla y apurarla demasiado pronto, y terminar en una cesárea que no hacía falta. ~ Latente larga: normal
+Hoy se considera que la fase activa empieza a los seis centímetros. Recién ahí tiene sentido hablar de un parto detenido. ~ Fase activa: ≥6 cm
+Con la placenta hay tres señales de que se despegó: sale un chorro de sangre, el cordón se alarga, y el útero se pone redondo y duro. ~ Signos de desprendimiento
+No se tira del cordón antes de ver esas señales, porque se puede dar vuelta el útero. Y la oxitocina se da a todas, apenas nace el bebé. ~ Tracción precoz: riesgo de inversión
 == Primera etapa | ["time",[["Latente","hasta 4–6 cm: lenta y variable"],["Activa","desde 5–6 cm: más rápida"],["10 cm","completa"]]]
 Va desde que empiezan las contracciones hasta los diez centímetros. ~ 1.ª: hasta dilatación completa
 La latente puede durar muchísimo sin ser un problema. ~ Latente prolongada: >20 h nulípara, >14 h multípara
@@ -58,9 +68,14 @@ Se palpa una banda que divide el útero en dos: el parto está obstruido. ~ Band
 Es el aviso de que se va a romper. Cesárea ya. ~ Inminencia de rotura uterina: cesárea
 
 # 🧭 | Cómo viene el bebé
-== De qué hablamos | ["steps", ["Las palabras", "Lo que tocás", "Leopold", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las palabras", "Lo que tocás", "Leopold", "Un caso para pensar"]]
 Para saber si el bebé puede nacer por vía vaginal, hay que saber cómo está acomodado: si está derecho o cruzado, si viene de cabeza o de nalgas, y para qué lado mira. ~ Estática fetal: cómo está acomodado el bebé
 Cada una de esas cosas tiene un nombre, y el examen las pregunta. Vemos las palabras, y después cómo se reconocen con las manos.
+== Entenderlo a fondo | ["steps", ["Situación: a lo largo o cruzado", "Presentación: qué parte viene", "Actitud: flexionado o no", "Posición: hacia dónde mira"]]
+Pensalo como preguntas en orden. ¿Está a lo largo o cruzado? ¿Qué parte viene primero? ¿Está con el mentón en el pecho? ¿Hacia qué lado mira? ~ Cuatro preguntas en orden
+Lo ideal es que venga de cabeza y con el mentón pegado al pecho, porque así pasa la parte más chica, de nueve centímetros y medio. ~ Vértice: suboccipitobregmático, 9,5 cm
+Si estira la cabeza, el diámetro crece. En la presentación de frente es de más de trece, y no puede nacer por abajo. ~ Frente: 13,5 cm, cesárea
+De cara puede nacer solo si el mentón queda hacia adelante. Si queda hacia atrás, el cuello ya no puede estirarse más. ~ Cara: mentón anterior sí, posterior no
 == Las palabras | ["scale",[["ok","Situación","eje del bebé con el de la mamá"],["ok","Presentación","lo que asoma primero"],["ok","Posición","derecha o izquierda"],["ok","Actitud","cómo está doblado"]]]
 Situación longitudinal en más del noventa y nueve por ciento. ~ Longitudinal: >99 %
 Presentación es lo que está más cerca de la salida. ~ Presentación ~ Conarem 2018
@@ -79,9 +94,14 @@ Por eso los latidos se oyen arriba del ombligo. ~ Latidos supraumbilicales: pod�
 A las treinta y siete semanas se puede ofrecer darlo vuelta desde afuera. ~ Versión cefálica externa: ≥37 semanas
 
 # 🔄 | Los movimientos
-== De qué hablamos | ["steps", ["Siete movimientos", "Entrar de costado", "Asinclitismo", "El bebé moldeado"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Siete movimientos", "Entrar de costado", "Asinclitismo", "El bebé moldeado"]]
 La pelvis no tiene la misma forma arriba que abajo. Por eso el bebé no baja derecho: se va acomodando y girando, para que siempre pase la parte más chica de su cabeza. ~ El bebé gira para pasar por la pelvis
 Esos giros se llaman movimientos cardinales, y siempre ocurren en el mismo orden. Vemos cuáles son y qué pasa si la cabeza entra torcida.
+== Entenderlo a fondo | ["steps", ["Se encaja", "Baja y se flexiona", "Rota hacia adelante", "Se extiende y sale", "Gira y salen los hombros"]]
+La entrada de la pelvis es más ancha de costado, y la salida es más ancha de adelante hacia atrás. Por eso entra mirando de lado, y tiene que girar en el medio. ~ Entrada: transversa · Salida: anteroposterior
+El que lo hace girar es el piso de la pelvis, que funciona como una rampa. Con una epidural muy fuerte ese piso está flojo, y puede tardar más. ~ El piso pélvico guía la rotación
+Cuando la cabeza sale, vuelve a girar para alinearse con los hombros. Vos no la girás: la acompañás. ~ Restitución: acompañar, no forzar
+Los huesos del cráneo se montan un poco unos sobre otros para pasar. Eso es moldeado, y se corrige solo en días. ~ Moldeamiento: normal, transitorio
 == Siete movimientos | ["steps",["Encajamiento y descenso","Flexión","Rotación interna","Extensión","Rotación externa","Expulsión"]]
 El bebé gira como una llave en la cerradura. ~ 7 movimientos cardinales
 Encajar es que el biparietal pase el estrecho superior. ~ Encajado: biparietal pasó el estrecho superior
@@ -98,9 +118,14 @@ La cabeza se amolda, y sale con un chichón blando que ya está al nacer. ~ Capu
 Si aparece a las veinticuatro horas y crece, es cefalohematoma. ~ Aparece después: cefalohematoma ~ FCM-UNA 2025
 
 # 🐢 | Cuando no avanza
-== De qué hablamos | ["steps", ["Fuerza, bebé o pelvis", "Los números", "Un caso para pensar", "Bolsa rota", "Muy rápido"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Fuerza, bebé o pelvis", "Los números", "Un caso para pensar", "Bolsa rota", "Muy rápido"]]
 A veces el parto empieza bien pero se detiene. Antes de decidir una cesárea hay que pensar por qué, y hay tres sospechosos: la fuerza, el bebé y la pelvis. ~ Distocia: el parto no avanza
 Vemos cuánto tiempo hay que esperar, cuándo se puede ayudar con oxitocina, y cuándo ya no tiene sentido seguir.
+== Entenderlo a fondo | ["steps", ["No avanza", "¿Hay buenas contracciones?", "¿Es grande o viene mal?", "¿La pelvis es chica?", "Corregir lo que se pueda"]]
+De las tres causas, la única que se corrige con un remedio es la fuerza. Por eso siempre se empieza por medir las contracciones. ~ Potencia: lo corregible
+Doscientas unidades Montevideo quieren decir que la fuerza alcanza. Con menos que eso, no se puede hablar de una pelvis chica. ~ ≥200 unidades Montevideo: adecuada
+Si con fuerza suficiente y la bolsa rota no avanza en cuatro horas, ahí sí corresponde la cesárea. ~ 4 h con buenas contracciones, 6 h sin ellas
+Un parto que se alarga trae infección, sangrado y daño al bebé. Pero apurarlo de más también. El partograma sirve para encontrar ese equilibrio. ~ Partograma: ni tarde ni antes de tiempo
 == Fuerza, bebé o pelvis | ["cards",[["💪","Fuerza floja"],["👶","Bebé grande o mal puesto"],["🦴","Pelvis chica"]]]
 Si el parto no avanza, pensá siempre en tres cosas: la fuerza, el bebé y la pelvis. ~ Potencia, pasajero, pasaje
 Si fallan las contracciones, es distocia dinámica. ~ Dinámica: contracción alterada ~ Conarem 2020 y 2021
@@ -119,9 +144,14 @@ Confirmar con espéculo. No hagas tactos de más. ~ Especuloscopia; evitar tacto
 Menos de tres horas: precipitado. Después el útero se queda flojo. ~ <3 h: atonía posterior
 
 # 📈 | Leer el monitor
-== De qué hablamos | ["steps", ["Lo normal", "Temprana", "Tardía", "Variable", "Sinusoidal", "Qué hago"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Lo normal", "Temprana", "Tardía", "Y 2 temas más", "Qué hago"]]
 Durante el parto, un monitor dibuja al mismo tiempo los latidos del bebé y las contracciones. En cada contracción, al bebé le llega un poco menos de sangre, y su corazón muestra si lo tolera. ~ Monitoreo: latidos del bebé y contracciones
 Lo que más preguntan son las desaceleraciones, que son las caídas del latido. Según el momento en que caen, el significado cambia.
+== Entenderlo a fondo | ["steps", ["Contracción", "Pasa menos sangre", "El bebé usa su reserva", "Si no le alcanza: cae el latido"]]
+La variabilidad son los cambios chiquitos del latido. Muestra que el cerebro del bebé está bien oxigenado. Es el dato más importante de todo el trazado. ~ Variabilidad normal: buen oxígeno
+La caída temprana coincide con la contracción, y es porque se aprieta la cabeza. No es peligrosa. ~ Temprana: compresión de la cabeza
+La tardía empieza cuando la contracción ya va terminando. Es la que preocupa, porque quiere decir que la placenta no tiene reserva. ~ Tardía: insuficiencia placentaria
+La variable cae de golpe, en forma de V, porque se comprime el cordón. Muchas veces se arregla cambiando a la mujer de posición. ~ Variable: compresión del cordón
 == Lo normal | ["ctg","normal"]
 Línea de base entre ciento diez y ciento sesenta, y que tiemble un poco. ~ Basal 110–160, variabilidad 6–25
 Que suba con los movimientos es excelente señal. ~ Aceleraciones: descartan acidemia
@@ -145,9 +175,14 @@ Si tenés dudas, p H del cuero cabelludo: menos de siete veinte es malo. Se pare
 El meconio con hipoxia crónica tiene la eritropoyetina alta. ~ Hipoxia crónica: EPO fetal ~ Conarem 2023
 
 # 💉 | Analgesia
-== De qué hablamos | ["steps", ["Por dónde duele", "Epidural", "Problemas", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por dónde duele", "Epidural", "Problemas", "Un caso para pensar"]]
 El dolor del parto no viene siempre del mismo lugar. Al principio duele el útero que se contrae y el cuello que se abre. Al final, duele el periné que se estira. ~ Dolor del parto: cambia de lugar según la etapa
 Como cada dolor va por nervios distintos, cada anestesia sirve para un momento. Vemos la epidural, que es la más usada, y sus problemas.
+== Entenderlo a fondo | ["steps", ["Útero y cuello: T10 a L1", "Periné: S2 a S4", "Dos caminos", "Dos momentos"]]
+Al principio, el dolor viene del útero y del cuello, y se siente en la panza y la espalda. Al final, el periné se estira, y ese dolor viaja por el nervio pudendo. ~ Primero T10–L1; al final S2–S4
+La epidural adormece también los nervios que cierran los vasos. Las venas se abren, y la presión baja. Por eso se pasa líquido, y se la pone de costado. ~ Epidural: hipotensión
+Si la presión de la madre cae, al bebé le llega menos sangre y le baja el latido. Se corrige rápido, y no suele requerir una cesárea. ~ Hipotensión materna: bradicardia fetal
+Si después le duele la cabeza al sentarse y se le pasa al acostarse, es que se perdió líquido por la punción. Se trata con un parche de su propia sangre. ~ Cefalea pospunción: parche hemático
 == Por dónde duele | ["scale",[["warn","Dilatación","T10 a L1"],["warn","Expulsión","S2 a S4, nervio pudendo"]]]
 Al principio duele el útero, y al final el periné. ~ 1.ª etapa: T10–L1 · 2.ª: S2–S4
 Para el parto, bloqueo hasta T diez, el ombligo. Para cesárea, hasta T cuatro, el pezón. ~ Parto: T10 · Cesárea: T4
@@ -164,9 +199,14 @@ La presión de ella es la presión de la placenta. ~ Hipotensión → hipoperfus
 De costado, suero rápido y vasopresor. En minutos se recupera el bebé también. ~ Lateral + líquidos + fenilefrina o efedrina
 
 # 🎈 | Inducir el parto
-== De qué hablamos | ["steps", ["¿Está maduro?", "Con qué", "Cuándo sí y cuándo no", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "¿Está maduro?", "Con qué", "Cuándo sí y cuándo no", "Un caso para pensar"]]
 Inducir es provocar el parto cuando es más seguro que el bebé nazca que seguir esperando, por ejemplo si la madre tiene la presión alta. ~ Inducir: empezar el parto antes de que empiece solo
 Para que funcione, el cuello tiene que estar maduro. Vemos cómo se mide, con qué se madura, y en quién está prohibido.
+== Entenderlo a fondo | ["steps", ["¿Conviene que nazca ya?", "¿El cuello está maduro?", "No: madurarlo", "Sí: oxitocina", "Controlar al bebé"]]
+Se induce cuando seguir embarazada es más riesgoso que nacer. Si no hay un motivo claro, no se hace antes de las treinta y nueve semanas. ~ Sin indicación: no antes de las 39
+El cuello es la clave. Si está cerrado y duro, la oxitocina sola hace contracciones que no sirven, y termina en cesárea. ~ Bishop bajo: madurar primero
+El misoprostol lo ablanda, pero puede causar contracciones muy seguidas. Si tiene una cesárea previa está prohibido, porque puede romper el útero. ~ Misoprostol: no con cesárea previa
+La sonda con balón lo abre de forma mecánica, sin remedios. Por eso es la opción más segura en la que tiene una cicatriz. ~ Balón: más seguro con cicatriz
 == ¿Está maduro? | ["cards",[["📏","Dilatación"],["📄","Borramiento"],["⬇️","Altura"],["🧽","Consistencia"],["🧭","Posición"]]]
 El puntaje de Bishop mide cinco características del cuello del útero. ~ Bishop: 5 parámetros
 Más de ocho, inducí directo. Seis o menos, primero madurá. ~ >8: favorable · ≤6: madurar
@@ -182,9 +222,14 @@ Pero sin misoprostol: Foley para madurar, y después oxitocina con cuidado. ~ Fo
 Riesgo de rotura: menos del uno por ciento. Si le duele la cicatriz o se pierde el latido, cesárea. ~ Rotura: dolor, bradicardia fetal, sangrado
 
 # 👐 | Atender el parto
-== De qué hablamos | ["steps", ["La cabeza y el periné", "Hombros trabados", "La placenta", "Desgarros y episiotomía", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "La cabeza y el periné", "Hombros trabados", "La placenta", "Desgarros y episiotomía", "Un caso para pensar"]]
 En esta clase vemos qué hacen tus manos en un parto normal: cómo cuidar el periné cuando sale la cabeza, cómo sacar los hombros, y cómo recibir la placenta. ~ Atender un parto: cabeza, hombros, placenta
 También vemos la distocia de hombros, que es cuando sale la cabeza y el hombro queda trabado. Es una emergencia, y tiene maniobras en orden.
+== Entenderlo a fondo | ["steps", ["Cuidar el periné", "Sale la cabeza", "Buscar el cordón", "Hombro anterior", "Hombro posterior"]]
+La cabeza tiene que salir despacio. Con una mano se frena, y con la otra se sostiene el periné. La mayoría de los desgarros son por salir rápido. ~ Salida lenta: menos desgarros
+Si el hombro se traba, el reloj corre: el cordón está aplastado. Nunca se tira de la cabeza, porque se arrancan los nervios del brazo. ~ Distocia: no traccionar la cabeza
+Lo primero es doblarle bien las piernas contra la panza, lo que abre la pelvis, y que alguien empuje sobre el pubis, no sobre el fondo del útero. Eso resuelve la mayoría. ~ McRoberts + presión suprapúbica
+Se corta el cordón después de uno a tres minutos, si el bebé está bien. Así recibe más sangre, y tiene menos anemia en los primeros meses. ~ Pinzamiento a 1–3 min
 == La cabeza y el periné | ["steps",["Coronación","Ritgen: empujar el mentón","Cuidar que no salga de golpe","Buscar cordón en el cuello","Hombro de arriba, hombro de abajo"]]
 Ritgen: una mano empuja el mentón desde el periné, y la otra frena la cabeza. ~ Ritgen: presión sobre el mentón ~ Conarem 2026
 Uno de cada cuatro trae el cordón en el cuello. Si está flojo, se pasa por arriba. ~ Circular: 25 %; deslizar o cortar
@@ -209,9 +254,14 @@ Si no para, balón, suturas de B Lynch, y al final histerectomía. ~ Balón → 
 Buscá siempre las cuatro T: tono, trauma, tejido y trombina. ~ 4 T: tono, trauma, tejido, trombina
 
 # 🍑 | Nalgas y parto instrumental
-== De qué hablamos | ["steps", ["Tipos de nalgas", "Maniobras", "Fórceps o ventosa", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Tipos de nalgas", "Maniobras", "Fórceps o ventosa", "Un caso para pensar"]]
 La mayoría de los bebés nace de cabeza. Algunos vienen de nalgas, y ahí el riesgo es que salga el cuerpo y la cabeza quede trabada. ~ Cuando viene de nalgas o hay que ayudar a salir
 Vemos los tipos de nalgas y las maniobras. Después, qué instrumentos se usan para ayudar a salir la cabeza, y qué daño puede causar cada uno.
+== Entenderlo a fondo | ["steps", ["Sale lo más chico primero", "El cuello no se abrió del todo", "Queda la cabeza", "El cordón aplastado"]]
+De cabeza, lo más grande sale primero y abre el camino. De nalgas pasa al revés: salen las piernas y el cuerpo, y lo más difícil queda para el final. ~ Nalgas: lo más grande al final
+Por eso en el parto de nalgas no se tira. Se espera a que salga solo hasta el ombligo, porque si tirás, la cabeza se extiende y se traba. ~ No traccionar
+A las treinta y siete semanas se puede intentar darlo vuelta desde afuera, y así evitar la cesárea. ~ Versión externa: ≥37 semanas
+Para usar fórceps o ventosa, el cuello tiene que estar completo, la bolsa rota, la cabeza encajada, y hay que saber hacia dónde mira. Si falta uno de esos, no se hace. ~ Requisitos: completo, rota, encajada, posición conocida
 == Tipos de nalgas | ["parto","nalgas"]
 Franca: piernas estiradas hacia la cara. Completa: sentado como un buda. Incompleta: asoma un pie. ~ Franca, completa, incompleta
 El pie es la más peligrosa, porque deja lugar para que caiga el cordón. ~ Podálica incompleta: prolapso de cordón

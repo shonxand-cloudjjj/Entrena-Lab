@@ -19,9 +19,14 @@ Tres de cada cuatro son de oxalato de calcio. ~ Más común: oxalato de calcio ~
 Ese fue el resumen. Elegí la clase que más te cueste y la vemos despacio.
 
 # 🚱 | Lesión aguda: prerrenal
-== De qué hablamos | ["steps", ["Las tres causas", "Prerrenal", "Por qué guarda sodio", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las tres causas", "Prerrenal", "Por qué guarda sodio", "Un caso para pensar"]]
 La lesión renal aguda es cuando el riñón deja de funcionar en horas o días. Se la ve porque sube la creatinina, o porque el paciente orina poco. ~ LRA: el riñón falla en horas o días
 El problema puede estar en tres lugares: antes del riñón, porque no le llega sangre; en el propio riñón; o después, porque algo tapa la salida. Empezamos por el primero, que es el más común.
+== Entenderlo a fondo | ["steps", ["Llega menos sangre al riñón", "El riñón cree que falta agua", "Guarda sodio y agua", "Orina poca y concentrada"]]
+El riñón sano que recibe poca sangre hace lo correcto: guarda toda la sal y el agua que puede. Por eso la orina es escasa, oscura y con poco sodio. ~ Prerrenal: túbulo sano, guarda sodio
+La urea se reabsorbe junto con el agua, y la creatinina no. Por eso la urea sube mucho más que la creatinina. ~ Relación urea/creatinina alta
+No siempre falta líquido en el cuerpo. En la insuficiencia cardíaca y en la cirrosis sobra, pero está en el lugar equivocado, y el riñón igual siente que no le llega. ~ También en IC y cirrosis
+Si se corrige a tiempo se recupera por completo. Si dura, las células del túbulo se mueren, y pasa a ser una necrosis tubular. ~ Si dura: necrosis tubular
 == Las tres causas | ["kidney","ira"]
 Antes del riñón, en el riñón o después del riñón. Ese es todo el esquema. ~ Prerrenal, intrínseca, posrenal
 En la calle, las causas más comunes son falta de volumen, insuficiencia cardíaca, fármacos y obstrucción. ~ Extrahospitalaria: hipovolemia, IC, fármacos, obstrucción ~ Conarem 2019
@@ -42,9 +47,14 @@ Suspender los dos y dar salino. En dos o tres días tiene que bajar. ~ Suspender
 Si no baja, ya pasó a necrosis tubular. ~ No mejora en 72 h: necrosis tubular
 
 # 🧫 | Lesión aguda: renal y posrenal
-== De qué hablamos | ["steps", ["Necrosis tubular", "Contraste", "Lisis tumoral", "Posrenal y anuria", "¿Cuándo diálisis?", "Y 3 temas más"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Necrosis tubular", "Contraste", "Lisis tumoral", "Posrenal y anuria", "Y 4 temas más"]]
 Seguimos con la lesión renal aguda. Ahora el problema no es la falta de sangre, sino que el riñón ya está dañado, o que la orina no puede salir. ~ El daño está en el riñón o en la salida
 Vemos la causa más frecuente, que es la necrosis tubular, cómo distinguirla de la forma anterior, y cuándo el paciente necesita diálisis de urgencia.
+== Entenderlo a fondo | ["steps", ["Se mueren células del túbulo", "Se desprenden y lo tapan", "Ya no puede guardar sodio", "Orina con mucho sodio y cilindros"]]
+El túbulo trabaja mucho y consume mucho oxígeno. Por eso es lo primero que se muere si falta sangre, o si llega un tóxico. ~ Túbulo: lo más sensible
+Al estar dañado ya no puede recuperar el sodio, y se le escapa. Esa es la diferencia con la forma prerrenal: el mismo análisis te dice si el túbulo está vivo o no. ~ Sodio urinario alto: túbulo dañado
+Estas células se regeneran en una a tres semanas. No hay un remedio que lo acelere: hay que sostener al paciente y no seguir dañándolo. ~ Se recupera en 1–3 semanas
+Si no orina nada de golpe, pensá en una obstrucción antes que en otra cosa. Una sonda y una ecografía lo resuelven en minutos. ~ Anuria: descartar obstrucción
 == Necrosis tubular | ["cards",[["🦠","Sepsis"],["🩸","Isquemia"],["💊","Aminoglucósidos, anfotericina B"],["🟤","Cilindros pardos terrosos"]]]
 Si la falta de sangre dura mucho, el túbulo se muere. ~ Necrosis tubular aguda
 En el sedimento aparecen cilindros granulosos, pardos. ~ Cilindros granulosos pardos ~ Conarem Sub 2025
@@ -73,9 +83,14 @@ En todo varón mayor que no orina, primero tocá la vejiga y poné una sonda. ~ 
 Cuando se destapa, orina litros. Hay que reponer para que no se seque. ~ Poliuria posobstructiva: reponer
 
 # 📉 | Enfermedad renal crónica
-== De qué hablamos | ["steps", ["Los estadios", "El hueso", "Sangre y nervio", "Corazón y piel", "Un caso para pensar", "El hueso en dos formas"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los estadios", "El hueso", "Sangre y nervio", "Y 2 temas más", "El hueso en dos formas"]]
 La enfermedad renal crónica es la pérdida lenta de la función del riñón, durante más de tres meses, y ya no se recupera. Las dos causas principales son la diabetes y la hipertensión. ~ ERC: >3 meses de daño, no vuelve atrás
 El riñón hace mucho más que orina: activa la vitamina D, ayuda a fabricar sangre y regula la presión. Por eso, cuando falla, se enferma todo el cuerpo.
+== Entenderlo a fondo | ["steps", ["Se pierden nefronas", "Las que quedan trabajan de más", "Se dañan por el esfuerzo", "Se pierden más"]]
+Un riñón con la mitad de sus nefronas parece normal, porque las que quedan compensan. Por eso el paciente no siente nada hasta que perdió mucho. ~ Compensan: sin síntomas al inicio
+Pero trabajan con más presión, y eso las va gastando. Es la razón por la que la enfermedad avanza aunque la causa original ya no esté. ~ Hiperfiltración: progresa sola
+El fósforo no se elimina y la vitamina D no se activa. Baja el calcio, y las paratiroides se agrandan para sacarlo del hueso. ~ ↑P, ↓vitamina D, ↑PTH: daño óseo
+También falta eritropoyetina, y por eso hay anemia. Pero de lo que más muere este paciente no es del riñón: es del corazón. ~ Primera causa de muerte: cardiovascular
 == Los estadios | ["bars",[["1",100,"≥90"],["2",75,"60–89"],["3",45,"30–59"],["4",22,"15–29"],["5",10,"<15"]]]
 Se clasifica por el filtrado glomerular. En el uno y el dos no hay síntomas. ~ Estadio 2: 60–89 ml/min ~ Conarem 2011
 La causa más frecuente es la diabetes. ~ Primera causa: nefropatía diabética
@@ -100,9 +115,14 @@ Si frenás demasiado la P T H, el hueso se queda dormido. ~ Exceso de vitamina D
 Placas negras y muy dolorosas en un dializado: calcifilaxis. ~ Dializado + necrosis de piel: calcifilaxis
 
 # 💉 | Tratar y dializar
-== De qué hablamos | ["steps", ["Frenar el daño", "Ecografía y biopsia", "Diálisis", "Un caso para pensar", "Cuál diálisis"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Frenar el daño", "Ecografía y biopsia", "Diálisis", "Un caso para pensar", "Cuál diálisis"]]
 A un riñón con daño crónico no lo podemos curar, pero sí podemos frenar la caída. Y cuando ya no alcanza, hay que reemplazarlo con diálisis o con un trasplante. ~ Frenar la caída y reemplazar al riñón
 Vemos qué remedios lo protegen, qué estudios se piden, cuándo se empieza la diálisis y qué tipos hay.
+== Entenderlo a fondo | ["steps", ["Bajar la presión dentro del filtro", "Menos proteína en la orina", "Menos daño", "Llega más tarde a diálisis"]]
+El enalapril y el losartán abren la salida del filtro, y así baja la presión adentro. Al principio la creatinina sube un poco, y eso se acepta hasta un treinta por ciento. ~ IECA o ARA II: tolerar ↑ creatinina hasta 30 %
+Los inhibidores S G L T dos hacen algo parecido por la entrada, y por eso se suman. ~ iSGLT2: también protegen el riñón
+La diálisis no se empieza por un número. Se empieza cuando hay síntomas o algo que no se puede controlar: potasio, ácido, líquido en el pulmón, o pericarditis. ~ Diálisis: por síntomas, no por un número
+Y si el paciente es candidato, el trasplante es mejor que la diálisis, tanto para vivir más como para vivir mejor. ~ Trasplante: mejor supervivencia
 == Frenar el daño | ["scale",[["ok","Ayudan","IECA o ARA-II, glifozinas, presión 130/80"],["bad","Evitar","AINE, metformina, meperidina, gadolinio si TFG <30"]]]
 Los I E C A bajan la presión dentro del glomérulo y frenan la caída. ~ IECA/ARA-II: menos proteinuria
 Hay que evitar los antiinflamatorios, porque le quitan sangre al riñón. ~ Sin AINE
@@ -124,9 +144,14 @@ Si en la sesión baja la presión: parar la extracción, piernas arriba y salino
 En la peritoneal, líquido turbio es peritonitis. Antibiótico por el mismo catéter. ~ Líquido turbio: antibiótico intraperitoneal
 
 # 🔬 | Leer la orina
-== De qué hablamos | ["steps", ["El nefrón", "Los dos síndromes", "Albúmina", "Los cilindros hablan", "Por qué se hincha"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El nefrón", "Los dos síndromes", "Albúmina", "Los cilindros hablan", "Por qué se hincha"]]
 Un examen de orina es barato, y te dice qué parte del riñón está enferma. Para leerlo, hay que recordar cómo funciona el nefrón, que es la unidad del riñón. ~ Orina: dice qué parte del riñón se rompió
 El glomérulo es el colador que filtra la sangre, y el túbulo recupera lo que sirve. Si aparecen sangre o proteínas, el colador está roto.
+== Entenderlo a fondo | ["steps", ["El glomérulo filtra 180 litros por día", "El túbulo recupera casi todo", "Sale litro y medio", "Lo que aparece de más avisa"]]
+El filtro tiene una malla que no deja pasar glóbulos rojos, y una carga eléctrica que rechaza a la albúmina. ~ Barrera de tamaño y de carga
+Si la malla se rompe, pasan glóbulos rojos y salen deformados, porque se aprietan al cruzar. Si se pierde la carga, pasa la albúmina. ~ Hematíes deformes: origen glomerular
+Los cilindros son moldes del túbulo. Lo que quedó atrapado en el molde te cuenta qué estaba pasando ahí adentro. ~ Cilindro = molde del túbulo
+La tira reactiva detecta la albúmina, pero no otras proteínas. Si la tira sale casi negativa y el laboratorio encuentra mucha proteína, pensá en un mieloma. ~ Tira negativa + proteinuria: mieloma
 == El nefrón | ["kidney","neph"]
 El glomérulo filtra y el túbulo recupera. Según qué se rompa, cambia la orina. ~ Glomérulo: filtra · Túbulo: reabsorbe
 Cilindros eritrocíticos o glóbulos rojos deformados: glomérulo inflamado. ~ Cilindros eritrocíticos: glomerulonefritis
@@ -145,9 +170,14 @@ Además pierde antitrombina por la orina. Por eso hace trombos. ~ Pierde antitro
 También pierde anticuerpos por la orina, y por eso tiene infecciones por neumococo. ~ Pierde IgG: infecciones
 
 # 🔴 | Síndromes nefríticos
-== De qué hablamos | ["steps", ["Postestreptocócica", "IgA", "Lupus", "Pulmón y riñón", "Un caso para pensar", "El complemento"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Postestreptocócica", "IgA", "Lupus", "Y 2 temas más", "El complemento"]]
 En el síndrome nefrítico, el colador del riñón está inflamado. Por eso pasa sangre a la orina, el paciente orina menos, retiene líquido y le sube la presión. ~ Nefrítico: el glomérulo se inflama y sangra
 Hay varias enfermedades que lo causan. Para separarlas sirven tres datos: la edad, si hubo una infección antes, y el complemento en la sangre.
+== Entenderlo a fondo | ["steps", ["Se depositan anticuerpos en el filtro", "Llegan las defensas", "Se inflama y se tapa", "Filtra menos", "Presión alta y sangre en la orina"]]
+El filtro inflamado hace dos cosas a la vez: deja escapar glóbulos rojos, y filtra menos agua. Por eso orina poco y oscuro, y le sube la presión. ~ Hematuria + oliguria + HTA
+El complemento es una de las armas de las defensas. Si la enfermedad lo gasta, sale bajo en la sangre. Por eso sirve para separar las causas. ~ Complemento bajo: se consumió
+Mirá también el tiempo. Si la orina se pone roja al mismo tiempo que el resfrío, es I g A. Si pasaron dos o tres semanas, es postestreptocócica. ~ Mismo momento: IgA · 2–3 semanas: postestreptocócica
+Si la creatinina sube en días, es rápidamente progresiva. Es una urgencia: se dan pulsos de corticoide sin esperar la biopsia. ~ Rápidamente progresiva: tratar ya
 == Postestreptocócica | ["time",[["1–3 semanas","después de la faringitis"],["2–6 semanas","después de la piel"],["3–6 semanas","se resuelve en niños"]]]
 Niño con orina color coca cola, semanas después de una faringitis o de un impétigo. ~ 2–14 años; faringitis 1–3, piel 2–6 semanas
 En el laboratorio, el complemento C tres está bajo, y el C cuatro es normal. ~ C3 bajo, C4 normal
@@ -172,9 +202,14 @@ En el lupus bajan los dos, C tres y C cuatro. ~ Lupus: C3 y C4 bajos
 En las crioglobulinas baja sobre todo el C cuatro. ~ Crioglobulinas: C4 bajo
 
 # 💧 | Síndrome nefrótico
-== De qué hablamos | ["steps", ["En el niño", "En el adulto", "Diabetes", "Un caso para pensar", "Tratar el nefrótico"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "En el niño", "En el adulto", "Diabetes", "Un caso para pensar", "Tratar el nefrótico"]]
 En el síndrome nefrótico, el colador no está inflamado, pero quedó flojo y deja pasar muchísima proteína. Al perder albúmina, el líquido se sale de los vasos, y el paciente se hincha. ~ Nefrótico: el glomérulo deja escapar proteínas
 La causa depende de la edad: en el niño es casi siempre una, y en el adulto hay que biopsiar.
+== Entenderlo a fondo | ["steps", ["Se dañan los podocitos", "Pasa la albúmina", "Baja en la sangre", "El líquido va a los tejidos", "El hígado fabrica más grasa"]]
+Los podocitos son las células que cierran el filtro, con unos pies entrelazados. Si esos pies se aplastan, la albúmina se escapa. ~ Podocitos: se borran los pies
+La albúmina retiene el agua dentro de los vasos, como una esponja. Si falta, el agua se va a los párpados, las piernas y el abdomen. ~ Albúmina baja: edema
+Junto con la albúmina se pierden proteínas que evitan los coágulos. Por eso hay trombosis, sobre todo de la vena renal y en la forma membranosa. ~ Pierde antitrombina: trombosis
+Y el hígado, tratando de compensar, fabrica de todo, también colesterol. No es un problema aparte: mejora cuando mejora el riñón. ~ Hiperlipidemia: por compensación
 == En el niño | ["cards",[["👶","70–90 % del nefrótico infantil"],["🔬","Óptica normal"],["🦶","Podocitos sin pies"],["💊","Prednisona"]]]
 Un niño hinchado con mucha proteína en la orina tiene, casi siempre, enfermedad de cambios mínimos. ~ Cambios mínimos: 70–90 % en niños
 Con el microscopio común no se ve nada. Con el electrónico, los pies de los podocitos borrados. ~ Electrónica: borramiento de podocitos
@@ -196,9 +231,14 @@ En el niño se da prednisona sin biopsia. En el adulto se biopsia primero. ~ Ni�
 En el niño se biopsia si no responde, o si tiene menos de un año. ~ Biopsia en niño: corticorresistente, <1 año
 
 # 🧬 | Alport, membrana fina y SHU
-== De qué hablamos | ["steps", ["Membrana basal", "Microangiopatías", "Infecciones", "Un caso para pensar", "SHU o PTT"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Membrana basal", "Microangiopatías", "Infecciones", "Un caso para pensar", "SHU o PTT"]]
 En esta clase juntamos dos grupos. El primero son enfermedades de herencia, en las que la membrana del filtro está mal fabricada. El segundo son enfermedades donde los vasos chiquitos del riñón se llenan de coágulos. ~ Defecto del filtro o coágulos en los vasos chicos
 En el segundo grupo bajan las plaquetas y se rompen los glóbulos rojos. Es una emergencia, y hay que saber separar las dos principales.
+== Entenderlo a fondo | ["steps", ["Se daña el endotelio", "Se pegan las plaquetas", "Se forman coágulos chiquitos", "Los glóbulos rojos se rompen al pasar"]]
+En la microangiopatía, los vasos chicos tienen redes de coágulo. Los glóbulos rojos chocan con ellas y se cortan: son los esquistocitos. ~ Esquistocitos: glóbulos cortados
+Las plaquetas bajan porque se gastaron formando esos coágulos, no porque la médula no las fabrique. ~ Plaquetas bajas por consumo
+Si se afecta sobre todo el riñón, es el síndrome urémico hemolítico. Si se afecta sobre todo el cerebro y falta la enzima ADAMTS trece, es la púrpura trombótica. ~ SHU: riñón · PTT: cerebro, ADAMTS13
+El Alport es otra cosa. Está mal hecho el colágeno cuatro, que además del riñón está en el oído y en el ojo. Por eso esos tres órganos fallan juntos. ~ Alport: colágeno IV en riñón, oído y ojo
 == Membrana basal | ["scale",[["bad","Alport","hematuria + sordera + ojo; ligado a X"],["ok","Membrana delgada","solo hematuria, familiar y benigna"]]]
 Si hay sangre en la orina y además sordera, pensá en el síndrome de Alport. ~ Alport: sordera, lenticono, colágeno IV
 Hematuria sola, sin proteinuria ni hipertensión, en varios de la familia: membrana delgada. ~ Membrana fina: sin proteinuria ni hipertensión ~ Conarem 2022
@@ -217,9 +257,14 @@ Y no transfundas plaquetas, salvo sangrado grave. ~ Evitar plaquetas
 La coagulación está normal. Eso la separa de la coagulación intravascular. ~ TP y TTPA normales: no es CID
 
 # 💊 | Nefritis intersticial
-== De qué hablamos | ["steps", ["Por fármacos", "Corticoides sí o sí", "Crónicas", "Un caso para pensar", "Glomérulo o túbulo"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por fármacos", "Corticoides sí o sí", "Crónicas", "Un caso para pensar", "Glomérulo o túbulo"]]
 Hasta ahora vimos enfermedades del colador. Acá el daño está en los túbulos y en el tejido que los rodea, que se llama intersticio. La mayoría de las veces la culpa es de un remedio. ~ El daño está entre los túbulos, no en el filtro
 Es importante reconocerla, porque si se suspende ese remedio a tiempo, el riñón se recupera.
+== Entenderlo a fondo | ["steps", ["Llega un remedio", "Las defensas lo confunden con un enemigo", "Inflaman el tejido entre los túbulos", "Sube la creatinina"]]
+No es una intoxicación, es una alergia dentro del riñón. Por eso no depende de la dosis, y puede aparecer semanas después de empezar el remedio. ~ Reacción inmune: no depende de la dosis
+La tríada clásica es fiebre, manchas en la piel y eosinófilos altos. Pero aparece completa en pocos pacientes, así que no la esperes. ~ Tríada completa: en la minoría
+La pista es la orina: hay leucocitos, pero el cultivo es negativo. ~ Leucocitos con cultivo negativo
+Si se suspende el remedio, la mayoría mejora. Si en unos días no mejora, el corticoide ayuda, y cuanto antes, mejor, porque la inflamación deja cicatriz. ~ Suspender; corticoide temprano si no mejora
 == Por fármacos | ["steps",["Betalactámico, 7–10 días antes","Fiebre, exantema, eosinofilia","Piuria estéril y cilindros leucocitarios","Suspender el fármaco"]]
 Tomó un antibiótico, y a la semana tiene fiebre, manchas y la creatinina alta. ~ Aguda: reacción alérgica a un fármaco ~ FCM-UNA 2024
 En la orina hay leucocitos, cilindros leucocitarios y sangre. ~ Piuria, cilindros de leucocitos, hematuria ~ Conarem Sub 2023
@@ -239,9 +284,14 @@ Si el túbulo falla, no concentra: orina mucho y de noche. ~ Tubular: poliuria, 
 Pierde glucosa, fosfato y aminoácidos: síndrome de Fanconi. ~ Fanconi: glucosuria con glucemia normal
 
 # 🪨 | Cálculos renales
-== De qué hablamos | ["steps", ["De qué son", "Estruvita", "Qué hacer", "Por dónde duele", "Un caso para pensar", "Prevenir según la piedra"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "De qué son", "Estruvita", "Qué hacer", "Y 2 temas más", "Prevenir según la piedra"]]
 Un cálculo renal se forma cuando la orina está muy concentrada y sus sales se juntan en una piedra. Mientras está quieta no duele. Duele cuando baja por el uréter y lo tapa. ~ Cálculo: sales de la orina que hacen una piedra
 Vemos los tipos de piedra, qué hacer con el dolor, cuándo es una urgencia, y cómo evitar que vuelva.
+== Entenderlo a fondo | ["steps", ["Orina concentrada", "Las sales forman cristales", "Crecen y hacen una piedra", "Baja y tapa el uréter", "Dolor en oleadas"]]
+La sal y el azúcar se disuelven en el agua hasta cierto punto. Si hay poca agua, precipitan. Con la orina pasa lo mismo. Por eso, tomar agua es el mejor tratamiento para prevenir. ~ Prevención: >2 L de orina por día
+El dolor no viene de la piedra que raspa, sino del uréter que se estira cuando la orina se acumula detrás. Por eso viene en oleadas. ~ Cólico: distensión del uréter
+Los antiinflamatorios funcionan tan bien porque, además de calmar, bajan la producción de orina en ese riñón. ~ AINE: 1.ª elección en el cólico
+La combinación de fiebre y obstrucción es una emergencia. El pus queda a presión y pasa a la sangre. Hay que destapar primero, y sacar la piedra después. ~ Fiebre + obstrucción: drenar ya
 == De qué son | ["bars",[["Oxalato de calcio",75,"75 %"],["Fosfato de calcio",15,"15 %"],["Ácido úrico",8,"8 %"],["Estruvita",2,"1 %"],["Cistina",1,"<1 %"]]]
 Hombre joven, cólico y elimina piedritas: oxalato de calcio. ~ Oxalato de calcio: 75 % ~ Conarem 2022 y 2023
 El de ácido úrico se forma con orina ácida: pH de cinco coma cinco o menos. ~ Ácido úrico: pH ≤5,5 ~ Conarem Sub 2023

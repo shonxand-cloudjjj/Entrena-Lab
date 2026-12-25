@@ -15,9 +15,14 @@ Si no lesionó al paciente, es un cuasi error. ~ Cuasi error: sin lesión ~ Cona
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🧬 | Cómo nace un cáncer
-== De qué hablamos | ["steps", ["Lo que aprende la célula", "In situ o invasor", "Las causas", "Paso a paso", "Por dónde se va"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Lo que aprende la célula", "In situ o invasor", "Las causas", "Paso a paso", "Por dónde se va"]]
 Un cáncer empieza cuando una célula acumula errores en sus genes y deja de obedecer las órdenes del cuerpo. Se multiplica cuando no debe, no se muere cuando le toca, e invade a sus vecinas. ~ Cáncer: una célula que deja de obedecer
 Vemos qué capacidades gana en el camino, qué la provoca, y por dónde viaja para dar metástasis.
+== Entenderlo a fondo | ["steps", ["Se daña un gen", "La célula crece de más", "Pierde los frenos", "Consigue vasos", "Invade y viaja"]]
+En la célula hay aceleradores y frenos. Los oncogenes son un acelerador trabado: alcanza con que falle una copia. ~ Oncogén: basta una copia
+Los genes supresores son los frenos, y vienen dos. Tienen que fallar los dos. El más importante es el P cincuenta y tres, que falla en la mitad de los cánceres. ~ Supresor: fallan las dos copias; p53
+Por eso el cáncer es una enfermedad de la edad: hacen falta años para juntar todos esos errores. ~ Acumulación de mutaciones: años
+Lo que separa a uno in situ de uno invasor es la membrana basal. Mientras no la atraviesa no puede dar metástasis, y sacarlo lo cura. ~ Membrana basal: in situ o invasor
 == Lo que aprende la célula | ["cards",[["♾️","Se copia sin fin"],["🙉","No escucha los frenos"],["💀","No se muere"],["🩸","Hace vasos nuevos"],["🚀","Invade y viaja"],["🥷","Esquiva defensas"]]]
 Una sola célula junta mutaciones y se vuelve cada vez más agresiva. ~ Progresión clonal
 Oncogén es un acelerador trabado. Supresor es un freno roto. ~ Oncogén: acelera · Supresor: freno perdido
@@ -38,9 +43,14 @@ Del colon, al hígado, por la vena porta. ~ Colon: hígado por la porta
 El cáncer de mama y el de próstata suelen dar metástasis en los huesos. ~ Mama y próstata: hueso
 
 # 👨‍👩‍👧 | Cáncer que se hereda
-== De qué hablamos | ["steps", ["¿Cuándo sospechar?", "Gen por gen", "Lynch y RET", "Un caso para pensar", "Cuándo operar antes"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "¿Cuándo sospechar?", "Gen por gen", "Lynch y RET", "Un caso para pensar", "Cuándo operar antes"]]
 La mayoría de los cánceres aparecen por azar con los años. Pero en algunas familias se hereda un gen ya dañado, y por eso el cáncer aparece antes y en varios parientes. ~ Cáncer hereditario: nace con el gen roto
 Vemos qué te hace sospecharlo, qué gen corresponde a cada síndrome, y cuándo conviene operar antes de que aparezca.
+== Entenderlo a fondo | ["steps", ["Hereda una copia dañada", "Todas sus células la tienen", "Falla la segunda", "Cáncer joven y repetido"]]
+El que hereda el gen no hereda el cáncer, sino el riesgo. Le falta un solo paso para enfermarse, cuando al resto le faltan dos. ~ Se hereda el riesgo: teoría de los 2 golpes
+Por eso le aparece joven, en los dos lados, o en más de un órgano. Si ves cáncer de mama a los treinta y cinco, preguntá por la familia. ~ Joven, bilateral, múltiple
+Se estudia primero al familiar que está enfermo. Si a él no se le encuentra la mutación, estudiar a los sanos no aporta. ~ Testear primero al afectado
+Saberlo sirve para actuar: empezar los controles antes, o sacar el órgano antes de que aparezca, como la tiroides en el M E N dos. ~ Controles antes o cirugía preventiva
 == ¿Cuándo sospechar? | ["cards",[["👶","Muy joven"],["↔️","En los dos lados"],["🔢","Varios tumores"],["👨","Mama en un varón"],["👨‍👩‍👧","Repetido en la familia"]]]
 Joven, bilateral, múltiple o repetido en la familia. ~ Joven, bilateral, múltiple, familiar
 == Gen por gen | ["scale",[["bad","p53","Li-Fraumeni: sarcoma, mama, cerebro"],["bad","BRCA1 y 2","mama y ovario; BRCA2: mama en varón"],["bad","APC","miles de pólipos en la adolescencia"],["bad","PTEN","Cowden: hamartomas, tiroides, mama"]]]
@@ -58,9 +68,14 @@ En estos síndromes se opera antes de que aparezca. ~ Cirugía profiláctica
 En el M E N dos, primero descartá feocromocitoma. Si no, la anestesia lo mata. ~ MEN 2: feocromocitoma primero
 
 # 🔎 | Biopsia, TNM y marcadores
-== De qué hablamos | ["steps", ["La biopsia", "TNM", "Marcadores", "Nódulo pulmonar", "Un caso para pensar", "Y 2 temas más"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "La biopsia", "TNM", "Marcadores", "Nódulo pulmonar", "Y 3 temas más"]]
 Antes de tratar un cáncer hay que contestar dos preguntas: qué es exactamente, y hasta dónde llegó. La primera la responde la biopsia, y la segunda, la estadificación. ~ Biopsia: qué es · TNM: hasta dónde llegó
 Vemos cómo se toma bien una biopsia, qué significan las letras T, N y M, y para qué sirven de verdad los marcadores en la sangre.
+== Entenderlo a fondo | ["steps", ["Biopsia: el nombre", "Imagen: el tamaño", "Ganglios", "Metástasis", "Estadio y tratamiento"]]
+El orden importa. Primero se sabe qué es, después hasta dónde llegó, y recién ahí se decide. Operar antes de estadificar puede ser operar de más. ~ Diagnóstico → estadio → tratamiento
+La aguja fina saca células sueltas. La aguja gruesa saca un cilindro de tejido, y permite ver si invade. ~ Fina: células · Gruesa: tejido
+El trayecto de la biopsia tiene que quedar dentro de lo que se va a sacar después, porque la aguja puede sembrar células. Eso es crítico en los sarcomas. ~ Biopsiar en la línea de la futura cirugía
+Los marcadores no sirven para diagnosticar, porque suben también en enfermedades benignas. Sirven para ver si el tratamiento funciona y si el tumor vuelve. ~ Marcadores: seguimiento, no diagnóstico
 == La biopsia | ["scale",[["ok","Aguja fina","rápida, pero no muestra la arquitectura"],["warn","Incisional","saca un pedazo: lesiones grandes"],["ok","Escisional","saca todo con margen"]]]
 Ningún cáncer se confirma sin una biopsia: es la que da el diagnóstico definitivo. ~ Diagnóstico definitivo: biopsia
 En tiroides, la punción se informa con Bethesda, seis grupos. ~ Tiroides: PAAF, criterios de Bethesda ~ Conarem 2024
@@ -85,9 +100,14 @@ El trayecto de la biopsia tiene que salir después con la pieza. Pensalo antes. 
 Melanoma: nunca lo raspes, porque perdés la profundidad. ~ Melanoma: escisional, mide el Breslow
 
 # 💊 | Tratar el cáncer
-== De qué hablamos | ["steps", ["Las piezas", "Los quimios", "Prevenir", "Toxicidad con nombre", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las piezas", "Los quimios", "Prevenir", "Toxicidad con nombre", "Un caso para pensar"]]
 Para tratar un cáncer hay herramientas que actúan en un lugar, como la cirugía y la radioterapia, y otras que llegan a todo el cuerpo, como la quimioterapia. ~ Local: cirugía y radio · Todo el cuerpo: remedios
 Vemos cómo se combinan, qué efecto malo tiene cada quimioterápico, que es lo que más preguntan, y qué cánceres se pueden prevenir.
+== Entenderlo a fondo | ["steps", ["Cirugía saca lo que se ve", "Radio quema la zona", "Quimio llega a todo el cuerpo", "Biológicos: a un blanco"]]
+La quimio mata a las células que se dividen rápido, sean malas o buenas. Por eso se cae el pelo, baja la médula y aparecen llagas en la boca. ~ Afecta pelo, médula y mucosas
+Los glóbulos blancos llegan al punto más bajo entre los siete y catorce días. Si tiene fiebre en esos días, es una emergencia. ~ Punto más bajo: días 7–14
+Dar quimio antes de operar achica el tumor, y además te muestra si ese remedio le hace efecto. ~ Neoadyuvancia: achica y prueba la respuesta
+Darla después busca eliminar las células que no se ven, y que serían las que causan la recaída. ~ Adyuvancia: enfermedad microscópica
 == Las piezas | ["scale",[["ok","Cirugía y radio","control local"],["ok","Quimio, hormonas, inmuno","control a distancia"],["warn","Neoadyuvante","antes de operar"],["warn","Adyuvante","después de operar"]]]
 Cirugía y radio, para lo local. Lo sistémico, para lo que viajó. ~ Local: cirugía, radio · Sistémico: quimio
 El tratamiento neoadyuvante se da antes de operar, y el adyuvante, después. ~ Neo: antes · Adyuvante: después
@@ -107,9 +127,14 @@ Cultivos y antibiótico contra Pseudomonas en la primera hora. ~ Antipseudomonas
 El antibiótico tiene que cubrir Pseudomonas: piperacilina tazobactam o cefepima. ~ Pip-tazo o cefepima
 
 # 🛡️ | Rechazo
-== De qué hablamos | ["steps", ["El reloj", "Hiperagudo", "Agudo y crónico", "Las palabras", "Un caso para pensar", "Cómo evitarlo"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El reloj", "Hiperagudo", "Agudo y crónico", "Y 2 temas más", "Cómo evitarlo"]]
 Cuando se trasplanta un órgano, las defensas del paciente lo reconocen como extraño y lo atacan. Eso es el rechazo. ~ Rechazo: la defensa ataca al órgano nuevo
 Hay tres tipos, y se separan por el tiempo que pasó desde la operación: minutos, semanas o años. Cada uno tiene un mecanismo distinto, y por eso un tratamiento distinto.
+== Entenderlo a fondo | ["steps", ["El cuerpo ve un tejido extraño", "Anticuerpos ya formados: minutos", "Linfocitos: semanas", "Daño lento: años"]]
+Cada persona tiene unas etiquetas en sus células, el sistema HLA. Cuanto más parecidas sean las del donante, menos rechazo hay. ~ HLA: compatibilidad
+El hiperagudo ocurre porque el paciente ya tenía anticuerpos, por transfusiones, embarazos u otro trasplante. El órgano se pone azul en la mesa, y hay que sacarlo. ~ Hiperagudo: anticuerpos previos, sin tratamiento
+El agudo lo hacen sobre todo los linfocitos T, y responde bien a dosis altas de corticoide. Por eso hay que detectarlo temprano. ~ Agudo: linfocitos T, tratable
+El crónico es una cicatriz lenta de los vasos del órgano, y no tiene tratamiento. Es la razón por la que un trasplante no dura para siempre. ~ Crónico: fibrosis, irreversible
 == El reloj | ["time",[["Minutos a horas","hiperagudo"],["Días a semanas","agudo: el más común"],["Después, lento","crónico: fibrosis"]]]
 Para saber qué tipo de rechazo es, fijate cuánto tiempo pasó desde el trasplante. ~ Hiperagudo, agudo, crónico
 == Hiperagudo | ["steps",["Anticuerpos que ya estaban","Activan el complemento","Coagulación intravascular","El injerto se necrosa"]]
@@ -130,9 +155,14 @@ Gracias a esa prueba previa, el rechazo hiperagudo casi desapareció. ~ Previene
 Injerto contra huésped es al revés: las células del donante atacan. Típico de médula ósea. ~ Injerto contra huésped: médula ósea
 
 # 💊 | Inmunosupresores e infecciones
-== De qué hablamos | ["steps", ["Cada uno con su problema", "Las infecciones", "Los cánceres", "Un caso para pensar", "Interacciones"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cada uno con su problema", "Las infecciones", "Los cánceres", "Un caso para pensar", "Interacciones"]]
 Para que no haya rechazo, el trasplantado toma remedios que bajan las defensas toda la vida. El precio son las infecciones, algunos cánceres, y el daño que hace cada remedio. ~ Bajar la defensa evita el rechazo, pero trae infecciones
 Vemos el efecto típico de cada uno, y qué infección esperar según los meses que pasaron.
+== Entenderlo a fondo | ["steps", ["Se apagan los linfocitos T", "No hay rechazo", "Tampoco defensa", "Virus, hongos y tumores"]]
+El tacrolimus y la ciclosporina bloquean la señal que activa al linfocito. Los dos dañan el riñón, y por eso se mide su nivel en la sangre. ~ Inhibidores de calcineurina: nefrotóxicos
+El micofenolato y la azatioprina no lo dejan multiplicarse, y por eso bajan los glóbulos blancos. ~ Antiproliferativos: leucopenia
+Las infecciones siguen un calendario. En el primer mes son las de cualquier operado. Entre el primero y el sexto aparecen las raras, porque ahí está la mayor inmunosupresión. ~ 1.er mes: hospitalarias · 1–6 meses: oportunistas
+Cuidado con lo que se agrega. Muchos antibióticos y antifúngicos cambian el nivel del tacrolimus, y pueden intoxicarlo o hacerle perder el órgano. ~ Interacciones: macrólidos, azoles, rifampicina
 == Cada uno con su problema | ["scale",[["warn","Tacrolimus","diabetes nueva, riñón"],["warn","Ciclosporina","riñón, potasio alto"],["warn","Micofenolato","diarrea; teratógeno"],["warn","Azatioprina","médula; cuidado con alopurinol"],["warn","Sirolimus","triglicéridos"]]]
 Los inhibidores de calcineurina, tacrolimus y ciclosporina, dañan el riñón. ~ Calcineurina: nefrotóxicos
 Si quiere embarazarse, azatioprina en lugar de micofenolato. ~ Embarazo: azatioprina, no micofenolato
@@ -152,9 +182,14 @@ Un azol lo intoxica. La rifampicina lo hace rechazar. ~ Azoles: toxicidad · Rif
 Y un paciente sin defensas no puede recibir vacunas de virus vivos. ~ Sin vacunas vivas
 
 # 🫘 | Órgano por órgano
-== De qué hablamos | ["steps", ["Riñón", "Hígado", "Los otros", "A quién le toca el hígado", "Muerte encefálica"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Riñón", "Hígado", "Los otros", "A quién le toca el hígado", "Muerte encefálica"]]
 Cada órgano que se trasplanta tiene sus propias reglas: dónde se coloca, quién lo necesita, y a quién le toca primero. ~ Cada trasplante tiene su lógica
 Empezamos por el riñón, que es el más frecuente, seguimos con el hígado, y terminamos con cómo se declara la muerte encefálica de un donante.
+== Entenderlo a fondo | ["steps", ["¿Quién lo necesita más?", "¿Es compatible?", "Se saca y se enfría", "Se conecta", "Se controla de por vida"]]
+El riñón nuevo se coloca abajo, en la fosa ilíaca, y los viejos suelen dejarse. Ahí es más fácil conectarlo y biopsiarlo. ~ Riñón: fosa ilíaca, sin sacar los propios
+El hígado se le da primero al que está más grave, y eso lo mide el puntaje MELD, con la bilirrubina, la creatinina y la coagulación. ~ MELD: prioriza al más grave
+El tiempo sin sangre es crítico. El corazón y el pulmón aguantan unas cuatro a seis horas, y el riñón más de un día. ~ Isquemia fría: corazón 4–6 h · riñón 24–36 h
+En la muerte encefálica, el cerebro y el tronco dejaron de funcionar para siempre. Antes de declararla hay que descartar frío, sedantes y problemas metabólicos, que la imitan. ~ Descartar hipotermia, fármacos y alteraciones metabólicas
 == Riñón | ["scale",[["ok","Dónde","fosa ilíaca derecha"],["bad","No","infección activa, cáncer activo, drogas"],["ok","Sí se puede","VIH controlado, CD4 >200; hepatitis crónica"]]]
 Va en la fosa ilíaca derecha, y no se saca el propio. ~ Fosa ilíaca derecha
 Se vigila por la orina. Si se corta de golpe, pensá en trombosis. ~ Diuresis que cae: trombosis
@@ -175,9 +210,14 @@ Prueba de apnea: sin respirador, sube el dióxido de carbono y no respira. ~ Apn
 Los reflejos de la médula pueden estar, y no la descartan. ~ Reflejos medulares: no la excluyen
 
 # ✅ | Seguridad del paciente
-== De qué hablamos | ["steps", ["Las palabras del examen", "La lista de la OMS", "Nunca debería pasar", "Un caso para pensar", "Queso suizo"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las palabras del examen", "La lista de la OMS", "Nunca debería pasar", "Un caso para pensar", "Queso suizo"]]
 En cirugía, muchos daños no vienen de la enfermedad sino de errores: operar el lado equivocado, olvidar una gasa, dar un remedio mal. Y la mayoría se puede evitar. ~ La mayoría de los errores son del sistema
 La idea central es que no se busca un culpable, sino la falla del sistema. Vemos las definiciones exactas y la lista de verificación de la O M S.
+== Entenderlo a fondo | ["steps", ["Hay varias barreras", "Cada una tiene agujeros", "Si se alinean", "El error llega al paciente"]]
+El modelo se llama queso suizo. Cada control es una feta con agujeros. El daño ocurre cuando todos los agujeros quedan en línea. ~ Queso suizo de Reason
+Por eso, castigar al último de la cadena no sirve. Mañana otra persona cometerá el mismo error. Lo que sirve es agregar o mejorar una barrera. ~ Corregir el sistema, no culpar
+La lista de verificación tiene tres momentos: antes de la anestesia, antes de cortar y antes de salir del quirófano. Tarda minutos, y bajó la mortalidad. ~ 3 momentos: entrada, pausa, salida
+Y cuando algo sale mal, al paciente se le dice la verdad, se le pide disculpas, y se le explica qué se va a hacer. ~ Comunicar el error con honestidad
 == Las palabras del examen | ["scale",[["ok","Cuasi error","casi pasa, no lesionó"],["warn","Evento adverso","lesión por el tratamiento, no por la enfermedad"],["bad","Negligencia","por debajo del estándar"],["bad","Centinela","muerte o daño grave inesperado"]]]
 Cuasi error: no hubo lesión. Sirve para arreglar el sistema antes de que pase. ~ Cuasi error ~ Conarem 2025
 La causa más frecuente de los centinelas son los factores humanos. ~ Centinela: factores humanos ~ Conarem Sub 2024
@@ -195,9 +235,14 @@ Por eso se arregla el sistema, no se busca al culpable. ~ Enfoque en el sistema
 Repetir en voz alta la orden evita muchos errores. ~ Comunicación en circuito cerrado
 
 # ⚠️ | Complicaciones que tenés que conocer
-== De qué hablamos | ["steps", ["Procedimientos", "Nervios y tiroides", "En la sala", "Temperatura", "Fiebre después de operar", "Y 2 temas más"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Procedimientos", "Nervios y tiroides", "En la sala", "Temperatura", "Y 3 temas más"]]
 Toda operación y todo procedimiento pueden complicarse. Lo que cambia el resultado es darse cuenta temprano, y para eso hay que saber qué esperar y en qué momento. ~ Complicaciones: saber cuándo esperarlas
 Vemos las de las vías y las punciones, las del cuello, la fiebre después de operar, y qué pasa al volver a alimentar a un desnutrido.
+== Entenderlo a fondo | ["steps", ["Operación", "Primeras horas: sangrado, vía aérea", "Días: pulmón, orina, herida", "Semana: absceso, trombosis"]]
+Cada complicación tiene su día, porque cada una necesita un tiempo para formarse. Un absceso no puede aparecer el primer día. ~ Cada complicación tiene su tiempo
+El primer día, la fiebre suele ser la propia reacción a la cirugía. No hace falta antibiótico, pero sí examinarlo. ~ Día 1: respuesta inflamatoria
+Un paciente operado con el pulso rápido y sin explicación está avisando algo: sangrado, una fuga, un coágulo o un infarto. No lo atribuyas al dolor sin buscar. ~ Taquicardia persistente: buscar la causa
+Después de una cirugía de cuello, la hinchazón con dificultad para respirar se abre en la cama. Esperar al quirófano puede costarle la vida. ~ Hematoma cervical: abrir en la cama
 == Procedimientos | ["scale",[["warn","Vía central","neumotórax: placa siempre"],["bad","Traqueostomía","fístula con el tronco braquiocefálico"],["bad","Endoscopia","perforación"],["warn","Contraste","hidratar antes y después"]]]
 Después de una vía central, radiografía de tórax, tenga o no síntomas. ~ Vía central: Rx de tórax siempre
 == Nervios y tiroides | ["cards",[["🗣️","Tiroides: laríngeo recurrente"],["🙂","Parótida: facial"],["🖐️","Tiroides: calcio bajo"]]]

@@ -17,9 +17,14 @@ Hasta cuatro centímetros con pocos ganglios, cirugía conservadora. ~ ≤4 cm, 
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🔭 | Laparoscopia
-== De qué hablamos | ["steps", ["Por qué se infla", "Lo que le hace al cuerpo", "Dos sustos", "Entrar sin lastimar", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por qué se infla", "Lo que le hace al cuerpo", "Dos sustos", "Entrar sin lastimar", "Un caso para pensar"]]
 La laparoscopia es operar por agujeros pequeños, con una cámara. Para tener lugar donde trabajar, se infla el abdomen con dióxido de carbono. ~ Laparoscopia: operar por agujeros chicos
 Ese gas a presión cambia la circulación y la respiración del paciente. Entender eso explica casi todas sus complicaciones.
+== Entenderlo a fondo | ["steps", ["Se infla con CO₂", "Sube la presión del abdomen", "Se aplastan las venas", "El diafragma sube", "Vuelve menos sangre"]]
+Se usa dióxido de carbono porque no se prende fuego con el bisturí eléctrico, y porque se disuelve rápido en la sangre si entra a un vaso. ~ CO₂: no inflamable, muy soluble
+Ese gas se absorbe y vuelve ácida la sangre. El anestesista lo compensa haciendo respirar más al paciente. ~ Hipercapnia: ventilar más
+La presión se mantiene por debajo de quince. Si sube más, aplasta la vena cava, vuelve menos sangre, y cae el gasto del corazón. ~ Presión: 12–15 mmHg
+El dolor de hombro de después no es del hombro: es el gas que quedó irritando el diafragma. Se va en un par de días. ~ Dolor de hombro: irritación del frénico
 == Por qué se infla | ["steps",["CO₂: se absorbe rápido y no se prende fuego","Presión de 12–15 mmHg","Ver y trabajar","Al final se saca el gas"]]
 Se usa dióxido de carbono porque se disuelve bien. Si una burbuja va a la sangre, es menos peligrosa. ~ CO₂: soluble y no inflamable
 El aire no sirve, porque el nitrógeno casi no se absorbe. ~ Aire: nitrógeno poco soluble
@@ -39,9 +44,14 @@ Lo primero que hay que hacer es sacar el gas del abdomen. ~ 1.º desinflar
 Atropina, y cuando se recupera, inflar despacio y con menos presión. ~ Atropina; reinflar lento a menor presión
 
 # 🧴 | Piel que se despega y piel que se infecta
-== De qué hablamos | ["steps", ["Stevens Johnson", "Tratarlo", "Infecciones, de afuera hacia adentro", "Mordeduras", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Stevens Johnson", "Tratarlo", "Infecciones, de afuera hacia adentro", "Mordeduras", "Un caso para pensar"]]
 Acá vemos dos grupos distintos. En el primero, la piel se despega en láminas como una quemadura, casi siempre por un remedio. En el segundo, la piel se infecta. ~ Piel: se despega por un remedio o se infecta
 En las infecciones lo importante es la profundidad: cuanto más abajo, más grave. Al final vemos las mordeduras.
+== Entenderlo a fondo | ["steps", ["Llega el remedio", "Los linfocitos atacan la piel", "Mueren sus células", "La capa de arriba se despega", "Pierde líquido e infecta"]]
+En el Stevens Johnson, las defensas matan a las células de la piel, y la capa superior se desprende como una hoja mojada. Aparece una a tres semanas después de empezar el remedio. ~ 1–3 semanas después del fármaco
+Los culpables más comunes son los antiepilépticos, las sulfas y el alopurinol. Lo que más mejora el pronóstico es suspenderlo rápido. ~ Anticonvulsivantes, sulfas, alopurinol
+Es una quemadura desde adentro. También toma la boca, los ojos y los genitales, y por eso tiene que verlo un oftalmólogo desde el principio. ~ Mucosas: oftalmólogo precoz
+En las infecciones, cuanto más superficial, mejor se ve el borde. La erisipela lo tiene marcado. La celulitis, que es más profunda, lo tiene borroso. ~ Erisipela: borde neto · Celulitis: difuso
 == Stevens Johnson | ["bars",[["SJS",10,"<10 %"],["Intermedio",22,"10–30 %"],["NET",35,">30 %"]]]
 Es la misma enfermedad. Cambia cuánta piel se pierde. ~ <10 % SJS · >30 % NET
 Empieza hasta ocho semanas después de un fármaco nuevo. ~ Hasta 8 semanas del fármaco
@@ -65,9 +75,14 @@ No esperes la imagen. Se diagnostica abriendo. ~ Exploración quirúrgica inmedi
 Desbridar todo, y antibiótico amplio con clindamicina, que frena la toxina. ~ Clindamicina: inhibe toxinas
 
 # 🦋 | Lesiones benignas de la piel
-== De qué hablamos | ["steps", ["Bultos comunes", "Las que avisan", "Úlceras raras", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Bultos comunes", "Las que avisan", "Úlceras raras", "Un caso para pensar"]]
 La mayoría de los bultos de la piel son benignos y no necesitan nada. Pero algunas lesiones son un aviso de que puede aparecer un cáncer, y otras indican una enfermedad interna. ~ Bultos y manchas: la mayoría son buenos
 Vemos cómo reconocer las comunes, y cuáles hay que biopsiar o sacar.
+== Entenderlo a fondo | ["steps", ["¿Es nuevo?", "¿Cambia?", "¿Se mueve?", "¿Sangra o no cierra?", "Biopsiar lo dudoso"]]
+Un bulto blando, que se mueve y no cambia hace años, casi siempre es un lipoma. Si tiene un puntito negro en el centro, es un quiste epidérmico. ~ Punto central: quiste epidérmico
+El quiste se saca entero, con su cápsula. Si la dejás, vuelve. Y si está infectado, primero se drena, y se saca más adelante. ~ Sacar con la cápsula; infectado: drenar
+La queratosis actínica es una mancha áspera en la piel que tomó mucho sol. Se siente mejor con el dedo de lo que se ve, y puede transformarse en un cáncer. ~ Queratosis actínica: premaligna
+Toda úlcera que no cierra en semanas, sobre todo encima de una cicatriz vieja, tiene que biopsiarse. Eso se llama úlcera de Marjolin. ~ Marjolin: carcinoma sobre cicatriz
 == Bultos comunes | ["scale",[["ok","Quiste epidermoide","puntito negro en el centro; el más común"],["ok","Lipoma","blando, se mueve; tumor subcutáneo más común"],["ok","Hemangioma","bebé: crece y se va solo"]]]
 Quiste: tiene un poro. Hay que sacarlo con la cápsula, o vuelve. ~ Quiste epidermoide: extirpar con cápsula
 Lipoma mayor de cinco centímetros, duro o que crece rápido: descartar sarcoma. ~ >5 cm o profundo: RM, descartar liposarcoma
@@ -84,9 +99,14 @@ Empeoró al operarla: eso se llama patergia. ~ Patergia: empeora con el trauma
 Pioderma gangrenoso: corticoides, y tratar la colitis. ~ Pioderma gangrenoso: inmunosupresión
 
 # ☀️ | Cáncer de piel
-== De qué hablamos | ["steps", ["Los dos comunes", "Melanoma", "Lo que decide", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los dos comunes", "Melanoma", "Lo que decide", "Un caso para pensar"]]
 El cáncer de piel es el más frecuente de todos, y el sol es el principal culpable. Hay tres tipos: dos son comunes y casi nunca matan, y el tercero, el melanoma, es raro pero muy agresivo. ~ Basocelular, espinocelular y melanoma
 Vemos cómo se ve cada uno, en qué parte de la cara aparece, y por qué en el melanoma todo depende de los milímetros de profundidad.
+== Entenderlo a fondo | ["steps", ["El sol daña el ADN", "Años después aparece", "Basocelular: crece en el lugar", "Espinocelular: a los ganglios", "Melanoma: a todo el cuerpo"]]
+El basocelular casi nunca da metástasis, pero si se lo deja destruye lo que tiene al lado, como la nariz o el párpado. ~ Basocelular: destruye localmente
+El espinocelular puede ir a los ganglios. Preocupan más los del labio, la oreja, y los de pacientes trasplantados. ~ Espinocelular: labio, oreja, trasplantados
+El melanoma nace de las células que dan color. Crece primero hacia los costados, y en esa etapa se cura sacándolo. Después crece hacia abajo, y ahí encuentra los vasos. ~ Fase horizontal: curable · Vertical: metastatiza
+Por eso, los milímetros de profundidad deciden todo, y por eso no se lo afeita: se saca completo, para poder medirlo. ~ Biopsia: extirpar entero, no rasurar
 == Los dos comunes | ["scale",[["warn","Basocelular","el más común; perla con vasitos; no viaja"],["bad","Espinocelular","costra que sangra; puede viajar"]]]
 Labio de arriba y párpado: basocelular. Labio de abajo: espinocelular. ~ Labio superior: basocelular · Inferior: espinocelular
 El más frecuente es el nodular: una bolita rosada y brillante, como una perla. ~ Nodular: pápula rosada perlada ~ Conarem 2024 y 2026
@@ -106,9 +126,14 @@ Raspar te hace perder el grosor, que es el dato más importante. ~ No afeitar: s
 Con el resultado se amplía el margen y se decide el centinela. ~ Después: ampliar + centinela
 
 # 🌸 | Mama benigna
-== De qué hablamos | ["steps", ["Por edad", "Lo que sale del pezón", "Infecciones", "Riesgo según la biopsia", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por edad", "Lo que sale del pezón", "Infecciones", "Riesgo según la biopsia", "Un caso para pensar"]]
 La mayoría de las mujeres que consultan por un bulto en la mama no tienen cáncer. Aun así, hay que saber demostrarlo. ~ Bulto en la mama: casi siempre benigno
 La edad ya orienta mucho. Vemos qué es más probable en cada década, qué significa que salga líquido del pezón, y qué lesiones aumentan el riesgo a futuro.
+== Entenderlo a fondo | ["steps", ["Hormonas cada mes", "El tejido crece y se achica", "Quedan quistes y bultos", "Duele antes de la regla"]]
+La mama cambia con cada ciclo. Por eso conviene examinarla una semana después de la regla, cuando está más blanda y menos dolorida. ~ Examinar después de la menstruación
+Un dolor en las dos mamas, que aparece antes de la regla y se va después, es hormonal, y casi nunca es cáncer. ~ Dolor cíclico bilateral: benigno
+Del líquido por el pezón importan tres cosas: que salga solo, de un solo lado y de un solo conducto. Si tiene sangre, la causa más común es un papiloma, pero hay que estudiarlo. ~ Preocupa: espontáneo, unilateral, un conducto
+En una mujer joven se empieza con ecografía, porque la mama es densa y en la mamografía se ve todo blanco. ~ <30 años: ecografía
 == Por edad | ["time",[["15–25","fibroadenoma: se escapa entre los dedos"],["25–40","quistes, dolor con la regla"],["35–55","ectasia, papiloma"],["Más de 50","pensá en cáncer"]]]
 La edad de la mujer ya te orienta sobre qué es lo más probable. ~ Edad: orienta el diagnóstico
 En una mujer joven, un bulto firme, que se mueve y no duele es un fibroadenoma. ~ Fibroadenoma: 15–25 años
@@ -132,9 +157,14 @@ Si es típico, se controla en seis meses. ~ Típico: control
 Si crece, duele o ella lo quiere, se saca. ~ Crece o preocupa: extirpar
 
 # 🎀 | Cáncer de mama: riesgo y diagnóstico
-== De qué hablamos | ["steps", ["Quién tiene más riesgo", "BRCA", "Triple prueba", "BI-RADS", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Quién tiene más riesgo", "BRCA", "Triple prueba", "BI-RADS", "Un caso para pensar"]]
 El cáncer de mama es el más frecuente en la mujer. El riesgo sube con la edad, con los años de estrógeno y con ciertos genes heredados. ~ Riesgo y diagnóstico del cáncer de mama
 Vemos quién tiene más riesgo, y cómo se estudia un nódulo combinando tres cosas: el examen, la imagen y la biopsia.
+== Entenderlo a fondo | ["steps", ["Más años de estrógeno", "Más divisiones", "Más errores", "Aparece un tumor", "Mamografía antes que la mano"]]
+Todo lo que alarga la exposición al estrógeno aumenta el riesgo: empezar a menstruar temprano, terminar tarde, no tener hijos o tenerlos de grande. ~ Más años de estrógeno: más riesgo
+La mayoría de las mujeres con cáncer de mama no tienen ningún familiar enfermo. Que no haya antecedentes no la protege. ~ 85–90 %: sin herencia
+La triple prueba es comparar el examen, la imagen y la biopsia. Si las tres dicen lo mismo, estás seguro. Si una no coincide, hay que seguir buscando. ~ Si no coinciden: seguir estudiando
+Un nódulo que se palpa y no aparece en la mamografía igual se biopsia. Una mamografía normal no descarta un bulto que estás tocando. ~ Masa palpable + mamografía normal: biopsiar
 == Quién tiene más riesgo | ["cards",[["👵","Edad"],["👨‍👩‍👧","Familia, BRCA"],["⏳","Regla temprana, menopausia tardía"],["🚫👶","Sin hijos o tarde"],["☢️","Radiación en el tórax"],["🍷","Alcohol, obesidad"]]]
 Cuantos más años con estrógeno, más riesgo. ~ Más exposición a estrógenos
 Lo que más pesa es ser mujer y la edad. ~ Mayor riesgo: sexo y edad
@@ -155,9 +185,14 @@ El cursillo escribe «márgenes más definidos». Tiene que ser mal definidos. ~
 Se piden una mamografía y una ecografía, y se hace la biopsia con aguja gruesa. ~ Mamografía + eco + aguja gruesa
 
 # 🔬 | Los tipos de cáncer de mama
-== De qué hablamos | ["steps", ["In situ", "Invasores", "Los que engañan", "El apellido"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "In situ", "Invasores", "Los que engañan", "El apellido"]]
 Dentro de la mama, un cáncer puede nacer en los conductos o en los lobulillos. Mientras no atraviesa la pared se llama in situ. Cuando la atraviesa, es invasor y puede dar metástasis. ~ In situ: adentro del conducto · Invasor: salió
 Además de la forma, hoy importa su biología: si tiene receptores de hormonas o de HER dos. Eso decide el tratamiento.
+== Entenderlo a fondo | ["steps", ["Nace en el conducto", "Crece adentro: in situ", "Rompe la pared: invasor", "Va a la axila", "Hueso, pulmón, hígado"]]
+El ductal in situ todavía no puede dar metástasis, pero si se lo deja, puede volverse invasor. Por eso se saca. ~ DCIS: precursor, se trata
+El lobulillar in situ es distinto. No es tanto un cáncer que va a crecer ahí, sino un aviso de que las dos mamas tienen más riesgo. ~ LCIS: marcador de riesgo bilateral
+El inflamatorio engaña porque parece una mastitis: la mama está roja, caliente, y con la piel como cáscara de naranja. Si no mejora con antibióticos, hay que biopsiar la piel. ~ Inflamatorio: biopsia de piel
+Los receptores son cerraduras. Si el tumor las tiene, hay una llave para atacarlo. El triple negativo no tiene ninguna, y por eso es más difícil. ~ Triple negativo: solo quimio e inmunoterapia
 == In situ | ["scale",[["warn","Lobulillar","casualidad, en las dos mamas; marca riesgo"],["bad","Ductal","microcalcificaciones; es precursor"]]]
 El lobulillar avisa que hay riesgo, en cualquiera de las dos. ~ LCIS: marcador, bilateral
 Solo existe en la mujer, porque el varón no tiene lobulillos. ~ LCIS: solo en la mujer ~ Conarem 2022
@@ -176,9 +211,14 @@ Esos receptores son los que deciden qué tratamiento recibe la paciente. ~ Defin
 Lo que más pronostica son los ganglios de la axila. ~ Pronóstico: ganglios axilares
 
 # 🔪 | Tratar el cáncer de mama
-== De qué hablamos | ["steps", ["Conservar o sacar", "La axila", "Radical modificada", "Remedios", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Conservar o sacar", "La axila", "Radical modificada", "Remedios", "Un caso para pensar"]]
 El tratamiento del cáncer de mama tiene tres partes: el tumor, los ganglios de la axila, y el resto del cuerpo, donde puede haber células que no se ven. ~ Mama: tratar el tumor, la axila y el cuerpo
 Vemos cuándo se puede conservar la mama, qué es el ganglio centinela, y qué remedio corresponde a cada tipo de tumor.
+== Entenderlo a fondo | ["steps", ["Sacar el tumor", "Mirar el primer ganglio", "Radio si queda mama", "Remedio según receptores", "Control por años"]]
+Sacar solo el tumor y dar radioterapia cura igual que sacar toda la mama. Está demostrado con décadas de seguimiento. ~ Conservar + radio = misma supervivencia
+El ganglio centinela es el primero al que llega la linfa de la mama. Si ese está limpio, los demás casi seguro también, y se evita vaciar la axila. ~ Centinela negativo: no vaciar la axila
+Eso importa, porque vaciar la axila puede dejar el brazo hinchado para toda la vida. ~ Vaciamiento: linfedema
+El tamoxifeno tapa el receptor de estrógeno, y sirve antes y después de la menopausia. Los inhibidores de la aromatasa solo sirven después, porque antes el ovario sigue fabricando. ~ Tamoxifeno: cualquier edad · Aromatasa: posmenopausia
 == Conservar o sacar | ["scale",[["ok","Conservadora + radio","hasta 4 cm, N0 o N1: vive igual"],["warn","Mastectomía","multicéntrico, no puede irradiarse"]]]
 Sacar solo el tumor, más radioterapia, da la misma vida que sacar toda la mama. ~ Misma supervivencia
 Hasta cuatro centímetros y pocos ganglios: conservadora. ~ ≤4 cm, N0–N1 ~ FCM-UNA 2022 y 2025
@@ -202,9 +242,14 @@ H E R dos positivo y más de dos centímetros: quimio con trastuzumab antes de o
 Y después, hormonas cinco a diez años. ~ Endocrina: 5–10 años
 
 # 🤰 | Mama en situaciones especiales
-== De qué hablamos | ["steps", ["Embarazo y varón", "Ginecomastia", "Avanzado", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Embarazo y varón", "Ginecomastia", "Avanzado", "Un caso para pensar"]]
 Hay situaciones de la mama que se salen de lo habitual: el cáncer en una embarazada, el cáncer en un varón, el crecimiento de la mama en el hombre, y el tumor que llega muy avanzado. ~ Embarazada, varón y mama avanzada
 En cada una vemos qué cambia en el estudio y en el tratamiento.
+== Entenderlo a fondo | ["steps", ["¿Está embarazada?", "¿Es varón?", "¿Está muy avanzado?", "Cambia el orden del tratamiento"]]
+En el embarazo, el cáncer se descubre tarde, porque la mama está grande y todos le echan la culpa a eso. Un bulto que dura más de dos semanas se estudia igual. ~ Embarazada: no postergar el estudio
+Se puede operar en cualquier momento, y dar quimio después del primer trimestre. Lo que no se da es radioterapia, tamoxifeno ni trastuzumab. ~ Quimio desde el 2.º trimestre; radio no
+En el varón, un bulto duro y al costado del pezón es sospechoso. La ginecomastia, en cambio, está justo por debajo, y es blanda. ~ Varón: excéntrico y duro = biopsia
+En el tumor muy avanzado se empieza con quimio, para achicarlo y poder operarlo después. ~ Localmente avanzado: quimio primero
 == Embarazo y varón | ["scale",[["warn","Embarazada","biopsia sin esperar; quimio desde el 2.º trimestre"],["warn","Varón","masa dura detrás de la areola; BRCA2"]]]
 En la embarazada el problema es que se demora el diagnóstico. ~ Toda masa >2 semanas: estudiar
 Se puede operar, y dar quimio desde el segundo trimestre. Radio y hormonas, después del parto. ~ No: radio, tamoxifeno, trastuzumab
@@ -223,9 +268,14 @@ Dexametasona ya, resonancia de toda la columna, y radio o cirugía. ~ Dexametaso
 Que camine cuando empezás predice si va a volver a caminar. ~ Pronóstico: función al inicio
 
 # 🧪 | Tumores de partes blandas
-== De qué hablamos | ["steps", ["¿Cuándo sospechar un sarcoma?", "No es de partes blandas", "Otros de piel", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "¿Cuándo sospechar un sarcoma?", "No es de partes blandas", "Otros de piel", "Un caso para pensar"]]
 Los tejidos blandos son la grasa, el músculo, los vasos y los nervios. Casi todos sus bultos son lipomas inofensivos, pero algunos son sarcomas, que son cánceres poco frecuentes. ~ Sarcoma: cáncer de músculo, grasa y otros tejidos
 El error grave es sacar un sarcoma pensando que era un lipoma. Por eso vemos cuándo sospecharlo y cómo se biopsia.
+== Entenderlo a fondo | ["steps", ["Bulto profundo", "Mayor de 5 cm", "Crece", "Resonancia", "Biopsia planificada"]]
+El sarcoma crece empujando, y forma una falsa cápsula que lo hace parecer benigno. Si lo sacás pegado a esa cápsula, dejás tumor. ~ Pseudocápsula: engaña
+No duele, y por eso el paciente consulta tarde. Que no duela no tranquiliza. ~ Indoloro no es benigno
+Viaja por la sangre, y no por los ganglios. Por eso se pide una tomografía de tórax, y no se vacían los ganglios de rutina. ~ Metástasis: pulmón
+Antes se amputaba la pierna. Hoy, con un margen amplio y radioterapia, la mayoría la conserva. ~ Conservar el miembro + radioterapia
 == ¿Cuándo sospechar un sarcoma? | ["cards",[["📏","Más de 5 cm"],["⬇️","Profundo"],["📈","Crece"],["😖","Duele"]]]
 Un bulto profundo de más de cinco centímetros es sarcoma hasta demostrar lo contrario. ~ >5 cm, profundo o que crece
 Primero se hace una resonancia, y recién después la biopsia con aguja gruesa. ~ RM → biopsia con aguja gruesa

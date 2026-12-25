@@ -18,9 +18,14 @@ Una herida que no cierra puede volverse carcinoma espinocelular. ~ Crónica: car
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🚑 | A: la vía aérea
-== De qué hablamos | ["steps", ["El orden", "¿La necesita?", "Cómo", "Un caso para pensar", "Cómo saber que entró"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El orden", "¿La necesita?", "Cómo", "Un caso para pensar", "Cómo saber que entró"]]
 Al paciente con un trauma grave se lo revisa siempre en el mismo orden, que va por letras: A, B, C, D y E. Se sigue ese orden porque es el orden en que las lesiones matan. ~ A de vía aérea: que el aire pueda entrar
 La primera es la A, la vía aérea. Si el aire no entra, nada más importa. Vemos quién necesita un tubo y cómo se pone sin dañar el cuello.
+== Entenderlo a fondo | ["steps", ["Se afloja la lengua", "Tapa la garganta", "No entra oxígeno", "Minutos: daño cerebral"]]
+En un paciente inconsciente, lo que más tapa la vía aérea es su propia lengua, que se va para atrás. ~ Causa más común: la lengua
+Por eso lo primero es levantarle la mandíbula, que tira de la lengua hacia adelante. En trauma no se le inclina la cabeza, porque el cuello puede estar roto. ~ Tracción mandibular, sin extender el cuello
+Si habla con claridad, la vía aérea está abierta, los pulmones mueven aire y el cerebro recibe sangre. Con una sola pregunta evaluaste tres cosas. ~ Si habla bien: A, B y D aceptables
+Pero ojo con la quemadura en la cara o la voz ronca. Ahora respira, y en una hora la garganta se le puede cerrar. Se intuba antes, cuando todavía es fácil. ~ Voz ronca o hollín: intubar temprano
 == El orden | ["steps",["A: vía aérea + columna cervical","B: respiración","C: circulación y hemorragia","D: Glasgow","E: exponer y abrigar"]]
 En trauma el orden salva. Primero la vía aérea, protegiendo el cuello. ~ ABCDE: primero lo que mata ya ~ Conarem Sub 2024
 En la herida penetrante del cuello no se pone collarín: tapa y no ayuda. ~ Herida penetrante de cuello: sin collarín
@@ -39,9 +44,14 @@ La capnografía es la mejor prueba de que el tubo está en la tráquea. ~ Capnog
 Si se oye solo a la derecha, el tubo entró de más. Retiralo un poco. ~ Solo derecha: intubación selectiva
 
 # 🫁 | B: el tórax
-== De qué hablamos | ["steps", ["Lo que mata", "A tensión", "Abierto", "Batiente", "Un caso para pensar", "Costillas rotas"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Lo que mata", "A tensión", "Abierto", "Y 2 temas más", "Costillas rotas"]]
 Seguimos con la B, que es la respiración. La vía aérea ya está abierta, pero puede haber una lesión en el tórax que no deja trabajar al pulmón. ~ B de respiración: que el pulmón funcione
 Son pocas lesiones, matan en minutos, y se diagnostican mirando y escuchando, sin esperar una radiografía.
+== Entenderlo a fondo | ["steps", ["Se rompe la pared o el pulmón", "Entra aire o sangre", "El pulmón se aplasta", "No hay intercambio"]]
+Respirar es crear un vacío: el pecho se agranda, y el aire entra por la boca. Todo lo que rompa ese vacío impide respirar. ~ Respirar = generar presión negativa
+En el neumotórax abierto hay un agujero en la pared, y el aire entra por ahí en vez de entrar por la tráquea. Se tapa con una gasa pegada en tres lados, para que el aire pueda salir pero no entrar. ~ Abierto: parche de 3 lados
+En el tórax batiente, un pedazo de costillas quedó suelto y se mueve al revés. Pero lo que más daña es el golpe en el pulmón que está debajo. ~ Batiente: lo grave es la contusión pulmonar
+Por eso lo más importante es calmar el dolor. Si le duele no respira hondo, junta moco, y termina con una neumonía. ~ Tratar el dolor evita la neumonía
 == Lo que mata | ["cards",[["🎈","Neumotórax a tensión"],["🕳️","Neumotórax abierto"],["🦴","Tórax batiente"],["💨","Fuga masiva de aire"]]]
 Son cuatro problemas de la B. La contusión pulmonar sola no mata al instante. ~ Contusión pulmonar: no es de corto plazo ~ Conarem 2021
 == A tensión | ["chest","tension"]
@@ -63,9 +73,14 @@ En el tórax batiente, lo que mata no es el pedazo suelto. Es la contusión del 
 El tratamiento es calmar el dolor y ayudar a respirar. ~ Analgesia y ventilación
 
 # 🩸 | C: la circulación
-== De qué hablamos | ["steps", ["El pulso habla", "Clases de shock", "Dónde sangra", "Reponer", "Un caso para pensar", "Reanimar con sangre"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El pulso habla", "Clases de shock", "Dónde sangra", "Y 2 temas más", "Reanimar con sangre"]]
 La C es la circulación. En un paciente con trauma y presión baja, la causa es una hemorragia hasta que se demuestre lo contrario. ~ C de circulación: encontrar y parar el sangrado
 Vemos cómo calcular cuánta sangre perdió con solo mirarlo, en qué lugares puede estar sangrando por dentro, y cómo se repone.
+== Entenderlo a fondo | ["steps", ["Se pierde sangre", "El corazón se acelera", "Se cierran los vasos de la piel", "Baja la orina", "Recién al final cae la presión"]]
+El cuerpo sacrifica la piel, el intestino y el riñón para mantener el cerebro y el corazón. Por eso está frío, pálido y casi no orina, mucho antes de que caiga la presión. ~ Piel fría y poca orina: antes que la hipotensión
+Cuando la presión cae, ya perdió más de un litro y medio. Esperar ese número es llegar tarde. ~ Hipotensión: ≥30 % de la sangre
+El suero llena los vasos, pero no lleva oxígeno ni coagula. Si le pasás litros, lo enfriás y diluís los factores, y sangra más. Por eso hoy se da sangre temprano. ~ Poco suero, sangre temprano
+En los ancianos, los que toman betabloqueantes y los deportistas, el pulso puede no subir. No te confíes de un pulso normal. ~ Trampa: betabloqueante, anciano, deportista
 == El pulso habla | ["bars",[["Radial",80,"80 mmHg"],["Femoral",70,"70 mmHg"],["Carotídeo",60,"60 mmHg"]]]
 Si solo palpás el carotídeo, la sistólica anda por sesenta. ~ Carotídeo: 60 · Femoral: 70 · Radial: 80 ~ Conarem 2022
 == Clases de shock | ["bars",[["I",15,"<15 %"],["II",30,"15–30 %"],["III",40,"30–40 %"],["IV",55,">40 %"]]]
@@ -90,9 +105,14 @@ El suero de más empeora la tríada letal. ~ Exceso de cristaloide: empeora la c
 Hasta frenar el sangrado se acepta una sistólica de unos noventa, salvo si hay trauma de cráneo. ~ Hipotensión permisiva: no en TCE
 
 # 💔 | Hemotórax, taponamiento y toracotomía
-== De qué hablamos | ["steps", ["Hemotórax masivo", "Taponamiento", "Toracotomía en urgencias", "Un caso para pensar", "Por qué tan poca sangre"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Hemotórax masivo", "Taponamiento", "Toracotomía en urgencias", "Un caso para pensar", "Por qué tan poca sangre"]]
 Dentro del tórax hay dos hemorragias que matan rápido. En una, la sangre llena el espacio del pulmón. En la otra, se junta alrededor del corazón y no lo deja latir. ~ Tórax que mata: sangre afuera o alrededor del corazón
 Vemos cómo se distinguen, qué se hace en cada una, y en qué pocos casos se abre el tórax en la misma guardia.
+== Entenderlo a fondo | ["steps", ["La sangre llena la bolsa", "El corazón no puede llenarse", "Sale poca sangre", "Cae la presión"]]
+El pericardio es una bolsa que no se estira. Si entra sangre de golpe, unos ciento cincuenta mililitros alcanzan para impedir que el corazón se llene. ~ Taponamiento: basta poca sangre
+En un derrame de meses, en cambio, la bolsa se va estirando, y puede tener más de un litro sin problemas. Lo que importa es la velocidad. ~ Importa la velocidad, no el volumen
+Para separarlos mirá el cuello y escuchá el pecho. En el hemotórax las yugulares están vacías y un pulmón no se oye. En el taponamiento están llenas y los pulmones se oyen bien. ~ Hemotórax: yugulares vacías · Taponamiento: llenas
+En los dos, el tratamiento es sacar la sangre y arreglar lo que la perdió. El líquido por la vena solo gana unos minutos. ~ El suero solo gana tiempo
 == Hemotórax masivo | ["chest","hemo"]
 Más de mil quinientos mililitros en la pleura. Es la lesión más importante de la C. ~ >1.500 ml: la principal amenaza ~ Conarem Sub 2023
 El hemotórax masivo necesita dos cosas: un tubo de drenaje y cirugía. ~ Tubo + cirugía
@@ -113,9 +133,14 @@ En agudo, un vasito de sangre alcanza. En crónico puede haber un litro sin sín
 Por eso darle volumen ayuda un rato: empuja el llenado. ~ Volumen: medida temporal
 
 # 🧠 | Cabeza y columna
-== De qué hablamos | ["steps", ["Glasgow", "Base de cráneo", "Hematomas", "La médula", "Glasgow, punto por punto", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Glasgow", "Base de cráneo", "Hematomas", "Y 2 temas más", "Un caso para pensar"]]
 La D es el estado neurológico. En el trauma de cráneo, el golpe ya hizo su daño. Lo que vos podés evitar es el segundo daño, el que viene por falta de oxígeno, por presión baja o por un hematoma que crece. ~ D de neurológico: cerebro y médula
 Vemos la escala de Glasgow, los hematomas que preguntan, y las lesiones de la médula.
+== Entenderlo a fondo | ["steps", ["El cráneo es una caja cerrada", "Entra sangre o se hincha", "Sale líquido para compensar", "No alcanza: sube la presión", "El cerebro se hernia"]]
+Dentro del cráneo hay tres cosas: cerebro, sangre y líquido. Como la caja no se agranda, si una aumenta, otra tiene que salir. ~ Doctrina de Monro-Kellie
+Al principio compensa, y el paciente está bien. Ese es el intervalo lúcido del hematoma epidural: habla, y una hora después está en coma. ~ Epidural: intervalo lúcido
+Cuando ya no puede compensar, el cerebro se corre y aprieta el nervio del ojo. La pupila se dilata del lado de la lesión. ~ Pupila dilatada del mismo lado: hernia
+Lo que vos evitás es el segundo daño. Una sola bajada de presión o de oxígeno duplica la mortalidad. Por eso, mantener la presión y la saturación vale más que cualquier remedio. ~ Un episodio de hipotensión duplica la mortalidad
 == Glasgow | ["scale",[["ok","13–15","leve"],["warn","9–12","moderado"],["bad","8 o menos","grave: intubar"]]]
 Menos de catorce, tomografía. Ocho o menos, es grave. ~ <14: TC · ≤8: grave
 El anciano o anticoagulado lleva tomografía aunque tenga quince. ~ Anticoagulado o anciano: TC siempre
@@ -140,9 +165,14 @@ La pupila grande avisa herniación, del mismo lado. Quirófano ya. ~ Midriasis i
 El subdural es de venas, en media luna, típico del anciano. ~ Subdural: venas puente, semiluna
 
 # 🔪 | Abdomen
-== De qué hablamos | ["steps", ["Trauma cerrado", "Penetrante", "Hígado y bazo", "Control de daños", "Compartimental abdominal", "Y 2 temas más"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Trauma cerrado", "Penetrante", "Hígado y bazo", "Control de daños", "Y 3 temas más"]]
 En el trauma de abdomen, la gran pregunta no es qué órgano se rompió, sino si hay que operar ahora. Y eso depende de si el paciente está estable o no. ~ ¿Estable o inestable? Eso decide todo
 Vemos primero el golpe cerrado, después las heridas de bala y cuchillo, y qué se hace cuando el paciente está demasiado grave para una operación larga.
+== Entenderlo a fondo | ["steps", ["Golpe en el abdomen", "¿Está estable?", "No: ecografía y quirófano", "Sí: tomografía", "Bazo o hígado: muchas veces se mira"]]
+Los órganos sólidos, como el hígado y el bazo, sangran. Los huecos, como el intestino, se perforan y dan peritonitis horas después. ~ Sólidos: sangran · Huecos: peritonitis tardía
+La tomografía es excelente, pero está lejos y tarda. Un paciente inestable se muere en el tomógrafo. Por eso se usa la ecografía, que va a la cama. ~ Inestable: FAST, no tomografía
+Muchas lesiones del bazo y del hígado paran de sangrar solas. Si está estable y se lo puede vigilar, no se opera. ~ Estable: manejo no operatorio
+El control de daños es reconocer que el paciente está frío, ácido y sin coagular. Se frena el sangrado, se lo cierra provisoriamente, y se termina otro día. ~ Control de daños: parar, calentar, volver
 == Trauma cerrado | ["steps",["FAST","Inestable y positivo: laparotomía","Estable y positivo: tomografía","Inestable y negativo: aspirado peritoneal"]]
 Todo depende de la estabilidad. Inestable con F A S T positivo, al quirófano. ~ Inestable + FAST (+): laparotomía ~ Conarem 2024
 Si el paciente está estable, hay tiempo para una tomografía. ~ Estable: TC
@@ -171,9 +201,14 @@ En control de daños no se arregla todo. Se salva la vida, y lo prolijo va despu
 Frío, ácido y sin coagular, cada minuto en quirófano suma muerte. ~ Tríada letal: salir rápido
 
 # 🦴 | Pelvis, riñón y vejiga
-== De qué hablamos | ["steps", ["Uretra", "Vejiga y riñón", "Un caso para pensar", "Pelvis que sangra"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Uretra", "Vejiga y riñón", "Un caso para pensar", "Pelvis que sangra"]]
 La pelvis es un anillo de hueso muy fuerte. Si se rompe, el golpe fue enorme, y puede haber dos problemas: una hemorragia grande, y lesiones de la vejiga o la uretra que están adentro. ~ Pelvis rota: sangra mucho y lesiona la uretra
 Vemos cómo sospechar cada una, y por qué a veces está prohibido poner una sonda.
+== Entenderlo a fondo | ["steps", ["El anillo se rompe en dos lugares", "Se abre", "Sangran las venas", "Hay más espacio para la sangre"]]
+La pelvis es un anillo, y un anillo no se rompe en un solo punto. Si ves una fractura, buscá la otra. ~ Anillo: buscar la segunda lesión
+Al abrirse se agranda por dentro, y puede juntar litros de sangre. La faja la cierra y le quita ese lugar, y así las venas se comprimen solas. ~ Faja: reduce el volumen y comprime
+En el varón, la uretra pasa justo por ahí. Sangre en el meato, un hematoma en el periné o una próstata alta avisan que puede estar rota. ~ Sangre en el meato: no sondar
+Si ponés una sonda a ciegas, una rotura parcial se vuelve completa. Por eso primero se hace una uretrografía. ~ Primero uretrografía
 == Uretra | ["cards",[["🩸","Sangre en el meato"],["🟣","Hematoma perineal"],["⬆️","Próstata alta"]]]
 Sangre en el meato: sospechá la uretra, y no pases la sonda a ciegas. ~ Sangre en el meato: lesión de uretra
 == Vejiga y riñón | ["scale",[["bad","Vejiga intraperitoneal","cirugía"],["ok","Vejiga extraperitoneal","sonda 2 semanas"],["ok","Riñón, trauma cerrado","90 % sin operar"]]]
@@ -188,9 +223,14 @@ La mayoría sangra de venas. Si es de arteria, embolización. ~ Arterial: angioe
 Fractura abierta de pelvis o con recto lastimado: la mortalidad se dispara. ~ Abierta: tacto rectal y vaginal
 
 # 🔥 | Quemaduras: evaluar
-== De qué hablamos | ["steps", ["La regla de los 9", "Profundidad", "Los tipos", "Un caso para pensar", "A quién derivar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "La regla de los 9", "Profundidad", "Los tipos", "Un caso para pensar", "A quién derivar"]]
 Frente a un quemado hay que contestar dos preguntas: cuánta superficie de piel se quemó, y qué tan profundo llegó. De esas dos respuestas sale todo el tratamiento. ~ Quemadura: cuánta piel y qué tan profundo
 Vemos cómo se calcula cada una, los tipos de quemadura, y qué pacientes tienen que ir a un centro especializado.
+== Entenderlo a fondo | ["steps", ["Epidermis: roja y duele", "Dermis: ampollas", "Toda la dermis: blanca, no duele", "¿Cuánta superficie?"]]
+La piel tiene dos capas. En la de abajo, la dermis, están los nervios y las células que permiten regenerarla. ~ La dermis tiene nervios y células madre
+Si la quemadura es superficial, los nervios están vivos y duele mucho, pero se cura sola. Si es profunda, se destruyeron: no duele y no se cura. Que no duela es mala señal. ~ No duele: profunda
+Lo que está solo colorado no se cuenta, porque esa piel sigue funcionando como barrera y no pierde líquido. ~ Primer grado: no se suma
+Las manos, la cara, los pies, los genitales y las articulaciones van a un centro especializado aunque sean pequeñas, porque la cicatriz ahí quita función. ~ Zonas especiales: derivar
 == La regla de los 9 | ["body","nueves"]
 Cabeza nueve, cada brazo nueve, cada pierna dieciocho, y el tronco dieciocho adelante y dieciocho atrás. ~ Cabeza 9 · Brazo 9 · Pierna 18 · Tronco 18+18
 Por ejemplo, un brazo y una pierna completos suman veintisiete por ciento. ~ Brazo + pierna: 27 % ~ Conarem 2025
@@ -213,9 +253,14 @@ Cara, manos, pies, genitales y articulaciones van siempre a un centro. ~ Zonas e
 Eléctrica: afuera se ve poco, adentro hay mucho. Pedí electrocardiograma y C P K. ~ Eléctrica: ECG, CPK, orina oscura
 
 # 💧 | Quemaduras: tratar
-== De qué hablamos | ["steps", ["Los líquidos", "El humo", "Lo que no", "Complicaciones", "Un caso para pensar", "Por qué se hincha"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los líquidos", "El humo", "Lo que no", "Y 2 temas más", "Por qué se hincha"]]
 En una quemadura grande, los vasos de todo el cuerpo se vuelven permeables y el líquido se escapa a los tejidos. Por eso el paciente entra en shock, aunque no haya sangrado. ~ El quemado grande pierde líquido por los vasos
 El tratamiento de las primeras horas es reponer ese líquido con una cuenta exacta. También vemos el daño por humo, que es lo que más mata.
+== Entenderlo a fondo | ["steps", ["Se sueltan mediadores", "Los capilares se abren", "El líquido se va a los tejidos", "Falta en la sangre", "Shock"]]
+En las primeras ocho horas es cuando más líquido se escapa. Por eso, la mitad de lo calculado se pasa en ese tiempo, contando desde que se quemó, no desde que llegó. ~ Mitad en 8 h desde la quemadura
+La fórmula es solo un punto de partida. El que manda es el riñón: si orina bien, el volumen es correcto. ~ Ajustar por la diuresis
+Si le das de más, ese líquido se escapa también, y se hinchan los pulmones y el abdomen. ~ Exceso: edema y compartimental
+Con el humo hay que pensar en monóxido de carbono. Se pega a la hemoglobina mucho más fuerte que el oxígeno, y el saturómetro no lo distingue: marca normal. ~ CO: oxímetro falsamente normal; O₂ al 100 %
 == Los líquidos | ["steps",["3–4 ml × kg × % quemado","Ringer lactato","Mitad en las primeras 8 horas","Mitad en las 16 siguientes"]]
 Parkland: tres a cuatro mililitros, por kilo, por porcentaje quemado. ~ Parkland: 3–4 ml/kg/%, Ringer lactato
 La mitad en las primeras ocho horas, contando desde la quemadura, no desde que llegó. ~ Las 8 h cuentan desde la quemadura
@@ -241,9 +286,14 @@ El quemado grande pierde plasma hacia los tejidos, incluso sanos. ~ Aumenta la p
 Por eso las primeras veinticuatro horas son de cristaloide. ~ Primer día: Ringer lactato
 
 # 🩹 | Cicatrización: las fases
-== De qué hablamos | ["steps", ["Quién llega y cuándo", "El colágeno", "Cómo cierra", "Un caso para pensar", "Cuánta fuerza tiene"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Quién llega y cuándo", "El colágeno", "Cómo cierra", "Un caso para pensar", "Cuánta fuerza tiene"]]
 Una herida se cura en tres etapas que se encadenan: primero se inflama y se limpia, después se rellena con tejido nuevo, y al final ese tejido se ordena y se hace fuerte. ~ Cicatrizar: inflamar, rellenar y remodelar
 En cada etapa trabaja una célula distinta. El examen pregunta justamente eso: quién llega, cuándo, y qué fabrica.
+== Entenderlo a fondo | ["steps", ["Se tapa el vaso", "Neutrófilos limpian", "Macrófagos dirigen", "Fibroblastos fabrican colágeno", "Se remodela por meses"]]
+El macrófago es el director de la obra. Los neutrófilos se pueden perder y la herida cierra igual, pero sin macrófagos no cicatriza. ~ Macrófago: célula esencial
+Es el que llama a los fibroblastos, que fabrican colágeno, y hace crecer vasos nuevos. Ese tejido rojo y granuloso es buena señal. ~ Tejido de granulación: buena señal
+Primero se usa colágeno tipo tres, que es rápido pero débil. Después se lo cambia por el tipo uno, que es fuerte y ordenado. ~ Tipo III primero, después tipo I
+Por eso la cicatriz al inicio es roja y elevada, y tarda meses en ponerse blanca y plana. Nunca llega a la fuerza original: como mucho, al ochenta por ciento. ~ Fuerza máxima: ≈80 %
 == Quién llega y cuándo | ["heal",{}]
 Primero las plaquetas, que tapan y llaman al resto. Eso es hemostasia e inflamación. ~ Plaquetas: hemostasia, inician la inflamación
 Después los neutrófilos, con pico a las veinticuatro a cuarenta y ocho horas. ~ Neutrófilos: 24–48 h ~ Conarem 2025
@@ -265,9 +315,14 @@ Nunca llega al cien por ciento. Con suerte, al ochenta. ~ Máximo: ≈80 % de la
 Por eso no se levanta peso por unas seis semanas. ~ Sin esfuerzos: 6 semanas
 
 # 🧵 | Qué la frena
-== De qué hablamos | ["steps", ["Los factores", "Las heredadas", "Cicatriz de más", "Adherencias", "Un caso para pensar", "Queloide"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los factores", "Las heredadas", "Cicatriz de más", "Y 2 temas más", "Queloide"]]
 Algunas heridas no cierran bien, y casi siempre hay una razón: falta oxígeno, falta alimento, o hay una enfermedad de fondo. ~ Lo que impide cerrar, y lo que cierra de más
 Vemos primero los factores que la frenan, después las enfermedades hereditarias, y por último el problema contrario, cuando la cicatriz crece de más.
+== Entenderlo a fondo | ["steps", ["Falta oxígeno", "Falta proteína o vitamina C", "Hay infección", "Hay corticoides o diabetes", "La herida se abre"]]
+El fibroblasto necesita oxígeno y vitamina C para armar el colágeno. Sin vitamina C, las fibras quedan flojas, y hasta las cicatrices viejas se abren. ~ Vitamina C: hidroxila el colágeno
+El cigarrillo daña por dos lados: cierra los vasos, y el monóxido ocupa el lugar del oxígeno. ~ Tabaco: menos O₂ en el tejido
+La causa más común de que una herida no cierre es la infección, porque las bacterias mantienen la inflamación y consumen el colágeno. ~ Infección: causa más común
+Cuando sobra colágeno, hay que separar dos cosas. La cicatriz hipertrófica respeta los bordes y mejora sola. El queloide los pasa, y si solo lo cortás, vuelve. ~ Hipertrófica: respeta bordes · Queloide: los pasa
 == Los factores | ["cards",[["🍬","Diabetes"],["💊","Corticoides"],["🍽️","Desnutrición"],["🦠","Infección"],["🫁","Falta de oxígeno"],["☢️","Radiación"]]]
 Todo lo que baja el oxígeno o las defensas la frena. ~ Hipoxia, diabetes, corticoides, desnutrición
 La vitamina C hace falta para el colágeno. La A revierte el efecto de los corticoides. ~ Vitamina C: colágeno · Vitamina A: contra corticoides
@@ -288,9 +343,14 @@ Sale en oreja, esternón y hombros, y más en piel oscura. ~ Oreja, preesternal,
 Si solo lo cortás, vuelve casi siempre. Se agrega corticoide dentro de la lesión o radioterapia. ~ Escisión sola: recurre 45–100 %
 
 # 🦶 | Heridas crónicas
-== De qué hablamos | ["steps", ["Más de 3 meses", "¿Qué úlcera es?", "Por presión", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Más de 3 meses", "¿Qué úlcera es?", "Por presión", "Un caso para pensar"]]
 Una herida es crónica cuando pasan tres meses y no cierra. Quedó trabada en la etapa de inflamación, y ponerle cremas no alcanza si no se corrige la causa. ~ Herida crónica: no cierra en 3 meses
 Vemos cómo saber si una úlcera de la pierna es por las venas, por las arterias o por la diabetes, y cómo se tratan las heridas por presión.
+== Entenderlo a fondo | ["steps", ["La herida queda en la inflamación", "Las enzimas comen el colágeno", "No avanza", "Hay que corregir la causa"]]
+En una úlcera de la pierna, preguntate qué falla: ¿la sangre no llega, no vuelve, o el paciente no siente? ~ ¿Arterial, venosa o neuropática?
+Si no vuelve, la pierna está hinchada y manchada, y la úlcera está cerca del tobillo, por dentro. Se cura con compresión. ~ Venosa: maléolo interno, compresión
+Si no llega, duele mucho, está en los dedos y no hay pulso. Si a esa pierna la comprimís, la perdés. Por eso se mide el índice tobillo brazo antes de vendar. ~ Arterial: nunca comprimir
+En el diabético, el pie no duele, y camina sobre la herida sin saberlo. Lo que cura es sacar el peso de esa zona. ~ Neuropática: planta del pie, descargar el peso
 == Más de 3 meses | ["cards",[["3 meses","sin cerrar: crónica"],["🎗️","Marjolin: se hizo cáncer"],["🔬","Biopsia del borde"]]]
 Si no cierra en tres meses, es crónica. ~ Crónica: >3 meses
 Con bordes levantados, biopsia: puede ser un carcinoma espinocelular. ~ Marjolin: carcinoma espinocelular ~ Conarem 2020

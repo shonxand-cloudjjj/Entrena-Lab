@@ -20,9 +20,14 @@ En el embarazo se ponen dos vacunas: la de la influenza y la Tdap. ~ Influenza y
 Ese fue el resumen. Elegí una clase y la vemos tranqui.
 
 # 🥚 | Del óvulo a la implantación
-== De qué hablamos | ["steps", ["El viaje", "El blastocisto", "El trofoblasto", "La decidua", "Por qué importa", "Pregunta de examen"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El viaje", "El blastocisto", "El trofoblasto", "Y 2 temas más", "Pregunta de examen"]]
 En esta clase seguimos al embrión en su primera semana: se forma en la trompa, viaja hasta el útero mientras se divide, y se mete en el endometrio. A eso último se lo llama implantación. ~ De la fecundación a prenderse en el útero
 Parece embriología de memoria, pero explica cosas reales: por qué existe el embarazo ectópico, o por qué se sangra al principio.
+== Entenderlo a fondo | ["steps", ["Se fecunda en la trompa", "Se divide mientras viaja", "Llega como mórula", "Se vuelve blastocisto", "Se implanta al sexto día"]]
+El óvulo vive apenas un día, y los espermatozoides varios. Por eso los días fértiles son los anteriores a la ovulación. ~ Óvulo: ≈24 h · Espermatozoide: hasta 5 días
+El embrión viaja por la trompa empujado por unos pelitos. Si la trompa está dañada por una infección, avanza lento, llega el día de implantarse, y se implanta ahí mismo. Eso es un ectópico. ~ Trompa dañada: ectópico
+El endometrio solo lo recibe durante unos pocos días, que se llaman ventana de implantación, y eso lo prepara la progesterona. ~ Ventana de implantación: progesterona
+Al meterse en el útero puede sangrar un poquito. Muchas mujeres lo confunden con una regla, y por eso calculan mal las semanas. ~ Sangrado de implantación: confunde la fecha
 == El viaje | ["time",[["Día 0","fecundación en la trompa"],["Día 3","mórula entra al útero"],["Día 4–5","blastocisto"],["Día 6–7","implantación"]]]
 La fecundación es en la trompa, y dentro del primer día después de ovular. ~ Fecundación: en la trompa, <24 h
 A los tres días entra al útero como una mora: la mórula. ~ Mórula: día 3
@@ -46,9 +51,14 @@ Blastocisto, día seis o siete, en la pared posterior y superior del útero. ~ B
 Si se implanta muy abajo, es placenta previa. Si se queda en la trompa, ectópico. ~ Abajo: previa · Trompa: ectópico
 
 # 🧪 | Hormonas de la placenta
-== De qué hablamos | ["steps", ["hCG", "Alta o baja", "Las otras", "Un caso para pensar", "Quién trabaja y cuándo"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "hCG", "Alta o baja", "Las otras", "Un caso para pensar", "Quién trabaja y cuándo"]]
 La placenta no solo alimenta al bebé: también fabrica las hormonas que sostienen el embarazo. La más conocida es la h C G, que es la que detecta el test. ~ La placenta fabrica las hormonas del embarazo
 Vemos para qué sirve cada una, y qué significa que la h C G esté más alta o más baja de lo esperado.
+== Entenderlo a fondo | ["steps", ["El trofoblasto fabrica hCG", "La hCG mantiene el cuerpo lúteo", "El cuerpo lúteo da progesterona", "A la semana 10 sigue la placenta"]]
+Si no hubiera embarazo, el cuerpo lúteo moriría a las dos semanas, bajaría la progesterona y vendría la regla. ~ Sin hCG: cae la progesterona y menstrúa
+La h C G es el mensaje del embrión que dice: no lo dejes morir. Se parece mucho a la L H, y usa el mismo receptor. ~ hCG: igual receptor que la LH
+También se parece a la T S H, porque comparten una parte, la subunidad alfa. Por eso los tests miden la beta, que es la que es distinta. ~ Subunidad α común; se mide la β
+Cuando la placenta crece lo suficiente, fabrica su propia progesterona. Por eso, después de la semana diez, el ovario ya no hace falta. ~ Relevo: semanas 7 a 10
 == hCG | ["bars",[["4 semanas",12,"sube"],["9 semanas",100,"pico"],["16 semanas",18,"baja"],["Término",20,"estable"]]]
 Tiene dos subunidades. La alfa es igual en L H, F S H y T S H. La beta es la propia. ~ Dos subunidades: α y β ~ Conarem 2020
 En un embarazo normal, la h C G se duplica cada dos días, más o menos. ~ Se duplica cada 2 días ~ Conarem 2019
@@ -71,9 +81,14 @@ Después de la diez, la placenta ya se arregla sola. ~ >10 semanas: placenta aut
 Para los estrógenos, la placenta necesita precursores de la suprarrenal del bebé. ~ Estrógenos: precursor suprarrenal fetal
 
 # 🩸 | Placenta y membranas
-== De qué hablamos | ["steps", ["Cómo es", "El amnios", "Hematomas y tumores", "Formas raras", "Por qué el amnios"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cómo es", "El amnios", "Hematomas y tumores", "Formas raras", "Por qué el amnios"]]
 La placenta es el órgano donde la sangre de la madre y la del bebé intercambian oxígeno y alimento, sin mezclarse. Las membranas forman la bolsa donde está el líquido. ~ Placenta: el intercambio · Membranas: la bolsa
 Vemos cómo es una placenta normal, y después qué formas raras puede tener y qué riesgo trae cada una, sobre todo de sangrado.
+== Entenderlo a fondo | ["steps", ["Vellosidades con sangre del bebé", "Bañadas en sangre de la madre", "No se mezclan", "Pasan oxígeno, azúcar y anticuerpos"]]
+Imaginate un árbol cuyas ramas están sumergidas en un lago. Las ramas llevan sangre del bebé, y el lago es sangre de la madre. ~ Vellosidades en el espacio intervelloso
+Entre las dos hay una capa muy fina. Pasan el oxígeno, la glucosa, muchos remedios, el alcohol y los anticuerpos I g G. ~ Pasan: O₂, glucosa, alcohol, IgG
+No pasan la insulina ni la heparina, porque son moléculas grandes. Por eso la heparina es segura para el bebé y la warfarina no. ~ No pasan: insulina, heparina
+Al nacer hay que revisarla siempre. Si falta un pedazo, o si quedó un lóbulo suelto adentro, el útero no puede contraerse y sangra. ~ Revisar la placenta: restos = hemorragia
 == Cómo es | ["cards",[["470 g","peso al término"],["22 cm","diámetro"],["⅙","del peso del bebé"]]]
 Al término pesa unos cuatrocientos setenta gramos, un sexto del bebé. ~ 470 g, 22 cm; ⅙ del peso fetal
 Si mide más de cuatro centímetros de grosor es placentomegalia: diabetes, anemia o infección. ~ >40 mm: diabetes, hidropesía, sífilis
@@ -92,9 +107,14 @@ La resistencia no la da el corion, que es más grueso. La da el colágeno del am
 Si ese colágeno se degrada antes de tiempo, se rompe la bolsa. ~ Degradación: rotura prematura
 
 # 🪢 | Cordón umbilical
-== De qué hablamos | ["steps", ["Los vasos", "Dónde se inserta", "Vasa previa", "Nudos y circulares", "Un caso para pensar", "Muy corto o muy largo"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los vasos", "Dónde se inserta", "Vasa previa", "Y 2 temas más", "Muy corto o muy largo"]]
 El cordón umbilical es el tubo que une al bebé con la placenta. Tiene una vena, que le trae oxígeno, y dos arterias, que se llevan la sangre usada. ~ Cordón: 2 arterias y 1 vena
 Vemos cómo es el normal y qué pasa cuando se inserta mal, se enreda o tiene un largo inadecuado.
+== Entenderlo a fondo | ["steps", ["Una vena trae oxígeno", "Dos arterias llevan lo usado", "Gelatina que los protege", "Si se comprime: baja el latido"]]
+El nombre confunde: en el cordón, la vena lleva la sangre con oxígeno, y las arterias, la que ya se usó. Es porque vena significa que va hacia el corazón. ~ Vena: sangre oxigenada
+La gelatina de Wharton funciona como una almohadilla que evita que los vasos se aplasten. ~ Gelatina de Wharton: amortigua
+Cuando el cordón se inserta en las membranas, los vasos viajan un trecho sin esa protección. Si además pasan por delante de la salida, al romperse la bolsa se rompen también ellos. ~ Inserción velamentosa: riesgo de vasa previa
+Esa sangre es del bebé, que tiene muy poca. Por eso, un sangrado que para la madre sería leve, a él lo mata en minutos. ~ La sangre perdida es del feto
 == Los vasos | ["cord",{}]
 Dos arterias que salen, una vena que entra. ~ 2 arterias + 1 vena
 La vena es la que trae el oxígeno. Al revés que en el adulto. ~ Sangre oxigenada: vena umbilical ~ Conarem 2024
@@ -117,9 +137,14 @@ Al contar los vasos en la ecografía, si falta una arteria buscás riñón y cor
 La gelatina de Wharton protege los vasos para que no se aplasten. ~ Gelatina de Wharton: protege
 
 # 🌱 | El embrión
-== De qué hablamos | ["steps", ["El período crítico", "Qué aparece y cuándo", "Qué daña y cuándo", "Las tres capas"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El período crítico", "Qué aparece y cuándo", "Qué daña y cuándo", "Las tres capas"]]
 El período embrionario va de la tercera a la octava semana. Es cuando se forman todos los órganos, y por eso es el momento en que un remedio o una infección puede causar una malformación. ~ Embrionario: se arman los órganos (semanas 3–8)
 El problema es que muchas mujeres todavía no saben que están embarazadas. Vemos qué se forma primero, y qué daña cada cosa.
+== Entenderlo a fondo | ["steps", ["Tres capas de células", "Cada una forma órganos", "Un daño en esa semana", "Falla ese órgano"]]
+El embrión empieza siendo un disco con tres capas. De la de afuera salen la piel y el sistema nervioso. De la del medio, el corazón, los huesos y los músculos. De la de adentro, el intestino y los pulmones. ~ Ectodermo · Mesodermo · Endodermo
+El daño depende de qué se estaba formando ese día. Si algo lo afecta cuando se cierra el tubo neural, el defecto será de la columna o del cerebro. ~ Importa CUÁNDO se expuso
+Antes de la tercera semana vale la regla de todo o nada: o el embrión se pierde, o se recupera por completo. ~ Primeras 2 semanas: todo o nada
+El tubo neural se cierra cerca del día veintiocho, cuando muchas mujeres recién notan el atraso. Por eso el ácido fólico tiene que empezar antes de buscar el embarazo. ~ Tubo neural: se cierra ≈día 28
 == El período crítico | ["time",[["Semanas 1–2","cigoto y blastocisto"],["Semanas 3–8","embrión: órganos"],["Desde la 9","feto: crece y madura"]]]
 Las semanas se cuentan distinto desde la fecundación o desde la regla: hay dos de diferencia. ~ Desde la FUM: +2 semanas
 En el período embrionario aparecen las vellosidades y se forman todos los órganos. ~ Vellosidades y organogénesis ~ Conarem 2022
@@ -136,9 +161,14 @@ Después el cerebro y los dientes siguen siendo sensibles. ~ Fetal: cerebro, cre
 Afuera, piel y nervios. En el medio, lo que se mueve y la sangre. Adentro, tubo digestivo y pulmón. ~ Ecto: piel y SNC · Meso: corazón y riñón · Endo: digestivo y pulmón
 
 # 👶 | El feto
-== De qué hablamos | ["steps", ["Mes a mes", "La sangre", "El pulmón", "Defensas y digestivo", "La circulación al revés", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Mes a mes", "La sangre", "El pulmón", "Y 2 temas más", "Un caso para pensar"]]
 Desde la novena semana ya no se forman órganos nuevos: los que hay crecen y maduran. A partir de ahí el embrión se llama feto. ~ Fetal: los órganos ya están; crecen y maduran
 Vemos qué puede hacer cada mes, cómo es su circulación, que esquiva al pulmón, y por qué la madurez del pulmón decide si puede vivir afuera.
+== Entenderlo a fondo | ["steps", ["La placenta hace de pulmón", "Tres atajos en la circulación", "Nace y respira", "Los atajos se cierran"]]
+Como los pulmones no funcionan, la sangre del bebé usa atajos. Un agujero entre las aurículas y un conducto, el ductus, la desvían para que no pase por ahí. ~ Foramen oval y ductus arterioso
+El tercer atajo, el ductus venoso, evita el hígado. Así, la sangre con más oxígeno llega primero al cerebro y al corazón. ~ Ductus venoso: saltea el hígado
+Al nacer, el oxígeno sube y las prostaglandinas bajan, y con eso el ductus se cierra. Por eso se lo puede mantener abierto con prostaglandina, y cerrarlo con indometacina o ibuprofeno. ~ Prostaglandina lo abre · Ibuprofeno lo cierra
+También por eso una embarazada no toma ibuprofeno en el tercer trimestre: podría cerrarle el ductus al bebé dentro de la panza. ~ AINE en el 3.er trimestre: no
 == Mes a mes | ["time",[["12 semanas","orina, se mueve, sexo visible"],["20","mitad del embarazo"],["22–25","oye"],["26","abre los ojos"],["28","90 % sobrevive sin secuelas"]]]
 A las doce semanas, el feto ya fabrica orina, que forma parte del líquido amniótico. ~ Orina: semana 12
 Oye desde las veintidós, y abre los ojos a las veintiséis. ~ Oye: 22–25 · Ojos: 26
@@ -162,9 +192,14 @@ Corticoide a la mamá: betametasona, para que los neumocitos dos lo fabriquen an
 Necesita unas veinticuatro horas para el mejor efecto. ~ Efecto máximo: tras 24 h
 
 # 📋 | Antes del embarazo
-== De qué hablamos | ["steps", ["Enfermedades", "Ácido fólico", "Vacunas", "Edad", "Un caso para pensar", "Repasá la lista"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Enfermedades", "Ácido fólico", "Vacunas", "Y 2 temas más", "Repasá la lista"]]
 Muchas complicaciones se evitan si la mujer se prepara antes de quedar embarazada, porque los órganos del bebé se forman cuando ella todavía no lo sabe. ~ Preconcepcional: llegar sana al embarazo
 Vemos qué enfermedades hay que controlar primero, el ácido fólico, qué vacunas se ponen antes, y cómo influye la edad.
+== Entenderlo a fondo | ["steps", ["Se piensa el embarazo", "Se controlan enfermedades", "Se cambian remedios", "Ácido fólico y vacunas", "Recién ahí, buscarlo"]]
+La diabetes mal controlada causa malformaciones del corazón y de la columna, y eso ocurre en las primeras semanas. Bajar el azúcar cuando ya está de tres meses llega tarde. ~ HbA1c alta al concebir: malformaciones
+Lo mismo pasa con algunos remedios. El enalapril, el valproico, la warfarina y la isotretinoína se cambian antes, no después de que el test dé positivo. ~ Cambiar antes: IECA, valproico, warfarina, isotretinoína
+Las vacunas de virus vivos, como la de la rubéola, se ponen antes, y se espera un mes para buscar el embarazo. ~ Virus vivos: esperar 1 mes
+Una consulta antes del embarazo rinde más que muchas consultas después, porque es la única que llega a tiempo. ~ La consulta que llega a tiempo
 == Enfermedades | ["scale",[["bad","Diabetes","HbA1c <7 %; suspender IECA"],["bad","Epilepsia","evitar valproato; 4 mg de ácido fólico"],["warn","Fenilcetonuria","normalizar 3 meses antes"]]]
 La diabética tiene que llegar con hemoglobina glicosilada menor a siete. ~ Diabetes: HbA1c <7 %
 Los I E C A son teratogénicos: se cambian. ~ IECA: teratogénicos
@@ -185,9 +220,14 @@ Y antes de buscar el embarazo hay que revisarle los ojos y el riñón, que la di
 La mitad de los embarazos no son planeados. Por eso se pregunta siempre. ~ Preguntar en toda mujer en edad fértil
 
 # 🤰 | Diagnóstico del embarazo
-== De qué hablamos | ["steps", ["Las señales", "La ecografía", "La fecha", "Las palabras", "Un caso para pensar", "Presunción, probable, certeza"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las señales", "La ecografía", "La fecha", "Y 2 temas más", "Presunción, probable, certeza"]]
 Diagnosticar un embarazo es contestar tres preguntas: si está embarazada, si el embarazo está dentro del útero, y de cuántas semanas es. ~ Confirmar que está, dónde está y de cuánto
 Vemos en qué momento da positivo el test, qué se ve en la ecografía y cuándo, y cómo se calcula la fecha de parto.
+== Entenderlo a fondo | ["steps", ["Atraso", "Test positivo", "Ecografía: saco", "Vesícula vitelina", "Embrión con latido"]]
+El test busca la h C G, que aparece en la sangre pocos días después de la implantación, y un poco más tarde en la orina. ~ Primero en sangre, después en orina
+El test dice que hay un embarazo, pero no dice dónde. Por eso, si hay dolor o sangrado, la ecografía es obligatoria. ~ Test positivo no descarta ectópico
+En la ecografía primero se ve un saco. Recién con la vesícula vitelina adentro podés asegurar que está dentro del útero. ~ Vesícula vitelina: confirma que es intrauterino
+La mejor forma de saber de cuánto está es medir al embrión en el primer trimestre, porque a esa edad todos crecen igual. Más adelante, cada bebé tiene su tamaño. ~ Mejor datación: longitud cráneo-caudal
 == Las señales | ["cards",[["🩸","Amenorrea: 10 días de atraso"],["🧪","hCG: 8–9 días tras ovular"],["🤰","Movimientos: 16–20 semanas"]]]
 La h C G se detecta ocho o nueve días después de ovular. ~ hCG: 8–9 días tras la ovulación
 Los movimientos se sienten a las dieciséis o dieciocho semanas. La primeriza, dos semanas después. ~ Movimientos: 16–18; primigesta, +2
@@ -209,9 +249,14 @@ La prueba positiva no es certeza: una mola también la da. ~ hCG +: probable, no
 Certeza es ver u oír al bebé. ~ Certeza: latido o ecografía
 
 # 🩺 | El control prenatal
-== De qué hablamos | ["steps", ["Cada cuánto", "Los análisis", "Suplementos", "Vacunas", "Un caso para pensar", "En cada control"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cada cuánto", "Los análisis", "Suplementos", "Y 2 temas más", "En cada control"]]
 El control prenatal es una serie de visitas para detectar a tiempo la presión alta, la diabetes, la anemia y las infecciones, que al principio no dan síntomas. ~ Prenatal: buscar problemas antes de que se noten
 Vemos cada cuánto se la cita, qué análisis se piden en cada trimestre, qué suplementos toma y qué vacunas recibe.
+== Entenderlo a fondo | ["steps", ["Primera visita: riesgo y análisis", "Segundo trimestre: anatomía y azúcar", "Tercero: presión, posición y crecimiento"]]
+Cada estudio está puesto en la semana en la que más sirve. No es un trámite: es el momento en que todavía se puede hacer algo. ~ Cada estudio en su ventana
+El azúcar se busca entre las veinticuatro y veintiocho semanas, porque ahí las hormonas de la placenta empiezan a frenar la insulina con fuerza. ~ Glucosa: 24–28 semanas
+La sífilis y el V I H se buscan desde el principio, porque tratarlos evita que el bebé se contagie. ~ Sífilis y VIH: al inicio y se repiten
+Y en cada visita se toma la presión, porque la preeclampsia al principio no se siente. Muchas veces ese número es el único aviso. ~ Presión en cada control
 == Cada cuánto | ["time",[["Hasta la 28","cada 4 semanas"],["28 a 36","cada 2 semanas"],["Desde la 36","cada semana"]]]
 Cada mes, después cada quince días, y al final cada semana. ~ Cada 4, cada 2 y cada semana
 Los latidos fetales van de ciento diez a ciento sesenta. ~ FC fetal: 110–160
@@ -236,9 +281,14 @@ La presión en cada visita, porque la preeclampsia no avisa. ~ Presión en cada 
 Entre las veinte y treinta y cuatro semanas, la altura en centímetros coincide con las semanas. ~ Altura uterina en cm ≈ semanas (20–34)
 
 # 🚶‍♀️ | Preguntas de todos los días
-== De qué hablamos | ["steps", ["Ejercicio", "Náuseas", "Tabaco, alcohol y otros", "Un caso para pensar", "Preguntas típicas"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Ejercicio", "Náuseas", "Tabaco, alcohol y otros", "Un caso para pensar", "Preguntas típicas"]]
 Esta clase es sobre las preguntas de todos los días: si puede hacer ejercicio, qué tomar para las náuseas, si puede viajar, tener relaciones o tomar café. ~ Lo que toda embarazada pregunta
 Son preguntas sencillas que también aparecen en el examen. La idea general es que casi todo se puede, y hay unas pocas cosas prohibidas.
+== Entenderlo a fondo | ["steps", ["Las hormonas cambian el cuerpo", "Aparecen molestias", "Casi todas son normales", "Aprender cuáles no"]]
+La progesterona relaja todos los músculos lisos. Por eso hay acidez, estreñimiento, várices y ganas de orinar, todo al mismo tiempo. ~ Progesterona: relaja músculo liso
+Las náuseas acompañan a la h C G: aparecen cuando sube y mejoran cuando baja, cerca de la semana doce o catorce. ~ Náuseas: siguen a la hCG
+El ejercicio moderado no lastima al bebé, y además baja el riesgo de diabetes y de presión alta. Se evitan los que tienen riesgo de golpe o de caída. ~ Ejercicio moderado: recomendado
+Lo que siempre obliga a consultar es sangrado, pérdida de líquido, dolor de cabeza fuerte, visión borrosa, o que el bebé se mueva menos. ~ Alarmas: sangrado, líquido, cefalea, visión, menos movimientos
 == Ejercicio | ["scale",[["ok","150 minutos por semana","intensidad moderada"],["bad","Contraindicado","cardiopatía importante, placenta previa, preeclampsia, bolsa rota"]]]
 Se recomiendan ciento cincuenta minutos por semana. ~ 150 min por semana
 No si hay una cardiopatía importante, placenta previa, preeclampsia o riesgo de parto prematuro. ~ Contraindica: cardiopatía hemodinámica ~ Conarem 2022

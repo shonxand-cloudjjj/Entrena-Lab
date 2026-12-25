@@ -20,9 +20,14 @@ El lactato es el marcador indirecto de que falta oxígeno en los tejidos. ~ Lact
 Ese fue el resumen. Ahora elegí una clase y la vemos con calma.
 
 # 💧 | El agua del cuerpo
-== De qué hablamos | ["steps", ["Cuánta hay", "Dónde está", "Quién vive dónde", "El agua sigue a la sal", "Cuenta rápida", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cuánta hay", "Dónde está", "Quién vive dónde", "Y 2 temas más", "Un caso para pensar"]]
 Para saber qué suero ponerle a un paciente, primero hay que saber cuánta agua tiene el cuerpo y en qué lugares está repartida. ~ Primero dónde está el agua; después, los sueros
 El agua se mueve siguiendo a la sal. Con esa sola idea vas a entender por qué el suero salado levanta la presión, y el glucosado no.
+== Entenderlo a fondo | ["steps", ["60 % es agua", "Dos tercios dentro de la célula", "Un tercio afuera", "El sodio la retiene afuera", "El potasio adentro"]]
+Son dos cuartos separados por una pared que deja pasar agua, pero no sal. El agua va siempre hacia donde hay más sal. ~ Ósmosis: hacia más solutos
+Por eso el suero fisiológico queda afuera, y el dextrosado se reparte en todos lados. Para subir la presión no sirve el dextrosado. ~ Fisiológico: extracelular · Dextrosado: todo
+De un litro de fisiológico, a la hora queda en las venas apenas un cuarto. El resto está en los tejidos. ~ 1 L cristaloide: ≈250 ml intravascular
+El que tiene más grasa tiene menos agua, porque la grasa casi no guarda. Por eso el anciano y el obeso se descompensan con poco. ~ Más grasa: menos agua
 == Cuánta hay | ["bars",[["Recién nacido",80,"80 %"],["Varón",60,"60 %"],["Mujer",50,"50 %"]]]
 Somos agua: sesenta por ciento en el varón y cincuenta en la mujer. ~ Varón 60 % · Mujer 50 %
 El que más tiene es el recién nacido: ochenta. Si te ponen sesenta y cinco, es falso. ~ Recién nacido: 80 %
@@ -47,9 +52,14 @@ Le va a bajar el sodio, además. ~ Riesgo: hiponatremia
 Cristaloide isotónico: fisiológico o Ringer lactato. ~ Fisiológico o Ringer lactato
 
 # ⚖️ | Volumen: falta o sobra
-== De qué hablamos | ["steps", ["Lo que se pierde por día", "Falta volumen", "Cómo reponer", "El mantenimiento", "Y 2 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Lo que se pierde por día", "Falta volumen", "Cómo reponer", "Y 3 temas más", "Un caso para pensar"]]
 El paciente quirúrgico pierde líquido por muchos lados: por la sonda, por los vómitos, por la herida. Si no se lo reponés, cae la presión y sufren los órganos. ~ Balance: lo que entra tiene que igualar lo que sale
 Vemos cuánto se pierde por día, cómo se reconoce que falta volumen, cómo se repone, y qué pasa cuando se le da de más.
+== Entenderlo a fondo | ["steps", ["Entra", "Sale por orina, piel y pulmón", "Más lo que pierde enfermo", "Mirar la orina y el peso", "Ajustar cada día"]]
+El examen que mejor resume todo es la orina. Medio mililitro por kilo por hora quiere decir que el riñón recibe sangre. ~ Diuresis ≥0,5 ml/kg/h
+El peso de cada mañana mide el agua mejor que cualquier planilla. Nadie engorda dos kilos de grasa de un día para otro. ~ Peso diario: agua
+Se repone lo que perdió con algo parecido. Vómitos: fisiológico con potasio. Diarrea o bilis: Ringer. ~ Vómito: SF + K⁺ · Diarrea: Ringer
+El suero de más también daña. Hincha el intestino, atrasa la recuperación y abre las suturas. ~ Exceso: íleo, fugas, edema
 == Lo que se pierde por día | ["bars",[["Orina",1000,"800–1.200 ml"],["Insensibles",600,"600 ml"],["Heces",250,"250 ml"]]]
 Por día perdemos cerca de un litro de orina, seiscientos de insensibles y doscientos cincuenta por heces. ~ Orina 800–1.200 · Insensibles 600 · Heces 250 ml
 De las insensibles, tres cuartos son por la piel y un cuarto por el pulmón. ~ Piel 75 %, pulmón 25 % ~ Conarem 2021
@@ -78,9 +88,14 @@ El sodio en orina de ocho lo prueba: el riñón guarda todo. ~ Na⁺ urinario <2
 Furosemida no: la empeora. Dale cristaloide, y mirá la diuresis. ~ Bolo de cristaloide; diuréticos no
 
 # 🧂 | Sodio
-== De qué hablamos | ["steps", ["La regla", "Hiponatremia", "Hipernatremia", "¿Por qué despacio?", "Y 2 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "La regla", "Hiponatremia", "Hipernatremia", "Y 3 temas más", "Un caso para pensar"]]
 El sodio es la sal principal de la sangre. Cuando está alterado, casi siempre el problema no es la sal, sino el agua: sobra agua y el sodio baja, o falta agua y el sodio sube. ~ Na⁺ alterado = problema de agua
 El que sufre es el cerebro, porque sus células se hinchan o se encogen. Por eso hay que saber corregirlo, y sobre todo, hacerlo despacio.
+== Entenderlo a fondo | ["steps", ["El sodio mide el agua", "Baja: sobra agua", "Sube: falta agua", "La célula se hincha o se achica", "El cerebro lo sufre"]]
+El sodio en sangre no dice cuánta sal hay, sino cuánta agua por cada sal. Un sodio bajo casi siempre es agua de más. ~ Natremia: balance de agua
+La primera pregunta es cómo está el paciente: seco, hinchado o normal. Con eso ya tenés media lista de causas. ~ Hipo, eu o hipervolémico
+Después se mira el sodio en la orina. Si es bajo, el riñón está ahorrando. Si es alto, lo está perdiendo él, o hay una hormona que lo engaña. ~ Na⁺ urinario <20–30: lo ahorra
+Si convulsiona, ahí sí se corrige rápido al principio, con salina al tres por ciento, unos pocos puntos. Después, despacio. ~ Convulsión: 100–150 ml de salina 3 %
 == La regla | ["scale",[["warn","Sodio bajo","sobra agua, o falta sal"],["bad","Sodio alto","falta agua"]]]
 El sodio cuenta la historia del agua: si sobra agua, baja. Si falta, sube. ~ Na⁺ inverso al agua corporal
 En los dos casos sufre el cerebro. ~ Síntomas: sistema nervioso central
@@ -110,9 +125,14 @@ Subís cuatro a seis, para que pare. Y después, despacio. ~ Subir 4–6 y frena
 No más de diez en el día. ~ ≤8–10 mEq/L en 24 h
 
 # 🍌 | Potasio
-== De qué hablamos | ["steps", ["Potasio alto", "Potasio bajo", "El truco", "Los tres pasos del potasio alto", "Reponer sin matar", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Potasio alto", "Potasio bajo", "El truco", "Y 2 temas más", "Un caso para pensar"]]
 El potasio vive dentro de las células. En la sangre hay muy poquito, y cualquier cambio altera la electricidad del corazón. Por eso se lo busca en el electrocardiograma. ~ K⁺: poco afuera, pero manda en el corazón
 Vemos primero el potasio alto, que puede matar en minutos, después el bajo, que es el más común en el operado, y cómo se corrige cada uno.
+== Entenderlo a fondo | ["steps", ["Casi todo está adentro", "La insulina lo mete", "El ácido lo saca", "El riñón lo elimina", "El corazón lo siente"]]
+En la sangre hay solo un dos por ciento. Por eso, un cambio chico en el análisis puede ser una falta enorme en el cuerpo. ~ 98 % intracelular
+Un potasio alto inesperado puede ser mentira: se rompieron glóbulos en el tubo. Se repite, pero si el electro está cambiado, se trata. ~ Pseudohiperpotasemia: repetir, mirar ECG
+El electro puede ser normal con un potasio altísimo. Que sea normal no autoriza a esperar. ~ ECG normal: no descarta
+El potasio bajo da debilidad, frena el intestino, y hace más tóxica a la digoxina. ~ Hipopotasemia: íleo, debilidad, digoxina
 == Potasio alto | ["ecg","hik"]
 Mirá la T: picuda. Después se aplana la P, se alarga el P R y se ensancha el Q R S. ~ T picuda → P plana, PR largo, QRS ancho → onda senoidal
 Causas: riñón que no elimina, células que se rompen, y acidosis. ~ Falla renal, rabdomiólisis, hemólisis, acidosis
@@ -140,9 +160,14 @@ Si no sube, no es la dosis: es el magnesio. ~ Refractaria: medir Mg²⁺
 Corregí el magnesio, y el potasio sube solo con lo que ya le dabas. ~ Primero magnesio
 
 # 🦴 | Calcio, fósforo y magnesio
-== De qué hablamos | ["steps", ["Calcio alto", "Calcio bajo", "Fósforo", "Magnesio", "Y 3 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Calcio alto", "Calcio bajo", "Fósforo", "Y 4 temas más", "Un caso para pensar"]]
 El calcio, el fósforo y el magnesio trabajan en equipo. Controlan los huesos, y también cómo se excitan los nervios y los músculos. ~ Ca, P y Mg: se alteran juntos
 Por eso, cuando uno falla, el paciente puede tener calambres, convulsiones o cambios en el electro. Vemos cada uno: por qué sube, por qué baja y qué se hace.
+== Entenderlo a fondo | ["steps", ["La PTH sube el calcio", "La vitamina D lo absorbe", "El hueso es el depósito", "El fósforo va al revés", "El magnesio permite todo"]]
+La mitad del calcio va pegado a la albúmina. Si la albúmina está baja, el calcio parece bajo sin serlo. Se corrige, o se mide el iónico. ~ Corregido: + 0,8 por cada 1 g de albúmina <4
+Con calcio bajo, los nervios se disparan solos: hormigueo en la boca, calambres, espasmos. ~ Chvostek y Trousseau
+Con calcio alto, todo se frena: sueño, constipación, y el riñón pierde agua. ~ Huesos, piedras, dolor abdominal, confusión
+Si no sube el calcio ni el potasio por más que des, falta magnesio. Sin magnesio no trabaja la P T H. ~ Refractario: reponer Mg²⁺
 == Calcio alto | ["ecg","hica"]
 En el paciente de la calle, la causa es hiperparatiroidismo primario. En el internado, cáncer. ~ Ambulatorio: hiperparatiroidismo · Internado: cáncer
 El Q T se acorta. ~ QT corto
@@ -176,9 +201,14 @@ Gluconato de calcio intravenoso, lento, con monitor. ~ Gluconato de calcio IV le
 Después calcio y vitamina D por boca. ~ Calcio + calcitriol oral
 
 # 🧪 | Ácido-base
-== De qué hablamos | ["steps", ["Quién compensa", "Acidosis metabólica", "Alcalosis metabólica", "Las respiratorias", "Y 3 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Quién compensa", "Acidosis metabólica", "Alcalosis metabólica", "Y 4 temas más", "Un caso para pensar"]]
 La sangre tiene que mantener un p H muy justo, cerca de siete coma cuatro. Lo cuidan dos órganos: el pulmón, que elimina dióxido de carbono, y el riñón, que maneja el bicarbonato. ~ pH normal: 7,35–7,45
 Cuando uno falla, el otro intenta compensar. Vemos los cuatro trastornos, cuál es típico de cada problema quirúrgico, y cómo se lee un gas en sangre.
+== Entenderlo a fondo | ["steps", ["El cuerpo fabrica ácido", "El bicarbonato lo atrapa", "El pulmón lo sopla", "El riñón lo elimina", "Si uno falla, compensa el otro"]]
+El pulmón compensa en minutos, y el riñón tarda días. Por eso, en un problema respiratorio agudo el bicarbonato casi no cambió. ~ Pulmón: minutos · Riñón: 3–5 días
+La compensación nunca se pasa. Si el p H es normal y los otros dos están alterados, hay dos problemas juntos. ~ pH normal + pCO₂ y HCO₃ alterados: mixto
+En una acidosis metabólica se calcula la brecha. Si está alta, apareció un ácido nuevo: lactato, cetonas, tóxicos o falla renal. Si es normal, se perdió bicarbonato. ~ Brecha alta: ácido nuevo · Normal: diarrea, ATR
+No se trata el número, sino la causa. El bicarbonato se deja para un p H muy bajo. ~ Bicarbonato: pH <7,1
 == Quién compensa | ["cards",[["Metabólico","compensa el pulmón: rápido"],["Respiratorio","compensa el riñón: desde las 6 h"]]]
 Si el problema es metabólico, compensa el pulmón. Si es respiratorio, el riñón. ~ Metabólico → pulmón · Respiratorio → riñón
 El riñón es lento: empieza a las seis horas. ~ El riñón tarda ~6 h y sigue días
@@ -207,9 +237,14 @@ Lactato ocho: es láctica, por shock. ~ Acidosis láctica
 Bicarbonato no: sangre, y parar la hemorragia. ~ Tratar la causa: reanimar y controlar
 
 # 🦠 | De la infección a la sepsis
-== De qué hablamos | ["steps", ["Los bichos", "SIRS", "Sepsis 3", "qSOFA", "Y 3 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los bichos", "SIRS", "Sepsis 3", "Y 4 temas más", "Un caso para pensar"]]
 Sepsis es cuando una infección provoca una reacción tan fuerte que el propio cuerpo daña a sus órganos. Es una emergencia, y cada hora de demora aumenta la mortalidad. ~ Sepsis: la defensa se descontrola y daña
 Primero vemos qué bacterias viven en cada lugar, después cómo se define la sepsis, que cambió con los años, y qué se hace en la primera hora.
+== Entenderlo a fondo | ["steps", ["Bacteria", "Las defensas responden", "Responden de más", "Vasos abiertos, coágulos chicos", "Fallan órganos"]]
+Lo que mata no es tanto la bacteria, sino la respuesta desordenada del propio cuerpo. ~ Sepsis: respuesta desregulada
+En cirugía, el antibiótico solo no alcanza si queda pus. Hay que drenar, sacar lo muerto o cerrar el agujero, en las primeras horas. ~ Control del foco: <6–12 h
+La respiración rápida y la confusión suelen aparecer antes que la presión baja. Es cuando más se puede hacer. ~ Precoz: taquipnea, confusión
+El choque séptico es cuando necesita vasopresores para mantener la presión, y el lactato sigue alto aunque ya le diste líquido. ~ Vasopresor + lactato >2
 == Los bichos | ["cards",[["Piel","Staphylococcus, Streptococcus"],["Estómago","muy pocos"],["Colon","los más: anaerobios"],["Biliar y urinario","estériles"]]]
 Cada lugar tiene su flora. En la piel, estafilococos y estreptococos. ~ Piel: estafilococos y estreptococos
 El estómago tiene muy pocos, por el ácido. El colon, los que más. ~ Menos: estómago · Más: colon
@@ -243,9 +278,14 @@ Cultivos y antibiótico ya. Norepinefrina. ~ Norepinefrina
 Y buscá el foco: si hay una piedra que tapa, se destapa hoy. ~ Obstrucción infectada: drenar urgente
 
 # 💊 | Antibióticos en cirugía
-== De qué hablamos | ["steps", ["Profilaxis", "Empírica", "Cuántos días", "En el abdomen", "Y 4 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Profilaxis", "Empírica", "Cuántos días", "Y 5 temas más", "Un caso para pensar"]]
 En cirugía, el antibiótico se usa para tres cosas distintas: para prevenir una infección, para empezar a tratarla antes de saber el germen, o para tratar un germen ya conocido. ~ Prevenir, tratar a ciegas o tratar al germen
 Cada una tiene su momento y su duración. Lo que más se pregunta es cuándo dar la primera dosis y cuántos días seguir.
+== Entenderlo a fondo | ["steps", ["¿Qué bacterias viven ahí?", "¿Prevenir o tratar?", "Antes del corte", "Cultivo", "El más estrecho, el menor tiempo"]]
+Elegir es fácil si pensás qué vive en cada lugar. Piel: estafilococo. Intestino grueso: gramnegativos y anaerobios. ~ Piel: cefazolina · Colon: + metronidazol
+El antibiótico para prevenir tiene que estar en el tejido cuando entra la bacteria. Si llega tres horas después, no sirve. ~ Profilaxis: 30–60 min antes
+Se repite en el quirófano si la cirugía dura más de cuatro horas o si sangra mucho, porque se va perdiendo. ~ Repetir: >4 h o >1.500 ml
+Seguir días después no protege más. Solo selecciona resistentes y causa diarrea por Clostridioides. ~ Suspender antes de 24 h
 == Profilaxis | ["steps",["Elegir según el sitio","Dentro de los 30 minutos antes de la incisión","Repetir si la cirugía es larga","No más de 24 horas"]]
 La primera dosis va antes de cortar: dentro de los treinta minutos previos. ~ Primera dosis: 30 min antes de la incisión
 Y no se sigue más de veinticuatro horas. ~ Máximo 24 h
@@ -274,9 +314,14 @@ Siete días y con fiebre: hay pus en algún lado. ~ Fiebre al día 7: absceso
 Tomografía, y drenar. El antibiótico no entra en el pus. ~ TC + drenaje percutáneo
 
 # 🩹 | Herida e infección del sitio quirúrgico
-== De qué hablamos | ["steps", ["Hasta dónde llega", "Factores de riesgo", "Clases de herida", "Cerrar o no", "Y 2 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Hasta dónde llega", "Factores de riesgo", "Clases de herida", "Y 3 temas más", "Un caso para pensar"]]
 La infección del sitio quirúrgico es la que aparece en el lugar de la operación. Es de las complicaciones más frecuentes, y puede ser desde un poco de pus en la piel hasta un absceso profundo. ~ ISQ: infección donde se operó
 Vemos hasta dónde puede llegar, qué la favorece, y cómo se clasifica una herida según qué tan contaminada está.
+== Entenderlo a fondo | ["steps", ["Bacterias en la herida", "Tejido con poca sangre", "Azúcar alta", "Se multiplican", "Pus alrededor del día 5"]]
+Toda herida tiene bacterias. Que se infecte depende de tres cosas: cuántas hay, cuánta sangre llega, y cómo están las defensas. ~ Bacterias × tejido × huésped
+Fumar cierra los vasos chiquitos, y el azúcar alta frena a los glóbulos blancos. Esas dos cosas se pueden corregir antes de operar. ~ Dejar de fumar 4 semanas antes
+El tratamiento de una herida con pus es abrirla. El antibiótico se agrega si hay celulitis o fiebre. ~ Abrir y drenar
+Una herida sucia se deja abierta y se cierra a los días, cuando está limpia. Cerrarla el primer día encierra las bacterias. ~ Cierre diferido: días 3–5
 == Hasta dónde llega | ["layers",["Piel: superficial","Subcutáneo: superficial","Fascia y músculo: profunda","Órgano o espacio"]]
 Superficial es piel y subcutáneo. Profunda, fascia y músculo. Y la más grave, órgano o espacio. ~ Superficial · Profunda · Órgano/espacio
 == Factores de riesgo | ["cards",[["🧑","Paciente: diabetes, obesidad, tabaco, desnutrición"],["🔪","Local: hipoxia, hipotermia, cirugía larga"],["🦠","Microbio: toxinas, resistencia, internación larga"]]]
@@ -305,9 +350,14 @@ Sin celulitis extensa ni signos generales, no necesita antibiótico. ~ Sin SIRS:
 Revisá la fascia: si está abierta, es otra historia. ~ Comprobar que la fascia esté íntegra
 
 # 🎯 | Infecciones intraabdominales
-== De qué hablamos | ["steps", ["Peritonitis", "Abscesos", "Hígado y páncreas", "¿Por qué el cirrótico no se opera?", "Un abdomen que avisa", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Peritonitis", "Abscesos", "Hígado y páncreas", "Y 2 temas más", "Un caso para pensar"]]
 El peritoneo es la membrana que cubre las tripas. Cuando le llegan bacterias, se inflama, y eso es una peritonitis. ~ Peritonitis: se inflama la membrana del abdomen
 La pregunta que decide todo es de dónde vienen esas bacterias. Si hay un agujero en el intestino, se opera. Si no lo hay, alcanza con antibiótico.
+== Entenderlo a fondo | ["steps", ["Se perfora algo", "Sale contenido", "El peritoneo se inflama", "Junta líquido", "Drenar, cerrar y lavar"]]
+La primaria aparece sin agujero, en el que tiene ascitis, y suele ser un solo germen. La secundaria viene de una perforación, y son muchos. ~ Primaria: 1 germen · Secundaria: varios
+Si en el líquido de un cirrótico crecen varias bacterias, desconfiá: puede haber una perforación. ~ Polimicrobiana en cirrótico: buscar perforación
+El epiplón trata de tapar el agujero. Cuando lo logra, queda un absceso, y muchas veces se drena con una aguja, sin operar. ~ Absceso: drenaje percutáneo
+Después de operar, una fiebre que vuelve, hipo, o el intestino que no arranca hacen pensar en un absceso. Se pide una tomografía desde el quinto o séptimo día. ~ Sospecha: TC a los 5–7 días
 == Peritonitis | ["scale",[["ok","Primaria","ascitis o diálisis: un solo germen, antibiótico"],["bad","Secundaria","víscera perforada: cirugía + antibiótico"],["bad","Terciaria","persistente: inmunodeprimido, >50 % muere"]]]
 La primaria es la del paciente con ascitis. Un solo germen, más de doscientos cincuenta neutrófilos, y no se opera. ~ Primaria: >250 neutrófilos, un germen, sin cirugía
 La secundaria es la de la apendicitis o el divertículo perforado. ~ Secundaria: perforación de víscera
@@ -334,9 +384,14 @@ Carbapenem, que entra bien al páncreas. ~ Carbapenem
 Y drenaje por pasos: primero percutáneo o endoscópico, y cirugía solo si no alcanza. ~ Drenaje escalonado
 
 # 🔥 | Piel, partes blandas y hospital
-== De qué hablamos | ["steps", ["Las comunes", "La que no espera", "Mordedura humana", "En el hospital", "Y 4 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las comunes", "La que no espera", "Mordedura humana", "Y 5 temas más", "Un caso para pensar"]]
 Las infecciones de la piel son muy frecuentes, y casi todas se curan fácil. Pero una, la infección necrosante, destruye los tejidos en horas y mata si no se opera. ~ Casi todas son simples; una mata en horas
 El objetivo de esta clase es que aprendas a no confundirlas. Después vemos las infecciones que se agarran en el hospital y qué hacer si te pinchás.
+== Entenderlo a fondo | ["steps", ["Entra por la piel", "Superficial: roja", "Profunda: duele de más", "Gas o piel morada", "Quirófano ya"]]
+La clave de la necrosante es que el dolor no coincide con lo que se ve. La infección corre por debajo, y la piel todavía parece poca cosa. ~ Dolor desproporcionado
+Horas después, la zona deja de doler. No mejoró: se murieron los nervios. ~ Anestesia de la piel: tardío
+No hay que perder tiempo en estudios. Se confirma abriendo: el dedo separa los tejidos sin resistencia. ~ Diagnóstico: exploración quirúrgica
+La clindamicina se agrega porque frena la fábrica de toxinas, aunque el otro antibiótico ya mate la bacteria. ~ + Clindamicina: frena toxinas
 == Las comunes | ["scale",[["ok","Celulitis, erisipela","antibiótico"],["warn","Furúnculo, absceso","drenar"],["bad","No mejora","pensar en SARM"]]]
 Celulitis: antibiótico. Absceso: drenaje. ~ Celulitis: antibiótico · Absceso: drenar
 Si drenaste, diste antibiótico y sigue igual, pensá en estafilococo resistente. ~ No responde: sospechar SARM
@@ -373,9 +428,14 @@ Antibióticos amplios, más penicilina G en dosis alta. ~ Amplio espectro + peni
 Y volver a operar al otro día, para revisar. ~ Revisión quirúrgica en 24 h
 
 # ⚠️ | Choque
-== De qué hablamos | ["steps", ["Qué es", "Los tipos", "Cómo medirlo", "Tocalo y sabés cuál es", "Y 3 temas más", "Un caso para pensar"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Qué es", "Los tipos", "Cómo medirlo", "Y 4 temas más", "Un caso para pensar"]]
 El shock es una situación en la que la sangre no lleva a las células el oxígeno que necesitan. Si no se corrige rápido, los órganos dejan de funcionar. ~ Shock: los tejidos no reciben suficiente oxígeno
 Hay varios tipos, porque se puede fallar en distintos puntos: falta sangre, falla la bomba, se abren los vasos, o algo tapa la circulación. Reconocer cuál es te dice qué hacer.
+== Entenderlo a fondo | ["steps", ["Llega poca sangre", "La célula trabaja sin oxígeno", "Fabrica lactato", "Se hincha y muere", "Fallan los órganos"]]
+El choque no es presión baja: es que a las células no les llega oxígeno. Puede haberlo con una presión todavía normal. ~ Choque oculto: lactato alto con PA normal
+La presión depende de tres cosas: el tanque, la bomba y los caños. Cada tipo de choque es una de ellas que falla. ~ Volumen, corazón, vasos
+Tocar la piel te orienta. Fría y húmeda: falta volumen o falla la bomba. Caliente: se abrieron los caños. ~ Fría: hipovolémico o cardiogénico · Caliente: distributivo
+Después, mirá el cuello. Con las venas vacías, dale volumen. Con las venas llenas, buscá el corazón, un taponamiento o un neumotórax. ~ Yugulares llenas: cardiogénico u obstructivo
 == Qué es | ["steps",["Llega poca sangre al tejido","La célula se queda sin energía","Respiración anaerobia: sube el lactato","Si dura mucho: daño irreversible"]]
 El shock no es tener la presión baja. Es que la célula no recibe lo que necesita. ~ Choque: no se cubren las necesidades de la célula
 Al principio es reversible. Si se prolonga, ya no. ~ Reversible al inicio, irreversible si se prolonga
