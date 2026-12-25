@@ -439,6 +439,7 @@ document.head.appendChild(css);
 /* ---------- Reproductor ---------- */
 const IC={x:'<svg viewBox="0 0 24 24"><path d="M6 4.600 12 10.600l6-6L19.400 6l-6 6 6 6-1.400 1.400-6-6-6 6L4.600 18l6-6-6-6z"/></svg>',play:'<svg viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></svg>',pause:'<svg viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>',prev:'<svg viewBox="0 0 24 24"><path d="M18 5v14L8 12zM5 5h2.500v14H5z"/></svg>',next:'<svg viewBox="0 0 24 24"><path d="M6 5v14l10-7zM16.500 5H19v14h-2.500z"/></svg>',von:'<svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9zM15 8.500v7a4 4 0 0 0 0-7zM15 4.500v2a6 6 0 0 1 0 11v2a8 8 0 0 0 0-15z"/></svg>',voff:'<svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9zM21.400 9.400 20 8l-2.300 2.300L15.400 8 14 9.400l2.300 2.300L14 14l1.400 1.400 2.300-2.300L20 15.400l1.400-1.400-2.300-2.300z"/></svg>'};
 const RATES=[1,1.25,1.5,.8];
+let ALL=false;// reproducir la semana entera, una clase tras otra
 let W=0,C=[],ci=0,si=0,li=0,play=false,tok=0,tm=null,wake=null,muted=lsGet('conarem-gatito-voz','si')==='no',rate=+lsGet('conarem-gatito-vel','1')||1,pushed=false;
 const box=document.createElement('div');box.id='gatito';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-label','Video de la semana');document.body.appendChild(box);
 const synth=window.speechSynthesis;
@@ -457,14 +458,17 @@ function speak(text,done){const my=++tok,est=(900+text.length*68)/rate;let fin=f
 const sc=()=>C[ci].sc[si];
 const NUM={uno:1,dos:2,tres:3,cuatro:4,cinco:5,seis:6};
 const cap=t=>t.replace(/\bh C G\b/g,'hCG').replace(/\bI g ([AGME])\b/g,'Ig$1').replace(/\bT H uno\b/g,'Th1').replace(/\bT H dos\b/g,'Th2').replace(/\b([A-Z]) (?=[A-Z]\b)/g,'$1').replace(/\ba ve efe\b/g,'aVF').replace(/\ba ve ele\b/g,'aVL').replace(/\bve (uno|dos|tres|cuatro|cinco|seis)\b/gi,(m,n)=>'V'+NUM[n]).replace(/punto jota/g,'punto J');
-function menu(){hush();play=false;keepOn(false);const s=seen(),R=C[0];
+const minSem=()=>Math.round(C.slice(1).reduce((q,c)=>q+c.sc.reduce((a,x)=>a+x.l.reduce((b,y)=>b+y.say.split(' ').length,0),0),0)/135/rate);
+function menu(){ALL=false;hush();play=false;keepOn(false);const s=seen(),R=C[0];
   box.innerHTML=`<div class="gt-top"><b>${NOM(W)} con el ${pet().n}</b><button class="gt-ic" data-g="close" aria-label="Cerrar">${IC.x}</button></div><div class="gt-main"><div class="gt-menu"><div class="gt-hero"><div class="gt-cat">${pet().svg}</div><div><h2>¿Qué vemos hoy?</h2><p class="mute">Mirá primero el resumen y después las clases que más te cuesten. Se escucha con la voz de tu móvil: subí el volumen.</p></div></div>
   ${quien()}${vozPanel()}${plegar('semanas',`📅 Cambiar de semana <span class="mute small">${NOM(W)}</span>`,`<div class="gt-wk" role="group" aria-label="Elegir semana">${WEEKS.map(w=>`<button data-w="${w}" aria-pressed="${w===W}">${NOM(w)}</button>`).join('')}</div>`)}
   <button class="gt-res" data-c="0"><b>▶ Resumen de la semana ${s[W+'-0']?'✓':''}</b><span>En un par de minutos, con lo que más toman</span></button>
+  <button class="gt-res" data-all="1" style="margin-top:10px"><b>⏩ Reproducir todo de una</b><span>Las ${C.length-1} clases seguidas, sin tocar nada: unos ${minSem()} min</span></button>
+  ${(()=>{const f=C.findIndex((c,i)=>i&&!s[W+'-'+i]);return f>1?`<button class="btn" data-all="${f}" style="margin-top:10px">Seguir desde: ${esc(C[f].t)}</button>`:''})()}
   <details class="gt-dt" open style="margin-top:18px"><summary>📚 Clases por tema <span class="mute small">${C.length-1}</span></summary><div class="gt-list">${C.slice(1).map((c,i)=>{const w=c.sc.reduce((a,x)=>a+x.l.reduce((b,y)=>b+y.say.split(' ').length,0),0);return `<button data-c="${i+1}"><em>${c.e}</em><span><b>${esc(c.t)}</b><small>${Math.max(1,Math.round(w/135))} min${s[W+'-'+(i+1)]?' · ✓ vista':''}</small></span></button>`}).join('')}</div></details></div></div>`;
   $('[data-c]',box).focus({preventScroll:true})}
 function open(c){ci=c;si=li=0;play=true;
-  box.innerHTML=`<div class="gt-top"><button class="gt-ic" data-g="menu" aria-label="Volver a la lista"><svg viewBox="0 0 24 24"><path d="M15.500 4 7.500 12l8 8 1.500-1.500L10.500 12 17 5.500z"/></svg></button><b>${esc(C[c].t)}</b><button class="gt-ic" data-g="mute"></button><button class="gt-ic" data-g="close" aria-label="Cerrar">${IC.x}</button></div>
+  box.innerHTML=`<div class="gt-top"><button class="gt-ic" data-g="menu" aria-label="Volver a la lista"><svg viewBox="0 0 24 24"><path d="M15.500 4 7.500 12l8 8 1.500-1.500L10.500 12 17 5.500z"/></svg></button><b>${ALL?`<span class="mute small">${c} de ${C.length-1} ·</span> `:''}${esc(C[c].t)}</b><button class="gt-ic" data-g="mute"></button><button class="gt-ic" data-g="close" aria-label="Cerrar">${IC.x}</button></div>
   <div class="gt-dots">${C[c].sc.map((x,i)=>`<button data-d="${i}" aria-label="Ir a: ${esc(x.t)}"><i></i></button>`).join('')}</div>
   <div class="gt-board" aria-live="off"></div><div class="gt-talk"><div class="gt-cat">${pet().svg}</div><div class="gt-say"></div></div>
   <div class="gt-ctl"><button class="gt-txt" data-g="rate" aria-label="Velocidad"></button><button class="gt-ic" data-g="prev" aria-label="Anterior">${IC.prev}</button><button class="gt-ic gt-play" data-g="play"></button><button class="gt-ic" data-g="next" aria-label="Siguiente">${IC.next}</button><button class="gt-txt" data-g="again" aria-label="Repetir la frase">↻</button></div>`;
@@ -476,19 +480,23 @@ function line(){const s=sc(),x=s.l[li];$('.gt-say',box).textContent=cap(greet(x.
   const now=$('.gt-notes li.now',box),b=$('.gt-board',box);if(now&&now.offsetTop+now.offsetHeight>b.scrollTop+b.clientHeight)b.scrollTo({top:now.offsetTop-b.clientHeight/2,behavior:'smooth'});
   ctl();if(play)speak(greet(x.say,pet().voz),adv);else hush()}
 function adv(){if(li<sc().l.length-1){li++;line()}else if(si<C[ci].sc.length-1){si++;const my=tok;tm=setTimeout(()=>{if(my===tok)scene()},500)}else finish()}
-function finish(){hush();play=false;keepOn(false);const s=seen();s[W+'-'+ci]=1;lsSet('conarem-gatito',JSON.stringify(s));const n=C[ci+1];
-  $('.gt-board',box).innerHTML=`<div class="gt-end"><h2>¡Clase terminada! 🐾</h2>${n?`<button class="btn pri" data-c="${ci+1}">Siguiente: ${esc(n.t)}</button>`:''}<button class="btn" data-c="${ci}">Verla otra vez</button><button class="btn" data-g="menu">Todas las clases</button></div>`;
+function finish(){hush();const sig=ALL&&play&&C[ci+1];play=false;const s=seen();s[W+'-'+ci]=1;lsSet('conarem-gatito',JSON.stringify(s));const n=C[ci+1];
+  if(sig){$('.gt-board',box).innerHTML=`<div class="gt-end"><p class="mute">Clase ${ci} de ${C.length-1} lista ✓</p><h2>Ahora: ${esc(n.t)}</h2><button class="btn pri" data-all="${ci+1}">Seguir ya</button><button class="btn" data-g="menu">Parar acá</button></div>`;
+    $('.gt-say',box).textContent='¡Seguimos con la próxima!';ctl();li=sc().l.length-1;box.dataset.end='1';const my=tok;tm=setTimeout(()=>{if(my===tok){delete box.dataset.end;open(ci+1)}},2500);return}
+  keepOn(false);if(!n)ALL=false;
+  $('.gt-board',box).innerHTML=`<div class="gt-end"><h2>¡Clase terminada! 🐾</h2>${n?`<button class="btn pri" data-c="${ci+1}">Siguiente: ${esc(n.t)}</button>`:''}${n&&C[ci+2]?`<button class="btn" data-all="${ci+1}">⏩ Reproducir todas las que siguen</button>`:''}<button class="btn" data-c="${ci}">Verla otra vez</button><button class="btn" data-g="menu">Todas las clases</button></div>`;
   $('.gt-say',box).textContent=n?pet().ok:pet().fin;ctl();li=sc().l.length-1;box.dataset.end='1'}
 function go(d){delete box.dataset.end;hush();const m=si+d;if(d<0&&li>0){li=0;scene();return}if(m<0){scene();return}if(m>=C[ci].sc.length){finish();return}si=m;scene()}
-function close(){hush();play=false;keepOn(false);box.classList.remove('on');box.innerHTML='';document.documentElement.style.overflow='';if(pushed){pushed=false;history.back()}repaint()}
+function close(){ALL=false;hush();play=false;keepOn(false);box.classList.remove('on');box.innerHTML='';document.documentElement.style.overflow='';if(pushed){pushed=false;history.back()}repaint()}
 function setPet(k){if(!PETS[k])return;PET=k;lsSet('conarem-video-doc',k)}
 const TX={},load=w=>TX[w]?Promise.resolve(TX[w]):fetch(`gatito/s${w}.txt`).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>TX[w]=parse(t));
-function start(w,sw,ci){load(w).then(c=>{C=c;W=w;box.classList.add('on');document.documentElement.style.overflow='hidden';if(!sw)try{history.pushState({gatito:1},'',location.href);pushed=true}catch(e){}if(ci!==undefined){open(ci);return}menu();const mn=$('.gt-main',box);if(mn)mn.scrollTop=0}).catch(()=>alert('No se pudo abrir la clase. Probá de nuevo con internet.'))}
+function start(w,sw,ci,all){load(w).then(c=>{C=c;W=w;box.classList.add('on');document.documentElement.style.overflow='hidden';if(!sw)try{history.pushState({gatito:1},'',location.href);pushed=true}catch(e){}ALL=!!all;if(ci!==undefined){open(ci);return}menu();const mn=$('.gt-main',box);if(mn)mn.scrollTop=0}).catch(()=>alert('No se pudo abrir la clase. Probá de nuevo con internet.'))}
 window.addEventListener('popstate',()=>{if(box.classList.contains('on')){pushed=false;close()}});
 box.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;e.stopPropagation();if(vozClick(e,()=>{const m=$('.gt-main',box),y=m?m.scrollTop:0;menu();$('.gt-main',box).scrollTop=y}))return;const d=t.dataset;
   if(d.pet){setPet(d.pet);menu();return}
   if(d.w){if(+d.w!==W)start(+d.w,true);return}
-  if(d.c!==undefined){delete box.dataset.end;hush();open(+d.c);return}if(d.d!==undefined){delete box.dataset.end;hush();si=+d.d;scene();return}
+  if(d.all){delete box.dataset.end;hush();ALL=true;open(+d.all);return}
+  if(d.c!==undefined){ALL=false;delete box.dataset.end;hush();open(+d.c);return}if(d.d!==undefined){delete box.dataset.end;hush();si=+d.d;scene();return}
   switch(d.g){case 'close':close();break;case 'menu':delete box.dataset.end;menu();break;case 'prev':go(box.dataset.end?0:-1);break;case 'next':if(!box.dataset.end)go(1);break;
   case 'play':if(box.dataset.end){delete box.dataset.end;open(ci);break}play=!play;keepOn(play);if(play)line();else{hush();ctl()}break;
   case 'again':if(box.dataset.end)break;play=true;hush();line();break;
@@ -500,14 +508,14 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden&&play&&box.
 /* ---------- Apartado Videos ---------- */
 const MAT=w=>[['🔪','Cirugía'],['🫀','Medicina Interna'],['👶','Pediatría'],['🤰','Ginecobstetricia'],['🏥','Salud Pública']][w===41||w==='sp'?4:w%4];
 const semana=(w,all)=>{const s=seen(),c=TX[w],n=c?c.length-1:0,v=c?c.slice(1).filter((x,i)=>s[w+'-'+(i+1)]).length:0;
-  return plegar((all?'t':'s')+w,`${all?MAT(w)[0]+' ':''}${NOM(w)} <span class="mute small">${all&&w!==41?MAT(w)[1]+(n?' · ':''):''}</span><span class="mute small">${n?`${n} clases${v?` · viste ${v}`:''}`:''}</span>`,`<div class="prog"><i style="width:${n?v/n*100:0}%"></i></div><div class="gt-wk"><button class="gt-go" data-vid="${w}|0">▶ Resumen${s[w+'-0']?' ✓':''}</button><button data-vid="${w}">${w===41?'Abrir':'Abrir la semana'}</button></div>${c?`<div class="gt-cl">${c.slice(1).map((x,i)=>`<button data-vid="${w}|${i+1}">${x.e} ${esc(x.t)}${s[w+'-'+(i+1)]?' ✓':''}</button>`).join('')}</div>`:''}`,'gt-sm')};
+  return plegar((all?'t':'s')+w,`${all?MAT(w)[0]+' ':''}${NOM(w)} <span class="mute small">${all&&w!==41?MAT(w)[1]+(n?' · ':''):''}</span><span class="mute small">${n?`${n} clases${v?` · viste ${v}`:''}`:''}</span>`,`<div class="prog"><i style="width:${n?v/n*100:0}%"></i></div><div class="gt-wk"><button class="gt-go" data-vid="${w}|0">▶ Resumen${s[w+'-0']?' ✓':''}</button><button data-vid="${w}|all">⏩ Todo de una</button><button data-vid="${w}">${w===41?'Abrir':'Abrir la semana'}</button></div>${c?`<div class="gt-cl">${c.slice(1).map((x,i)=>`<button data-vid="${w}|${i+1}">${x.e} ${esc(x.t)}${s[w+'-'+(i+1)]?' ✓':''}</button>`).join('')}</div>`:''}`,'gt-sm')};
 window.videosPage=()=>`<h1>🎬 Videos</h1><p class="mute" style="max-width:64ch">Clases animadas con voz, con lo que ya salió en los exámenes. Tocá cada título para abrirlo o cerrarlo.</p><div class="gt-wk"><button data-opall="1" style="font:inherit;font-weight:700;color:inherit;cursor:pointer">Desplegar todo</button><button data-opall="0" style="font:inherit;font-weight:700;color:inherit;cursor:pointer">Plegar todo</button></div>${quien()}${vozPanel()}
   ${plegar('mt',`📚 Todas las semanas <span class="mute small">1 a 36 y Salud Pública</span>`,WEEKS.map(w=>semana(w,true)).join(''))}
   ${[1,2,3,0,'sp'].map(m=>{const W=WEEKS.filter(w=>m==='sp'?w===41:w!==41&&w%4===m);if(!W.length)return '';const[e,n]=MAT(m);return plegar('m'+m,`${e} ${n} <span class="mute small">${m==='sp'?'2026-2027':W.length+' semanas'}</span>`,W.map(w=>semana(w)).join(''))}).join('')}`;
 function repaint(){if(location.hash==='#videos'){const a=$('#app');if(a)a.innerHTML=window.videosPage()}}
 const preload=()=>{if(location.hash==='#videos'&&WEEKS.some(w=>!TX[w]))Promise.all(WEEKS.map(w=>load(w).catch(()=>{}))).then(repaint)};
 document.addEventListener('click',e=>{const oa=e.target.closest('[data-opall]');if(oa){document.querySelectorAll('#app .gt-dt,#app .gt-sm,#app .gt-vz').forEach(d=>d.open=oa.dataset.opall==='1'&&!d.closest('[data-op=mt]'));return}if(e.target.closest('#app')&&vozClick(e,repaint))return;const p=e.target.closest('#app [data-pet]');if(p){setPet(p.dataset.pet);repaint();$(`#app [data-pet="${PET}"]`)?.focus({preventScroll:true});return}
-  const v=e.target.closest('[data-vid]');if(v){const[w,c]=v.dataset.vid.split('|');start(+w,false,c===undefined?undefined:+c)}});
+  const v=e.target.closest('[data-vid]');if(v){const[w,c]=v.dataset.vid.split('|');start(+w,false,c===undefined?undefined:c==='all'?1:+c,c==='all')}});
 try{let vt;synth&&synth.addEventListener('voiceschanged',()=>{clearTimeout(vt);vt=setTimeout(()=>{if(box.classList.contains('on')){if($('.gt-menu',box)&&!$('.gt-vz',box)?.open)menu()}else repaint()},200)});voices()}catch(e){}
 window.addEventListener('hashchange',()=>{if(!box.classList.contains('on')&&box._u&&!play){try{if(synth.speaking)synth.cancel()}catch(e){}}preload()});preload();repaint();
 
