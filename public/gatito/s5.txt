@@ -22,6 +22,9 @@ Ronca, para de respirar y se duerme de día: apnea obstructiva. Lo más eficaz e
 Ese fue el resumen. Elegí la clase que más te cueste y la vemos despacio.
 
 # 🩸 | Trombosis y embolia pulmonar
+== De qué hablamos | ["steps", ["Por qué se forma", "La pierna y el brazo", "La gran simuladora", "Diagnóstico", "Gravedad y tratamiento", "Un caso para pensar"]]
+En esta clase vemos un viaje: un coágulo se forma en una vena profunda de la pierna, se suelta, pasa por el corazón y tapa una arteria del pulmón. Eso es una embolia pulmonar. ~ TEP: un coágulo de la pierna viaja al pulmón
+Es la causa de muerte evitable más común en el hospital, porque se puede prevenir. Vemos quién está en riesgo, cómo sospecharla y cómo se trata según la gravedad.
 == Por qué se forma | ["cards",[["🐌","Estasis"],["🧱","Lesión del endotelio"],["🩸","Hipercoagulabilidad"]]]
 Es la causa de muerte evitable más común en el hospital. ~ Muerte evitable más común en internados
 Todo se resume en la tríada de Virchow: sangre quieta, pared dañada y sangre que coagula de más. ~ Virchow: estasis + lesión endotelial + hipercoagulabilidad
@@ -50,6 +53,9 @@ Oxígeno, heparina y trombolíticos, si no hay una contraindicación. ~ Heparina
 Si la presión hubiera estado normal, solo anticoagulás, y mirás el ventrículo derecho con ecografía y troponina. ~ Presión normal: anticoagular y evaluar el VD
 
 # 🫀 | Hipertensión pulmonar
+== De qué hablamos | ["steps", ["El número nuevo", "Los cinco grupos", "Diagnóstico", "Por qué mata", "Un caso para pensar"]]
+La hipertensión pulmonar es la presión alta, pero solo en las arterias que van del corazón al pulmón. No tiene que ver con la presión que medís en el brazo. ~ HP: presión alta en las arterias del pulmón
+El ventrículo derecho tiene que empujar contra esa presión y termina fallando. Vemos cómo se define, sus cinco grupos según la causa, y cómo se confirma.
 == El número nuevo | ["scale",[["ok","Antes","25 mmHg o más"],["bad","Ahora","más de 20 mmHg"]]]
 El valor cambió: ahora es presión media mayor a veinte. ~ Presión arterial pulmonar media >20 mmHg
 Lo más frecuente es que venga del corazón izquierdo o de una enfermedad del pulmón. ~ Causas: corazón izquierdo y neumopatía
@@ -68,6 +74,9 @@ Primero ecocardiograma. Si sugiere presión alta, cateterismo derecho para confi
 Y no te olvides de la gammagrafía, para buscar coágulos crónicos: es la forma que se puede operar. ~ Gammagrafía V/Q: descartar grupo 4
 
 # 📉 | Obstructivo o restrictivo
+== De qué hablamos | ["steps", ["Las curvas", "Obstructivos", "Restrictivos", "Leer una espirometría", "Un caso para pensar"]]
+Las enfermedades del pulmón se dividen en dos grandes grupos. En las obstructivas, al aire le cuesta salir. En las restrictivas, al pulmón le cuesta llenarse. ~ Espirometría: soplar para medir el pulmón
+Se separan con la espirometría, que es un estudio donde el paciente sopla fuerte en un tubo. Vemos cómo se lee.
 == Las curvas | ["flow","all"]
 La espirometría dibuja cómo sale el aire. En el obstructivo sale lento, y la curva se hunde. ~ Obstructivo: FEV1/FVC bajo
 En el restrictivo la curva tiene buena forma, pero es chiquita. ~ Restrictivo: capacidad pulmonar total <80 %
@@ -88,6 +97,9 @@ Cociente bajo: obstructivo. No es reversible, así que asma no parece. ~ 0,55: o
 Y la difusión baja dice que se perdieron alvéolos: enfisema. ~ DLCO baja en obstructivo: enfisema
 
 # 🌬️ | Asma
+== De qué hablamos | ["steps", ["Qué es", "Tratamiento", "Crisis"]]
+El asma es una inflamación crónica de los bronquios. Frente a un estímulo se cierran, y el paciente silba y se queda sin aire. Lo característico es que esa obstrucción es reversible. ~ Asma: bronquios inflamados que se cierran y se abren
+El cursillo aclara que hoy no está en el temario, pero ya la tomaron, así que la vemos corta: qué es, cómo se trata y qué hacer en una crisis.
 == Qué es | ["flow","rev"]
 El cursillo aclara que hoy el asma no está en el temario, pero ya la tomaron, así que la vemos rápido. ~ Hoy fuera del temario, pero ya salió
 Es una obstrucción que va y viene, por inflamación e hiperreactividad. ~ Obstrucción episódica y reversible
@@ -103,6 +115,9 @@ En la crisis, salbutamol cada veinte minutos y oxígeno. ~ Salbutamol cada 20 mi
 Si no responde en una o dos horas, corticoide sistémico. ~ Sin respuesta: corticoide IV
 
 # 🧬 | Hipersensibilidad y eosinófilos
+== De qué hablamos | ["steps", ["Neumonitis por hipersensibilidad", "Eosinófila aguda", "Eosinófila crónica", "Las sistémicas", "Löffler", "Y 2 temas más"]]
+Acá agrupamos enfermedades en las que el pulmón se inflama por una reacción de las defensas. En unas, la culpa es de algo que el paciente respira. En las otras, el pulmón se llena de eosinófilos. ~ El pulmón reacciona a algo que respiró o a un parásito
+Se parecen mucho a una neumonía, y por eso se confunden. La pista está en el trabajo, los animales, los viajes y el análisis de sangre.
 == Neumonitis por hipersensibilidad | ["cards",[["🌾","Granjero: heno con moho"],["🐦","Criador de pájaros"],["🧪","Industria química"]]]
 Respira un antígeno en el trabajo o en la casa, y a las cuatro a ocho horas tiene fiebre y disnea. ~ Aguda: 4–8 h después de exponerse
 El lavado muestra linfocitos, y el tratamiento es alejarse del antígeno. ~ Lavado: linfocitosis · Evitar el antígeno
@@ -129,6 +144,9 @@ Si solo está el pulmón: aguda o crónica. Si hay otros órganos, mirá el asma
 Con asma y mononeuritis, poliangeítis. Sin asma y con daño del corazón, hipereosinófilo. ~ Asma + mononeuritis: Churg-Strauss
 
 # ⛏️ | Pulmón y trabajo
+== De qué hablamos | ["steps", ["Asbesto", "Silicosis", "Las otras", "Un caso para pensar", "Arriba o abajo"]]
+Hay polvos que se respiran durante años en el trabajo y que el pulmón no puede eliminar. Quedan ahí, inflaman, y dejan cicatrices. Se llaman neumoconiosis. ~ Neumoconiosis: polvo que se respira en el trabajo
+Cada polvo tiene su oficio, su lugar en la radiografía y su complicación. Preguntá siempre de qué trabajó el paciente, aunque ya esté jubilado.
 == Asbesto | ["cards",[["🏗️","Placas pleurales: hubo exposición"],["🎗️","Cáncer de pulmón: el más frecuente"],["80 %","de los mesoteliomas"]]]
 Fibrosis, cáncer de pulmón, mesotelioma y placas calcificadas: todo eso es asbesto. ~ Fibrosis, cáncer, mesotelioma, placas ~ Conarem 2019
 La placa sola dice que hubo exposición, no que haya enfermedad. ~ Placa pleural: solo exposición
@@ -149,6 +167,9 @@ Un truco: lo que pica piedra o carbón va arriba. El asbesto va abajo. ~ Sílice
 Y el que fuma y tuvo asbesto multiplica el riesgo de cáncer de pulmón. ~ Asbesto + tabaco: cáncer
 
 # 🕳️ | Bronquiectasias
+== De qué hablamos | ["steps", ["Un bronquio roto", "Cómo se ven", "Tratamiento", "Por qué se dilata", "Un caso para pensar"]]
+Una bronquiectasia es un bronquio que quedó dilatado para siempre, porque su pared se dañó. Ahí se junta moco, el moco se infecta, y la infección daña más la pared: es un círculo. ~ Bronquiectasia: bronquio dilatado para siempre
+El paciente típico tose todos los días con mucha flema. Vemos qué la causa, cómo se ve en la tomografía y cómo se trata.
 == Un bronquio roto | ["cards",[["🔁","Infección, moco, más infección"],["🤧","Tos con mucho esputo"],["🥁","Dedos en palillo de tambor"]]]
 El bronquio se dilata y no vuelve. Se llena de moco, se infecta, y se daña más. ~ Dilatación irreversible: círculo vicioso
 El paciente tiene tos con mucho esputo, y varias reagudizaciones por año. ~ Tos productiva y reagudizaciones ~ Conarem 2025
@@ -168,6 +189,9 @@ Tomografía para confirmar, cultivo de esputo para elegir el antibiótico, y des
 Si crece Pseudomonas, el pronóstico es peor. ~ Pseudomonas: peor evolución
 
 # 🚬 | EPOC
+== De qué hablamos | ["steps", ["Qué se rompe", "Diagnóstico", "GOLD", "Estable", "Exacerbación", "Y 2 temas más"]]
+La enfermedad pulmonar obstructiva crónica es el daño que deja el cigarrillo después de muchos años. Los bronquios se estrechan y los alvéolos se rompen, así que el aire queda atrapado. ~ EPOC: el aire entra, pero no puede salir
+A diferencia del asma, esto no vuelve a la normalidad. Vemos cómo se confirma, cómo se clasifica, el tratamiento de todos los días y el de las crisis.
 == Qué se rompe | ["cards",[["🎈","Enfisema: alvéolos destruidos"],["🤧","Bronquitis crónica: tos y flema"],["〰️","Vía aérea chica: estrecha"]]]
 El humo desequilibra proteasas y antiproteasas, y se rompe la elastina. ~ Proteasas > antiproteasas: se degrada la elastina ~ Conarem Sub 2026
 Centrolobular: tabaco, lóbulos superiores. Panlobular: déficit de alfa uno antitripsina, lóbulos inferiores. ~ Centrolobular: tabaco, arriba · Panlobular: α1AT, abajo
@@ -195,6 +219,9 @@ Son dos extremos. La mayoría tiene un poco de cada uno. ~ Espectro: enfisema y 
 Lo que siempre hay que hacer es dejar el cigarrillo y vacunar contra la gripe. ~ Dejar de fumar + vacuna antigripal
 
 # 🐝 | Enfermedad intersticial
+== De qué hablamos | ["steps", ["Sospecha", "Fibrosis idiopática", "Con enfermedad del tejido conectivo", "Un caso para pensar", "Tres intersticiales"]]
+El intersticio es la pared finita que separa el aire de la sangre en el pulmón. En estas enfermedades esa pared se inflama y se llena de cicatrices, así que el oxígeno pasa con dificultad. ~ Intersticio: la pared entre el aire y la sangre
+El paciente típico tiene falta de aire que empeora de a poco, y tos seca. Vemos cómo sospecharla, la forma más grave, y las que vienen con enfermedades reumáticas.
 == Sospecha | ["steps",["Disnea progresiva y tos seca","Tomografía de alta resolución","Causa conocida o desconocida"]]
 Disnea que avanza y tos seca. El estudio clave es la tomografía de alta resolución. ~ Estudio inicial: TC de alta resolución ~ Conarem Sub 2026
 == Fibrosis idiopática | ["cards",[["🐝","Panal de abeja"],["⬇️","Basal y subpleural"],["👴","Varón mayor, fumador"],["3–5 años","mitad sobrevive"]]]
@@ -213,6 +240,9 @@ Panal y mayor: idiopática. Vidrio esmerilado en mujer con enfermedad del colág
 Joven con ganglios en los dos hilios: sarcoidosis. ~ Adenopatía hiliar bilateral: sarcoidosis
 
 # 💧 | Derrame pleural
+== De qué hablamos | ["steps", ["¿Trasudado o exudado?", "Criterios de Light", "Paraneumónico", "Los otros líquidos", "Un caso para pensar"]]
+El pulmón está envuelto por la pleura, que son dos capas con un poquito de líquido. Cuando ese líquido se junta en exceso, es un derrame pleural, y aprieta al pulmón. ~ Derrame: líquido entre el pulmón y la pared
+El líquido se saca con una aguja y se analiza. El resultado te dice si el problema es de presiones o de la propia pleura, y de ahí sale todo lo demás.
 == ¿Trasudado o exudado? | ["scale",[["ok","Trasudado","insuficiencia cardíaca izquierda, cirrosis"],["bad","Exudado","neumonía, cáncer, embolia, tuberculosis"]]]
 Es la primera pregunta. Y la causa más común de derrame es la insuficiencia cardíaca izquierda. ~ Más común: insuficiencia cardíaca izquierda ~ FCM-UNA 2026
 == Criterios de Light | ["cards",[["0,5","proteínas pleura/suero"],["0,6","LDH pleura/suero"],["⅔","LDH mayor a ⅔ del límite normal"]]]
@@ -232,6 +262,9 @@ Tubo de drenaje, además del antibiótico. ~ Empiema: tubo de drenaje
 La glucosa está baja porque las bacterias y los neutrófilos se la comen, y el ácido baja el p H. ~ Glucosa y pH bajos: infección activa
 
 # 🎈 | Neumotórax
+== De qué hablamos | ["steps", ["Espontáneo", "A tensión", "Un caso para pensar", "Chico o grande"]]
+Neumotórax quiere decir aire entre el pulmón y la pared del pecho. Ese aire le quita al pulmón el vacío que lo mantiene abierto, y el pulmón se desinfla. ~ Neumotórax: aire donde no tiene que haber
+Puede pasar solo, sin ningún golpe. Vemos quién lo tiene, cuándo alcanza con mirar, y la forma a tensión, que mata en minutos.
 == Espontáneo | ["chest","neumo"]
 El primario es del flaco alto que fuma: se rompe una bulla del vértice. ~ Primario: bullas apicales, fumador; recae 50 %
 Primero se aspira. Si no se expande o repite, toracoscopia. ~ Aspiración simple; recurrente: toracoscopia
@@ -248,6 +281,9 @@ El oxígeno acelera la reabsorción del aire. ~ Oxígeno: reabsorbe más rápido
 Y si vuelve, se pega la pleura con toracoscopia. ~ Recurrente: toracoscopia y abrasión
 
 # 😴 | Apnea del sueño
+== De qué hablamos | ["steps", ["Sospecha", "Diagnóstico", "Tratamiento", "Qué le hace al cuerpo", "Un caso para pensar"]]
+En la apnea del sueño, los músculos de la garganta se aflojan al dormir, la vía aérea se cierra y el paciente deja de respirar por unos segundos. El cerebro lo despierta, y todo vuelve a empezar. ~ Apnea del sueño: la garganta se cierra al dormir
+Eso se repite muchas veces por noche. Por eso ronca, no descansa, y le sube la presión.
 == Sospecha | ["cards",[["😤","Ronca"],["😴","Se duerme de día"],["⚖️","Obesidad"],["💊","Presión que no baja"]]]
 Lo más común es el ronquido, y de día, la somnolencia. ~ Ronquido y somnolencia diurna
 Factores: obesidad, varón y mayor edad. ~ Obesidad, varón, edad

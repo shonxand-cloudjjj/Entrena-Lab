@@ -16,6 +16,9 @@ Cabestrillo: debajo del medio de la uretra. ~ Uretra media ~ Conarem 2023
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 📅 | Amenorrea
+== De qué hablamos | ["steps", ["Primaria o secundaria", "¿Tiene mamas? ¿Tiene útero?", "El camino", "Insuficiencia ovárica", "Un caso para pensar"]]
+Amenorrea quiere decir que no hay menstruación. Si nunca la tuvo, es primaria. Si la tenía y se cortó, es secundaria, y la primera causa es el embarazo. ~ Amenorrea: falta de menstruación
+Para que haya regla tienen que funcionar el cerebro, el ovario y el útero, y la salida tiene que estar abierta. El estudio consiste en ver cuál de esos falla.
 == Primaria o secundaria | ["scale",[["warn","Primaria","15 años sin regla, o 13 sin mamas"],["warn","Secundaria","3 meses si era regular"]]]
 Lo primero, siempre, test de embarazo. ~ 1.º β-hCG
 Asherman no puede ser primaria: es una cicatriz. ~ Asherman: secundaria ~ FCM-UNA 2022
@@ -38,6 +41,9 @@ Corazón: aorta bicúspide y coartación. ~ Ecocardiograma + RM de aorta
 Estrógeno de a poco, y después progesterona. ~ Estrógeno gradual → progestágeno
 
 # 🥚 | Ovario poliquístico
+== De qué hablamos | ["steps", ["Dos de tres", "Por qué", "Tratar", "Lo que no es", "Un caso para pensar"]]
+El síndrome de ovario poliquístico es el problema hormonal más común de la mujer joven. Los ovarios fabrican andrógenos de más y no llegan a ovular, y eso empeora con la resistencia a la insulina. ~ SOP: ovulan poco y tienen andrógenos altos
+Por eso tiene reglas muy separadas, vello, acné y dificultad para embarazarse. Vemos los criterios, y cómo se trata según lo que ella busca.
 == Dos de tres | ["cards",[["📅","No ovula o poco"],["🧔","Vello, acné, testosterona"],["🔍","Muchos folículos en la eco"]]]
 Rotterdam: dos de tres, y descartar lo demás. ~ Rotterdam: 2 de 3 ~ Conarem Sub 2025
 En la adolescente la ecografía no vale. ~ Adolescente: sin criterio ecográfico
@@ -59,6 +65,9 @@ Si la DHEA S fuera mayor a setecientos, suprarrenal. ~ DHEA-S >700: suprarrenal
 Ecografía: Sertoli Leydig. Cirugía. ~ Sertoli-Leydig: cirugía
 
 # 👫 | No se embarazan
+== De qué hablamos | ["steps", ["Cuándo estudiar", "Tres preguntas", "Reserva", "Semen", "Pérdidas repetidas", "Un caso para pensar"]]
+Se habla de infertilidad cuando una pareja busca un embarazo durante un año y no lo logra. La causa puede estar en ella, en él, o en los dos, así que siempre se estudia a los dos. ~ Infertilidad: 1 año sin embarazo
+Hay que contestar tres preguntas: si hay óvulo, si las trompas están abiertas, y si hay buenos espermatozoides.
 == Cuándo estudiar | ["time",[["<35","un año"],["35–40","seis meses"],[">40","ya"]]]
 Se estudia a los dos, desde la primera consulta. ~ Estudiar a la pareja ~ FCM-UNA 2026
 La caída fuerte empieza a los treinta y dos. ~ Declina: 32 años ~ FCM-UNA 2026
@@ -84,6 +93,9 @@ Internar, cristaloide, albúmina, heparina, y drenar si no respira. ~ Líquidos 
 Se evita con letrozol, dosis bajas y congelando embriones. ~ Prevención: disparar con agonista GnRH
 
 # 🔥 | Menopausia
+== De qué hablamos | ["steps", ["El camino", "Sofocos", "Hormonas", "Hueso", "Un caso para pensar"]]
+La menopausia es la última regla, y se confirma cuando pasó un año entero sin menstruar. Llega porque al ovario se le terminan los folículos, y deja de fabricar estrógeno. ~ Menopausia: 1 año sin regla
+Esa falta de estrógeno causa los sofocos, la sequedad, y la pérdida de hueso. Vemos cómo empieza, cómo se trata, y quién no puede usar hormonas.
 == El camino | ["time",[["Transición","ciclos que varían"],["Última regla","51 años"],["12 meses después","recién se dice menopausia"]]]
 Al inicio los ciclos cambian, y todavía ovula. ~ Transición temprana: intervalos variables ~ Conarem Sub 2025
 F S H alta, irregular y sin ovular. ~ Transición: ↑ FSH ~ Conarem 2023
@@ -106,6 +118,9 @@ Paroxetina tampoco: le quita efecto al tamoxifeno. ~ Paroxetina: inhibe CYP2D6
 Venlafaxina o gabapentina. ~ Venlafaxina o gabapentina
 
 # 💦 | Incontinencia
+== De qué hablamos | ["steps", ["Tose o corre", "Estudiar", "Remedios culpables", "Tratar", "Un caso para pensar"]]
+La incontinencia urinaria es la pérdida de orina sin querer. Es muy frecuente, y muchas mujeres no la cuentan por vergüenza, así que hay que preguntar. ~ Incontinencia: se le escapa la orina
+Hay dos tipos principales. En una se escapa al toser o hacer fuerza. En la otra, hay ganas súbitas y no llega al baño. Se tratan de manera muy distinta.
 == Tose o corre | ["scale",[["warn","Esfuerzo","tose, ríe: uretra floja"],["warn","Urgencia","de golpe, no llega"],["warn","Rebosa","gotea siempre, vejiga llena"]]]
 Cae la presión de cierre de la uretra. ~ ↓ presión de cierre ~ Conarem 2023
 Urgencia, muchas veces de día y de noche: vejiga hiperactiva. ~ Vejiga hiperreactiva ~ Conarem Sub 2023
@@ -129,6 +144,9 @@ Si no se tiñe, uréter: urografía por tomografía. ~ −: ureterovaginal → u
 Chica: sonda por semanas. Si no, cirugía a los tres meses. ~ Sonda 4–6 sem → cirugía
 
 # ⬇️ | Prolapso
+== De qué hablamos | ["steps", ["Por qué baja", "Medir", "Tratar", "Un caso para pensar"]]
+La vejiga, el útero y el recto están sostenidos por ligamentos y músculos. Cuando ese sostén se debilita, sobre todo por los partos, los órganos bajan, y la mujer siente un bulto en la vagina. ~ Prolapso: los órganos bajan por la vagina
+Vemos qué sostiene cada parte, cómo se mide cuánto bajó, y qué opciones hay, con y sin cirugía.
 == Por qué baja | ["layers",["Nivel I: cuelga de uterosacros y cardinales","Nivel II: paredes a los costados","Nivel III: cuerpo perineal"]]
 Es una hamaca con tres amarres. ~ DeLancey: 3 niveles
 Nivel dos: los costados, hasta las espinas. ~ Nivel II: paravaginal ~ Conarem 2022
@@ -147,6 +165,9 @@ Subirlo con un pesario, y el riñón mejora. ~ Reducir con pesario: desobstruye
 Después, cirugía. Si no tiene relaciones, se puede cerrar la vagina. ~ Colpocleisis
 
 # 🧩 | Cómo se arma el útero
+== De qué hablamos | ["steps", ["Müller", "Himen y vagina", "Sexo y genes", "Un caso para pensar"]]
+Para entender por qué una mujer nace sin útero o con dos, hay que ver cómo se forma. El útero, las trompas y la parte alta de la vagina salen de dos tubos, los conductos de Müller. ~ Cómo se forma el aparato genital
+Vemos qué paso falla en cada malformación. Después, cómo los genes y las hormonas deciden que ese embrión se desarrolle como varón o como mujer.
 == Müller | ["uterus","pair"]
 Dos tubos se juntan, y el medio se borra. ~ Fusión + reabsorción
 No se juntan: didelfo o bicorne. No se borra: tabicado. ~ Falla fusión: bicorne · Falla reabsorción: tabicado

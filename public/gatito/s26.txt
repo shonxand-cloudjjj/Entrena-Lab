@@ -20,6 +20,9 @@ Neumococo sensible: ampicilina. ~ Neumococo: ampicilina ~ Conarem 2023
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🤧 | Resfrío, oído y senos
+== De qué hablamos | ["steps", ["Resfrío", "Otitis", "Sinusitis", "Un caso para pensar"]]
+El resfrío común es un virus que inflama la nariz. Un niño puede tener entre seis y ocho por año, y se cura solo. ~ Resfrío y las dos cosas en que se complica
+A veces el moco tapa el oído o los senos de la cara, y ahí crecen bacterias: aparecen la otitis y la sinusitis. Vemos cuándo hace falta un antibiótico, y cuándo no.
 == Resfrío | ["cards",[["🦠","Rinovirus"],["📅","7–10 días"],["🍯","Miel: >1 año"],["🚫","Sin jarabes"]]]
 Mocos, sin fiebre, come bien: rinovirus. ~ Rinovirus ~ Conarem Sub 2025
 Los jarabes con dextrometorfano no sirven, y pueden intoxicar. ~ Dextrometorfano: ineficaz y tóxico ~ Conarem 2020
@@ -40,6 +43,9 @@ Preseptal: hinchado, pero el ojo se mueve bien. ~ Preseptal: motilidad normal
 Tomografía, antibiótico en vena y oculista. ~ TC + ceftriaxona + vancomicina
 
 # 🐶 | Garganta y laringe
+== De qué hablamos | ["steps", ["Garganta", "Crup", "Epiglotitis", "Traqueítis", "Un caso para pensar"]]
+Primero vemos el dolor de garganta, donde la pregunta es si es un virus o un estreptococo, que sí necesita antibiótico. ~ Garganta: ¿virus o bacteria? Laringe: ¿se cierra?
+Después bajamos a la laringe. Ahí el problema es que la vía aérea del niño es muy angosta, y si se hincha, no pasa el aire. Hay tres cuadros que separar: el crup, la epiglotitis y la traqueítis.
 == Garganta | ["scale",[["ok","Virus","tos, mocos, ronco"],["bad","Estreptococo","5–15 años, pus, ganglio, sin tos"]]]
 Con tos y mocos no pidas el test. ~ Centor: sin tos, fiebre, exudado, ganglio
 Penicilina o amoxicilina diez días, para cuidar el corazón. ~ Amoxicilina 10 días: evita fiebre reumática
@@ -60,6 +66,9 @@ Placa de perfil: espacio delante de las vértebras muy ancho. ~ Rx: espacio prev
 Tomografía, antibiótico en vena, y drenar si no cede. ~ TC + clindamicina o ampicilina-sulbactam
 
 # 🎐 | Bronquiolitis
+== De qué hablamos | ["steps", ["Qué es", "Score de Tal", "Tratar", "Un caso para pensar"]]
+La bronquiolitis es una infección por virus de los bronquios más chiquitos, en menores de dos años. Se hinchan y se llenan de moco, y al bebé le cuesta sacar el aire. ~ Bronquiolitis: virus en los bronquios más chicos
+Es la causa más común de internación del bebé en invierno. Vemos cómo se mide la gravedad, y por qué casi ningún remedio sirve.
 == Qué es | ["steps",["Virus sincitial","Moco y células muertas","Tapa bronquios de 1 mm","Aire que entra y no sale","Silba, se cansa"]]
 Es de mirar y escuchar. No hace falta placa. ~ Diagnóstico clínico ~ Conarem 2021
 Peor al tercer día. ~ Máximo riesgo: primeras 72 h
@@ -76,6 +85,9 @@ Internar con monitor. ~ Internar monitorizado
 Cafeína y alto flujo ayudan. A veces necesita respirador. ~ CNAF; intubar si se repite
 
 # 🫁 | Neumonía y derrame
+== De qué hablamos | ["steps", ["Qué germen", "Tratar", "Derrame", "Lobar congénito", "Un caso para pensar"]]
+En la neumonía, la infección llega a los alvéolos, que se llenan de pus, y por eso el niño respira rápido. Es de las primeras causas de muerte en menores de cinco años en el mundo. ~ Neumonía: el alvéolo se llena de pus
+El germen cambia con la edad, y de eso depende el antibiótico. También vemos qué hacer cuando se junta líquido alrededor del pulmón.
 == Qué germen | ["time",[["0–3 sem","estreptococo B, E. coli"],["3 sem–4 años","virus, neumococo"],["≥5 años","mycoplasma, neumococo"]]]
 Respira rápido: es el signo que más vale. ~ Taquipnea: el más sensible
 En el examen, para el escolar marcaron neumococo, estreptococo B y estafilococo. ~ Escolar ~ Conarem 2024
@@ -94,6 +106,9 @@ Anemia con Coombs: aglutininas frías. ~ Crioaglutininas: hemólisis
 Azitromicina, y mantenerla abrigada. ~ Azitromicina + evitar frío
 
 # 🦠 | Tuberculosis y VIH
+== De qué hablamos | ["steps", ["TB en el niño", "VIH", "Un caso para pensar"]]
+El niño se contagia la tuberculosis de un adulto que vive con él, así que siempre hay que buscar quién fue. Es más difícil de confirmar que en el adulto, y puede ir rápido a las meninges. ~ Tuberculosis y VIH en la infancia
+Después vemos el V I H, que en el niño casi siempre viene de la madre, y que se puede prevenir si ella recibe tratamiento.
 == TB en el niño | ["steps",["Un adulto en casa tose","Pocos bacilos","Ganglio en el hilio","No gana peso","Meningitis: la que mata"]]
 No escupe, y tiene pocos bacilos: cuesta confirmarla. ~ Paucibacilar; aspirado gástrico
 Tuberculina de diez, o cinco si tiene riesgo. ~ PPD ≥10 mm; ≥5 en contacto o VIH
@@ -112,6 +127,9 @@ Trimetoprima sulfa con corticoide, sin esperar. ~ TMP-SMX + prednisona
 P C R de V I H al bebé, y prueba a la mamá. ~ PCR VIH al bebé + madre
 
 # 🟡 | Hepatitis
+== De qué hablamos | ["steps", ["Las letras", "Marcadores de B", "Lo que avisa que falla", "Un caso para pensar"]]
+La hepatitis es la inflamación del hígado, y en el niño la causa más común son los virus. La A es la más frecuente, y muchas veces pasa sin que nadie se dé cuenta. ~ Hepatitis viral en el niño
+La B importa porque, si el bebé se contagia al nacer, casi siempre se vuelve crónica. Vemos cómo leer sus análisis, y qué avisa que el hígado está fallando.
 == Las letras | ["scale",[["ok","A y E","por la boca, no quedan"],["bad","B","parto; el recién nacido queda crónico 90 %"],["bad","C","la que más se cronifica"]]]
 A: boca, nunca crónica. ~ VHA: solo aguda
 Contagia hasta siete días después de ponerse amarillo. ~ VHA: hasta 7 días de ictericia ~ Conarem 2026
@@ -129,6 +147,9 @@ Falla hepática aguda. ~ Insuficiencia hepática aguda
 Glucosa, y a un centro con trasplante hoy. ~ Glucosa + traslado a centro de trasplante
 
 # 🦟 | Dengue
+== De qué hablamos | ["steps", ["Las tres fases", "Alarma", "Grupos", "Chikungunya", "Un caso para pensar"]]
+El dengue es un virus que transmite el mosquito Aedes aegypti. Pasa por tres fases: unos días de fiebre, una fase crítica en la que el líquido se escapa de los vasos, y la recuperación. ~ Dengue: fiebre, fase crítica, recuperación
+Lo que mata no es la fiebre, sino esa pérdida de líquido. Vemos las señales de alarma, y cómo se decide quién va a su casa y quién se interna.
 == Las tres fases | ["time",[["Días 1–3","fiebre: NS1"],["Días 3–7","baja la fiebre: PELIGRO"],["Días 7–10","recupera: cuidado con el líquido"]]]
 Lo malo empieza cuando la fiebre baja. ~ Fase crítica: defervescencia
 N S uno, los primeros tres a cinco días. Al séptimo ya no sirve. ~ NS1: primeros días, no al 7.º ~ Conarem 2022
@@ -149,6 +170,9 @@ Veinte por kilo en quince minutos, y reevaluar. ~ Grupo C: 20 ml/kg en 15 min
 Si el hematocrito baja y sigue mal, está sangrando: sangre. ~ ↓ Hto + choque: transfundir
 
 # 😷 | Covid en el niño
+== De qué hablamos | ["steps", ["Lo común", "Lo que viene después", "Un caso para pensar"]]
+En los niños, el covid casi siempre es leve, o ni siquiera da síntomas. Por eso no nos detenemos mucho en la fase aguda. ~ Covid: en el niño suele ser leve
+Lo que hay que conocer es lo que puede venir semanas después: un síndrome inflamatorio que toma varios órganos y se parece a la enfermedad de Kawasaki.
 == Lo común | ["cards",[["2–14","días de incubación"],["🤧","Leve casi siempre"],["🚫","No come"],["🫁","Le cuesta respirar"]]]
 De dos a catorce días. ~ Incubación: 2–14 días ~ Conarem 2025
 Rechaza la comida o está seco: alarma. ~ Alarma: deshidratación, no come ~ Conarem 2023

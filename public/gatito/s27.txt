@@ -18,6 +18,9 @@ El estrógeno más potente es el estradiol. ~ 17β-estradiol ~ Conarem 2020
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🌿 | La vulva
+== De qué hablamos | ["steps", ["Pica", "Bultos", "Vulvodinia", "Un caso para pensar"]]
+La vulva es la parte externa de los genitales de la mujer. Las consultas son tres: que pica, que apareció un bulto, o que duele sin que se vea nada. ~ Vulva: pica, tiene un bulto o duele
+Lo más importante es la que pica hace mucho en una mujer mayor, porque algunas de esas enfermedades pueden transformarse en cáncer y hay que biopsiar.
 == Pica | ["scale",[["warn","Liquen escleroso","blanca, fina, borra los labios"],["warn","Liquen plano erosivo","roja, duele, también boca y vagina"],["ok","Liquen simple","gruesa de tanto rascar"],["ok","Psoriasis","placa roja neta"]]]
 Escleroso: papel de cigarrillo, pica más de noche. ~ Liquen escleroso: nocturno ~ Conarem Sub 2025
 Una de cada cuatro tiene otra enfermedad autoinmune. ~ 20–30 % autoinmune ~ Conarem Sub 2023
@@ -40,6 +43,9 @@ Si entra más de un milímetro, hay que mirar los ganglios. ~ Invasión >1 mm: g
 Y si los sacás, la pierna se puede hinchar. ~ Linfadenectomía: linfedema ~ Conarem 2020
 
 # 🩸 | Sangrado anormal
+== De qué hablamos | ["steps", ["PALM-COEIN", "Según la edad", "Tratar", "Un caso para pensar"]]
+El sangrado uterino anormal es el que cambia en cantidad, en duración o en momento con respecto a una menstruación normal. Es de las consultas más frecuentes. ~ Sangrado anormal: distinto a su regla
+Las causas se ordenan con una palabra, PALM COEIN: las primeras se ven en una imagen, y las otras no. La causa más probable depende de la edad.
 == PALM-COEIN | ["scale",[["warn","Se ve","Pólipo, Adenomiosis, Leiomioma, Maligno"],["warn","No se ve","Coagulación, Ovulación, Endometrio, Iatrogenia"]]]
 Lo que se ve en la imagen, y lo que no. ~ PALM: estructural · COEIN: no
 Entre reglas se llama metrorragia. ~ Intermenstrual: metrorragia ~ FCM-UNA 2021
@@ -59,6 +65,9 @@ Hiperplasia atípica: uno de cada tres ya tiene cáncer. Histerectomía. ~ Atíp
 Si no puede operarse, progestágeno y biopsia cada tres meses. ~ Progestina + biopsia c/3 meses ~ Conarem 2022
 
 # 🥎 | Miomas y endometrio
+== De qué hablamos | ["steps", ["FIGO", "Quién y qué hacer", "Endometrio maligno", "Un caso para pensar"]]
+El mioma es una bola de músculo que crece en la pared del útero. Es benigno y muy común, y la mayoría no da síntomas. ~ Mioma: tumor benigno del músculo del útero
+Que sangre, duela o impida un embarazo depende de dónde está. Vemos esa clasificación, a quién se trata, y al final qué te hace pensar en un cáncer de endometrio.
 == FIGO | ["mioma",{}]
 Cero, uno y dos: adentro de la cavidad. Son los que sangran. ~ 0–2: submucosos, sangran
 Tres toca el endometrio, pero es todo intramural. ~ 3: contacto con el endometrio ~ Conarem 2026
@@ -78,6 +87,9 @@ Se maneja con analgésico y reposo. ~ Analgesia + hidratación
 Miomectomía en el embarazo, casi nunca: sangra muchísimo. ~ No miomectomía en el embarazo
 
 # 🌋 | Endometriosis y adenomiosis
+== De qué hablamos | ["steps", ["Cómo llega", "Las pistas", "Estudiar", "Adenomiosis", "Un caso para pensar"]]
+El endometrio es la capa que recubre el útero por dentro y que se desprende con la regla. En la endometriosis, ese tejido crece afuera, en los ovarios o en la pelvis, y sangra ahí todos los meses. ~ Endometrio fuera de su lugar
+Eso inflama, duele y puede dificultar el embarazo. En la adenomiosis, el mismo tejido se mete en el músculo del útero.
 == Cómo llega | ["steps",["La regla va también para atrás","Las células se pegan","Las defensas no limpian","Se fabrican su estrógeno","Inflaman y duelen"]]
 Le pasa a casi todas, pero solo algunas no lo limpian. ~ Menstruación retrógrada + falla inmune ~ Conarem 2020
 No le hace caso a la progesterona: tiene mucho receptor beta y poco alfa. ~ ↑ER-β, ↓ER-α: resistencia a progesterona ~ Conarem 2021, 2022 y 2023
@@ -99,6 +111,9 @@ Con reserva baja, primero fertilización, y guardar óvulos. ~ AMH baja: prioriz
 Los anticonceptivos no la ayudan a embarazarse. ~ Hormonas: no mejoran la fertilidad
 
 # ⚡ | Dolor pélvico
+== De qué hablamos | ["steps", ["De golpe", "Crónico", "Otros", "Un caso para pensar"]]
+Cuando a una mujer le duele el abdomen bajo, lo primero es saber si empezó de golpe o si lleva meses. ~ Dolor pélvico: ¿de golpe o de meses?
+De golpe puede ser una urgencia, como un embarazo ectópico o un ovario que se torció. Si es crónico, dura más de seis meses, y muchas veces la causa no es ginecológica.
 == De golpe | ["scale",[["bad","Ectópico","test positivo, atraso"],["bad","Torsión","masa, vómitos, va y viene"],["warn","Quiste roto","después de relaciones"],["warn","Inflamatoria","fiebre, flujo"],["bad","Apéndice",""]]]
 Primero, test de embarazo. ~ 1.º β-hCG
 Torsión: el Doppler puede ser normal. ~ Torsión: Doppler normal no descarta
@@ -119,6 +134,9 @@ Ovario grande, dolor intermitente y vómitos: laparoscopia hoy. ~ Laparoscopia u
 Destorcer, y sacar el quiste. ~ Detorsión + quistectomía
 
 # 🎢 | El ciclo
+== De qué hablamos | ["steps", ["Quién manda", "Los pulsos", "Quién hace qué", "Endometrio", "Un caso para pensar"]]
+El ciclo menstrual es una conversación entre tres órganos: el cerebro, que da órdenes; el ovario, que madura un óvulo y fabrica hormonas; y el útero, que se prepara para un embarazo. ~ Ciclo: cerebro, ovario y útero coordinados
+Si entendés quién le habla a quién, vas a entender los anticonceptivos, la falta de regla y la infertilidad.
 == Quién manda | ["ciclo",{}]
 Primero la F S H elige un folículo. Después el estradiol dispara la L H. ~ FSH → folículo → estradiol → pico de LH
 Estradiol alto dos días cambia de freno a acelerador. ~ >200 pg/ml por 48 h: retroalimentación +
@@ -142,6 +160,9 @@ T S H y función renal, y hablar con su psiquiatra para cambiarla. ~ TSH; cambia
 No se la saques por tu cuenta. ~ No suspender sin psiquiatría
 
 # 🍇 | Hormonas que se miden
+== De qué hablamos | ["steps", ["Embarazo", "Progestágenos", "Fase lútea corta", "Un caso para pensar"]]
+Seguimos con las hormonas del ciclo, pero ahora mirando los análisis y los remedios. Una hormona medida en el día equivocado no sirve. ~ Qué dice cada hormona en un análisis
+Vemos qué pasa cuando hay embarazo, qué efectos tiene cada tipo de progestágeno, y qué significa que la segunda mitad del ciclo sea corta.
 == Embarazo | ["bars",[["3–4 sem",15,"positiva"],["8–10 sem",100,"pico"],["20 sem",25,"meseta"]]]
 La h C G se parece a la L H, y mantiene el cuerpo lúteo. ~ hCG: sostiene el cuerpo lúteo
 Más alta de lo esperado: gemelos, mola o Down. ~ Alta: gemelar, mola, Down

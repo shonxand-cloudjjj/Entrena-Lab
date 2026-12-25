@@ -20,6 +20,9 @@ En prematuros, el ductus. ~ Prematuro: ductus ~ Conarem 2022
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🌬️ | Asma en el niño
+== De qué hablamos | ["steps", ["Qué sibila y qué es asma", "Cuánto tiene", "Tratar", "La crisis", "Un caso para pensar"]]
+El asma es la enfermedad crónica más común de la infancia. Los bronquios están inflamados y se cierran con facilidad, por un resfrío, el ejercicio o el polvo. ~ Asma en el niño: silba una y otra vez
+Lo difícil es que muchos niños chicos silban con los virus y no son asmáticos. Vemos cómo separarlos, cómo se trata todos los días, y qué hacer en la crisis.
 == Qué sibila y qué es asma | ["scale",[["warn","Con cada resfrío y nada más","sibilante transitorio"],["bad","También sin resfrío, eccema, mamá asmática","asma"]]]
 No todo niño que silba es asmático. ~ Sibilancias ≠ asma
 Los predictores: padre asmático, eccema, sensibilización, y silbar sin resfrío. ~ Predice asma: padres, atopia, sibilancias sin resfrío
@@ -42,6 +45,9 @@ En una crisis, el dióxido de carbono tiene que estar bajo. Normal o alto es ala
 Terapia intensiva: magnesio, adrenalina o salbutamol en vena, y preparar el tubo. ~ UTI + magnesio + ventilación
 
 # 🤕 | Cefalea
+== De qué hablamos | ["steps", ["Migraña o tensional", "Las alarmas", "Cushing", "Un caso para pensar"]]
+El dolor de cabeza es muy común en los niños, y casi siempre es migraña o tensión. Pero unas pocas veces es un tumor o una infección, y no se puede pasar por alto. ~ Dolor de cabeza: ¿benigno o alarma?
+Vemos cómo es cada dolor benigno en el niño, que es distinto al del adulto, y qué señales obligan a pedir una imagen.
 == Migraña o tensional | ["scale",[["warn","Migraña","late, los dos lados en el niño, náusea, 2 h; familia"],["ok","Tensional","aprieta, no impide jugar"]]]
 En el niño la migraña es más corta y bilateral, en la frente. ~ Migraña infantil: breve y bifrontal
 Se calma durmiendo, y casi siempre la mamá la tiene. ~ Mejora con el sueño; 90 % antecedente familiar
@@ -61,6 +67,9 @@ Punción: presión alta, líquido normal. Acetazolamida, y bajar de peso. ~ PL >
 El riesgo es que se quede sin visión. ~ Riesgo: ceguera
 
 # 🔥 | Convulsión febril
+== De qué hablamos | ["steps", ["Simple o compleja", "Qué se hace", "Qué le decís a la mamá", "Un caso para pensar"]]
+Una convulsión febril es la que le da a un niño chico y sano cuando tiene fiebre, sin que haya infección en el cerebro. Asusta mucho a los padres, pero casi siempre es benigna. ~ Convulsión febril: por la fiebre, no por el cerebro
+Vemos cuándo es simple y cuándo es compleja, a quién se le hace una punción lumbar, y qué se le explica a la familia.
 == Simple o compleja | ["scale",[["ok","Simple","menos de 15 min, todo el cuerpo, una en 24 h"],["warn","Compleja","más de 15, un lado, o se repite"]]]
 Entre seis meses y cinco años. Fuera de esa edad, no es febril. ~ 6–60 meses ~ Conarem 2018
 Simple: menos de quince minutos, generalizada y única. ~ Simple: <15 min ~ Conarem 2024
@@ -78,6 +87,9 @@ A esa edad la meningitis no avisa con rigidez. Punción lumbar. ~ <6 meses: punc
 Y antibiótico hasta tener el resultado. ~ Antibiótico empírico
 
 # ⚡ | Epilepsia y estado epiléptico
+== De qué hablamos | ["steps", ["Los síndromes", "El reloj del estado", "Un caso para pensar"]]
+La epilepsia es la tendencia del cerebro a tener convulsiones sin que nada las provoque, como la fiebre. En los niños hay síndromes con edad, tipo de crisis y tratamiento propios. ~ Epilepsia: convulsiones que se repiten sin causa
+Vemos los que más toman, y después el estado epiléptico, que es una convulsión que no para, y donde los minutos cuentan.
 == Los síndromes | ["scale",[["ok","Ausencias","5–8 años, segundos, mirada fija; etosuximida"],["bad","West","bebé, espasmos; ACTH o vigabatrina"],["bad","Lennox","varias crisis, retraso"],["warn","Janz","adolescente, sacudidas a la mañana; valproato"]]]
 Se queda colgado unos segundos, muchas veces por día: ausencias. ~ Ausencias: 3 Hz, etosuximida
 Si lo hacés soplar fuerte, aparece en el consultorio. ~ Se provoca con hiperventilación
@@ -96,6 +108,9 @@ Electro con punta onda de tres por segundo, y etosuximida. ~ Punta-onda 3 Hz →
 Carbamazepina las empeora. ~ Carbamazepina: empeora ausencias
 
 # 🐢 | Hipotiroidismo
+== De qué hablamos | ["steps", ["Congénito", "Adquirido", "Un caso para pensar"]]
+La hormona de la tiroides es indispensable para que se forme el cerebro del bebé. Si falta al nacer y no se la da enseguida, queda un retraso que ya no se recupera. ~ Hormona tiroidea: necesaria para el cerebro
+Por eso se busca en todos los recién nacidos con el test del piecito. Después vemos la forma que aparece en el niño más grande.
 == Congénito | ["cards",[["🟡","Amarillo que no se va"],["👅","Lengua grande"],["🎈","Hernia umbilical"],["💤","Dormilón, estreñido"],["🔘","Fontanela posterior abierta"]]]
 Nace casi normal, porque la hormona de la mamá lo cubre. ~ Asintomático al nacer
 Por eso se busca en todos con la prueba del talón. ~ Tamizaje neonatal
@@ -113,6 +128,9 @@ Triturada con un poquito de agua, lejos de la soja y del hierro. ~ No mezclar co
 Cada semana que pasa se pierde inteligencia. ~ Retraso: pérdida de CI
 
 # 🍬 | Diabetes
+== De qué hablamos | ["steps", ["Tipo 1 y tipo 2", "Cetoacidosis", "Lo temido", "Todos los días", "Un caso para pensar"]]
+La insulina es la llave que deja entrar el azúcar a las células. En la diabetes tipo uno, el cuerpo dejó de fabricarla. En la tipo dos la fabrica, pero no le hace efecto. ~ Tipo 1: falta insulina · Tipo 2: no funciona
+En el niño predomina la tipo uno, y muchas veces se descubre por una cetoacidosis. Vemos cómo se trata esa urgencia, y la complicación que más se teme.
 == Tipo 1 y tipo 2 | ["scale",[["bad","Tipo 1","autoinmune, flaco, cetosis, insulina"],["warn","Tipo 2","obeso, cuello oscuro, familia, metformina"]]]
 En la uno falta insulina. La resistencia es de la dos. ~ Resistencia: DM2, no DM1 ~ Conarem 2020
 Más de doscientos con síntomas ya es diagnóstico. ~ >200 mg/dl + síntomas
@@ -134,6 +152,9 @@ El potasio parece normal, pero le falta. Hay que ponerlo en el suero. ~ K normal
 El azúcar baja en horas. Lo que tarda es la acidosis: no cortes la insulina. ~ No suspender insulina hasta cerrar el gap
 
 # 👂 | Soplos y pistas
+== De qué hablamos | ["steps", ["Inocente o no", "Cómo se ve la falla", "¿Está azul de verdad?", "Un caso para pensar"]]
+Escuchar un soplo en un niño es muy frecuente, y la mayoría son inocentes, solo el ruido de la sangre al pasar rápido. Lo importante es reconocer al que sí tiene una cardiopatía. ~ Soplo: ¿inocente o cardiopatía?
+Vemos cómo es el soplo inocente, cómo se ve un bebé con el corazón que falla, y cómo saber si un niño está azul por el corazón o por el pulmón.
 == Inocente o no | ["scale",[["ok","Inocente","suave, sistólico, cambia al moverse, R2 normal"],["bad","Patológico","fuerte, diastólico, con frémito, R2 raro"]]]
 Uno de cada tres niños tiene un soplo inocente. ~ Inocente: hasta 30 %
 Diastólico nunca es inocente, salvo el zumbido venoso, que se va al acostarse. ~ Diastólico: siempre estudiar
@@ -152,6 +173,9 @@ Coartación, arco interrumpido o hipertensión pulmonar. ~ Coartación, arco int
 Ecocardiograma hoy, y prostaglandina si se descompensa. ~ Ecocardiograma + PGE1
 
 # 🩷 | Cardiopatías rosadas
+== De qué hablamos | ["steps", ["Los agujeros", "CIA", "Ductus", "Los tapones", "Eisenmenger", "Un caso para pensar"]]
+En estas cardiopatías hay un agujero o un conducto que comunica los dos lados del corazón. La sangre con oxígeno vuelve al pulmón de más, así que el niño no está azul, pero el pulmón se inunda. ~ Rosadas: la sangre pasa de izquierda a derecha
+Vemos los agujeros más comunes, después las que tienen una obstrucción, y qué pasa cuando no se las corrige a tiempo.
 == Los agujeros | ["cong","civ"]
 La sangre pasa de la izquierda, que tiene más presión, a la derecha. ~ Izquierda → derecha
 La más común de todas es la comunicación interventricular. ~ CIV: la más frecuente
@@ -178,6 +202,9 @@ Las muescas son arterias que se agrandaron para rodear el tapón. ~ Muescas cost
 Todo niño hipertenso: presión en brazo y pierna. ~ HTA infantil: medir 4 miembros
 
 # 💙 | Cardiopatías azules
+== De qué hablamos | ["steps", ["Las dos familias", "Fallot", "La crisis azul", "Transposición", "Un caso para pensar"]]
+En las cardiopatías cianóticas, la sangre sin oxígeno pasa directamente al cuerpo, y el niño se ve azul. Darle oxígeno casi no lo mejora, porque esa sangre nunca pasa por el pulmón. ~ Azules: la sangre sin oxígeno llega al cuerpo
+Se dividen según le llegue poca o mucha sangre al pulmón, y eso se ve en la radiografía. La más preguntada es la tetralogía de Fallot.
 == Las dos familias | ["scale",[["bad","Poco flujo al pulmón","Fallot, atresia tricuspídea o pulmonar, Ebstein"],["bad","Mucho flujo","transposición, tronco, retorno anómalo"]]]
 Mirá la placa: ¿pulmones negros o blancos? ~ Rx: flujo bajo o alto
 La interauricular no es cianótica. ~ CIA seno venoso: no cianótica ~ Conarem 2025
@@ -201,6 +228,9 @@ Puede dejar de respirar: tené listo para intubar. ~ PGE1: riesgo de apnea
 Y trasladar. ~ Traslado con infusión
 
 # 🚨 | Shock en el niño
+== De qué hablamos | ["steps", ["Los tipos", "Lo que avisa", "Tratar", "Un caso para pensar"]]
+El shock es la falta de oxígeno en los tejidos porque la sangre no llega bien. En el niño tiene una trampa: mantiene la presión normal hasta que ya está muy grave. ~ En el niño, la presión baja al FINAL
+Por eso no se puede esperar a que baje. Vemos qué signos avisan antes, los tipos, y cómo se trata.
 == Los tipos | ["scale",[["bad","Hipovolémico","diarrea, sangre: el más común"],["bad","Distributivo","séptico, anafilaxia, medular"],["bad","Cardiogénico","miocarditis, arritmia"],["bad","Obstructivo","tensión, taponamiento, embolia, ductus que se cierra"]]]
 Falta líquido, se abren los caños, falla la bomba, o algo tapa. ~ Volumen, tono, bomba, obstrucción
 Pierde el tono de los vasos: distributivo. ~ Distributivo: tono vasomotor ~ Conarem 2025

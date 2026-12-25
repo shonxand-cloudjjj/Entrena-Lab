@@ -11,7 +11,17 @@ function parse(txt){const out=[];let c,s;for(let l of txt.split('\n')){l=l.trim(
   if(l.startsWith('# ')){const[e,t]=l.slice(2).split(' | ');c={e,t,sc:[]};out.push(c)}
   else if(l.startsWith('== ')){const k=l.indexOf(' | ');s={t:l.slice(3,k),d:JSON.parse(l.slice(k+3)),l:[]};c.sc.push(s)}
   else{const[say,note,ex]=l.split(' ~ ');s.l.push({say,note,ex})}}
+  out.forEach(c=>c.sc.forEach((s,i)=>{
+    // El caso se lee entero antes de razonarlo; los demás temas se nombran al empezar, para que se entienda solo escuchando
+    if(s.d[0]==='caso'){const[,v,q]=s.d[1],f=v.replace(/([.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡])/g,'$1\n').split('\n');
+      s.l=[...f.map((x,k)=>({say:(k?'':'Vamos con un caso. ')+voz(x),show:k?x:'Vamos con un caso. '+x})),{say:'Pensalo un segundo. '+voz(q),show:'🤔 '+q,wait:4000},...s.l.map((x,k)=>k?x:{...x,lead:'Veamos.'})]}
+    else if(i&&s.l[0]&&!/^¡/.test(s.t)&&!/^¡Hola/.test(s.l[0].say))s.l[0].lead=/[?!]$/.test(s.t)?voz(s.t):['Ahora: ','Seguimos con: ','Siguiente punto: '][i%3]+voz(s.t)+'.'}));
   return out}
+// Pasa abreviaturas y símbolos a palabras para la voz
+const VOZ=[[/HBsAg/g,'antígeno de superficie'],[/anti-HBc/g,'anti core'],[/HBeAg/g,'antígeno e'],[/anti-HBe/g,'anti e'],[/\bIMC\b/g,'índice de masa corporal'],[/\bFEVI\b/g,'fracción de eyección'],[/\bFA\b/g,'fosfatasa alcalina'],[/\bILA\b/g,'índice de líquido'],[/HER2\+?/g,'HER dos positivo'],[/\bER\+/g,'receptores de estrógeno positivos'],[/\b(III|IV|VI|V|I)\/(VI|IV)\b/g,(m,a,b)=>({I:'uno',III:'tres',IV:'cuatro',V:'cinco',VI:'seis'})[a]+' de '+({IV:'cuatro',VI:'seis'})[b]],[/\b(ACV|VIH|IPS|USF|IAAS|SHU|INR|CEA|AMH|ADN|HTA|ABO|OMS|DLCO|TTPa|DII|aVF|CIA|DHEA|CPRE|CID)\b/g,m=>({OMS:'O M S',DII:'de dos',aVF:'a ve efe',CIA:'C I A'})[m]||m.toUpperCase().split('').join(' ')],[/PaCO₂|PaCO2/g,'presión de dióxido de carbono'],[/PaO₂|PaO2/g,'presión de oxígeno'],[/HCO₃⁻?|HCO3-?/g,'bicarbonato'],[/CO₂|CO2/g,'dióxido de carbono'],[/SatO₂|SpO₂/g,'saturación'],[/O₂/g,'oxígeno'],[/CHA₂DS₂-VASc/g,'chads vasc'],[/\bP\/T\b/g,'peso para la talla'],[/\bT\/E\b/g,'talla para la edad'],[/\bP\/E\b/g,'peso para la edad'],[/\bPC\b/g,'perímetro de la cabeza'],[/\bFC\b/g,'frecuencia cardíaca'],[/\bFR\b/g,'frecuencia respiratoria'],[/\bPA\b/g,'presión'],[/\bTC\b/g,'tomografía'],[/\bHb\b/g,'hemoglobina'],[/\bNa⁺?(?![a-záéíóú])/g,'sodio'],[/\bCl⁻?(?=[ ,.])/g,'cloro'],[/(vitamina )?\bK⁺?(?=[ ,.\d])/gi,(m,v)=>v?m:'potasio'],[/\bIV\b/g,(m,k,s)=>/(grado|tipo|clase|grupo|estadio|nivel)\s*$/i.test(s.slice(0,k))?'cuatro':'intravenoso'],[/\b(II|III|VI|VII|VIII|IX)\b/g,m=>({II:'dos',III:'tres',VI:'seis',VII:'siete',VIII:'ocho',IX:'nueve'})[m]],
+  [/(\d)\s*[-–]\s*(?=\d)/g,'$1 a '],[/−(?=\d)/g,'menos '],[/(\d)\/(?=\d)/g,'$1 sobre '],[/\bml\/kg\b/gi,'mililitros por kilo'],[/\bmg\/kg\b/gi,'miligramos por kilo'],[/\bmg\/dl\b/gi,'miligramos por decilitro'],[/kg\/m²/g,''],[/cm²/g,'centímetros cuadrados'],[/\bcm\b/g,'centímetros'],[/\bmm\b/g,'milímetros'],[/\bml\b/gi,'mililitros'],[/\bmg\b/g,'miligramos'],[/\bkg\b/g,'kilos'],[/(\d) g\b/g,'$1 gramos'],[/(\d) h\b/g,'$1 horas'],[/≥\s*/g,'al menos '],[/≤\s*/g,'hasta '],[/>\s*/g,'más de '],[/<\s*/g,'menos de '],[/°\s*C?/g,' grados'],[/[«»"]/g,''],[/ [·+] /g,' y '],[/\s*→\s*/g,', después '],[/(\d)\.(?=\d{3}\b)/g,'$1'],
+  [/\b(?=[A-ZÑ]*[BCDFGHJKLMNPQRSTVWXYZÑ])[BCDFGHJKLMNPQRSTVWXYZÑ]{2,5}\b/g,m=>m.split('').join(' ')],[/\bhCG\b/g,'h C G'],[/\bTSH\b/g,'T S H'],[/\bpH\b/g,'p H'],[/\bIgE\b/g,'I g E'],[/\bIgG4\b/g,'I g G cuatro'],[/\bIgG\b/g,'I g G'],[/\bIgA\b/g,'I g A'],[/\bFEV1\b/g,'V E F uno']];
+function voz(x){return VOZ.reduce((a,[r,f])=>a.replace(r,f),x).replace(/\s+/g,' ').trim()}
 
 /* ---------- Dibujos ---------- */
 const g=(t,c,w,a)=>a*Math.exp(-((t-c)**2)/(2*w*w)),sm=(t,a,b)=>{const x=Math.max(0,Math.min(1,(t-a)/(b-a)));return x*x*(3-2*x)};
@@ -449,12 +459,13 @@ async function keepOn(v){try{if(v&&!wake&&navigator.wakeLock)wake=await navigato
 function speak(text,done){const my=++tok,est=(900+text.length*68)/rate;let fin=false;const end=()=>{if(fin||my!==tok)return;fin=true;clearTimeout(tm);box.classList.remove('gt-on');tm=setTimeout(()=>{if(my===tok)done()},260)};
   box.classList.add('gt-on');clearTimeout(tm);
   if(muted||!synth){tm=setTimeout(end,est);return}
+  const lim=n=>{if(my!==tok||fin)return;if(n>0&&synth.speaking)tm=setTimeout(()=>lim(n-1),500);else end()};// si la voz sigue sonando, la espera
   let began=false;const u=new SpeechSynthesisUtterance(text),v=voice();if(v&&!v.sys)u.voice=v;u.lang=v?v.lang:'es-ES';u.rate=rate;u.pitch=tono();
-  u.onstart=()=>{if(my!==tok)return;began=true;clearTimeout(tm);tm=setTimeout(end,est*2.2+4000)};u.onend=end;u.onerror=e=>{if(my!==tok||fin)return;clearTimeout(tm);if(v&&!began&&!/interrupted|canceled|not-allowed/.test(e.error||'')&&!VZ.bad.has(v.voiceURI)&&voices().some(x=>x!==v&&usable(x))){VZ.bad.add(v.voiceURI);speak(text,done);return}tm=setTimeout(end,est)};
+  u.onstart=()=>{if(my!==tok)return;began=true;clearTimeout(tm);tm=setTimeout(()=>lim(8),est*2.2+4000)};u.onend=end;u.onerror=e=>{if(my!==tok||fin)return;clearTimeout(tm);if(v&&!began&&!/interrupted|canceled|not-allowed/.test(e.error||'')&&!VZ.bad.has(v.voiceURI)&&voices().some(x=>x!==v&&usable(x))){VZ.bad.add(v.voiceURI);speak(text,done);return}tm=setTimeout(end,est)};
   box._u=u;// evita que el navegador descarte la frase
   // Si el móvil no arranca la voz, la clase sigue con el texto.
-  tm=setTimeout(()=>{if(!began&&my===tok)tm=setTimeout(end,est)},2500);
-  try{synth.cancel();synth.speak(u)}catch(e){tm=setTimeout(end,est)}}
+  tm=setTimeout(()=>{if(!began&&my===tok)tm=setTimeout(()=>lim(30),est)},2500);
+  try{if(synth.speaking||synth.pending)synth.cancel();synth.speak(u)}catch(e){tm=setTimeout(end,est)}}
 const sc=()=>C[ci].sc[si];
 const NUM={uno:1,dos:2,tres:3,cuatro:4,cinco:5,seis:6};
 const cap=t=>t.replace(/\bh C G\b/g,'hCG').replace(/\bI g ([AGME])\b/g,'Ig$1').replace(/\bT H uno\b/g,'Th1').replace(/\bT H dos\b/g,'Th2').replace(/\b([A-Z]) (?=[A-Z]\b)/g,'$1').replace(/\ba ve efe\b/g,'aVF').replace(/\ba ve ele\b/g,'aVL').replace(/\bve (uno|dos|tres|cuatro|cinco|seis)\b/gi,(m,n)=>'V'+NUM[n]).replace(/punto jota/g,'punto J');
@@ -476,9 +487,9 @@ function open(c){ci=c;si=li=0;play=true;
 function ctl(){const p=$('[data-g=play]',box),m=$('[data-g=mute]',box);if(!p)return;p.innerHTML=play?IC.pause:IC.play;p.setAttribute('aria-label',play?'Pausa':'Seguir');m.innerHTML=muted?IC.voff:IC.von;m.setAttribute('aria-label',muted?'Activar la voz':'Silenciar la voz');$('[data-g=rate]',box).textContent=String(rate).replace('.',',')+'×';box.classList.toggle('pz',!play)}
 function scene(){const s=sc(),b=$('.gt-board',box);li=0;b.innerHTML=`<h2>${esc(s.t)}</h2><div class="gt-draw">${draw(s.d)}</div><ul class="gt-notes">${s.l.map((x,i)=>x.note?`<li data-n="${i}">${esc(x.note)}${x.ex?` <span class="gt-ex">${esc(x.ex)}</span>`:''}</li>`:'').join('')}</ul>`;b.scrollTop=0;
   box.querySelectorAll('.gt-dots button').forEach((d,i)=>d.classList.toggle('d',i<=si));line()}
-function line(){const s=sc(),x=s.l[li];$('.gt-say',box).textContent=cap(greet(x.say,pet().n));box.querySelectorAll('.gt-notes li').forEach(e=>{const n=+e.dataset.n;e.classList.toggle('v',n<=li);e.classList.toggle('now',n===li)});
+function line(){const s=sc(),x=s.l[li];$('.gt-say',box).textContent=x.show||cap(greet(x.say,pet().n));box.querySelectorAll('.gt-notes li').forEach(e=>{const n=+e.dataset.n;e.classList.toggle('v',n<=li);e.classList.toggle('now',n===li)});
   const now=$('.gt-notes li.now',box),b=$('.gt-board',box);if(now&&now.offsetTop+now.offsetHeight>b.scrollTop+b.clientHeight)b.scrollTo({top:now.offsetTop-b.clientHeight/2,behavior:'smooth'});
-  ctl();if(play)speak(greet(x.say,pet().voz),adv);else hush()}
+  ctl();if(play)speak((x.lead?x.lead+' ':'')+greet(x.say,pet().voz),x.wait?()=>{const my=tok;tm=setTimeout(()=>{if(my===tok)adv()},x.wait)}:adv);else hush()}
 function adv(){if(li<sc().l.length-1){li++;line()}else if(si<C[ci].sc.length-1){si++;const my=tok;tm=setTimeout(()=>{if(my===tok)scene()},500)}else finish()}
 function finish(){hush();const sig=ALL&&play&&C[ci+1];play=false;const s=seen();s[W+'-'+ci]=1;lsSet('conarem-gatito',JSON.stringify(s));const n=C[ci+1];
   if(sig){$('.gt-board',box).innerHTML=`<div class="gt-end"><p class="mute">Clase ${ci} de ${C.length-1} lista ✓</p><h2>Ahora: ${esc(n.t)}</h2><button class="btn pri" data-all="${ci+1}">Seguir ya</button><button class="btn" data-g="menu">Parar acá</button></div>`;

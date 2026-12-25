@@ -18,6 +18,9 @@ Se saca todo lo que se pueda, para que la quimio funcione. ~ Citorreducción ~ C
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🔬 | Lesiones antes del cáncer
+== De qué hablamos | ["steps", ["El virus", "Los grados", "La colposcopía", "Tratar", "Vulva", "Un caso para pensar"]]
+El cáncer de cuello del útero lo causa el virus del papiloma, y tarda muchos años en aparecer. Antes pasa por lesiones que todavía no son cáncer y que se curan. ~ El cáncer de cuello avisa años antes
+Por eso es uno de los pocos cánceres que se puede evitar. Vemos cómo el virus daña la célula, cómo se clasifican esas lesiones, y qué se hace con cada resultado.
 == El virus | ["steps",["Se contagia por contacto","90 % se va en 2 años","16 o 18 que se queda","CIN 2–3","10–15 años: cáncer"]]
 Contacto directo, piel con piel. ~ Contacto directo ~ Conarem Sub 2023
 La mayoría de las mujeres lo elimina sola. ~ 90 % aclara en 2 años
@@ -42,6 +45,9 @@ Colposcopía cada trimestre, y otra a las seis semanas del parto. ~ Control c/12
 Solo se hace cono si se sospecha que invade. ~ Cono: solo si sospecha invasión
 
 # 🌷 | Cáncer de cuello
+== De qué hablamos | ["steps", ["Cómo se ve", "FIGO", "Tratar", "Un caso para pensar"]]
+Cuando la lesión atraviesa la membrana y se mete en el tejido, ya es un cáncer. El síntoma típico es el sangrado después de las relaciones. ~ Cáncer de cuello: la etapa decide
+Todo el tratamiento depende de hasta dónde llegó. Si está en el cuello, se puede operar. Si salió de ahí, se trata con radioterapia y quimioterapia. Vemos dónde está ese límite.
 == Cómo se ve | ["cards",[["🩸","Sangra después de relaciones"],["💧","Flujo feo"],["🦵","Pierna hinchada, espalda, riñón: avanzado"]]]
 Sangrado con las relaciones: mirá el cuello. ~ Sangrado poscoital
 Epidermoide, el más común. Es de mujeres más jóvenes. ~ Edad más joven ~ FCM-UNA 2023
@@ -66,6 +72,9 @@ Sin riñón no puede recibir cisplatino. ~ Cisplatino: requiere función renal
 Si sangra mucho: taponar, y radio de urgencia. ~ Sangrado: taponamiento + radioterapia hemostática
 
 # 🌿 | Vulva y vagina
+== De qué hablamos | ["steps", ["Vulva", "Tratar", "Paget y otros", "Vagina", "Un caso para pensar"]]
+El cáncer de vulva es poco frecuente, y le da sobre todo a mujeres mayores que se rascan hace años. Se puede ver y tocar, y aun así se diagnostica tarde porque nadie la examina. ~ Vulva y vagina: raros, pero se ven a simple vista
+Vemos cómo se trata, otras lesiones de la vulva, y el cáncer de vagina, que la mayoría de las veces viene de otro lado.
 == Vulva | ["scale",[["warn","Joven","papiloma"],["warn","Mayor","liquen escleroso"],["bad","Pica años","y nadie miró"]]]
 Mayor que se rasca hace años: mirala y biopsiá. ~ Prurito crónico: biopsia
 Nace en la línea de Hart. ~ Línea de Hart ~ Conarem 2023
@@ -89,6 +98,9 @@ Racimo de uvas: sarcoma botrioide. ~ Rabdomiosarcoma botrioide
 Biopsia, quimio primero, y cirugía conservadora. ~ Quimioterapia → cirugía conservadora
 
 # 🧱 | Endometrio
+== De qué hablamos | ["steps", ["El riesgo", "Los dos tipos", "Diagnóstico y etapa", "Un caso para pensar"]]
+El endometrio es la capa interna del útero. El estrógeno lo hace crecer, y la progesterona lo frena. Si hay estrógeno solo, durante años, crece de más y puede volverse cáncer. ~ Endometrio: sangrado después de la menopausia
+La ventaja es que avisa temprano: una mujer que sangra después de la menopausia tiene que estudiarse siempre.
 == El riesgo | ["steps",["Grasa fabrica estrógeno","No ovula: sin progesterona","Crece sin freno","Hiperplasia","Atipia: 29 %"]]
 Estrógeno sin progesterona. ~ Estrógeno sin oposición
 Obesidad. ~ Obesidad ~ Conarem 2020
@@ -112,6 +124,9 @@ Buscar Lynch. ~ Tamizar Lynch
 Cuando tenga sus hijos, histerectomía. ~ Completada paridad: histerectomía
 
 # 🥚 | Ovario epitelial
+== De qué hablamos | ["steps", ["Por qué no se detecta", "Riesgo", "Tratar", "Un caso para pensar"]]
+El cáncer de ovario es el que más muertes causa entre los ginecológicos. El ovario está suelto en el abdomen, y el tumor crece sin molestar hasta que ya se extendió. ~ Ovario: el que más mata, porque se detecta tarde
+Los síntomas son vagos, como hinchazón o llenarse rápido al comer. Vemos por qué no sirve buscarlo en todas, quién tiene más riesgo, y cómo se opera.
 == Por qué no se detecta | ["cards",[["🤰","Panza hinchada"],["🍽️","Se llena rápido"],["🚽","Orina seguido"],["📅","Todos los días, hace poco"]]]
 Hinchazón nueva todos los días en una mayor de cincuenta: ecografía. ~ Distensión nueva persistente: ecografía
 Tres de cada cuatro llegan tarde. ~ 75 %: estadio III–IV
@@ -131,6 +146,9 @@ Biopsia del epiplón, y tres ciclos de quimio primero. ~ Neoadyuvancia × 3 cicl
 Después cirugía, y tres ciclos más. ~ Cirugía de intervalo + 3 ciclos
 
 # 🌀 | Ovario: jóvenes y hormonas
+== De qué hablamos | ["steps", ["Germinales", "De los cordones", "Los que vinieron de otro lado", "Un caso para pensar"]]
+No todos los tumores del ovario son iguales. El más común nace de la superficie, y es de mujeres mayores. Los de esta clase nacen de otras células. ~ Tumores de ovario poco comunes
+Unos nacen de los óvulos, y aparecen en chicas jóvenes. Otros fabrican hormonas, y por eso dan síntomas llamativos. Lo que los separa es la edad y los marcadores en sangre.
 == Germinales | ["scale",[["ok","Teratoma maduro","pelo, dientes; se tuerce"],["bad","Disgerminoma","LDH; se cura"],["bad","Seno endodérmico","alfafetoproteína"],["bad","Coriocarcinoma","hCG"],["bad","Teratoma inmaduro","tejido nervioso"]]]
 Joven con masa que crece rápido: marcadores. ~ LDH, AFP, hCG
 Inmaduro: neuroectodermo. ~ Inmaduro: neuroectodermo ~ Conarem Sub 2026
@@ -147,6 +165,9 @@ Sacar el teratoma, corticoide e inmunoglobulina. ~ Resecar + metilprednisolona +
 La mayoría se recupera, aunque tarda meses. ~ Buena recuperación en ≈75–80 %
 
 # 🎯 | Sarcomas del útero
+== De qué hablamos | ["steps", ["Los tres", "Sospechar", "Un caso para pensar"]]
+El sarcoma uterino es un cáncer que nace del músculo o del tejido de sostén del útero, no de su capa interna. Es raro, pero muy agresivo. ~ Sarcoma: maligno del músculo del útero
+El problema es que se parece a un mioma, que es benigno y muy común. Vemos sus tipos, y qué datos te tienen que hacer sospechar.
 == Los tres | ["scale",[["bad","Leiomiosarcoma","sangre: pulmón"],["warn","Del estroma","gusanos en las venas"],["bad","Carcinosarcoma","mixto; se trata como endometrio"]]]
 Leiomiosarcoma: por la sangre, al pulmón. ~ Hematógena ~ Conarem 2022
 Estroma: parece un mioma en las venas. ~ Simula leiomiomatosis intravenosa ~ Conarem 2021

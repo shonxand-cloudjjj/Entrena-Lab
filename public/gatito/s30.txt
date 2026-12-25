@@ -17,6 +17,9 @@ Tratada una semana antes del parto y V D R L muy alto: penicilina diez días. ~ 
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🔴 | Manchas rojas
+== De qué hablamos | ["steps", ["Las clásicas", "Sarampión: qué mandar", "Mononucleosis", "Un caso para pensar"]]
+Un exantema es una erupción de manchas que aparece junto con una infección, casi siempre por un virus. Hay varias enfermedades clásicas, y a simple vista se parecen. ~ Exantema: manchas en la piel con fiebre
+Lo que las separa es el orden: qué tuvo antes, cuántos días de fiebre, dónde empezaron las manchas y hacia dónde fueron. El sarampión es el que no se puede pasar por alto.
 == Las clásicas | ["scale",[["bad","Sarampión","tos, ojos, Koplik; baja de la cara"],["ok","Rubéola","leve, ganglios de la nuca"],["warn","Escarlatina","lija, pliegues, se pela"],["ok","Quinta","cachetada; parvovirus"],["ok","Sexta","fiebre 3 días, después manchas"]]]
 Sarampión: tos, mocos y ojos rojos, tres C, y después brota desde la cara. ~ Sarampión: 3 C + Koplik
 Quinta: cachetada roja y encaje en los brazos. ~ Eritema infeccioso: parvovirus B19
@@ -38,6 +41,9 @@ Si se contagió, ecografía cada semana, por dos o tres meses. ~ Infectada: Dopp
 El niño ya no contagia cuando aparece la mancha. ~ Con exantema: ya no contagia
 
 # 🫧 | Ampollas y Kawasaki
+== De qué hablamos | ["steps", ["Vesículas", "Impétigo", "Kawasaki", "Un caso para pensar"]]
+Seguimos con la piel, pero ahora con lesiones que tienen líquido o costra, como la varicela, la enfermedad de mano pie boca y el impétigo. ~ Lesiones con líquido, costras y vasos inflamados
+Al final vemos la enfermedad de Kawasaki, que empieza como una fiebre con manchas pero inflama los vasos, y puede dañar las arterias del corazón si no se trata a tiempo.
 == Vesículas | ["scale",[["warn","Varicela","todas las etapas juntas"],["ok","Mano-pie-boca","Coxsackie; después se caen las uñas"],["ok","Herpangina","solo atrás de la garganta"],["warn","Herpes","encías, babea"]]]
 Mácula, pápula, vesícula y costra, todo a la vez. ~ Varicela: polimorfa ~ FCM-UNA 2021
 Uñas que se caen: mano pie boca, no herpangina. ~ Onicomadesis: mano-pie-boca ~ Conarem Sub 2025
@@ -57,6 +63,9 @@ Pus en la orina sin bacterias es una pista. ~ Piuria estéril
 Inmunoglobulina. ~ Tratar: IgIV + AAS
 
 # 🌡️ | Fiebre sin foco
+== De qué hablamos | ["steps", ["Por edad", "Rochester", "Bacteriemia oculta", "Origen desconocido", "Un caso para pensar"]]
+A veces un niño chico tiene fiebre y, por más que lo examines, no encontrás la causa. Casi siempre es un virus, pero unos pocos tienen bacterias en la sangre o en la orina. ~ Fiebre sin foco: no se encuentra de dónde viene
+Cuanto más chico, menos signos da y más riesgo tiene. Por eso la conducta depende de la edad. Vemos qué se hace en cada caso.
 == Por edad | ["scale",[["bad","0–21 días","sangre, orina, LCR, internar"],["warn","22–60","marcadores deciden"],["ok","3–36 meses","aspecto + orina"]]]
 Menos de un mes, no hay discusión. ~ RN: estudio completo + antibiótico
 Escherichia coli, primero. ~ E. coli: principal
@@ -77,6 +86,9 @@ Ampicilina con cefotaxima o gentamicina. ~ Ampicilina + cefotaxima
 Aciclovir si hay vesículas, convulsión o mamá con herpes. ~ Sospecha de herpes: aciclovir
 
 # 🧠 | Meningitis y más
+== De qué hablamos | ["steps", ["El líquido", "Cómo se ve", "Tratar", "Encefalitis y absceso", "Un caso para pensar"]]
+La meningitis es la infección de las membranas que envuelven al cerebro. La que causan las bacterias puede matar en horas o dejar sordo al niño, y la de los virus suele curarse sola. ~ Meningitis: se inflama lo que cubre al cerebro
+Se separan con la punción lumbar, que analiza el líquido. Vemos cómo leerlo, cómo se ve un bebé con meningitis, y qué se le da.
 == El líquido | ["scale",[["bad","Bacteriana","neutrófilos, glucosa <40, proteína >100"],["ok","Viral","linfocitos, glucosa normal"],["warn","Tuberculosa","linfocitos, glucosa baja, proteína altísima"]]]
 Bacteriana. ~ PMN, hipoglucorraquia ~ Conarem 2018
 Punción con sangre: restá un miligramo de proteína por cada mil hematíes. ~ 1 mg/dl por 1.000 hematíes ~ Conarem 2023
@@ -96,6 +108,9 @@ Meningococemia: ceftriaxona en minutos. ~ Ceftriaxona inmediata
 Líquido, adrenalina, e hidrocortisona, porque pueden sangrar las suprarrenales. ~ Waterhouse-Friderichsen: hidrocortisona
 
 # 🦴 | Hueso y articulación
+== De qué hablamos | ["steps", ["Osteomielitis", "Artritis séptica", "Un caso para pensar"]]
+Las bacterias de la sangre pueden instalarse en el hueso, y es una osteomielitis, o en la articulación, y es una artritis séptica. El niño tiene fiebre y deja de usar esa pierna o ese brazo. ~ Infección en el hueso o en la articulación
+La artritis séptica es una urgencia, porque el pus destruye el cartílago en días. Vemos cómo distinguirlas y qué se hace.
 == Osteomielitis | ["cards",[["🦵","Metáfisis"],["🦠","S. aureus"],["🩻","Rx normal 10–14 días"],["🧲","RM"]]]
 Fiebre, dolor de pierna y no camina. ~ Sospechar osteomielitis ~ Conarem 2023
 Hemograma, P C R, hemocultivos, radiografía, y antibiótico en vena. ~ Estudios + antibiótico IV ~ Conarem 2023
@@ -112,6 +127,9 @@ Ibuprofeno, reposo, y volver si aparece fiebre. ~ Ibuprofeno + control 24–48 h
 Si sigue a las dos semanas: Perthes. ~ Persiste: Legg-Calvé-Perthes
 
 # 💧 | Orina
+== De qué hablamos | ["steps", ["Tomar bien la muestra", "Qué tiene", "Después", "Un caso para pensar"]]
+La infección de orina es de las infecciones bacterianas más comunes en los niños. En el bebé, el único síntoma puede ser la fiebre. ~ Infección de orina en el niño
+La mitad del problema es tomar bien la muestra, porque se contamina con facilidad. Después vemos cómo se trata, y a quién hay que estudiarle los riñones.
 == Tomar bien la muestra | ["scale",[["ok","No controla","sonda o punción suprapúbica"],["ok","Controla","chorro medio"],["bad","Bolsita","solo sirve si da negativa"]]]
 En el que usa pañal: sonda o punción. ~ Sondaje o punción suprapúbica ~ Conarem 2022
 Cultivo con bolsita, no. ~ Bolsa: 85 % falsos positivos
@@ -129,6 +147,9 @@ Puede ser seudohipoaldosteronismo por la infección, o una hiperplasia suprarren
 Diecisiete hidroxiprogesterona, hidrocortisona por las dudas, y ecografía. ~ 17-OHP + hidrocortisona + ecografía
 
 # ❤️ | Fiebre reumática y sífilis
+== De qué hablamos | ["steps", ["Jones", "Sífilis congénita", "Qué hago con el bebé", "Un caso para pensar"]]
+La fiebre reumática es una reacción de las defensas a una angina por estreptococo, que semanas después inflama las articulaciones y puede dañar para siempre las válvulas del corazón. ~ Dos enfermedades que dejan daño si no se tratan
+La sífilis congénita pasa de la madre al bebé, y se evita por completo tratando a la embarazada. Vemos cómo se diagnostica cada una.
 == Jones | ["scale",[["bad","Mayores","artritis, carditis, corea, nódulos, eritema marginado"],["ok","Menores","fiebre, artralgia, VSG, PR largo"]]]
 Artralgia es menor, artritis es mayor. ~ Artralgia: menor ~ FCM-UNA 2022
 Dos mayores, o uno mayor con dos menores, más estreptococo. ~ 2 mayores o 1 + 2, + evidencia de EGA
@@ -149,6 +170,9 @@ Cristalina en vena diez días. ~ Cristalina IV 10 días ~ Conarem Sub 2026
 Punción lumbar, huesos largos y hemograma. ~ LCR + Rx huesos + hemograma
 
 # 💉 | Las que evita la vacuna
+== De qué hablamos | ["steps", ["Tos convulsa", "Paperas", "Difteria y tétanos", "Un caso para pensar"]]
+Hay enfermedades que antes mataban a muchos niños y que hoy se ven poco, porque existe una vacuna. Vuelven cuando la gente deja de vacunarse. ~ Enfermedades casi olvidadas gracias a las vacunas
+Vemos la tos convulsa, que es muy peligrosa en el bebé, las paperas, la difteria y el tétanos. Lo importante es saber reconocerlas y qué hacer con los contactos.
 == Tos convulsa | ["time",[["Catarral","1–2 sem: más contagia"],["Paroxística","tos, gallo, vómito"],["Convalecencia","meses"]]]
 En el bebé no hay gallo: hay apnea. ~ Lactante: apnea
 Linfocitos altísimos. P C R de nasofaringe. ~ PCR nasofaríngea ~ Conarem Sub 2026

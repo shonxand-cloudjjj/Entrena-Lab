@@ -19,6 +19,9 @@ Lupus pernio no es lupus: es sarcoidosis. ~ Lupus pernio: sarcoidosis ~ Conarem 
 Ese fue el resumen. Elegí la clase que más te cueste y la vemos despacio.
 
 # 🦋 | Lupus
+== De qué hablamos | ["steps", ["Quién y por qué", "Qué anticuerpo para qué", "Órgano por órgano", "Tratar", "Por fármacos", "Un caso para pensar"]]
+El lupus es una enfermedad autoinmune: las defensas fabrican anticuerpos contra el propio cuerpo. Esos anticuerpos pueden dañar la piel, las articulaciones, el riñón, la sangre y el cerebro. ~ Lupus: la defensa ataca a todo el cuerpo
+Por eso cada paciente es distinto. Vemos a quién le da, qué anticuerpo sirve para cada cosa, y cómo se trata según el órgano afectado.
 == Quién y por qué | ["steps",["Células que mueren y no se limpian","Se exponen los núcleos","Anticuerpos contra el ADN","Se depositan: piel, riñón, articulación"]]
 Nueve de cada diez son mujeres en edad fértil. ~ 90 % mujeres en edad reproductiva
 El sol, los estrógenos y las infecciones lo despiertan. ~ Dispara: sol, estrógenos, infecciones
@@ -42,6 +45,9 @@ En el brote, el complemento baja y la P C R suele estar poco elevada. ~ Brote: �
 Antibiótico, y no le saques el corticoide de golpe. ~ Tratar infección; no suspender corticoide
 
 # 🩸 | Síndrome antifosfolípido
+== De qué hablamos | ["steps", ["Coagula de más", "Diagnóstico", "Tratar", "Un caso para pensar"]]
+En el síndrome antifosfolípido, el cuerpo fabrica anticuerpos que vuelven a la sangre más espesa. El paciente hace trombosis, y la mujer pierde embarazos. ~ SAF: anticuerpos que hacen coagular
+Puede venir solo, o junto con el lupus. Vemos cómo se diagnostica, que exige repetir el análisis, y qué anticoagulante se usa.
 == Coagula de más | ["scale",[["bad","Trombosis","venas de la pierna; arteria: ACV"],["bad","Embarazo","pérdidas, preeclampsia"],["warn","Pistas","livedo, plaquetas bajas, TTPA largo"]]]
 La paradoja: el laboratorio dice que tarda en coagular, y el paciente hace trombos. ~ TTPA largo pero trombosis
 En las arterias, lo más frecuente es el accidente cerebrovascular. ~ Arterial: ACV (20 %) ~ Conarem Sub 2023
@@ -57,6 +63,9 @@ Si mezclás con plasma y no corrige, hay un inhibidor: anticoagulante lúpico. ~
 Los tres anticuerpos, y anticoagular. ~ Pedir los 3 anticuerpos + anticoagular
 
 # ✋ | Artritis reumatoide
+== De qué hablamos | ["steps", ["Cómo empieza", "Fuera de la articulación", "El laboratorio", "Tratar", "Un caso para pensar"]]
+La artritis reumatoide es una enfermedad autoinmune que inflama la membrana que recubre las articulaciones. Si no se la trata, destruye el cartílago y el hueso, y las manos se deforman. ~ AR: inflama las articulaciones de las dos manos
+Vemos cómo empieza, qué puede dañar fuera de las articulaciones, qué análisis la confirman, y por qué hay que tratarla temprano.
 == Cómo empieza | ["joint","ar"]
 Manos y pies, en los dos lados, y rigidez de más de una hora a la mañana. ~ Simétrica, rigidez >1 h
 Muñeca, nudillos y la del medio. Las de la punta se salvan. ~ Carpo, MCF, IFP; respeta IFD
@@ -79,6 +88,9 @@ Se suspende, se busca infección, y corticoide. ~ Suspender + descartar infecci�
 No se vuelve a dar. ~ No reintroducir
 
 # 🫀 | Fiebre reumática y artrosis
+== De qué hablamos | ["steps", ["Fiebre reumática", "Artrosis", "Comparar", "Un caso para pensar"]]
+Juntamos dos enfermedades que duelen en las articulaciones, pero no tienen nada que ver. La fiebre reumática es una reacción a una infección de garganta, en niños y jóvenes. La artrosis es el desgaste del cartílago, en mayores. ~ Una es por infección; la otra, por desgaste
+Vemos cada una por separado, y al final las comparamos con la artritis reumatoide.
 == Fiebre reumática | ["steps",["Faringitis por estreptococo A","2–4 semanas","El anticuerpo confunde al corazón","Mitral"]]
 Solo después de garganta, nunca de piel. ~ Solo tras faringitis
 Criterios mayores: articulaciones, corazón, nódulos, eritema y corea. ~ Jones: artritis, carditis, nódulos, eritema marginado, corea
@@ -98,6 +110,9 @@ Rodilla roja y con fiebre se punza hoy: artritis séptica hasta demostrar lo con
 Más de cincuenta mil leucocitos, bacterias hasta que el cultivo diga que no. ~ >50.000 leucocitos: séptica
 
 # 🧤 | Esclerosis sistémica
+== De qué hablamos | ["steps", ["Raynaud", "Las dos formas", "Crisis renal", "Un caso para pensar"]]
+En la esclerosis sistémica, el cuerpo fabrica colágeno de más. La piel se pone dura y tirante, y lo mismo puede pasar en el esófago, el pulmón y el riñón. ~ Esclerosis sistémica: la piel y los órganos se endurecen
+Casi siempre empieza con el fenómeno de Raynaud, que son dedos que cambian de color con el frío. Después se separa en dos formas, según cuánta piel toma.
 == Raynaud | ["scale",[["ok","Primario","joven, simétrico, sin heridas"],["bad","Secundario","úlceras, necrosis, ANA +"]]]
 Dedos blancos, azules y rojos con el frío. ~ Blanco → azul → rojo
 Si hay úlceras o necrosis, es secundario. ~ Úlceras digitales: secundario ~ Conarem 2026
@@ -116,6 +131,9 @@ Tomografía de alta resolución y difusión, para ver fibrosis. ~ TACAR + DLCO: 
 Y ecocardiograma, para la presión pulmonar. ~ Eco anual: hipertensión pulmonar
 
 # 💧 | Sjögren, IgG4 y sarcoidosis
+== De qué hablamos | ["steps", ["Sjögren", "IgG4", "Sarcoidosis", "Un caso para pensar"]]
+En esta clase vemos tres enfermedades en las que las células de defensa se meten en los órganos. En el Sjögren, atacan a las glándulas de la saliva y las lágrimas. ~ Tres enfermedades que infiltran órganos
+En la enfermedad por I g G cuatro forman masas que parecen tumores. Y en la sarcoidosis forman granulomas, sobre todo en el pulmón.
 == Sjögren | ["cards",[["👁️","Arena en los ojos"],["👄","Boca seca, caries"],["🧪","Anti-Ro, anti-La"],["🎗️","Linfoma"]]]
 Boca y ojos secos en mujer de mediana edad. ~ Mujer de edad media; anti-Ro/La
 En la biopsia hay linfocitos, no granulomas. ~ Infiltrado linfocítico, sin granulomas ~ Conarem 2023
@@ -135,6 +153,9 @@ Biopsia antes de operar. ~ Biopsia antes de resecar
 Corticoide: en semanas la masa se achica. ~ Responde a corticoide
 
 # 🎋 | Espondiloartritis
+== De qué hablamos | ["steps", ["Dolor de espalda que es inflamatorio", "Fuera de la columna", "Los primos", "Tratar", "Un caso para pensar"]]
+Las espondiloartritis son un grupo de enfermedades que inflaman la columna y el lugar donde los tendones se pegan al hueso. Muchas se asocian al gen HLA B veintisiete. ~ Espondiloartritis: inflama la columna
+El paciente típico es un hombre joven con dolor de espalda desde hace meses. Lo primero es aprender a separar ese dolor del dolor de espalda común.
 == Dolor de espalda que es inflamatorio | ["cards",[["<40","años"],["🌅","Peor en la madrugada"],["🏃","Mejora con ejercicio"],["3 meses","o más"]]]
 Le duele descansar y le mejora moverse: es inflamatorio. ~ Mejora con ejercicio, no con reposo
 Empieza en las sacroilíacas. ~ Sacroileítis: 1.ª manifestación
@@ -155,6 +176,9 @@ Resonancia de sacroilíacas: muestra el edema del hueso. ~ RM: edema óseo preco
 Antiinflamatorio a dosis plena, y ejercicio. ~ AINE + ejercicio
 
 # 🩸 | Vasculitis de vasos grandes
+== De qué hablamos | ["steps", ["Arteritis temporal", "Takayasu", "Kawasaki y medianas", "Un caso para pensar"]]
+Una vasculitis es la inflamación de los vasos sanguíneos. La pared se engrosa, la arteria se cierra, y al órgano no le llega sangre. ~ Vasculitis: se inflama la pared de las arterias
+Se clasifican por el tamaño del vaso. Empezamos por las arterias grandes y medianas, donde hay una que puede dejar ciego al paciente si no se la trata el mismo día.
 == Arteritis temporal | ["cards",[["50+","años"],["🤕","Cefalea nueva"],["🦷","Le duele masticar"],["👁️","Visión: urgencia"],["⬆️","VSG"]]]
 Mayor, cefalea nueva y dolor al masticar. ~ Claudicación mandibular ~ Conarem 2024
 Va junto con la polimialgia reumática: hombros y caderas duros. ~ Polimialgia reumática ~ Conarem Sub 2023
@@ -173,6 +197,9 @@ Metilprednisolona ya, y la biopsia dentro de las dos semanas sigue sirviendo. ~ 
 Visión perdida no vuelve. Lo que cuidás es el otro ojo. ~ Proteger el otro ojo
 
 # 🫁 | Vasculitis de vasos chicos
+== De qué hablamos | ["steps", ["Las tres con ANCA", "Tratar", "Por complejos", "Un caso para pensar"]]
+Cuando se inflaman los vasos más chicos, los órganos que sufren son los que tienen muchos capilares: el riñón, el pulmón, la piel y los nervios. ~ Vasos chicos: riñón, pulmón y piel
+Hay tres que se asocian a unos anticuerpos llamados ANCA. Se separan por si hay asma, granulomas, o ninguna de las dos cosas.
 == Las tres con ANCA | ["scale",[["bad","Granulomatosis con poliangeítis","nariz + pulmón + riñón; PR3"],["bad","Poliangeítis microscópica","pulmón + riñón; MPO; sin granulomas"],["bad","Eosinofílica","asma + eosinófilos + nervio; MPO"]]]
 Sinusitis que no cura, nódulos y riñón: granulomatosis. ~ GPA: vía aérea alta 95 %, PR3
 Nariz en silla de montar. ~ Nariz en silla de montar
@@ -192,6 +219,9 @@ Rituximab o ciclofosfamida, y biopsia de riñón. ~ + rituximab o ciclofosfamida
 Sarcoidosis, hepatitis o cáncer dan vasculitis secundarias. ~ Secundaria: sarcoide, no primaria ~ FCM-UNA 2024
 
 # 💪 | Miopatías
+== De qué hablamos | ["steps", ["Quién es quién", "La piel", "Estudio", "Un caso para pensar"]]
+Las miopatías inflamatorias son enfermedades en las que las defensas atacan al músculo. El síntoma principal no es el dolor, sino la debilidad, sobre todo de los hombros y las caderas. ~ Miopatía: el músculo inflamado pierde fuerza
+Vemos los tres tipos principales, cómo se diferencian por la piel y la edad, y por qué en algunos hay que buscar un cáncer.
 == Quién es quién | ["scale",[["bad","Dermatomiositis","piel + hombros y caderas; cáncer"],["warn","Polimiositis","lo mismo sin piel"],["warn","Cuerpos de inclusión",">50, dedos y cuádriceps; no responde"]]]
 No puede peinarse ni levantarse de la silla. ~ Debilidad proximal y simétrica
 Cuerpos de inclusión: mayor de cincuenta, dedos flojos, y los corticoides no sirven. ~ >50 años: cuerpos de inclusión
@@ -208,6 +238,9 @@ Es la estatina. Se suspende, y tiene que bajar en semanas. ~ Miopatía por estat
 Si sigue subiendo y aparece debilidad, pensá en la forma autoinmune por estatinas. ~ Persiste: anti-HMGCR
 
 # 💎 | Gota, pirofosfato y fibromialgia
+== De qué hablamos | ["steps", ["El ataque", "Apagar y prevenir", "Pirofosfato", "Fibromialgia", "Un caso para pensar"]]
+En la gota, el ácido úrico se junta en cristales dentro de la articulación, y eso provoca un ataque muy doloroso. En la enfermedad por pirofosfato pasa lo mismo con otro cristal. ~ Cristales en la articulación, y dolor sin inflamación
+Al final vemos la fibromialgia, donde duele todo el cuerpo pero no hay inflamación ni cristales. Aprender a separarlas evita tratamientos equivocados.
 == El ataque | ["joint","gota"]
 De noche, el dedo gordo, rojo, y no soporta ni la sábana. ~ Podagra: 1.ª MTF
 Se confirma punzando: agujas, con birrefringencia negativa. ~ Urato: agujas, birrefringencia negativa

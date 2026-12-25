@@ -16,6 +16,9 @@ Folicular: el que menos va a los ganglios. ~ Folicular ~ Conarem 2021 y FCM-UNA 
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🧱 | La pared y lo de atrás
+== De qué hablamos | ["steps", ["Eventración", "Otras hernias", "Bultos y evisceración", "Un caso para pensar"]]
+Una hernia es la salida de un órgano o de grasa por un punto débil de la pared del abdomen. Ese punto puede ser natural, como el ombligo, o quedar después de una operación, y entonces se llama eventración. ~ Hernia: algo sale por un punto débil
+Vemos por qué aparece, cuáles son las hernias con nombre propio, y qué se hace si una herida se abre y salen las tripas.
 == Eventración | ["scale",[["bad","Infección de la herida","la principal"],["warn","Obesidad, tabaco, tos",""],["ok","Cierre","puntos chicos, 4 a 1"]]]
 Infección. ~ Infección de sitio quirúrgico ~ Conarem 2023
 Muchas veces no se encuentra una causa única. ~ Causa: difícil de precisar ~ Conarem 2024
@@ -37,6 +40,9 @@ Tomografía, revertir la warfarina, y analgesia. ~ TC + revertir anticoagulació
 Si sigue sangrando, embolizar la epigástrica. ~ Persiste: embolización
 
 # 🩲 | Hernia inguinal: el mapa
+== De qué hablamos | ["steps", ["Dónde salen", "Nyhus", "¿Y si no entra?", "Un caso para pensar"]]
+La hernia de la ingle es la más frecuente. Para entenderla hay que imaginar un canal que atraviesa la pared, por donde en el varón pasa el cordón del testículo. ~ Ingle: directa, indirecta y femoral
+Según por dónde sale respecto de unos vasos, los epigástricos, es directa o indirecta. Vemos ese mapa, y qué hacer cuando la hernia ya no vuelve adentro.
 == Dónde salen | ["hern","ing"]
 Triángulo de Hesselbach: recto, epigástricos y ligamento inguinal. ~ Hesselbach: recto, epigástricos, ligamento inguinal
 Directa: por adentro. Es de pared floja. ~ Directa: medial ~ Conarem 2021
@@ -56,6 +62,9 @@ Cirugía hoy, mirar el intestino. ~ Cirugía urgente ± resección
 Sin malla si hay que cortar: McVay. ~ Contaminada: McVay ~ Conarem 2023
 
 # 🔧 | Hernia inguinal: el arreglo
+== De qué hablamos | ["steps", ["Con o sin malla", "Por laparoscopia", "Problemas", "Riesgo antes de operar", "Un caso para pensar"]]
+Ya sabemos por dónde sale la hernia. Ahora vemos cómo se repara. La idea es reforzar la pared, y hoy casi siempre se usa una malla, porque la hernia vuelve menos. ~ Reparar: cerrar el agujero, casi siempre con malla
+Vemos las técnicas que preguntan, abiertas y por laparoscopia, y las complicaciones, sobre todo el dolor que queda por un nervio atrapado.
 == Con o sin malla | ["scale",[["ok","Lichtenstein","malla, sin tensión: la de siempre"],["ok","Shouldice","sin malla, 4 capas: la mejor sin malla"],["warn","Bassini","músculos al ligamento"],["warn","McVay","al ligamento de Cooper: femoral"]]]
 Shouldice es abierta. ~ Shouldice: abierta ~ FCM-UNA 2025
 Bassini cose oblicuo interno, transverso y fascia. ~ Bassini ~ Conarem 2019
@@ -78,6 +87,9 @@ Analgésico, hielo y elevar. Puede achicarse con los meses. ~ Conservador; riesg
 Si no hay nada de flujo, volver a mirar. ~ Sin flujo: explorar
 
 # 🦋 | Tiroides: lo que ve el cirujano
+== De qué hablamos | ["steps", ["Origen", "Nervios y paratiroides", "Graves y bocio", "Un caso para pensar"]]
+La tiroides está en el cuello, delante de la tráquea, y tiene muy cerca dos cosas que no se pueden lastimar: los nervios que mueven las cuerdas vocales, y las paratiroides, que controlan el calcio. ~ Tiroides: anatomía que evita desastres
+Vemos de dónde viene la glándula, por dónde pasan esos nervios, y cuándo se opera un Graves o un bocio.
 == Origen | ["cards",[["👅","Nace en la lengua"],["⬇️","Baja por el medio"],["🔵","Quiste tirogloso: sube al sacar la lengua"],["✂️","Sistrunk"]]]
 Línea media. ~ Tirogloso: línea media ~ FCM-UNA 2021
 Se saca con el centro del hioides. ~ Sistrunk: con hioides
@@ -98,6 +110,9 @@ Después intubar, y quirófano. ~ Intubar → quirófano
 Cada minuto sin abrir hace más difícil intubar. ~ No demorar por estudios
 
 # 🎗️ | Cáncer de tiroides: operar
+== De qué hablamos | ["steps", ["La aguja", "Cuánto sacar", "Los malos", "Un caso para pensar"]]
+Cuando un nódulo de la tiroides resulta sospechoso, se lo punza con una aguja fina. El resultado dice qué probabilidad hay de que sea cáncer, y qué paso sigue. ~ Cáncer de tiroides: cuánto sacar
+La mayoría son cánceres con muy buen pronóstico, y la discusión es si sacar la mitad o toda la glándula. Al final vemos los que sí son agresivos.
 == La aguja | ["scale",[["ok","Bethesda II","control"],["warn","III–IV","genes o lobectomía"],["bad","V–VI","operar"]]]
 Folicular en la aguja: no distingue bueno de malo. ~ Bethesda IV: folicular
 En el examen le dan hasta cincuenta por ciento de malignidad, y cirugía. ~ Folicular: valorar cirugía ~ Conarem 2020
@@ -118,6 +133,9 @@ Asegurar la vía aérea, y buscar B R A F. ~ BRAF V600E: dabrafenib + trametinib
 Y hablar temprano con ella de qué quiere. ~ Paliativos desde el inicio
 
 # 🏁 | Cierre: antes del examen
+== De qué hablamos | ["steps", ["Lo que se repite siempre", "Cómo repasar", "Un caso para pensar"]]
+Llegamos a la última clase del cursillo. No hay una enfermedad nueva: juntamos las ideas que aparecen una y otra vez en las preguntas de todas las materias. ~ Repaso final: patrones que se repiten
+Si reconocés esos patrones, vas a poder contestar aunque no te acuerdes del dato exacto. Después vemos cómo organizar el repaso de los últimos días.
 == Lo que se repite siempre | ["cards",[["🩸","Inestable: primero estabilizar"],["🤰","Mujer fértil: test de embarazo"],["🍬","Confuso: glucemia"],["🩹","Obstruido: mirar ingles"]]]
 Si está inestable, la respuesta casi nunca es «pedir una tomografía». ~ Inestable: tratar antes de estudiar
 Mirá bien si pregunta el primer paso, el mejor estudio o el tratamiento definitivo. ~ Leer qué pide: inicial, mejor o definitivo

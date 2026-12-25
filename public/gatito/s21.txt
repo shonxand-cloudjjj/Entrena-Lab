@@ -18,6 +18,9 @@ Cefalea, sudor y palpitaciones: metanefrinas. ~ Metanefrinas plasmáticas libres
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🧠 | Hipófisis
+== De qué hablamos | ["steps", ["Le falta todo", "Prolactina", "Acromegalia", "Un caso para pensar"]]
+La hipófisis es una glándula del tamaño de una arveja, en la base del cerebro, que da órdenes a casi todas las demás. Puede fallar por fabricar de menos o de más. ~ Hipófisis: la glándula que manda a las demás
+Cuando fabrica de menos, van fallando las otras glándulas. Cuando fabrica de más, casi siempre es por un tumor benigno, y los síntomas dependen de qué hormona produce.
 == Le falta todo | ["steps",["GH: lo primero","FSH y LH","TSH","ACTH: lo último y lo peor"]]
 Cuando la hipófisis se apaga, se van en ese orden. ~ GH → FSH/LH → TSH → ACTH
 Después de radiar el cráneo, aparece entre cinco y quince años. ~ Radiación: 5–15 años ~ Conarem Sub 2023
@@ -37,6 +40,9 @@ La presión está baja porque se quedó sin A C T H. ~ Falla aguda de ACTH
 Hidrocortisona ya, antes de la resonancia, y neurocirugía. ~ Hidrocortisona 100 mg IV inmediata
 
 # 🐌 | Hipotiroidismo
+== De qué hablamos | ["steps", ["Cómo se ve", "Tratar", "Subclínico", "El enfermo grave", "Un caso para pensar"]]
+La tiroides regula la velocidad del cuerpo. Cuando falta su hormona, todo se enlentece: el pulso, el intestino, el pensamiento. La causa más común es que las propias defensas destruyen la glándula. ~ Hipotiroidismo: todo va lento
+Vemos cómo se reconoce, cómo se trata, qué hacer cuando el análisis está alterado pero el paciente no siente nada, y la forma grave.
 == Cómo se ve | ["tiro","hipo"]
 Todo va lento: frío, sueño, estreñimiento, piel seca y pulso bajo. ~ Bradicardia, piel seca, ↑ peso ~ Conarem Sub 2025
 La presión que sube es la diastólica. ~ HTA diastólica ~ Conarem 2025
@@ -55,6 +61,9 @@ Hidrocortisona primero, porque puede faltarle cortisol. ~ Hidrocortisona 100 mg 
 Levotiroxina en vena, y calentarla por fuera despacio. ~ Levotiroxina IV + calentar pasivo
 
 # 🔥 | Hipertiroidismo
+== De qué hablamos | ["steps", ["Graves", "Gammagrafía", "Tratar", "Tormenta", "Un caso para pensar"]]
+En el hipertiroidismo pasa lo contrario: sobra hormona, y el cuerpo va acelerado. El paciente adelgaza aunque coma, transpira, tiembla y tiene palpitaciones. ~ Hipertiroidismo: todo va acelerado
+La causa más común es la enfermedad de Graves. Vemos cómo se separa de las otras causas con una gammagrafía, y qué tratamientos hay.
 == Graves | ["tiro","graves"]
 Joven, bocio parejo y ojos saltones. ~ Bocio difuso, autoinmune, jóvenes ~ Conarem Sub 2024
 El ojo y la tiroides comparten el receptor de T S H. ~ Autoantígeno: receptor de TSH ~ FCM-UNA 2021
@@ -78,6 +87,9 @@ Suspender, antibiótico amplio y factor estimulante. ~ Suspender + antibiótico 
 Y no se le da nunca más, ni metimazol ni propiltiouracilo. ~ No rotar a PTU
 
 # 🎗️ | Nódulo y cáncer de tiroides
+== De qué hablamos | ["steps", ["El nódulo", "Los tipos", "Las familias", "Un caso para pensar"]]
+Encontrar un nódulo en la tiroides es muy frecuente, y la gran mayoría son benignos. El trabajo es detectar al que es cáncer, sin operar a todos. ~ Nódulo tiroideo: 9 de cada 10 son benignos
+Vemos el orden del estudio, que empieza por la T S H y la ecografía. Después los tipos de cáncer, del que casi nunca mata al que es de los más agresivos.
 == El nódulo | ["steps",["TSH","TSH baja: gammagrafía","TSH normal o alta: ecografía","Sospechoso: aguja fina"]]
 El caliente casi nunca es cáncer. ~ Nódulo caliente: benigno
 Feo en la ecografía: oscuro, con puntitos de calcio, más alto que ancho. ~ Hipoecoico, microcalcificaciones, más alto que ancho
@@ -96,6 +108,9 @@ Si el nene lo tiene, se saca la tiroides antes de que aparezca el cáncer. ~ Tir
 Y a los dos, metanefrinas y calcio. ~ Metanefrinas + calcio
 
 # 🌙 | Cushing y aldosterona
+== De qué hablamos | ["steps", ["Cushing", "Paso a paso", "Aldosterona", "Feocromocitoma", "Un caso para pensar"]]
+Las glándulas suprarrenales están encima de los riñones, y fabrican tres hormonas importantes: cortisol, aldosterona y adrenalina. ~ Suprarrenal que fabrica de más
+Si sobra cortisol, es el síndrome de Cushing. Si sobra aldosterona, hay presión alta con potasio bajo. Y si sobra adrenalina, es un feocromocitoma, con crisis de presión.
 == Cushing | ["cards",[["🌕","Cara de luna"],["🟣","Estrías violetas >1 cm"],["💪","No sube escaleras"],["🩹","Piel fina, moretones"]]]
 Lo más común es gordura central y piel fina. ~ Obesidad central + piel delgada ~ Conarem 2023
 La causa número uno somos nosotros: los corticoides recetados. ~ 1.ª causa: glucocorticoides
@@ -118,6 +133,9 @@ Cociente aldosterona renina, confirmar, y muestra de venas. ~ Confirmar + catete
 Si es la derecha, laparoscopia. ~ Adrenalectomía laparoscópica ~ Conarem Sub 2026
 
 # 🧂 | Insuficiencia suprarrenal
+== De qué hablamos | ["steps", ["Primaria o secundaria", "Lo que se ve", "Tratar", "Un caso para pensar"]]
+Ahora el problema contrario: a la suprarrenal le falta cortisol, que es la hormona que permite soportar el estrés. Sin cortisol, una simple infección puede matar al paciente. ~ Suprarrenal que fabrica de menos
+Puede fallar la propia glándula, o la hipófisis que la manda. Hay datos muy claros para separarlas, y uno de ellos es el color de la piel.
 == Primaria o secundaria | ["scale",[["bad","Primaria","ACTH alta, piel oscura, POTASIO alto"],["warn","Secundaria","ACTH baja, pálido, potasio normal"]]]
 En la primaria falta todo. En la secundaria la aldosterona sigue. ~ Secundaria: mineralocorticoide normal ~ Conarem 2019
 Se pone oscuro porque la A C T H estimula la melanina. ~ ↑ACTH: hiperpigmentación
@@ -134,6 +152,9 @@ Cien de hidrocortisona, salino y glucosa. ~ Hidrocortisona 100 mg + salino gluco
 Quien toma más de tres semanas, se baja de a poco. ~ >3 semanas: descenso gradual
 
 # 🍬 | Diabetes: diagnóstico y pastillas
+== De qué hablamos | ["steps", ["Los números", "Las pastillas", "A quién le toca qué", "Lo que daña", "Un caso para pensar"]]
+En la diabetes, el azúcar queda en la sangre porque falta insulina o porque no hace efecto. Durante años no da síntomas, pero va dañando los ojos, los riñones, los nervios y las arterias. ~ Diabetes: azúcar alta de forma crónica
+Vemos los números para diagnosticarla, las pastillas y a quién le conviene cada una, y cómo se vigila cada daño.
 == Los números | ["bars",[["Ayunas",63,"≥126"],["2 horas",100,"≥200"],["HbA1c",65,"≥6,5 %"]]]
 Ayunas ciento veintiséis, dos veces. ~ Ayunas ≥126 mg/dl ~ FCM-UNA 2025
 Prediabetes: hemoglobina glicada de cinco coma siete a seis coma cuatro. ~ Prediabetes: 5,7–6,4 % ~ FCM-UNA 2022
@@ -156,6 +177,9 @@ Gases y cetonas en sangre. ~ Gases + cetonemia
 Suspender, insulina con glucosa, y se avisa: se corta tres días antes de operar. ~ Suspender 3 días antes de cirugía
 
 # 🚑 | Urgencias del azúcar
+== De qué hablamos | ["steps", ["Cetoacidosis", "Hiperosmolar", "Hipoglucemia", "Un caso para pensar"]]
+La diabetes tiene tres urgencias. En dos de ellas el azúcar está muy alta: una con ácidos en la sangre, que es la cetoacidosis, y otra sin ácidos pero con una deshidratación enorme. ~ Tres urgencias: con ácidos, sin ácidos y sin azúcar
+La tercera es lo contrario, el azúcar demasiado baja, y es la que mata más rápido. Vemos cómo se distinguen y en qué orden se trata cada una.
 == Cetoacidosis | ["steps",["Salino: 2–3 litros las primeras horas","Potasio: ¿más de 3,3?","Insulina 0,1 U/kg/h","Glucosa al llegar a 200–250","No cortar hasta cerrar la brecha"]]
 Lo primero es líquido. ~ Salino primero ~ Conarem 2021
 Si el potasio es menor a tres coma tres, no pongas insulina todavía. ~ K <3,3: reponer antes de la insulina
@@ -175,6 +199,9 @@ Octreótido frena la insulina si repite. ~ Recurrente: octreótido
 Y no vuelve a tomarla. ~ Suspender definitivamente
 
 # ⚖️ | Peso, grasas y síndrome metabólico
+== De qué hablamos | ["steps", ["Obesidad", "Síndrome metabólico", "Colesterol", "Un caso para pensar"]]
+La obesidad, el colesterol alto, la presión y el azúcar suelen venir juntos, y cada uno multiplica el riesgo de tener un infarto. ~ Obesidad, colesterol y riesgo del corazón
+Vemos cómo se clasifica la obesidad y cuándo se opera, qué hace falta para decir que alguien tiene síndrome metabólico, y qué remedio se usa para cada tipo de grasa.
 == Obesidad | ["bars",[["Sobrepeso",60,"25–29,9"],["I",70,"30–34,9"],["II",85,"35–39,9"],["III",100,"≥40"]]]
 Estadio uno: treinta a treinta y cuatro coma nueve. ~ Obesidad I: 30–34,9 ~ Conarem 2021
 Dieta más ejercicio, juntos. ~ Dieta + ejercicio
@@ -192,6 +219,9 @@ Estatina en dosis alta con ezetimiba, y si no llega, anti P C S K nueve. ~ Meta 
 Estudiar a los hijos y hermanos. ~ Tamizaje en cascada
 
 # 🦴 | Calcio y hueso
+== De qué hablamos | ["steps", ["Paratiroides", "Calcio peligroso", "Osteoporosis", "Hierro y cobre", "Un caso para pensar"]]
+Las paratiroides son cuatro glándulas chiquitas detrás de la tiroides, y controlan el calcio de la sangre. Si trabajan de más, sacan calcio del hueso y lo suben en la sangre. ~ Calcio, hueso y metales
+Después vemos la osteoporosis, que es el hueso que perdió resistencia, y dos enfermedades en las que se acumula un metal: el hierro y el cobre.
 == Paratiroides | ["scale",[["warn","Primario","calcio alto, PTH alta: adenoma 80 %"],["warn","Secundario","calcio bajo, PTH alta: riñón, vitamina D"],["bad","Cáncer","calcio alto, PTH BAJA"]]]
 La mayoría no siente nada: calcio alto en un análisis. ~ Hiperparatiroidismo: asintomático 80 %
 Adenoma único: se saca. ~ Adenoma único: cirugía

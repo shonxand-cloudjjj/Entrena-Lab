@@ -19,6 +19,9 @@ Quiste del bazo: parásito, hidatidosis. ~ Quiste: parasitario ~ Conarem 2023
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # ✂️ | Colon: operar y estomas
+== De qué hablamos | ["steps", ["Qué se saca", "Estomas", "Después de operar", "Un caso para pensar"]]
+Cuando se opera el colon, no se saca solo el pedazo enfermo: se saca toda la zona que riega una arteria, junto con sus ganglios. ~ Colon: qué se saca y qué se deja
+Vemos qué arterias se cortan en cada operación, qué es un estoma, que es sacar el intestino a la piel, y qué complicaciones hay que vigilar.
 == Qué se saca | ["colon","ap"]
 Derecha: ileocólica, cólica derecha y rama derecha de la media. ~ Derecha: ileocólica + CD + rama derecha CM ~ Conarem Sub 2026
 Arriba y medio del recto: resección anterior baja. ~ RAB: recto superior y medio ~ Conarem 2020
@@ -39,6 +42,9 @@ Loperamida antes de comer. ~ Loperamida
 Más de litro y medio por día es alto débito. ~ Alto débito: >1,5 L/día
 
 # 🔥 | Colitis ulcerosa y Crohn
+== De qué hablamos | ["steps", ["Diferencias", "Cuándo se opera", "Megacolon tóxico", "Un caso para pensar"]]
+La colitis ulcerosa y el Crohn son inflamaciones crónicas del intestino. Se tratan con remedios, y el cirujano entra cuando los remedios no alcanzan o aparece una complicación. ~ EII: lo que le toca al cirujano
+En la ulcerosa, sacar todo el colon la cura. En el Crohn, operar no cura, así que se saca lo menos posible. Esa diferencia ordena la clase.
 == Diferencias | ["scale",[["warn","Colitis ulcerosa","recto y sube, seguido, mucosa, sangre"],["bad","Crohn","boca a ano, saltea, toda la pared, fístulas"]]]
 Ulcerosa: siempre recto, sin saltear. ~ CU: recto, continua, mucosa
 Colangitis esclerosante va con la ulcerosa. ~ Colangitis esclerosante primaria ~ Conarem Sub 2023
@@ -56,6 +62,9 @@ Descartá citomegalovirus y Clostridium. ~ Descartar CMV y C. difficile
 Infliximab o ciclosporina. Si no, cirugía. ~ Infliximab o ciclosporina → colectomía
 
 # 🎈 | Divertículos
+== De qué hablamos | ["steps", ["Por qué salen", "Se inflama", "Se fistuliza o sangra", "Un caso para pensar"]]
+Un divertículo es una bolsita que se forma cuando la mucosa del colon sale hacia afuera por un punto débil. Son muy comunes en los mayores, y casi nunca molestan. ~ Divertículo: bolsita en la pared del colon
+Los problemas empiezan si uno se inflama, se perfora o sangra. Vemos cómo se mide la gravedad de la inflamación, y qué se hace en cada etapa.
 == Por qué salen | ["colon","div"]
 La presión empuja la mucosa donde entran los vasos. ~ Pulsión ~ Conarem 2025 y Sub 2023
 Son falsos: solo mucosa. Más en el sigmoide. ~ Falsos; sigmoide
@@ -76,6 +85,9 @@ Angiotomografía, y si se ve dónde, embolizar. ~ AngioTC → embolización
 Colonoscopia cuando esté estable. ~ Estable: colonoscopia <24 h
 
 # 🧬 | Pólipos y familias
+== De qué hablamos | ["steps", ["Los pólipos", "Familias", "Buscar", "Un caso para pensar"]]
+Un pólipo es un bulto que crece en la pared del colon. Es importante porque la mayoría de los cánceres de colon empiezan como un pólipo, y tardan años en cambiar. ~ Pólipo: el paso anterior al cáncer
+Si se lo saca a tiempo, el cáncer se evita. Vemos cuáles son peligrosos, qué familias tienen cientos, y desde qué edad hay que buscarlos.
 == Los pólipos | ["bars",[["Hiperplásico",5,"casi nada"],["Tubular",20,"5 %"],["Tubulovelloso",45,"22 %"],["Velloso",80,"40 %"]]]
 Velloso, villano. ~ Velloso ~ Conarem 2022
 Tarda unos diez años en volverse cáncer. ~ Adenoma → carcinoma: ≈10 años
@@ -94,6 +106,9 @@ Colectomía más amplia, y sacar útero y ovarios cuando termine de tener hijos.
 Hijos y hermanos: colonoscopia desde los veinte o veinticinco. ~ Familiares: colonoscopia desde los 20–25
 
 # 🎗️ | Cáncer colorrectal
+== De qué hablamos | ["steps", ["Derecho o izquierdo", "Estadio", "Tratar", "Un caso para pensar"]]
+El cáncer de colon y recto es de los más frecuentes, y se puede curar si se encuentra temprano. Sus síntomas dependen de dónde está. ~ Cáncer colorrectal: síntomas según el lado
+A la derecha, el colon es ancho, y el tumor sangra sin que nadie lo note. A la izquierda es angosto, y lo tapa. Vemos cómo se estadifica, y por qué el recto se trata distinto.
 == Derecho o izquierdo | ["colon","cancer"]
 Derecho: ancho y líquido. Sangra de a poco: anemia. ~ Derecho: anemia
 Izquierdo: angosto y sólido. Tapa. ~ Izquierdo: obstrucción ~ FCM-UNA 2026
@@ -113,6 +128,9 @@ La válvula no deja volver: asa cerrada. ~ Válvula competente: asa cerrada
 Hartmann, o stent y operar después. ~ Hartmann, o stent como puente
 
 # 🌀 | Colon que no camina
+== De qué hablamos | ["steps", ["Vólvulo", "Ogilvie", "Isquémica", "Clostridioides", "Un caso para pensar"]]
+Un colon muy dilatado es una urgencia, porque puede perforarse. Pero la causa cambia todo: puede estar retorcido sobre sí mismo, paralizado sin que nada lo tape, o con poca sangre. ~ El colon se dilata: se retuerce, se paraliza o se queda sin sangre
+Vemos cómo se reconoce cada una, y al final la infección que aparece después de tomar antibióticos.
 == Vólvulo | ["scale",[["warn","Sigmoide","90 %; grano de café; destorcer con endoscopio"],["bad","Ciego","joven; se opera"]]]
 Anciano estreñido, panza enorme de golpe: grano de café. ~ Sigmoide: grano de café
 Se destuerce con el endoscopio, y se opera en la misma internación, porque vuelve. ~ Devolvulación → sigmoidectomía programada
@@ -132,6 +150,9 @@ Destorcerlo suelta toxinas y se perfora. ~ No devolvular
 Hartmann directo. ~ Hartmann
 
 # 🚽 | El ano
+== De qué hablamos | ["steps", ["Hemorroides", "Fisura", "Absceso y fístula", "Un caso para pensar"]]
+Las enfermedades del ano son muy comunes, y el paciente suele decir siempre que son hemorroides, aunque no lo sean. Hay que preguntar bien. ~ Ano: ¿sangra, duele o supura?
+Si sangra y no duele, suelen ser hemorroides. Si duele al evacuar, una fisura. Y si hay un bulto con fiebre, un absceso. Vemos cómo se trata cada una.
 == Hemorroides | ["scale",[["ok","I","sangra, no sale"],["ok","II","sale y entra sola"],["warn","III","la empuja"],["bad","IV","no entra"]]]
 Interna: cubierta de mucosa, no duele. ~ Interna: mucosa, indolora ~ Conarem 2024
 Externa: piel, y duele cuando se trombosa. ~ Externa trombosada: extirpar <72 h
@@ -155,6 +176,9 @@ Cada hora que pasa, sube la mortalidad. ~ Urgencia quirúrgica
 Desbridar todo, antibiótico amplio con clindamicina, y volver a mirar en un día. ~ Desbridar + carbapenem + vancomicina + clindamicina
 
 # 📍 | Apéndice
+== De qué hablamos | ["steps", ["El cuento", "Quiénes engañan", "Operar", "Tumores", "Un caso para pensar"]]
+El apéndice es un tubito cerrado que sale del ciego. Si se tapa, se llena de moco, se hincha, se infecta, y al final se perfora. Es la urgencia quirúrgica más común. ~ Apendicitis: el apéndice se tapa y se infecta
+El dolor empieza alrededor del ombligo y después baja a la derecha. Vemos ese relato, en quiénes engaña, y qué hacer si aparece un tumor.
 == El cuento | ["steps",["Dolor en el ombligo","No quiere comer","Náuseas","Baja a la derecha","Fiebre"]]
 Primero duele, y después vomita. Si vomita primero, dudá. ~ Dolor ANTES que vómito
 Se corre porque al principio duele la víscera, y después el peritoneo. ~ Visceral → parietal
@@ -178,6 +202,9 @@ Antibiótico y mirar. ~ Antibiótico
 A las seis semanas, colonoscopia, porque a los cuarenta puede ser un cáncer. ~ ≥40 años: colonoscopia a las 6–8 semanas
 
 # 🫐 | Bazo
+== De qué hablamos | ["steps", ["Cuándo sacarlo", "Sin bazo", "Quistes y arteria", "Un caso para pensar"]]
+El bazo filtra la sangre, elimina los glóbulos viejos y defiende contra ciertas bacterias. Se puede vivir sin él, pero con más riesgo de una infección grave. ~ Bazo: filtra la sangre y defiende
+Vemos en qué enfermedades conviene sacarlo, qué vacunas necesita ese paciente, y otros problemas del bazo.
 == Cuándo sacarlo | ["scale",[["bad","Trauma inestable",""],["warn","Esferocitosis con síntomas","desde los 6 años"],["warn","Púrpura inmune","si fallan corticoide e Ig"]]]
 Púrpura: cuando fallan corticoide e inmunoglobulina. ~ PTI refractaria ~ Conarem 2025
 Esferocitosis con anemia. ~ Esferocitosis sintomática ~ Conarem 2022

@@ -18,6 +18,9 @@ Tríada de Whipple: insulinoma. ~ Insulinoma ~ Conarem 2020
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🟤 | Hígado: falla y cirrosis
+== De qué hablamos | ["steps", ["Child-Pugh", "Presión portal", "Falla aguda", "Un caso para pensar"]]
+El hígado fabrica proteínas, limpia la sangre y elimina tóxicos. Cuando se llena de cicatrices, es una cirrosis, y va perdiendo esas funciones de a poco. ~ El hígado deja de funcionar
+Antes de operar a un cirrótico hay que saber cuánta reserva le queda. Vemos cómo se mide, qué pasa cuando sube la presión de la vena porta, y la falla que aparece de golpe.
 == Child-Pugh | ["cards",[["🟡","Bilirrubina"],["🥚","Albúmina"],["🩸","INR"],["💧","Ascitis"],["🧠","Encefalopatía"]]]
 Cinco cosas, de uno a tres puntos cada una. ~ 5 variables, 1–3 puntos
 A: cinco a seis. B: siete a nueve. C: diez a quince. ~ A 5–6 · B 7–9 · C 10–15 ~ Conarem 2020
@@ -36,6 +39,9 @@ B con hipertensión portal: riesgo alto. Mejorar primero, y si se opera, laparos
 Si no tiene síntomas, no la toques. ~ Asintomático: no operar
 
 # 🫧 | Quistes, abscesos y tumores benignos
+== De qué hablamos | ["steps", ["Abscesos", "Quistes", "Tumores buenos", "Un caso para pensar"]]
+Con la ecografía es muy común encontrar algo en el hígado que nadie esperaba. Muchas veces es un quiste o un tumor benigno, y no hay que hacer nada. ~ Manchas en el hígado que no son cáncer
+Vemos primero las infecciones, que son los abscesos, después los quistes, incluido el del parásito, y por último los tumores benignos: cuál se deja y cuál se opera.
 == Abscesos | ["scale",[["bad","Piógeno","varios gérmenes, derecho: drenar"],["warn","Amebiano","joven, pasta de anchoa: metronidazol, sin drenar"]]]
 Los dos van más al lado derecho. ~ Lóbulo derecho ~ Conarem 2023
 En Estados Unidos, el piógeno. En el mundo, el amebiano. ~ EE. UU.: piógeno · Mundo: amebiano ~ Conarem 2025
@@ -54,6 +60,9 @@ Reanimar y embolizar. Se saca después, en frío. ~ Embolización → resección
 Y nunca más estrógenos. ~ Suspender ACO
 
 # 🎗️ | Cáncer de hígado y vía biliar
+== De qué hablamos | ["steps", ["Hepatocarcinoma", "Metástasis", "Colangiocarcinoma", "Un caso para pensar"]]
+El tumor maligno más común en el hígado es una metástasis, sobre todo del colon. El que nace en el propio hígado es el hepatocarcinoma, y casi siempre aparece sobre una cirrosis. ~ Tumores malignos del hígado y de la vía biliar
+Vemos cómo se reconoce por la forma en que toma el contraste, y qué se le ofrece. Después, el cáncer de los conductos de la bilis.
 == Hepatocarcinoma | ["cards",[["🫀","Cirrosis"],["🦠","Hepatitis B sin cirrosis"],["🩻","Brilla y se lava"],["🔎","Eco cada 6 meses"]]]
 Se llena rápido y se vacía rápido: no hace falta biopsia en el cirrótico. ~ Realce arterial + lavado: diagnóstico
 Lo mejor, sacarlo. ~ Resección ~ Conarem 2020
@@ -72,6 +81,9 @@ Con piedras la vesícula está arrugada, y no se estira. ~ Litiasis: vesícula e
 Tomografía, y ecoendoscopía. ~ TC pancreática ± ecoendoscopía
 
 # 🟢 | Vesícula
+== De qué hablamos | ["steps", ["Piedras", "Se inflama", "Se parece", "Bouveret", "Un caso para pensar"]]
+La vesícula guarda la bilis, y ahí pueden formarse piedras. La mayoría de la gente que las tiene no siente nada, y no se opera. ~ Vesícula: piedras que tapan
+El cólico aparece cuando una piedra tapa la salida por un rato. Si queda trabada, la vesícula se inflama, y eso es la colecistitis. Vemos esa diferencia y las formas raras.
 == Piedras | ["bili","lit"]
 Más de la mitad colesterol: piedra de colesterol. ~ Colesterol: >50 % ~ FCM-UNA 2025
 Sin síntomas no se operan. ~ Asintomática: observar
@@ -97,6 +109,9 @@ Las lesiones de la vía biliar son casi todas nuestras. ~ Lesión: iatrogénica 
 Por eso, la visión crítica antes de cortar. ~ Visión crítica de seguridad
 
 # 🚰 | Colédoco, colangitis y quistes
+== De qué hablamos | ["steps", ["Piedra en el colédoco", "Colangitis", "Quistes del colédoco", "Esclerosante", "Cáncer de vesícula", "Un caso para pensar"]]
+Cuando la piedra sale de la vesícula y se traba en el colédoco, que es el conducto principal, la bilis no pasa. El paciente se pone amarillo, con orina oscura. ~ La piedra en el conducto principal
+Si esa bilis detenida se infecta, es una colangitis, y es una urgencia. Vemos cómo se destapa. Después, los quistes, la colangitis esclerosante y el cáncer de vesícula.
 == Piedra en el colédoco | ["scale",[["ok","Primero","ecografía"],["ok","Duda","resonancia o ecoendoscopía"],["ok","Segura","CPRE para sacarla"]]]
 Ecografía, el primero. ~ 1.º ecografía ~ Conarem 2021
 Aunque no dé síntomas, se saca. ~ Asintomática: CPRE programada ~ Conarem 2018
@@ -123,6 +138,9 @@ C P R E en horas. Si no se puede, drenaje por la piel. ~ CPRE <12–24 h; altern
 La piedra puede esperar: alcanza con un stent. ~ Inestable: solo stent
 
 # 🔥 | Pancreatitis aguda
+== De qué hablamos | ["steps", ["Diagnóstico", "Qué tan grave", "Las colecciones", "Tratar", "Un caso para pensar"]]
+En la pancreatitis aguda, las enzimas del páncreas se activan antes de tiempo y lo inflaman. La mayoría se cura en unos días, pero una parte se complica, y puede morir. ~ Pancreatitis aguda: por piedras o alcohol
+Vemos cómo se confirma, cómo se sabe qué tan grave es, qué colecciones de líquido se forman, y por qué casi nunca se opera al principio.
 == Diagnóstico | ["bili","panc"]
 Dos de tres: dolor, enzimas tres veces, o imagen. ~ 2 de 3: dolor, amilasa/lipasa ×3, TC
 Con triglicéridos altísimos la amilasa puede dar normal. ~ Hiperlipidemia: amilasa normal ~ Conarem 2023
@@ -148,6 +166,9 @@ Meropenem, drenaje, y tratar de llegar a la cuarta semana. ~ Carbapenem + drenaj
 Uno de cada tres no necesita nada más. ~ 35 % cura solo con drenaje
 
 # 🧂 | Pancreatitis crónica
+== De qué hablamos | ["steps", ["Qué queda", "Operar", "Un caso para pensar"]]
+En la pancreatitis crónica, la inflamación se repite durante años, casi siempre por el alcohol, y el páncreas se llena de cicatrices y calcio. Eso ya no vuelve atrás. ~ Pancreatitis crónica: el páncreas se seca
+Queda dolor, no digiere las grasas, y aparece diabetes. Vemos cómo se reemplaza lo que falta, y cuándo se opera por el dolor.
 == Qué queda | ["cards",[["😖","Dolor"],["🧈","Heces con grasa"],["🍬","Diabetes"],["🪨","Calcio en la imagen"]]]
 Alcohol y tabaco. ~ Alcohol + tabaco
 Cuando pierde el noventa por ciento, aparece la grasa. ~ Esteatorrea: >90 % perdido
@@ -164,6 +185,9 @@ Se cura sacando el bazo. ~ Esplenectomía
 Sangre por la ampolla: seudoaneurisma que sangra al conducto. ~ Hemosuccus pancreaticus: angiografía
 
 # 🎯 | Cáncer y tumores del páncreas
+== De qué hablamos | ["steps", ["Adenocarcinoma", "Neuroendocrinos", "Quistes", "Un caso para pensar"]]
+El cáncer de páncreas es de los más agresivos, porque da síntomas tarde. Si está en la cabeza del páncreas, tapa la bilis, y el paciente se pone amarillo. ~ Cáncer de páncreas y otros tumores
+Hay otros tumores que fabrican hormonas, y dan cuadros muy llamativos. Y también hay quistes, donde lo difícil es decidir cuál puede volverse cáncer.
 == Adenocarcinoma | ["bili","tum"]
 Dolor y amarillo. ~ Dolor + ictericia ~ Conarem Sub 2024
 Diabetes nueva en un flaco mayor: buscalo. ~ Diabetes de reciente inicio

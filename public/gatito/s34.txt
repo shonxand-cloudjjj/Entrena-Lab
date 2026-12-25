@@ -20,6 +20,9 @@ Atrasado: seguí desde donde quedó. ~ No reiniciar ~ Conarem 2023
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 👀 | Mirar en treinta segundos
+== De qué hablamos | ["steps", ["El triángulo", "Después", "Oxígeno", "Un caso para pensar"]]
+Cuando entra un niño grave a la guardia, no se empieza por el estetoscopio. En unos segundos, mirándolo desde la puerta, podés saber si está grave y qué sistema está fallando. ~ Evaluar a un niño grave antes de tocarlo
+Eso se llama triángulo de evaluación pediátrica. Después se sigue con el orden de letras A, B, C, D y E, y se elige cómo darle oxígeno.
 == El triángulo | ["scale",[["warn","Aspecto mal, lo demás bien","cerebro, azúcar, tóxico"],["warn","Solo respiración","dificultad"],["bad","Aspecto + respiración","falla respiratoria"],["bad","Solo piel","shock compensado"],["bad","Todo","por parar"]]]
 Sin tocarlo. Solo mirás y escuchás. ~ Sin tocar al niño
 Aspecto: tono, reacción, consuelo, mirada y llanto. ~ TICLS: aspecto
@@ -38,6 +41,9 @@ Se cansó. Está por parar. ~ Fatiga: paro inminente
 Ventilar con bolsa ya, y preparar el tubo. ~ Ventilación + intubación
 
 # 🫀 | Reanimación
+== De qué hablamos | ["steps", ["Por qué paran", "De calidad", "Ritmos", "Con pulso", "Un caso para pensar"]]
+El adulto suele tener un paro porque el corazón falla de golpe. El niño, en cambio, llega al paro porque dejó de respirar o porque estaba en shock. ~ RCP pediátrica: ventilar importa tanto como comprimir
+Por eso en el niño ventilar es fundamental. Vemos cómo se hacen bien las compresiones, qué ritmos se descargan, y qué se hace si todavía tiene pulso.
 == Por qué paran | ["steps",["Se ahoga o shock","Bradicardia","Asistolia","Rara vez es el corazón solo"]]
 Al niño lo mata el oxígeno, no el infarto. ~ Paro: asfíctico
 Por eso, menos de sesenta con mala perfusión: comprimir. ~ FC <60 + mala perfusión: RCP
@@ -62,6 +68,9 @@ No pierdas tiempo tratando de sacarle agua. ~ No intentar drenar agua
 Si vuelve, igual se interna. ~ Recuperado: internar ≥8 h
 
 # ☠️ | Intoxicaciones
+== De qué hablamos | ["steps", ["Los cuatro cuadros", "Sacar o no sacar", "Antídotos", "Un caso para pensar"]]
+Los niños chicos se llevan todo a la boca, y muchas veces nadie sabe qué tomaron. Pero los tóxicos se agrupan en unos pocos cuadros, y mirando las pupilas, la piel y el pulso podés adivinar el grupo. ~ Intoxicación: ¿qué tomó?
+Vemos esos cuadros, cuándo sirve el carbón activado y cuándo es peligroso, y qué antídoto tiene cada tóxico.
 == Los cuatro cuadros | ["scale",[["bad","Colinérgico","moja todo, pupila chica: organofosforado"],["warn","Anticolinérgico","seco, rojo, loco, pupila grande"],["bad","Opiáceo","no respira, pupila chica"],["warn","Simpático","sudado, pupila grande"]]]
 Seco es anticolinérgico. Sudado es simpático. ~ Seco: anticolinérgico · Sudado: adrenérgico
 Insecticida y sudoración: atropina. ~ Organofosforado: atropina ~ Conarem 2023
@@ -79,6 +88,9 @@ Miel en el camino, si es mayor de un año, y endoscopía ya. ~ Miel + endoscopí
 Si perfora la aorta, sangra días después. ~ Riesgo: fístula aortoesofágica
 
 # 🤕 | Trauma y maltrato
+== De qué hablamos | ["steps", ["Trauma", "Cabeza", "Maltrato", "Un caso para pensar"]]
+El trauma es la primera causa de muerte en los niños mayores de un año. Se lo atiende con el mismo orden que al adulto, pero su cuerpo es distinto: la cabeza pesa más, y los huesos se doblan antes de romperse. ~ Trauma: ¿la historia coincide con la lesión?
+Y siempre hay que preguntarse si lo que cuentan explica la lesión. Vemos qué señales obligan a pensar en maltrato.
 == Trauma | ["scale",[["ok","La mayoría","cerrado; cabeza"],["bad","Shock","taquicardia; la presión cae al final"],["ok","Sin vena","tibia: 1–2 cm debajo de la tuberosidad"]]]
 Intraósea en la tibia. ~ Intraósea ~ Conarem Sub 2023
 Veinte por kilo, y después sangre. ~ 20 ml/kg → sangre 10 ml/kg
@@ -101,6 +113,9 @@ Se interna, para protegerlo y tratarlo. ~ Internar + notificar
 Y mirá a los hermanos. ~ Evaluar hermanos
 
 # 🔥 | Quemaduras y apéndice
+== De qué hablamos | ["steps", ["Cuánto", "Líquido", "Sospechá maltrato", "Apéndice", "Un caso para pensar"]]
+Primero vemos las quemaduras. En el niño la cabeza es más grande en proporción, así que la superficie no se calcula igual que en el adulto. El líquido también tiene su propia cuenta. ~ Dos temas de cirugía en el niño
+Después vemos la apendicitis, que en los más chiquitos es difícil de reconocer, y por eso muchas veces se la encuentra ya perforada.
 == Cuánto | ["body","nueves"]
 Esta regla es de adultos. En el niño, desde los catorce años. ~ Regla de los nueve: ≥14 años ~ Conarem 2023
 El niño tiene la cabeza más grande y las piernas más cortas. ~ Lund-Browder: niños
@@ -124,6 +139,9 @@ Dos litros: mil en ocho horas, más el mantenimiento. ~ 4 × 20 × 25 = 2.000 ml
 Lactato muy alto: pensá en cianuro. Hidroxocobalamina. ~ Lactato >8–10: hidroxocobalamina
 
 # 🧩 | Desarrollo
+== De qué hablamos | ["steps", ["Los hitos", "Banderas rojas", "Autismo", "Déficit de atención", "Un caso para pensar"]]
+El desarrollo es lo que el niño va aprendiendo a hacer. Hay edades esperadas para cada cosa, con un margen, y pasado ese margen hay que estudiarlo. ~ Desarrollo: qué hace a cada edad y qué alarma
+Vemos los hitos que más preguntan, las señales de alarma, y dos diagnósticos frecuentes: el autismo y el déficit de atención.
 == Los hitos | ["time",[["2 meses","sonríe"],["4","sostiene la cabeza"],["6–7","se sienta, gira"],["9","pinza, gatea, extraña"],["12","camina, papá mamá"],["24","2–3 palabras, corre"]]]
 Siete meses: gira. ~ 7 meses: gira ~ Conarem 2025
 Miedo a extraños: seis a ocho meses. ~ Extraños: 6–8 meses ~ Conarem 2026
@@ -149,6 +167,9 @@ Audiometría, y derivar ya. ~ Audiometría + derivar
 La estimulación empieza sin esperar el diagnóstico. ~ Intervención temprana inmediata
 
 # 💛 | Salud mental
+== De qué hablamos | ["steps", ["Ansiedad", "El adolescente en riesgo", "Un caso para pensar"]]
+Los problemas de ánimo también son enfermedades de la infancia, y muchas veces no se dicen con palabras: aparecen como dolor de panza, malas notas o enojo. ~ Salud mental del niño y del adolescente
+Vemos la ansiedad, que es lo más frecuente, y cómo acompañar a un adolescente en riesgo. Es una clase corta, y muy importante para la práctica.
 == Ansiedad | ["scale",[["ok","Separación","chico; no quiere ir a la escuela"],["warn","Pánico","adolescente: miedo a morir"],["ok","Terapia","cognitivo-conductual; sertralina"]]]
 Es lo más común en salud mental infantil. ~ Ansiedad: la más frecuente
 Dolor de panza los lunes, y nada los sábados. ~ Somatización: dolor en días de escuela
@@ -163,6 +184,9 @@ Avisar a la familia, evaluación psiquiátrica hoy, y casa segura. ~ Familia + p
 Si vos o alguien cercano pasa por esto, pedí ayuda. Acompañar también es medicina. ~ Pedir ayuda siempre
 
 # 💉 | Esquema de vacunas
+== De qué hablamos | ["steps", ["Del nacimiento al año", "Después", "Atrasado", "Un caso para pensar"]]
+El esquema de vacunación dice qué vacuna recibe cada niño y a qué edad. El de Paraguay tiene sus propias fechas, y el examen pregunta ese, no el de otros países. ~ Vacunas: qué toca y cuándo
+Vamos por edad, desde el nacimiento. Al final vemos qué hacer con un niño atrasado, que es una pregunta muy repetida.
 == Del nacimiento al año | ["time",[["Al nacer","BCG, hepatitis B"],["2 y 4 meses","rotavirus, hexavalente, neumococo 13"],["6 meses","hexavalente, influenza"],["12 meses","neumococo, SPR, fiebre amarilla, influenza"]]]
 Es el esquema regular de Paraguay, dos mil veintiséis. ~ PAI Paraguay 2026
 A los doce: triple viral, amarilla y neumococo. ~ 12 meses: SPR, AA, PCV13 ~ Conarem 2020
@@ -185,6 +209,9 @@ Rotavirus ya no: se pasó la edad. ~ Rotavirus: ya no
 Y la próxima, en cuatro semanas. ~ Próxima: ≥4 semanas
 
 # 🛡️ | Vacunas: quién no y por qué
+== De qué hablamos | ["steps", ["Vivas o no", "Quién no recibe vivas", "Situaciones", "Herida y tétanos", "Un caso para pensar"]]
+Hay vacunas hechas con el germen vivo pero debilitado, y otras con el germen muerto o con un pedacito. Las vivas pueden causar la enfermedad en alguien sin defensas. ~ Contraindicaciones: verdaderas y falsas
+De ahí salen casi todas las contraindicaciones. Vemos cuáles son verdaderas, cuáles son mitos, y qué se hace con una herida y el tétanos.
 == Vivas o no | ["scale",[["bad","Vivas","SPR, varicela, amarilla, rotavirus, BCG"],["ok","No vivas","hepatitis A y B, VPH, IPV, tétanos, gripe"]]]
 Sarampión, paperas, rubéola y varicela: vivas. ~ Vivas atenuadas ~ Conarem Sub 2026
 Papiloma no tiene virus vivo. ~ VPH: no viva ~ Conarem 2025

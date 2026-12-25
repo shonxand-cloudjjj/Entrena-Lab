@@ -19,6 +19,9 @@ Después se controla la beta h C G todos los meses, seis meses. ~ β-hCG mensual
 Ese fue el resumen. Elegí una clase y la vemos tranqui.
 
 # 💦 | Líquido amniótico
+== De qué hablamos | ["steps", ["De dónde sale", "Mucho", "Poco", "Un caso para pensar", "Por qué el pulmón necesita líquido"]]
+El bebé flota en el líquido amniótico, que lo protege, lo deja moverse y hace que sus pulmones se desarrollen. El bebé lo fabrica al orinar y lo elimina al tragarlo. ~ Líquido: ni mucho ni poco
+Por eso, si hay mucho, pensamos que no traga. Y si hay poco, que no orina o que la bolsa está rota.
 == De dónde sale | ["amnio","normal"]
 En la segunda mitad, el líquido es sobre todo la orina del bebé. Y se va porque el bebé lo traga. ~ Entra: orina fetal · Sale: deglución
 Índice normal: entre cinco y veinticuatro centímetros. Bolsillo único: entre dos y ocho. ~ ILA 5–24 cm; bolsillo 2–8 cm
@@ -42,6 +45,9 @@ Sin líquido el pulmón no se estira, y no crece. ~ Oligohidramnios temprano: hi
 Además la cara se aplasta y los pies se tuercen: secuencia de Potter. ~ Potter: agenesia renal bilateral
 
 # 📈 | Bienestar fetal
+== De qué hablamos | ["steps", ["Prueba sin esfuerzo", "Perfil biofísico", "¿Qué hago con el puntaje?", "Doppler", "El orden en que se apaga", "Y 2 temas más"]]
+Al bebé dentro de la panza no lo podemos examinar, así que usamos pruebas indirectas para saber si le llega oxígeno: cómo late su corazón, cómo se mueve, y cómo circula la sangre por el cordón. ~ ¿El bebé recibe suficiente oxígeno?
+Vemos cómo se lee cada prueba, y qué se hace cuando sale mal.
 == Prueba sin esfuerzo | ["cards",[["2 o más","aceleraciones en 20 min"],["😴","No reactiva: puede dormir"],["90 min","sin reactividad: malo"]]]
 Reactiva es la normal: dos o más aceleraciones en veinte minutos. ~ Reactiva: ≥2 aceleraciones en 20 min
 Si no reacciona, puede estar dormido. Esperá cuarenta minutos. ~ No reactiva: esperar ≥40 min
@@ -68,6 +74,9 @@ En la arteria umbilical miramos si hay flujo en la diástole. ~ Umbilical: resis
 Ausente es malo. Invertido es peor. ~ Ausente → invertido: gravedad creciente
 
 # 🧬 | Diagnóstico prenatal
+== De qué hablamos | ["steps", ["Primer trimestre", "Medir la nuca", "Alfafetoproteína", "La edad", "Un caso para pensar", "El patrón"]]
+Durante el embarazo se puede saber si el bebé tiene riesgo de un problema en los cromosomas o de un defecto del tubo neural. ~ Tamizaje: riesgo · Diagnóstico: certeza
+Hay que separar dos cosas. El tamizaje es un análisis que solo dice qué tan probable es. El diagnóstico estudia las células del bebé, y es el que da la certeza.
 == Primer trimestre | ["time",[["11–14 semanas","translucidez nucal + hCG + PAPP-A"],["15–20 semanas","prueba cuádruple"],["Desde las 10","ADN fetal: el mejor tamizaje"]]]
 Entre las once y catorce semanas: translucencia nucal, h C G y proteína A. ~ 11–14 semanas
 En el Down, la h C G está alta y la proteína A baja. ~ Trisomía 21: hCG alta, PAPP-A baja
@@ -91,6 +100,9 @@ En la dieciocho baja todo. ~ Edwards: todo bajo
 El hipertelorismo, en el examen, fue trisomía dieciocho. ~ Hipertelorismo: trisomía 18 ~ Conarem 2026
 
 # 🩸 | Aborto: los tipos
+== De qué hablamos | ["steps", ["La definición", "Mirá el cuello", "Confirmar que no hay vida", "Un caso para pensar", "Todas las veces"]]
+Un aborto es la pérdida del embarazo antes de las veinte semanas. Es muy frecuente, y la mitad de las veces se debe a un error en los cromosomas del embrión. ~ Aborto: <20 semanas o <500 g
+Los tipos se separan con dos preguntas: si el cuello del útero está abierto o cerrado, y si ya salió el contenido.
 == La definición | ["cards",[["<20","semanas"],["<500 g","de peso"],["80 %","antes de las 12 semanas"]]]
 Antes de las veinte semanas, o menos de quinientos gramos. ~ <20 semanas o <500 g
 La mitad tiene un problema cromosómico. Lo más frecuente, trisomía. ~ Cromosómico: trisomía ~ Conarem Sub 2023
@@ -112,6 +124,9 @@ Sangrado en el primer trimestre es ectópico hasta que veas el embarazo en el ú
 Y si es Rh negativo, anti D. ~ Rh negativo: anti-D
 
 # 🏥 | Aborto: qué se hace
+== De qué hablamos | ["steps", ["Vaciar", "Séptico", "Se repite", "Cuello que se abre solo", "Un caso para pensar", "Y 2 temas más"]]
+Ya sabemos reconocer cada tipo de aborto. Ahora vemos qué se hace: cuándo hay que vaciar el útero, con qué método, y cómo reconocer uno infectado, que es una urgencia. ~ Qué hacer según el tipo de aborto
+También vemos a la mujer que pierde varios embarazos seguidos, porque ahí hay que buscar una causa.
 == Vaciar | ["scale",[["ok","Menos de 13 semanas","aspiración manual, AMEU"],["warn","13 a 22 semanas","legrado, después de la expulsión"]]]
 Hasta las trece semanas, aspiración manual. Después, legrado. ~ <13 semanas: AMEU · 13–22: legrado
 En el diferido, antes se prepara el cuello con misoprostol. En el examen: ochocientos microgramos vaginal cada tres horas, dos dosis. ~ Diferido: misoprostol 800 µg vaginal c/3 h, 2 dosis ~ Conarem 2026
@@ -137,6 +152,9 @@ Puede volver a embarazarse en dos semanas. Hablá de anticoncepción antes del a
 Y escuchala. Muchas lo viven como un duelo. ~ Ofrecer apoyo emocional
 
 # 📍 | Embarazo ectópico
+== De qué hablamos | ["steps", ["Dónde", "Sospecha", "Los números", "Tratamiento", "Los raros", "Y 3 temas más"]]
+En un embarazo ectópico, el embrión se implanta fuera del útero, casi siempre en la trompa. La trompa no puede estirarse, así que en algún momento se rompe y sangra. ~ Ectópico: embarazo fuera del útero
+Es la primera causa de muerte materna al comienzo del embarazo. Toda mujer con atraso, dolor y sangrado lo tiene hasta que se demuestre lo contrario.
 == Dónde | ["ecto",{}]
 Noventa y cinco por ciento en la trompa, y de esos, la ampolla. ~ Ampolla 70 %, istmo 12 %, fimbria 11 % ~ Conarem 2018 y FCM-UNA 2023
 El mayor riesgo es haber tenido una cirugía de trompas. ~ Riesgo: cirugía tubaria ~ Conarem 2019
@@ -165,6 +183,9 @@ Y durante: nada de ácido fólico, alcohol ni antiinflamatorios. ~ Evitar folato
 El dolor leve a los pocos días es esperable. Un dolor fuerte, hay que descartar rotura. ~ Dolor intenso: descartar rotura
 
 # 🍇 | Mola
+== De qué hablamos | ["steps", ["Completa o parcial", "Cómo se ve", "Tratar y seguir", "Cómo se forma", "Un caso para pensar"]]
+La mola es un embarazo en el que la fecundación salió mal. En vez de formarse un bebé, la placenta crece de forma desordenada, como racimos de uvas llenos de líquido. ~ Mola: placenta que crece sin control
+Produce muchísima h C G, y eso explica casi todos sus síntomas. Después de vaciarla hay que seguirla de cerca, porque puede volverse un tumor.
 == Completa o parcial | ["scale",[["bad","Completa","46,XX, todo paterno, sin embrión, hCG altísima"],["warn","Parcial","69,XXX o XXY, con algo de tejido fetal"]]]
 Completa: diploide, todo del padre, sin bebé. ~ Completa: 46,XX, sin embrión ~ Conarem 2020, 2025 y 2026
 Parcial: triploide, sesenta y nueve cromosomas. ~ Parcial: triploide, 69 ~ Conarem 2025
@@ -187,6 +208,9 @@ Los ovarios pueden tener quistes tecaluteínicos. Se van solos. ~ Quistes tecalu
 Después de evacuar, anticoncepción segura. Si se embaraza, ya no podés leer la beta. ~ Anticoncepción durante el control
 
 # 🎗️ | Neoplasia trofoblástica
+== De qué hablamos | ["steps", ["Cuándo sospechar", "Los cuatro", "Tratamiento", "Cuándo la beta avisa", "Un caso para pensar"]]
+La neoplasia trofoblástica es un tumor que nace de los restos de la placenta. Suele venir después de una mola, pero también puede aparecer después de un aborto o de un parto normal. ~ Neoplasia trofoblástica: el tumor de la placenta
+Es especial, porque se diagnostica con la h C G, sin biopsia, y porque se cura con quimioterapia aun con metástasis.
 == Cuándo sospechar | ["cards",[["🩸","Sangra después del parto o aborto"],["📈","β-hCG que no baja"],["🫁","Pulmón: la metástasis más común"]]]
 La beta que no baja o vuelve a subir hace el diagnóstico, sin biopsia. ~ β-hCG persistente: diagnóstico
 == Los cuatro | ["scale",[["warn","Mola invasora","sale de una mola, invade cerca"],["bad","Coriocarcinoma","tras parto o aborto; pulmón y vagina"],["warn","Del sitio placentario","hCG baja: histerectomía"],["warn","Epitelioide","hCG baja: histerectomía"]]]

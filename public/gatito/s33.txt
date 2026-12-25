@@ -17,6 +17,9 @@ Sífilis secundaria: una benzatínica. ~ Benzatínica 2,4 MU ~ Conarem 2026
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🕊️ | Ética y paliativos
+== De qué hablamos | ["steps", ["Decir la verdad", "Dolor", "Al final", "Un caso para pensar"]]
+La primera clase de esta semana no es de infecciones: es sobre cómo hablar con un paciente grave y cómo cuidarlo cuando ya no hay cura. ~ Ética y paliativos: decidir con el paciente
+Los cuidados paliativos no son dejar de tratar, sino tratar los síntomas. Vemos quién decide, cómo se escala el tratamiento del dolor, y qué se hace en los últimos días.
 == Decir la verdad | ["steps",["S: lugar tranquilo","P: ¿qué sabe?","I: ¿qué quiere saber?","K: contarle","E: acompañar la emoción","S: plan"]]
 La familia pide que no le digas. Él pregunta. Manda él. ~ Autonomía: informar ~ Conarem 2026
 K es dar el conocimiento. ~ K: conocimiento ~ Conarem 2023
@@ -37,6 +40,9 @@ Con el riñón malo se juntan sus metabolitos. ~ ERC: acumula M3G
 Rotar a fentanilo o metadona, a menor dosis. ~ Rotar opioide: fentanilo, metadona
 
 # 🚑 | Shock y sepsis
+== De qué hablamos | ["steps", ["Tocar los pies", "Sepsis", "SDRA", "Un caso para pensar"]]
+En el shock, a los tejidos no les llega suficiente oxígeno. El más frecuente en terapia es el séptico, en el que una infección abre todos los vasos y la presión se cae. ~ Shock: tocar la piel orienta
+Vemos cómo reconocer cada tipo tocando los pies del paciente, qué se hace en la primera hora de una sepsis, y el pulmón que se inunda después, que es el S D R A.
 == Tocar los pies | ["scale",[["bad","Fríos","corazón, sangrado, obstrucción"],["warn","Calientes","sepsis, anafilaxia"]]]
 Pies calientes: vasos abiertos. ~ Caliente: distributivo
 Se mira por tres ventanas: piel, riñón y cerebro. ~ Ventanas: SNC, riñón, piel ~ Conarem 2022
@@ -60,6 +66,9 @@ Con quinientos setenta le estás rompiendo el pulmón. ~ Volutrauma
 Se tolera el dióxido de carbono alto. ~ Hipercapnia permisiva
 
 # 🧠 | Coma y meningitis
+== De qué hablamos | ["steps", ["Coma", "Meningitis", "Criptococo", "Absceso", "Un caso para pensar"]]
+El coma es la pérdida de la conciencia de la que no se puede despertar al paciente. Puede ser por algo que afecta a todo el cuerpo, como el azúcar baja, o por una lesión del cerebro. ~ Coma e infecciones del cerebro
+Después vemos las infecciones: la meningitis, que no puede esperar, la que da un hongo en pacientes con V I H, y el absceso.
 == Coma | ["scale",[["ok","Pupilas chicas que reaccionan","tóxico, metabólico, puente"],["bad","Una dilatada y fija","hernia: manitol"],["warn","Cheyne-Stokes","los dos hemisferios"]]]
 Glucosa, tiamina y naloxona, siempre. ~ Glucemia, tiamina, naloxona
 La mayoría es metabólico. ~ Metabólico: lo más común
@@ -84,6 +93,9 @@ Se trata y se mira: pirimetamina con sulfadiazina, o trimetoprima sulfa. ~ Pirim
 Si a las dos semanas no mejora, biopsia: linfoma. ~ No mejora a 14 días: linfoma del SNC
 
 # 🫁 | Neumonía
+== De qué hablamos | ["steps", ["¿A dónde va?", "Qué germen", "Tratar", "Gripe", "Un caso para pensar"]]
+La neumonía es la infección del pulmón, y una de las que más internaciones causa. Una vez que la diagnosticaste, la primera decisión es dónde se trata: en la casa, en la sala o en terapia. ~ Neumonía: decidir dónde se trata y con qué
+Eso se calcula con un puntaje. Vemos cómo se usa, qué germen corresponde a cada situación, qué antibiótico, y al final la gripe.
 == ¿A dónde va? | ["cards",[["C","confuso"],["U","urea >42"],["R","respira ≥30"],["B","presión <90/60"],["65","años"]]]
 Cero a uno, casa. Dos, sala. Tres o más, terapia. ~ CURB-65: 0–1 casa · 2 sala · ≥3 UCI ~ FCM-UNA 2025
 P S I clase uno: mortalidad cero coma uno. ~ PSI I: 0,1 % ~ Conarem 2021
@@ -105,6 +117,9 @@ Sangre, cavidades y leucopenia: estafilococo con toxina. ~ SARM con LPV: necroti
 Linezolid, que además frena la toxina. Oseltamivir igual. ~ Linezolid o vancomicina + clindamicina
 
 # 🫀 | Endocarditis
+== De qué hablamos | ["steps", ["Sospechar", "Quién la causa", "Operar", "Un caso para pensar"]]
+La endocarditis es una infección de las válvulas del corazón. Las bacterias forman una masa sobre la válvula, que la destruye y suelta pedacitos que viajan por la sangre. ~ Endocarditis: bacterias en las válvulas
+Hay que sospecharla en alguien con fiebre y un soplo nuevo. Vemos cómo se confirma, quién la causa según el paciente, y cuándo se opera.
 == Sospechar | ["steps",["Fiebre + soplo","Tres hemocultivos ANTES","Ecocardiograma","Transesofágico","Duke"]]
 Tres hemocultivos antes del antibiótico. ~ 3 hemocultivos antes
 Manchas en los dedos: Osler duele, Janeway no. ~ Osler: duele · Janeway: no
@@ -123,6 +138,9 @@ Si es un vaso grande, trombectomía. ~ Trombectomía: opción
 Antibiótico, y no anticoagular. ~ Antibiótico; no anticoagular
 
 # 🦴 | Piel, hueso y articulación
+== De qué hablamos | ["steps", ["Piel", "Articulación y hueso", "Un caso para pensar"]]
+Las infecciones de la piel se clasifican por su profundidad, y cuanto más profundas, más urgentes. Después, la infección puede tomar una articulación o un hueso. ~ Piel, articulación y hueso del adulto
+Una articulación hinchada, roja y con fiebre se punza siempre, porque el pus la destruye en días. Vemos las pistas de cada una y su antibiótico.
 == Piel | ["scale",[["warn","Erisipela","borde neto, pierna"],["warn","Celulitis que vuelve","linfedema: estreptococo"],["bad","Ectima gangrenoso","neutropénico: Pseudomonas"]]]
 Placa roja de borde marcado: erisipela. ~ Erisipela ~ Conarem Sub 2024
 Linfedema: estreptococo. ~ Estreptococo ~ Conarem Sub 2023
@@ -139,6 +157,9 @@ Resonancia de toda la columna, hoy. ~ RM urgente
 Vancomicina con ceftriaxona, y descomprimir. Si pasan dos días paralizado, no vuelve. ~ Antibiótico + cirugía <24 h
 
 # 💩 | Panza y orina
+== De qué hablamos | ["steps", ["Por las horas", "Peritonitis espontánea", "Orina", "Un caso para pensar"]]
+En esta clase juntamos tres infecciones muy comunes del abdomen y la orina. En la intoxicación por comida, la pista es cuántas horas pasaron desde que comió. ~ Diarreas, peritonitis y orina
+En el cirrótico, la ascitis puede infectarse sola, y hay que punzarla. Y en la orina, lo importante es saber quién necesita tratamiento y quién no.
 == Por las horas | ["time",[["1–6 h","S. aureus: vómitos"],["8–16 h","C. perfringens"],[">16 h","Salmonella, Shigella, cólera"]]]
 Mayonesa y vómitos en horas: estafilococo. ~ S. aureus: 1–6 h ~ Conarem 2024
 Agua de arroz: cólera. Agua y sal, eso salva. ~ Cólera: rehidratación
@@ -157,6 +178,9 @@ Antibiótico, azúcar y drenaje por la piel. ~ Drenaje percutáneo + carbapenem
 Si no mejora, sacar el riñón. ~ Falla: nefrectomía
 
 # 🌹 | Transmisión sexual y sífilis
+== De qué hablamos | ["steps", ["Sífilis", "Otras", "VIH", "Un caso para pensar"]]
+La sífilis se cura con penicilina, pero si no se trata pasa por varias etapas durante años, y puede dañar el cerebro y el corazón. Por eso el examen describe la etapa y vos la tenés que reconocer. ~ Infecciones de transmisión sexual
+Después vemos las otras infecciones de transmisión sexual, y el V I H: cómo se detecta y qué infecciones aparecen según las defensas.
 == Sífilis | ["time",[["Primaria","chancro"],["Secundaria","palmas, plantas, pelo a mechones"],["Latente","nada"],["Terciaria","aorta, cerebro"]]]
 Placas sin pelo en la nuca y manchas: secundaria. ~ Secundaria: alopecia en parches ~ Conarem 2019
 Temprana, una benzatínica. Tardía, tres. ~ Temprana: 1 · Tardía: 3 semanales ~ Conarem 2026
@@ -177,6 +201,9 @@ Test hoy, a las seis semanas y a los tres meses. ~ Serología 0, 6 y 12 semanas
 Hepatitis B, sífilis, y hablar de la prevención de todos los días. ~ Ofrecer PrEP
 
 # 🫁 | Tuberculosis y lepra
+== De qué hablamos | ["steps", ["Tuberculosis", "Los efectos", "Lepra", "Un caso para pensar"]]
+La tuberculosis y la lepra las causan bacterias de la misma familia, que crecen muy lento. Por eso el tratamiento dura meses y lleva varios remedios juntos. ~ Dos bacterias parecidas, dos enfermedades lentas
+En la tuberculosis, lo que más preguntan es el efecto malo de cada remedio. En la lepra, cómo se diferencian sus dos formas, según las defensas del paciente.
 == Tuberculosis | ["steps",["Tos >2–3 semanas","Baciloscopía + GeneXpert","4 remedios 2 meses","2 remedios 4 meses","Contactos"]]
 Vuelve arriba y atrás. ~ Reactivación: apical y posterior ~ Conarem Sub 2023
 Con V I H contagia menos, porque hace menos cavernas. ~ VIH: menos infectante ~ Conarem Sub 2023
@@ -198,6 +225,9 @@ Cuando baja, se devuelven de a uno: primero rifampicina. ~ Reintroducir: R → H
 Si no puede esperar: etambutol con levofloxacina y amikacina. ~ Puente no hepatotóxico
 
 # 🐀 | Enfermedades de animales y trópico
+== De qué hablamos | ["steps", ["Leptospira", "Brucella", "Chagas y leishmania", "Paludismo y toxinas", "Un caso para pensar"]]
+Estas enfermedades tienen algo en común: la pista está en lo que hizo el paciente. Si caminó por agua de inundación, si tomó leche cruda, si vive en una casa con vinchucas, o de dónde viajó. ~ Contagio por animales, insectos y ambiente
+Varias son frecuentes en nuestra región. Vemos el dato que delata a cada una, y su tratamiento.
 == Leptospira | ["steps",["Agua con orina de rata","Fiebre, pantorrillas","Ojos rojos","Mejora y vuelve","Amarillo + riñón + sangra"]]
 Bilirrubina alta, creatinina alta, y plaquetas bajas. ~ Weil: ictericia + LRA + sangrado ~ Conarem 2024
 Leve: doxiciclina. ~ Doxiciclina ~ Conarem 2021
@@ -220,6 +250,9 @@ Sangra por el pulmón: es lo que más mata. ~ Hemorragia pulmonar
 Ceftriaxona ya, diálisis temprana, y respirador con cuidado. ~ Ceftriaxona + diálisis precoz
 
 # 🍄 | Hongos y trasplantes
+== De qué hablamos | ["steps", ["Hongos", "Trasplante", "Gusanos", "Un caso para pensar"]]
+Los hongos graves atacan casi siempre a personas con las defensas bajas: diabéticos descompensados, trasplantados, o pacientes con quimioterapia. ~ Hongos y pacientes sin defensas
+Cada hongo tiene un escenario típico. Después vemos qué infección esperar según los meses que pasaron de un trasplante, y un parásito que despierta con los corticoides.
 == Hongos | ["scale",[["bad","Aspergilo","neutropénico, halo: voriconazol"],["bad","Mucor","cetoacidosis, nariz negra: anfotericina + CIRUGÍA"],["warn","Candidemia","sacar el catéter, fondo de ojo"]]]
 Cetoacidosis y costra negra en la nariz: mucormicosis. ~ Mucormicosis rinocerebral
 Voriconazol no sirve para mucor. ~ Voriconazol: no cubre mucor
@@ -237,6 +270,9 @@ Anfotericina liposomal, y corregir la acidosis. ~ Anfotericina 5–10 mg/kg + co
 Cada doce horas de demora, empeora mucho. ~ No esperar el cultivo
 
 # 🔎 | Fiebre y manchas: no se te escape
+== De qué hablamos | ["steps", ["Mancha violeta y fiebre", "Fiebre de origen desconocido", "Un caso para pensar"]]
+Un paciente con fiebre y manchas puede tener algo sencillo, o algo que lo mata en horas. Las que preocupan son las manchas violetas que no desaparecen al apretarlas. ~ Fiebre + manchas: algunas matan en horas
+Ahí no se espera ningún análisis: se trata. Vemos cómo reconocerlas, y al final la fiebre que dura semanas sin que se encuentre la causa.
 == Mancha violeta y fiebre | ["scale",[["bad","Meningococo","horas: antibiótico ya"],["bad","Dengue grave","choque"],["bad","Endocarditis","soplo"],["bad","PTT","sin infección"]]]
 Al principio puede ser rosada, y después se pone violeta. ~ Meningococo: inicia maculopapular ~ Conarem Sub 2024
 Antibiótico antes de cualquier estudio. ~ Antibiótico inmediato

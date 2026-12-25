@@ -20,6 +20,9 @@ En dos mil veintiuno el covid los pasó a todos, pero el examen marca circulator
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🏛️ | Sistemas de salud: los modelos
+== De qué hablamos | ["steps", ["Los tres modelos", "La diferencia que preguntan", "Las tres funciones", "Un sistema ideal", "Un caso para pensar"]]
+Un sistema de salud es la forma en que un país se organiza para cuidar la salud de su gente. Cada país decide de dónde sale el dinero y quién tiene derecho a atenderse. ~ Sistema de salud: quién paga y quién se atiende
+Hay tres modelos clásicos, y con dos preguntas los separás a todos: quién paga, y a quién cubre.
 == Los tres modelos | ["scale",[["ok","Beveridge: nacional","impuestos; todos"],["warn","Bismarck: seguro social","cuotas; trabajadores y su familia"],["bad","Libre mercado","privado; el que paga"]]]
 ¿Quién paga y a quién cubre? Con eso contestás casi todo. ~ Clave: quién paga y a quién cubre
 Sistema nacional: impuestos, y cubre a todos. ~ Nacional: cobertura universal ~ Conarem 2020 y 2023
@@ -41,6 +44,9 @@ Seguro social, modelo Bismarck. ~ Bismarck
 El I P S se financia entre tres: nueve por ciento el trabajador, catorce la patronal, y uno y medio el Estado. ~ IPS: 9 % + 14 % + 1,5 % ~ Conarem 2019
 
 # 🧭 | Determinantes y equidad
+== De qué hablamos | ["steps", ["Qué te enferma", "Las cuatro categorías", "Palabras que se confunden", "Un caso para pensar"]]
+Los determinantes de la salud son las condiciones en las que una persona nace, crece, vive y trabaja. Tener agua limpia, trabajo y educación influye más en la salud que los hospitales. ~ Determinantes: lo que te enferma antes de llegar al médico
+Vemos cómo se ordenan, y después cuatro palabras que el examen usa para confundir: equidad, solidaridad, acceso y cobertura.
 == Qué te enferma | ["layers",["Estructura: políticas, cultura, valores","Posición social: educación, trabajo, ingreso, género","Cohesión social: el puente","Intermedios: vivienda, conducta, servicios"]]
 Lo que más bajó la mortalidad fue vivir mejor, más que los hospitales. ~ Mayor impacto: condiciones de vida
 Intermedios: condiciones materiales, factores psicosociales y servicios de salud. ~ Determinantes intermedios ~ Conarem 2026
@@ -58,6 +64,9 @@ Lo que falla es llegar y entenderse: barrera geográfica y cultural. ~ Barreras 
 Falta acceso. ~ Problema de ACCESO
 
 # 📜 | Política Nacional 2015–2030
+== De qué hablamos | ["steps", ["Valores: son cuatro", "Principios: son nueve", "Las siete estrategias", "Un caso para pensar"]]
+La Política Nacional de Salud es el documento que dice hacia dónde quiere ir Paraguay en salud, desde dos mil quince hasta dos mil treinta. Su meta es que todos tengan acceso y cobertura. ~ Política Nacional: el plan de salud hasta 2030
+El examen pregunta listas: cuáles son los valores, cuáles los principios y cuáles las estrategias. La trampa es que mezclan una lista con otra.
 == Valores: son cuatro | ["cards",[["🫀","Derecho a la salud"],["⚖️","Equidad"],["🤝","Solidaridad"],["🌈","Respeto a la diversidad"]]]
 Solo cuatro valores. Aprendételos de memoria. ~ 4 valores ~ Conarem 2020, 2021 y 2022
 Derecho, equidad, solidaridad y diversidad. ~ Derecho, equidad, solidaridad, diversidad
@@ -75,6 +84,9 @@ Solidaridad es la única. ~ Solidaridad
 Las otras tres son principios. ~ Eficiencia, sostenibilidad y transparencia: principios
 
 # 🏢 | El Sistema Nacional de Salud
+== De qué hablamos | ["steps", ["Ley 1032 del 96", "Las tres direcciones", "Quiénes lo forman", "Segmentado y fragmentado", "Un caso para pensar"]]
+En Paraguay hay muchas instituciones que atienden: el Ministerio, el I P S, las sanidades militar y policial, las privadas. En mil novecientos noventa y seis, la ley mil treinta y dos creó el Sistema Nacional de Salud para coordinarlas. ~ Ley 1032/96: crea el Sistema Nacional de Salud
+Vemos para qué se creó, qué hace cada dirección, y por qué se dice que está segmentado y fragmentado.
 == Ley 1032 del 96 | ["cards",[["🎯","Objetivo: distribuir con equidad"],["🧱","Pilar: atención integral"],["📜","Fundamento: derecho a la salud"],["👥","Para toda la población"]]]
 Objetivo, distribuir de forma equitativa y justa los recursos. ~ Objetivo ~ Conarem 2025 y 2026
 Pilar básico, la atención integral. ~ Pilar: atención integral ~ Conarem 2026
@@ -99,6 +111,9 @@ Fragmentación. ~ Fragmentación
 Si te dijeran que a ella le toca otro hospital por no tener seguro, sería segmentación. ~ Por no tener seguro: segmentación
 
 # 📋 | FESP: funciones esenciales
+== De qué hablamos | ["steps", ["Para qué son", "Hay dos listas", "Las que no cambian", "Cómo le fue a Paraguay", "Un caso para pensar"]]
+Las Funciones Esenciales de Salud Pública, que se abrevian FESP, son las tareas que un país tiene que cumplir para cuidar la salud de todos, como vigilar los brotes o formar personal. ~ FESP: lo que el Estado tiene que hacer sí o sí
+Son once, y están numeradas. El problema es que existen dos listas con números distintos, y por eso confunden. Lo aclaramos.
 == Para qué son | ["cards",[["🔎","Evaluar: 1, 2, 3"],["📜","Políticas: 4, 5"],["💰","Recursos: 6, 7, 8"],["🚪","Acceso: 9, 10, 11"]]]
 Son las competencias y acciones para mejorar la salud de la población. ~ FESP ~ Conarem 2018 y 2021
 Hoy están ordenadas en cuatro grupos. ~ 4 grupos: evaluación, políticas, recursos, acceso
@@ -119,6 +134,9 @@ Capacitar gente: desarrollo de recursos humanos. ~ Desarrollo de recursos humano
 El Word de exámenes la marca como ocho, y un simulacro como seis: son las dos listas. ~ FESP 8 o 6 según la lista
 
 # 🏡 | Atención primaria
+== De qué hablamos | ["steps", ["Alma-Ata", "Las cuatro C", "Valores, principios y elementos", "Lo que ayuda y lo que frena", "Un caso para pensar"]]
+La atención primaria de la salud es una forma de organizar el sistema que empieza cerca de la casa de la gente, previene antes de curar, y hace participar a la comunidad. Se definió en Alma Ata, en mil novecientos setenta y ocho. ~ APS: la salud cerca de la gente
+Vemos esa definición, sus características, y qué cosas la ayudan o la frenan.
 == Alma-Ata | ["cards",[["🔬","Con ciencia"],["👍","Aceptada por la gente"],["💵","A un costo que se pueda"],["🗣️","Con participación"]]]
 Métodos prácticos, científicos y socialmente aceptables. ~ APS: Alma-Ata ~ Conarem 2018 y 2023
 Es lo esencial, lo más cerca posible de la casa. ~ Primer contacto
@@ -140,6 +158,9 @@ Primero, equipos cerca de la gente. ~ Priorizar el primer nivel
 Se resuelve la mayoría de los problemas, y cuesta menos. ~ APS: más costo-eficiente
 
 # 🩺 | La USF por dentro
+== De qué hablamos | ["steps", ["El equipo", "Los tipos", "Los niveles", "Un caso para pensar"]]
+En Paraguay, la atención primaria se hace en las Unidades de Salud de la Familia, que se abrevian U S F. Cada una tiene un equipo que se ocupa de las familias de un territorio. ~ USF: Unidad de Salud de la Familia
+Vemos quiénes forman ese equipo, qué tipos de unidad hay, y a dónde se manda al paciente cuando necesita más.
 == El equipo | ["cards",[["👩‍⚕️","Médico"],["🩺","Lic. enfermería"],["🤰","Lic. obstetricia"],["💉","Auxiliar o técnico"],["🦷","Odontólogo: 1 cada 3 USF"],["🏘️","Agente: hasta 1.000 personas"]]]
 Un odontólogo cada tres U S F. ~ Odontólogo: 1 cada 3 USF
 La pregunta de dos mil veinte dice cada dos. Es la norma vieja. ~ 📝 Nota: para mí, 1 cada 3 (Conarem 2020 decía 2)
@@ -158,6 +179,9 @@ No tiene local fijo, y va y viene: móvil. ~ USF móvil: itinerante
 Si tuviera local fijo y además saliera, sería estándar con atención móvil. ~ Estándar con atención móvil: base fija
 
 # 🗺️ | Territorio y dispensarización
+== De qué hablamos | ["steps", ["Entrar a la comunidad", "Los cuatro grupos", "Principios", "Las metas", "Un caso para pensar"]]
+El equipo de la U S F no espera a que la gente se enferme y venga. Sale al territorio, censa a las familias, y clasifica a cada persona según su riesgo. ~ Territorio: conocer a cada familia y seguirla
+Esa clasificación se llama dispensarización, y define cuántas veces por año hay que verla. Vemos los pasos, los cuatro grupos, y las metas de la comunidad.
 == Entrar a la comunidad | ["steps",["Inserción: presentarse","Territorializar: mapa y gente","Censo de familias","Vulnerabilidad","Dispensarizar","Planificar"]]
 Territorializar es ordenar el área y planificar según lo que se encuentra. ~ Territorialización ~ Conarem 2021
 En la comunidad indígena, primero se habla con el líder, y se respeta su organización. ~ Respetar territorio, líderes y cultura ~ Conarem 2025
@@ -178,6 +202,9 @@ Y como es crónica, se la ve tres veces o más. ~ Control ≥3 por año
 Que cambie de grupo es lo dinámico. ~ Principio dinámico
 
 # 📣 | Promoción y comunicación
+== De qué hablamos | ["steps", ["Ottawa, 1986", "Cinco acciones", "Promoción y prevención", "Comunicar", "Un caso para pensar"]]
+Promover la salud es darle a la gente los medios para tener más control sobre su propia salud. Es más amplio que prevenir, porque no apunta a una enfermedad. ~ Promoción: antes de la enfermedad
+La idea se definió en la Carta de Ottawa, en mil novecientos ochenta y seis. Vemos sus condiciones y sus acciones, los niveles de prevención, y cómo se arma una campaña.
 == Ottawa, 1986 | ["cards",[["🕊️","Paz"],["📚","Educación"],["🏠","Vivienda"],["🍲","Alimentación"],["💵","Renta"],["🌳","Ecosistema estable"],["⚖️","Justicia social y equidad"]]]
 Sin eso, no hay salud que alcance. ~ Prerrequisitos ~ Conarem 2021 y 2023
 Fijate: ecosistema estable. Si dice inestable, es la trampa. ~ Ecosistema ESTABLE
@@ -200,6 +227,9 @@ Las abuelas influyen: secundario. ~ Abuelas: público secundario
 Y para saber por qué no vacunan, un grupo focal. ~ Creencias y miedos: grupo focal ~ Conarem 2021
 
 # 🤰 | Materna, adolescencia y familia
+== De qué hablamos | ["steps", ["Control prenatal", "Vacunas en el embarazo", "Anticoncepción y derechos", "Adolescentes", "Un caso para pensar"]]
+Muchas muertes de madres y de recién nacidos se evitan con cosas sencillas: controles, vacunas, y poder decidir cuándo tener hijos. Por eso la salud pública les dedica programas propios. ~ La mirada de salud pública sobre la familia
+Vemos qué hace que un control prenatal sea bueno, qué vacunas se ponen, los derechos en anticoncepción, y cómo atender a los adolescentes.
 == Control prenatal | ["cards",[["⏰","Precoz"],["🔁","Periódico"],["🧩","Completo"],["🌍","Amplia cobertura"]]]
 Precoz, periódico, completo y de amplia cobertura. ~ Prenatal eficiente ~ Conarem 2019
 Cuatro controles o más es el indicador. ~ ≥4 controles ~ Conarem 2026
@@ -223,6 +253,9 @@ Con confianza le preguntás si fue porque ella quiso, y si se siente segura. ~ I
 Si hubo violencia, en los primeros cinco días, anticoncepción de emergencia y el protocolo. ~ Violencia: AE ≤5 días + protocolo
 
 # 📊 | Certificados e indicadores
+== De qué hablamos | ["steps", ["Certificado de defunción", "Nació vivo o no", "Las tasas", "Paraguay en números", "Un caso para pensar"]]
+Para saber de qué enferma y de qué muere un país hay que contar bien. Eso empieza con un médico que llena correctamente un certificado, y termina en una tasa. ~ Contar bien para poder decidir
+Vemos cómo se llena el certificado de defunción, qué se considera nacido vivo, cómo se calculan las tasas, y los números de Paraguay que más preguntan.
 == Certificado de defunción | ["layers",["a) lo último que pasó: causa inmediata","b) lo que lo provocó","c) y eso, por qué","Última línea: CAUSA BÁSICA"]]
 Arriba, la inmediata. En la última línea, la básica. ~ De inmediata a básica ~ Conarem 2026
 Se arruinó: anular, no romper, y mandarlo. ~ Anular, no destruir ~ Conarem 2025
@@ -252,6 +285,9 @@ Línea b, insuficiencia renal crónica. ~ b) Enfermedad renal crónica
 Esa es la que cuentan las estadísticas. ~ Se tabula la causa básica
 
 # 🔎 | Epidemiología y vigilancia
+== De qué hablamos | ["steps", ["Las palabras exactas", "Cuántos y dónde", "El tiempo", "Vigilar", "Medir en un brote", "Y 3 temas más"]]
+La epidemiología estudia las enfermedades en los grupos de personas, no en un solo paciente: cuántos se enferman, quiénes, dónde y por qué. ~ Epidemiología: cuántos, quiénes, dónde y por qué
+El examen pide las palabras exactas. Vemos cómo se describe un germen, cuándo algo es un brote o una epidemia, los tipos de vigilancia, y cómo se investiga un brote.
 == Las palabras exactas | ["scale",[["ok","Infectividad","entra y se multiplica"],["warn","Patogenicidad","ENFERMA al infectado"],["bad","Virulencia","enferma GRAVE"],["bad","Letalidad","mata a los enfermos"]]]
 Patogenicidad: produce enfermedad. ~ Patogenicidad ~ Conarem 2024
 Epidemiología es frecuencia, distribución y determinantes. ~ Epidemiología ~ Conarem 2026
@@ -282,6 +318,9 @@ Confirmado puede no tener síntomas. ~ Confirmado: con o sin síntomas
 Un simulacro define sospechoso como «sin evidencia definitiva». En el texto, eso es probable. ~ 📝 Nota: para mí, sospechoso es SIN laboratorio
 
 # 🌎 | IAAS, clima y alimentación
+== De qué hablamos | ["steps", ["Infección en el hospital", "Lo que vuelve", "Comer", "Los programas", "Un caso para pensar"]]
+Cerramos con tres temas cortos. Primero, las infecciones asociadas a la atención de la salud, que son las que el paciente se agarra en el hospital. ~ Hospital, enfermedades que vuelven y alimentación
+Después, por qué aparecen enfermedades nuevas y vuelven las viejas. Y al final, el clima, la pobreza y la alimentación, con los programas del país.
 == Infección en el hospital | ["cards",[["🚿","Sonda urinaria"],["🌬️","Respirador"],["🔪","Herida operatoria"],["🩸","Catéter CENTRAL"]]]
 No estaba, ni incubándose, cuando entró. ~ IAAS: no presente al ingreso
 Es el catéter central, no el periférico. ~ Catéter venoso central

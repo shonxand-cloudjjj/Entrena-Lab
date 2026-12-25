@@ -18,6 +18,9 @@ Cambió la forma de ser antes que la memoria: frontotemporal. ~ Frontotemporal: 
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # ⚡ | Convulsiones
+== De qué hablamos | ["steps", ["Tipos", "¿Desmayo o convulsión?", "El fármaco según la persona", "El estado", "Un caso para pensar"]]
+Una convulsión es una descarga eléctrica anormal de un grupo de neuronas. Si empieza en una zona del cerebro se llama focal, y si toma los dos lados desde el inicio, generalizada. ~ Convulsión: descarga eléctrica desordenada
+Vemos cómo se diferencia de un desmayo, qué remedio conviene a cada persona, y qué se hace si la convulsión no para.
 == Tipos | ["scale",[["warn","Focal","un lado; puede estar despierto o no"],["bad","Tónico-clónica","todo el cuerpo"],["ok","Ausencia","segundos, no se cae, sin confusión"]]]
 Focal puede ser con o sin conciencia, y puede extenderse. ~ Focal: ± conciencia, puede generalizar ~ FCM-UNA 2022
 Ausencia: se apaga unos segundos, y vuelve como si nada. ~ Ausencia: sin confusión posterior ~ Conarem 2018 y Sub 2025
@@ -40,6 +43,9 @@ La causa acá es la eclampsia. ~ PRES: eclampsia ~ Conarem Sub 2025
 Magnesio, bajar la presión y nacimiento. Suele volver a ver. ~ Magnesio + antihipertensivo + parto
 
 # 🧠 | Isquemia cerebral
+== De qué hablamos | ["steps", ["Qué arteria", "Los minutos", "La presión", "Después", "Un caso para pensar"]]
+En el A C V isquémico, un coágulo tapa una arteria del cerebro, y la zona que dependía de ella empieza a morirse. Cada minuto se pierden casi dos millones de neuronas. ~ ACV isquémico: se tapa una arteria del cerebro
+Según qué arteria se tapa, cambian los síntomas. Vemos cómo reconocerla, hasta qué hora se puede destapar, y cómo se maneja la presión.
 == Qué arteria | ["cereb",{}]
 Media: cara y brazo. Anterior: pierna. Posterior: la vista. ~ Media: cara-brazo · Anterior: pierna · Posterior: visión
 Izquierda se lleva el habla. Derecha, ignora el lado izquierdo. ~ Izquierda: afasia · Derecha: negligencia
@@ -60,6 +66,9 @@ Pero hay una salida: resonancia o perfusión, para ver cuánto se puede salvar. 
 Y angiotomografía: si tapó la media, trombectomía hasta las veinticuatro horas. ~ Vaso grande: trombectomía 6–24 h
 
 # 🩸 | Hemorragia en la cabeza
+== De qué hablamos | ["steps", ["Dos tipos", "Subaracnoidea", "Lo que viene después", "Un caso para pensar"]]
+En la hemorragia cerebral se rompe un vaso. Si la sangre queda dentro del cerebro, la causa más común es la presión alta. Si queda alrededor, suele ser un aneurisma que se rompió. ~ ACV hemorrágico: se rompe un vaso
+Por fuera puede parecerse a un A C V isquémico, pero el tratamiento es opuesto. Por eso, antes de tratar, siempre se hace una tomografía.
 == Dos tipos | ["scale",[["bad","En el cerebro","hipertensión: putamen"],["bad","Alrededor","aneurisma: trueno"]]]
 El lugar más común de la hipertensiva es el putamen. ~ HTA: putamen
 Joven con derrame: preguntá por cocaína. ~ <45 años: cocaína, anfetaminas
@@ -76,6 +85,9 @@ Cerebelo de más de tres centímetros se opera: aprieta el tronco. ~ Cerebelo >3
 Con dabigatrán es idarucizumab. ~ Dabigatrán: idarucizumab
 
 # 🤕 | Cefaleas
+== De qué hablamos | ["steps", ["Las tres primarias", "Cortar y prevenir", "Las raras", "Un caso para pensar"]]
+La mayoría de los dolores de cabeza no tienen una lesión detrás: el dolor es la enfermedad. Son tres los principales: la tensional, la migraña y la cefalea en racimos. ~ Cefalea primaria: el dolor ES la enfermedad
+Se separan por cómo es el dolor, cuánto dura y qué hace el paciente mientras le duele. Vemos cómo se corta cada uno, y cómo se previene.
 == Las tres primarias | ["scale",[["ok","Tensional","banda, los dos lados: la más común"],["warn","Migraña","4–72 h, un lado, late, luz"],["bad","Racimos","ojo rojo, 15–180 min, camina"]]]
 La más común es la tensional. ~ Tensional ~ FCM-UNA 2025
 Migraña: cuatro a setenta y dos horas, de un lado, y empeora al moverse. ~ Migraña: 4–72 h ~ Conarem 2021
@@ -94,6 +106,9 @@ Heparina, aunque haya un poco de sangre. ~ Heparina, aun con hemorragia
 Y suspender el anticonceptivo. ~ Suspender estrógenos
 
 # 🗝️ | Demencias
+== De qué hablamos | ["steps", ["Quién es quién", "Lo que se puede arreglar", "Wernicke", "Un caso para pensar"]]
+La demencia es la pérdida de la memoria y de otras funciones del cerebro, al punto de que la persona ya no puede manejarse sola. La causa más común es el Alzheimer. ~ Demencia: pierde memoria y autonomía
+Hay otras que se distinguen por cómo empiezan. Y algunas se pueden curar, por eso siempre hay que buscarlas antes de resignarse.
 == Quién es quién | ["scale",[["warn","Alzheimer","memoria reciente; hipocampo"],["warn","Vascular","escalones, infartos"],["warn","Lewy","ve cosas, parkinson, fluctúa"],["warn","Frontotemporal","apático, desinhibido, come de más"]]]
 Al principio, la imagen del Alzheimer puede ser normal. ~ Alzheimer precoz: imagen normal ~ Conarem 2021
 Infartos múltiples: vascular. ~ Vascular ~ Conarem 2020
@@ -111,6 +126,9 @@ Son hipersensibles a los antipsicóticos. ~ Haloperidol: contraindicado
 Suspender, y rivastigmina. Quetiapina mínima, si no queda otra. ~ Rivastigmina; quetiapina en dosis baja
 
 # 🫨 | Parkinson y movimientos
+== De qué hablamos | ["steps", ["Parkinson", "Otros", "Un caso para pensar"]]
+En la enfermedad de Parkinson se mueren las neuronas que fabrican dopamina, que es la que permite iniciar y suavizar los movimientos. Por eso el paciente se mueve lento, está rígido y tiembla en reposo. ~ Parkinson: falta dopamina
+Vemos cómo se diagnostica, cómo se trata, y otros problemas del movimiento que se le parecen.
 == Parkinson | ["cards",[["🤏","Tiembla en reposo"],["🐢","Lento"],["⚙️","Rueda dentada"],["🚶","Se desequilibra"]]]
 Lento, más temblor o rigidez. ~ Bradicinesia + temblor o rigidez
 La inestabilidad es cardinal, pero llega tarde. ~ Inestabilidad postural ~ Conarem Sub 2025
@@ -125,6 +143,9 @@ Devolverle la levodopa, aunque sea por sonda, y enfriar. ~ Reiniciar levodopa + 
 Dantroleno o bromocriptina si es grave. ~ Dantroleno, bromocriptina
 
 # 🧤 | Nervios
+== De qué hablamos | ["steps", ["Guante y calcetín", "La cara", "Un caso para pensar"]]
+Las neuropatías son enfermedades de los nervios que van a los brazos, las piernas y la cara. Dan hormigueo, dolor, falta de sensibilidad o debilidad. ~ Neuropatía: se dañan los nervios de brazos y piernas
+Primero vemos las que empiezan en los pies y suben, donde la causa más común es la diabetes. Después la parálisis de la cara, y cómo saber si viene del nervio o del cerebro.
 == Guante y calcetín | ["cards",[["🍬","Diabetes: la más común"],["🍷","Alcohol"],["💊","Isoniazida, quimio"],["💉","B12"]]]
 La diabetes, la primera causa. ~ Polineuropatía: DM2 ~ FCM-UNA 2021
 Pregabalina, duloxetina o amitriptilina para el dolor. ~ Dolor neuropático: duloxetina, pregabalina
@@ -139,6 +160,9 @@ Aciclovir o valaciclovir, con prednisona. ~ Valaciclovir + prednisona
 Se recupera peor que Bell. Empezá antes de tres días. ~ Peor pronóstico; tratar <72 h
 
 # 🎯 | Esclerosis múltiple
+== De qué hablamos | ["steps", ["Brotes", "Tratar", "Neuromielitis", "Un caso para pensar"]]
+Los nervios del cerebro están cubiertos por una capa llamada mielina, como el plástico de un cable. En la esclerosis múltiple, las defensas la atacan por zonas, y la señal se corta. ~ EM: las defensas atacan la mielina
+Le da sobre todo a mujeres jóvenes, y viene por brotes. Vemos cómo se diagnostica, cómo se trata, y una enfermedad parecida que hay que separar.
 == Brotes | ["cards",[["👁️","Neuritis: duele y no ve"],["🖐️","Hormigueo"],["⚡","Lhermitte al bajar la cabeza"],["🔥","Empeora con calor"]]]
 Lesiones en distintos lugares, y en distintos momentos. ~ Diseminación en espacio y tiempo
 Lo primero no suele ser la debilidad: es lo sensitivo o la vista. ~ Inicio: sensitivo u óptico ~ FCM-UNA 2024
@@ -155,6 +179,9 @@ Metilprednisolona en vena, un gramo, tres días. ~ Metilprednisolona 1 g IV × 3
 Y con esas manchas, seguimiento por esclerosis. ~ Placas en RM: alto riesgo de EM
 
 # 💪 | Guillain-Barré y miastenia
+== De qué hablamos | ["steps", ["Guillain-Barré", "Miastenia", "Botulismo y Lambert", "Un caso para pensar"]]
+En esta clase vemos enfermedades que quitan la fuerza. En el Guillain Barré se dañan los nervios, y la debilidad sube desde los pies en días. En la miastenia falla la unión entre el nervio y el músculo, y el paciente se cansa a medida que usa la fuerza. ~ Debilidad: ¿el nervio o la unión con el músculo?
+En las dos, el peligro es que se debiliten los músculos que respiran.
 == Guillain-Barré | ["steps",["Diarrea o resfrío","1–3 semanas","Piernas flojas que sube","Sin reflejos","Puede dejar de respirar"]]
 Proteína alta y sin células. ~ Disociación albuminocitológica ~ Conarem 2021
 Sin fiebre al inicio. Si hay, dudá. ~ Fiebre al inicio: dudar

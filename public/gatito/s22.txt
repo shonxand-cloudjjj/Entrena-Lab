@@ -17,6 +17,9 @@ Para hablar de lupus, primero tiene que dar positivo el A N A. ~ ANA ≥1:80 ~ C
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🥤 | Síndrome nefrítico
+== De qué hablamos | ["steps", ["Qué pasó", "Laboratorio", "Tratar", "Otras hematurias", "Un caso para pensar"]]
+En el síndrome nefrítico, el filtro del riñón se inflama. El niño orina oscuro, orina poco, se hincha y le sube la presión. ~ Nefrítico: el riñón se inflama después de una infección
+La causa más común es una reacción a un estreptococo que tuvo semanas antes, en la garganta o en la piel. Vemos cómo se confirma, cómo se trata, y con qué se confunde.
 == Qué pasó | ["steps",["Garganta o piel con estreptococo","1–2 semanas (piel: 3–6)","Complejos en el glomérulo","Se inflama y se tapa","Orina oscura, presión, edema"]]
 Garganta: una a dos semanas. Piel: tres a seis. ~ Faringitis: 1–2 semanas ~ Conarem Sub 2024
 Tuvo granitos con pus en las piernas, y ahora orina oscuro: posinfecciosa. ~ Pústulas previas: GN posinfecciosa ~ Conarem 2022
@@ -37,6 +40,9 @@ Labetalol o nicardipina en goteo. Bajar un cuarto en ocho horas, no de golpe. ~ 
 Y furosemida. La otra complicación es que se llene el corazón. ~ IC por hipervolemia ~ Conarem 2019
 
 # 🫧 | Síndrome nefrótico
+== De qué hablamos | ["steps", ["Las cuatro cosas", "Prednisona", "Lo que mata", "Un caso para pensar"]]
+En el síndrome nefrótico, el filtro del riñón deja escapar proteínas por la orina. Sin albúmina en la sangre, el líquido se va a los tejidos, y el niño amanece con los párpados hinchados. ~ Nefrótico: el niño pierde proteínas y se hincha
+En la infancia casi siempre es de cambios mínimos, que responde a los corticoides. Lo que lo pone en peligro son las infecciones y los coágulos.
 == Las cuatro cosas | ["kidney","neph"]
 Pierde proteína, baja la albúmina, se hincha y suben las grasas. ~ Proteinuria, hipoalbuminemia, edema, hiperlipidemia ~ Conarem Sub 2026
 Proteínas de más de cuarenta por metro cuadrado por hora, o índice mayor a dos. ~ >40 mg/m²/h o índice >2
@@ -56,6 +62,9 @@ Neumococo, el más común. Se punza el líquido. ~ S. pneumoniae
 Cefotaxima antes de tener el cultivo. ~ Ceftriaxona o cefotaxima
 
 # 🚱 | Falla renal y urémico hemolítico
+== De qué hablamos | ["steps", ["Aguda", "Urémico hemolítico", "Crónica", "Un caso para pensar"]]
+El riñón de un niño puede fallar en días o en años. De golpe, la causa más importante es el síndrome urémico hemolítico, que aparece después de una diarrea con sangre. ~ El riñón falla de golpe o de a poco
+De a poco, muchas veces es por una malformación con la que nació. Vemos cómo se mide, y qué trae cada forma.
 == Aguda | ["scale",[["warn","Prerrenal","diarrea, sangrado: la más común"],["bad","Intrínseca","glomérulo, SHU, tóxicos"],["warn","Posrenal","válvulas de uretra en el varón"]]]
 Sube cero coma tres en dos días, o una vez y media en una semana. ~ ≥0,3 en 48 h o ×1,5 en 7 días
 Prerrenal todavía no tiene isquemia sostenida. Si se mantiene, ya es daño. ~ Isquemia mantenida: ya no es prerrenal ~ Conarem 2020
@@ -74,6 +83,9 @@ No orina: diálisis. ~ Anuria + K refractario: diálisis
 Transfundir glóbulos rojos despacio, por el volumen. ~ GR lento si Hb <7
 
 # 🦴 | Artritis juvenil y lupus
+== De qué hablamos | ["steps", ["Artritis juvenil", "Lupus en la adolescente", "Lupus neonatal", "Un caso para pensar"]]
+La artritis idiopática juvenil es una inflamación de las articulaciones que empieza antes de los dieciséis años y dura más de seis semanas. Idiopática quiere decir que no se conoce la causa. ~ Defensas que atacan las articulaciones del niño
+Vemos sus formas, y por qué se controla el ojo aunque no duela. Después, el lupus en la adolescente y el que pasa de la madre al bebé.
 == Artritis juvenil | ["scale",[["ok","Oligo","1–4: rodilla; ANA + → ojo"],["warn","Poli","5 o más"],["bad","Sistémica","fiebre en picos + mancha salmón"]]]
 Antes de los dieciséis años, más de seis semanas. ~ <16 años, ≥6 semanas
 La oligoarticular toma rodilla o tobillo. ~ Oligoarticular: rodilla, tobillo ~ FCM-UNA 2024
@@ -93,6 +105,9 @@ Síndrome de activación de macrófagos: mata. ~ Activación macrofágica
 Corticoide en pulsos y ciclosporina o anakinra. ~ Metilprednisolona + ciclosporina/anakinra
 
 # 🩸 | Niño que sangra
+== De qué hablamos | ["steps", ["Primera pregunta", "Inmune", "Hemofilia", "Schönlein-Henoch", "CID", "Un caso para pensar"]]
+Para que una herida deje de sangrar trabajan dos equipos. Las plaquetas hacen el primer tapón, y los factores de la coagulación lo refuerzan. ~ ¿Fallan las plaquetas o los factores?
+Si fallan las plaquetas, sangran la piel y las encías. Si fallan los factores, sangra adentro de las articulaciones y los músculos. Con esa idea se ordena toda la clase.
 == Primera pregunta | ["scale",[["warn","Puntitos y mucosas","plaquetas o Von Willebrand"],["bad","Músculo y articulación","factores: hemofilia"]]]
 ¿Puntitos en la piel o sangre en la rodilla? ~ Petequias: plaquetas · Hemartrosis: factores
 Primero hemograma, T P y T T P A. ~ Hemograma, TP, TTPa
@@ -116,6 +131,9 @@ Es leucemia hasta demostrar lo contrario. ~ Sospechar leucemia
 Si le das prednisona antes de la médula, tapás el diagnóstico. ~ NO corticoide antes del medulograma
 
 # 🧬 | Leucemias
+== De qué hablamos | ["steps", ["La más común", "Cómo se presenta", "Pronóstico", "Los dos peligros del tratamiento", "Un caso para pensar"]]
+La leucemia es el cáncer más frecuente en los niños. La médula ósea se llena de células inmaduras, que ocupan el lugar de las normales. ~ Leucemia: la médula fabrica células que no sirven
+Por eso el niño está pálido, sangra y tiene infecciones: le faltan glóbulos rojos, plaquetas y defensas. Vemos cómo se presenta, qué marca el pronóstico, y los dos peligros al empezar la quimio.
 == La más común | ["bars",[["Linfoblástica",77,"77 %"],["Mieloide aguda",11,"11 %"],["Crónica",3,"Filadelfia"]]]
 Tres de cada cuatro son linfoblásticas, con pico a los dos a cinco años. ~ LLA: 77 %, 2–5 años
 Down, Fanconi y radiación aumentan el riesgo. ~ Down ~ Conarem 2021
@@ -134,6 +152,9 @@ Sentado, oxígeno, y el diagnóstico por la vía menos invasiva. ~ Menos invasiv
 Corticoide de urgencia si se está ahogando. ~ Corticoide si compromete la vía aérea
 
 # 🎈 | Linfomas
+== De qué hablamos | ["steps", ["El ganglio que preocupa", "Hodgkin y no Hodgkin", "Un caso para pensar"]]
+El linfoma es un cáncer que nace en los ganglios. Como los niños tienen ganglios inflamados todo el tiempo por infecciones, lo difícil es saber cuál preocupa. ~ Linfoma: cáncer de los ganglios
+Vemos las características del ganglio sospechoso, y la diferencia entre el linfoma de Hodgkin y los otros, que son mucho más rápidos.
 == El ganglio que preocupa | ["scale",[["ok","Tranquilo","<1 cm, blando, duele, resfrío"],["bad","Preocupa",">2 cm, duro, supraclavicular, >4–6 semanas"]]]
 Arriba de la clavícula, siempre se biopsia. ~ Supraclavicular: biopsia
 Ganglio con V S G de ciento veinte y sin foco: internar por probable linfoma. ~ Internar: probable linfoma ~ Conarem 2025
@@ -149,6 +170,9 @@ Primero líquido abundante y rasburicasa, y después quimio. ~ Hidratación + ra
 Rasburicasa no, si tiene déficit de G seis P D. ~ Rasburicasa: no en G6PD
 
 # 🧱 | Tumores sólidos
+== De qué hablamos | ["steps", ["La masa en la panza", "Hueso", "Ojo y cerebro", "Un caso para pensar"]]
+Muchos tumores de los niños se descubren porque la mamá, al bañarlo, le toca un bulto en la panza. Los dos principales son el neuroblastoma y el tumor de Wilms. ~ Tumores sólidos: una masa que se palpa
+Vemos cómo se diferencian. Después, los tumores del hueso, que duelen de noche, y los del ojo y el cerebro, que tienen signos muy claros.
 == La masa en la panza | ["scale",[["bad","Neuroblastoma","<2 años, cruza la línea, se ve enfermo"],["warn","Wilms","3–4 años, no cruza, se ve bien"]]]
 Toda masa abdominal es maligna hasta demostrar lo contrario. ~ Masa abdominal: descartar cáncer
 Neuroblastoma: suprarrenal, calcio, y ojos de mapache. ~ Neuroblastoma: catecolaminas en orina
@@ -167,6 +191,9 @@ Neuroblastoma con metástasis en la órbita. ~ Neuroblastoma metastásico
 Catecolaminas en orina, tomografía y médula. ~ VMA y HVA en orina
 
 # 🧤 | Esclerodermia y Henoch a fondo
+== De qué hablamos | ["steps", ["Esclerodermia", "Henoch paso a paso", "Un caso para pensar"]]
+Acá profundizamos en dos enfermedades. En la esclerodermia, la piel se endurece por exceso de colágeno, y en el niño es distinta a la del adulto. ~ Dos enfermedades para mirar más de cerca
+En la púrpura de Schönlein Henoch se inflaman los vasos chicos después de un resfrío. Es la vasculitis más común en la infancia, y lo que hay que vigilar es el riñón.
 == Esclerodermia | ["scale",[["ok","Localizada","morfea o línea: la del niño"],["bad","Sistémica","rara; pulmón"]]]
 En el niño casi siempre es solo de piel. ~ Niño: localizada
 La línea en la frente se llama golpe de sable. ~ Lineal: «golpe de sable»

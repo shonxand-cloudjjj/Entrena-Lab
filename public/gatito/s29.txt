@@ -19,6 +19,9 @@ Policitemia: hematocrito menor a cuarenta y cinco. ~ PV: <45 % varón, <42 % muj
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🚨 | Urgencias del cáncer
+== De qué hablamos | ["steps", ["Vena cava superior", "Médula comprimida", "Neutropenia febril", "Paraneoplásicos", "Un caso para pensar"]]
+Un paciente con cáncer puede llegar a la guardia por algo que lo mata en horas, y muchas veces no es el tumor en sí, sino lo que aprieta o lo que produce. ~ Urgencias que causa un tumor
+Vemos cuatro situaciones: la vena cava aplastada, la médula comprimida, la fiebre sin defensas, y las hormonas que fabrica el tumor. Lo que se busca es reconocerlas rápido.
 == Vena cava superior | ["cards",[["😶","Cara y brazos hinchados"],["🌅","Peor a la mañana"],["🫁","Pulmón, linfoma"],["🩻","TC con contraste"]]]
 Peor al agacharse, con venas en el pecho. ~ Vena cava superior ~ Conarem 2022 y 2024
 Casi siempre hay tiempo para la biopsia. Solo el estridor o el edema cerebral no esperan. ~ Biopsia antes, salvo estridor o edema cerebral
@@ -40,6 +43,9 @@ Rasburicasa. Diálisis si no orina. ~ Rasburicasa; diálisis
 Alopurinol previene, pero no baja lo que ya está. ~ Alopurinol: solo previene
 
 # 🧲 | Falta hierro o hay inflamación
+== De qué hablamos | ["steps", ["Los números", "Inflamación", "Tratar", "Un caso para pensar"]]
+Las dos anemias más frecuentes tienen el hierro bajo en la sangre, y por eso se confunden. En una, el hierro falta de verdad. En la otra hay, pero está guardado porque el cuerpo está inflamado. ~ Hierro: ¿falta o está guardado?
+La ferritina, que mide el depósito, es la que las separa. Vemos cómo leer esos números, y cómo se trata cada una.
 == Los números | ["scale",[["warn","Falta hierro","ferritina BAJA, transferrina alta"],["warn","Inflamación","ferritina alta, transferrina baja"],["ok","Talasemia","ferritina normal, VCM muy bajo"]]]
 Hierro bajo, ferritina baja y saturación baja. ~ Ferropenia ~ FCM-UNA 2025
 En el hombre, es sangrado del intestino hasta demostrar lo contrario. ~ Varón: buscar sangrado digestivo
@@ -59,6 +65,9 @@ También Helicobacter, gastritis atrófica y omeprazol. ~ H. pylori, gastritis a
 Mientras, hierro en vena. ~ Hierro IV
 
 # 🎈 | B12 y hemólisis
+== De qué hablamos | ["steps", ["B12 y folato", "Hemólisis", "Un caso para pensar"]]
+Cuando faltan vitamina B doce o folato, la célula no puede dividirse bien, y los glóbulos rojos salen grandes. La B doce, además, daña los nervios. ~ Glóbulos grandes o glóbulos que se rompen
+Después vemos las anemias en que los glóbulos se fabrican bien, pero se rompen antes de tiempo. Eso es hemólisis, y hay que saber si el culpable es un anticuerpo.
 == B12 y folato | ["scale",[["bad","B12","vegano, anemia perniciosa, metformina; NERVIOS"],["warn","Folato","alcohol, embarazo; sin nervios"]]]
 V C M de ciento diez con hormigueo: B doce. ~ B12: neurológico ~ Conarem 2022
 Neutrófilos con muchos lóbulos. ~ Hipersegmentados
@@ -73,6 +82,9 @@ Si corre peligro, se le pasa la menos incompatible, despacio. ~ Riesgo vital: tr
 Prednisona. Si no responde, rituximab. ~ Prednisona 1 mg/kg → rituximab
 
 # 🏭 | La médula: fallas y excesos
+== De qué hablamos | ["steps", ["Aplasia", "Policitemia", "Leucemias", "Un caso para pensar"]]
+La médula ósea es la fábrica de la sangre, y está adentro de los huesos. Puede fallar de tres maneras: puede vaciarse, puede fabricar de más, o puede llenarse de células malignas. ~ Médula: fabrica de menos, de más, o mal
+Vemos un ejemplo de cada una: la aplasia, la policitemia y las leucemias. Para las leucemias, lo importante es la edad y qué célula se ve.
 == Aplasia | ["cards",[["⬇️","Todo bajo"],["🧈","Médula con grasa"],["🚫","Sin bazo grande"],["🔁","Trasplante o inmunosupresor"]]]
 Todo bajo, y médula de grasa. ~ Pancitopenia + médula adiposa ~ Conarem 2020
 Menor de cuarenta y grave: trasplante. ~ <40 años grave: trasplante ~ FCM-UNA 2025
@@ -93,6 +105,9 @@ Tretinoína hoy, solo con la sospecha. ~ ATRA inmediato
 Plaquetas y fibrinógeno. Se cura nueve de cada diez, si no sangra antes. ~ Curación 90 %; muerte precoz por hemorragia
 
 # 🦴 | Mieloma
+== De qué hablamos | ["steps", ["CRAB", "Pronóstico", "Un caso para pensar"]]
+Las células plasmáticas viven en la médula y fabrican anticuerpos. En el mieloma, una de ellas se vuelve maligna, se multiplica, y fabrica un solo anticuerpo que no sirve. ~ Mieloma: cáncer de las células que fabrican anticuerpos
+Eso rompe los huesos, sube el calcio, daña el riñón y causa anemia. Le da a personas mayores, que consultan por dolor de espalda.
 == CRAB | ["cards",[["Ca","calcio alto"],["R","riñón"],["A","anemia"],["B","hueso: dolor"]]]
 Dolor de hueso, el síntoma más común. ~ Dolor óseo
 Pico monoclonal, y más de diez por ciento de plasmáticas. ~ ≥10 % de plasmáticas + CRAB
@@ -109,6 +124,9 @@ Líquido, bortezomib con dexametasona, y nada de antiinflamatorios. ~ Hidratar +
 Contraste, con mucho cuidado. ~ Evitar contraste
 
 # 🧱 | Plaquetas
+== De qué hablamos | ["steps", ["Von Willebrand", "Trombótica", "Por heparina", "Un caso para pensar"]]
+Cuando un vaso se rompe, las plaquetas se pegan a la pared y forman el primer tapón. Para pegarse necesitan un pegamento, que es el factor de von Willebrand. ~ Plaquetas: el primer tapón
+Si falta el pegamento, la persona sangra. Y hay dos enfermedades en que las plaquetas bajan porque se gastan haciendo coágulos: ahí el problema no es sangrar, sino tapar vasos.
 == Von Willebrand | ["cards",[["🩹","Moretones, reglas"],["👨‍👩‍👧","Familia"],["💉","Desmopresina"],["🧲","Pega la plaqueta"]]]
 Es el que pega la plaqueta a la pared. ~ Defecto de adhesión ~ Conarem Sub 2024
 Muela en el tipo uno: desmopresina. ~ Tipo 1: desmopresina ~ Conarem 2021
@@ -128,6 +146,9 @@ Cuatro T alto: no esperes el anticuerpo. ~ 4T alto: tratar
 Argatrobán, y anticuerpo contra factor plaquetario cuatro. ~ Argatrobán + anti-PF4
 
 # ⚖️ | Coagulación y anticoagulantes
+== De qué hablamos | ["steps", ["TP y TTPa", "CID", "Los remedios", "Un caso para pensar"]]
+Después del tapón de plaquetas, los factores de la coagulación forman una red que lo afirma. Se los mide con dos análisis: el T P y el T T P A. ~ Coagulación: qué mide cada análisis
+Saber cuál se altera te dice dónde está la falla y qué remedio está tomando el paciente. Vemos eso, la coagulación que se descontrola, y cómo se revierte cada anticoagulante.
 == TP y TTPa | ["scale",[["warn","TTPa largo","VIII, IX, XI, heparina, lúpico"],["warn","TP largo","VII, warfarina, vitamina K"],["bad","Los dos","CID, hígado"]]]
 T T P A con hemofilia y heparina. T P con warfarina. ~ TTPa: intrínseca · TP: extrínseca
 == CID | ["cards",[["⬇️","Plaquetas, fibrinógeno"],["⬆️","Dímero D, PDF"],["🔺","Esquistocitos"],["🦠","Sepsis"]]]
@@ -146,6 +167,9 @@ Buscá cáncer, lupus o embarazo reciente. ~ Asociada: cáncer, autoinmune, posp
 Factor siete activado para frenar, y corticoide con ciclofosfamida. ~ Factor VIIa + inmunosupresión
 
 # 💉 | Transfusión
+== De qué hablamos | ["steps", ["Cuándo", "Lo que puede salir mal", "Masiva", "Un caso para pensar"]]
+La transfusión salva vidas, pero también tiene riesgos. Por eso hoy se transfunde menos que antes, y solo cuando hace falta. ~ Transfundir: con un motivo, no por un número
+Vemos desde qué hemoglobina se indica, las reacciones que pueden aparecer mientras pasa la bolsa, y qué se hace en una hemorragia masiva.
 == Cuándo | ["bars",[["Estable",70,"Hb <7"],["Corazón",80,"<8"],["Plaquetas",10,"<10.000"],["Plaquetas + punción",50,"<50.000"]]]
 Siete, y ocho con corazón enfermo. ~ Hb <7; cardiópata <8
 Una bolsa sube un gramo. ~ 1 unidad: +1 g/dl
@@ -164,6 +188,9 @@ Mandar la bolsa y sangre al banco. Coombs, hemoglobina en orina. ~ Coombs direct
 Casi siempre fue un error de identificación. ~ Causa: error de identificación
 
 # 🔎 | Buscar el cáncer a tiempo
+== De qué hablamos | ["steps", ["A quién y con qué", "Trampas", "Un caso para pensar"]]
+Hacer tamizaje es buscar un cáncer en una persona que no siente nada, porque encontrado temprano se puede curar. Pero no sirve para todos los cánceres ni a cualquier edad. ~ Tamizaje: buscar cáncer en gente sana
+Vemos cuáles se buscan, a quién, con qué estudio y cada cuánto. Son números, y se preguntan tal cual.
 == A quién y con qué | ["scale",[["ok","Mama","mamografía 40–74, cada 2 años"],["ok","Cuello","21–65"],["ok","Colon","45–75"],["ok","Pulmón","50–80, fumó 20 paquetes-año: TC"],["warn","Próstata","55–69: conversar"]]]
 Pulmón: tomografía de baja dosis cada año. ~ Pulmón: TC de baja dosis anual
 Ovario y páncreas: no hay tamizaje para la población general. ~ Ovario, páncreas: no tamizar

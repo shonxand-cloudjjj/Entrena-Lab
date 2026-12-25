@@ -19,6 +19,9 @@ Meckel: la mucosa extra es gástrica. ~ Meckel: mucosa gástrica ~ Conarem 2025
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🔥 | Reflujo y Barrett
+== De qué hablamos | ["steps", ["Por qué sube el ácido", "Estudiar", "Barrett", "Operar", "Un caso para pensar"]]
+En el reflujo, el ácido del estómago sube al esófago, que no está preparado para soportarlo. El paciente siente ardor en el pecho y gusto ácido en la boca. ~ Reflujo: el ácido sube al esófago
+Con los años, ese ácido puede cambiar el revestimiento del esófago, y ese cambio, llamado Barrett, puede volverse cáncer. Vemos cómo se estudia y a quién se opera.
 == Por qué sube el ácido | ["esto","hiato"]
 El esfínter está flojo, o hay una hernia. ~ Falla el EEI ± hernia hiatal
 La acidez es lo más común. ~ Pirosis: el síntoma principal ~ FCM-UNA 2021
@@ -44,6 +47,9 @@ Puede haberse subido la funduplicatura al tórax. ~ Herniación aguda del envolt
 Esofagograma ya, y si se confirma, reoperar temprano. ~ Esofagograma → reoperar
 
 # 🎭 | Acalasia, hernias y otros
+== De qué hablamos | ["steps", ["Acalasia", "Hernias del hiato", "Otros que confunden", "Un caso para pensar"]]
+En la acalasia, el esófago perdió los nervios que lo hacen moverse, y el esfínter de abajo no se abre. La comida queda detenida. En nuestra región, una causa importante es el Chagas. ~ El esófago no empuja, o el estómago se sube
+Después vemos las hernias del hiato, donde el estómago se mete en el tórax, y otros trastornos que se confunden con un infarto.
 == Acalasia | ["eso","aca"]
 Le cuesta tragar sólidos y líquidos, desde el principio. ~ Disfagia a sólidos y líquidos
 Se murieron las neuronas que relajan. ~ Pérdida de neuronas de Auerbach
@@ -64,6 +70,9 @@ Un cáncer del cardias puede imitarla: seudoacalasia. ~ Seudoacalasia: cáncer d
 Endoscopía con biopsia, y tomografía o ecoendoscopía, antes de cortar nada. ~ Endoscopía + ecoendoscopía primero
 
 # 💥 | Perforación y cáusticos
+== De qué hablamos | ["steps", ["Desgarros", "Perforación", "Cáusticos", "Un caso para pensar"]]
+El esófago no tiene una capa externa fuerte, así que puede romperse. Si se rompe, la comida y las bacterias pasan al tórax, y es una de las urgencias más graves. ~ Esófago roto o quemado
+Vemos cómo se separa un desgarro superficial de una perforación completa. Después, qué se hace, y qué no se hace, con alguien que tomó soda cáustica.
 == Desgarros | ["scale",[["ok","Mallory-Weiss","mucosa; sangra; para solo"],["bad","Boerhaave","todo el grosor; aire y pus"]]]
 Mallory sangra. Boerhaave se rompe. ~ Mallory: sangra · Boerhaave: perfora
 Mallory: arterial, y a veces masivo. ~ Sangrado arterial ~ Conarem 2025
@@ -84,6 +93,9 @@ Tomografía y endoscopía ese mismo día. ~ TC + endoscopía 12–24 h
 Y cuando está estable, preguntar por qué la tomó, y no dejarla sola. ~ Evaluación de salud mental
 
 # 🎗️ | Cáncer de esófago
+== De qué hablamos | ["steps", ["Dos cánceres", "Lo que cuenta", "Estadificar y tratar", "Un caso para pensar"]]
+El cáncer de esófago avisa tarde. Cuando al paciente le cuesta tragar, primero lo sólido y después lo blando, el tumor ya ocupa buena parte del tubo. ~ Cáncer de esófago: da síntomas tarde
+Hay dos tipos: uno por tabaco y alcohol, y otro por el reflujo. Vemos cómo se separan, cómo se mide hasta dónde llegó, y cómo se trata.
 == Dos cánceres | ["scale",[["bad","Epidermoide","tercio medio; tabaco, alcohol, mate caliente"],["bad","Adenocarcinoma","abajo; Barrett, obesidad"]]]
 En el mundo, el epidermoide es el más común. ~ Epidermoide ~ Conarem 2018
 Los lugares: tercio medio y cardias. ~ Tercio medio y cardias ~ Conarem Sub 2026
@@ -102,6 +114,9 @@ En el cuello es más común pero menos grave: se abre la herida y se cura. ~ Cer
 En el tórax es sepsis: drenar, stent o cirugía. ~ Torácica: mediastinitis, drenaje urgente
 
 # 🕳️ | Úlcera
+== De qué hablamos | ["steps", ["De dónde sale", "Johnson", "Helicobacter", "Se complica", "Un caso para pensar"]]
+La úlcera péptica es una herida en el estómago o en el duodeno, por la acción del ácido. Hoy se cura con remedios, porque se conoce la causa. ~ Úlcera: hoy se opera la que se complica
+Al cirujano le llega la que se complicó: la que sangra, la que se perfora o la que tapa la salida. Vemos cómo se clasifican por su lugar, y qué se hace en cada complicación.
 == De dónde sale | ["esto","ulcera"]
 Helicobacter o antiinflamatorios. Casi no hay más. ~ H. pylori y AINE
 Duodenal: duele con hambre y de noche. Gástrica: duele al comer. ~ Duodenal: 2–3 h después · Gástrica: al comer
@@ -123,6 +138,9 @@ Salino con potasio, sonda, y recién después endoscopía. ~ Salino 0,9 % + KCl
 Y biopsia: la mitad son cáncer. ~ Descartar cáncer
 
 # 🎯 | Cáncer gástrico y otros tumores
+== De qué hablamos | ["steps", ["Riesgo", "Temprano y avanzado", "Operar", "Los otros", "Un caso para pensar"]]
+El cáncer de estómago no aparece de un día para otro. La mucosa pasa años inflamada, después se atrofia, cambia de tipo, y al final se vuelve maligna. El Helicobacter inicia ese camino. ~ Cáncer gástrico: años de inflamación
+Vemos los factores de riesgo, qué significa que sea temprano, cuánto hay que sacar, y los otros tumores del estómago.
 == Riesgo | ["steps",["H. pylori","Gastritis atrófica","Metaplasia","Displasia","Cáncer"]]
 Es una escalera de años. ~ Cascada de Correa
 Sal, humo y tabaco suben. La aspirina parece bajar. ~ AAS: ↓ riesgo ~ Conarem Sub 2024
@@ -146,6 +164,9 @@ Se saca con borde, sin ganglios y sin romperlo. ~ Resección en cuña, sin linfa
 Imatinib después, si el riesgo es alto. ~ Alto riesgo: imatinib 3 años
 
 # ⚡ | Después de operar el estómago
+== De qué hablamos | ["steps", ["Dumping", "Otros", "Vasos y pliegues", "Un caso para pensar"]]
+El estómago guarda la comida y la va soltando de a poco. Cuando se saca una parte, o se cortan sus nervios, ese control se pierde, y aparecen problemas nuevos. ~ Sin estómago entero: consecuencias
+El más preguntado es el dumping, que es la comida que cae de golpe al intestino. Vemos también las faltas de vitaminas, y dos causas raras de sangrado.
 == Dumping | ["scale",[["warn","Temprano","15–30 min: mareo, diarrea, calor"],["warn","Tardío","2–3 h: hipoglucemia"]]]
 Temprano: la comida cae de golpe y arrastra agua. Mejora acostado. ~ Temprano: mejora acostado ~ Conarem 2021
 Tardío: se pasó de insulina, y mejora con azúcar. ~ Tardío: hipoglucemia 2–3 h ~ Conarem 2023
@@ -162,6 +183,9 @@ Le faltaba tiamina, y la glucosa terminó de gastarla. ~ Glucosa sin tiamina: la
 Tiamina quinientos en vena, tres veces por día, antes del azúcar. ~ Tiamina 500 mg IV c/8 h
 
 # ⚖️ | Cirugía de la obesidad
+== De qué hablamos | ["steps", ["Quién", "Qué", "Lo que se complica", "Un caso para pensar"]]
+La cirugía de la obesidad es el tratamiento más eficaz cuando el peso ya está enfermando al paciente y no alcanzó con lo demás. Mejora también la diabetes y la presión. ~ Cirugía bariátrica: para bajar de peso
+Vemos quién cumple los requisitos, en qué consiste cada operación, y sus complicaciones, tanto de los primeros días como de años después.
 == Quién | ["bars",[["IMC ≥40",100,"siempre"],["35–40",80,"con enfermedad"],["30–35",55,"diabetes difícil"]]]
 Treinta y cinco con diabetes, presión o apnea. ~ ≥35 + comorbilidad ~ Conarem 2024 y 2025
 Las guías nuevas ya bajan el corte a treinta y cinco para todos. ~ 📝 Nota: ASMBS 2022, ≥35 sin importar comorbilidad
@@ -180,6 +204,9 @@ Es urgencia, aunque la panza esté blanda. ~ Riesgo de isquemia
 Laparoscopia hoy, y cerrar los defectos. ~ Exploración inmediata
 
 # 🪢 | Intestino delgado
+== De qué hablamos | ["steps", ["Obstrucción", "Crohn", "Meckel", "Tumores y fístulas", "Un caso para pensar"]]
+El problema quirúrgico más frecuente del intestino delgado es la obstrucción. La comida y el gas no pasan, y el paciente vomita, se hincha y tiene cólicos. ~ Intestino delgado: lo más común es que se tape
+Vemos por qué se tapa, y cómo saber si el intestino está sufriendo y hay que operar ya. Después el Crohn, el divertículo de Meckel y las fístulas.
 == Obstrucción | ["scale",[["warn","Bridas","ya lo operaron: 75 %"],["warn","Hernia","nunca lo operaron"],["bad","Estrangulada","fiebre, dolor fijo, lactato"]]]
 ¿Lo operaron antes? Bridas. ¿No? Revisá las ingles. ~ Operado: bridas · Virgen: hernia
 Dolor que no cede, fiebre, pulso rápido y acidosis: estrangulada. ~ Estrangulación ~ Conarem 2022
