@@ -33,6 +33,18 @@ En el menor de un año, casi todas las muertes accidentales son por asfixia. ~ <
 El ahogamiento es la segunda causa de muerte por lesiones involuntarias entre uno y diecinueve años. ~ Ahogamiento: 2.ª causa por lesiones involuntarias (1–19)
 En el adolescente hay que preguntar siempre por el ánimo, porque el suicidio es la segunda causa de muerte entre los diez y los diecinueve. ~ 10–19 años: suicidio, 2.ª causa de muerte
 Otro dato: la tasa de muy bajo peso al nacer predice muy bien la mortalidad. ~ Muy bajo peso: indicador preciso de mortalidad ~ Conarem 2018
+== Cada edad, su peligro | ["time",[["Primer mes","prematuridad, asfixia, infección"],["<1 año","se asfixia: cuna, objetos chicos"],["1–4 años","agua y tránsito"],["Escolar","tránsito"],["Adolescente","tránsito, violencia, suicidio"]]]
+El peligro cambia según lo que el niño ya sabe hacer. ~ El riesgo sigue al desarrollo
+El bebé no puede sacarse una almohada de la cara. El de dos años camina, pero no entiende el peligro del agua. ~ Bebé: asfixia · 2 años: ahogamiento
+Por eso en cada control se da el consejo de la edad que viene. Se llama guía anticipatoria. ~ Guía anticipatoria: prevenir lo que viene
+Más del noventa por ciento de esas muertes por lesiones pasan en países de ingresos bajos y medianos. ~ >90 % en países de renta baja y media
+== ¿Accidente? No tanto | ["cards",[["🚗","Sillita"],["🏊","Cerco y vista encima"],["💊","Remedios bajo llave"],["🛏️","Cuna vacía"]]]
+Se dice lesión no intencional, y no accidente, porque se puede prevenir. ~ Lesión no intencional: prevenible
+Unos centímetros de agua en un balde alcanzan para ahogar a un niño chico. ~ Balde con poca agua: riesgo real
+== Caso | ["caso",["🏊","Mamá de un varón de 2 años, sano. Viven en una casa con pileta sin cerco. Viene solo a vacunarlo.","¿Qué consejo no puede faltar?"]]
+Entre uno y diecinueve años el ahogamiento es la segunda causa de muerte por lesiones involuntarias. ~ Ahogamiento: 2.ª causa (1–19 años)
+Cerco en los cuatro lados, con portón que se cierre solo. ~ Cerco de 4 lados
+Y un adulto que mire, al alcance del brazo. El flotador no alcanza. ~ Vigilancia al alcance del brazo
 
 # 👶 | Recién nacido: signos y piel
 == Los números | ["cards",[["120–160","latidos/min"],["30–60","respiraciones/min"],["3,4 kg","peso medio"],["50 / 35 cm","talla / perímetro cefálico"]]]
@@ -51,6 +63,18 @@ La melanosis pustulosa tiene neutrófilos, y la milia es queratina retenida. ~ M
 == Lo que sí preocupa | ["baby",{"k":"rosa","l":[["mechón lumbosacro",330,190,250,166],["edema de manos o pies en niña",112,34,122,112]]}]
 Un mechón de pelo en la zona lumbosacra puede esconder una espina bífida oculta. ~ Mechón lumbosacro: espina bífida oculta, fístula o tumor
 Una nena con manos o pies hinchados, o piel sobrante en el cuello: pensá en Turner. ~ Edema de extremidades o cuello alado en niña: Turner
+== Azul: ¿me asusto? | ["scale",[["ok","Acrocianosis","manos y pies; boca rosada"],["bad","Cianosis central","lengua y labios azules"]]]
+Mirá la lengua: si está rosada, tranquilo. Si está azul, falta oxígeno. ~ Mirar la lengua
+¿Por qué se ponen azules las manos? Porque la sangre circula lento y suelta más oxígeno. ~ Periférica: circulación lenta
+La central es corazón o pulmón, y se estudia ya. ~ Central: corazón o pulmón
+== Amarillo: ¿me asusto? | ["scale",[["bad","Antes de 24 horas","SIEMPRE patológica"],["ok","Segundo o tercer día","suele ser fisiológica"],["warn","Más de 2 semanas","estudiar: colestasis"]]]
+La ictericia del primer día nunca es normal: pensá en hemólisis, por Rh o por grupo. ~ <24 h: hemólisis hasta demostrar otra cosa
+Avanza de la cabeza a los pies. ~ Progresa de cabeza a pies
+== Caso | ["caso",["👶","Bebé de término de 2 días. Come bien, sin fiebre. Le salieron manchas rojas con un granito blanco en el centro, en el tronco. Las palmas están limpias.","¿Lo internás con antibióticos?"]]
+Buen estado, sin fiebre, segundo día: eritema tóxico. ~ Eritema tóxico
+Si raspás la lesión, ves eosinófilos, no bacterias. ~ Eosinófilos, no bacterias
+Aparece en la mitad de los de término, y se va solo. ~ ≈50 % de los de término ~ FCM-UNA 2022 · Conarem 2026
+Tranquilizás a la mamá. Nada de antibióticos. ~ Sin tratamiento
 
 # 🧠 | Cráneo y cara
 == Fontanelas | ["skull","font"]
@@ -69,6 +93,19 @@ Reflejo rojo en los dos ojos: tranquilidad. ~ Reflejo rojo bilateral: sin catara
 Reflejo blanco, o leucocoria: cataratas, tumor o retinopatía. Oftalmólogo ya. ~ Leucocoria: cataratas o tumor, consulta inmediata
 Córnea de más de un centímetro, con lagrimeo y fotofobia: glaucoma congénito. ~ Córnea >1 cm + lagrimeo + fotofobia: glaucoma
 Si no se mueve la cara de los dos lados, pensá en síndrome de Moebius. ~ Parálisis facial simétrica: Moebius
+== Los tres chichones | ["scale",[["ok","Caput","desde el parto; CRUZA; se va en días"],["warn","Cefalohematoma","en horas; NO cruza; semanas"],["bad","Subgaleal","crece; CRUZA; puede dar shock"]]]
+¿Por qué el cefalohematoma no cruza? Porque el periostio está pegado al borde de cada hueso. ~ Periostio pegado a cada hueso
+No se pincha: se puede infectar. ~ Cefalohematoma: no puncionar
+Al reabsorberse, esa sangre se vuelve bilirrubina: vigilá la ictericia. ~ Cefalohematoma: riesgo de ictericia
+Y la subgaleal se relaciona con la ventosa. ~ Subgaleal: asociada a ventosa
+== Fontanela en movimiento | ["scale",[["bad","Abombada","sube la presión: meningitis, hidrocefalia"],["bad","Hundida","deshidratación"],["ok","Late","normal"]]]
+Tocala con el bebé tranquilo y sentado. Si llora, se abomba y te confunde. ~ Palpar tranquilo y sentado
+La posterior se cierra primero, y la anterior entre los nueve y dieciocho meses. ~ Cierra: posterior ≈2 meses · anterior 9–18 meses
+== Caso | ["caso",["🧠","Recién nacido de 6 horas, parto con ventosa. La cabeza está cada vez más grande y blanda, hasta detrás de las orejas. Pulso 185, pálido.","¿Es un caput?"]]
+El caput no crece ni da palidez. ~ Caput: no crece
+Cruza suturas, crece, y está taquicárdico: hemorragia subgaleal. ~ Hemorragia subgaleal
+Ahí puede entrar casi toda la sangre del bebé. ~ Espacio enorme: shock
+Terapia intensiva, volumen y sangre. No esperes el hematocrito. ~ UCI, volumen y transfusión
 
 # 🫀 | Tórax, abdomen y genitales
 == Respiración | ["scale",[["ok","Normal","30–60 por minuto, diafragmática"],["warn","Vigilar","quejido que se va en 30–60 minutos"],["bad","Alarma","más de 60 por más de 1 hora, tiraje, apnea en término"]]]
@@ -87,6 +124,17 @@ El cordón tiene dos arterias y una vena. Poquita sangre puede ser normal, pero 
 La fimosis es fisiológica: no hay que forzar el prepucio. ~ Fimosis: normal en el recién nacido ~ Conarem 2025
 Hipospadias grave: pensá en un trastorno adrenogenital. ~ Hipospadias grave: descartar síndrome adrenogenital
 El noventa y nueve por ciento de los de término expulsa meconio antes de las cuarenta y ocho horas. ~ Meconio: 99 % de los de término en 48 h
+== Saturación: cómo se lee | ["steps",["24 a 48 horas de vida","Mano derecha y un pie","95 % o más, y diferencia menor de 3","Si no: repetir o eco"]]
+¿Por qué la mano derecha? Porque recibe sangre antes del ductus. ~ Mano derecha: preductal
+El pie la recibe después. Si hay mucha diferencia, pasa sangre sin oxígeno por el ductus. ~ Pie: posductal
+¿Y por qué no al nacer? Porque en las primeras horas saturan bajo, y tendrías falsos positivos. ~ Antes de 24 h: falsos positivos
+== Meconio que no sale | ["scale",[["bad","Hirschsprung","tacto y sale explosivo"],["bad","Íleo meconial","fibrosis quística"],["warn","Ano imperforado","mirar siempre el periné"]]]
+Si a las cuarenta y ocho horas no hizo meconio, se estudia. ~ >48 h sin meconio: estudiar
+== Caso | ["caso",["🫁","Recién nacido con dificultad respiratoria desde el parto. El abdomen está hundido y los ruidos del corazón se oyen a la derecha.","¿Le das bolsa y máscara?"]]
+Abdomen hundido: las tripas están en el tórax. ~ Abdomen excavado: hernia diafragmática
+La mayoría es del lado izquierdo, por eso empuja el corazón a la derecha. ~ Izquierda: corazón desplazado a la derecha
+Bolsa y máscara no: inflás el intestino y aplastás más el pulmón. ~ Contraindicada la bolsa-máscara
+Intubar de entrada, y sonda para vaciar el estómago. ~ Intubar + sonda gástrica
 
 # 🤲 | Reflejos y edad gestacional
 == Los reflejos | ["cards",[["👄","Búsqueda: gira y abre la boca"],["✊","Prensión: cierra la mano"],["🤺","Tónico cervical: esgrimista"],["👁️","Glabelar: parpadea"],["🍼","Succión"],["🦶","Marcha automática"]]]
@@ -103,6 +151,18 @@ El tónico cervical, cerca de los cuatro. Recién ahí puede jugar con las dos m
 Lo más exacto es la fecha de la última regla y la ecografía del primer trimestre. ~ Más exacto: FUM y ecografía del 1.er trimestre
 Al examinar: Capurro si tiene treinta y dos semanas o más, y Ballard si tiene menos. ~ ≥32: Capurro · <32: Ballard ~ Conarem 2022
 Ballard se hace entre las doce y veinticuatro horas de vida. ~ Ballard: a las 12–24 h de vida
+== ¿Para qué sirven? | ["cards",[["🧠","Miden el tronco del encéfalo"],["⚖️","Comparan los dos lados"],["⏳","Tienen que IRSE"]]]
+Son automáticos porque la corteza todavía no manda. ~ Dependen del tronco encefálico
+Cuando la corteza madura, los apaga. Si no se van, algo falla arriba. ~ Persisten: pensar en daño central
+Si aparecen de nuevo en un adulto, es señal de daño frontal. ~ Reaparecen en el adulto: daño frontal
+== Brazo que no se mueve | ["scale",[["warn","Erb: C5–C6","brazo pegado, «propina de mozo»; prensión SÍ"],["bad","Klumpke: C8–T1","mano caída; prensión NO"],["ok","Clavícula","crepita; duele al mover"]]]
+La prensión te dice la altura de la lesión. ~ Prensión conservada: Erb
+Y si además respira mal, puede estar tomado el frénico. ~ Dificultad respiratoria: nervio frénico
+== Caso | ["caso",["🤲","Bebé de 4.300 g, parto difícil por los hombros. El brazo derecho está pegado al cuerpo, girado hacia adentro. El Moro falta de ese lado. Cierra bien la mano.","¿Qué lesión tiene?"]]
+Grande y con distocia de hombros: tironeo del plexo. ~ Distocia de hombros: plexo braquial
+Cierra la mano: la parte baja está bien. Es Erb. ~ Parálisis de Erb (C5–C6)
+Palpá la clavícula, que se rompe seguido en estos partos. ~ Buscar fractura de clavícula
+La mayoría se recupera sola, con movilización suave. ~ Mayoría: recuperación espontánea
 
 # 🏥 | Cuidados en la sala de partos
 == Los primeros segundos | ["steps",["Calor, secado y estimulación","Mirar respiración, frecuencia y color","Vigoroso: sobre el abdomen de la madre","Sin respirar, FC <100 o cianosis central: reanimar"]]
@@ -120,6 +180,18 @@ Otra trampa: el Apgar no decide si reanimás. No esperes el minuto. ~ No se usa 
 El recién nacido pierde calor unas cuatro veces más que un adulto. ~ Pierde calor 4 veces más que el adulto
 Si lo dejás sobre compresas mojadas, pierde por conducción. ~ Compresas mojadas: conducción ~ Conarem 2022
 El frío le da acidosis, hipoxemia e hipoglucemia. ~ Frío: acidosis, hipoxemia, hipoglucemia
+== Apgar, uno por uno | ["cards",[["🎨","Color"],["💓","Frecuencia cardíaca"],["😖","Gestos al estímulo"],["💪","Tono"],["😮‍💨","Esfuerzo respiratorio"]]]
+Dos puntos es lo mejor de cada uno: rosado, más de cien, llora, se mueve, y respira fuerte. ~ 2 = lo mejor ~ FCM-UNA 2022
+Si a los cinco minutos tiene menos de siete, se repite cada cinco, hasta los veinte. ~ <7 a los 5 min: repetir cada 5 hasta los 20
+¿Por qué no guía la reanimación? Porque la reanimación empieza antes del primer minuto. ~ La reanimación empieza antes del minuto
+== Cuatro formas de enfriarse | ["scale",[["warn","Evaporación","está mojado: secalo"],["warn","Conducción","toca algo frío"],["warn","Convección","corriente de aire"],["warn","Radiación","pared fría cerca"]]]
+Al nacer, la que más pesa es la evaporación. Por eso lo primero es secarlo. ~ Al nacer: evaporación, secar
+Apoyarlo en una balanza helada es conducción. ~ Balanza fría: conducción ~ Conarem 2022
+== Caso | ["caso",["🏥","Nace a término. Al secarlo respira flojo, está blando y el pulso es 80.","¿Esperás el Apgar del minuto?"]]
+No. Menos de cien y sin buen esfuerzo: actuás ya. ~ FC <100 + mal esfuerzo: actuar
+El cordón se corta enseguida. ~ Deprimido: pinzamiento inmediato
+Cuna de calor, vía aérea, y ventilación a presión positiva. ~ Ventilación a presión positiva
+Lo que salva es ventilar, en el primer minuto de vida. ~ Minuto de oro: ventilar
 
 # 💉 | Profilaxis y cuidados en casa
 == Lo que recibe | ["steps",["Ojos: eritromicina 0,5 % o tetraciclina 1 %","Vitamina K1: 0,5–1 mg intramuscular","Hepatitis B: antes del alta si pesa más de 2 kg","Test del piecito, audición y caderas"]]
@@ -138,6 +210,18 @@ La habitación, entre veintidós y veintiséis grados. ~ Habitación: 22–26 °
 Los estornudos no significan resfriado. ~ Estornudos: normales, no es un resfriado ~ Conarem 2024
 Las mamas hinchadas y un sangradito vaginal en las nenas son por hormonas de la mamá. ~ Hipertrofia mamaria y pseudomenstruación: fisiológicas
 El control después del alta es a los dos o tres días. ~ Control: 48 a 72 h del alta ~ Conarem 2023
+== Vitamina K: el porqué | ["steps",["Cruza poco la placenta","El intestino no tiene bacterias que la fabriquen","La leche materna trae poca","Faltan factores II, VII, IX y X","Sangra"]]
+Por eso nacen todos con poca, y se les da a todos. ~ Todos nacen con reserva baja
+La forma clásica sangra entre los dos y siete días: ombligo, intestino, nariz. ~ Clásica: días 2 a 7
+La tardía, de semanas, es la peor: sangra en el cerebro. ~ Tardía: hemorragia intracraneal
+== Alarma en casa | ["scale",[["bad","Fiebre 38 o más","en menor de 28 días: internar"],["bad","No come o duerme de más","sepsis"],["bad","Amarillo hasta las piernas","control ya"],["bad","Ombligo rojo alrededor","onfalitis"]]]
+Fiebre en el primer mes es infección grave hasta que se demuestre lo contrario. ~ <28 días con fiebre: estudio completo
+Explicale esto a la familia antes del alta. Es lo que más salva. ~ Enseñar los signos de alarma
+== Caso | ["caso",["🩸","Bebé de 5 días, nació en la casa con partera. Toma solo pecho. Tiene sangrado del ombligo y materia fecal negra. Está activo.","¿Qué no recibió?"]]
+Nació en la casa: pensá en lo que se da en la maternidad. ~ Parto domiciliario: sin profilaxis
+Sangra al quinto día, y toma pecho: falta vitamina K. ~ Enfermedad hemorrágica clásica
+Dale vitamina K ya, y plasma si el sangrado es grave. ~ Vitamina K ± plasma fresco
+Y aprovechá: hepatitis B, test del piecito y audición. ~ Completar vacuna y tamizajes
 
 # 📏 | Crecimiento: los números
 == El peso | ["bars",[["Nace",1,"×1"],["4 meses",2,"×2"],["1 año",3,"×3"],["2½ años",4,"×4"]]]
@@ -157,6 +241,17 @@ A los dos años ya tiene más del ochenta por ciento del tamaño adulto. ~ 2 añ
 A los tres años están los veinte dientes de leche. ~ 3 años: 20 dientes primarios ~ Conarem 2022
 Cuando empieza a caminar tiene las piernas en paréntesis, y en la edad preescolar se juntan las rodillas: genu valgo. ~ Preescolar: genu valgo y pie plano leve ~ Conarem Sub 2024 y 2026
 Ve veinte treinta a los cuatro años y veinte veinte en edad escolar. ~ 4 años: 20/30 · Escolar: 20/20
+== Leer una curva | ["scale",[["ok","Sigue su carril","crece bien, aunque sea bajo"],["warn","Cruza dos carriles","algo pasa"],["bad","Cae el peso primero","le falta comida"],["bad","Cae la talla sola","hormonas o genes"]]]
+Un solo punto dice poco. Lo que importa es la curva. ~ Importa la tendencia
+Si falta comida, primero cae el peso, después la talla, y la cabeza se salva hasta el final. ~ Orden: peso → talla → cabeza
+Si cae la cabeza primero, el problema está en el cerebro. ~ Cae la cabeza primero: causa cerebral
+== Cuentas de examen | ["steps",["Peso al nacer: 3.300 g","4 meses: 6.600 g","1 año: 9.900 g","2 a 2½ años: 13.200 g"]]
+Hacelo con números, y te queda para siempre. ~ ×2, ×3, ×4
+== Caso | ["caso",["📏","Bebé de 10 días. Nació con 3.200 g y hoy pesa 3.050. Toma pecho, moja seis pañales por día, está activo.","¿Le das fórmula?"]]
+Bajó menos del cinco por ciento, y puede bajar hasta diez. ~ Bajó 4,7 %: normal
+Tiene hasta las dos semanas para recuperarlo. ~ Recupera a las 2 semanas ~ Conarem 2020
+Seis pañales mojados: está tomando bien. ~ 6 pañales: buena ingesta
+Nada de fórmula. Mirás cómo se prende y lo pesás en unos días. ~ Revisar técnica y controlar
 
 # 🚼 | Desarrollo: primer año
 == De 0 a 4 meses | ["time",[["Recién nacido","ve a 20–30 cm, prefiere caras"],["2 meses","sonrisa social"],["4 meses","sostén cefálico, manos a la línea media"]]]
@@ -172,6 +267,17 @@ A los nueve entiende que las cosas existen aunque no las vea. Por eso le gusta e
 == Los 12 meses | ["cards",[["🤏","Pinza"],["🗣️","Primera palabra real"],["🚶","Camina con apoyo o solo"],["👋","Imita gestos"]]]
 Al año hace la pinza fina, imita gestos, dice su primera palabra y camina con apoyo. Eso es normal. ~ 12 meses: pinza, imita, primera palabra, camina con apoyo ~ Conarem 2019
 La mayoría camina solo entre los doce y quince meses. ~ Marcha independiente: 12–15 meses ~ FCM-UNA 2021
+== Alarmas del primer año | ["scale",[["bad","2–3 meses","no sonríe ni sigue con la mirada"],["bad","4 meses","no sostiene la cabeza"],["bad","9 meses","no se sienta"],["bad","12 meses","no balbucea ni señala"],["bad","Cualquier edad","pierde algo que ya hacía"]]]
+La peor de todas es perder algo que ya sabía hacer. ~ Regresión: siempre grave
+En el prematuro usá la edad corregida: restás lo que se adelantó, hasta los dos años. ~ Prematuro: edad corregida hasta los 2 años
+== El orden | ["steps",["Cabeza","Tronco: se sienta","Piernas: gatea y camina","Mano entera","Pinza con dos dedos"]]
+Madura de la cabeza a los pies, y del centro a las manos. ~ Cefalocaudal y proximodistal
+Por eso no puede caminar antes de sentarse. ~ Primero se sienta, después camina
+Si usa una sola mano antes del año, sospechá: la otra puede estar débil. ~ Mano preferida antes del año: hemiparesia
+== Caso | ["caso",["🚼","Nena de 7 meses, nació a las 30 semanas. No se sienta sola. Sostiene la cabeza, sonríe y agarra objetos.","¿Tiene retraso?"]]
+Se adelantó diez semanas: unos dos meses y medio. ~ 30 semanas: 2½ meses menos
+Edad corregida, cuatro meses y medio. ~ Edad corregida: 4½ meses
+A esa edad sostiene la cabeza, y todavía no se sienta. Está bien. ~ Desarrollo normal para su edad corregida
 
 # 🧸 | Desarrollo: de 1 a 5 años
 == El lenguaje | ["bars",[["15 meses",6,"4–6"],["18 meses",15,"10–15"],["2 años",75,"50–100"]]]
@@ -192,6 +298,18 @@ Mojar la cama es habitual hasta los cinco. ~ Enuresis nocturna: habitual hasta l
 Las rabietas son normales, con un pico entre los dos y cuatro años. ~ Pico: 2–4 años
 Pero si duran más de quince minutos, o son más de tres por día, buscá un problema detrás. ~ >15 min o >3/día: buscar causa médica o emocional ~ Conarem 2021
 Y si hay retraso del lenguaje, pensá en audición, autismo, discapacidad intelectual o maltrato. ~ Retraso del lenguaje: puede ser el primer indicador
+== Pasos que se preguntan | ["time",[["15 meses","camina solo"],["18 meses","corre torpe, 10–15 palabras"],["2 años","frases de 2 palabras"],["3 años","triciclo, círculo"],["4 años","salta en un pie, cruz"],["5 años","triángulo, se viste"]]]
+Los dibujos siguen un orden: círculo a los tres, cruz a los cuatro, triángulo a los cinco. ~ Círculo 3 · Cruz 4 · Triángulo 5
+¿Por qué juega al lado, y no con el otro? Porque todavía le cuesta ponerse en su lugar. ~ Preescolar: pensamiento egocéntrico
+== Autismo: qué mirar | ["cards",[["👉","No señala"],["👀","No mira a los ojos"],["📛","No responde a su nombre"],["🔁","Movimientos repetidos"]]]
+A los dieciocho meses tiene que señalar para mostrarte algo. ~ 18 meses: señala para compartir
+El tamizaje se hace a los dieciocho y veinticuatro meses. ~ M-CHAT: 18 y 24 meses
+Y ante cualquier retraso del habla, lo primero es ver si oye. ~ Retraso del lenguaje: audiometría primero
+== Caso | ["caso",["🧸","Varón de 2 años. Dice seis palabras sueltas. Corre bien, entiende órdenes, señala lo que quiere y juega con la hermana.","¿Esperás a los 3 años?"]]
+A los dos años esperás de cincuenta a cien palabras. ~ 24 meses: 50–100 palabras ~ Conarem 2023
+Señala, juega y entiende: no parece autismo. ~ Buen contacto social
+Pero seis palabras es poco. Audiometría y evaluación del lenguaje ahora. ~ Audiometría + fonoaudiología ya
+El «ya va a hablar» hace perder el mejor momento. ~ Intervención temprana
 
 # 🧑 | Adolescencia y Tanner
 == Dos motores | ["cards",[["Adrenarquia","6–8 años: olor y vello tenue"],["Gonadarquia","se prende el eje: LH y FSH"]]]
@@ -206,6 +324,17 @@ La menarquia llega dentro de los tres años de la telarquia, y los primeros cicl
 En el varón, el primer signo es que crece el testículo. No el vello, ni la voz. ~ Primer signo: aumento del tamaño testicular ~ Conarem 2026
 Su estirón es más tarde y más largo: por eso termina más alto. ~ Pico: 9–10 cm/año, Tanner 3–4
 Crecen primero las manos y los pies, y al final el tronco. ~ Orden: distal a proximal
+== Temprana o tardía | ["scale",[["bad","Precoz","mujer <8 · varón <9 años"],["ok","Normal","mujer 8–13 · varón 9–14"],["warn","Tardía","sin signos: mujer 13 · varón 14"]]]
+En la nena, la precoz casi siempre es sin causa. En el varón, buscá una lesión en el cerebro. ~ Varón precoz: buscar causa central
+Una pista: si en el varón el testículo no creció, la hormona viene de otro lado, como la suprarrenal. ~ Vello sin testículo grande: suprarrenal
+== La consulta | ["cards",[["🏠","Hogar"],["🎓","Escuela"],["⚽","Actividades"],["🚬","Drogas"],["❤️","Sexualidad"],["💭","Ánimo"]]]
+Se llama H E A D S S. Empezás por lo fácil, y terminás en lo íntimo. ~ HEADSS: de lo fácil a lo íntimo
+Un rato a solas, siempre, y explicando qué es confidencial y qué no. ~ Tiempo a solas + confidencialidad y sus límites
+== Caso | ["caso",["🧑","Varón de 13 años preocupado porque es el más bajo del curso. Testículos de 5 ml, apenas algo de vello, voz de niño. Su papá creció tarde.","¿Le falta hormona?"]]
+El testículo ya creció: la pubertad empezó. ~ Testículo aumentado: Tanner 2 ~ Conarem 2026
+Su estirón llega en Tanner tres a cuatro. Le falta. ~ Pico: Tanner 3–4
+Y el papá también fue tardío: retraso constitucional. ~ Retraso constitucional
+Lo tranquilizás y lo controlás en seis meses. ~ Control de velocidad de crecimiento
 
 # 🤱 | Lactancia materna
 == Cómo funciona | ["steps",["El bebé succiona","Prolactina: produce la leche","Oxitocina: la hace salir","Mama llena: se frena la producción"]]
@@ -231,6 +360,18 @@ La de la leche materna aparece después, con un bebé que crece bien. ~ Icterici
 == Guardar la leche | ["scale",[["ok","Heladera","48 horas"],["ok","Congelador","hasta 6 meses"],["warn","Descongelada","24 horas"],["bad","Microondas","nunca"]]]
 En la heladera, cuarenta y ocho horas. Congelada, hasta seis meses. ~ Heladera 48 h · Congelada 6 meses ~ Conarem Sub 2025
 Se entibia con agua tibia, nunca en microondas. ~ Nunca en microondas
+== Dos hormonas, dos reflejos | ["scale",[["ok","Prolactina","PRODUCE: sube con la succión y de noche"],["ok","Oxitocina","EXPULSA: se frena con dolor y estrés"],["bad","Factor inhibidor","pecho lleno = produce menos"]]]
+Por eso el pecho que no se vacía, se apaga. ~ Pecho lleno: baja la producción
+Y si la mamá está dolorida o asustada, hay leche, pero no baja. ~ Estrés: frena la oxitocina
+La toma de la noche importa: ahí hay más prolactina. ~ Toma nocturna: más prolactina
+== ¿Congestión, mastitis o absceso? | ["scale",[["ok","Congestión","los dos pechos, sin fiebre: vaciar"],["warn","Mastitis","una cuña roja + fiebre: antibiótico y SEGUIR"],["bad","Absceso","bulto blando: drenar"]]]
+El germen de la mastitis es el estafilococo dorado. ~ Mastitis: S. aureus
+Si deja de dar pecho, empeora: la leche estancada alimenta la infección. ~ Suspender empeora: estasis
+== Caso | ["caso",["🤱","Mamá a las tres semanas del parto. Fiebre de 38,8 y una zona roja, dura y en cuña en el pecho derecho. Una vecina le dijo que deje de amamantar.","¿Tiene razón la vecina?"]]
+Una zona en cuña, con fiebre: mastitis. ~ Mastitis
+Antibiótico por boca, y sigue dando de los dos pechos. ~ Antibiótico oral + seguir amamantando
+La leche no le hace daño al bebé. ~ Segura para el bebé
+Si en dos días no mejora, ecografía para buscar un absceso. ~ Sin mejoría en 48 h: ecografía
 
 # 🍼 | Fórmulas y otras leches
 == La fórmula | ["cards",[["67","kcal por dl"],["140–200","ml/kg por día"],["2 h","fuera de la heladera"],["24 h","una vez preparada"]]]
@@ -246,6 +387,18 @@ La leche entera de vaca, recién desde los doce meses. ~ Leche entera de vaca: d
 La de cabra tiene poco ácido fólico y da anemia. ~ Cabra: poco folato, anemia
 La leche materna tiene poca vitamina D, por eso se suplementa desde los primeros días. ~ Leche materna: escasa en vitamina D ~ Conarem Sub 2025
 Ojo con la dosis: el cursillo pone seiscientas unidades para lactantes, pero en el menor de un año son cuatrocientas. Seiscientas es desde el año. ~ 📝 Nota: <1 año, 400 UI/día; desde el año, 600. El PDF dice 600 para lactantes
+== Alergia o intolerancia | ["scale",[["bad","Alergia a la PROTEÍNA","sangre, ronchas, vómitos; bebé chico"],["warn","Intolerancia a la LACTOSA","gases y diarrea ácida; niño mayor"]]]
+No son lo mismo: una es defensa, la otra es una enzima que falta. ~ Alergia: inmune · Intolerancia: enzima
+La fórmula sin lactosa no sirve para la alergia: la proteína sigue ahí. ~ Sin lactosa no sirve en la alergia
+La de cabra tampoco: sus proteínas se parecen mucho a las de vaca. ~ Leche de cabra: reacción cruzada
+== ¿Por qué no leche de vaca antes del año? | ["cards",[["🩸","Poco hierro"],["🧂","Mucha sal y proteína"],["💧","Hace sangrar el intestino"]]]
+Trae poco hierro, y encima provoca pequeñas pérdidas de sangre. Resultado: anemia. ~ Anemia ferropénica
+Y carga al riñón, que es inmaduro. ~ Sobrecarga de solutos al riñón
+== Caso | ["caso",["🍼","Bebé de 2 meses con fórmula común. Hilos de sangre en la materia fecal y eccema. Crece bien. Una tía aconseja leche de soja.","¿Qué fórmula?"]]
+Sangre y eccema a los dos meses: alergia a la proteína de vaca. ~ Alergia a la proteína de leche de vaca
+Extensamente hidrolizada: la proteína va tan cortada que la defensa no la reconoce. ~ Extensamente hidrolizada
+La soja se guarda para la galactosemia. Muchos alérgicos chicos también reaccionan a ella. ~ Soja: no es la primera opción
+Si tomara pecho, no lo suspendés: la mamá deja los lácteos. ~ Con pecho: dieta materna sin lácteos
 
 # 🥣 | Alimentación complementaria
 == Por qué a los 6 meses | ["cards",[["🥛","La leche sola ya no alcanza"],["🪑","Se sienta con apoyo"],["👅","Se va el reflejo de extrusión"],["🫘","Riñón e intestino maduros"]]]
@@ -269,4 +422,17 @@ Verduras de todos los colores, y sin pantallas en la mesa. ~ Verduras cocidas de
 Hasta los dos años se mide acostado. Desde los dos, de pie. ~ Desde los 2 años: talla de pie ~ FCM-UNA 2026
 De dos a cinco años se usa peso para la talla, y desde los seis, índice de masa corporal. ~ 2–5: peso/talla · ≥6: IMC/edad ~ FCM-UNA 2026
 En los vegetarianos vigilá hierro y vitamina B doce: el hierro vegetal se absorbe menos. ~ Vegetarianos: hierro (menos biodisponible), B12, zinc, calcio ~ Conarem Sub 2026
+== El hierro es el protagonista | ["steps",["Nace con reserva para unos 6 meses","La leche materna trae poco","A los 6 meses se acaba","Carne desde el principio"]]
+Por eso la carne va desde las primeras comidas, y no al final. ~ Carne desde el inicio ~ Conarem 2026
+El hierro de la carne se absorbe mejor. El de la lenteja necesita vitamina C al lado. ~ Hierro vegetal: con vitamina C
+El té y la leche con la comida lo bloquean. ~ Té y leche: frenan la absorción
+== Lo que no se da | ["scale",[["bad","Miel","antes del año: botulismo"],["bad","Sal y azúcar","antes del año"],["bad","Uva entera, maní, salchicha en rodaja","se ahoga"],["ok","Huevo y pescado","desde los 6 meses, no hace falta esperar"]]]
+La miel puede traer esporas de botulismo, y el intestino del bebé las deja crecer. ~ Miel <1 año: botulismo
+Retrasar huevo o pescado no evita la alergia. ~ Retrasar alérgenos no protege
+== Peso y talla: ¿aguda o crónica? | ["scale",[["bad","Bajo peso para la TALLA","aguda: flaco"],["warn","Baja talla para la EDAD","crónica: bajito"],["warn","Bajo peso para la EDAD","mezcla las dos"]]]
+Flaco es de ahora. Bajito es de hace mucho. ~ Peso/talla: aguda · Talla/edad: crónica
+== Caso | ["caso",["🥣","Nena de 11 meses, pálida. Toma casi solo leche de vaca y come sopa aguada. Hemoglobina 8,5.","¿Qué cambiás?"]]
+Leche de vaca antes del año y poca carne: falta hierro. ~ Anemia ferropénica
+Hierro por boca, lejos de la leche. ~ Hierro oral, separado de la leche
+Sopa no: puré espeso con carne, más de cuatro cucharadas por comida. ~ Puré espeso con carne ~ FCM-UNA 2024
 Con esto cerramos la semana dos. ¡Muy bien, doc!

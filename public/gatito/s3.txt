@@ -37,6 +37,17 @@ Natalidad es por mil habitantes, y fertilidad, por mil mujeres de quince a cuare
 Directa: la causa es obstétrica, o el tratamiento, u omisiones. ~ Directa: complicación obstétrica o su tratamiento ~ Conarem 2021
 Indirecta: tenía una enfermedad que el embarazo agravó. ~ Indirecta: enfermedad agravada por el embarazo
 No materna: un accidente, por ejemplo. ~ No materna: accidental o incidental
+== La fórmula obstétrica | ["cards",[["G","Gestas: todos los embarazos"],["P","Partos vaginales"],["C","Cesáreas"],["A","Abortos"]]]
+Gestas cuenta todos los embarazos, también el actual y los que se perdieron. ~ Gestas: incluye el actual y los abortos
+Un embarazo de mellizos es una sola gesta y un solo parto. ~ Mellizos: 1 gesta, 1 parto
+Fecha probable, regla de Naegele: a la última regla le sumás siete días y le restás tres meses. ~ Naegele: FUM + 7 días − 3 meses
+== ¿Por qué cambian los denominadores? | ["scale",[["ok","Neonatal e infantil","solo puede morir quien nació vivo"],["warn","Fetal y perinatal","hay que contar también a los óbitos"],["bad","Materna","por 100.000 nacidos vivos"]]]
+Preguntate quién estaba en riesgo. Ese es el denominador. ~ Denominador = quién estaba en riesgo
+La materna va por cien mil, porque por suerte es más rara. ~ Materna: ×100.000 nacidos vivos
+== Caso | ["caso",["📖","Embarazada de 30 años con estenosis mitral desde chica. A las 32 semanas hace edema agudo de pulmón y fallece.","¿Muerte directa o indirecta?"]]
+La enfermedad estaba antes, y el embarazo la empeoró. ~ Enfermedad previa agravada
+Indirecta. ~ Muerte materna indirecta
+Si hubiera sido una hemorragia del parto, directa. Un choque de autos, no materna. ~ Hemorragia: directa ~ Conarem 2021
 
 # 🧍‍♀️ | Pared abdominal y periné
 == La pared | ["layers",["Piel: líneas de Langer transversales","Camper: grasa","Scarpa: membranosa","Aponeurosis y músculos rectos","Peritoneo"]]
@@ -56,6 +67,18 @@ El diafragma pélvico es el elevador del ano más el coccígeo. ~ Diafragma pél
 El elevador tiene tres partes: pubococcígeo, puborrectal e iliococcígeo. ~ Pubococcígeo, puborrectal, iliococcígeo ~ Conarem Sub 2023 y 2025
 El esfínter urogenital también son tres: uretral, uretrovaginal y compresor de la uretra. ~ Uretral + uretrovaginal + compresor de la uretra ~ Conarem Sub 2024
 El cuerpo perineal es lo que se corta en la episiotomía. ~ Episiotomía: corta el cuerpo perineal
+== Los nervios de la pared | ["cards",[["T10","ombligo"],["L1","iliohipogástrico e ilioinguinal"],["🔪","Se atrapan en el costado del Pfannenstiel"],["🔥","Dolor quemante después"]]]
+Si después de una cesárea duele un punto del costado, como quemazón, es un nervio atrapado. ~ Dolor en la esquina de la herida: nervio atrapado
+Por eso no se alarga la incisión mucho más allá del recto. ~ No extender la incisión muy lateral
+== El nervio pudendo | ["steps",["Sale de S2, S3 y S4","Rodea la espina ciática","Da sensibilidad al periné","Ahí se bloquea"]]
+Para encontrarlo, tocás la espina ciática por la vagina. ~ Reparo: espina ciática
+Alivia el periné, pero no la contracción: esa entra más arriba. ~ Bloqueo pudendo: no quita el dolor de la contracción
+== Episiotomía y desgarros | ["scale",[["ok","Grado 1","piel y mucosa"],["warn","Grado 2","músculos del periné"],["bad","Grado 3","esfínter anal"],["bad","Grado 4","mucosa del recto"]]]
+El grado es hasta dónde llega. El tres toca el esfínter, y puede dejar incontinencia. ~ Grado 3: esfínter anal
+== Caso | ["caso",["💉","Primeriza con epidural para el parto, sin dolor, nivel sensitivo en el ombligo. De golpe hay que hacerle una cesárea.","¿Alcanza con esa anestesia?"]]
+El ombligo es T diez: sirve para el parto vaginal. ~ T10: alcanza para parto vaginal
+En la cesárea se toca el peritoneo, y eso duele más arriba. ~ Peritoneo: necesita más altura
+Hay que subirla hasta T cuatro, a la altura de los pezones. ~ Cesárea: T4 (pezones)
 
 # 🌸 | Útero, trompas y ovarios
 == El conjunto | ["uterus","anat"]
@@ -77,6 +100,19 @@ El diámetro interespinoso es el más chico: diez centímetros o un poco más. ~
 Las espinas ciáticas marcan la estación cero. ~ Espinas isquiáticas: estación 0
 Las ramas del pubis forman un ángulo de noventa a cien grados. ~ Ángulo subpúbico: 90–100° ~ FCM-UNA 2021 y 2022
 La cabeza está encajada cuando el biparietal pasa el estrecho superior. ~ Encajamiento: biparietal pasa el estrecho superior
+== Agua debajo del puente | ["steps",["La arteria uterina cruza","Por ENCIMA del uréter","A unos 2 cm del cuello","Ahí se lesiona en la histerectomía"]]
+Agua debajo del puente: el uréter lleva la orina, y pasa por debajo de la arteria. ~ Uréter por debajo de la arteria uterina
+El otro lugar peligroso es el infundibulopélvico, donde van los vasos del ovario. ~ Otro riesgo: ligamento infundibulopélvico
+Por eso, antes de ligar, se busca el uréter. ~ Identificar el uréter antes de ligar
+== ¿Por qué el istmo importa? | ["scale",[["ok","Sin embarazo","una franja chiquita"],["ok","Al final del embarazo","segmento uterino inferior"],["warn","Ahí","se hace la cesárea"]]]
+En el embarazo el istmo se estira, y se vuelve el segmento inferior. ~ Istmo → segmento uterino inferior
+Es fino y sangra poco: por eso se corta ahí. ~ Segmento: menos sangrado y mejor cicatriz
+== Los conjugados | ["cards",[["11 cm","Verdadero: anatómico"],["≥10 cm","Obstétrico: el que importa"],["≥11,5 cm","Diagonal: el que TOCÁS"]]]
+Tocás el diagonal, le restás uno y medio a dos, y tenés el obstétrico. ~ Obstétrico = diagonal − 1,5 a 2 cm
+== Caso | ["caso",["🌸","Operada de histerectomía hace dos días. Dolor en la fosa lumbar derecha y fiebre. En la eco, el riñón derecho está dilatado.","¿Qué pasó?"]]
+Dolor lumbar y riñón dilatado después de sacar el útero: uréter ligado. ~ Lesión ureteral
+¿Dónde? Donde la arteria uterina lo cruza por encima. ~ Cruce con la arteria uterina
+Urotomografía, y liberarlo o derivarlo. ~ UroTC + reparación
 
 # 🧬 | Cómo se forma
 == Dos conductos | ["scale",[["ok","Müller (paramesonéfrico)","trompas, útero, vagina superior"],["warn","Wolff (mesonéfrico)","vías urinarias al inicio, genital masculino"]]]
@@ -92,6 +128,16 @@ Las células de Sertoli producen la hormona antimülleriana, que borra los condu
 == Turner y Klinefelter | ["scale",[["warn","Turner, 45,X","talla baja, coartación, válvula bicúspide, falla ovárica"],["warn","Klinefelter, 47,XXY","alto, ginecomastia, testículos chicos y firmes"]]]
 Turner: mujer de talla baja, con coartación o aorta bicúspide, y ovarios que no funcionan. ~ Turner: talla baja, coartación, insuficiencia ovárica
 Klinefelter: varón alto, con ginecomastia y testículos chicos y firmes. ~ Klinefelter: alto, ginecomastia, testículos pequeños ~ Conarem 2021
+== Si falta una pieza | ["scale",[["ok","Sin SRY","camino femenino: es el de fábrica"],["bad","SRY pero sin antimülleriana","varón con útero"],["bad","SRY pero sin receptor de andrógeno","aspecto de mujer, sin útero"]]]
+El camino femenino es el que sale solo, si nadie da otra orden. ~ Sin SRY: desarrollo femenino
+Sertoli borra lo femenino. Leydig, con testosterona, construye lo masculino. ~ Sertoli: borra Müller · Leydig: desarrolla Wolff
+La testosterona se convierte en dihidrotestosterona, que forma el pene y el escroto. ~ DHT: genitales externos masculinos
+== Rokitansky o insensibilidad | ["scale",[["ok","Rokitansky: 46,XX","vello normal, ovarios, sin útero"],["warn","Insensibilidad: 46,XY","casi sin vello, testículos, sin útero"]]]
+Las dos tienen mamas y no menstrúan. El vello del pubis te las separa. ~ Diferencia rápida: vello púbico
+== Caso | ["caso",["🧬","Chica de 17 años que nunca menstruó. Mamas bien desarrolladas, vello normal, vagina corta. En la eco hay ovarios, pero no se ve el útero.","¿Qué más le estudiás?"]]
+Tiene mamas, entonces tiene estrógenos: los ovarios funcionan. ~ Mamas presentes: ovario funciona
+Vello normal, sin útero: Rokitansky. ~ Rokitansky (46,XX)
+Y mirale los riñones, porque se forman al mismo tiempo. ~ Estudiar vía urinaria
 
 # 🔀 | Malformaciones de Müller
 == Himen y clítoris | ["cards",[["Himen imperforado","no se canaliza la placa vaginal"],["Clítoris bífido","con extrofia vesical"]]]
@@ -119,6 +165,17 @@ El tabicado se arregla fácil: se corta el tabique por histeroscopia. ~ Tabicado
 == DES y otras | ["cards",[["T","útero en T por dietilestilbestrol"],["🎗️","Adenocarcinoma de células claras"],["Morgagni","hidátide: quiste benigno de la trompa"]]]
 Las hijas de madres que tomaron dietilestilbestrol tienen útero en T y más riesgo de adenocarcinoma de células claras de vagina. ~ DES: útero en T, adenocarcinoma de células claras
 La torsión es cuando el útero gira más de ciento ochenta grados. ~ Torsión uterina: >180°
+== Tres errores posibles | ["steps",["No se formó: agenesia, unicorne","Se formó y no se unió: didelfo, bicorne","Se unió y no se borró la pared: tabicado"]]
+Las clases no se memorizan: se razonan con estos tres pasos. ~ Formarse → unirse → borrar el tabique
+El tabicado es el que más abortos da, porque el tabique tiene poca sangre. ~ Tabicado: el de peor pronóstico para abortos
+Y es el más fácil de arreglar. ~ Se resuelve por histeroscopia
+En el bicorne, en cambio, casi nunca se opera. ~ Bicorne: rara vez se opera
+== Himen imperforado | ["steps",["No sale la sangre","Dolor cada mes, sin menstruación","Bulto azulado en el introito","Corte en cruz y drenaje"]]
+Es dolor de todos los meses, en una chica que «nunca menstruó». ~ Dolor cíclico + amenorrea primaria
+== Caso | ["caso",["🔀","Mujer de 29 años con tres abortos en el primer y segundo trimestre. La eco 3D muestra el fondo del útero liso por fuera y una pared en el medio.","¿Bicorne o tabicado?"]]
+Fondo liso por fuera: tabicado. ~ Fondo externo normal: tabicado
+El embrión se implanta en una pared con poca sangre, y se pierde. ~ Tabique mal irrigado: aborto
+Histeroscopia, y se corta el tabique. ~ Resección histeroscópica
 
 # 🤰 | Embarazo: útero, mamas y piel
 == El útero | ["bars",[["Sin embarazo",70,"70 g"],["Al término",1100,"1.100 g"]]]
@@ -138,6 +195,18 @@ El tamaño de la mama no predice cuánta leche va a tener. ~ Tamaño de mama: no
 El cloasma son manchas en la cara. ~ Cloasma o melasma: cara ~ FCM-UNA 2021
 La línea nigra es en el abdomen. ~ Línea nigra: línea alba oscura
 Las arañitas y las palmas rojas son por estrógenos, y se van. ~ Telangiectasias y eritema palmar: estrógenos
+== ¿Por qué no se desangra? | ["steps",["Sale la placenta","Quedan los vasos abiertos","El músculo se contrae","Las fibras aprietan los vasos: ligaduras vivas"]]
+Las llaman ligaduras vivas: el propio músculo ata los vasos. ~ Capa media: «ligaduras vivas» ~ Conarem Sub 2021
+Si el útero no se contrae, sangra a chorros. Es la atonía, la causa más común de hemorragia posparto. ~ Atonía: 1.ª causa de hemorragia posparto
+Por eso, lo primero es masaje y oxitocina. ~ Masaje uterino + oxitocina
+== El relevo | ["time",[["Semanas 1–7","manda el cuerpo lúteo"],["Semanas 7–10","se pasan la posta"],["Desde la 10","manda la placenta"]]]
+La h C G mantiene vivo al cuerpo lúteo hasta que la placenta puede sola. ~ hCG: sostiene el cuerpo lúteo
+== Altura del útero | ["scale",[["ok","12 semanas","asoma en el pubis"],["ok","20 semanas","ombligo"],["ok","20 a 34 semanas","centímetros = semanas"]]]
+Si mide mucho más o mucho menos, pedí eco. ~ Diferencia >3 cm: ecografía
+== Caso | ["caso",["🤰","Embarazada de 8 semanas. Le sacan de urgencia un ovario torcido, y ahí estaba el cuerpo lúteo.","¿Qué le tenés que dar?"]]
+A las ocho semanas la placenta recién está tomando la posta. ~ Semana 8: relevo incompleto
+Progesterona, hasta la semana diez. ~ Progesterona hasta la semana 10
+Si fuera en la semana catorce, no haría falta. ~ Después de la 10: no necesaria
 
 # ⚖️ | Embarazo: metabolismo
 == Peso y agua | ["cards",[["12,5 kg","aumento promedio"],["6,5 L","agua extra"],["+20 %","metabolismo basal"]]]
@@ -152,6 +221,19 @@ Los lípidos suben por la resistencia a la insulina y los estrógenos. ~ Hiperli
 Fuera del embarazo, la leptina viene del tejido adiposo. ~ Leptina: tejido adiposo ~ Conarem 2020
 En la embarazada llega al máximo en el segundo trimestre. ~ Leptina: pico en el 2.º trimestre ~ Conarem Sub 2021 y 2022
 La adiponectina se relaciona con la energía y el crecimiento del feto. ~ Adiponectina: lípidos y crecimiento fetal ~ Conarem 2021
+== Ayuno acelerado | ["steps",["La placenta fabrica lactógeno","La insulina de la madre rinde menos","Queda azúcar para el bebé","La madre quema grasa","En ayunas: cetonas"]]
+El bebé se lleva la glucosa todo el tiempo, también de noche. Por eso la mamá amanece con el azúcar baja. ~ Feto consume glucosa: ayuno bajo
+La glucosa cruza la placenta. La insulina de la madre, no. ~ Glucosa cruza · Insulina no
+Entonces, si la mamá tiene azúcar alta, el bebé fabrica su propia insulina y crece de más. ~ Hiperinsulinismo fetal: macrosomía
+== Diabetes gestacional | ["time",[["24–28 semanas","se busca: máxima resistencia"],["Al nacer","se va la placenta, baja la resistencia"],["6–12 semanas después","se repite la prueba"]]]
+¿Por qué se busca a las veinticuatro a veintiocho? Porque ahí la resistencia ya es fuerte. ~ Tamizaje: 24–28 semanas
+Y al salir la placenta, la insulina se necesita mucho menos. ~ Posparto: baja de golpe la necesidad de insulina
+== ¿Cuánto subir? | ["scale",[["warn","Bajo peso","12,5 a 18 kg"],["ok","Normal","11,5 a 16 kg"],["warn","Sobrepeso","7 a 11,5 kg"],["bad","Obesidad","5 a 9 kg"]]]
+Depende de con cuánto empezó. ~ Según el IMC previo
+== Caso | ["caso",["⚖️","Bebé de 4.500 g, hijo de madre con diabetes mal controlada. A la hora de vida está tembloroso y dormido.","¿Qué le medís?"]]
+La glucosa. Adentro fabricaba mucha insulina, por el azúcar de la mamá. ~ Hiperinsulinismo fetal
+Le cortaron el azúcar con el cordón, pero la insulina sigue alta. ~ Hipoglucemia neonatal
+Pecho temprano, y glucosa si está bajo. ~ Alimentar pronto; glucosa IV si hace falta
 
 # 🩸 | Embarazo: sangre y defensas
 == Volumen | ["cards",[["⬆️⬆️","Plasma: sube mucho"],["⬆️","Glóbulos rojos: suben menos"],["=","Sangre más diluida"]]]
@@ -169,6 +251,18 @@ Suben todos los factores, menos el once y el trece. ~ No suben: XI y XIII
 No te asustes con quince mil leucocitos, ni con veinticinco mil en el parto. ~ Leucocitos: hasta 15.000; en el parto, 25.000
 La inmunidad cambia de T H uno a T H dos, para tolerar al bebé. ~ Cambio de Th1 a Th2
 La I g G cruza la placenta en el tercer trimestre. ~ IgG al feto: 3.er trimestre
+== ¿Para qué tanta sangre? | ["cards",[["🤰","Alimentar la placenta"],["🛏️","Aguantar boca arriba"],["🩸","Tolerar el sangrado del parto"]]]
+En un parto vaginal se pierde cerca de medio litro. En una cesárea, un litro. ~ Parto ≈500 mL · Cesárea ≈1.000 mL
+La embarazada lo tolera, y ahí está la trampa. ~ Tolera pérdidas grandes
+Puede perder mucha sangre con la presión todavía normal. Mirá el pulso primero. ~ La taquicardia avisa antes que la presión
+== Coágulos: el riesgo | ["scale",[["bad","Estasis","el útero aprieta la cava"],["bad","Sangre espesa de factores","fibrinógeno alto"],["bad","Vasos lastimados","el parto"]]]
+Las tres cosas de Virchow, juntas. ~ Tríada de Virchow completa
+El riesgo mayor es el puerperio, y más si hubo cesárea. ~ Máximo riesgo: puerperio
+Un fibrinógeno de doscientos, normal en otra persona, en una hemorragia obstétrica es muy malo. ~ Fibrinógeno <200 en hemorragia: grave
+== Caso | ["caso",["🩸","Embarazada de 30 semanas, sin síntomas. Hemoglobina 11,2, leucocitos 13.500, sin fiebre. Está asustada con el resultado.","¿Anemia e infección?"]]
+Once coma dos: está por encima de once. Es dilución. ~ Hb ≥11: normal, hemodilución
+Trece mil quinientos leucocitos: normal en el embarazo. ~ Leucocitos hasta 15.000: normal
+La tranquilizás, y seguís con el hierro de siempre. ~ Continuar hierro preventivo
 
 # ❤️ | Embarazo: corazón y pulmón
 == El corazón | ["heart",{"hi":["lv"]}]
@@ -183,6 +277,18 @@ De costado se alivia. Esa misma compresión da várices, hemorroides, edema y ri
 == El pulmón | ["scale",[["bad","Bajan","capacidad residual funcional, volumen residual"],["ok","Suben","volumen corriente, ventilación por minuto, consumo de O₂ 20 %"],["warn","Igual","frecuencia respiratoria"]]]
 El diafragma sube y queda menos aire de reserva. ~ Baja la capacidad residual funcional
 Respira más hondo, no más rápido. ~ Sube el volumen corriente, la frecuencia no cambia
+== Un corazón a mil | ["time",[["Primer trimestre","ya empieza a subir"],["28–32 semanas","casi al máximo"],["Trabajo de parto","sube más"],["Justo después del parto","el PICO"]]]
+Al salir el bebé, el útero se contrae y manda su sangre al corazón de golpe. ~ Posparto inmediato: autotransfusión
+Por eso la cardiópata se descompensa ahí, cuando todos festejan. ~ Cardiópata: mayor riesgo en el posparto inmediato
+== ¿Normal o enfermedad? | ["scale",[["ok","Normal","soplo sistólico suave, tercer ruido, edema"],["bad","Enfermedad","soplo DIASTÓLICO"],["bad","Enfermedad","disnea en reposo, síncope, dolor"]]]
+Un soplo sistólico es casi la regla. Uno diastólico se estudia. ~ Diastólico: siempre estudiar
+== El aire | ["steps",["La progesterona la hace respirar hondo","Baja el dióxido de carbono","Alcalosis respiratoria leve","El bicarbonato baja para compensar"]]
+La sensación de falta de aire es frecuente, y es por la progesterona. ~ Disnea fisiológica: progesterona
+Un dióxido de carbono de cuarenta, normal en vos, en una asmática embarazada es alarma. ~ PaCO₂ 40 en embarazada con asma: se agota
+== Caso | ["caso",["🛌","Embarazada de 36 semanas, acostada boca arriba para la eco. Se pone pálida, transpira y dice que se desmaya. Presión 80/50.","¿Qué hacés?"]]
+Acostada boca arriba, el útero le aplasta la cava. ~ Compresión de la vena cava
+Ponela de costado, a la izquierda. Se le pasa en segundos. ~ Decúbito lateral izquierdo
+Y en una reanimación, corré el útero a la izquierda. ~ En el paro: desplazar el útero a la izquierda
 
 # 🫘 | Embarazo: riñón, hígado y digestivo
 == Riñón | ["bars",[["No embarazada",0.7,"0,7"],["Embarazada",0.5,"0,5"],["Sospechar",0.9,"0,9"]]]
@@ -198,6 +304,18 @@ La progesterona vuelve lenta a la vesícula, y se forman cálculos de colesterol
 == Hígado | ["scale",[["ok","Sube","fosfatasa alcalina: el doble"],["warn","Baja un poco","AST, ALT, GGT, bilirrubina"],["warn","Baja","albúmina sérica"]]]
 La fosfatasa alcalina se duplica, y es normal. ~ Fosfatasa alcalina: ×2, normal
 Las transaminasas no suben. Si están altas, buscá una causa. ~ AST y ALT: algo más bajas
+== Orina quieta | ["steps",["Uréteres dilatados y lentos","La orina se estanca","Suben las bacterias","Pielonefritis"]]
+Por eso, en la embarazada, una bacteriuria se trata aunque no tenga síntomas. ~ Bacteriuria asintomática: SIEMPRE tratar
+Si no la tratás, una de cada cuatro puede terminar en pielonefritis. ~ Sin tratar: ≈25 % pielonefritis
+Un poco de azúcar en la orina puede ser normal, porque el riñón filtra de más. ~ Glucosuria leve: puede ser fisiológica
+== Hígado que sí preocupa | ["scale",[["bad","Transaminasas altas + plaquetas bajas","HELLP"],["warn","Picazón en palmas, bilis alta","colestasis"],["bad","Azúcar baja y coagulación mala","hígado graso agudo"]]]
+La fosfatasa alta viene de la placenta: no asusta. Las transaminasas altas, sí. ~ Fosfatasa: placenta · AST y ALT altas: patología
+== El apéndice se muda | ["cards",[["⬆️","Sube con el útero"],["😖","Duele más arriba"],["🔪","Se opera igual"]]]
+Los leucocitos altos no te ayudan, porque ya los tiene. ~ Leucocitosis: poco útil
+== Caso | ["caso",["🫘","Embarazada de 28 semanas, presión 150/95. Creatinina 0,9. El laboratorio la informa como normal.","¿Está bien ese riñón?"]]
+En el embarazo lo normal es cero coma cinco. ~ Normal: 0,5 ~ Conarem 2025
+Cero coma nueve es casi el doble. ~ 0,9: casi el doble de lo esperado
+Con esa presión, buscá preeclampsia: proteínas en orina, plaquetas y transaminasas. ~ HTA + creatinina alta: preeclampsia
 
 # 🦋 | Embarazo: hormonas
 == Hipófisis | ["bars",[["Antes",1,"normal"],["Embarazo",2.35,"+135 %"]]]
@@ -214,4 +332,17 @@ El cortisol sube porque dura más en la sangre, no porque se produzca más. ~ Co
 == Lo demás | ["cards",[["🧍‍♀️","Lordosis progresiva"],["👁️","Baja la presión intraocular"],["😴","Duerme peor"]]]
 La lordosis compensa el peso de la panza. ~ Lordosis: compensa el peso
 Baja la presión del ojo, y el sueño empeora desde las doce semanas hasta dos meses después del parto. ~ Menos presión intraocular; peor sueño
+== ¿Quién fabrica qué? | ["scale",[["ok","hCG","sostiene el cuerpo lúteo; pico 8–10 semanas"],["ok","Progesterona","relaja el útero"],["ok","Lactógeno placentario","resistencia a la insulina"],["ok","Estriol","necesita al feto y a la placenta"]]]
+El pico de la h C G coincide con las peores náuseas y con la tiroides estimulada. ~ Pico de hCG: 8–10 semanas; náuseas
+¿Por qué no sale leche en el embarazo, si hay tanta prolactina? Porque el estrógeno y la progesterona la frenan. ~ Estrógeno y progesterona frenan la leche
+Sale la placenta, caen las dos, y baja la leche. ~ Sale la placenta: empieza la lactogénesis
+Si queda un pedazo de placenta, la leche puede no venir. ~ Retención de restos: falla la bajada
+== Tiroides en apuros | ["scale",[["ok","TSH algo baja, sin bocio","por hCG: normal"],["bad","TSH baja + bocio + ojos","Graves"],["warn","Hipotiroidea embarazada","necesita MÁS levotiroxina"]]]
+La hipotiroidea tiene que subir la dosis apenas sabe que está embarazada, cerca de un tercio. ~ Levotiroxina: subir ≈30 %
+El cerebro del bebé depende de esa hormona. ~ Cerebro fetal: depende de la T4 materna
+== Caso | ["caso",["🦋","Hace seis meses tuvo un parto con hemorragia grave. No tuvo leche, no volvió a menstruar, está cansada y con frío.","¿Qué se dañó?"]]
+La hipófisis creció más del doble, pero su riego no creció igual. ~ Hipófisis grande, riego justo
+Con la hemorragia, se infartó: síndrome de Sheehan. ~ Síndrome de Sheehan
+Sin prolactina no hay leche. Sin gonadotrofinas no hay regla. Sin T S H, frío. ~ Fallan prolactina, FSH/LH, TSH, ACTH
+Primero reponés el cortisol, y después la tiroides. ~ Primero corticoide, después levotiroxina
 Con esto cerramos la semana tres. ¡Bien ahí, doc!

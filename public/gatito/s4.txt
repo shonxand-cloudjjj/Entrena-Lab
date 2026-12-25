@@ -30,6 +30,18 @@ Lo de afuera se reparte en intersticio, quince por ciento, y plasma, apenas cinc
 == Quién vive dónde | ["scale",[["ok","Afuera","sodio, cloro, bicarbonato"],["warn","Adentro","potasio, magnesio, fosfato, proteínas"]]]
 Afuera manda el sodio. Adentro, el potasio, el magnesio y el fosfato. ~ Extracelular: Na⁺ · Intracelular: K⁺, Mg²⁺, fosfato
 La osmolalidad depende de sodio, glucosa y urea. Normal: doscientos noventa a trescientos diez. ~ Osmolalidad: Na⁺, glucosa y urea; 290–310 mOsm
+== El agua sigue a la sal | ["steps",["Suero salado: queda AFUERA","Un cuarto va al plasma","Suero glucosado: es agua","Se reparte por todos lados","Casi nada queda en las venas"]]
+Si querés levantar la presión, usá sal, no agua. ~ Reanimar: cristaloide isotónico
+De un litro de suero fisiológico, en la vena quedan unos doscientos cincuenta. ~ 1 L fisiológico ≈ 250 mL en plasma
+De un litro de glucosado, apenas unos ochenta. ~ 1 L glucosado ≈ 80 mL en plasma
+== Cuenta rápida | ["cards",[["42 L","agua total: 70 kg"],["28 L","dentro de la célula"],["14 L","afuera"],["3,5 L","plasma"]]]
+Varón de setenta kilos: sesenta por ciento es agua. Cuarenta y dos litros. ~ 70 kg × 0,6 = 42 L
+Osmolalidad: dos veces el sodio, más glucosa sobre dieciocho, más urea sobre seis. ~ Osm = 2×Na + glucosa/18 + urea/6
+La urea entra y sale de la célula: sube el número, pero no mueve agua. ~ Urea: osmol inefectivo
+== Caso | ["caso",["💧","Hombre de 70 kg con vómitos hace tres días. Presión 85/50, pulso 125. El interno indica dos litros de glucosado al 5 %.","¿Está bien?"]]
+Glucosado es agua: se mete en las células, y la presión no sube. ~ Glucosado: no expande
+Le va a bajar el sodio, además. ~ Riesgo: hiponatremia
+Cristaloide isotónico: fisiológico o Ringer lactato. ~ Fisiológico o Ringer lactato
 
 # ⚖️ | Volumen: falta o sobra
 == Lo que se pierde por día | ["bars",[["Orina",1000,"800–1.200 ml"],["Insensibles",600,"600 ml"],["Heces",250,"250 ml"]]]
@@ -46,6 +58,18 @@ Cuidado: el sodio en sangre no te dice cuánto volumen hay. ~ El sodio sérico n
 Antes de operar se corrige el déficit con cristaloide isotónico. ~ Preoperatorio: cristaloide isotónico
 Durante la cirugía, quinientos a mil por hora. No hace falta albúmina. ~ Intraoperatorio: 500–1.000 ml/h, sin albúmina
 ¿Va bien? Miralo en los signos vitales, la diuresis y el déficit de base. ~ Guiar con signos vitales, diuresis y déficit de base
+== El mantenimiento | ["steps",["Primeros 10 kg: 4 ml por kilo por hora","Siguientes 10 kg: 2","Cada kilo más: 1"]]
+Regla cuatro, dos, uno. Probemos con setenta kilos. ~ Regla 4–2–1
+Cuarenta, más veinte, más cincuenta: ciento diez mililitros por hora. ~ 70 kg: 40 + 20 + 50 = 110 ml/h
+== El tercer espacio | ["scale",[["bad","Íleo, pancreatitis, quemadura","líquido atrapado"],["warn","No bajó de peso","pero le falta volumen"],["ok","Al tercer día","vuelve: orina más"]]]
+El líquido está en el cuerpo, pero no sirve: no está en la vena. ~ Tercer espacio: atrapado, no circula
+Al tercer día vuelve solo. Si seguís cargando suero, lo ahogás. ~ Día 3: se moviliza, frenar los sueros
+== Suero de más | ["cards",[["⚖️","Sube de peso: primera señal"],["🫁","Crepitantes"],["🦵","Edema"],["🩹","Se abre la sutura"]]]
+El exceso también mata: pulmón mojado, intestino hinchado y suturas que fallan. ~ Sobrecarga: edema pulmonar, íleo, dehiscencia
+== Caso | ["caso",["⚖️","Mujer operada de una obstrucción intestinal hace un día. Orinó 15 ml por hora las últimas tres horas. Pulso 118. Sodio urinario 8.","¿Le das furosemida?"]]
+Orina poco porque le falta líquido, no porque falle el riñón. ~ Oliguria por hipovolemia
+El sodio en orina de ocho lo prueba: el riñón guarda todo. ~ Na⁺ urinario <20: prerrenal
+Furosemida no: la empeora. Dale cristaloide, y mirá la diuresis. ~ Bolo de cristaloide; diuréticos no
 
 # 🧂 | Sodio
 == La regla | ["scale",[["warn","Sodio bajo","sobra agua, o falta sal"],["bad","Sodio alto","falta agua"]]]
@@ -62,6 +86,19 @@ La dilucional viene con volumen alto. Que falte volumen no es lo típico. ~ Dilu
 Solo da síntomas si el paciente no puede tomar agua, y recién por encima de ciento sesenta. ~ Síntomas: >160 mEq/L, sin acceso al agua
 Con volumen alto, buscá suero de más o exceso de mineralocorticoides. ~ Volumen alto: iatrogenia o mineralocorticoides
 Con volumen bajo o normal, diabetes insípida, diarrea o fiebre. ~ Volumen normal o bajo: pérdida de agua
+== ¿Por qué despacio? | ["scale",[["bad","Subir rápido un sodio bajo","desmielinización osmótica"],["bad","Bajar rápido un sodio alto","edema cerebral"],["ok","Límite seguro","unos 8 a 10 por día"]]]
+La célula del cerebro se adapta en dos días. Si corregís de golpe, no le da tiempo. ~ El cerebro se adapta en ≈48 h
+Si lo subís rápido, se daña la protuberancia. Si lo bajás rápido, se hincha el cerebro. ~ Bajo→alto: mielinólisis · Alto→bajo: edema
+La excepción: si convulsiona, salina al tres por ciento, un bolo, y sube cuatro a seis puntos. ~ Convulsión: salina 3 %, subir 4–6 mEq/L
+== El azúcar engaña | ["steps",["La glucosa alta saca agua de las células","El sodio se diluye","Por cada 100 de glucosa de más","sumá 1,6 al sodio"]]
+Glucosa de seiscientos con sodio de ciento veintiocho: el verdadero es ciento treinta y seis. ~ Glucosa 600, Na 128 → corregido 136
+== Diabetes insípida | ["scale",[["warn","Central","falta ADH: responde a desmopresina"],["warn","Nefrogénica","el riñón no escucha: litio"]]]
+Orina litros, y clarita, aunque el sodio esté alto. ~ Orina diluida con Na⁺ alto
+== Caso | ["caso",["🧂","Mujer de 70 años, segundo día de cirugía de cadera, con suero glucosado. Está confusa y convulsiona. Sodio 114.","¿Cómo corregís?"]]
+Operada, con A D H alta y suero de agua: retuvo agua. ~ ADH alta + agua libre
+Convulsiona: es urgencia. Salina al tres por ciento. ~ Salina hipertónica 3 %
+Subís cuatro a seis, para que pare. Y después, despacio. ~ Subir 4–6 y frenar
+No más de diez en el día. ~ ≤8–10 mEq/L en 24 h
 
 # 🍌 | Potasio
 == Potasio alto | ["ecg","hik"]
@@ -76,6 +113,19 @@ Da íleo, debilidad y arritmias. ~ Íleo, debilidad, arritmias
 == El truco | ["cards",[["Mg²⁺ bajo","el K⁺ no sube"],["1.º","reponer magnesio"],["2.º","reponer potasio"]]]
 Si reponés potasio y no sube, mirá el magnesio. ~ K⁺ que no corrige: magnesio bajo
 Primero se corrige el magnesio. ~ Corregir primero el magnesio
+== Los tres pasos del potasio alto | ["steps",["PROTEGER: calcio IV, minutos","METER: insulina + glucosa, salbutamol","SACAR: diuréticos, resinas, diálisis"]]
+El calcio no baja el potasio: protege el corazón. ~ Calcio: estabiliza la membrana
+La insulina lo mete en la célula: es un arreglo por unas horas. ~ Insulina: redistribuye 4–6 h
+Si no lo sacás, vuelve a salir. ~ Hay que eliminarlo
+Antes de asustarte, repetí la muestra: si se rompieron los glóbulos, es falso. ~ Hemólisis de la muestra: falso alto
+== Reponer sin matar | ["scale",[["ok","Vía oral","si puede: la más segura"],["warn","Vena periférica","hasta 10 mEq por hora"],["warn","Vía central y monitor","hasta 20 por hora"],["bad","En bolo","NUNCA: paro"]]]
+Potasio en bolo es paro cardíaco. ~ K⁺ en bolo: paro
+Y verificá que orine, antes de empezar. ~ Confirmar diuresis
+¿Por qué falla si falta magnesio? Porque sin magnesio, el riñón lo pierde sin parar. ~ Sin Mg²⁺ el riñón pierde K⁺
+== Caso | ["caso",["🍌","Hombre con fístula intestinal. Potasio 2,6, onda U, abdomen distendido sin ruidos. Le pasan potasio hace dos días y sigue en 2,7.","¿Le subís la dosis?"]]
+El íleo también es por el potasio bajo. ~ Íleo por hipopotasemia
+Si no sube, no es la dosis: es el magnesio. ~ Refractaria: medir Mg²⁺
+Corregí el magnesio, y el potasio sube solo con lo que ya le dabas. ~ Primero magnesio
 
 # 🦴 | Calcio, fósforo y magnesio
 == Calcio alto | ["ecg","hica"]
@@ -94,6 +144,21 @@ El alto casi siempre es por falla renal. ~ Hiperfosfatemia: falla renal
 Parte del magnesio viaja con la albúmina. Si la albúmina está baja, el dato engaña. ~ Con hipoalbuminemia no refleja los depósitos ~ Conarem 2021
 El bajo se parece al calcio bajo, y puede dar torsades. ~ Bajo: hiperreflexia, tetania, torsades
 Y arrastra a los otros: baja el calcio y el potasio. ~ Hipomagnesemia: causa Ca²⁺ y K⁺ bajos
+== El calcio y la puerta | ["steps",["El calcio cuida la puerta del sodio","Poco calcio: puerta floja","El nervio dispara solo","Tetania"]]
+Parece al revés, pero es así: con poco calcio, todo se excita. ~ Calcio bajo: hiperexcitable
+Con mucho calcio, todo se frena: constipado, dormido, débil. ~ Calcio alto: lento, constipado, confuso
+Huesos, piedras, quejidos y tristeza. Así se recuerda el calcio alto. ~ Huesos, cálculos, dolor abdominal, ánimo
+== Tratar el calcio alto | ["steps",["Suero fisiológico, mucho","Calcitonina: rápida, corta","Bifosfonato: tarda 2 días, dura","Buscar la causa"]]
+Primero agua y sal: está seco, y el riñón lo elimina junto con el sodio. ~ 1.º Solución salina
+Nada de tiazidas: retienen calcio. ~ Tiazidas: contraindicadas
+== Realimentación | ["steps",["Semanas sin comer","Le das azúcar","Sube la insulina","Fósforo, potasio y magnesio entran a la célula","Falla el corazón"]]
+Empezá con pocas calorías, reponé el fósforo, y dale tiamina antes. ~ Pocas calorías + fósforo + tiamina
+Sin fósforo no hay A T P: el músculo que respira se cansa. ~ Hipofosfatemia: falla respiratoria
+== Caso | ["caso",["🦴","Mujer operada ayer de la tiroides, completa. Hormigueo en los labios y calambres en las manos. Al tomarle la presión, la mano se le cierra.","¿Qué le das?"]]
+La mano que se cierra con el manguito es Trousseau. ~ Signo de Trousseau
+Al sacar la tiroides, sufrieron las paratiroides. ~ Hipoparatiroidismo posquirúrgico
+Gluconato de calcio intravenoso, lento, con monitor. ~ Gluconato de calcio IV lento
+Después calcio y vitamina D por boca. ~ Calcio + calcitriol oral
 
 # 🧪 | Ácido-base
 == Quién compensa | ["cards",[["Metabólico","compensa el pulmón: rápido"],["Respiratorio","compensa el riñón: desde las 6 h"]]]
@@ -108,6 +173,20 @@ Es la del que vomita puro jugo gástrico: el bebé con estenosis pilórica, o la
 == Las respiratorias | ["scale",[["bad","Acidosis","ventila poco: se junta CO₂"],["warn","Alcalosis","hiperventila: dolor, ansiedad, sepsis, salicilatos"]]]
 Ventila poco, junta dióxido de carbono: acidosis. ~ Acidosis respiratoria: hipoventilación
 Hiperventila: alcalosis. En el operado, pensá en dolor, ansiedad, fiebre o infección. ~ Alcalosis respiratoria: dolor, ansiedad, sepsis
+== Leer un gas en 4 pasos | ["steps",["pH: ¿ácido o alcalino?","¿Quién lo explica: CO₂ o bicarbonato?","Si es acidosis metabólica: anión gap","¿Compensa lo esperado?"]]
+Normales: siete coma cuarenta, cuarenta y veinticuatro. ~ pH 7,40 · CO₂ 40 · HCO₃⁻ 24
+Anión gap: sodio menos cloro menos bicarbonato. Normal, hasta doce. ~ AG = Na − Cl − HCO₃; normal ≤12
+La compensación nunca llega a pasarse. Si el p H está normal con los dos alterados, hay dos problemas. ~ pH normal con ambos alterados: trastorno mixto
+== ¿Por qué el vómito da potasio bajo? | ["steps",["Pierde ácido, cloro y agua","El riñón quiere guardar sodio","Sube la aldosterona","Cambia sodio por potasio y ácido","Orina ácida, aunque la sangre esté alcalina"]]
+Es la aciduria paradójica: suena raro, pero es el riñón defendiendo el agua. ~ Aciduria paradójica
+Se arregla con cloro: suero fisiológico, más potasio. ~ Solución salina + K⁺
+== Suero que acidifica | ["scale",[["warn","Mucho fisiológico","acidosis por cloro, AG normal"],["ok","Ringer lactato","más parecido al plasma"]]]
+Litros de fisiológico meten cloro de más. ~ Exceso de fisiológico: hiperclorémica
+== Caso | ["caso",["🧪","Hombre con hemorragia. pH 7,22, CO₂ 28, bicarbonato 11, sodio 140, cloro 104, lactato 8.","¿Qué trastorno es?"]]
+p H ácido y bicarbonato bajo: acidosis metabólica. ~ Acidosis metabólica
+Ciento cuarenta, menos ciento cuatro, menos once: veinticinco. Anión gap alto. ~ AG = 25: alto
+Lactato ocho: es láctica, por shock. ~ Acidosis láctica
+Bicarbonato no: sangre, y parar la hemorragia. ~ Tratar la causa: reanimar y controlar
 
 # 🦠 | De la infección a la sepsis
 == Los bichos | ["cards",[["Piel","Staphylococcus, Streptococcus"],["Estómago","muy pocos"],["Colon","los más: anaerobios"],["Biliar y urinario","estériles"]]]
@@ -130,6 +209,17 @@ Todo en la primera hora: cultivos, antibiótico y líquidos. ~ Primera hora: cul
 Metas: media de más de sesenta y cinco, orina de medio mililitro por kilo por hora, y lactato normal. ~ PAM >65, diuresis >0,5 ml/kg/h, lactato normal
 El primer vasopresor es la norepinefrina. ~ Primera línea: norepinefrina
 Transfundir solo con hemoglobina menor a siete. ~ Transfundir: Hb <7
+== De la bacteria al shock | ["steps",["La bacteria suelta toxinas","Las defensas gritan todas juntas","Los vasos se abren y pierden líquido","Cae la presión","Los órganos se apagan"]]
+Lo que más daña no es el bicho: es la respuesta del propio cuerpo. ~ Respuesta desregulada del huésped
+La piel está caliente al principio, porque los vasos están abiertos. ~ Inicio: piel caliente, vasodilatación
+== SOFA y qSOFA | ["scale",[["warn","qSOFA: 3 datos","respira ≥22, confuso, sistólica ≤100"],["bad","SOFA: 6 órganos","pulmón, coagulación, hígado, corazón, cerebro, riñón"]]]
+El corto se hace sin laboratorio, al lado de la cama. ~ qSOFA: sin laboratorio
+Un corto normal no descarta sepsis. ~ qSOFA bajo no la descarta
+== Caso | ["caso",["🦠","Mujer de 68 años con fiebre, dolor en el flanco y confusión. Presión 82/45, respira 28 por minuto. Lactato 4,5. Después de dos litros, sigue 84/46.","¿Qué sigue?"]]
+Infección, más órganos que fallan: sepsis. ~ Pielonefritis + disfunción: sepsis
+No levantó con líquidos, y el lactato pasa de dos: shock séptico. ~ Vasopresor + lactato >2: choque séptico
+Cultivos y antibiótico ya. Norepinefrina. ~ Norepinefrina
+Y buscá el foco: si hay una piedra que tapa, se destapa hoy. ~ Obstrucción infectada: drenar urgente
 
 # 💊 | Antibióticos en cirugía
 == Profilaxis | ["steps",["Elegir según el sitio","Dentro de los 30 minutos antes de la incisión","Repetir si la cirugía es larga","No más de 24 horas"]]
@@ -146,6 +236,18 @@ Apendicitis sin perforar: veinticuatro horas. Perforada: cuatro días. ~ Sin per
 Si a los cinco o siete días no mejora, no cambies solo el antibiótico: buscá el foco. ~ 5–7 días sin mejoría: reevaluar el origen
 == Lo principal | ["cards",[["1.º","Drenar el pus"],["2.º","Sacar lo muerto"],["3.º","Antibiótico"]]]
 Regla de oro: ningún antibiótico reemplaza controlar el origen. ~ Control del origen: drenar, desbridar, quitar cuerpos extraños
+== ¿Por qué antes de cortar? | ["steps",["El antibiótico llega a la herida","Cortás: ya está ahí","Si das después, el coágulo no lo deja entrar","Cirugía larga: repetir la dosis"]]
+Tiene que estar en el tejido cuando entra la bacteria. ~ Nivel en el tejido al cortar
+Si dura mucho, o sangra mucho, se repite. ~ Repetir: cirugía larga o gran sangrado
+Seguirla más de un día no protege más: da resistencia y diarrea por Clostridioides. ~ >24 h: resistencia y C. difficile
+== ¿Cuál? | ["scale",[["ok","Limpia, con prótesis","cefazolina"],["warn","Colon","cefazolina + metronidazol"],["warn","Alérgico grave a penicilina","vancomicina o clindamicina"]]]
+Elegí según la flora del lugar que vas a abrir. ~ Según la flora esperada
+== Escalar y desescalar | ["steps",["Amplio al inicio","Llega el cultivo","Angosto y dirigido","Suspender a tiempo"]]
+Empezar amplio, y terminar angosto. Eso es desescalar. ~ Desescalar con el cultivo
+== Caso | ["caso",["💊","Hombre operado de apendicitis perforada hace siete días. Sigue con antibióticos, fiebre de 38,5 y leucocitos en aumento.","¿Cambiás el antibiótico?"]]
+Perforada, con buen control: cuatro días alcanzaban. ~ Perforada controlada: 4 días
+Siete días y con fiebre: hay pus en algún lado. ~ Fiebre al día 7: absceso
+Tomografía, y drenar. El antibiótico no entra en el pus. ~ TC + drenaje percutáneo
 
 # 🩹 | Herida e infección del sitio quirúrgico
 == Hasta dónde llega | ["layers",["Piel: superficial","Subcutáneo: superficial","Fascia y músculo: profunda","Órgano o espacio"]]
@@ -162,6 +264,18 @@ Sucia: ya había pus o perforación. ~ IV: diverticulitis perforada, necrosante
 == Cerrar o no | ["scale",[["ok","I y II","cierre primario"],["bad","III y IV","dejar abierta: segunda intención"],["warn","Si se infecta","abrir y drenar"]]]
 Las limpias se cierran. Las sucias se dejan abiertas. ~ I–II: cierre primario · III–IV: abierta
 Si una herida se infecta, se abre y se drena. Antibiótico solo si hay celulitis grave o S I R S. ~ Infectada: abrir y drenar; antibiótico si celulitis o SIRS
+== Fiebre después de operar | ["time",[["Día 1","reacción a la cirugía, pulmón"],["Día 3","orina: la sonda"],["Día 5","herida; trombosis"],["Día 7","absceso, fuga"],["Cualquiera","remedios"]]]
+El día te dice dónde mirar. ~ El día orienta la causa
+Viento, agua, herida, caminar, remedios. Con esas palabras te acordás. ~ Pulmón · orina · herida · trombosis · fármacos
+La excepción: fiebre alta el primer día, con la herida muy dolorosa: necrosante. ~ Primer día + dolor intenso: estreptococo o Clostridium
+== Cómo bajar el riesgo | ["cards",[["🍬","Azúcar controlada"],["🌡️","Abrigado"],["🚭","Sin tabaco 4 semanas"],["✂️","Recortar, no afeitar"]]]
+¿Por qué el frío infecta? Porque cierra los vasos: llega menos oxígeno y menos defensa. ~ Hipotermia: menos O₂ en la herida
+Afeitar deja cortes chiquitos, donde crecen bacterias. ~ Afeitar: microcortes colonizados
+== Caso | ["caso",["🩹","Mujer diabética, quinto día de una colectomía programada. La herida está roja, caliente, y sale pus al apretar. Sin fiebre, presión normal.","¿Antibiótico y a la casa?"]]
+Colectomía programada: limpia contaminada. ~ Clase II ~ Conarem 2021
+El tratamiento es abrir la herida y lavar. ~ Abrir, drenar y lavar
+Sin celulitis extensa ni signos generales, no necesita antibiótico. ~ Sin SIRS: sin antibiótico
+Revisá la fascia: si está abierta, es otra historia. ~ Comprobar que la fascia esté íntegra
 
 # 🎯 | Infecciones intraabdominales
 == Peritonitis | ["scale",[["ok","Primaria","ascitis o diálisis: un solo germen, antibiótico"],["bad","Secundaria","víscera perforada: cirugía + antibiótico"],["bad","Terciaria","persistente: inmunodeprimido, >50 % muere"]]]
@@ -176,6 +290,18 @@ Se opera si hay varios, si están en un lugar peligroso, o si sigue la contamina
 El absceso hepático suele ser piógeno, y hoy viene de manipular la vía biliar. ~ Hepático: piógeno 80 %, por vía biliar
 En la pancreatitis no se dan antibióticos para prevenir. ~ Necrosis pancreática: sin profilaxis
 Gas en el páncreas, o cultivo positivo, significa infección, y hay que intervenir. ~ Gas en la TC: necrosis infectada
+== ¿Por qué el cirrótico no se opera? | ["scale",[["ok","Primaria","1 germen, proteínas bajas: antibiótico"],["bad","Secundaria","varios gérmenes, glucosa baja: operar"]]]
+Si en el líquido crecen varios gérmenes, hay un agujero en el intestino. ~ Polimicrobiana: perforación
+En la primaria, el germen típico es la Escherichia coli: cefotaxima. ~ Primaria: E. coli, cefotaxima
+Y se suma albúmina, para cuidar el riñón. ~ + Albúmina: previene falla renal
+== Un abdomen que avisa | ["steps",["Dolor que empezó de golpe","Quieto, sin moverse","Panza dura como tabla","Aire bajo el diafragma"]]
+Con peritonitis está quieto. Con cólico, no para de moverse. ~ Peritonitis: inmóvil · Cólico: inquieto
+Aire libre en la placa de pie: hay una víscera rota. ~ Neumoperitoneo: perforación
+== Caso | ["caso",["🎯","Hombre de 45 años, tres semanas después de una pancreatitis grave. Vuelve la fiebre. La tomografía muestra burbujas de gas en la necrosis.","¿Antibiótico solo?"]]
+Dos a tres semanas y fiebre nueva: necrosis infectada. ~ 2–3 semanas: infección secundaria
+El gas lo confirma. ~ Gas: infectada
+Carbapenem, que entra bien al páncreas. ~ Carbapenem
+Y drenaje por pasos: primero percutáneo o endoscópico, y cirugía solo si no alcanza. ~ Drenaje escalonado
 
 # 🔥 | Piel, partes blandas y hospital
 == Las comunes | ["scale",[["ok","Celulitis, erisipela","antibiótico"],["warn","Furúnculo, absceso","drenar"],["bad","No mejora","pensar en SARM"]]]
@@ -197,6 +323,21 @@ No se da antibiótico para prevenir la infección del catéter. ~ Catéter: sin 
 == El pinchazo | ["cards",[["0,3 %","riesgo de VIH"],["3","fármacos"],["Horas","para empezar"]]]
 Si te pinchás con sangre con V I H, el riesgo es de cero coma tres por ciento. ~ Riesgo por pinchazo: 0,3 %
 Se empieza la profilaxis en horas, con tres fármacos. ~ Profilaxis: 3 fármacos, en horas
+== Celulitis que no es celulitis | ["scale",[["ok","Celulitis","borde difuso, duele lo que se ve"],["ok","Erisipela","borde neto, elevado"],["bad","Necrosante","duele MÁS de lo que se ve; después, no duele"]]]
+Cuando deja de doler, es peor: murieron los nervios. ~ Anestesia de la piel: tardío, grave
+Corre por la fascia, por debajo de una piel que parece casi normal. ~ Avanza por la fascia
+Marcá el borde con birome. Si en una hora lo pasó, quirófano. ~ Marcar el borde y vigilar
+El diagnóstico se hace operando. No esperes la imagen. ~ Diagnóstico quirúrgico; no esperar imagen
+¿Por qué se agrega clindamicina? Porque frena la toxina. ~ Clindamicina: frena la toxina
+== La mano mordida | ["steps",["Piña a una boca: herida en el nudillo","Parece chica","Llega a la articulación","Lavar, NO cerrar, amoxicilina-clavulánico"]]
+Una herida chiquita en el nudillo, después de una pelea, es una mordedura. ~ Nudillo tras pelea: mordedura humana
+== El pinchazo, comparado | ["bars",[["Hepatitis B",90,"hasta 30 %"],["Hepatitis C",15,"≈2–3 %"],["VIH",5,"0,3 %"]]]
+La que más contagia es la hepatitis B. Por eso tenés que estar vacunado. ~ Hepatitis B: la más contagiosa
+== Caso | ["caso",["🔥","Diabético de 55 años. Pierna roja desde ayer, con un dolor terrible. Tiene ampollas violetas y crepita al tocar. Presión 90/50.","¿Tomografía primero?"]]
+Dolor desproporcionado, ampollas, crepitación y shock: necrosante. ~ Infección necrosante
+Quirófano ahora: sacar todo lo muerto. ~ Desbridamiento inmediato
+Antibióticos amplios, más penicilina G en dosis alta. ~ Amplio espectro + penicilina G
+Y volver a operar al otro día, para revisar. ~ Revisión quirúrgica en 24 h
 
 # ⚠️ | Choque
 == Qué es | ["steps",["Llega poca sangre al tejido","La célula se queda sin energía","Respiración anaerobia: sube el lactato","Si dura mucho: daño irreversible"]]
@@ -208,4 +349,21 @@ Para acordarte: falta líquido, falla la bomba, se dilatan los vasos, o algo tap
 == Cómo medirlo | ["cards",[["Lactato","cuánta hipoperfusión"],["Déficit de base","gravedad y evolución"]]]
 El lactato es el marcador indirecto de hipoperfusión y de gravedad. ~ Lactato sérico: hipoperfusión y gravedad ~ Conarem 2022
 Con el déficit de base ves si la reanimación funciona. ~ Déficit de base: seguir la reanimación
+== Tocalo y sabés cuál es | ["scale",[["bad","Hipovolémico","frío, yugulares vacías"],["bad","Cardiogénico","frío, yugulares llenas, pulmón mojado"],["bad","Obstructivo","frío, yugulares llenas, pulmón seco"],["warn","Séptico","caliente al inicio"],["warn","Neurógeno","caliente y con pulso LENTO"]]]
+Frío o caliente, y cómo está el cuello. Con eso lo tenés. ~ Piel + yugulares = tipo de choque
+Hipotenso con pulso lento, después de un trauma de columna: neurógeno. ~ Neurógeno: hipotensión + bradicardia
+== La hemorragia por clases | ["scale",[["ok","I: hasta 15 %","casi nada"],["warn","II: 15–30 %","taquicardia, ansioso"],["bad","III: 30–40 %","cae la presión, confuso"],["bad","IV: más de 40 %","riesgo de muerte inmediato"]]]
+La presión recién cae en la clase tres: ya perdió litro y medio. ~ La hipotensión es tardía: clase III
+Primero se achica la presión diferencial. ~ Temprano: presión diferencial baja
+== Qué hacer | ["steps",["Vía aérea y oxígeno","Parar el sangrado","Sangre, no litros de suero","Plasma, plaquetas y glóbulos 1:1:1","Abrigarlo"]]
+Frío, acidosis y mala coagulación: la tríada que mata al traumatizado. ~ Tríada letal: hipotermia, acidosis, coagulopatía
+Si le llenás de suero, diluís los factores y lo enfriás. ~ Exceso de cristaloide: empeora
+Ácido tranexámico, en las primeras tres horas. ~ Tranexámico: <3 h
+== Obstructivo: destapar | ["cards",[["🎈","Neumotórax a tensión: descomprimir"],["🫀","Taponamiento: drenar"],["🫁","Embolia: trombolítico"]]]
+Acá el suero no alcanza. Hay que sacar el tapón. ~ Tratar la obstrucción
+== Caso | ["caso",["🏍️","Motociclista de 24 años. Pulso 135, presión 85/60, frío y pálido, yugulares vacías. Lactato 6. La ecografía muestra líquido en el abdomen.","¿Tomografía?"]]
+Frío y yugulares vacías: hipovolémico, por hemorragia. ~ Hipovolémico hemorrágico
+Inestable y con líquido en el abdomen: quirófano. La tomografía es para los estables. ~ Inestable + FAST positivo: laparotomía
+Mientras tanto, sangre. ~ Transfusión masiva
+Y seguís el lactato: si baja, vas ganando. ~ Lactato en descenso: buena respuesta ~ Conarem 2022
 Con esto cerramos la semana cuatro. ¡Sos crack, doc!

@@ -1,7 +1,7 @@
 // Guion del gatito. Formato:
 // # emoji | título de la clase        (la clase que empieza con "R" en vez de emoji es el resumen)
 // == título de la escena | dibujo en JSON
-// frase que dice el gatito ~ punto que se anota en la pizarra ~ examen donde salió
+// frase que dice el gatito ~ punto que se anota en la pizarra ≈examen donde salió
 # R | Resumen de la Semana 1
 == Semana 1: el corazón | ["heart",{"hi":["lv"]}]
 ¡Hola! Hoy toca la semana uno: cardiología.
@@ -38,6 +38,15 @@ Una pista muy útil: si el dolor o la falta de aire aparecen solo con el esfuerz
 Ahora, los soplos. La mayoría son suaves, en la mitad de la sístole, y en un joven sin síntomas suelen ser benignos. ~ Suave y mesosistólico en joven sano: benigno, casi nunca necesita eco
 Pedí eco doppler si el soplo es intenso, si ocupa toda la sístole o el final, o si es continuo. ~ Eco-Doppler: >III/VI, holo o telesistólico, diastólico o continuo
 Y grabate esta regla: el soplo diastólico siempre significa enfermedad estructural. ~ Soplo diastólico = siempre cardiopatía estructural
+== Dolor de pecho: ¿es el corazón? | ["scale",[["bad","Isquemia","opresión, con el esfuerzo, minutos"],["warn","Pericarditis","punzante, mejora inclinado"],["bad","Disección","desgarro súbito, va a la espalda"],["ok","Pared del pecho","duele al tocar o al moverse"]]]
+Hacé siempre las mismas preguntas: cómo es, cuándo empezó, cuánto dura y qué lo calma. ~ Tipo, inicio, duración, qué lo alivia
+Si lo señala con un dedo, es menos probable que sea isquemia. Si apoya el puño en el pecho, prestá atención. ~ Un dedo: menos sospechoso · Puño en el pecho: isquemia
+¿Por qué los soplos suaves son tan comunes en jóvenes? Porque la sangre sale rápido por una válvula sana. Hay ruido, pero no hay daño. ~ Soplo inocente: flujo rápido, válvula sana
+En cambio, en la diástole el flujo debería ser silencioso. Si suena, algo no abre o no cierra bien. ~ Diástole: tiene que ser silenciosa
+== Caso | ["caso",["👩","Mujer de 22 años, sana, hace deporte. En un control le escuchás un soplo suave, a mitad de la sístole. No tiene síntomas.","¿Le pedís un eco?"]]
+Mirá los tres datos: suave, mesosistólico y sin síntomas. ~ Suave + mesosistólico + asintomática
+Es un soplo inocente: no hace falta el eco. ~ Benigno: no necesita eco
+¿Y si el mismo soplo fuera diastólico? Ahí sí, siempre se estudia. ~ Diastólico: siempre eco
 
 # 📈 | Electrocardiograma
 == Las ondas | ["ecg","normal"]
@@ -75,6 +84,16 @@ En la hipotermia aparece una joroba en el punto jota: la onda de Osborn. ~ Hipot
 El calcio va al revés del Q T: calcio bajo lo alarga, calcio alto lo acorta. ~ Ca²⁺ bajo: QT largo · Ca²⁺ alto: QT corto
 Los digitálicos acortan el Q T y dejan el S T en forma de cubeta. ~ Digital: QT corto y cubeta digitálica
 Y lo alargan los antiarrítmicos uno A y los de clase tres, como amiodarona y sotalol. ~ QT largo: clase IA y clase III
+== Cómo leerlo sin perderte | ["steps",["Frecuencia y ritmo","Eje","P y PR","QRS: ancho y alto","ST y T","QT"]]
+Leelo siempre en el mismo orden, y no se te escapa nada. ~ Siempre el mismo orden
+Un cuadradito son cuarenta milisegundos, y uno grande, doscientos. ~ Chico: 40 ms · Grande: 200 ms
+Truco para la frecuencia: trescientos dividido los cuadros grandes entre dos Q R S. ~ FC = 300 ÷ cuadros grandes entre dos R
+¿Por qué el potasio cambia la T? Porque la T es la repolarización, y repolarizar es sacar potasio de la célula. ~ T = repolarización = salida de K⁺
+== Caso | ["caso",["⚡","Hombre de 58 años en diálisis, faltó a dos sesiones. Está débil. El electro muestra T altas y picudas, y el QRS empieza a ensancharse.","¿Esperás el laboratorio?"]]
+Diálisis perdida más T picuda: potasio alto hasta que se demuestre lo contrario. ~ Diálisis + T picuda: hiperpotasemia
+Si el Q R S ya se ensancha, puede parar en minutos. No esperes. ~ QRS ancho: riesgo de paro, tratar ya
+Primero calcio intravenoso, que protege al corazón pero no baja el potasio. ~ 1.º Calcio IV: protege la membrana
+Después insulina con glucosa, para meterlo en la célula, y diálisis para sacarlo. ~ 2.º Insulina + glucosa · 3.º Diálisis
 
 # 🐢 | Bradiarritmias
 == Dos culpables | ["ecg","brad"]
@@ -96,6 +115,16 @@ En el Mobitz dos no hay aviso: el P R es siempre igual y, de repente, una P no c
 En el completo, aurículas y ventrículos van cada uno por su lado. ~ 3.er grado: P y QRS disociados
 Si el Q R S es ancho, el problema está más abajo. Si es angosto, en el nódulo o en el haz de His. ~ QRS ancho: distal · QRS angosto: nódulo AV o His
 Con síntomas, marcapasos. ~ Tratamiento más fiable: marcapasos
+== ¿Dónde está el bloqueo? | ["scale",[["ok","En el nódulo AV","Mobitz I: avisa y suele ser benigno"],["bad","Debajo del nódulo","Mobitz II: no avisa, pasa a completo"]]]
+¿Por qué uno preocupa más que el otro? Por el lugar. ~ Importa el lugar del bloqueo
+En el nódulo, si falla, hay un reemplazo cercano y bastante confiable. ~ Nódulo AV: escape estable
+Más abajo, el reemplazo es lento y puede no aparecer. Por eso el Mobitz dos lleva marcapasos aunque se sienta bien. ~ Mobitz II: marcapasos aun sin síntomas
+La atropina ayuda si el problema está en el nódulo. Más abajo, casi no sirve. ~ Atropina: útil en el nódulo, no distal
+== Caso | ["caso",["😵","Señora de 76 años que se desmayó en la cocina. Pulso 34. En el electro las P van a un ritmo y los QRS, anchos, a otro.","¿Qué tiene y qué necesita?"]]
+Las P y los Q R S no se hablan: bloqueo completo. ~ P y QRS disociados: 3.er grado
+Q R S ancho: el escape viene de abajo, y no es confiable. ~ QRS ancho: escape distal, inestable
+Marcapasos definitivo. Mientras tanto, uno transitorio. ~ Marcapasos transitorio → definitivo
+Y antes de cerrar, revisá los remedios: digoxina, betabloqueantes, calcioantagonistas. ~ Descartar fármacos que frenan el nódulo
 
 # ⚡ | Taquicardias supraventriculares
 == Sinusal | ["cards",[["🏃","Fisiológica: ejercicio, estrés"],["🛋️","Inapropiada: en reposo"],["🧍","Postural: al ponerse de pie"]]]
@@ -115,6 +144,16 @@ Pilotos, policías y militares necesitan estudio electrofisiológico. ~ Ocupaci�
 Si está estable, primero maniobras vagales. ~ Estable: maniobras vagales
 Si no alcanza, adenosina intravenosa. ~ Sin respuesta: adenosina IV ~ Conarem 2020 y 2025
 Pero no la uses en trasplante cardíaco, y cuidado si hay broncoespasmo. ~ Adenosina: no en trasplante cardíaco; cuidado en broncoespasmo
+== ¿Por qué sirve la adenosina? | ["steps",["La arritmia gira en círculo","El círculo pasa por el nódulo AV","La adenosina apaga el nódulo unos segundos","El círculo se corta"]]
+La reentrada es un perro que se corre la cola: el impulso gira y gira. ~ Reentrada: un circuito que gira
+Si cortás un punto del círculo, se termina. El nódulo A V es ese punto. ~ Cortar el circuito en el nódulo AV
+Las maniobras vagales hacen lo mismo, sin remedios. ~ Maniobra vagal: frena el nódulo AV
+Avisale al paciente: por unos segundos va a sentir algo muy feo. Pasa enseguida, porque dura muy poco. ~ Vida media de segundos
+== Caso | ["caso",["💓","Mujer de 28 años con palpitaciones de golpe hace 20 minutos. Pulso 180, regular, QRS angosto. Presión 115/70, lúcida.","¿Cuál es el primer paso?"]]
+Primero, lo que decide todo: ¿está estable? Tiene buena presión y está lúcida, así que sí. ~ Estable: presión buena, lúcida
+Rápido, regular y angosto en una mujer joven: reentrada nodal. ~ Regular + angosto: reentrada nodal
+Maniobra vagal. Si no cede, adenosina en bolo rápido. ~ Vagal → adenosina IV rápida ~ Conarem 2020
+Si le bajara la presión o se confundiera, cardioversión. ~ Inestable: cardioversión
 
 # 🌀 | Fibrilación auricular
 == Cómo se ve | ["ecg","fa"]
@@ -143,6 +182,18 @@ Desde un punto se recomienda anticoagular, salvo que ese punto sea solo por ser 
 == Qué anticoagulante | ["scale",[["ok","Mayoría","dabigatrán, rivaroxabán, apixabán, edoxabán"],["bad","EM reumática o válvula mecánica","warfarina"]]]
 Para la mayoría sirven los anticoagulantes directos. El dabigatrán inhibe la trombina, y los que terminan en xabán, el factor diez A. ~ Dabigatrán: trombina · -xabán: factor Xa
 Pero con estenosis mitral reumática o válvula mecánica, solo warfarina. ~ EM reumática o válvula mecánica: warfarina ~ Conarem 2022
+== Los tres frentes | ["steps",["¿Está inestable? Descarga","Evitar el trombo: anticoagular","Frenar la frecuencia","Decidir si conviene volver al ritmo"]]
+Ordená la cabeza así, y ninguna pregunta de fibrilación te sorprende. ~ Descarga · trombo · frecuencia · ritmo
+¿Por qué anticoagular cuatro semanas después, si ya volvió el ritmo? Porque la aurícula queda atontada, y sigue sin contraerse bien. ~ Aurícula «atontada»: riesgo tras cardiovertir
+Y que vuelva a ritmo sinusal no borra el riesgo: si el puntaje era alto, sigue anticoagulado. ~ El puntaje manda, no el ritmo
+== Sumemos un puntaje | ["cards",[["1","Insuficiencia cardíaca"],["1","Hipertensión"],["2","75 años o más"],["1","Diabetes"],["2","ACV previo"],["1","Vascular · 65–74 · mujer"]]]
+Probemos: varón de setenta y ocho, hipertenso y diabético. ~ Varón 78 + HTA + DM
+Dos por la edad, uno por la presión y uno por la diabetes: cuatro. ~ 2 + 1 + 1 = 4: anticoagular ~ Conarem Sub 2022 a 2024
+== Caso | ["caso",["🌀","Hombre de 66 años, hipertenso. Palpitaciones «desde la semana pasada». Pulso 130, irregular, presión 130/80. No hay ondas P.","¿Lo cardiovertís hoy?"]]
+Estable, y con más de cuarenta y ocho horas. Hoy no. ~ >48 h y estable: no cardiovertir ya ~ Conarem 2024
+Primero, frená la frecuencia con un betabloqueante. ~ Controlar la frecuencia
+Empezá el anticoagulante: tiene dos puntos, por la edad y la presión. ~ CHA₂DS₂-VASc 2: anticoagular
+Y lo revertís después de tres semanas, o antes si el eco transesofágico no muestra trombo. ~ 3 semanas, o eco transesofágico
 
 # 🚨 | Arritmias ventriculares
 == Taquicardia ventricular | ["ecg","tv"]
@@ -166,6 +217,16 @@ El desfibrilador evita la muerte súbita pero no previene la arritmia, y se pone
 == Las cuatro clases | ["cards",[["I","Sodio: IA procainamida, IB lidocaína, IC propafenona"],["II","Betabloqueantes"],["III","Potencial de acción: amiodarona, sotalol"],["IV","Calcio: verapamilo, diltiazem"]]]
 La clase uno bloquea el sodio, la dos son los betabloqueantes, la tres alarga el potencial de acción y la cuatro bloquea el calcio. ~ I sodio · II beta · III potencial de acción · IV calcio
 La que tomaron: propafenona y flecainida son uno C. ~ Propafenona y flecainida: IC ~ Conarem 2018
+== QRS ancho y rápido | ["scale",[["bad","Pensá primero","taquicardia ventricular"],["warn","Sin pulso","desfibrilar"],["warn","Con pulso, inestable","cardioversión sincronizada"],["ok","Con pulso, estable","antiarrítmico IV"]]]
+Regla de guardia: ancho y rápido es ventricular hasta que se demuestre lo contrario. ~ QRS ancho + rápido: TV hasta demostrar otra cosa
+Más todavía si ya tuvo un infarto: la cicatriz es el lugar donde gira la arritmia. ~ Cicatriz de infarto: circuito de la TV
+No le des verapamilo: puede caerse la presión. ~ Verapamilo: peligroso en la TV
+¿Sincronizada o no? Si hay Q R S, sincronizás. Si es un caos, no hay nada con qué sincronizar. ~ Con QRS: sincronizar · FV: desfibrilar
+== Caso | ["caso",["🚨","Hombre de 63 años, infarto hace dos años, fracción de eyección 28 %. Ingresa con mareo y taquicardia de QRS ancho que duró 50 segundos.","¿Es sostenida? ¿Qué necesita después?"]]
+Más de treinta segundos: sostenida. ~ >30 s: sostenida ~ Conarem 2024
+La causa es la cicatriz del infarto, y el corazón está débil. ~ Causa: cicatriz + FE baja
+Desfibrilador implantable, si se espera que viva al menos un año. ~ CDI si expectativa ≥1 año ~ Conarem 2026
+Y si no puede recibirlo, amiodarona. ~ No apto para CDI: amiodarona ~ Conarem 2019
 
 # 💧 | Insuficiencia cardíaca
 == Qué es | ["heart",{"hi":["lv"],"lv":"dil"}]
@@ -190,6 +251,20 @@ Si sigue con síntomas, cambiá el enalapril por sacubitril valsartán. ~ Persis
 == La trampa de la digoxina | ["scale",[["ok","Sí","reduce hospitalizaciones"],["bad","No","no reduce la mortalidad"]]]
 La digoxina reduce internaciones, pero no la mortalidad. Si dicen que mejora la supervivencia, es falso. ~ Digoxina: menos internaciones, misma mortalidad ~ FCM-UNA 2023 y 2026
 Y los diuréticos alivian, pero pueden dar alcalosis metabólica. ~ Diuréticos: alcalosis metabólica ~ Conarem 2025
+== El círculo vicioso | ["steps",["El corazón bombea menos","El riñón cree que falta sangre","Activa renina, aldosterona y adrenalina","Retiene sal y agua, cierra vasos","El corazón trabaja más y empeora"]]
+Entendé esto, y los remedios se explican solos. ~ Clave: activación neurohormonal
+El cuerpo ayuda al principio, pero a la larga castiga al corazón. ~ Compensa al inicio, daña después
+El I E C A corta la angiotensina. El betabloqueante, la adrenalina. La espironolactona, la aldosterona. ~ IECA · betabloqueante · antialdosterónico: cada uno corta un paso
+Y los inhibidores S G L T dos, como dapagliflozina, hoy también bajan la mortalidad. ~ iSGLT2: también mejoran la supervivencia
+El sacubitril no se junta con un I E C A: puede dar angioedema. Hay que esperar treinta y seis horas. ~ Sacubitril: 36 h después del último IECA
+== Izquierda o derecha | ["scale",[["bad","Izquierda","se congestiona el PULMÓN: disnea, ortopnea"],["warn","Derecha","se congestiona el CUERPO: edema, ascitis"]]]
+¿Por qué le falta el aire acostado? Porque la sangre de las piernas vuelve al pulmón. ~ Ortopnea: la sangre vuelve al pulmón
+Y la causa más frecuente de falla derecha es la falla izquierda. ~ IC derecha: la causa más común es la izquierda
+== Caso | ["caso",["🛏️","Hombre de 67 años, infarto previo. Duerme con tres almohadas, tobillos hinchados, crepitantes. Eco: fracción de eyección 30 %. Toma atenolol y digoxina.","¿Qué le cambiás para que viva más?"]]
+La digoxina no le alarga la vida, solo evita internaciones. ~ Digoxina: no baja la mortalidad ~ FCM-UNA 2023
+El atenolol no es de los tres que sirven. Cambialo por carvedilol o bisoprolol. ~ Atenolol → carvedilol o bisoprolol ~ Conarem 2019
+Pero no lo empieces con los pulmones llenos: primero, furosemida para secarlo. ~ Primero diurético; betabloqueante ya estable
+Sumá I E C A y espironolactona, mirando el potasio y la creatinina. ~ IECA + espironolactona; vigilar K⁺ y creatinina
 
 # 🫁 | Cor pulmonale
 == El derecho sufre | ["heart",{"hi":["rv"],"rv":"hip"}]
@@ -199,6 +274,17 @@ El síntoma más frecuente es la disnea. La cianosis llega tarde. ~ Más frecuen
 == Diagnóstico | ["steps",["ECG: P pulmonar, eje a la derecha, HVD","Eco-Doppler: grosor del VD y presión pulmonar","Cateterismo: confirma"]]
 El electro muestra P pulmonar, eje a la derecha e hipertrofia del ventrículo derecho. ~ ECG: P pulmonar, eje derecho, HVD
 El eco estima las presiones, y el cateterismo confirma y descarta que la culpa sea del lado izquierdo. ~ Cateterismo: confirma la hipertensión pulmonar
+== Por qué el pulmón cansa al corazón | ["steps",["Falta oxígeno en el alvéolo","Las arterias del pulmón se cierran","Sube la presión pulmonar","El ventrículo derecho se agranda","Se hinchan hígado y piernas"]]
+En todo el cuerpo, si falta oxígeno los vasos se abren. En el pulmón, se cierran. ~ Vasoconstricción pulmonar por hipoxia
+Sirve para mandar la sangre a donde hay aire. Pero si todo el pulmón está enfermo, se cierra todo. ~ Útil si es local, dañina si es general
+El ventrículo derecho es fino: tolera volumen, pero no tolera presión. ~ VD: tolera volumen, no presión
+Por eso el oxígeno es remedio: en el E P O C con hipoxemia grave alarga la vida. ~ Oxígeno domiciliario: mejora la supervivencia
+La forma aguda es la embolia pulmonar: el derecho se dilata de golpe. ~ Agudo: embolia pulmonar masiva
+== Caso | ["caso",["🚬","Hombre de 70 años, 50 años de cigarrillo. Disnea crónica, labios azules, yugulares llenas, piernas hinchadas. Pulmones sin crepitantes. P alta en DII.","¿El problema es del corazón izquierdo?"]]
+Está hinchado, pero sin crepitantes: el izquierdo no es el culpable. ~ Sin crepitantes: no parece falla izquierda
+P alta es aurícula derecha grande. ~ P pulmonar: aurícula derecha
+Años de cigarrillo, más corazón derecho: cor pulmonale por E P O C. ~ EPOC + falla derecha: cor pulmonale
+Tratás el pulmón: dejar de fumar, broncodilatadores y oxígeno. ~ Tratar la enfermedad pulmonar + O₂
 
 # 💪 | Miocardiopatías y miocarditis
 == Dilatada | ["heart",{"hi":["lv"],"lv":"dil"}]
@@ -223,6 +309,17 @@ En la hipertrófica el músculo crece sin motivo, sobre todo el tabique. ~ Hiper
 Es la principal causa de muerte súbita en jóvenes. ~ Principal causa de muerte súbita en jóvenes
 Se trata con betabloqueantes o calcioantagonistas, y nada de deporte de competencia. ~ Betabloqueante o calcioantagonista; sin deporte de competencia
 Con dos o más factores de riesgo, desfibrilador. ~ ≥2 factores de riesgo: desfibrilador
+== Tres corazones | ["scale",[["bad","Dilatada","falla la SÍSTOLE: bolsa floja"],["warn","Hipertrófica","falla la DIÁSTOLE: tabique grueso"],["warn","Restrictiva","falla la DIÁSTOLE: pared rígida"]]]
+Preguntate qué falla: ¿vaciar o llenar? ~ ¿Falla vaciar o llenar?
+En la hipertrófica obstructiva, el tabique tapa la salida. ~ Hipertrófica: obstruye la salida del VI
+Con menos sangre adentro, las paredes se acercan y obstruye más. Por eso el soplo sube al pararse y con Valsalva. ~ Soplo ↑ de pie y con Valsalva
+Y baja en cuclillas, porque el corazón se llena. ~ Soplo ↓ en cuclillas
+Por lo mismo, cuidado con diuréticos y nitratos: lo vacían. ~ Evitar deshidratación, diuréticos y nitratos
+== Caso | ["caso",["⚽","Chico de 17 años que se desmayó jugando al fútbol. Un tío murió de golpe a los 30. Soplo sistólico que aumenta cuando se pone de pie.","¿Qué sospechás?"]]
+Síncope con el esfuerzo es alarma, siempre. ~ Síncope de esfuerzo: alarma
+Más muerte súbita familiar, más un soplo que sube al pararse: hipertrófica. ~ Miocardiopatía hipertrófica
+Hoy mismo deja el deporte, y va al eco. ~ Suspender deporte + eco
+Tiene dos factores de riesgo: se piensa en el desfibrilador. Y hay que estudiar a la familia. ~ ≥2 factores: CDI · Estudiar familiares
 
 # 🚪 | Valvulopatías
 == Estenosis aórtica | ["heart",{"valve":"ea"}]
@@ -248,6 +345,17 @@ En la insuficiencia mitral, la sangre vuelve a la aurícula en cada sístole.
 La aguda puede venir de un infarto que rompe el músculo papilar, casi siempre el posteromedial, y termina en edema pulmonar. ~ Aguda: rotura del papilar posteromedial, edema pulmonar
 El soplo ocupa toda la sístole y se va a la axila. ~ Soplo holosistólico que irradia a la axila
 Se opera cuando hay síntomas o el ventrículo empieza a fallar, y es mejor reparar que cambiar. ~ Cirugía: síntomas o disfunción del VI; mejor reparar
+== El truco de los soplos | ["scale",[["warn","Sistólico","EA: a las carótidas · IM: a la axila"],["bad","Diastólico","IA: decreciente · EM: retumbo"]]]
+En la sístole la aórtica debe estar abierta y la mitral cerrada. ~ Sístole: aórtica abierta, mitral cerrada
+Entonces, soplo sistólico: la aórtica no abre, o la mitral no cierra. ~ Sistólico: estenosis aórtica o insuficiencia mitral
+En la diástole es exactamente al revés. ~ Diastólico: insuficiencia aórtica o estenosis mitral
+No memorices cuatro soplos. Razoná qué puerta está mal. ~ Pensar qué válvula está mal
+¿Por qué la aórtica estrecha da síncope? Porque en el esfuerzo los vasos se abren y el corazón no puede mandar más. ~ Síncope: el gasto no puede subir
+== Caso | ["caso",["👴","Hombre de 74 años que se marea al subir la escalera. Soplo sistólico rudo que va al cuello, pulso débil y lento. Área aórtica 0,8 cm².","¿Remedios o cirugía?"]]
+Va al cuello, y el pulso es chico y lento: estenosis aórtica. ~ Carótidas + parvus et tardus: EA
+Menos de un centímetro: grave. Y tiene síntomas. ~ <1 cm²: grave y sintomática
+No hay remedio que abra esa puerta: reemplazo, por cirugía o por catéter. ~ Reemplazo valvular, quirúrgico o por catéter
+Cuidado con los nitratos: necesita llenarse bien. ~ Precaución con vasodilatadores
 
 # 🎈 | Enfermedades del pericardio
 == Pericarditis aguda | ["ecg","peri"]
@@ -269,6 +377,16 @@ Se confirma con eco y se resuelve con pericardiocentesis inmediata. ~ Eco + peri
 En la crónica, el pericardio queda como una cáscara dura, a veces calcificada. La tuberculosis es causa frecuente. ~ Cicatriz rígida; tuberculosis
 El signo de Kussmaul: la presión venosa no baja al inspirar. ~ Kussmaul: la presión venosa no baja al inspirar
 El único tratamiento definitivo es sacar el pericardio. ~ Definitivo: resección del pericardio
+== ¿Pericarditis o infarto? | ["scale",[["ok","Pericarditis","ST sube en TODAS, cóncavo, PR baja"],["bad","Infarto","ST sube en UNA pared, baja en la opuesta"]]]
+Es la confusión más peligrosa, porque el tratamiento es opuesto. ~ Confundirlas es peligroso
+La bolsa envuelve todo el corazón: por eso el cambio está en casi todas las derivaciones. ~ Pericardio: cambio difuso
+La coronaria riega una zona: por eso el cambio es de una pared, con espejo enfrente. ~ Infarto: localizado, con imagen en espejo
+Si a una pericarditis le das trombolítico, puede sangrar adentro de la bolsa. ~ Trombolítico en pericarditis: taponamiento
+== Caso | ["caso",["🎈","Mujer de 50 años con cáncer de mama. Disnea que empeora. Presión 80/60, yugulares llenas, ruidos lejanos y pulmones limpios.","¿Qué hacés primero?"]]
+Hipotensa, yugulares llenas, ruidos apagados: tríada de Beck. ~ Tríada de Beck
+El pulmón está limpio, así que no es falla izquierda: es taponamiento. ~ Pulmón limpio: taponamiento
+Eco rápido y pericardiocentesis ya. ~ Eco + pericardiocentesis
+Mientras tanto, suero. Nada de diuréticos: ese corazón necesita llenarse. ~ Volumen sí · Diuréticos no
 
 # 🧱 | Angina y aterosclerosis
 == La placa | ["art",{"p":0.55}]
@@ -291,6 +409,16 @@ Uno o dos vasos, angioplastia. Tres vasos, tronco izquierdo, o diabetes, bypass.
 Y una rara: la angina de Prinzmetal. Acá no hay placa que tape, es un espasmo. ~ Prinzmetal: espasmo coronario focal
 Paciente más joven, dolor en reposo y S T elevado que después se va. ~ Dolor en reposo con ST elevado transitorio
 Nitratos y calcioantagonistas. La aspirina puede empeorarla. ~ Nitratos + calcioantagonistas; el AAS puede agravarla
+== Pedir y recibir | ["scale",[["bad","Sube el PEDIDO","taquicardia, presión alta, esfuerzo"],["bad","Baja la LLEGADA","placa, espasmo, anemia"],["ok","Tratamiento","bajar el pedido y abrir la llegada"]]]
+El corazón se riega en la diástole. Si va muy rápido, le queda menos tiempo para comer. ~ Las coronarias se llenan en diástole
+Por eso sirve tanto el betabloqueante: baja el pedido y da más tiempo. ~ Betabloqueante: menos demanda, más diástole
+La nitroglicerina abre las venas: llega menos sangre y el corazón trabaja menos. ~ Nitratos: bajan la precarga
+Hay que dejar unas horas sin nitratos por día, o pierden efecto. ~ Nitratos: intervalo libre para evitar tolerancia
+Y a todos, aspirina y estatina: son las que evitan el infarto. ~ AAS + estatina: previenen eventos
+== Caso | ["caso",["🪜","Hombre de 60 años, fumador, diabético. Opresión al subir dos pisos, dura 3 minutos y cede al parar. Igual desde hace seis meses. La coronariografía muestra tres vasos enfermos.","¿Angioplastia o bypass?"]]
+Mismo esfuerzo, misma duración, seis meses: es estable. ~ Patrón fijo: angina estable
+Si empezara a dar en reposo, o más seguido, ya sería inestable y se interna. ~ En reposo o en aumento: inestable
+Tres vasos y diabetes: bypass. ~ 3 vasos + diabetes: bypass
 
 # 💔 | Infarto y síndrome coronario agudo
 == Sin elevación del ST | ["art",{"p":0.6,"clot":0.5}]
@@ -323,6 +451,20 @@ Ese ventrículo necesita llenarse: solución salina, no nitratos. ~ Expansión c
 Fuera del hospital, por fibrilación ventricular, sobre todo en la primera hora. ~ Fuera del hospital: fibrilación ventricular
 Dentro del hospital, por falla de bomba. ~ En el hospital: falla de bomba
 Si se pierde más del cuarenta por ciento del ventrículo izquierdo, hay shock cardiogénico. ~ >40 % del VI: shock cardiogénico
+== Los minutos | ["time",[["0–10 min","electro al llegar"],["≤30 min","fibrinolítico, si toca"],["≤90 min","angioplastia, si hay sala"],["12 h","límite habitual para reperfundir"]]]
+El electro va antes que la troponina: diez minutos desde que cruza la puerta. ~ ECG en los primeros 10 minutos
+Si el S T está elevado, no esperes la troponina para abrir la arteria. ~ ST elevado: no esperar la troponina
+Tiempo es músculo: cada minuto se muere un poco más. ~ Tiempo es músculo
+Trombolítico, solo si el S T está elevado. Sin elevación, no se da. ~ Sin elevación del ST: fibrinolítico no
+Contraindicado si alguna vez tuvo una hemorragia cerebral, o sospechás disección. ~ No: hemorragia cerebral previa, disección
+== Se complica | ["time",[["Horas","fibrilación ventricular"],["2–7 días","se rompe: papilar, tabique, pared"],["Semanas","Dressler: pericarditis"],["Meses","aneurisma del ventrículo"]]]
+Soplo nuevo a los pocos días: se rompió algo. Papilar o tabique. ~ Soplo nuevo: papilar o tabique
+Dressler es una pericarditis tardía, por autoinmunidad. ~ Dressler: pericarditis autoinmune tardía
+== Caso | ["caso",["💔","Mujer de 68 años, diabética, con náuseas y sudor frío hace una hora. ST elevado en DII, DIII y aVF. Presión 85/50, yugulares llenas, pulmones limpios.","¿Le ponés nitroglicerina?"]]
+No tiene dolor porque es diabética, pero es un infarto inferior. ~ Diabética sin dolor: infarto inferior
+Hipotensa, yugulares llenas y pulmón limpio: tomó el ventrículo derecho. ~ Infarto del ventrículo derecho
+Nitroglicerina no: la hunde. ~ Nitratos: contraindicados ~ Conarem 2024
+Suero para llenar ese ventrículo, y correr a abrir la arteria. ~ Volumen + reperfusión ~ Conarem Sub 2026
 
 # 🩸 | Hipertensión arterial
 == Los números | ["scale",[["ok","Normal","<120 y <80"],["warn","Elevada","120–129 y <80"],["warn","Etapa 1","130–139 o 80–89"],["bad","Etapa 2","≥140 o ≥90"]]]
@@ -357,6 +499,19 @@ Es resistente si sigue arriba de ciento cuarenta noventa con tres fármacos, y u
 En la hipertensión maligna hay daño agudo: retina, riñón, cerebro. Bajá la presión media no más del veinticinco por ciento en las primeras dos horas. ~ Maligna: bajar la PAM ≤25 % en minutos a 2 h
 Se usa nitroprusiato, labetalol o nicardipino. ~ Nitroprusiato, labetalol o nicardipino IV
 En el embarazo, labetalol o nifedipina. ~ Embarazo: labetalol ~ Conarem 2024
+== Qué remedio para quién | ["scale",[["ok","Diabetes con albuminuria","IECA o ARA II"],["ok","Insuficiencia cardíaca","IECA + betabloqueante"],["ok","Embarazo","labetalol, nifedipina, metildopa"],["bad","Asma","sin betabloqueantes"],["bad","Gota","cuidado con tiazidas"]]]
+En la mayoría se empieza con tiazida, calcioantagonista, I E C A o A R A dos. ~ 1.ª línea: tiazida, calcioantagonista, IECA, ARA II
+El I E C A y el A R A dos no se juntan: dañan el riñón y suben el potasio. ~ IECA + ARA II: no combinar
+¿Por qué el I E C A arruina el riñón si las dos arterias están tapadas? Porque ese riñón filtra gracias a la angiotensina, y se la sacaste. ~ La angiotensina mantenía el filtrado
+La tiazida baja el sodio y el potasio, y sube el ácido úrico y el calcio. ~ Tiazidas: ↓Na⁺ ↓K⁺ · ↑ácido úrico ↑Ca²⁺
+== ¿Urgencia o emergencia? | ["scale",[["warn","Urgencia","presión muy alta SIN daño agudo: vía oral"],["bad","Emergencia","presión muy alta CON daño agudo: intravenoso"]]]
+La diferencia no es el número: es el daño. ~ Lo que decide es el daño de órgano
+¿Por qué no bajarla de golpe? Porque el cerebro se acostumbró a esa presión, y si cae, se queda sin sangre. ~ Bajar de golpe: isquemia cerebral
+== Caso | ["caso",["🩸","Mujer de 32 años, 170/110 con tres remedios, uno diurético. Un soplo en el abdomen. Le dieron enalapril y la creatinina pasó de 0,9 a 1,8.","¿Dónde está el problema?"]]
+Tres fármacos y uno es diurético: resistente. ~ ≥3 fármacos con diurético: resistente
+La creatinina se duplicó con el I E C A: arteria renal. ~ Creatinina ↑ con IECA: renovascular ~ Conarem 2018
+Mujer joven: displasia fibromuscular, no placa. ~ Mujer joven: displasia fibromuscular
+Suspendé el enalapril, pedí imagen de las arterias renales, y angioplastia. ~ Suspender IECA · Imagen · Angioplastia
 
 # 🎋 | Enfermedades de la aorta
 == Aneurisma torácico | ["aorta","tor"]
@@ -376,6 +531,16 @@ El dolor es súbito, muy intenso y desgarrador, con sudor. Puede haber distinta 
 Primero, betabloqueante intravenoso, para llegar a unos sesenta latidos. ~ 1.º Betabloqueante IV: FC ~60
 Después, nitroprusiato, para una sistólica de ciento veinte o menos. ~ 2.º Nitroprusiato: PAS ≤120
 Si compromete la ascendente, es tipo A, y va a cirugía de urgencia. Nada de trombolíticos. ~ Tipo A: cirugía de urgencia ~ Conarem 2026
+== Tipo A o tipo B | ["scale",[["bad","A: toma la ascendente","cirugía de urgencia"],["warn","B: solo la descendente","remedios; se opera si se complica"]]]
+¿Por qué la A es tan grave? Porque puede romperse hacia el pericardio, tapar una coronaria o romper la válvula aórtica. ~ Tipo A: taponamiento, infarto, insuficiencia aórtica
+¿Por qué primero el betabloqueante? Si das solo un vasodilatador, el corazón se acelera y desgarra más. ~ Vasodilatador solo: taquicardia, más desgarro
+El factor de riesgo más común es la hipertensión. En el joven, Marfan. ~ Riesgo: HTA; joven, Marfan
+Para verla: angiotomografía. Si está inestable, eco transesofágico. ~ AngioTC; inestable: eco transesofágico
+== Caso | ["caso",["⚡","Hombre de 59 años, hipertenso. Dolor desgarrador en el pecho que pasó a la espalda. Presión 190/100 en un brazo y 150/80 en el otro. Electro normal.","¿Le das aspirina y heparina?"]]
+¡Frená! Desgarrador, a la espalda, y brazos distintos: disección. ~ Disección aórtica
+Anticoagular acá puede matarlo. ~ Sin heparina ni trombolíticos
+Betabloqueante intravenoso, después nitroprusiato, y angiotomografía. ~ Betabloqueante → nitroprusiato · AngioTC
+Si toma la ascendente, quirófano ya. ~ Tipo A: cirugía urgente ~ Conarem 2026
 
 # 🦵 | Enfermedad arterial periférica
 == La claudicación | ["art",{"p":0.6,"label":"arteria de la pierna"}]
@@ -391,4 +556,17 @@ La angiografía no se pide de rutina: solo antes de revascularizar. ~ Angiograf�
 Antiagregante para proteger el corazón y el cerebro. ~ AAS o clopidogrel
 Cilostazol para caminar más: mejora la distancia de cuarenta a sesenta por ciento. ~ Cilostazol: +40–60 % de distancia
 Y se revasculariza si los síntomas incapacitan o la pierna está en peligro. ~ Revascularizar: claudicación incapacitante o isquemia crítica
+== Cuando es una urgencia | ["cards",[["😖","Dolor"],["⚪","Palidez"],["🚫","Sin pulso"],["🖐️","Parestesias"],["🦵","Parálisis"],["❄️","Fría"]]]
+Otra cosa es la isquemia aguda: la arteria se tapa de golpe. ~ Isquemia aguda: oclusión súbita
+Casi siempre es un émbolo del corazón, por fibrilación auricular, o una trombosis sobre la placa. ~ Émbolo (FA) o trombosis sobre placa
+Si hay parálisis o pierde la sensibilidad, quedan pocas horas. ~ Parálisis o anestesia: pierna en peligro
+Heparina enseguida, y destapar. ~ Heparina + revascularización urgente
+== Los números del índice | ["scale",[["ok","1,00 a 1,40","normal"],["warn","0,91 a 0,99","limítrofe"],["bad","0,90 o menos","enfermedad arterial"],["bad","Menos de 0,40","isquemia grave"],["warn","Más de 1,40","arteria calcificada: no confiar"]]]
+En el diabético la arteria se calcifica y no se comprime: el índice sale falsamente alto. ~ Diabético: índice falsamente alto
+Y el tratamiento que más cambia la historia: dejar de fumar y caminar con un plan. ~ Dejar de fumar + caminata supervisada
+== Caso | ["caso",["🦵","Hombre de 65 años, fumador. Le duele la pantorrilla a las dos cuadras y se le pasa parado. Índice tobillo-brazo 0,7.","¿Le pedís una angiografía?"]]
+Dolor al caminar que cede parado: claudicación. ~ Claudicación
+Cero coma siete confirma. No hace falta más estudio para el diagnóstico. ~ 0,7: confirma ~ Conarem 2022
+Aspirina o clopidogrel, estatina, dejar de fumar, caminar, y cilostazol. ~ Antiagregante + estatina + caminata + cilostazol
+Cilostazol no, si tiene insuficiencia cardíaca. ~ Cilostazol: contraindicado en IC
 Con esto cerramos la semana uno. ¡Muy bien, doc!
