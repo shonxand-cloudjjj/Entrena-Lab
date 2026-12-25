@@ -1,0 +1,185 @@
+// Semana 8. Mismo formato que s1.txt
+# R | Resumen de la Semana 8
+== Semana 8: trauma, quemados y heridas | ["steps",["A: vía aérea y cuello","B: respiración","C: circulación","D: neurológico","E: exposición"]]
+¡Hola! Hoy toca Cirugía: trauma, quemaduras y cicatrización.
+La revisión primaria busca lo que mata ya. ~ Revisión primaria: riesgo inmediato de vida ~ Conarem Sub 2024
+== Tórax | ["chest","tension"]
+Hipotenso, sin ruidos de un lado: neumotórax a tensión. Se descomprime sin esperar la placa. ~ Causa más frecuente de falla cardíaca en trauma ~ Conarem 2022
+Hipotensión, yugulares llenas y ruidos apagados: taponamiento. Confirmá con eco. ~ Beck: taponamiento; eco FAST ~ Conarem 2023
+== Abdomen | ["scale",[["bad","Inestable + FAST positivo","laparotomía"],["ok","Estable","tomografía"]]]
+Inestable con F A S T positivo: laparotomía. ~ Inestable + FAST positivo: laparotomía ~ Conarem 2024
+== Quemados | ["body","nueves"]
+Un brazo nueve, una pierna dieciocho: veintisiete por ciento. ~ Brazo 9 % + pierna 18 % = 27 % ~ Conarem 2025
+La orina ideal, treinta mililitros por hora. ~ Diuresis: 30 ml/h en adultos ~ Conarem 2025
+== Heridas | ["heal",{}]
+Los neutrófilos llegan primero, con pico a las veinticuatro a cuarenta y ocho horas. ~ Neutrófilos: 24–48 h ~ Conarem 2025
+Una herida que no cierra puede volverse carcinoma espinocelular. ~ Crónica: carcinoma espinocelular ~ Conarem 2020
+== ¡Listo! | ["cards",[["🚑","12 clases cortas"],["🐾","Un tema a la vez"]]]
+Ese fue el resumen. Elegí una clase y la vemos despacio.
+
+# 🚑 | A: la vía aérea
+== El orden | ["steps",["A: vía aérea + columna cervical","B: respiración","C: circulación y hemorragia","D: Glasgow","E: exponer y abrigar"]]
+En trauma el orden salva. Primero la vía aérea, protegiendo el cuello. ~ ABCDE: primero lo que mata ya ~ Conarem Sub 2024
+En la herida penetrante del cuello no se pone collarín: tapa y no ayuda. ~ Herida penetrante de cuello: sin collarín
+== ¿La necesita? | ["scale",[["ok","Habla normal","vía aérea bien por ahora"],["bad","Intubar","apnea, Glasgow bajo, quemadura inhalatoria, hematoma"]]]
+Hacelo hablar. El tono de voz te dice cómo está la vía aérea. ~ Tono de voz: indicador útil ~ Conarem Sub 2023
+La razón más común para intubar es el estado mental alterado. ~ Indicación más común: estado mental alterado
+== Cómo | ["steps",["Orotraqueal: la más usada","Si falla: cricotiroidotomía","Menor de 11 años: traqueostomía","Fractura de laringe: traqueostomía"]]
+Lo normal es orotraqueal. Si no se puede, cricotiroidotomía. ~ Falla la orotraqueal: cricotiroidotomía
+En menores de once años no, por el riesgo de estenosis. ~ <11 años o laringe rota: traqueostomía
+
+# 🫁 | B: el tórax
+== Lo que mata | ["cards",[["🎈","Neumotórax a tensión"],["🕳️","Neumotórax abierto"],["🦴","Tórax batiente"],["💨","Fuga masiva de aire"]]]
+Son cuatro problemas de la B. La contusión pulmonar sola no mata al instante. ~ Contusión pulmonar: no es de corto plazo ~ Conarem 2021
+== A tensión | ["chest","tension"]
+Disnea, hipotensión, sin ruidos de un lado, y la tráquea corrida al otro. ~ Hipotensión + sin ruidos + tráquea desviada
+Es clínico. Descomprimí con aguja y poné el tubo, antes de la placa. ~ Descomprimir antes de la radiografía
+Hoy se prefiere el quinto espacio, en la línea axilar anterior. ~ Aguja: 5.º espacio, línea axilar anterior
+== Abierto | ["chest","abierto"]
+Por la herida entra aire. Tapala con un apósito pegado en tres lados, que funciona como válvula. ~ Apósito fijado en 3 lados
+Si pegás los cuatro, lo convertís en uno a tensión. ~ Cerrado del todo: riesgo de tensión
+== Batiente | ["cards",[["3+","costillas seguidas"],["2+","lugares cada una"],["🔄","Movimiento paradójico"]]]
+Tres o más costillas seguidas, rotas en dos lugares. Un pedazo flota y se mueve al revés. ~ Evidente si respira espontáneamente ~ Conarem Sub 2026
+
+# 🩸 | C: la circulación
+== El pulso habla | ["bars",[["Radial",80,"80 mmHg"],["Femoral",70,"70 mmHg"],["Carotídeo",60,"60 mmHg"]]]
+Si solo palpás el carotídeo, la sistólica anda por sesenta. ~ Carotídeo: 60 · Femoral: 70 · Radial: 80 ~ Conarem 2022
+== Clases de shock | ["bars",[["I",15,"<15 %"],["II",30,"15–30 %"],["III",40,"30–40 %"],["IV",55,">40 %"]]]
+La presión recién cae en la clase tres. No esperes a eso. ~ Hipotensión: desde clase III (>30 %)
+Clase dos: pulso mayor a cien, presión normal. ~ II: FC >100, presión normal
+Clase tres: más de ciento veinte, hipotenso y confundido. ~ III: FC >120, hipotenso, 1.500–2.000 ml ~ Conarem 2020
+Clase cuatro: más de ciento cuarenta y letárgico. La bradicardia es de muy mal pronóstico. ~ IV: FC >140, letárgico, >2.000 ml
+== Dónde sangra | ["cards",[["Costilla","100–200 ml"],["Tibia","300–500 ml"],["Fémur","800–1.000 ml"],["Pelvis","1.500 a más de 2.000 ml"]]]
+Cinco lugares: afuera, tórax, abdomen, pelvis y huesos largos. ~ Buscar en 5 sitios
+La pelvis es la que más esconde. ~ Pelvis compleja: 1.500–2.000 ml o más ~ FCM-UNA 2025
+== Reponer | ["steps",["2 vías gruesas, calibre 16","Ringer lactato: hasta 2 litros","Sigue hipotenso: transfusión masiva","Meta: orina 0,5 ml/kg/h"]]
+La meta es la perfusión de los tejidos, no un número de presión. ~ Objetivo: perfusión hística ~ Conarem 2023
+Si no hay vía, aguja intraósea. ~ Sin acceso: vía intraósea
+Se transfunde con hemoglobina menor a siete. ~ Transfundir: Hb <7
+
+# 💔 | Hemotórax, taponamiento y toracotomía
+== Hemotórax masivo | ["chest","hemo"]
+Más de mil quinientos mililitros en la pleura. Es la lesión más importante de la C. ~ >1.500 ml: la principal amenaza ~ Conarem Sub 2023
+Lleva tubo y quirófano. ~ Tubo + cirugía
+== Taponamiento | ["heart",{"fluid":1}]
+Una puñalada en el tórax, hipotenso y con el cuello hinchado. ~ Herida precordial + yugulares ingurgitadas ~ Conarem 2018 y FCM-UNA 2026
+Beck: hipotensión, yugulares llenas, no aplanadas, y ruidos lejanos. ~ Yugulares distendidas, no aplanadas ~ FCM-UNA 2022
+Se confirma con eco F A S T. ~ Confirmar: eco FAST ~ Conarem 2023
+Sacar quince o veinte mililitros ya lo mejora por un rato. ~ Pericardiocentesis: 15–20 ml
+== Toracotomía en urgencias | ["time",[["Tórax penetrante","menos de 15 min de RCP"],["Trauma cerrado","menos de 10 min"],["Cuello o miembro","menos de 5 min"]]]
+En el paro por trauma, mirá cuánto lleva de reanimación: quince, diez y cinco minutos. ~ Penetrante <15 · Cerrado <10 · Cuello/miembro <5 ~ Conarem 2024 y 2026
+También si sigue en sesenta o menos de sistólica por taponamiento o hemorragia. ~ O PAS ≤60 persistente
+
+# 🧠 | Cabeza y columna
+== Glasgow | ["scale",[["ok","13–15","leve"],["warn","9–12","moderado"],["bad","8 o menos","grave: intubar"]]]
+Menos de catorce, tomografía. Ocho o menos, es grave. ~ <14: TC · ≤8: grave
+El anciano o anticoagulado lleva tomografía aunque tenga quince. ~ Anticoagulado o anciano: TC siempre
+== Base de cráneo | ["cards",[["👂","Battle: moretón detrás de la oreja"],["🦝","Ojos de mapache"],["💧","Líquido por nariz u oído"]]]
+El signo de Battle es el moretón detrás de la oreja. ~ Battle: equimosis retroauricular ~ Conarem 2022
+== Hematomas | ["scale",[["bad","Epidural","intervalo lúcido; operar antes de 70 min"],["bad","Subdural","peor pronóstico"]]]
+El epidural: pierde la conciencia, se recupera, y vuelve a caer. ~ Epidural: intervalo lúcido
+Se opera si la línea media se corre más de cinco milímetros. ~ Desplazamiento >5 mm: evacuar
+Lo peor para ese cerebro es la hipotensión y la falta de oxígeno. ~ Evitar hipotensión e hipoxia; tratar PIC >20
+== La médula | ["cards",[["Central","brazos peor que piernas, anciano"],["Anterior","pierde fuerza y dolor"],["Brown-Séquard","media médula: puñalada"],["Neurógeno","hipotenso con pulso lento"]]]
+Hipotenso con pulso lento: shock neurógeno. ~ Hipotensión + bradicardia: neurógeno
+Brown Séquard: del lado de la lesión pierde fuerza, y del otro, dolor y temperatura. ~ Brown-Séquard: hemisección
+En la médula ya no se dan corticoides. ~ Corticoides: no recomendados
+
+# 🔪 | Abdomen
+== Trauma cerrado | ["steps",["FAST","Inestable y positivo: laparotomía","Estable y positivo: tomografía","Inestable y negativo: aspirado peritoneal"]]
+Todo depende de la estabilidad. Inestable con F A S T positivo, al quirófano. ~ Inestable + FAST (+): laparotomía ~ Conarem 2024
+Estable, tomografía. ~ Estable: TC
+Panza dura como tabla, también se opera. ~ Rigidez abdominal: cirugía urgente ~ Conarem 2024
+== Penetrante | ["scale",[["bad","Bala en la cara anterior","laparotomía"],["ok","Bala en cuadrante superior derecho, estable","tomografía y observar"],["warn","Toracoabdominal","laparoscopia: mirar el diafragma"],["warn","Flanco o espalda","TC con contraste"]]]
+Bala que entra al abdomen por adelante: nueve de cada diez tienen lesión grave. Laparotomía. ~ Bala anterior: laparotomía ~ Conarem 2024
+La excepción es el cuadrante superior derecho en un paciente estable. ~ CSD aislado y estable: TC y observación ~ Conarem 2019
+Herida toracoabdominal: laparoscopia, porque el diafragma se lastima sin avisar. ~ Toracoabdominal: laparoscopia ~ Conarem 2019
+== Hígado y bazo | ["bars",[["Grado I",1,"<1 cm"],["Grado II",3,"1–3 cm"],["Grado III",5,">3 cm"]]]
+Laceración de menos de uno, de uno a tres, y de más de tres centímetros. ~ 1–3 cm: grado II ~ Conarem 2026
+Con estabilidad, casi todos se manejan sin operar. ~ Estable: manejo no quirúrgico
+La angiografía puede embolizar y frenar la hemorragia. ~ Angioembolización hepática ~ Conarem 2023
+En quirófano, el sangrado del hígado se controla con compresas alrededor. ~ Taponamiento perihepático ~ Conarem 2020
+Si sacás el bazo, vacuná contra neumococo, Haemophilus y meningococo. ~ Esplenectomía: vacunar a los 14 días
+== Control de daños | ["cards",[["❄️","Frío: <35 °C"],["🧪","Acidosis: pH <7,2"],["🩸","No coagula"]]]
+La tríada letal: frío, ácido y sin coagular. Ahí se opera poco, y se vuelve en veinticuatro horas. ~ Tríada letal: cirugía abreviada, volver a las 24 h
+== Compartimental abdominal | ["scale",[["warn",">20 mmHg","hipertensión intraabdominal"],["bad",">25–30 + falla de órgano","síndrome, según el texto"]]]
+La presión dentro del abdomen aplasta todo: sube la presión de la vía aérea y deja de orinar. ~ Oliguria y presión alta en la vía aérea
+Se mide por la vejiga. En el examen, el corte fue veinte. ~ Corte del examen: 20 mmHg ~ Conarem 2018 y 2019
+
+# 🦴 | Pelvis, riñón y vejiga
+== Uretra | ["cards",[["🩸","Sangre en el meato"],["🟣","Hematoma perineal"],["⬆️","Próstata alta"]]]
+Sangre en el meato: sospechá la uretra, y no pases la sonda a ciegas. ~ Sangre en el meato: lesión de uretra
+== Vejiga y riñón | ["scale",[["bad","Vejiga intraperitoneal","cirugía"],["ok","Vejiga extraperitoneal","sonda 2 semanas"],["ok","Riñón, trauma cerrado","90 % sin operar"]]]
+Si la vejiga se rompe hacia el peritoneo, se opera. Si es afuera, alcanza con la sonda. ~ Intraperitoneal: cirugía · Extraperitoneal: sonda
+
+# 🔥 | Quemaduras: evaluar
+== La regla de los 9 | ["body","nueves"]
+Cabeza nueve, cada brazo nueve, cada pierna dieciocho, y el tronco dieciocho adelante y dieciocho atrás. ~ Cabeza 9 · Brazo 9 · Pierna 18 · Tronco 18+18
+Un brazo y una pierna: veintisiete. ~ Brazo + pierna: 27 % ~ Conarem 2025
+Las de primer grado no se cuentan. ~ No contar las de primer grado
+== Profundidad | ["layers",["1.º grado: epidermis. Duele, sin ampollas","2.º grado: dermis. Ampollas, duele mucho","3.º grado: todo el espesor. Duro, no duele","4.º grado: músculo y hueso"]]
+La segunda es la que más duele, y hace ampollas. ~ 2.º grado: ampollas y mucho dolor
+La tercera no duele, porque quemó los nervios. Toma todo el espesor de la piel. ~ Todo el espesor: tercer grado ~ Conarem 2021
+== Los tipos | ["scale",[["bad","Flama","la que más interna y mata"],["warn","Eléctrica","arritmias, rabdomiólisis: ECG"],["warn","Ácido","coagulación"],["bad","Álcali","licuefacción: más profunda"]]]
+La causa más común de internación es la flama. ~ Flama: principal causa de internación ~ Conarem 2022
+Ácido, necrosis por coagulación. Álcali, por licuefacción. ~ Ácido: coagulación ~ Conarem 2026
+La excepción es el ácido fluorhídrico, que también licúa. ~ Fluorhídrico: licuefacción
+Lavado con agua treinta minutos. El polvo se cepilla primero. ~ Irrigar ≥30 min; polvo: retirarlo en seco
+
+# 💧 | Quemaduras: tratar
+== Los líquidos | ["steps",["3–4 ml × kg × % quemado","Ringer lactato","Mitad en las primeras 8 horas","Mitad en las 16 siguientes"]]
+Parkland: tres a cuatro mililitros, por kilo, por porcentaje quemado. ~ Parkland: 3–4 ml/kg/%, Ringer lactato
+La mitad en las primeras ocho horas, contando desde la quemadura, no desde que llegó. ~ Las 8 h cuentan desde la quemadura
+La guía es la orina: treinta mililitros por hora. ~ Meta: 30 ml/h en adultos ~ Conarem 2025
+== El humo | ["cards",[["🗣️","Vía aérea que se hincha: intubar temprano"],["🩸","CO: oxígeno 100 %"],["☠️","Cianuro: hidroxicobalamina"]]]
+Si inhaló humo, intubá temprano, antes de que se cierre. ~ Inhalación: intubar temprano
+En la intoxicación por monóxido, el oxímetro miente. Medí carboxihemoglobina. ~ CO: el oxímetro engaña; O₂ al 100 %
+Acidosis láctica que no se va: pensá en cianuro. ~ Cianuro: acidosis láctica persistente
+== Lo que no | ["scale",[["bad","No","antibiótico profiláctico, corticoides"],["ok","Sí","antitetánica, sulfadiazina de plata, analgesia, abrigo"]]]
+Nada de antibióticos para prevenir. ~ Sin antibióticos profilácticos
+Tópico, sulfadiazina de plata. ~ Sulfadiazina de plata
+== Complicaciones | ["cards",[["🎈","Compartimental abdominal"],["💉","Infección del catéter"],["🦵","Trombosis: hasta 25 %"],["🔪","Circunferencial: escarotomía"]]]
+Si le das mucho líquido, puede hacer compartimental: sube la presión en la vía aérea. ~ Presión alta en la vía aérea ~ Conarem 2023
+Tiene mucho riesgo de infección por el catéter. ~ Infección del torrente sanguíneo ~ Conarem Sub 2023
+La quemadura que rodea un brazo aprieta como torniquete: escarotomía. ~ Circunferencial: escarotomía
+
+# 🩹 | Cicatrización: las fases
+== Quién llega y cuándo | ["heal",{}]
+Primero las plaquetas, que tapan y llaman al resto. Eso es hemostasia e inflamación. ~ Plaquetas: hemostasia, inician la inflamación
+Después los neutrófilos, con pico a las veinticuatro a cuarenta y ocho horas. ~ Neutrófilos: 24–48 h ~ Conarem 2025
+Siguen los macrófagos, los directores de la obra. ~ Macrófagos: 48–96 h, esenciales
+Y los fibroblastos, del cuarto al duodécimo día. ~ Fibroblastos: días 4–12, proliferación
+== El colágeno | ["scale",[["warn","Tipo III","primero: provisorio"],["ok","Tipo I","final: el principal de la piel"]]]
+Es la proteína más abundante del cuerpo. ~ La proteína más abundante ~ Conarem 2024
+Primero el tipo tres, y después lo cambia por el uno. ~ III al principio, I al final
+La cicatriz madura en seis a doce meses, y nunca queda tan fuerte como antes. ~ Remodelación: 6–12 meses
+== Cómo cierra | ["cards",[["1.ª","suturada y limpia"],["2.ª","abierta: granula y se contrae"],["3.ª","cierre tardío"]]]
+La que contrae la herida es el miofibroblasto. ~ Contracción: miofibroblastos
+Primera intención es suturada. Segunda, abierta. Tercera, se cierra unos días después. ~ 1.ª suturada · 2.ª abierta · 3.ª diferida
+
+# 🧵 | Qué la frena
+== Los factores | ["cards",[["🍬","Diabetes"],["💊","Corticoides"],["🍽️","Desnutrición"],["🦠","Infección"],["🫁","Falta de oxígeno"],["☢️","Radiación"]]]
+Todo lo que baja el oxígeno o las defensas la frena. ~ Hipoxia, diabetes, corticoides, desnutrición
+La vitamina C hace falta para el colágeno. La A revierte el efecto de los corticoides. ~ Vitamina C: colágeno · Vitamina A: contra corticoides
+El zinc también. ~ Zinc: epitelización
+== Las heredadas | ["scale",[["warn","Ehlers-Danlos","piel elástica, hernias, colágeno defectuoso"],["warn","Marfan","fibrilina: alto, aorta"],["warn","Osteogénesis imperfecta","colágeno I: huesos frágiles"]]]
+Un niño con hernias que se repiten y moretones: Ehlers Danlos. ~ Hernias + hematomas en un niño: Ehlers-Danlos
+== Cicatriz de más | ["scale",[["ok","Hipertrófica","no sale del borde, mejora sola"],["bad","Queloide","se pasa del borde, vuelve"]]]
+La hipertrófica respeta el borde. El queloide lo invade. ~ Hipertrófica: dentro del borde · Queloide: lo sobrepasa
+== Adherencias | ["cards",[["🥇","Causa n.º 1 de obstrucción delgada"],["💧","No secar los tejidos"],["🔬","Laparoscopia: menos"]]]
+Son la causa más común de obstrucción del intestino delgado. ~ Adherencias: 1.ª causa de obstrucción delgada
+Se previenen tratando bien los tejidos: sin dejar que se sequen y sin isquemia. ~ Evitar desecación e isquemia ~ Conarem 2023
+
+# 🦶 | Heridas crónicas
+== Más de 3 meses | ["cards",[["3 meses","sin cerrar: crónica"],["🎗️","Marjolin: se hizo cáncer"],["🔬","Biopsia del borde"]]]
+Si no cierra en tres meses, es crónica. ~ Crónica: >3 meses
+Con bordes levantados, biopsia: puede ser un carcinoma espinocelular. ~ Marjolin: carcinoma espinocelular ~ Conarem 2020
+== ¿Qué úlcera es? | ["scale",[["bad","Arterial","duele, claudica: revascularizar"],["ok","Venosa","no duele, maléolo interno: comprimir"],["warn","Diabética","neuropatía 60–70 %"]]]
+La arterial duele, y no cierra sin sangre: hay que revascularizar. ~ Arterial: dolor; revascularizar
+La venosa está arriba del maléolo interno, y se trata con compresión. ~ Venosa: maléolo interno; compresión
+La del diabético es sobre todo por neuropatía. ~ Diabética: neuropatía 60–70 %
+== Por presión | ["layers",["I: piel intacta, roja, no palidece","II: epidermis y dermis","III: todo el espesor, sin pasar la fascia","IV: músculo y hueso"]]
+Etapa uno: roja, y no palidece al apretar. ~ I: eritema que no palidece
+La tres toma todo el espesor sin pasar la fascia. La cuatro llega a músculo y hueso. ~ III: hasta la fascia · IV: músculo y hueso
+Se trata sacando la presión, limpiando y nutriendo. ~ Aliviar presión, desbridar, nutrir
+Con esto cerramos la semana ocho. ¡Sos crack, doc!

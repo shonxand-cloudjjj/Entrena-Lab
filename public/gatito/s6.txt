@@ -1,0 +1,161 @@
+// Semana 6. Mismo formato que s1.txt
+# R | Resumen de la Semana 6
+== Semana 6: el recién nacido enfermo | ["baby",{"k":"acro","l":[["¿respira bien?",320,50,240,112]]}]
+¡Hola! Pediatría otra vez, pero ahora con el recién nacido que tiene problemas.
+Te cuento lo que más toman. ~ Pediatría: neonatología
+== Respira mal | ["scale",[["bad","Prematuro","membrana hialina: falta surfactante"],["warn","Cesárea sin trabajo de parto","taquipnea transitoria"],["bad","Término con meconio","aspiración meconial"]]]
+Prematuro que se queja y empeora: membrana hialina. ~ Prematuro: déficit de surfactante ~ Conarem Sub 2024
+Cesárea sin trabajo de parto y mejora rápido: taquipnea transitoria. ~ Cesárea: taquipnea transitoria ~ Conarem Sub 2023
+== Reanimar | ["steps",["Calor, secar, estimular","Minuto de oro","No respira o FC <100: ventilar","FC <60: compresiones 3:1"]]
+Si no respira o late a menos de cien, ventilá con presión positiva. ~ FC <100 o apnea: ventilación ~ Conarem Sub 2026
+Desde las treinta y cinco semanas se empieza con aire ambiente, veintiuno por ciento. ~ ≥35 semanas: O₂ al 21 % ~ Conarem 2026
+== Amarillo | ["body","kramer"]
+Ictericia en las primeras veinticuatro horas nunca es fisiológica. ~ <24 h: estudiar con Coombs, grupo y hemograma ~ Conarem 2023
+Más de dos semanas con heces blancas: atresia biliar. ~ Heces acólicas: atresia biliar ~ Conarem 2021
+== Infección y azúcar | ["cards",[["💉","Sepsis precoz: ampicilina + gentamicina"],["🍬","Temblor o convulsión: glucemia"]]]
+Un bebé grande que tiembla o convulsiona: pedí glucemia ya. ~ Convulsión en bebé grande: glucemia ~ Conarem 2023
+Si está asintomático y succiona bien, primero el pecho. ~ Asintomático: alimentar al pecho ~ Conarem Sub 2025
+== Dormir seguro | ["baby",{"k":"rosa","l":[["boca arriba",330,60,240,96]]}]
+Boca arriba, colchón firme, sin colecho y sin humo. ~ Muerte súbita: boca arriba, colchón firme ~ Conarem 2022 y 2026
+== ¡Listo! | ["cards",[["👶","10 clases cortas"],["🐾","Un tema a la vez"]]]
+Ese fue el resumen. Elegí una clase y la vemos despacio.
+
+# 🌙 | Muerte súbita del lactante
+== Qué es | ["time",[["1–4 meses","mayor riesgo"],["6 meses","la mayoría ocurre antes"]]]
+Es la muerte de un lactante que queda sin explicación, incluso después de la autopsia. ~ Sin explicación tras autopsia completa
+Es la causa más frecuente de muerte después del primer mes. El pico es entre uno y cuatro meses. ~ Pico: 1–4 meses
+== Riesgo y protección | ["scale",[["bad","Aumentan","boca abajo, colecho, tabaco, cama blanda, calor, prematurez"],["ok","Protegen","boca arriba, pecho, chupete, cuna propia"]]]
+Riesgos: boca abajo, compartir la cama, tabaco, ropa blanda y mucho calor. ~ Prono, colecho, tabaco, calor ~ Conarem 2022 y 2026
+Protegen el pecho y el chupete. ~ Protegen: lactancia y chupete
+Consejo al alta: boca arriba, colchón firme, misma pieza pero su propia cuna. ~ Boca arriba, firme, cuna propia ~ Conarem 2022
+
+# 😮‍💨 | Apnea del prematuro
+== ¿Pausa o apnea? | ["scale",[["ok","Respiración periódica","pausas de 5–10 s, sin cambios: normal"],["bad","Apnea","20 s o más, o menos con cianosis o bradicardia"]]]
+Las pausas cortitas, sin cambio de color, son normales. ~ Respiración periódica: normal
+Apnea es veinte segundos o más, o menos si se pone azul o baja el pulso. ~ Apnea: ≥20 s, o menos con cianosis o bradicardia ~ FCM-UNA 2023
+== Tipos | ["cards",[["Central","no hay esfuerzo"],["Obstructiva","hay esfuerzo, no pasa aire"],["Mixta","la más común: 50–75 %"]]]
+En la del prematuro, la más común es la mixta. ~ Prematuro: mixta (50–75 %)
+En un bebé de término, la apnea siempre se estudia. ~ En término: siempre estudiar
+== Tratamiento | ["steps",["Leve: estímulo táctil","Repetida: cafeína","Se resuelve cerca de las 37 semanas"]]
+Si se repite, cafeína: dura más y tiene menos efectos que la teofilina. ~ Cafeína: metilxantina de elección
+Si aparece después de la segunda semana en un prematuro que estaba bien, buscá infección u otra causa. ~ Nueva tras 2 semanas: buscar causa grave
+
+# 🫁 | Dificultad respiratoria
+== Membrana hialina | ["cards",[["🧴","Falta surfactante"],["📷","Vidrio esmerilado"],["🌳","Broncograma aéreo"],["⬇️","Volumen bajo"]]]
+Al pulmón inmaduro le falta surfactante, y los alvéolos se pegan. ~ Déficit de surfactante; menos edad, más riesgo ~ Conarem Sub 2024
+Más riesgo si la madre es diabética, si es cesárea o si son gemelos. ~ Más riesgo: diabetes materna, cesárea ~ FCM-UNA 2021 y 2023
+En minutos tiene quejido, tiraje y aleteo, y empeora hasta el tercer día. ~ Quejido, tiraje; pico a los 3 días
+La placa: vidrio esmerilado con broncograma. ~ Rx: vidrio esmerilado + broncograma aéreo ~ Conarem Sub 2025
+== Prevenir y tratar | ["steps",["Antes de nacer: betametasona, 24–36 semanas","Al nacer: CPAP nasal","No responde: intubar + surfactante"]]
+El corticoide a la madre baja la mortalidad, la hemorragia cerebral y la enterocolitis. ~ Corticoide prenatal: 24–36 semanas
+Al nacer, C P A P. Si no alcanza, surfactante por el tubo. ~ CPAP; si falla, surfactante endotraqueal ~ Conarem 2024
+== Taquipnea transitoria | ["cards",[["🔪","Cesárea sin trabajo de parto"],["💧","Líquido en las cisuras"],["⏱️","Mejora rápido"]]]
+Es el pulmón húmedo: quedó líquido por no pasar por el parto. ~ Cesárea sin trabajo de parto ~ Conarem Sub 2023
+Mejora rápido y con poco oxígeno. ~ Mejora con O₂ <40 %; es de exclusión
+== Aspiración de meconio | ["cards",[["📅","Término o postérmino"],["🐝","Infiltrados parcheados"],["🎈","Pulmón inflado"],["⚠️","Hipertensión pulmonar"]]]
+Bebé de cuarenta semanas, con líquido verde, y dificultad respiratoria. ~ 40 semanas + meconio + infiltrados parcheados ~ Conarem Sub 2024
+Puede dar neumotórax e hipertensión pulmonar persistente. ~ Riesgo: neumotórax, hipertensión pulmonar
+
+# 🧠 | Falta de oxígeno al nacer
+== Los estadios | ["scale",[["ok","1","hiperalerta, tono normal: evoluciona bien"],["warn","2","letárgico, hipotónico, en flexión: variable"],["bad","3","coma, flácido, descerebrado: grave"]]]
+El dos es el que toman: letárgico, hipotónico y en flexión. ~ Estadio 2: letárgico, hipotónico, flexión ~ Conarem 2020
+== Mal pronóstico | ["cards",[["pH <6,7","90 % muere o queda dañado"],[">25","déficit de base"],["0–3","Apgar a los 5 minutos"]]]
+Un pH menor a seis coma siete es de muy mal pronóstico. ~ pH <6,7 y déficit de base >25 ~ Conarem 2021
+La resonancia es la imagen más sensible. ~ Imagen más sensible: resonancia
+== Enfriar | ["steps",["Empezar antes de las 6 horas","33–34 °C","Durante 72 horas","Recalentar lento: <0,5 °C por hora"]]
+La hipotermia protege el cerebro, pero hay que empezar antes de las seis horas. ~ Hipotermia: <6 h, 33–34 °C, 72 h
+Para las convulsiones, fenobarbital. ~ Convulsiones: fenobarbital
+
+# 🐣 | Prematuridad
+== Las categorías | ["time",[["34–36 semanas","tardío o leve"],["30–33","moderado"],["26–29","extremo"],["22–25","muy extremo"]]]
+Esta es la clasificación del Ministerio de Salud, que es la que tomaron. ~ Extremo: 26–29 semanas ~ Conarem Sub 2025
+Prematuro es menos de treinta y siete semanas. ~ Prematuro: <37 semanas
+== Los riesgos | ["cards",[["🫁","Membrana hialina"],["🧠","Hemorragia intraventricular"],["👁️","Retinopatía"],["💨","Displasia broncopulmonar"],["💩","Enterocolitis"],["🫀","Ductus abierto"]]]
+Las que más matan: la dificultad respiratoria y la hemorragia intraventricular. ~ Mortalidad: SDR y hemorragia intraventricular ~ Conarem 2020
+La secuela más frecuente es la displasia broncopulmonar. ~ Más frecuente: displasia broncopulmonar
+== Chico para la edad | ["cards",[["🍬","Hipoglucemia"],["🩸","Policitemia: sangre espesa"],["❄️","Hipotermia"],["😮‍💨","Asfixia"]]]
+El que creció poco tiene la sangre más espesa: hiperviscosidad. ~ PEG o CIR: hiperviscosidad ~ Conarem 2020
+== Seguimiento | ["steps",["Fondo de ojo: <1.500 g o <30 semanas","Audición antes del alta","Edad corregida: hasta 24 meses si <32 semanas","Hasta 12 meses si 32–36"]]
+Para evaluar el desarrollo usá la edad corregida. ~ Corregir: 24 meses si <32 semanas; 12 si 32–36 ~ Conarem Sub 2025
+La leche materna baja la enterocolitis y la retinopatía. ~ Leche materna: protege
+
+# 🦠 | Infecciones del recién nacido
+== Sepsis | ["scale",[["bad","Temprana","antes de las 72 h: del parto"],["warn","Tardía","después de las 72 h: del ambiente"]]]
+Los signos son vagos: no come, está dormido, temperatura inestable. ~ Rechazo, letargo, temperatura inestable
+Bacterias: estreptococo del grupo B, E. coli y Listeria. ~ EGB, E. coli, Listeria
+Reactantes: proteína C reactiva, procalcitonina y eritrosedimentación. ~ PCR, procalcitonina, VSG ~ Conarem 2019
+Índice de neutrófilos inmaduros sobre totales de cero coma dos o más: sospecha. ~ I/T ≥0,2: el índice más sensible
+== Con factores de riesgo | ["steps",["Término, 1–2 factores: hemograma","Normal: observar 48–72 h","Alterado, o 3 factores: hemocultivos + antibiótico","Prematuro: con 2 factores ya se trata"]]
+Bolsa rota de más de dieciocho horas, fiebre materna, infección urinaria. Contá los factores. ~ Bolsa rota >18 h, corioamnionitis, ITU
+Asintomático con uno o dos: laboratorio y decidís según el resultado. ~ 1–2 factores: laboratorio y decidir ~ Conarem 2025
+== Antibióticos | ["cards",[["Precoz","ampicilina + gentamicina"],["Meningitis","cefotaxima"],["Tardía","vancomicina + aminoglucósido"]]]
+Precoz: ampicilina más gentamicina. ~ Precoz: ampicilina + gentamicina
+Si hay meningitis, cefotaxima. ~ Meningitis: cefotaxima
+== TORCH y sífilis | ["cards",[["T","Toxoplasma"],["O","Otros: sífilis, parvovirus, Zika"],["R","Rubéola"],["C","Citomegalovirus"],["H","Herpes"]]]
+Pensá en TORCH si creció poco, o tiene hígado grande y petequias. ~ TORCH: retraso del crecimiento, anomalías
+Sífilis: si la madre no se trató, o recibió eritromicina, el bebé se considera infectado. ~ Madre sin tratar o con eritromicina: sífilis congénita ~ FCM-UNA 2025
+El tratamiento es penicilina G cristalina intravenosa, diez días. ~ Penicilina G cristalina IV, 10 días ~ Conarem Sub 2026
+== Enterocolitis | ["cards",[["🐣","Prematurez: el mayor riesgo"],["🫧","Neumatosis: confirma"],["⚠️","Gas en la porta: grave"],["🔪","Neumoperitoneo: cirugía"]]]
+Prematuro con panza hinchada y sangre en las heces. ~ Distensión + sangre en heces
+Aire en la pared del intestino, neumatosis, confirma. ~ Neumatosis intestinal: diagnóstica
+Si hay aire libre, se perforó: cirugía. ~ Neumoperitoneo: única indicación absoluta de cirugía
+
+# 🟡 | Ictericia
+== ¿Desde cuándo? | ["time",[["Primeras 24 h","nunca fisiológica: hemólisis, sepsis"],["Día 2–7","fisiológica"],["Después del día 7","leche materna, hipotiroidismo"],["Más de 2 semanas","atresia biliar"]]]
+La fecha te da el diagnóstico. En las primeras veinticuatro horas, siempre es patológica. ~ <24 h: bilirrubina, grupo, Coombs, hemograma ~ Conarem 2023
+La fisiológica empieza al segundo o tercer día, con la directa menor a uno coma cinco. ~ Fisiológica: directa <1,5 mg/dl ~ Conarem Sub 2023
+== Kramer | ["body","kramer"]
+Baja de la cabeza a los pies. Cuanto más abajo, más alta. ~ Progresión céfalo-caudal
+Tronco superior, de cinco a doce. Palmas y plantas, dieciocho o más. ~ Tronco superior: 5–12 mg/dl ~ Conarem Sub 2024 y 2025
+== Las dos del pecho | ["scale",[["warn","De la lactancia","1.ª semana: toma poco. Más tomas"],["ok","De la leche materna","después del día 7: bebé sano"]]]
+La de la lactancia es por falta de leche. Solución: más de diez tomas por día. ~ De la lactancia: más de 10 tomas al día
+La de la leche materna viene después de la primera semana, con un bebé que crece bien. ~ De la leche: después del día 7 ~ Conarem Sub 2024
+== Las que no son inocentes | ["cards",[["⚪","Heces blancas: atresia biliar"],["🐢","Estreñido, lengua grande: hipotiroidismo"]]]
+Bilirrubina directa alta siempre es enfermedad. Con heces blancas, atresia biliar. ~ Directa alta + heces acólicas: atresia biliar ~ Conarem 2021
+Ictericia larga, hernia umbilical, lengua grande y estreñimiento: hipotiroidismo. ~ Macroglosia, hernia, estreñimiento: hipotiroidismo ~ Conarem 2023
+== Kernicterus | ["steps",["Bilirrubina indirecta >20","Letargo, pierde el Moro","Opistótonos","Fototerapia o exanguinotransfusión"]]
+La indirecta entra al cerebro, casi siempre cuando pasa de veinte. ~ Indirecta >20 mg/dl: ganglios basales
+Se trata con fototerapia. Si falla, o hay signos neurológicos, exanguinotransfusión. ~ Fototerapia; si falla, exanguinotransfusión
+La fototerapia está prohibida en la porfiria. ~ Fototerapia: contraindicada en porfiria
+
+# 🩸 | Hemólisis y policitemia
+== Rh | ["steps",["Madre Rh negativo, bebé Rh positivo","Se sensibiliza en el parto","El siguiente bebé sufre la hemólisis","Se previene con anti-D"]]
+El primer bebé casi siempre se salva, porque la madre recién se sensibiliza en el parto. ~ No suele afectar al primer embarazo ~ Conarem Sub 2026
+La anti D va antes de las setenta y dos horas: parto, aborto, ectópico o amniocentesis. ~ Anti-D: dentro de las 72 h
+Coombs directo positivo. El caso extremo es el hidrops: bebé hinchado. ~ Coombs directo +; hidrops si Hb <5
+== ABO | ["scale",[["bad","Rh","grave, empeora con cada embarazo"],["ok","ABO","la más frecuente, leve; madre O"]]]
+La más frecuente es la A B O: madre O, bebé A o B. Es más suave. ~ ABO: más frecuente y leve; esferocitos
+== Policitemia | ["cards",[["65 %","hematocrito"],["22","g/dl de hemoglobina"],["🪢","Pinzamiento tardío"],["🍬","Madre diabética"]]]
+Demasiados glóbulos rojos: hematocrito de sesenta y cinco o más. ~ Hto ≥65 % o Hb ≥22
+La sangre se espesa, y da hipoglucemia, ictericia y plaquetas bajas. ~ Hiperviscosidad, hipoglucemia, trombocitopenia
+Con síntomas y más de setenta, exanguinotransfusión parcial. ~ Hto ≥70–75 % con síntomas: exanguino parcial
+
+# 🚨 | Reanimación
+== El minuto de oro | ["steps",["Calor, secar, estimular, posición de olfateo","Aspirar solo si hay secreciones","Evaluar respiración y frecuencia","Ventilar antes de los 60 segundos"]]
+Tenés sesenta segundos para los pasos iniciales y para empezar a ventilar. ~ Minuto de oro: 60 s ~ Conarem Sub 2026
+Para estimular: golpecitos en las plantas, o frotar la espalda. Nunca sacudir. ~ Plantas de los pies o espalda ~ Conarem 2023 y Sub 2024
+== Ventilar | ["cards",[["<100","lpm o no respira: ventilar"],["40–60","por minuto"],["21 %","O₂ si ≥35 semanas"],["21–30 %","si <35 semanas"]]]
+Menos de cien latidos, o no respira: presión positiva. ~ FC <100 o apnea: VPP ~ Conarem Sub 2026
+Con treinta y cinco semanas o más, aire ambiente. ~ ≥35 semanas: 21 % ~ Conarem 2026 y Sub 2026
+== MR SOPA | ["cards",[["M","Mascarilla: ajustar"],["R","Reposicionar la cabeza"],["S","Succión boca y nariz"],["O","Abrir la boca"],["P","Presión: aumentar"],["A","Alternativa: tubo o máscara laríngea"]]]
+Si después de treinta segundos no mejora, no pases a compresiones. Primero corregí la ventilación. ~ 30 s sin mejoría: MR SOPA ~ Conarem 2025 y Sub 2025
+== Menos de 60 | ["steps",["Intubar","Compresiones 3:1, O₂ al 100 %","60 segundos más: adrenalina","Vía: vena umbilical"]]
+Si sigue en menos de sesenta con buena ventilación, intubá y comprimí. ~ FC <60: compresiones 3:1 + O₂ 100 %
+Si no responde, adrenalina por la vena umbilical. ~ Adrenalina: vena umbilical, cada 3–5 min
+== Casos especiales | ["cards",[["💩","Meconio: igual que a todos"],["🫁","Hernia diafragmática: intubar ya"],["🎗️","Gastrosquisis: sin membrana"],["🎈","Onfalocele: con membrana"]]]
+Con meconio, ya no se intuba para aspirar. Se hace lo mismo que con todos. ~ Meconio: pasos iniciales iguales ~ Conarem 2021
+En la hernia diafragmática no uses máscara: intubá de una vez. ~ Hernia diafragmática: intubar y sonda gástrica
+
+# 🍬 | Azúcar, calcio y magnesio
+== Hipoglucemia | ["cards",[["🤰","Hijo de madre diabética"],["🤲","Temblor, apatía, cianosis"],["⚡","Convulsiones"]]]
+El hijo de madre diabética viene con mucha insulina, y al cortar el cordón se queda sin azúcar. ~ Hiperinsulinismo transitorio
+Bebé grande, con temblor o convulsión: glucemia ya. ~ Grande + convulsión: glucemia ~ Conarem 2023
+== Qué hacer | ["scale",[["ok","Asintomático","pecho, y controlar a los 30 minutos"],["bad","Con síntomas","2 ml/kg de glucosa al 10 % IV"],["bad","Nunca","suero glucosado por boca"]]]
+Si está bien y succiona, pecho. ~ Asintomático: pecho materno ~ Conarem Sub 2025
+Si tiene síntomas, dos mililitros por kilo de glucosa al diez por ciento, intravenosa. ~ Sintomático: glucosa 10 %, 2 ml/kg IV ~ Conarem 2022
+No des glucosa por boca: libera insulina y baja de rebote. ~ Glucosa oral: rebote
+Después va la infusión. Ojo: el cursillo escribe seis a ocho miligramos por kilo, y le falta decir por minuto. ~ 📝 Nota: infusión de 6–8 mg/kg/min; el PDF omite «por minuto»
+== Calcio y magnesio | ["ecg","loca"]
+El calcio bajo da irritabilidad y convulsiones, con el Q T largo. ~ Hipocalcemia: QT largo, convulsiones
+El magnesio bajo es del hijo de madre diabética, y suele venir con el calcio bajo. ~ Hipomagnesemia: madre diabética
+Con esto cerramos la semana seis. ¡Muy bien, doc!

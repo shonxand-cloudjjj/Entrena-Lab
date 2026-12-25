@@ -1,0 +1,192 @@
+// Semana 5. Mismo formato que s1.txt
+# R | Resumen de la Semana 5
+== Semana 5: el pulmón | ["chest","normal"]
+¡Hola! Hoy toca Medicina Interna: todo el aparato respiratorio.
+Vamos con lo que más toman. ~ Medicina Interna: respiratorio
+== Trombo al pulmón | ["chest","tep"]
+Un operado reciente con disnea de golpe: pensá en tromboembolismo pulmonar. ~ Posoperatorio + disnea súbita: TEP ~ Conarem 2018 y Sub 2024
+La trombólisis es para el inestable, el que está hipotenso. ~ Trombólisis: solo con inestabilidad hemodinámica ~ Conarem Sub 2025
+== EPOC | ["flow","obs"]
+En el E P O C, el cociente después del broncodilatador es menor a cero coma siete. ~ FEV1/FVC <0,70 posbroncodilatador ~ FCM-UNA 2026
+El oxígeno es el único tratamiento farmacológico que baja la mortalidad sin discusión. ~ Oxígeno: baja la mortalidad ~ Conarem Sub 2023
+== Trabajo e intersticio | ["cards",[["⛏️","Cantera: silicosis"],["🏗️","Asbesto: mesotelioma"],["🐝","Panal de abeja: fibrosis idiopática"]]]
+Trabaja en una cantera: silicosis. ~ Cantera: silicosis ~ Conarem 2023
+Mesotelioma y placas en la pleura: asbesto. ~ Mesotelioma, placas pleurales: asbesto ~ Conarem 2019
+Panal de abeja: fibrosis pulmonar idiopática. ~ Panal de abeja: FPI ~ Conarem 2025
+== Pleura | ["chest","derrame"]
+Es exudado si cumple un solo criterio de Light. Por ejemplo, proteínas sobre cero coma cinco. ~ Exudado: proteínas pleura/suero >0,5 ~ FCM-UNA 2026
+La causa más común de trasudado es la insuficiencia cardíaca izquierda. ~ Trasudado: insuficiencia cardíaca izquierda ~ FCM-UNA 2026
+== Y al dormir | ["cards",[["😴","Ronca y se duerme de día"],["🔬","Polisomnografía"],["💨","CPAP: lo más eficaz"]]]
+Ronca, para de respirar y se duerme de día: apnea obstructiva. Lo más eficaz es el C P A P. ~ Apnea obstructiva: CPAP ~ Conarem Sub 2026
+== ¡Listo! | ["cards",[["🫁","12 clases cortas"],["🐾","Un tema a la vez"]]]
+Ese fue el resumen. Elegí la clase que más te cueste y la vemos despacio.
+
+# 🩸 | Trombosis y embolia pulmonar
+== Por qué se forma | ["cards",[["🐌","Estasis"],["🧱","Lesión del endotelio"],["🩸","Hipercoagulabilidad"]]]
+Es la causa de muerte evitable más común en el hospital. ~ Muerte evitable más común en internados
+Todo se resume en la tríada de Virchow: sangre quieta, pared dañada y sangre que coagula de más. ~ Virchow: estasis + lesión endotelial + hipercoagulabilidad
+De las heredadas, la más común es el factor cinco de Leiden. De las adquiridas, el síndrome antifosfolípido. ~ Heredadas: factor V Leiden, protrombina · Adquirida: antifosfolípido
+== La pierna y el brazo | ["art",{"p":0,"clot":0.8,"label":"vena poplítea"}]
+La trombosis de la pierna empieza en la pantorrilla, como un calambre que no se va. ~ TVP: «calambre» persistente en la pantorrilla
+En el brazo es mucho más rara, y la causa suele ser un marcapasos o un catéter. ~ Miembro superior: marcapasos o catéter ~ Conarem 2021
+== La gran simuladora | ["chest","tep"]
+Si el trombo viaja al pulmón, lo más frecuente es una disnea sin explicación. ~ Lo más frecuente: disnea no explicada ~ Conarem 2018
+También sospechá si una neumonía o una insuficiencia cardíaca no mejora con el tratamiento correcto. ~ No mejora con buen tratamiento: pensar en TEP ~ Conarem Sub 2024
+En el electro, taquicardia sinusal. El S uno, Q tres, T tres es específico, pero poco frecuente. ~ ECG: taquicardia sinusal; S1Q3T3 poco sensible
+== Diagnóstico | ["steps",["Calcular la probabilidad: Wells","Baja o moderada: dímero D","Dímero D normal: descartado","Alta o dímero alto: angioTC de tórax"]]
+Primero, Wells. Si la probabilidad es baja o moderada, pedí dímero D. ~ Wells → dímero D si es baja o moderada
+Un dímero normal descarta. Uno alto no confirma nada: también sube con infección, cáncer o embarazo. ~ Dímero D normal: descarta · Alto: inespecífico
+En mayores de cincuenta, el límite es la edad por diez. ~ >50 años: límite = edad × 10
+Si la probabilidad es alta, vas directo a la tomografía con contraste. ~ Alta: angioTC directa; alternativa, gammagrafía
+== Gravedad y tratamiento | ["scale",[["ok","Bajo riesgo, 65–75 %","anticoagular"],["warn","Submasiva, 20–25 %","presión normal, ventrículo derecho dañado"],["bad","Masiva, 5–10 %","hipotensión: trombolíticos"]]]
+La base del tratamiento es anticoagular. Con warfarina, I N R de dos a tres. ~ Base: anticoagular; INR 2–3
+La masiva es la única que lleva trombolíticos. ~ Trombólisis: inestabilidad hemodinámica ~ Conarem Sub 2025
+En la masiva, poco líquido: unos quinientos mililitros. Más de eso ahoga al ventrículo derecho. ~ Líquidos con cautela: 500 mL
+El filtro de vena cava es para el que sangra, o el que repite a pesar de estar anticoagulado. ~ Filtro: sangrado activo o recurrencia pese a anticoagular
+
+# 🫀 | Hipertensión pulmonar
+== El número nuevo | ["scale",[["ok","Antes","25 mmHg o más"],["bad","Ahora","más de 20 mmHg"]]]
+El valor cambió: ahora es presión media mayor a veinte. ~ Presión arterial pulmonar media >20 mmHg
+Lo más frecuente es que venga del corazón izquierdo o de una enfermedad del pulmón. ~ Causas: corazón izquierdo y neumopatía
+== Los cinco grupos | ["cards",[["1","Arterial pulmonar"],["2","Corazón izquierdo"],["3","Pulmón crónico"],["4","Tromboembolia crónica"],["5","Misceláneas"]]]
+Son cinco grupos. El cuatro es importante porque se puede operar y hasta curar. ~ Grupo 4: tromboendarterectomía
+== Diagnóstico | ["steps",["Sospecha: disnea y fatiga","Ecocardiograma: tamizaje","Cateterismo derecho: confirma"]]
+Se busca con ecocardiograma, y se confirma con cateterismo derecho. ~ Eco: tamizaje · Cateterismo derecho: referencia
+Sin tratamiento, se muere de insuficiencia cardíaca derecha. ~ Muerte: falla cardíaca derecha
+
+# 📉 | Obstructivo o restrictivo
+== Las curvas | ["flow","all"]
+La espirometría dibuja cómo sale el aire. En el obstructivo sale lento, y la curva se hunde. ~ Obstructivo: FEV1/FVC bajo
+En el restrictivo la curva tiene buena forma, pero es chiquita. ~ Restrictivo: capacidad pulmonar total <80 %
+== Obstructivos | ["cards",[["🚬","EPOC"],["🌬️","Asma"],["🕳️","Bronquiectasias"],["👶","Bronquiolitis"]]]
+Obstructivos: E P O C, asma, bronquiectasias y bronquiolitis. ~ EPOC, asma, bronquiectasias, bronquiolitis
+En el enfisema, el pulmón perdió su elástico: queda inflado. ~ Enfisema: capacidad pulmonar total alta
+== Restrictivos | ["scale",[["warn","Parénquima","fibrosis, asbestosis, sarcoidosis"],["warn","Músculo","ELA, Guillain-Barré, miastenia"],["warn","Pared o pleura","cifoescoliosis, espondilitis, derrame"]]]
+Tres motivos para no llenarse: pulmón duro, músculo débil o caja que no se mueve. ~ Parénquima, neuromuscular o pared
+La sarcoidosis es del parénquima. ~ Sarcoidosis: restrictiva parenquimatosa ~ Conarem 2024
+La difusión de monóxido de carbono te ayuda: si está baja, el problema es el parénquima. ~ DLCO baja: parénquima
+La obstrucción grave junta dióxido de carbono: hipercapnia. ~ Obstrucción grave: hipercapnia ~ FCM-UNA 2023
+
+# 🌬️ | Asma
+== Qué es | ["flow","rev"]
+El cursillo aclara que hoy el asma no está en el temario, pero ya la tomaron, así que la vemos rápido. ~ Hoy fuera del temario, pero ya salió
+Es una obstrucción que va y viene, por inflamación e hiperreactividad. ~ Obstrucción episódica y reversible
+Es reversible si el F E V uno sube más de doce por ciento y doscientos mililitros. ~ Reversible: FEV1 +12 % y +200 ml
+La de ejercicio aparece cuando termina el esfuerzo. ~ Por ejercicio: la crisis es al final ~ Conarem 2023
+== Tratamiento | ["steps",["Rescate: salbutamol","Base: corticoide inhalado","Sumar LABA","Grave con IgE alta: omalizumab"]]
+El corticoide inhalado es la primera línea en el asma persistente. ~ Persistente: corticoide inhalado ~ FCM-UNA 2021 y Conarem Sub 2023
+Efectos: ronquera y candidiasis en la boca. ~ Disfonía y candidiasis bucal
+Los de acción prolongada, siempre junto con corticoide. ~ LABA: nunca solo
+Si no mejora, primero revisá si lo usa y si lo usa bien. ~ Mal control: revisar adherencia y técnica
+== Crisis | ["steps",["Salbutamol nebulizado cada 20 minutos","Oxígeno","Corticoide sistémico si no responde en 1–2 h","Ipratropio y magnesio"]]
+En la crisis, salbutamol cada veinte minutos y oxígeno. ~ Salbutamol cada 20 min + oxígeno
+Si no responde en una o dos horas, corticoide sistémico. ~ Sin respuesta: corticoide IV
+
+# 🧬 | Hipersensibilidad y eosinófilos
+== Neumonitis por hipersensibilidad | ["cards",[["🌾","Granjero: heno con moho"],["🐦","Criador de pájaros"],["🧪","Industria química"]]]
+Respira un antígeno en el trabajo o en la casa, y a las cuatro a ocho horas tiene fiebre y disnea. ~ Aguda: 4–8 h después de exponerse
+El lavado muestra linfocitos, y el tratamiento es alejarse del antígeno. ~ Lavado: linfocitosis · Evitar el antígeno
+Dato raro: es menos frecuente en fumadores. ~ Menos frecuente en fumadores
+== Eosinófila aguda | ["cards",[["🔥","Fiebre, menos de 1 mes"],["🫁","Falla respiratoria hipoxémica"],["25 %","de eosinófilos en el lavado"],["💊","Corticoides: responde rápido"]]]
+Varón joven, que empezó a fumar hace poco, con insuficiencia respiratoria hipoxémica. ~ Criterio: insuficiencia respiratoria hipoxémica ~ Conarem 2019
+En el lavado hay más de veinticinco por ciento de eosinófilos, pero en sangre al principio pueden ser normales. ~ Lavado >25 % de eosinófilos
+Responde muy bien a corticoides y no vuelve. ~ Corticoides: sin recaídas
+== Eosinófila crónica | ["cards",[["♀","Mujer de 45, con asma"],["📷","Negativo del edema pulmonar"],["🔁","Recae más de la mitad"]]]
+La placa es el negativo del edema: lo blanco está en la periferia. ~ «Negativo del edema pulmonar»
+También responde a corticoides, pero recae. ~ Recae >50 %
+== Las sistémicas | ["scale",[["bad","Poliangeítis eosinófila","asma + neuropatía + senos paranasales; ANCA en 66 %"],["bad","Hipereosinófilo",">1.500, daño de órganos, ANCA negativo"],["warn","Aspergilosis alérgica","asma + IgE alta + bronquiectasia central"]]]
+La granulomatosis eosinófila con poliangeítis es el antiguo Churg Strauss: asma de adulto, eosinofilia y mononeuritis. ~ Es un trastorno eosinofílico primario ~ Conarem Sub 2025
+El síndrome hipereosinófilo es más de varones, y daña el corazón. ~ Hipereosinófilo: más en varones ~ Conarem Sub 2024
+== Löffler | ["cards",[["🪱","Ascaris: el clásico"],["🦠","Anquilostomas"],["🔄","Strongyloides"],["🚫","Fasciola: no"]]]
+Infiltrados que van y vienen, con eosinofilia, porque una larva pasa por el pulmón: Ascaris. ~ Löffler: Ascaris ~ Conarem 2022
+La Fasciola no lo causa. Esa era la trampa. ~ Fasciola: no ~ FCM-UNA 2023
+
+# ⛏️ | Pulmón y trabajo
+== Asbesto | ["cards",[["🏗️","Placas pleurales: hubo exposición"],["🎗️","Cáncer de pulmón: el más frecuente"],["80 %","de los mesoteliomas"]]]
+Fibrosis, cáncer de pulmón, mesotelioma y placas calcificadas: todo eso es asbesto. ~ Fibrosis, cáncer, mesotelioma, placas ~ Conarem 2019
+La placa sola dice que hubo exposición, no que haya enfermedad. ~ Placa pleural: solo exposición
+El cáncer más frecuente es el de pulmón. El más típico, el mesotelioma. ~ Más frecuente: pulmón · Más típico: mesotelioma
+== Silicosis | ["cards",[["⛏️","Minas y canteras"],["⬆️","Nódulos en lóbulos superiores"],["🧩","Aguda: pavimento loco"],["🦠","Más tuberculosis"]]]
+Cantera, mina o corte de piedra: silicosis. ~ Cantera: silicosis ~ Conarem 2023
+La aguda se ve como pavimento loco en la tomografía. ~ TACAR: pavimento loco ~ Conarem Sub 2025
+Y tiene más riesgo de tuberculosis. Buscala. ~ Más riesgo de tuberculosis
+== Las otras | ["scale",[["warn","Carbón","con artritis reumatoide: Caplan"],["warn","Berilio","igual a la sarcoidosis; prueba de linfocitos"]]]
+Neumoconiosis del carbón más artritis reumatoide es síndrome de Caplan. ~ Carbón + artritis reumatoide: Caplan
+El berilio imita a la sarcoidosis. ~ Berilio: imita a la sarcoidosis
+
+# 🕳️ | Bronquiectasias
+== Un bronquio roto | ["cards",[["🔁","Infección, moco, más infección"],["🤧","Tos con mucho esputo"],["🥁","Dedos en palillo de tambor"]]]
+El bronquio se dilata y no vuelve. Se llena de moco, se infecta, y se daña más. ~ Dilatación irreversible: círculo vicioso
+El paciente tiene tos con mucho esputo, y varias reagudizaciones por año. ~ Tos productiva y reagudizaciones ~ Conarem 2025
+== Cómo se ven | ["cards",[["🛤️","Rieles de tranvía"],["💍","Anillo de sello"],["🌳","Árbol en capullo"]]]
+Las paredes paralelas son los rieles de tranvía. ~ Rieles de tranvía ~ Conarem Sub 2025
+En la tomografía, el bronquio es una vez y media más grande que el vaso de al lado: anillo de sello. ~ TC: estudio de elección; anillo de sello >1,5
+Si es en un solo lugar, hacé broncoscopia: puede haber un tumor o un cuerpo extraño. ~ Focal: broncoscopia ~ Conarem Sub 2023
+== Tratamiento | ["steps",["Antibiótico 7–14 días en la crisis","Cubrir Haemophilus y Pseudomonas","Sacar las secreciones: fisioterapia"]]
+Antibiótico contra Haemophilus y Pseudomonas, y sacar el moco. ~ H. influenzae y P. aeruginosa: 7–14 días
+
+# 🚬 | EPOC
+== Qué se rompe | ["cards",[["🎈","Enfisema: alvéolos destruidos"],["🤧","Bronquitis crónica: tos y flema"],["〰️","Vía aérea chica: estrecha"]]]
+El humo desequilibra proteasas y antiproteasas, y se rompe la elastina. ~ Proteasas > antiproteasas: se degrada la elastina ~ Conarem Sub 2026
+Centrolobular: tabaco, lóbulos superiores. Panlobular: déficit de alfa uno antitripsina, lóbulos inferiores. ~ Centrolobular: tabaco, arriba · Panlobular: α1AT, abajo
+Pero no todos los que tienen el déficit hacen E P O C. ~ Déficit de α1AT: no todos desarrollan EPOC ~ Conarem 2018
+== Diagnóstico | ["flow","obs"]
+Se hace con espirometría después del broncodilatador: cociente menor a cero coma siete. ~ FEV1/FVC <0,70 posbroncodilatador ~ FCM-UNA 2026
+Retiene dióxido de carbono: hipercapnia, no hipocapnia. ~ Hipoxemia con hipercapnia ~ FCM-UNA 2023
+Los dedos en palillo no son del E P O C. Si aparecen, buscá cáncer. ~ Dedos en palillo: buscar cáncer de pulmón
+== GOLD | ["bars",[["1 leve",80,"≥80 %"],["2 moderada",65,"50–79 %"],["3 grave",40,"30–49 %"],["4 muy grave",22,"<30 %"]]]
+La gravedad la da el F E V uno: ochenta, cincuenta y treinta son los cortes. ~ GOLD: cortes de FEV1 80, 50 y 30 %
+== Estable | ["cards",[["🚭","Dejar de fumar"],["💨","Oxígeno si hay hipoxemia"],["🔪","Reducción de volumen, algunos"],["💊","Broncodilatador: la base"]]]
+Solo tres cosas mejoran la supervivencia: dejar de fumar, el oxígeno en el hipoxémico, y la cirugía en casos elegidos. ~ Prolongan la vida: dejar de fumar, oxígeno, cirugía ~ Conarem Sub 2023
+Los broncodilatadores alivian. El corticoide inhalado reduce las exacerbaciones. ~ Corticoide inhalado: menos exacerbaciones ~ Conarem 2024
+== Exacerbación | ["steps",["Broncodilatadores inhalados","Oxígeno: saturación ≥90 %","Corticoide sistémico","Antibiótico si es moderada o grave","Ventilación no invasiva"]]
+Más de la mitad son por bacterias: neumococo, Haemophilus y Moraxella. ~ Neumococo, Haemophilus, Moraxella
+La ventilación no invasiva baja la mortalidad y evita intubar. ~ VNI: menos mortalidad e intubación
+El que ya tuvo una, va a tener otra: es el mejor predictor. ~ Mejor predictor: exacerbación previa
+
+# 🐝 | Enfermedad intersticial
+== Sospecha | ["steps",["Disnea progresiva y tos seca","Tomografía de alta resolución","Causa conocida o desconocida"]]
+Disnea que avanza y tos seca. El estudio clave es la tomografía de alta resolución. ~ Estudio inicial: TC de alta resolución ~ Conarem Sub 2026
+== Fibrosis idiopática | ["cards",[["🐝","Panal de abeja"],["⬇️","Basal y subpleural"],["👴","Varón mayor, fumador"],["3–5 años","mitad sobrevive"]]]
+Es la más común de causa desconocida. Se ve panal de abeja en las bases. ~ Panal de abeja basal y subpleural ~ Conarem 2025
+Se trata con antifibróticos: nintedanib o pirfenidona. ~ Nintedanib o pirfenidona ~ Conarem Sub 2026
+Los inmunosupresores acá empeoran. ~ Inmunosupresores: empeoran
+== Con enfermedad del tejido conectivo | ["scale",[["warn","Esclerosis sistémica","50 % en la forma difusa"],["warn","Artritis reumatoide","varón fumador, patrón de panal"],["warn","Dermatomiositis","anticuerpos antisintetasa"]]]
+Debilidad en hombros y caderas, que no puede levantarse de la silla: miositis. Buscá el pulmón. ~ Miositis: buscar enfermedad intersticial ~ Conarem Sub 2026
+La inespecífica tiene mejor pronóstico, y esa sí responde a corticoides. ~ NINE: buen pronóstico, corticoides
+
+# 💧 | Derrame pleural
+== ¿Trasudado o exudado? | ["scale",[["ok","Trasudado","insuficiencia cardíaca izquierda, cirrosis"],["bad","Exudado","neumonía, cáncer, embolia, tuberculosis"]]]
+Es la primera pregunta. Y la causa más común de derrame es la insuficiencia cardíaca izquierda. ~ Más común: insuficiencia cardíaca izquierda ~ FCM-UNA 2026
+== Criterios de Light | ["cards",[["0,5","proteínas pleura/suero"],["0,6","LDH pleura/suero"],["⅔","LDH mayor a ⅔ del límite normal"]]]
+Con uno solo ya es exudado. ~ Proteínas >0,5 ~ FCM-UNA 2026
+El tercero: L D H del líquido mayor a dos tercios del límite normal en suero. ~ LDH >⅔ del límite superior normal ~ Conarem 2025
+Si Light dice exudado pero vos creés que es del corazón, medí la diferencia entre suero y pleura. ~ Duda: gradiente suero–pleura
+Ojo: el cursillo dice albúmina mayor a tres coma uno. Ese número es de proteínas totales. El de albúmina es uno coma dos. ~ 📝 Nota: 3,1 g/dL es de proteínas; de albúmina, 1,2. El cursillo pone 3,1 de albúmina
+== Paraneumónico | ["cards",[["🧱","Loculado"],["pH <7,20",""],["Glucosa <60",""],["🦠","Gram o cultivo positivo"],["🟡","Pus"]]]
+¿Cuándo hay que drenar? Si está loculado, si el pH es menor a siete coma veinte, glucosa menor a sesenta, gérmenes o pus. ~ Loculado = procedimiento más invasivo ~ Conarem 2022 y 2023
+== Los otros líquidos | ["scale",[["bad","Sangre","hematocrito >50 % del de la sangre: hemotórax"],["warn","Lechoso","triglicéridos >110: quilotórax"],["warn","Linfocitos + ADA alta","tuberculosis"]]]
+Hemotórax: el hematocrito del líquido pasa la mitad del de la sangre. ~ Hemotórax: hematocrito >50 % del periférico ~ Conarem 2020
+Quilotórax: líquido lechoso, por rotura del conducto torácico, casi siempre por cirugía. ~ Quilotórax: triglicéridos >110
+Por cáncer: pulmón, mama y linfoma. En la mujer, pensá en mama. ~ Neoplásico en mujer: mama ~ Conarem 2020
+
+# 🎈 | Neumotórax
+== Espontáneo | ["chest","neumo"]
+El primario es del flaco alto que fuma: se rompe una bulla del vértice. ~ Primario: bullas apicales, fumador; recae 50 %
+Primero se aspira. Si no se expande o repite, toracoscopia. ~ Aspiración simple; recurrente: toracoscopia
+El secundario casi siempre es por E P O C, y ese lleva tubo. ~ Secundario: EPOC, tubo de drenaje
+== A tensión | ["chest","tension"]
+Es una emergencia: el aire entra y no sale, y empuja el mediastino al otro lado. ~ Sin ruidos + mediastino desviado al otro lado
+No esperes la placa. Aguja y después tubo. ~ Descomprimir ya: aguja y luego tubo
+
+# 😴 | Apnea del sueño
+== Sospecha | ["cards",[["😤","Ronca"],["😴","Se duerme de día"],["⚖️","Obesidad"],["💊","Presión que no baja"]]]
+Lo más común es el ronquido, y de día, la somnolencia. ~ Ronquido y somnolencia diurna
+Factores: obesidad, varón y mayor edad. ~ Obesidad, varón, edad
+En la presión de veinticuatro horas, no baja de noche. ~ Presión que no desciende de noche
+== Diagnóstico | ["scale",[["ok","Con síntomas","5 o más episodios por hora"],["warn","Sin síntomas","15 o más por hora"]]]
+Se confirma con polisomnografía. Con síntomas, desde cinco por hora. Sin síntomas, desde quince. ~ Polisomnografía: ≥5/h con síntomas, ≥15/h sin
+== Tratamiento | ["cards",[["💨","CPAP"],["⚖️","Bajar de peso"],["🔪","Cirugía: segunda opción"]]]
+El C P A P es lo más eficaz. ~ CPAP: el más eficaz ~ Conarem Sub 2026
+Obesidad extrema con dióxido de carbono alto estando despierto: ya hay hipoventilación. ~ Hipercapnia en vigilia: hipoventilación por obesidad ~ Conarem Sub 2026
+Con esto cerramos la semana cinco. ¡Respirá, que vas muy bien, doc!
