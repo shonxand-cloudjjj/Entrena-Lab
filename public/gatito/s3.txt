@@ -1,0 +1,217 @@
+// Semana 3. Mismo formato que s1.txt
+# R | Resumen de la Semana 3
+== Semana 3: Gineco y Obstetricia | ["uterus","anat"]
+¡Hola! Semana tres: anatomía, malformaciones y todo lo que cambia en el embarazo.
+Vamos con lo que más toman. ~ Ginecobstetricia: anatomía y fisiología materna
+== Definiciones | ["cards",[["1.000","nacidos vivos: mortalidad neonatal"],["Directa","complicación obstétrica"]]]
+La mortalidad neonatal se cuenta por cada mil nacidos vivos. ~ Mortalidad neonatal: por 1.000 nacidos vivos ~ Conarem 2024
+Muerte materna directa es la que viene de una complicación obstétrica. ~ Directa: complicación obstétrica ~ Conarem 2021
+== Anatomía | ["uterus","anat"]
+La capa funcional del endometrio la irrigan las arterias espirales. ~ Capa funcional: arterias espirales ~ Conarem 2019, 2020 y 2021
+El segmento más largo de la trompa es la ampolla. ~ Más larga de la trompa: ampolla ~ Conarem 2026
+El ovario se une al útero por el ligamento uteroovárico, y a la pared pélvica por el infundibulopélvico. ~ Uteroovárico: al útero · Infundibulopélvico: a la pelvis ~ Conarem 2018 y 2021
+== Müller | ["uterus","grid"]
+De los conductos de Müller salen las trompas, el útero y la parte de arriba de la vagina. ~ Müller: trompas, útero y vagina superior ~ Conarem 2026
+Se unen cerca de la semana diez. ~ Fusión: semana 10 ~ Conarem 2019
+== Embarazo | ["bars",[["Volumen",45,"+45 %"],["Fibrinógeno",50,"+50 %"],["O₂",20,"+20 %"]]]
+El volumen de sangre sube de cuarenta a cuarenta y cinco por ciento. ~ Volumen sanguíneo: +40–45 % ~ Conarem 2026
+Sube más el plasma, entonces la hemoglobina baja: hay hemodilución. ~ Hemodilución, no hemoconcentración ~ FCM-UNA 2022
+El fibrinógeno sube hasta la mitad: llega a unos cuatrocientos cincuenta. ~ Fibrinógeno: 450 mg/100 mL ~ Conarem 2026
+Y la creatinina baja a cero coma cinco. ~ Creatinina: 0,5 mg/100 mL ~ Conarem 2025
+== ¡Listo! | ["cards",[["🤰","11 clases cortas"],["🐾","Un tema a la vez"]]]
+Ese fue el resumen. Elegí la clase que más te cueste y la vemos tranqui.
+
+# 📖 | Definiciones que toman
+== El tiempo | ["time",[["Menos de 20 semanas","aborto, o menos de 500 g"],["Menos de 37","pretérmino"],["37 a 42","a término"],["Más de 42","postérmino"]]]
+La línea que separa aborto de nacimiento son veinte semanas, o quinientos gramos. ~ Aborto: ≤20 semanas o <500 g
+Pretérmino es antes de las treinta y siete. Postérmino, después de las cuarenta y dos cumplidas. ~ Pretérmino <37 · Término 37–42 · Postérmino >42
+== El peso | ["scale",[["warn","Bajo peso","<2.500 g"],["warn","Muy bajo","<1.500 g"],["bad","Extremadamente bajo","<1.000 g"]]]
+Dos mil quinientos, mil quinientos, mil. ~ Bajo <2.500 · Muy bajo <1.500 · Extremo <1.000 g
+== Muerte del bebé | ["time",[["Al nacer","óbito: sin signos vitales"],["0–7 días","neonatal temprana"],["7–28 días","neonatal tardía"],["Hasta 12 meses","infantil"]]]
+Neonatal temprana es la primera semana. Tardía, hasta los veintiocho días. ~ Temprana: 7 días · Tardía: 7–28 días
+== Los denominadores | ["cards",[["Neonatal","por 1.000 nacidos vivos"],["Infantil","por 1.000 nacidos vivos"],["Fetal","por 1.000 vivos + óbitos"],["Perinatal","óbitos + neonatales, por 1.000 totales"]]]
+Fijate siempre el denominador. La neonatal y la infantil van por mil nacidos vivos. ~ Neonatal: por 1.000 nacidos vivos ~ Conarem 2024
+La fetal y la perinatal van por mil nacimientos totales, contando los óbitos. ~ Fetal y perinatal: por 1.000 nacimientos totales
+Natalidad es por mil habitantes, y fertilidad, por mil mujeres de quince a cuarenta y cuatro años. ~ Natalidad: habitantes · Fertilidad: mujeres 15–44
+== Muerte materna | ["scale",[["bad","Directa","hemorragia, preeclampsia, mala intervención"],["warn","Indirecta","enfermedad previa agravada por el embarazo"],["ok","No materna","accidente"]]]
+Directa: la causa es obstétrica, o el tratamiento, u omisiones. ~ Directa: complicación obstétrica o su tratamiento ~ Conarem 2021
+Indirecta: tenía una enfermedad que el embarazo agravó. ~ Indirecta: enfermedad agravada por el embarazo
+No materna: un accidente, por ejemplo. ~ No materna: accidental o incidental
+
+# 🧍‍♀️ | Pared abdominal y periné
+== La pared | ["layers",["Piel: líneas de Langer transversales","Camper: grasa","Scarpa: membranosa","Aponeurosis y músculos rectos","Peritoneo"]]
+De afuera hacia adentro: piel, Camper que es grasa, Scarpa que es membranosa, y después músculo. ~ Camper: grasa · Scarpa: membrana
+Pfannenstiel sigue las líneas de Langer, por eso deja mejor cicatriz. ~ Pfannenstiel: sigue a Langer, mejor estética
+La irrigación superficial viene de la femoral, y la profunda, la epigástrica inferior, de la ilíaca externa. ~ Superficial: femoral · Profunda: ilíaca externa
+== Los niveles | ["cards",[["T10","ombligo: parto vaginal"],["T4","cesárea"],["S2–S4","pudendo: periné"]]]
+El ombligo es T diez. Hasta ahí alcanza la analgesia para un parto vaginal. ~ T10: ombligo, parto vaginal
+Para una cesárea hay que llegar a T cuatro. ~ T4: cesárea
+El dolor de la contracción entra por T diez a L uno, y el del cuello y periné, por S dos a S cuatro. ~ Contracción: T10–L1 · Cuello y periné: S2–S4
+== Vulva y vagina | ["cards",[["Bartholin","si se tapa: quiste o absceso"],["Skene","parauretrales"],["Sin glándulas","la vagina se lubrica por trasudado"],["Hart","límite lateral del vestíbulo"]]]
+Si se tapa el conducto de Bartholin, se forma un quiste. Si se infecta, un absceso. ~ Bartholin: quiste o absceso
+La vagina no tiene glándulas: se lubrica por un trasudado. ~ Vagina: sin glándulas, trasudado
+El tercio inferior drena a los ganglios inguinales, y el resto a los pélvicos. ~ Tercio inferior: inguinales · Resto: pélvicos
+== Músculos | ["cards",[["Elevador del ano","pubococcígeo, puborrectal, iliococcígeo"],["+ Coccígeo","= diafragma pélvico"],["Esfínter urogenital","uretral, uretrovaginal, compresor"]]]
+El diafragma pélvico es el elevador del ano más el coccígeo. ~ Diafragma pélvico: elevador del ano + coccígeo
+El elevador tiene tres partes: pubococcígeo, puborrectal e iliococcígeo. ~ Pubococcígeo, puborrectal, iliococcígeo ~ Conarem Sub 2023 y 2025
+El esfínter urogenital también son tres: uretral, uretrovaginal y compresor de la uretra. ~ Uretral + uretrovaginal + compresor de la uretra ~ Conarem Sub 2024
+El cuerpo perineal es lo que se corta en la episiotomía. ~ Episiotomía: corta el cuerpo perineal
+
+# 🌸 | Útero, trompas y ovarios
+== El conjunto | ["uterus","anat"]
+El útero es como una pera: arriba el cuerpo, abajo el cuello, y en el medio, el istmo. ~ Cuerpo + istmo + cérvix
+En el embarazo crece por hipertrofia, no por hiperplasia. Esa es la trampa. ~ Crece por hipertrofia muscular ~ FCM-UNA 2022
+De la trompa: intersticial, istmo, ampolla e infundíbulo. La más larga es la ampolla. ~ La ampolla es la más larga ~ Conarem 2026
+== Los ligamentos | ["cards",[["Redondo","del útero al labio mayor"],["Uteroovárico","del ovario al útero"],["Infundibulopélvico","del ovario a la pared pélvica"],["Cardinal y uterosacro","sostienen"]]]
+El redondo termina en el labio mayor. ~ Redondo: labio mayor
+El uteroovárico une el polo del ovario al útero. ~ Uteroovárico: ovario–útero ~ Conarem 2018
+El infundibulopélvico es el suspensorio del ovario: peritoneo de la fimbria a la pared pélvica. ~ Infundibulopélvico: suspensorio del ovario ~ Conarem 2021 y Sub 2022
+== Las arterias | ["steps",["Uterina (de la ilíaca interna)","Arqueadas","Radiales","Basales: capa basal","Espirales: capa funcional"]]
+La sangre va de la uterina a las arqueadas, de ahí a las radiales, y al final se divide. ~ Uterina → arqueadas → radiales → basales y espirales
+Las espirales irrigan la capa funcional, la que se cae en la menstruación. ~ Espirales: capa funcional, menstruación ~ Conarem 2019, 2020 y 2021
+== Signos de embarazo | ["cards",[["💜","Chadwick: violáceo"],["☁️","Goodell: cuello blando"],["〰️","Hegar: istmo blando"]]]
+Chadwick es color violáceo. ~ Chadwick: color violáceo
+Goodell es el cuello blando, y Hegar, el istmo blando. ~ Goodell: cuello blando · Hegar: istmo blando
+== La pelvis | ["pelvis",{}]
+El diámetro interespinoso es el más chico: diez centímetros o un poco más. ~ Interespinoso: ≥10 cm, el menor ~ Conarem 2026
+Las espinas ciáticas marcan la estación cero. ~ Espinas isquiáticas: estación 0
+Las ramas del pubis forman un ángulo de noventa a cien grados. ~ Ángulo subpúbico: 90–100° ~ FCM-UNA 2021 y 2022
+La cabeza está encajada cuando el biparietal pasa el estrecho superior. ~ Encajamiento: biparietal pasa el estrecho superior
+
+# 🧬 | Cómo se forma
+== Dos conductos | ["scale",[["ok","Müller (paramesonéfrico)","trompas, útero, vagina superior"],["warn","Wolff (mesonéfrico)","vías urinarias al inicio, genital masculino"]]]
+En la mujer mandan los de Müller. Forman las trompas, el útero y la parte superior de la vagina. ~ Müller: trompas, útero, vagina superior ~ Conarem 2026
+Como el ovario tiene otro origen, en las malformaciones de Müller los ovarios suelen andar bien. ~ Defectos de Müller: ovarios normales
+Y casi la mitad tiene además un problema urinario. Por eso se mira el riñón. ~ ~50 % tiene anomalía urinaria: estudiar el riñón
+== La línea de tiempo | ["time",[["Fecundación","sexo genético"],["Semana 7","se distingue la gónada"],["Semana 8","empieza el fenotipo"],["Semana 10","se unen los Müller"],["Semana 20","cavidad y vagina terminadas"]]]
+Los dos conductos se unen alrededor de la semana diez. ~ Unión de Müller: semana 10 ~ Conarem 2019 y Sub 2022
+La cavidad queda lista cerca de la semana veinte. ~ Cavidad uterina y vagina: semana 20
+== El varón | ["steps",["Cromosoma Y: gen SRY","Testículo","Sertoli: hormona antimülleriana","Desaparecen los Müller"]]
+Si hay gen S R Y, se forma un testículo. ~ SRY (brazo corto del Y): testículo
+Las células de Sertoli producen la hormona antimülleriana, que borra los conductos de Müller. ~ Sertoli → antimülleriana: regresión de Müller
+== Turner y Klinefelter | ["scale",[["warn","Turner, 45,X","talla baja, coartación, válvula bicúspide, falla ovárica"],["warn","Klinefelter, 47,XXY","alto, ginecomastia, testículos chicos y firmes"]]]
+Turner: mujer de talla baja, con coartación o aorta bicúspide, y ovarios que no funcionan. ~ Turner: talla baja, coartación, insuficiencia ovárica
+Klinefelter: varón alto, con ginecomastia y testículos chicos y firmes. ~ Klinefelter: alto, ginecomastia, testículos pequeños ~ Conarem 2021
+
+# 🔀 | Malformaciones de Müller
+== Himen y clítoris | ["cards",[["Himen imperforado","no se canaliza la placa vaginal"],["Clítoris bífido","con extrofia vesical"]]]
+El himen imperforado es una falla en la canalización de la parte de abajo de la placa vaginal. ~ Himen: falla de canalización de la placa vaginal ~ Conarem 2022
+El clítoris bífido casi siempre viene con extrofia vesical. ~ Clítoris bífido: extrofia vesical ~ Conarem Sub 2022
+== Las siete clases | ["cards",[["I","Agenesia"],["II","Unicorne"],["III","Didelfo"],["IV","Bicorne"],["V","Tabicado"],["VI","Arqueado"],["VII","Por DES"]]]
+Aprendete el orden: agenesia, unicorne, didelfo, bicorne, tabicado, arqueado y D E S. ~ I agenesia · II unicorne · III didelfo · IV bicorne
+La clase uno incluye el Rokitansky: sin vagina superior y sin útero, o muy chico. ~ Rokitansky (MRKH): agenesia de vagina superior y útero
+De todas, la que va sola, sin subdivisiones, es el didelfo. ~ Sin subdivisiones: didelfo ~ Conarem 2026
+== Verlas | ["uterus","grid"]
+Unicorne: hay un solo cuerno. Didelfo: hay dos de todo. ~ Unicorne: un cuerno · Didelfo: dos úteros y dos cuellos
+Bicorne: el fondo se hunde. Tabicado: por fuera es normal y por dentro hay un tabique. ~ Bicorne: falla la fusión · Tabicado: falla la reabsorción
+El más frecuente es el arqueado, y es casi normal. ~ Más frecuente: arqueado (clase VI) ~ Conarem 2018
+== Unicorne | ["uterus","unicorne"]
+Cuatro de cada diez tienen además un problema en el riñón. ~ 40 %: anomalía renal
+Es de alto riesgo: aborto, parto prematuro y mala presentación. ~ Aborto, prematuridad, mala presentación
+Si hay un cuerno rudimentario, puede alojar un embarazo ectópico y romperse. ~ Cuerno rudimentario: ectópico con riesgo de rotura
+== Didelfo | ["uterus","didelfo"]
+Dos hemiúteros, dos cuellos, y muchas veces dos vaginas. ~ Fusión fallida: 2 hemiúteros y 2 cuellos ~ Conarem 2026
+Con hemivagina obstruida y sin un riñón, es el síndrome de Herlyn Werner Wunderlich. ~ Hemivagina obstruida + agenesia renal: Herlyn-Werner-Wunderlich
+== Bicorne o tabicado | ["uterus","pair"]
+No son lo mismo, y eso lo tomaron. Mirá el fondo: hundido es bicorne, liso es tabicado. ~ Bicorne y tabicado no son lo mismo ~ FCM-UNA 2023
+Para diferenciarlos, ecografía transvaginal, mejor en tres D, o resonancia. ~ Diferenciar: eco TV 2D/3D o resonancia
+El tabicado se arregla fácil: se corta el tabique por histeroscopia. ~ Tabicado: resección histeroscópica
+== DES y otras | ["cards",[["T","útero en T por dietilestilbestrol"],["🎗️","Adenocarcinoma de células claras"],["Morgagni","hidátide: quiste benigno de la trompa"]]]
+Las hijas de madres que tomaron dietilestilbestrol tienen útero en T y más riesgo de adenocarcinoma de células claras de vagina. ~ DES: útero en T, adenocarcinoma de células claras
+La torsión es cuando el útero gira más de ciento ochenta grados. ~ Torsión uterina: >180°
+
+# 🤰 | Embarazo: útero, mamas y piel
+== El útero | ["bars",[["Sin embarazo",70,"70 g"],["Al término",1100,"1.100 g"]]]
+Pasa de setenta gramos a más de un kilo. ~ De 70 a 1.100 g
+Las primeras doce semanas crece por estrógenos. Después, por la presión del contenido. ~ Hasta la semana 12: estrógenos; luego, presión
+La capa media es una red de músculo perforada por vasos en todas las direcciones. Al contraerse, corta el sangrado. ~ Capa media: red perforada por vasos ~ Conarem Sub 2021
+El flujo uteroplacentario llega a quinientos a setecientos cincuenta mililitros por minuto. ~ Flujo a las 36 semanas: 500–750 mL/min
+== Ovario | ["time",[["Hasta la semana 7","manda el cuerpo lúteo"],["Después","manda la placenta"]]]
+El cuerpo lúteo sostiene la progesterona las primeras seis a siete semanas. ~ Cuerpo lúteo: clave hasta la semana 7
+Si lo sacás antes, hay aborto. ~ Extirparlo antes: aborto
+Quistes grandes en los dos ovarios con h C G muy alta: tecaluteínicos, típicos de la mola. ~ Quistes tecaluteínicos: hCG alta, enfermedad trofoblástica
+== Vagina y mamas | ["cards",[["💜","Chadwick"],["pH 3,5–6","ácida: ácido láctico"],["🍄","Más candidiasis"],["Montgomery","glándulas de la areola"]]]
+La vagina se vuelve más ácida, y hay más candidiasis en el segundo y tercer trimestre. ~ pH 3,5–6; más candidiasis
+Los bultitos de la areola son las glándulas de Montgomery. ~ Montgomery: glándulas sebáceas
+El tamaño de la mama no predice cuánta leche va a tener. ~ Tamaño de mama: no predice la leche
+== Piel | ["cards",[["90 %","hiperpigmentación"],["🎭","Cloasma: cara"],["➖","Línea nigra: abdomen"],["🔴","Telangiectasias, eritema palmar"]]]
+El cloasma son manchas en la cara. ~ Cloasma o melasma: cara ~ FCM-UNA 2021
+La línea nigra es en el abdomen. ~ Línea nigra: línea alba oscura
+Las arañitas y las palmas rojas son por estrógenos, y se van. ~ Telangiectasias y eritema palmar: estrógenos
+
+# ⚖️ | Embarazo: metabolismo
+== Peso y agua | ["cards",[["12,5 kg","aumento promedio"],["6,5 L","agua extra"],["+20 %","metabolismo basal"]]]
+El aumento promedio es de doce kilos y medio. ~ Aumento promedio: 12,5 kg
+Retiene unos seis litros y medio de agua, por eso el edema de tobillos a la tarde. ~ Agua extra: 6,5 L; osmolaridad −10
+== El azúcar | ["steps",["Ayunas: glucosa un poco baja","Después de comer: glucosa alta","Insulina alta","Resistencia a la insulina: deja azúcar para el bebé"]]
+En ayunas la glucosa está baja, y después de comer, alta. ~ Hipoglucemia en ayunas, hiperglucemia posprandial
+La resistencia a la insulina tiene un fin: que siempre haya glucosa para el feto. ~ Sensibilidad a la insulina: 30–70 % menor
+== Las grasas | ["cards",[["⬆️","Colesterol y triglicéridos"],["¿Por qué?","insulina y estrógenos"]]]
+Los lípidos suben por la resistencia a la insulina y los estrógenos. ~ Hiperlipidemia: resistencia a insulina + estrógenos ~ Conarem Sub 2022
+== Las hormonas de la grasa | ["scale",[["ok","Leptina","tejido adiposo; pico en el 2.º trimestre"],["ok","Adiponectina","sensibiliza a la insulina"],["warn","Grelina","estómago: hambre"]]]
+Fuera del embarazo, la leptina viene del tejido adiposo. ~ Leptina: tejido adiposo ~ Conarem 2020
+En la embarazada llega al máximo en el segundo trimestre. ~ Leptina: pico en el 2.º trimestre ~ Conarem Sub 2021 y 2022
+La adiponectina se relaciona con la energía y el crecimiento del feto. ~ Adiponectina: lípidos y crecimiento fetal ~ Conarem 2021
+
+# 🩸 | Embarazo: sangre y defensas
+== Volumen | ["cards",[["⬆️⬆️","Plasma: sube mucho"],["⬆️","Glóbulos rojos: suben menos"],["=","Sangre más diluida"]]]
+La sangre aumenta de cuarenta a cuarenta y cinco por ciento, hacia las treinta y dos semanas. ~ +40–45 % a las 32–34 semanas ~ Conarem 2026
+Pero sube más el plasma que los glóbulos rojos. ~ Más plasma que eritrocitos (+450 mL)
+Por eso la hemoglobina baja. Es hemodilución, no hemoconcentración. ~ Hemodilución fisiológica ~ FCM-UNA 2022
+== Anemia | ["scale",[["ok","Hb a término","promedio 12,5"],["bad","Anormal","menos de 11 g/dL"]]]
+El límite es once. Menos de eso es anemia, casi siempre por falta de hierro. ~ Hb <11 g/dL: anormal, ferropenia
+Aunque la madre esté muy anémica, la placenta le sigue pasando hierro al bebé. ~ El feto recibe hierro igual
+== Coagulación | ["cards",[["450","mg/100 mL de fibrinógeno"],["⬆️","Casi todos los factores"],["XI y XIII","no aumentan"],["⬇️","Plaquetas, un poco"]]]
+El embarazo es un estado procoagulante: se prepara para sangrar en el parto. ~ Estado procoagulante
+El fibrinógeno sube casi cincuenta por ciento, a unos cuatrocientos cincuenta. ~ Fibrinógeno +50 %: 450 mg/100 mL ~ Conarem 2019 y 2026
+Suben todos los factores, menos el once y el trece. ~ No suben: XI y XIII
+== Defensas | ["cards",[["15.000","leucocitos: normal"],["25.000","en el parto: puede ser normal"],["Th1 → Th2","tolera al bebé"],["IgG","pasa al feto en el 3.er trimestre"]]]
+No te asustes con quince mil leucocitos, ni con veinticinco mil en el parto. ~ Leucocitos: hasta 15.000; en el parto, 25.000
+La inmunidad cambia de T H uno a T H dos, para tolerar al bebé. ~ Cambio de Th1 a Th2
+La I g G cruza la placenta en el tercer trimestre. ~ IgG al feto: 3.er trimestre
+
+# ❤️ | Embarazo: corazón y pulmón
+== El corazón | ["heart",{"hi":["lv"]}]
+El gasto cardíaco sube desde el principio, y el pulso, unos diez latidos. ~ Gasto cardíaco alto; pulso +10
+La punta se corre al costado, así que en la placa se ve más grande sin estar enfermo. ~ Silueta más grande; eje un poco a la izquierda
+== La presión | ["time",[["6–7 semanas","empieza a bajar"],["24–26 semanas","punto más bajo"],["Después","vuelve a subir"]]]
+La presión baja, con el punto mínimo entre las veinticuatro y veintiséis semanas. ~ Nadir: 24–26 semanas
+Baja más la diastólica. ~ Baja más la diastólica
+== Boca arriba | ["cards",[["🛌","Boca arriba: comprime la cava"],["10 %","tiene hipotensión"],["↩️","De costado: mejora"]]]
+En una de cada diez, el útero aplasta los grandes vasos y se marea acostada boca arriba. ~ Hipotensión supina: 10 %
+De costado se alivia. Esa misma compresión da várices, hemorroides, edema y riesgo de trombosis. ~ Compresión: várices, edema, riesgo de TVP
+== El pulmón | ["scale",[["bad","Bajan","capacidad residual funcional, volumen residual"],["ok","Suben","volumen corriente, ventilación por minuto, consumo de O₂ 20 %"],["warn","Igual","frecuencia respiratoria"]]]
+El diafragma sube y queda menos aire de reserva. ~ Baja la capacidad residual funcional
+Respira más hondo, no más rápido. ~ Sube el volumen corriente, la frecuencia no cambia
+
+# 🫘 | Embarazo: riñón, hígado y digestivo
+== Riñón | ["bars",[["No embarazada",0.7,"0,7"],["Embarazada",0.5,"0,5"],["Sospechar",0.9,"0,9"]]]
+El riñón filtra más, así que la creatinina baja de cero coma siete a cero coma cinco. ~ Creatinina: 0,5 mg/100 mL ~ Conarem 2025
+Un cero coma nueve, que parece normal, ya es sospechoso. ~ ≥0,9: sospechar enfermedad renal
+Proteinuria significativa es trescientos miligramos por día o más. ~ Proteinuria: ≥300 mg/día
+== Uréteres | ["cards",[["86 %","dilatación del lado derecho"],["Hidronefrosis","fisiológica"]]]
+El útero comprime los uréteres y se dilatan, sobre todo el derecho. ~ Dilatación derecha: 86 % ~ Conarem 2025
+En la ecografía parece una hidronefrosis, y es fisiológica. ~ Hidronefrosis: cambio normal ~ FCM-UNA 2023
+== Digestivo | ["cards",[["🔥","Pirosis: baja el esfínter esofágico"],["🪨","Cálculos: vesícula lenta"],["🍑","Hemorroides"]]]
+La pirosis es reflujo, porque el esfínter se relaja. ~ Pirosis: esfínter esofágico relajado
+La progesterona vuelve lenta a la vesícula, y se forman cálculos de colesterol. ~ Vesícula lenta: cálculos de colesterol
+== Hígado | ["scale",[["ok","Sube","fosfatasa alcalina: el doble"],["warn","Baja un poco","AST, ALT, GGT, bilirrubina"],["warn","Baja","albúmina sérica"]]]
+La fosfatasa alcalina se duplica, y es normal. ~ Fosfatasa alcalina: ×2, normal
+Las transaminasas no suben. Si están altas, buscá una causa. ~ AST y ALT: algo más bajas
+
+# 🦋 | Embarazo: hormonas
+== Hipófisis | ["bars",[["Antes",1,"normal"],["Embarazo",2.35,"+135 %"]]]
+La hipófisis crece más del cien por ciento, por las células que producen prolactina. ~ Hipófisis: +135 %, por los lactotropos
+La prolactina llega a ser diez veces mayor al término. Es para la lactancia. ~ Prolactina: ×10 al término
+== Tiroides | ["scale",[["ok","Suben","T3 y T4 totales, por la globulina TBG"],["ok","Igual","T3 y T4 libres"],["bad","Estudiar","cualquier bocio"]]]
+La h C G se parece a la T S H, así que estimula la tiroides. ~ hCG estimula la tiroides
+Suben las hormonas totales, pero las libres quedan igual. Las que importan son las libres. ~ Totales altas, libres normales
+Un bocio nunca es normal en el embarazo: se estudia. ~ Bocio: siempre estudiar
+El feto usa la T cuatro de la madre, y recién a las veinte semanas se maneja solo. ~ Tiroides fetal: autónoma a las 20 semanas
+== Calcio y suprarrenal | ["cards",[["×2","calcitriol: absorbe más calcio"],["Cortisol","alto: se elimina más lento"],["Aldosterona","alta desde la semana 15"]]]
+El calcitriol se duplica para absorber más calcio. ~ Calcitriol: ×2
+El cortisol sube porque dura más en la sangre, no porque se produzca más. ~ Cortisol alto: se elimina más lento
+== Lo demás | ["cards",[["🧍‍♀️","Lordosis progresiva"],["👁️","Baja la presión intraocular"],["😴","Duerme peor"]]]
+La lordosis compensa el peso de la panza. ~ Lordosis: compensa el peso
+Baja la presión del ojo, y el sueño empeora desde las doce semanas hasta dos meses después del parto. ~ Menos presión intraocular; peor sueño
+Con esto cerramos la semana tres. ¡Bien ahí, doc!

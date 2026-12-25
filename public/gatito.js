@@ -1,6 +1,6 @@
 /* El gatito explica la semana: clases animadas con voz. Los guiones están en gatito/s<semana>.txt */
 (()=>{
-const WEEKS=[1];// semanas que ya tienen guion
+const WEEKS=[1,2,3,4];// semanas que ya tienen guion
 const $=(s,r=document)=>r.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const lsGet=(k,d)=>{try{return localStorage.getItem(k)||d}catch(e){return d}},lsSet=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
 const seen=()=>{try{return JSON.parse(lsGet('conarem-gatito','{}'))}catch(e){return {}}};
@@ -39,8 +39,11 @@ function ecgFn(k){
   case 'tdp':return t=>(.12+.85*Math.abs(Math.sin(t/390)))*Math.sin(t/34)*(Math.sin(t/390)>=0?1:.92);
   case 'brug':return every((t,r)=>P(t,r)+g(t,r-6,9,.35)+.58*sm(t,r+4,r+30)*(1-sm(t,r+40,r+210))+T(t,r,-.26,255,36),850);
   case 'peri':return every((t,r)=>P(t,r)-.09*sm(t,r-125,r-105)*(1-sm(t,r-32,r-22))+Q(t,r,{S:.02,R:.85})+(.2+.00000650*Math.max(0,t-r-60)**2)*sm(t,r+14,r+34)*(1-sm(t,r+215,r+330))+T(t,r,.1,235,36),820);
+  case 'hica':return every((t,r)=>P(t,r)+Q(t,r)+T(t,r,.28,135,30),800);
+  case 'loca':return every((t,r)=>P(t,r)+Q(t,r)+T(t,r,.28,440,36),1000);
   default:return every((t,r)=>P(t,r)+Q(t,r)+T(t,r),800)}}
 const EL={// etiquetas: [texto, ms, mV, color]
+  hica:[['QT corto',1180,-.5]],loca:[['QT largo',1500,-.45]],
   normal:[['P',940,.38],['QRS',1115,1.16],['J',1190,-.42],['T',1352,.5]],wpw:[['PR corto',960,-.45],['onda delta',850,.55],['QRS ancho',1100,1.2]],
   stup:[['ST elevado',1330,.95]],hik:[['T picuda',1335,1.2]],lok:[['T',1440,-.3],['onda U',1590,.55]],osb:[['onda de Osborn',1900,.85]],brad:[['pausa larga',1190,.4]],
   b1:[['PR largo',1215,-.5]],m1:[['PR',260,-.5],['más largo',1005,-.5],['más largo',1750,-.5],['¡falla!',2280,.5]],m2:[['PR igual',270,-.5],['PR igual',970,-.5],['¡falla!',1580,.5]],
@@ -106,7 +109,54 @@ function aorta(k){const P='M150 128V74Q150 28 192 28Q234 28 234 74V222',call=(t,
 const cards=L=>`<div class="gt-cards n${L.length}">${L.map(([a,b],i)=>`<div class="gt-card" style="animation-delay:${i*.13}s"><b class="${/^[\x20-\u2083≤≥<>–·]+$/.test(a)?'':'emo'} ${a.length>9?'lg':''}">${esc(a)}</b><span>${esc(b)}</span></div>`).join('')}</div>`;
 const scale=L=>`<div class="gt-scale">${L.map(([c,a,b],i)=>`<div class="${c}" style="animation-delay:${i*.15}s"><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join('')}</div>`;
 const steps=L=>`<ol class="gt-steps">${L.map((x,i)=>`<li style="animation-delay:${i*.18}s">${esc(x)}</li>`).join('')}</ol>`;
-const DRAW={ecg,heart,art,aorta,cards,scale,steps};
+const pill=(t,x,y,x2,y2)=>{const w=t.length*7+16;x=Math.max(w/2+2,Math.min(x,418-w/2));return `${x2===undefined?'':`<path d="M${x} ${y-4}L${x2} ${y2}" stroke="#1d2b4f" stroke-width="2"/>`}<g><rect x="${x-w/2}" y="${y-14}" width="${w}" height="20" rx="10" fill="#1d2b4f"/><text x="${x}" y="${y+.5}" text-anchor="middle" font-size="12.5" font-weight="700" fill="#fff">${t}</text></g>`};
+const svg=(b,l)=>`<svg viewBox="0 0 420 230" role="img" aria-label="${l}">${b}</svg>`;
+// Bebé acostado boca arriba. k: rosa | acro (manos y pies azulados)
+function baby(o={}){const s='#f7c6b4',b=o.k==='acro'?'#8fa6dc':s,k='#7a4334',st=`stroke="${k}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"`;
+  const limb=(d,w)=>`<path d="${d}" fill="none" stroke="${k}" stroke-width="${w+5}" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="${s}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+  const end=(x,y,r)=>`<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r*.82}" fill="${b}" ${st}/>`;
+  return svg(`<ellipse cx="210" cy="198" rx="150" ry="16" fill="#cfe6f5"/><rect x="66" y="166" width="288" height="32" rx="16" fill="#e4f2fb" stroke="#8db9d6" stroke-width="2"/>
+  <g class="gt-breath">${limb('M150 128Q130 122 124 108',17)}${end(123,103,11)}${limb('M192 122Q206 108 222 104',17)}${end(228,102,11)}${limb('M238 146Q270 122 288 142L286 160',21)}${limb('M236 158Q262 168 292 164',21)}${end(290,166,13)}${end(306,158,13)}
+  <path d="M140 116Q190 98 236 122Q262 140 240 164Q190 180 146 164Q124 140 140 116Z" fill="${s}" ${st}/><path d="M212 116Q250 122 254 144Q250 166 214 170Q202 144 212 116Z" fill="#fff" ${st}/><path d="M204 142q3 3 0 6" fill="none" ${st}/>
+  <circle cx="106" cy="142" r="36" fill="${s}" ${st}/><path d="M76 122Q84 104 104 106" fill="none" stroke="#6b4226" stroke-width="4" stroke-linecap="round"/><ellipse cx="104" cy="168" rx="7" ry="6" fill="${s}" ${st}/>
+  <path d="M92 136q5 -5 10 0M114 136q5 -5 10 0" fill="none" ${st}/><path d="M100 150q8 7 16 0" fill="none" ${st}/><circle cx="90" cy="148" r="5" fill="#f08a8a" opacity=".5"/><circle cx="126" cy="148" r="5" fill="#f08a8a" opacity=".5"/></g>${(o.l||[]).map(x=>pill(...x)).join('')}`,'Recién nacido')}
+// Cráneo: font | caput | cefalo | subgal
+function skull(k){if(k==='font')return svg(`<path d="M210 14C120 14 92 84 98 140C104 196 160 220 210 220C260 220 316 196 322 140C328 84 300 14 210 14Z" fill="#f3e6d0" stroke="#7a5a34" stroke-width="3"/><path d="M210 16V60M210 100V176M204 80C160 84 124 92 104 100M216 80C260 84 296 92 316 100M210 184C180 194 150 206 140 208M210 184C240 194 270 206 280 208" fill="none" stroke="#7a5a34" stroke-width="3" stroke-dasharray="7 4"/>
+  <path class="gt-pulse" d="M210 52L238 80L210 112L182 80Z" fill="#f0868c" stroke="#a83a44" stroke-width="3"/><path d="M210 172L221 188H199Z" fill="#f0868c" stroke="#a83a44" stroke-width="3"/>${pill('fontanela anterior',352,56,236,78)}${pill('fontanela posterior',70,186,200,184)}${pill('sutura sagital',352,140,212,136)}`,'Cráneo del recién nacido visto desde arriba');
+  const bone='<path d="M60 168Q104 104 204 96M216 96Q316 104 360 168" fill="none" stroke="#7a5a34" stroke-width="17"/><path d="M60 168Q104 104 204 96M216 96Q316 104 360 168" fill="none" stroke="#f3e6d0" stroke-width="12"/>';
+  const skin=d=>`<path d="${d}" fill="none" stroke="#c98a6d" stroke-width="13" stroke-linecap="round"/>`;
+  const S={caput:[`<path class="gt-pulse" d="M118 92Q210 8 304 92Q210 58 118 92Z" fill="#9fd0ea" stroke="#3b86ad" stroke-width="2"/>`,skin('M44 152Q92 84 130 74Q210 6 292 74Q328 84 376 152'),pill('edema: cruza la sutura',210,30)],
+   cefalo:[`<path class="gt-pulse" d="M222 86Q262 30 330 122Q280 92 222 86Z" fill="#b01e2e" stroke="#6d0f1c" stroke-width="2"/>`,skin('M44 152Q100 74 206 70Q258 14 326 82Q356 112 376 152'),pill('sangre: se detiene en la sutura',210,30)],
+   subgal:[`<path class="gt-pulse" d="M62 142Q112 40 210 38Q308 40 358 142Q310 82 210 80Q110 82 62 142Z" fill="#b01e2e" stroke="#6d0f1c" stroke-width="2"/>`,skin('M38 158Q92 22 210 20Q328 22 382 158'),pill('sangre sin límite',210,64)]}[k];
+  return svg(`<path d="M70 176Q112 118 210 112Q308 118 350 176Z" fill="#f7d3d6"/><text x="210" y="154" text-anchor="middle" font-size="14" font-weight="800" fill="#8a4a55">cerebro</text>${bone}${S[0]}${S[1]}${S[2]}${pill('hueso',52,214,84,150)}${pill('sutura',210,214,210,102)}${pill('piel',372,214,374,152)}`,'Corte del cráneo')}
+// Útero: anat | normal | unicorne | didelfo | bicorne | tabicado | arqueado | grid | pair
+const UT={// contorno, cavidad
+  normal:['M52 48Q100 26 148 48Q146 84 120 108V150H80V108Q54 84 52 48Z','M66 54Q100 46 134 54Q122 84 104 104V148H96V104Q78 84 66 54Z'],
+  arqueado:['M52 48Q100 28 148 48Q146 84 120 108V150H80V108Q54 84 52 48Z','M64 52Q82 50 100 64Q118 50 136 52Q122 86 104 106V148H96V106Q78 86 64 52Z'],
+  tabicado:['M52 48Q100 28 148 48Q146 84 120 108V150H80V108Q54 84 52 48Z','M62 52Q82 48 96 56L98 112V148H94V108Q74 84 62 52ZM138 52Q118 48 104 56L102 112V148H106V108Q126 84 138 52Z'],
+  bicorne:['M40 40Q66 22 84 44Q92 72 100 76Q108 72 116 44Q134 22 160 40Q156 84 120 110V150H80V110Q44 84 40 40Z','M54 46Q68 38 76 54Q86 88 100 96Q114 88 124 54Q132 38 146 46Q138 84 104 112V148H96V112Q62 84 54 46Z'],
+  didelfo:['M34 40Q62 22 78 46Q94 86 96 108V150H66V112Q40 84 34 40ZM166 40Q138 22 122 46Q106 86 104 108V150H134V112Q160 84 166 40Z','M48 46Q62 40 70 54Q82 90 84 110V148H78V112Q56 86 48 46ZM152 46Q138 40 130 54Q118 90 116 110V148H122V112Q144 86 152 46Z'],
+  unicorne:['M92 58Q120 22 156 38Q150 88 122 110V150H82V112Q84 84 92 58Z','M106 62Q124 38 142 48Q134 86 106 110V148H98V110Q98 84 106 62Z']};
+const TB={normal:[[52,48,-1],[148,48,1]],unicorne:[[156,40,1]],didelfo:[[36,42,-1],[164,42,1]],bicorne:[[42,42,-1],[158,42,1]]};
+function ut(k){return `${(TB[k]||TB.normal).map(([x,y,d])=>`<path d="M${x} ${y}Q${x+d*20} ${y-18} ${x+d*32} ${y+8}" fill="none" stroke="#9c3f57" stroke-width="8" stroke-linecap="round"/><path d="M${x} ${y}Q${x+d*20} ${y-18} ${x+d*32} ${y+8}" fill="none" stroke="#f0a3b3" stroke-width="4.500" stroke-linecap="round"/><ellipse cx="${x+d*22}" cy="${y+22}" rx="9" ry="7" fill="#fbe6b8" stroke="#a87a12" stroke-width="2"/>`).join('')}<path d="${UT[k][0]}" fill="#e8798f" stroke="#9c3f57" stroke-width="3" stroke-linejoin="round"/><path d="${UT[k][1]}" fill="#7d1f38"/>`}
+function uterus(k){const ink='fill="var(--ink)" text-anchor="middle" font-weight="700"';
+  if(k==='grid')return svg(['unicorne','didelfo','bicorne','tabicado','arqueado','normal'].map((n,i)=>`<g transform="translate(${i%3*140+6} ${(i/3|0)*114-4}) scale(.64)">${ut(n)}</g><text x="${i%3*140+70}" y="${(i/3|0)*114+110}" font-size="13" ${ink}>${['II unicorne','III didelfo','IV bicorne','V tabicado','VI arqueado','normal'][i]}</text>`).join(''),'Tipos de malformaciones uterinas');
+  if(k==='pair')return svg(`<g transform="translate(0 8) scale(1.05)">${ut('bicorne')}</g><g transform="translate(208 8) scale(1.05)">${ut('tabicado')}</g>${pill('fondo hundido',105,20,105,82)}${pill('fondo liso, tabique adentro',313,20,313,42)}<text x="105" y="200" font-size="16" ${ink}>bicorne</text><text x="313" y="200" font-size="16" ${ink}>tabicado</text>`,'Bicorne y tabicado');
+  if(k!=='anat')return svg(`<g transform="translate(66 -14) scale(1.45)">${ut(k)}</g>`,'Útero '+k);
+  const tube=(d)=>`<path d="${d}" fill="none" stroke="#9c3f57" stroke-width="19" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#f0a3b3" stroke-width="13" stroke-linecap="round"/>`;
+  return svg(`${tube('M158 62Q120 30 84 44Q62 54 60 76')}${tube('M262 62Q300 30 336 44Q358 54 360 76')}<path d="M48 78l-6 14M56 82l-2 16M66 82l4 15M74 78l8 12M346 78l-8 12M354 82l-4 15M364 82l2 16M372 78l6 14" stroke="#9c3f57" stroke-width="4" stroke-linecap="round"/>
+  <path d="M118 104L160 84M302 104L260 84" stroke="#c98a6d" stroke-width="6"/><ellipse cx="102" cy="108" rx="22" ry="15" fill="#fbe6b8" stroke="#a87a12" stroke-width="2.500"/><ellipse cx="318" cy="108" rx="22" ry="15" fill="#fbe6b8" stroke="#a87a12" stroke-width="2.500"/>
+  <path d="M152 58Q210 26 268 58Q266 108 234 138V188H186V138Q154 108 152 58Z" fill="#e8798f" stroke="#9c3f57" stroke-width="3"/><path d="M172 66Q210 54 248 66Q236 104 215 134V186H205V134Q184 104 172 66Z" fill="#7d1f38"/><path d="M186 186Q178 206 180 228M234 186Q242 206 240 228" fill="none" stroke="#9c3f57" stroke-width="5"/>
+  ${pill('ampolla',330,18,322,36)}${pill('ovario',56,140,92,116)}${pill('lig. uteroovárico',352,150,282,96)}${pill('cuello',300,186,236,168)}${pill('capa funcional',96,176,188,96)}`,'Útero, trompas y ovarios')}
+function pelvis(){const b='fill="#f3e6d0" stroke="#7a5a34" stroke-width="3" stroke-linejoin="round"';return svg(`<path d="M182 40Q130 4 70 34Q50 74 92 104Q118 120 126 150Q142 188 196 180L200 160Q170 154 166 132Q168 88 182 40Z" ${b}/><path d="M238 40Q290 4 350 34Q370 74 328 104Q302 120 294 150Q278 188 224 180L220 160Q250 154 254 132Q252 88 238 40Z" ${b}/><path d="M178 36Q210 24 242 36L228 92Q210 116 192 92Z" ${b}/><circle cx="200" cy="54" r="3" fill="#7a5a34"/><circle cx="220" cy="54" r="3" fill="#7a5a34"/><circle cx="202" cy="74" r="3" fill="#7a5a34"/><circle cx="218" cy="74" r="3" fill="#7a5a34"/><rect x="198" y="160" width="24" height="20" rx="4" fill="#cfe0ea" stroke="#7a5a34" stroke-width="2"/><ellipse cx="146" cy="156" rx="9" ry="12" fill="#fff" stroke="#7a5a34" stroke-width="2"/><ellipse cx="274" cy="156" rx="9" ry="12" fill="#fff" stroke="#7a5a34" stroke-width="2"/>
+  <path class="gt-flow" d="M170 128H250" stroke="#c21f2f" stroke-width="4"/><path d="M168 118v20M252 118v20" stroke="#c21f2f" stroke-width="4"/><path d="M158 222L210 178L262 222" fill="none" stroke="#1f5fbf" stroke-width="4" stroke-linecap="round"/>${pill('interespinoso ≥10 cm',340,130,252,128)}${pill('90–100°',210,218)}${pill('sacro',210,16)}`,'Pelvis ósea')}
+// Agua corporal: 40 % intracelular, 15 % intersticial, 5 % plasma
+function water(){const X=[['Dentro de la célula','40 %','K⁺ · Mg²⁺ · fosfato','#3f78c9',134],['Intersticio','15 %','Na⁺ · Cl⁻','#58b0d8',50],['Plasma','5 %','','#d8505c',22]];let y=12;return svg(`<rect x="28" y="8" width="150" height="214" rx="22" fill="none" stroke="#1d2b4f" stroke-width="4"/>`+X.map(([a,p,c,f,h],i)=>{const Y=y;y+=h;return `<g><rect x="34" y="${Y+2}" width="138" height="${h-2}" rx="${i?4:16}" fill="${f}"/><text x="103" y="${Y+h/2+6}" text-anchor="middle" font-size="${h<30?14:18}" font-weight="800" fill="#fff">${p}</text><path d="M178 ${Y+h/2}H202" stroke="${f}" stroke-width="3"/><text x="210" y="${Y+h/2+(c?-1:5)}" font-size="15" font-weight="800" fill="var(--ink)">${a}</text>${c?`<text x="210" y="${Y+h/2+17}" font-size="13" fill="var(--ink)">${c}</text>`:''}</g>`}).join('')+`<path class="gt-flow" d="M50 26Q70 18 90 26T130 26T160 26" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3"/>`,'Agua corporal por compartimientos')}
+const LC=['#f3c3a5','#f7dd8a','#e58b8b','#b9515f','#8c6bb0'];
+const layers=L=>`<div class="gt-layers">${L.map((x,i)=>`<div style="background:${LC[i%5]};color:${i>2?'#fff':'#2a1520'};animation-delay:${i*.16}s">${esc(x)}</div>`).join('')}</div>`;
+const time=L=>`<ol class="gt-time">${L.map(([a,b],i)=>`<li style="animation-delay:${i*.16}s"><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join('')}</ol>`;
+const bars=L=>{const m=Math.max(...L.map(x=>+x[1]));return `<div class="gt-bars">${L.map(([a,v,t],i)=>`<div><b>${esc(a)}</b><span><i style="width:${Math.max(6,v/m*100)}%;animation-delay:${i*.18}s"></i></span><em>${esc(t)}</em></div>`).join('')}</div>`};
+const DRAW={ecg,heart,art,aorta,cards,scale,steps,baby,skull,uterus,pelvis,water,layers,time,bars};
 const draw=d=>{try{return DRAW[d[0]](d[1])}catch(e){return ''}};
 
 const CAT=`<svg viewBox="0 0 150 170" aria-hidden="true"><path class="gt-tail" d="M112 146Q150 140 138 104Q132 96 128 106Q134 130 106 134Z" fill="#e58a2e" stroke="#3a2a20" stroke-width="2.5"/>
@@ -144,6 +194,12 @@ const css=document.createElement('style');css.textContent=`
 .gt-cards.n3 .gt-card{display:flex;align-items:center;gap:14px}.gt-cards.n3 b{margin:0;flex:none}
 .gt-scale{display:flex;flex-direction:column;gap:9px}.gt-scale div{border-radius:13px;padding:11px 15px;animation:gtpop .45s both;font-size:clamp(15px,1.7vw,18px);line-height:1.25}.gt-scale b{display:block;font-size:1.12em}.gt-scale .ok{background:light-dark(#dff3e6,#143524)}.gt-scale .warn{background:light-dark(#fff0cf,#3a2d10)}.gt-scale .bad{background:light-dark(#fde0de,#451b1a)}
 .gt-steps{list-style:none;counter-reset:s;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}.gt-steps li{counter-increment:s;display:flex;gap:12px;align-items:center;background:light-dark(#eef4ff,#1b2740);border-radius:13px;padding:10px 13px;animation:gtpop .45s both;font-size:clamp(15px,1.7vw,18px);line-height:1.25}.gt-steps li:before{content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;background:#1d3f86;color:#fff;display:grid;place-items:center;font-weight:800}
+.gt-layers{display:flex;flex-direction:column;border-radius:14px;overflow:hidden}.gt-layers div{padding:13px 16px;font-weight:700;font-size:clamp(15px,1.7vw,18px);line-height:1.25;animation:gtpop .45s both}
+.gt-time{list-style:none;margin:0;padding:0 0 0 9px}.gt-time li{position:relative;border-left:4px solid #6f97de;padding:0 0 14px 20px;animation:gtpop .45s both;font-size:clamp(15px,1.7vw,18px);line-height:1.25}.gt-time li:last-child{padding-bottom:0;border-color:transparent}.gt-time li:before{content:"";position:absolute;left:-11px;top:2px;width:18px;height:18px;border-radius:50%;background:#1d3f86;border:3px solid #cfe0ff;box-sizing:border-box}.gt-time b{display:block;color:light-dark(#1d3f86,#a8c4ff)}
+.gt-bars{display:flex;flex-direction:column;gap:13px;font-size:clamp(15px,1.7vw,18px)}.gt-bars div{display:grid;grid-template-columns:minmax(74px,26%) 1fr minmax(58px,auto);gap:10px;align-items:center;line-height:1.15}.gt-bars span{height:28px;border-radius:9px;background:color-mix(in srgb,var(--ink) 8%,transparent);overflow:hidden}.gt-bars i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#4f86dd,#1d3f86);animation:gtgrow .9s both;transform-origin:left}.gt-bars em{font-style:normal;font-weight:800;color:light-dark(#1d3f86,#a8c4ff)}
+@keyframes gtgrow{from{transform:scaleX(0)}}.gt-breath{animation:gtbreath 1.500s infinite ease-in-out alternate;transform-origin:190px 170px}@keyframes gtbreath{to{transform:scale(1.012,1.030)}}
+.gt-wk{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}.gt-wk button{border:1px solid var(--line);background:light-dark(#fff,#1d181c);border-radius:22px;min-height:44px;padding:0 16px;font-weight:700}.gt-wk button[aria-pressed=true]{background:var(--brandbg);color:#fff!important}
+div.gt-entry{cursor:default}.gt-entry .gt-wk{margin:9px 0 0}
 .gt-mouth{opacity:0}.gt-on .gt-mouth{animation:gtmouth .28s infinite alternate;transform-origin:75px 85px}.gt-on .gt-shut{opacity:0}.gt-on .gt-head{animation:gthead 1.7s infinite ease-in-out;transform-origin:75px 104px}.gt-on .gt-arm{animation:gtarm 1.3s infinite alternate ease-in-out;transform-origin:106px 118px}
 .gt-tail{animation:gtarm 2s infinite alternate ease-in-out;transform-origin:112px 146px}.gt-eyes{animation:gtblink 4.200s infinite;transform-origin:75px 66px}
 .gt-sweep{animation:gtsweep 3.200s linear both}.gt-beat{animation:gtbeat 1s infinite;transform-origin:212px 120px}.gt-pulse{animation:gtpulse 1.200s infinite alternate ease-in-out;transform-box:fill-box;transform-origin:center}.gt-flow{stroke-dasharray:9 12;animation:gtflow 1s linear infinite}.gt-cell{animation:gtcell 5s linear infinite}.gt-narrow .gt-cell{animation-name:gtcelln}.gt-stop .gt-cell{animation-name:gtcells}
@@ -152,7 +208,7 @@ const css=document.createElement('style');css.textContent=`
 @keyframes gtsweep{from{width:0}to{width:420px}}@keyframes gtbeat{0%,45%,100%{transform:none}15%{transform:scale(.955)}28%{transform:scale(1.012)}}@keyframes gtpulse{from{transform:scale(.95)}to{transform:scale(1.050)}}@keyframes gtflow{to{stroke-dashoffset:-21}}
 @keyframes gtcell{from{transform:translate(-20px,calc(var(--y)*2))}to{transform:translate(440px,calc(var(--y)*2))}}@keyframes gtcelln{0%{transform:translate(-20px,calc(var(--y)*2))}28%{transform:translate(110px,calc(var(--y)*2))}44%,56%{transform:translate(212px,calc(var(--y)*.35 + 27px))}72%{transform:translate(320px,calc(var(--y)*2))}100%{transform:translate(440px,calc(var(--y)*2))}}@keyframes gtcells{0%{transform:translate(-20px,calc(var(--y)*2))}70%,100%{transform:translate(calc(150px + var(--y)),calc(var(--y)*1.300))}}
 @media(max-width:700px),(orientation:portrait){.gt-board{grid-template-columns:1fr;grid-template-rows:auto auto auto;align-content:safe center;gap:12px;padding:12px 14px;margin:8px 10px 0}.gt-draw>svg{max-height:27vh}.gt-notes{align-self:start}.gt-talk{min-height:104px;padding:6px 10px 0;gap:8px}.gt-say{margin-bottom:10px;padding:9px 12px}}
-@media(max-width:700px){.gt-cat{width:84px}.gt-ctl{gap:8px}.gt-ctl .gt-txt{min-width:48px;padding:0 8px}.gt-card{padding:8px 10px}.gt-scale div,.gt-steps li{padding:8px 11px}}
+@media(max-width:700px){.gt-cat{width:84px}.gt-ctl{gap:8px}.gt-ctl .gt-txt{min-width:48px;padding:0 8px}.gt-card{padding:8px 10px;overflow-wrap:anywhere}.gt-card b.lg{font-size:15px}.gt-scale div,.gt-steps li{padding:8px 11px}}
 @media(max-height:480px){.gt-talk{min-height:70px}.gt-cat{width:64px}.gt-ctl{padding:4px}#gatito .gt-play{width:46px;height:46px}.gt-say{margin-bottom:6px;font-size:15px}.gt-board{padding:8px 14px}}
 @media(prefers-reduced-motion:reduce){#gatito *{animation:none!important}.gt-on .gt-mouth{opacity:1}}
 .gt-entry{display:flex;align-items:center;gap:14px;cursor:pointer;margin:0 0 14px;width:100%;text-align:left;font:inherit;color:inherit}.gt-entry .gt-cat{width:66px}`;
@@ -178,10 +234,11 @@ function speak(text,done){const my=++tok,est=(900+text.length*68)/rate;let fin=f
   try{synth.cancel();synth.speak(u)}catch(e){tm=setTimeout(end,est)}}
 const sc=()=>C[ci].sc[si];
 const NUM={uno:1,dos:2,tres:3,cuatro:4,cinco:5,seis:6};
-const cap=t=>t.replace(/\b([A-Z]) (?=[A-Z]\b)/g,'$1').replace(/\ba ve efe\b/g,'aVF').replace(/\ba ve ele\b/g,'aVL').replace(/\bve (uno|dos|tres|cuatro|cinco|seis)\b/gi,(m,n)=>'V'+NUM[n]).replace(/punto jota/g,'punto J');
+const cap=t=>t.replace(/\bh C G\b/g,'hCG').replace(/\bI g ([AG])\b/g,'Ig$1').replace(/\bT H uno\b/g,'Th1').replace(/\bT H dos\b/g,'Th2').replace(/\b([A-Z]) (?=[A-Z]\b)/g,'$1').replace(/\ba ve efe\b/g,'aVF').replace(/\ba ve ele\b/g,'aVL').replace(/\bve (uno|dos|tres|cuatro|cinco|seis)\b/gi,(m,n)=>'V'+NUM[n]).replace(/punto jota/g,'punto J');
 function menu(){hush();play=false;keepOn(false);const s=seen(),R=C[0];
   box.innerHTML=`<div class="gt-top"><b>Semana ${W} con el gatito</b><button class="gt-ic" data-g="close" aria-label="Cerrar">${IC.x}</button></div><div class="gt-main"><div class="gt-menu"><div class="gt-hero"><div class="gt-cat">${CAT}</div><div><h2>¿Qué vemos hoy?</h2><p class="mute">Mirá primero el resumen y después las clases que más te cuesten. Se escucha con la voz de tu aparato: subí el volumen.</p></div></div>
-  <button class="gt-res" data-c="0"><b>▶ Resumen de la semana ${s[W+'-0']?'✓':''}</b><span>Unos 2 minutos, con lo que más toman</span></button>
+  ${WEEKS.length>1?`<div class="gt-wk" role="group" aria-label="Elegir semana">${WEEKS.map(w=>`<button data-w="${w}" aria-pressed="${w===W}">Semana ${w}</button>`).join('')}</div>`:''}
+  <button class="gt-res" data-c="0"><b>▶ Resumen de la semana ${s[W+'-0']?'✓':''}</b><span>En un par de minutos, con lo que más toman</span></button>
   <h3 style="margin:22px 0 0">Clases por tema</h3><div class="gt-list">${C.slice(1).map((c,i)=>{const w=c.sc.reduce((a,x)=>a+x.l.reduce((b,y)=>b+y.say.split(' ').length,0),0);return `<button data-c="${i+1}"><em>${c.e}</em><span><b>${esc(c.t)}</b><small>${Math.max(1,Math.round(w/135))} min${s[W+'-'+(i+1)]?' · ✓ vista':''}</small></span></button>`}).join('')}</div></div></div>`;
   $('[data-c]',box).focus({preventScroll:true})}
 function open(c){ci=c;si=li=0;play=true;
@@ -202,9 +259,10 @@ function finish(){hush();play=false;keepOn(false);const s=seen();s[W+'-'+ci]=1;l
   $('.gt-say',box).textContent=n?'¡Bien ahí! ¿Seguimos con la próxima?':'¡Terminaste la semana! Me gané un atún.';ctl();li=sc().l.length-1;box.dataset.end='1'}
 function go(d){delete box.dataset.end;hush();const m=si+d;if(d<0&&li>0){li=0;scene();return}if(m<0){scene();return}if(m>=C[ci].sc.length){finish();return}si=m;scene()}
 function close(){hush();play=false;keepOn(false);box.classList.remove('on');box.innerHTML='';document.documentElement.style.overflow='';if(pushed){pushed=false;history.back()}}
-function start(w){fetch(`gatito/s${w}.txt`).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{C=parse(t);W=w;box.classList.add('on');document.documentElement.style.overflow='hidden';try{history.pushState({gatito:1},'',location.href);pushed=true}catch(e){}menu()}).catch(()=>alert('No se pudo abrir la clase. Probá de nuevo con internet.'))}
+function start(w,sw){fetch(`gatito/s${w}.txt`).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{C=parse(t);W=w;box.classList.add('on');document.documentElement.style.overflow='hidden';if(!sw)try{history.pushState({gatito:1},'',location.href);pushed=true}catch(e){}menu();const mn=$('.gt-main',box);if(mn)mn.scrollTop=0}).catch(()=>alert('No se pudo abrir la clase. Probá de nuevo con internet.'))}
 window.addEventListener('popstate',()=>{if(box.classList.contains('on')){pushed=false;close()}});
 box.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;e.stopPropagation();const d=t.dataset;
+  if(d.w){if(+d.w!==W)start(+d.w,true);return}
   if(d.c!==undefined){delete box.dataset.end;hush();open(+d.c);return}if(d.d!==undefined){delete box.dataset.end;hush();si=+d.d;scene();return}
   switch(d.g){case 'close':close();break;case 'menu':delete box.dataset.end;menu();break;case 'prev':go(box.dataset.end?0:-1);break;case 'next':if(!box.dataset.end)go(1);break;
   case 'play':if(box.dataset.end){delete box.dataset.end;open(ci);break}play=!play;keepOn(play);if(play)line();else{hush();ctl()}break;
@@ -216,9 +274,9 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden&&play&&box.
 
 /* ---------- Entradas desde Repaso ---------- */
 function entry(){if(location.hash!=='#repaso')return;const app=$('#app');if(!app||app.querySelector('.gt-entry'))return;const h=app.querySelector('h1');if(!h)return;
-  const m=h.textContent.match(/^\s*Semana (\d+)\b/),list=/Repaso antes/.test(h.textContent),w=m?+m[1]:list?WEEKS[0]:0;if(!WEEKS.includes(w))return;
-  const after=list&&h.nextElementSibling?h.nextElementSibling:h;
-  after.insertAdjacentHTML('afterend',`<button class="card gt-entry" data-gatito="${w}"><span class="gt-cat">${CAT}</span><span><b>El gatito te explica la semana ${w}</b><br><span class="mute small">Clases animadas con voz: un resumen de 2 minutos y ${w===1?'16 ':''}clases cortas, tema por tema</span></span></button>`)}
+  const m=h.textContent.match(/^\D*Semana (\d+)\b/i),list=/Repaso antes/i.test(h.textContent),w=m?+m[1]:0;if(!list&&!WEEKS.includes(w))return;
+  const after=list&&h.nextElementSibling?h.nextElementSibling:h,txt='Clases animadas con voz: un resumen corto y clases cortas, tema por tema';
+  after.insertAdjacentHTML('afterend',list?`<div class="card gt-entry"><span class="gt-cat">${CAT}</span><span><b>El gatito te explica cada semana</b><br><span class="mute small">${txt}</span><span class="gt-wk">${WEEKS.map(x=>`<button data-gatito="${x}">Semana ${x}</button>`).join('')}</span></span></div>`:`<button class="card gt-entry" data-gatito="${w}"><span class="gt-cat">${CAT}</span><span><b>El gatito te explica la semana ${w}</b><br><span class="mute small">${txt}</span></span></button>`)}
 document.addEventListener('click',e=>{const t=e.target.closest('[data-gatito]');if(t)start(+t.dataset.gatito)});
 const app=$('#app');if(app)new MutationObserver(entry).observe(app,{childList:true});entry();
 window.addEventListener('hashchange',()=>setTimeout(entry,50));

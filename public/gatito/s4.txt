@@ -1,0 +1,211 @@
+// Semana 4. Mismo formato que s1.txt
+# R | Resumen de la Semana 4
+== Semana 4: Cirugía | ["water",{}]
+¡Hola! Semana cuatro: líquidos, electrolitos, infecciones quirúrgicas y shock.
+Vamos con lo que más toman. ~ Cirugía: líquidos, infección y choque
+== Líquidos | ["water",{}]
+La causa más común de falta de volumen en el paciente quirúrgico es la pérdida gastrointestinal. ~ Déficit de volumen: pérdidas gastrointestinales ~ Conarem 2026
+La mayor parte de las pérdidas insensibles es por la piel. ~ Insensibles: piel 75 % ~ Conarem 2021
+== Electrolitos | ["ecg","hik"]
+T picuda: potasio alto. Onda U: potasio bajo. ~ K⁺ alto: T picuda · K⁺ bajo: onda U
+El hiperaldosteronismo baja el potasio. ~ Hiperaldosteronismo: hipopotasemia ~ Conarem 2019
+La alcalosis respiratoria baja el fósforo de golpe. ~ Alcalosis respiratoria: hipofosfatemia aguda ~ Conarem 2020
+Y diarrea o fístulas dan acidosis con anión gap normal. ~ Fístulas y diarrea: acidosis con AG normal ~ Conarem 2024
+== Infección | ["layers",["Piel: superficial","Subcutáneo: superficial","Fascia y músculo: profunda","Órgano o espacio"]]
+Una colectomía programada es herida limpia contaminada. ~ Colectomía programada: limpia-contaminada ~ Conarem 2021
+En la peritonitis secundaria hay que controlar el origen y dar antibióticos. ~ Peritonitis secundaria: control del origen + antibióticos ~ Conarem 2026
+== Shock | ["cards",[["Lactato","marcador de hipoperfusión"],["Norepinefrina","primer vasopresor en sepsis"]]]
+El lactato es el marcador indirecto de que falta oxígeno en los tejidos. ~ Lactato: hipoperfusión y gravedad ~ Conarem 2022
+== ¡Listo! | ["cards",[["🔪","12 clases cortas"],["🐾","Un tema a la vez"]]]
+Ese fue el resumen. Ahora elegí una clase y la vemos con calma.
+
+# 💧 | El agua del cuerpo
+== Cuánta hay | ["bars",[["Recién nacido",80,"80 %"],["Varón",60,"60 %"],["Mujer",50,"50 %"]]]
+Somos agua: sesenta por ciento en el varón y cincuenta en la mujer. ~ Varón 60 % · Mujer 50 %
+El que más tiene es el recién nacido: ochenta. Si te ponen sesenta y cinco, es falso. ~ Recién nacido: 80 %
+El músculo tiene mucha agua y la grasa poca. Por eso en el obeso se calcula de diez a veinte por ciento menos. ~ Obeso: restar 10–20 %
+== Dónde está | ["water",{}]
+Dos tercios están dentro de la célula, y un tercio afuera. ~ ⅔ intracelular (40 % del peso) · ⅓ extracelular (20 %)
+Lo de afuera se reparte en intersticio, quince por ciento, y plasma, apenas cinco. ~ Intersticio 15 % · Plasma 5 %
+== Quién vive dónde | ["scale",[["ok","Afuera","sodio, cloro, bicarbonato"],["warn","Adentro","potasio, magnesio, fosfato, proteínas"]]]
+Afuera manda el sodio. Adentro, el potasio, el magnesio y el fosfato. ~ Extracelular: Na⁺ · Intracelular: K⁺, Mg²⁺, fosfato
+La osmolalidad depende de sodio, glucosa y urea. Normal: doscientos noventa a trescientos diez. ~ Osmolalidad: Na⁺, glucosa y urea; 290–310 mOsm
+
+# ⚖️ | Volumen: falta o sobra
+== Lo que se pierde por día | ["bars",[["Orina",1000,"800–1.200 ml"],["Insensibles",600,"600 ml"],["Heces",250,"250 ml"]]]
+Por día perdemos cerca de un litro de orina, seiscientos de insensibles y doscientos cincuenta por heces. ~ Orina 800–1.200 · Insensibles 600 · Heces 250 ml
+De las insensibles, tres cuartos son por la piel y un cuarto por el pulmón. ~ Piel 75 %, pulmón 25 % ~ Conarem 2021
+El riñón necesita sacar al menos quinientos mililitros. ~ Mínimo de orina: 500–800 ml/día
+== Falta volumen | ["scale",[["bad","Agudo","taquicardia, hipotensión, oliguria"],["warn","Crónico","piel sin turgencia, ojos hundidos"]]]
+Es la alteración más común en cirugía. ~ La alteración más común en cirugía
+Y la causa más común es digestiva: sonda, vómitos, diarrea o fístulas. ~ Causa: pérdidas gastrointestinales ~ Conarem 2026
+El agudo se ve en el corazón. El crónico, en la piel y los ojos. ~ Agudo: cardiovascular · Crónico: signos en tejidos
+En orina, el sodio está bajo, menos de veinte. ~ Na⁺ urinario <20 mEq/L
+Cuidado: el sodio en sangre no te dice cuánto volumen hay. ~ El sodio sérico no refleja el volumen
+== Cómo reponer | ["steps",["Antes: cristaloide isotónico, rápido","Durante: 500–1.000 ml/h balanceada","Primeras 24–48 h: isotónica","Después: glucosada 5 % en salina 0,45 %"]]
+Antes de operar se corrige el déficit con cristaloide isotónico. ~ Preoperatorio: cristaloide isotónico
+Durante la cirugía, quinientos a mil por hora. No hace falta albúmina. ~ Intraoperatorio: 500–1.000 ml/h, sin albúmina
+¿Va bien? Miralo en los signos vitales, la diuresis y el déficit de base. ~ Guiar con signos vitales, diuresis y déficit de base
+
+# 🧂 | Sodio
+== La regla | ["scale",[["warn","Sodio bajo","sobra agua, o falta sal"],["bad","Sodio alto","falta agua"]]]
+El sodio cuenta la historia del agua: si sobra agua, baja. Si falta, sube. ~ Na⁺ inverso al agua corporal
+En los dos casos sufre el cerebro. ~ Síntomas: sistema nervioso central
+== Hiponatremia | ["steps",["Descartar hiperglucemia, manitol y pseudohiponatremia","Mirar el volumen","Alto: dilución","Normal: pensar en ADH inadecuada","Bajo: pérdidas; Na⁺ en orina <20 digestivo, >20 renal"]]
+Primero sacá del medio la hiperglucemia, el manitol, y los lípidos muy altos. ~ Descartar hiperglucemia, manitol, lípidos
+Si el volumen es normal, pensá en secreción inadecuada de A D H. ~ Volumen normal: SIADH
+Si perdió sal, mirá la orina: menos de veinte es digestivo, más de veinte es renal. ~ Na⁺ urinario: <20 digestivo · >20 renal
+El operado libera más A D H: por eso retiene agua. ~ Posoperatorio: más ADH
+Entre los fármacos: antipsicóticos, tricíclicos e I E C A. ~ Fármacos: antipsicóticos, tricíclicos, IECA
+La dilucional viene con volumen alto. Que falte volumen no es lo típico. ~ Dilucional: volumen extracelular alto
+== Hipernatremia | ["cards",[["💧","Volumen alto: suero salado, Cushing, aldosterona"],["🚱","Normal o bajo: diabetes insípida, diarrea, fiebre"],[">160","aparecen los síntomas"]]]
+Solo da síntomas si el paciente no puede tomar agua, y recién por encima de ciento sesenta. ~ Síntomas: >160 mEq/L, sin acceso al agua
+Con volumen alto, buscá suero de más o exceso de mineralocorticoides. ~ Volumen alto: iatrogenia o mineralocorticoides
+Con volumen bajo o normal, diabetes insípida, diarrea o fiebre. ~ Volumen normal o bajo: pérdida de agua
+
+# 🍌 | Potasio
+== Potasio alto | ["ecg","hik"]
+Mirá la T: picuda. Después se aplana la P, se alarga el P R y se ensancha el Q R S. ~ T picuda → P plana, PR largo, QRS ancho → onda senoidal
+Causas: riñón que no elimina, células que se rompen, y acidosis. ~ Falla renal, rabdomiólisis, hemólisis, acidosis
+Y fármacos: ahorradores de potasio, I E C A y antiinflamatorios. ~ Ahorradores de K⁺, IECA, AINE
+== Potasio bajo | ["ecg","lok"]
+En el paciente quirúrgico es mucho más común que el alto. ~ La más común en cirugía
+Aparece la onda U, y la T se aplana. ~ Onda U y T plana
+Causas: vómitos, diarrea, fístulas, alcalosis, insulina y el hiperaldosteronismo. ~ Hiperaldosteronismo ~ Conarem 2019
+Da íleo, debilidad y arritmias. ~ Íleo, debilidad, arritmias
+== El truco | ["cards",[["Mg²⁺ bajo","el K⁺ no sube"],["1.º","reponer magnesio"],["2.º","reponer potasio"]]]
+Si reponés potasio y no sube, mirá el magnesio. ~ K⁺ que no corrige: magnesio bajo
+Primero se corrige el magnesio. ~ Corregir primero el magnesio
+
+# 🦴 | Calcio, fósforo y magnesio
+== Calcio alto | ["ecg","hica"]
+En el paciente de la calle, la causa es hiperparatiroidismo primario. En el internado, cáncer. ~ Ambulatorio: hiperparatiroidismo · Internado: cáncer
+El Q T se acorta. ~ QT corto
+== Calcio bajo | ["ecg","loca"]
+Al revés: el Q T se alarga. ~ QT largo
+Todo se excita: hormigueo en la boca, calambres, tetania y convulsiones. ~ Parestesias, tetania, convulsiones
+Chvostek es golpear el nervio facial. Trousseau, apretar el brazo con el manguito. ~ Chvostek: cara · Trousseau: brazo
+Es típico después de sacar un adenoma de paratiroides, y en la pancreatitis. ~ Tras sacar un adenoma paratiroideo; pancreatitis
+La alcalosis baja el calcio ionizado: podés tener síntomas con un calcio total normal. ~ Alcalosis: baja el calcio ionizado
+== Fósforo | ["scale",[["warn","Alto","falla renal, lisis tumoral, rabdomiólisis"],["warn","Bajo agudo","alcalosis respiratoria, insulina, realimentación, hueso hambriento"]]]
+El fósforo bajo agudo es porque se mete a la célula: alcalosis respiratoria, insulina o realimentación. ~ Hipofosfatemia aguda: alcalosis respiratoria ~ Conarem 2020
+El alto casi siempre es por falla renal. ~ Hiperfosfatemia: falla renal
+== Magnesio | ["scale",[["bad","Alto","falla renal: hiporreflexia, hipotensión"],["bad","Bajo","alcohol, diuréticos, diarrea: hiperreflexia, torsades"]]]
+Parte del magnesio viaja con la albúmina. Si la albúmina está baja, el dato engaña. ~ Con hipoalbuminemia no refleja los depósitos ~ Conarem 2021
+El bajo se parece al calcio bajo, y puede dar torsades. ~ Bajo: hiperreflexia, tetania, torsades
+Y arrastra a los otros: baja el calcio y el potasio. ~ Hipomagnesemia: causa Ca²⁺ y K⁺ bajos
+
+# 🧪 | Ácido-base
+== Quién compensa | ["cards",[["Metabólico","compensa el pulmón: rápido"],["Respiratorio","compensa el riñón: desde las 6 h"]]]
+Si el problema es metabólico, compensa el pulmón. Si es respiratorio, el riñón. ~ Metabólico → pulmón · Respiratorio → riñón
+El riñón es lento: empieza a las seis horas. ~ El riñón tarda ~6 h y sigue días
+== Acidosis metabólica | ["scale",[["bad","Anión gap alto","lactato, cetonas, falla renal, metanol, salicilatos"],["warn","Anión gap normal","diarrea, fístulas, ureterosigmoidostomía"]]]
+Si el anión gap es alto, hay un ácido de más. ~ AG alto: ácido agregado
+En cirugía, el más común es el láctico, por shock. Se trata reponiendo volumen. ~ Láctica: reanimar con volumen
+Si el anión gap es normal, se perdió bicarbonato: diarrea o fístulas. ~ AG normal: fístulas, diarrea ~ Conarem 2024
+== Alcalosis metabólica | ["steps",["Vomita ácido clorhídrico","Baja el cloro","Baja el potasio","Alcalosis hipoclorémica e hipopotasémica"]]
+Es la del que vomita puro jugo gástrico: el bebé con estenosis pilórica, o la úlcera duodenal que obstruye. ~ Estenosis pilórica: hipoclorémica e hipopotasémica
+== Las respiratorias | ["scale",[["bad","Acidosis","ventila poco: se junta CO₂"],["warn","Alcalosis","hiperventila: dolor, ansiedad, sepsis, salicilatos"]]]
+Ventila poco, junta dióxido de carbono: acidosis. ~ Acidosis respiratoria: hipoventilación
+Hiperventila: alcalosis. En el operado, pensá en dolor, ansiedad, fiebre o infección. ~ Alcalosis respiratoria: dolor, ansiedad, sepsis
+
+# 🦠 | De la infección a la sepsis
+== Los bichos | ["cards",[["Piel","Staphylococcus, Streptococcus"],["Estómago","muy pocos"],["Colon","los más: anaerobios"],["Biliar y urinario","estériles"]]]
+Cada lugar tiene su flora. En la piel, estafilococos y estreptococos. ~ Piel: estafilococos y estreptococos
+El estómago tiene muy pocos, por el ácido. El colon, los que más. ~ Menos: estómago · Más: colon
+== SIRS | ["cards",[["🌡️",">38,3 °C o <36 °C"],["💓",">90 lpm"],["🔬","Leucocitos >12.000 o <4.000"],["🧪","PCR o procalcitonina >2 DE"]]]
+Es la respuesta inflamatoria: fiebre o hipotermia, taquicardia, taquipnea, y leucocitos altos o bajos. ~ Temperatura, FC >90, taquipnea, leucocitos
+La procalcitonina de más de dos desviaciones también cuenta. ~ Procalcitonina >2 DE ~ Conarem 2020
+La trombocitopenia es una variable de disfunción de órganos. ~ Trombocitopenia: disfunción orgánica ~ Conarem 2022
+Septicemia, en la definición clásica: infección más S I R S. ~ Clásica: infección + SIRS ~ Conarem 2022
+== Sepsis 3 | ["steps",["Infección","+ disfunción de órganos: SOFA sube 2 o más","= Sepsis","+ vasopresor para PAM ≥65 y lactato >2 = Choque séptico"]]
+La definición nueva es más estricta: infección con disfunción de órganos, o sea, S O F A de dos puntos más. ~ Sepsis: infección + SOFA ≥2
+Ya no se dice sepsis grave, porque toda sepsis es grave. ~ «Sepsis grave»: término eliminado
+Shock séptico: necesita vasopresores para una media de sesenta y cinco, y tiene lactato mayor a dos. Muere el cuarenta por ciento. ~ Choque séptico: vasopresor + lactato >2; mortalidad 40 %
+Ojo: el cursillo dice hipertensión persistente, y es un error. Es hipotensión. ~ 📝 Nota: el PDF dice «hipertensión»; es hipotensión persistente
+== qSOFA | ["cards",[["🧠","Mental alterado"],["🩸","Sistólica ≤100"],["🫁","≥22 respiraciones"]]]
+Para la guardia, sin laboratorio: tres datos. Con dos, alarma. ~ qSOFA: 2 de 3 = riesgo
+== Tratamiento | ["steps",["En la primera hora","Cultivos, sin demorar","Antibiótico de amplio espectro","Líquidos","Norepinefrina si sigue hipotenso"]]
+Todo en la primera hora: cultivos, antibiótico y líquidos. ~ Primera hora: cultivos, antibiótico, líquidos
+Metas: media de más de sesenta y cinco, orina de medio mililitro por kilo por hora, y lactato normal. ~ PAM >65, diuresis >0,5 ml/kg/h, lactato normal
+El primer vasopresor es la norepinefrina. ~ Primera línea: norepinefrina
+Transfundir solo con hemoglobina menor a siete. ~ Transfundir: Hb <7
+
+# 💊 | Antibióticos en cirugía
+== Profilaxis | ["steps",["Elegir según el sitio","Dentro de los 30 minutos antes de la incisión","Repetir si la cirugía es larga","No más de 24 horas"]]
+La primera dosis va antes de cortar: dentro de los treinta minutos previos. ~ Primera dosis: 30 min antes de la incisión
+Y no se sigue más de veinticuatro horas. ~ Máximo 24 h
+El pelo se recorta, no se afeita. ~ Recortar el pelo, no afeitar
+== Empírica | ["cards",[["3–5 días","empírica, cursos cortos"],["🎯","después, ajustar al cultivo"]]]
+La empírica es cuando hay contaminación importante o sospecha de infección. Tres a cinco días. ~ Empírica: 3–5 días
+== Cuántos días | ["bars",[["Urinaria",5,"3–5 días"],["Neumonía",10,"7–10 días"],["Bacteriemia",14,"7–14 días"]]]
+Urinaria, tres a cinco. Neumonía, siete a diez. Bacteriemia, siete a catorce. ~ ITU 3–5 · Neumonía 7–10 · Bacteriemia 7–14
+Hueso, endocarditis o prótesis: seis a doce semanas. ~ Osteomielitis, endocarditis, prótesis: 6–12 semanas
+== En el abdomen | ["scale",[["ok","24 horas","apendicitis gangrenosa sin perforar, trauma operado antes de 12 h"],["warn","4 días","apendicitis perforada"],["bad","Sin mejoría a los 5–7 días","buscar otro foco"]]]
+Apendicitis sin perforar: veinticuatro horas. Perforada: cuatro días. ~ Sin perforar: 24 h · Perforada: 4 días
+Si a los cinco o siete días no mejora, no cambies solo el antibiótico: buscá el foco. ~ 5–7 días sin mejoría: reevaluar el origen
+== Lo principal | ["cards",[["1.º","Drenar el pus"],["2.º","Sacar lo muerto"],["3.º","Antibiótico"]]]
+Regla de oro: ningún antibiótico reemplaza controlar el origen. ~ Control del origen: drenar, desbridar, quitar cuerpos extraños
+
+# 🩹 | Herida e infección del sitio quirúrgico
+== Hasta dónde llega | ["layers",["Piel: superficial","Subcutáneo: superficial","Fascia y músculo: profunda","Órgano o espacio"]]
+Superficial es piel y subcutáneo. Profunda, fascia y músculo. Y la más grave, órgano o espacio. ~ Superficial · Profunda · Órgano/espacio
+== Factores de riesgo | ["cards",[["🧑","Paciente: diabetes, obesidad, tabaco, desnutrición"],["🔪","Local: hipoxia, hipotermia, cirugía larga"],["🦠","Microbio: toxinas, resistencia, internación larga"]]]
+Te preguntan de qué grupo es cada factor. Hipoxia e hipotermia son locales. ~ Locales: hipoxia, hipotermia, cirugía larga ~ Conarem 2019
+Diabetes, obesidad y tabaco son del paciente. ~ Del paciente: diabetes, obesidad, tabaquismo
+Y afeitar antes de operar aumenta el riesgo. ~ Tonsurado preoperatorio: aumenta el riesgo ~ FCM-UNA 2021
+== Clases de herida | ["scale",[["ok","I. Limpia","hernia, mama: 1–2 %"],["warn","II. Limpia-contaminada","vesícula, colon programado: 2–14 %"],["bad","III. Contaminada","trauma penetrante, fuga: 3–13 %"],["bad","IV. Sucia","pus, víscera perforada: 3–13 %"]]]
+Limpia: no se abre ninguna víscera, como una hernia. ~ I: hernia, biopsia mamaria
+Limpia contaminada: se abre una víscera, pero controlado, como una colectomía programada. ~ II: colectomía programada ~ Conarem 2021
+Contaminada: hay fuga, o una herida de bala o de cuchillo. ~ III: trauma penetrante, fuga
+Sucia: ya había pus o perforación. ~ IV: diverticulitis perforada, necrosante
+== Cerrar o no | ["scale",[["ok","I y II","cierre primario"],["bad","III y IV","dejar abierta: segunda intención"],["warn","Si se infecta","abrir y drenar"]]]
+Las limpias se cierran. Las sucias se dejan abiertas. ~ I–II: cierre primario · III–IV: abierta
+Si una herida se infecta, se abre y se drena. Antibiótico solo si hay celulitis grave o S I R S. ~ Infectada: abrir y drenar; antibiótico si celulitis o SIRS
+
+# 🎯 | Infecciones intraabdominales
+== Peritonitis | ["scale",[["ok","Primaria","ascitis o diálisis: un solo germen, antibiótico"],["bad","Secundaria","víscera perforada: cirugía + antibiótico"],["bad","Terciaria","persistente: inmunodeprimido, >50 % muere"]]]
+La primaria es la del paciente con ascitis. Un solo germen, más de doscientos cincuenta neutrófilos, y no se opera. ~ Primaria: >250 neutrófilos, un germen, sin cirugía
+La secundaria es la de la apendicitis o el divertículo perforado. ~ Secundaria: perforación de víscera
+Si controlás el origen y das antibiótico, la falla es baja y la mortalidad, de cinco a seis por ciento. ~ Control del origen + antibióticos: mortalidad 5–6 % ~ Conarem 2026
+La terciaria no se va: enterococo, epidermidis, cándida y pseudomona. ~ Terciaria: enterococo, Candida, Pseudomonas
+== Abscesos | ["steps",["Diagnóstico: tomografía","Drenaje percutáneo","Antibiótico 3–7 días","Cirugía: múltiples, inaccesibles o con foco activo"]]
+Hoy el absceso se ve con tomografía y se drena con una aguja. ~ TC + drenaje percutáneo
+Se opera si hay varios, si están en un lugar peligroso, o si sigue la contaminación. ~ Cirugía: múltiples, riesgosos o foco activo
+== Hígado y páncreas | ["cards",[["80 %","absceso hepático: piógeno"],["Vía biliar","causa más común hoy"],["🚫","Pancreatitis: sin antibiótico profiláctico"],["Gas en la TC","páncreas infectado"]]]
+El absceso hepático suele ser piógeno, y hoy viene de manipular la vía biliar. ~ Hepático: piógeno 80 %, por vía biliar
+En la pancreatitis no se dan antibióticos para prevenir. ~ Necrosis pancreática: sin profilaxis
+Gas en el páncreas, o cultivo positivo, significa infección, y hay que intervenir. ~ Gas en la TC: necrosis infectada
+
+# 🔥 | Piel, partes blandas y hospital
+== Las comunes | ["scale",[["ok","Celulitis, erisipela","antibiótico"],["warn","Furúnculo, absceso","drenar"],["bad","No mejora","pensar en SARM"]]]
+Celulitis: antibiótico. Absceso: drenaje. ~ Celulitis: antibiótico · Absceso: drenar
+Si drenaste, diste antibiótico y sigue igual, pensá en estafilococo resistente. ~ No responde: sospechar SARM
+== La que no espera | ["layers",["Piel: puede verse casi normal","Subcutáneo: líquido grisáceo","Fascia: necrosis que avanza","Músculo"]]
+La infección necrosante es una carrera. La pista: dolor desproporcionado. ~ Dolor desproporcionado
+Otras pistas: líquido gris, vesículas o crepitación. ~ Líquido grisáceo, vesículas, crepitación
+Va a quirófano ya, con antibióticos de amplio espectro y penicilina G. Sin eso muere casi siempre. ~ Cirugía inmediata + amplio espectro + penicilina G
+Afecta más las extremidades, el periné y el tronco. ~ Más frecuente: extremidades ~ Conarem 2023
+La perfusión de la fascia es clave: si llega poca sangre, avanza. ~ Mala perfusión de la fascia: factor importante ~ Conarem Sub 2023
+== Mordedura humana | ["cards",[["Eikenella corrodens","la típica"],["Sí","estafilococo, estreptococo, bacteroides"],["No","Clostridium tetani"]]]
+En la mordedura humana hay bacterias de la piel y de la boca. La famosa es la Eikenella. ~ Eikenella corrodens
+La que no va en la lista es Clostridium tetani. ~ No coloniza: Clostridium tetani ~ Conarem 2025
+== En el hospital | ["cards",[["🚽","Sonda: sacarla en 1–2 días"],["🫁","Ventilador: destetar pronto"],["💉","Catéter: sacarlo si hay pus, sepsis u hongos"]]]
+Todo lo que metés, sacalo rápido. La sonda, en uno o dos días. ~ Sonda urinaria: retirar en 1–2 días
+El catéter con pus, sepsis, gramnegativos u hongos, se saca. ~ Catéter con pus, sepsis u hongos: retirar
+No se da antibiótico para prevenir la infección del catéter. ~ Catéter: sin antibiótico profiláctico
+== El pinchazo | ["cards",[["0,3 %","riesgo de VIH"],["3","fármacos"],["Horas","para empezar"]]]
+Si te pinchás con sangre con V I H, el riesgo es de cero coma tres por ciento. ~ Riesgo por pinchazo: 0,3 %
+Se empieza la profilaxis en horas, con tres fármacos. ~ Profilaxis: 3 fármacos, en horas
+
+# ⚠️ | Choque
+== Qué es | ["steps",["Llega poca sangre al tejido","La célula se queda sin energía","Respiración anaerobia: sube el lactato","Si dura mucho: daño irreversible"]]
+El shock no es tener la presión baja. Es que la célula no recibe lo que necesita. ~ Choque: no se cubren las necesidades de la célula
+Al principio es reversible. Si se prolonga, ya no. ~ Reversible al inicio, irreversible si se prolonga
+== Los tipos | ["cards",[["🩸","Hipovolémico"],["💔","Cardiogénico"],["🦠","Séptico"],["🧠","Neurógeno"],["🚧","Obstructivo"],["🚗","Traumático"]]]
+Son seis: hipovolémico, cardiogénico, séptico, neurógeno, obstructivo y por trauma. ~ 6 formas de choque
+Para acordarte: falta líquido, falla la bomba, se dilatan los vasos, o algo tapa. ~ Líquido, bomba, vasos o tapón
+== Cómo medirlo | ["cards",[["Lactato","cuánta hipoperfusión"],["Déficit de base","gravedad y evolución"]]]
+El lactato es el marcador indirecto de hipoperfusión y de gravedad. ~ Lactato sérico: hipoperfusión y gravedad ~ Conarem 2022
+Con el déficit de base ves si la reanimación funciona. ~ Déficit de base: seguir la reanimación
+Con esto cerramos la semana cuatro. ¡Sos crack, doc!

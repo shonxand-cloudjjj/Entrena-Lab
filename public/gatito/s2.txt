@@ -1,0 +1,272 @@
+// Semana 2. Mismo formato que s1.txt
+# R | Resumen de la Semana 2
+== Semana 2: los más chiquitos | ["baby",{"k":"rosa","l":[["¡hola!",300,40,262,70]]}]
+¡Hola! Hoy toca Pediatría: recién nacido, crecimiento, desarrollo y alimentación.
+Te cuento lo que más toman, rapidito. ~ Pediatría: recién nacido, desarrollo y nutrición
+== Sala de partos | ["steps",["Calor, secar y estimular","Pinzar el cordón a los 30–60 s","Piel con piel con la mamá","Vitamina K intramuscular"]]
+Si nace vigoroso, va piel con piel con la mamá: es la mejor forma de mantener el calor. ~ Mejor método para el calor: piel con piel ~ Conarem 2018 y 2026
+El cordón se pinza tarde, salvo casos como una madre con V I H. ~ Pinzamiento tardío, no si la madre tiene VIH ~ FCM-UNA 2025 y 2026
+La vitamina K va intramuscular, a todos. ~ Vitamina K1 IM: evita la enfermedad hemorrágica ~ FCM-UNA 2025
+== Examen físico | ["skull","font"]
+Fontanela muy grande: pensá en acondroplasia, hidrocefalia, rubéola o raquitismo. ~ Fontanela grande: acondroplasia ~ Conarem 2020
+Para saber la edad gestacional en menores de treinta y dos semanas, Ballard. ~ <32 semanas: test de Ballard ~ Conarem 2022
+== El peso | ["bars",[["Nace",1,"×1"],["4 meses",2,"×2"],["1 año",3,"×3"],["2½ años",4,"×4"]]]
+El peso se duplica a los cuatro meses, se triplica al año y se cuadruplica cerca de los dos años y medio. ~ ×2 a los 4 meses · ×3 al año ~ FCM-UNA 2021 y 2022
+== Desarrollo | ["time",[["6–8 meses","ansiedad ante extraños"],["24 meses","mitad de la talla adulta"],["3 años","20 dientes de leche"]]]
+A los seis u ocho meses, llora con los extraños. ~ 6–8 meses: ansiedad ante extraños ~ Conarem 2026
+A los dos años mide la mitad de lo que va a medir de adulto. ~ 24 meses: mitad de la talla adulta ~ Conarem 2019
+Y a los tres años ya tiene los veinte dientes de leche. ~ 3 años: 20 dientes primarios ~ Conarem 2022
+== Alimentación | ["cards",[["🤱","Solo pecho: 6 meses"],["🥄","Comida: desde los 6 meses"],["🐄","Leche de vaca: desde los 12"]]]
+Solo pecho hasta los seis meses. Después, comida y agua, y sigue el pecho. ~ Complementaria a los 6 meses, con agua ~ Conarem 2023 y FCM-UNA 2025
+La leche de vaca entera, recién a los doce meses. ~ Leche entera de vaca: desde los 12 meses ~ Conarem Sub 2025
+== ¡Listo! | ["cards",[["👶","14 clases cortas"],["🐾","Un tema a la vez"]]]
+Ese fue el resumen. Si algo te costó, abrí la clase y lo vemos despacio.
+
+# 🌍 | De qué se mueren los niños
+== Menores de 5 años | ["cards",[["🤰","Parto prematuro y asfixia"],["🫁","Neumonía 15 %"],["💧","Diarrea 10 %"],["🦟","Paludismo"]]]
+Empezamos por la epidemiología, que es cortita. En menores de cinco años pesan mucho el parto prematuro y la asfixia al nacer. ~ <5 años: prematuridad, asfixia del parto, neumonía, diarrea, paludismo
+En los países en desarrollo, más de la mitad de esas muertes son por infecciones. ~ Países en desarrollo: más de la mitad, infecciones y parásitos
+== Lesiones y violencia | ["cards",[["1 millón","de muertes por año en el mundo"],["90 %","en países de baja y media renta"]]]
+Grabate este número: casi un millón de niños y adolescentes mueren por año por lesiones y violencia. ~ Casi 1 millón al año: lesiones y violencia ~ Conarem 2021
+== Según la edad | ["time",[["<1 año","asfixia, 87 % de las muertes accidentales"],["1–4 años","ahogamiento; homicidio es 3.ª causa por lesiones"],["10–19 años","suicidio: 2.ª causa de muerte"]]]
+En el menor de un año, casi todas las muertes accidentales son por asfixia. ~ <1 año: asfixia (87 % de las accidentales)
+El ahogamiento es la segunda causa de muerte por lesiones involuntarias entre uno y diecinueve años. ~ Ahogamiento: 2.ª causa por lesiones involuntarias (1–19)
+En el adolescente hay que preguntar siempre por el ánimo, porque el suicidio es la segunda causa de muerte entre los diez y los diecinueve. ~ 10–19 años: suicidio, 2.ª causa de muerte
+Otro dato: la tasa de muy bajo peso al nacer predice muy bien la mortalidad. ~ Muy bajo peso: indicador preciso de mortalidad ~ Conarem 2018
+
+# 👶 | Recién nacido: signos y piel
+== Los números | ["cards",[["120–160","latidos/min"],["30–60","respiraciones/min"],["3,4 kg","peso medio"],["50 / 35 cm","talla / perímetro cefálico"]]]
+Un recién nacido va rápido: ciento veinte a ciento sesenta latidos, y treinta a sesenta respiraciones. ~ FC 120–160 · FR 30–60
+La respiración se cuenta un minuto entero, tranquilo y mejor dormido. ~ Contar 1 minuto completo
+En promedio pesa tres kilos cuatrocientos, mide cincuenta centímetros y tiene treinta y cinco de cabeza. ~ 3,4 kg · 50 cm · PC 35 cm
+== Colores de la piel | ["baby",{"k":"acro","l":[["acrocianosis",70,60,122,112],["cuerpo rosado",330,190,236,150]]}]
+Manos y pies azules con el cuerpo rosado es acrocianosis: es circulación periférica lenta, no te asustes. ~ Acrocianosis: inestabilidad vasomotora, común
+Con el frío, la piel se pone moteada: cutis marmorata. Es normal. ~ Moteado por frío: normal ~ Conarem 2025
+Mitad roja y mitad pálida es el arlequín: raro, pasajero e inofensivo. ~ Arlequín: transitorio e inocuo
+En el prematuro extremo la piel es gelatinosa y translúcida. ~ Piel gelatinosa y translúcida: prematuro extremo ~ Conarem 2024
+== Granitos que no preocupan | ["cards",[["🔴","Eritema tóxico: eosinófilos, 50 % de los de término"],["⚪","Milia: queratina retenida"],["🦷","Perlas de Epstein: milia en la boca"],["🟤","Melanosis pustulosa: neutrófilos"]]]
+El eritema tóxico asusta por el nombre, pero es benigno. Aparece en los primeros tres días y se va solo en una semana. ~ Eritema tóxico: benigno, autolimitado, eosinófilos
+La trampa: no es infeccioso. ~ No es de causa infecciosa ~ FCM-UNA 2022 y Conarem 2026
+La melanosis pustulosa tiene neutrófilos, y la milia es queratina retenida. ~ Melanosis pustulosa: neutrófilos · Milia: queratina
+== Lo que sí preocupa | ["baby",{"k":"rosa","l":[["mechón lumbosacro",330,190,250,166],["edema de manos o pies en niña",112,34,122,112]]}]
+Un mechón de pelo en la zona lumbosacra puede esconder una espina bífida oculta. ~ Mechón lumbosacro: espina bífida oculta, fístula o tumor
+Una nena con manos o pies hinchados, o piel sobrante en el cuello: pensá en Turner. ~ Edema de extremidades o cuello alado en niña: Turner
+
+# 🧠 | Cráneo y cara
+== Fontanelas | ["skull","font"]
+Palpá las suturas y las dos fontanelas. La anterior mide unos veinte milímetros, más o menos diez. ~ Fontanela anterior: 20 ± 10 mm
+Si es muy grande: acondroplasia, hidrocefalia, rubéola congénita, raquitismo, osteogénesis imperfecta o trisomías. ~ Grande: acondroplasia, hidrocefalia, rubéola, trisomías ~ Conarem 2020
+Si es muy chica: microcefalia, craneosinostosis o hipertiroidismo congénito. ~ Chica: microcefalia, craneosinostosis, hipertiroidismo
+Y una tercera fontanela sugiere trisomía veintiuno. ~ Tercera fontanela: trisomía 21
+== Caput | ["skull","caput"]
+Tres chichones que siempre se confunden. El caput es edema blando, de bordes difusos, y está desde el parto. ~ Caput: edema, bordes difusos, presente al nacer
+== Cefalohematoma | ["skull","cefalo"]
+El cefalohematoma es sangre bajo el periostio. Por eso respeta las suturas, y aparece horas después. ~ Cefalohematoma: no cruza suturas, aparece en horas
+== Hemorragia subgaleal | ["skull","subgal"]
+La subgaleal es la peligrosa. No tiene límite, cruza las suturas, llega detrás de las orejas y puede dar shock. ~ Subgaleal: cruza suturas, riesgo de shock hipovolémico
+== Los ojos | ["cards",[["🔴","Reflejo rojo: normal"],["⚪","Leucocoria: consulta inmediata"],["👁️","Córnea >1 cm: glaucoma congénito"]]]
+Reflejo rojo en los dos ojos: tranquilidad. ~ Reflejo rojo bilateral: sin cataratas
+Reflejo blanco, o leucocoria: cataratas, tumor o retinopatía. Oftalmólogo ya. ~ Leucocoria: cataratas o tumor, consulta inmediata
+Córnea de más de un centímetro, con lagrimeo y fotofobia: glaucoma congénito. ~ Córnea >1 cm + lagrimeo + fotofobia: glaucoma
+Si no se mueve la cara de los dos lados, pensá en síndrome de Moebius. ~ Parálisis facial simétrica: Moebius
+
+# 🫀 | Tórax, abdomen y genitales
+== Respiración | ["scale",[["ok","Normal","30–60 por minuto, diafragmática"],["warn","Vigilar","quejido que se va en 30–60 minutos"],["bad","Alarma","más de 60 por más de 1 hora, tiraje, apnea en término"]]]
+El recién nacido respira con el diafragma. ~ Respiración casi toda diafragmática
+Más de sesenta por minuto durante más de una hora hace pensar en corazón, pulmón o metabolismo. ~ >60/min por >1 h: cardíaca, pulmonar o metabólica
+Pausas cortas pueden ser respiración periódica, pero la apnea en un bebé de término siempre se estudia. ~ Apnea en término: siempre patológica
+== Corazón | ["steps",["Pulsioximetría a las 24–48 h","Mano derecha y un pie","Normal: ≥95 % y diferencia <3 %","Menos de 95 %: ecocardiograma"]]
+En reposo late entre ciento diez y ciento cuarenta. El prematuro va más rápido: hasta ciento sesenta. ~ Reposo: 110–140; prematuro, hasta 160 ~ Conarem 2020
+Palpá siempre los pulsos de brazos y piernas, para no perderte una coartación. ~ Pulsos en brazos y piernas: descartar coartación
+El tamizaje de cardiopatía crítica es con pulsioximetría, entre las veinticuatro y cuarenta y ocho horas. ~ Pulsioximetría 24–48 h: normal ≥95 % y diferencia <3 %
+== Abdomen | ["cards",[["🫘","Masa: casi siempre renal"],["🎈","Distendido: obstrucción, íleo meconial"],["🥣","Excavado: hernia diafragmática"],["🪢","Cordón: 2 arterias y 1 vena"]]]
+La causa más frecuente de masa abdominal es el riñón. ~ Masa abdominal: lo más frecuente, renal
+Un abdomen excavado significa que las vísceras están en el tórax: hernia diafragmática. ~ Excavado: hernia diafragmática
+El cordón tiene dos arterias y una vena. Poquita sangre puede ser normal, pero un sangrado activo es alarma y no se va de alta. ~ Sangrado activo del cordón: signo de alarma ~ Conarem 2026
+== Genitales y ano | ["cards",[["💧","Fimosis: fisiológica"],["♂","Testículos: en escroto o canal"],["💩","Meconio: antes de 48 h"]]]
+La fimosis es fisiológica: no hay que forzar el prepucio. ~ Fimosis: normal en el recién nacido ~ Conarem 2025
+Hipospadias grave: pensá en un trastorno adrenogenital. ~ Hipospadias grave: descartar síndrome adrenogenital
+El noventa y nueve por ciento de los de término expulsa meconio antes de las cuarenta y ocho horas. ~ Meconio: 99 % de los de término en 48 h
+
+# 🤲 | Reflejos y edad gestacional
+== Los reflejos | ["cards",[["👄","Búsqueda: gira y abre la boca"],["✊","Prensión: cierra la mano"],["🤺","Tónico cervical: esgrimista"],["👁️","Glabelar: parpadea"],["🍼","Succión"],["🦶","Marcha automática"]]]
+Estos reflejos son normales en el recién nacido. El glabelar también: que esté presente no es signo de daño. ~ Glabelar presente: normal ~ Conarem 2025
+La succión ya es fuerte y coordinada con la deglución desde las treinta y cuatro semanas. ~ Succión sincronizada: 34 semanas ~ FCM-UNA 2026
+== Moro | ["scale",[["ok","Completo","desde las 34 semanas"],["warn","Incompleto o asimétrico","plexo braquial, fractura de clavícula, hemiparesia"],["bad","Ausente","hipoxia, infección, fármacos"],["bad","Exaltado","kernicterus, hipocalcemia"]]]
+El Moro es el del susto. Lo importante es saber leerlo cuando sale mal. ~ Moro: completo desde las 34 semanas
+Si un brazo no responde, buscá lesión del plexo braquial o fractura de clavícula. ~ Asimétrico: plexo braquial o clavícula
+Si falta, el bebé está deprimido. Si está exagerado, kernicterus o hipocalcemia. ~ Ausente: hipoxia o infección · Exaltado: kernicterus
+== Cuándo se van | ["time",[["2–3 meses","prensión palmar"],["4 meses","tónico cervical asimétrico"]]]
+La prensión palmar se va entre los dos y tres meses. ~ Prensión palmar: desaparece a los 2–3 meses ~ Conarem 2023
+El tónico cervical, cerca de los cuatro. Recién ahí puede jugar con las dos manos en el medio. ~ Tónico cervical asimétrico: 4 meses ~ Conarem 2020
+== Edad gestacional | ["scale",[["ok","Capurro","32 semanas o más: 5 datos físicos"],["warn","Ballard","menos de 32 semanas: físico y neuromuscular"]]]
+Lo más exacto es la fecha de la última regla y la ecografía del primer trimestre. ~ Más exacto: FUM y ecografía del 1.er trimestre
+Al examinar: Capurro si tiene treinta y dos semanas o más, y Ballard si tiene menos. ~ ≥32: Capurro · <32: Ballard ~ Conarem 2022
+Ballard se hace entre las doce y veinticuatro horas de vida. ~ Ballard: a las 12–24 h de vida
+
+# 🏥 | Cuidados en la sala de partos
+== Los primeros segundos | ["steps",["Calor, secado y estimulación","Mirar respiración, frecuencia y color","Vigoroso: sobre el abdomen de la madre","Sin respirar, FC <100 o cianosis central: reanimar"]]
+Todo bebé recibe calor, secado y estímulo. ~ A todos: calor, secado, estimulación
+Si llora fuerte, tiene buen tono y más de cien latidos, va piel con piel. ~ Vigoroso: piel con piel con la madre ~ Conarem 2026
+Si no respira, late a menos de cien o sigue con cianosis central, a la cuna de calor y reanimación. ~ FC <100, sin esfuerzo o cianosis central: reanimar
+== El cordón | ["scale",[["ok","Tardío, 30–60 s","bebé vigoroso: mejora los glóbulos rojos"],["bad","Inmediato","flácido, no respira, VIH, Rh sensibilizada, circular que no desliza, gemelos monocoriales"]]]
+Esperar de treinta a sesenta segundos le regala sangre al bebé. ~ Pinzamiento tardío: 30–60 s ~ FCM-UNA 2025 y Conarem Sub 2024
+Pero se corta enseguida si está deprimido, si la madre tiene V I H, o si es Rh negativa sensibilizada. ~ Inmediato: deprimido, VIH materno, Rh sensibilizada ~ FCM-UNA 2025 y 2026
+== Apgar | ["cards",[["A","Aspecto: color"],["P","Pulso: frecuencia cardíaca"],["G","Gesto: respuesta a la sonda"],["A","Actividad: tono"],["R","Respiración: esfuerzo"],["1 y 5","minutos"]]]
+Cinco signos, de cero a dos puntos cada uno, al minuto y a los cinco minutos. ~ 5 signos, 0–2 puntos, al minuto 1 y 5
+Trampa: se puntúa el esfuerzo respiratorio, no la frecuencia respiratoria. ~ La frecuencia respiratoria no es un ítem ~ FCM-UNA 2022
+Otra trampa: el Apgar no decide si reanimás. No esperes el minuto. ~ No se usa para decidir ni guiar la reanimación
+== Perder calor | ["cards",[["💨","Convección: aire frío"],["🧊","Conducción: contacto con algo frío"],["📡","Radiación: hacia objetos lejanos"],["💧","Evaporación: piel mojada"]]]
+El recién nacido pierde calor unas cuatro veces más que un adulto. ~ Pierde calor 4 veces más que el adulto
+Si lo dejás sobre compresas mojadas, pierde por conducción. ~ Compresas mojadas: conducción ~ Conarem 2022
+El frío le da acidosis, hipoxemia e hipoglucemia. ~ Frío: acidosis, hipoxemia, hipoglucemia
+
+# 💉 | Profilaxis y cuidados en casa
+== Lo que recibe | ["steps",["Ojos: eritromicina 0,5 % o tetraciclina 1 %","Vitamina K1: 0,5–1 mg intramuscular","Hepatitis B: antes del alta si pesa más de 2 kg","Test del piecito, audición y caderas"]]
+Los ojos se protegen contra la oftalmía gonocócica. ~ Pomada ocular: oftalmía gonocócica
+La vitamina K es intramuscular y evita la enfermedad hemorrágica. ~ Vitamina K1: intramuscular ~ FCM-UNA 2025
+La vacuna de hepatitis B va antes del alta, si pesa más de dos kilos, sin importar el estado de la madre. ~ Hepatitis B: >2 kg, sin importar la madre ~ FCM-UNA 2021
+En Paraguay, el test del piecito busca hipotiroidismo, fenilcetonuria y fibrosis quística. ~ Piecito: hipotiroidismo, fenilcetonuria, fibrosis quística
+Las caderas se exploran con Ortolani y Barlow. La ecografía no es de rutina. ~ Caderas: Ortolani y Barlow
+== El cordón en casa | ["scale",[["ok","Hospital con recursos","cuidado seco"],["warn","Fuera de la maternidad o pocos recursos","clorhexidina"]]]
+Donde hay pocos recursos o el parto fue fuera del hospital, se usa clorhexidina. ~ Clorhexidina y dejarlo al aire ~ FCM-UNA 2024
+En un hospital con recursos alcanza con mantenerlo seco. ~ Con recursos: cuidado seco
+== Dormir | ["baby",{"k":"rosa","l":[["boca arriba",330,60,240,96]]}]
+Siempre boca arriba, en su cuna, con poca ropa: baja el riesgo de muerte súbita. ~ Decúbito supino: menos muerte súbita
+La habitación, entre veintidós y veintiséis grados. ~ Habitación: 22–26 °C
+== Cosas normales que asustan | ["cards",[["🤧","Estornudos: no es resfriado"],["😮","Hipo: normal"],["🍼","Leche de brujas"],["🩸","Pseudomenstruación"]]]
+Los estornudos no significan resfriado. ~ Estornudos: normales, no es un resfriado ~ Conarem 2024
+Las mamas hinchadas y un sangradito vaginal en las nenas son por hormonas de la mamá. ~ Hipertrofia mamaria y pseudomenstruación: fisiológicas
+El control después del alta es a los dos o tres días. ~ Control: 48 a 72 h del alta ~ Conarem 2023
+
+# 📏 | Crecimiento: los números
+== El peso | ["bars",[["Nace",1,"×1"],["4 meses",2,"×2"],["1 año",3,"×3"],["2½ años",4,"×4"]]]
+La primera semana puede bajar hasta diez por ciento. Lo recupera a las dos semanas. ~ Baja hasta 10 %, lo recupera a las 2 semanas ~ Conarem 2020
+Después sube treinta gramos por día el primer mes, y veinte entre los tres y cuatro meses. ~ 30 g/día el 1.er mes; 20 g/día a los 3–4 meses ~ FCM-UNA 2021 y Conarem Sub 2026
+Se duplica a los cuatro meses y se triplica al año. ~ ×2 a los 4 meses, ×3 al año ~ FCM-UNA 2021 y 2022
+El cuádruple llega entre los dos y los dos años y medio. ~ ×4: entre los 2 y 2½ años
+== Talla y cabeza | ["time",[["Al año","talla +50 %, cabeza +10 cm"],["24 meses","mitad de la talla adulta y 85 % del perímetro cefálico"],["6–12 años","3–3,5 kg y 6–7 cm por año"]]]
+Al año creció la mitad de lo que medía, y la cabeza sumó diez centímetros. ~ 1 año: talla +50 %, PC +10 cm ~ Conarem Sub 2024
+A los dos años mide la mitad de su talla de adulto. ~ 24 meses: mitad de la talla adulta ~ Conarem 2019
+Y tiene ochenta y cinco por ciento del perímetro de la cabeza. ~ 2 años: 85 % del perímetro craneal ~ Conarem 2020
+En la edad escolar crece seis o siete centímetros y tres kilos y pico por año. Si dicen cinco kilos, es falso. ~ Escolar: 3–3,5 kg y 6–7 cm/año ~ Conarem 2021
+== Cerebro | ["bars",[["1 mes",36,"36 %"],["1 año",72,"72 %"],["2 años",83,"83 %"],["Adulto",100,"100 %"]]]
+El cerebro duplica su volumen en el primer año. ~ Se duplica en el primer año
+A los dos años ya tiene más del ochenta por ciento del tamaño adulto. ~ 2 años: ~83 % del volumen adulto ~ Conarem 2020
+== Dientes, ojos y piernas | ["time",[["6 meses","primeros dientes: incisivos inferiores"],["Al caminar","genu varo: paréntesis"],["3 años","20 dientes y genu valgo"],["Escolar","visión 20/20"]]]
+A los tres años están los veinte dientes de leche. ~ 3 años: 20 dientes primarios ~ Conarem 2022
+Cuando empieza a caminar tiene las piernas en paréntesis, y en la edad preescolar se juntan las rodillas: genu valgo. ~ Preescolar: genu valgo y pie plano leve ~ Conarem Sub 2024 y 2026
+Ve veinte treinta a los cuatro años y veinte veinte en edad escolar. ~ 4 años: 20/30 · Escolar: 20/20
+
+# 🚼 | Desarrollo: primer año
+== De 0 a 4 meses | ["time",[["Recién nacido","ve a 20–30 cm, prefiere caras"],["2 meses","sonrisa social"],["4 meses","sostén cefálico, manos a la línea media"]]]
+El recién nacido es miope: ve bien a unos veinte o treinta centímetros, justo la cara de quien lo alza. ~ Foco fijo: 20–30 cm
+Si llora cuando escucha llorar a otro bebé, es un signo temprano de empatía. ~ Llora con el llanto de otro: empatía ~ Conarem 2020
+Desde los dos meses aparece la sonrisa social. ~ 2–6 meses: sonrisa social
+A los cuatro meses tiene que sostener la cabeza. Si no, es bandera roja. ~ 4 meses sin sostén cefálico: alerta ~ Conarem Sub 2023
+== De 6 a 9 meses | ["time",[["6–7 meses","se sienta sin apoyo"],["6–8 meses","ansiedad ante extraños"],["8–9 meses","prensión con pulgar, repta"],["9 meses","permanencia del objeto"]]]
+A los seis meses, siete de cada diez duermen de seis a ocho horas seguidas. ~ 6 meses: 70 % duerme 6–8 h seguidas ~ Conarem 2023
+Se sienta solo a los seis o siete meses. ~ 6–7 meses: se sienta sin soporte
+Entre los seis y ocho llora con los extraños. ~ 6–8 meses: ansiedad ante extraños ~ Conarem 2026
+A los nueve entiende que las cosas existen aunque no las vea. Por eso le gusta el cuco. ~ 9 meses: permanencia del objeto
+== Los 12 meses | ["cards",[["🤏","Pinza"],["🗣️","Primera palabra real"],["🚶","Camina con apoyo o solo"],["👋","Imita gestos"]]]
+Al año hace la pinza fina, imita gestos, dice su primera palabra y camina con apoyo. Eso es normal. ~ 12 meses: pinza, imita, primera palabra, camina con apoyo ~ Conarem 2019
+La mayoría camina solo entre los doce y quince meses. ~ Marcha independiente: 12–15 meses ~ FCM-UNA 2021
+
+# 🧸 | Desarrollo: de 1 a 5 años
+== El lenguaje | ["bars",[["15 meses",6,"4–6"],["18 meses",15,"10–15"],["2 años",75,"50–100"]]]
+Primero entiende y después habla: el lenguaje receptivo precede al expresivo. ~ Receptivo antes que expresivo ~ Conarem 2021
+A los dieciocho meses tiene diez a quince palabras, y a los dos años, entre cincuenta y cien. ~ 18 m: 10–15 · 24 m: 50–100 palabras ~ Conarem 2023
+Con unas cincuenta palabras ya empieza a armar frases. ~ Combina palabras al llegar a ~50 ~ Conarem Sub 2024
+De los dos a los cinco años, la frase tiene tantas palabras como años tiene el niño. ~ 2–5 años: palabras por frase = edad
+== Los 2 años | ["cards",[["🏃","Corre y sube escaleras"],["🗣️","Une palabras"],["🙅","Dice que no a todo"],["📋","Cumple órdenes de 2 pasos"]]]
+A los dos años corre, sube escaleras y cumple órdenes de dos pasos. ~ 24 meses: corre, escaleras, órdenes de 2 fases ~ Conarem 2024
+El no es su forma de declarar independencia. ~ El «no»: independencia
+Caminar en puntas de pie de forma persistente es signo de alerta. ~ Puntillas persistentes: alerta ~ Conarem Sub 2026
+== De 3 a 5 años | ["time",[["3 años","mano dominante, juega en paralelo"],["4 años","cuenta hasta 4, usa el pasado"],["5 años","nombra 4 colores, se viste solo, usa el futuro"]]]
+A los tres años define qué mano usa. No te preocupes si a los dos todavía no eligió. ~ Lateralidad: 3 años (36 meses) ~ Conarem Sub 2023
+A los tres juega en paralelo con otros niños. ~ 3 años: juego en paralelo ~ Conarem 2026
+A los cinco nombra cuatro colores y se viste y desviste solo. ~ 5 años: 4 colores; se viste solo ~ FCM-UNA 2021 y Conarem 2019
+Mojar la cama es habitual hasta los cinco. ~ Enuresis nocturna: habitual hasta los 5
+== Rabietas | ["scale",[["ok","Normal","empiezan al año, pico entre 2 y 4 años"],["bad","Investigar","más de 15 minutos o más de 3 veces por día"]]]
+Las rabietas son normales, con un pico entre los dos y cuatro años. ~ Pico: 2–4 años
+Pero si duran más de quince minutos, o son más de tres por día, buscá un problema detrás. ~ >15 min o >3/día: buscar causa médica o emocional ~ Conarem 2021
+Y si hay retraso del lenguaje, pensá en audición, autismo, discapacidad intelectual o maltrato. ~ Retraso del lenguaje: puede ser el primer indicador
+
+# 🧑 | Adolescencia y Tanner
+== Dos motores | ["cards",[["Adrenarquia","6–8 años: olor y vello tenue"],["Gonadarquia","se prende el eje: LH y FSH"]]]
+La pubertad tiene dos motores. La adrenarquia es la suprarrenal: da olor corporal y vello. ~ Adrenarquia: andrógenos suprarrenales, 6–8 años
+La gonadarquia es el eje hipotálamo, hipófisis y gónada, que se despierta primero de noche. ~ Gonadarquia: GnRH pulsátil → LH y FSH
+== Mujeres | ["steps",["Telarquia: Tanner 2, primer signo","Pico de crecimiento: Tanner 2–3","Menarquia: Tanner 3–4, unos 12,5 años"]]
+En la mujer, el primer signo es la telarquia, el botón mamario. ~ Primer signo: telarquia
+Tanner dos es mama y pezón apenas elevados, con la areola más grande. ~ Tanner II: mama y mamila algo elevadas ~ Conarem Sub 2023
+El estirón es temprano, unos seis meses antes de la menarquia. ~ Pico: 8–9 cm/año, 6 meses antes de la menarquia
+La menarquia llega dentro de los tres años de la telarquia, y los primeros ciclos son irregulares. ~ Menarquia: ≤3 años tras la telarquia; ciclos anovulatorios
+== Varones | ["steps",["Aumento del testículo: Tanner 2, primer signo","Vello púbico y pene: Tanner 3","Pico de crecimiento: Tanner 3–4"]]
+En el varón, el primer signo es que crece el testículo. No el vello, ni la voz. ~ Primer signo: aumento del tamaño testicular ~ Conarem 2026
+Su estirón es más tarde y más largo: por eso termina más alto. ~ Pico: 9–10 cm/año, Tanner 3–4
+Crecen primero las manos y los pies, y al final el tronco. ~ Orden: distal a proximal
+
+# 🤱 | Lactancia materna
+== Cómo funciona | ["steps",["El bebé succiona","Prolactina: produce la leche","Oxitocina: la hace salir","Mama llena: se frena la producción"]]
+El principal estímulo es la succión, o la extracción. Cuanto más mama, más leche hay. ~ Estímulo principal: succión o extracción ~ Conarem 2026
+Prolactina produce. Oxitocina expulsa. ~ Prolactina: produce · Oxitocina: salida ~ FCM-UNA 2025
+== Calostro | ["cards",[["🌟","Espeso y amarillo: 5 días"],["🛡️","IgA secretora"],["💪","Más proteínas y vitamina A"],["💩","Ayuda a sacar el meconio"]]]
+El calostro es poquito, pero oro puro: muchas proteínas y anticuerpos. ~ Más proteínas, vitaminas A y E, e IgA secretora
+Y facilita el tránsito, así elimina el meconio. ~ Facilita el tránsito intestinal ~ FCM-UNA 2024 y Conarem 2025
+== Técnica | ["cards",[["🕐","A demanda: 8–12 veces al día"],["👄","Boca bien abierta"],["📐","Oído, hombro y cadera en línea"],["🤱","El bebé va al pecho"]]]
+A demanda quiere decir según las señales de hambre del bebé. ~ A demanda: según señales de hambre ~ Conarem 2026
+Cuerpo pegado, nariz al pezón, y oído, hombro y cadera en la misma línea. ~ Oído, hombro y cadera alineados ~ FCM-UNA 2023
+Buen agarre: la boca bien abierta. ~ Buen agarre: boca bien abierta ~ Conarem Sub 2025
+¿Cómo sé que alcanza? Gana de veinte a treinta gramos por día después del décimo día. ~ Mejor indicador: gana 20–30 g/día ~ Conarem Sub 2026
+== Cuándo no | ["scale",[["bad","Del bebé","galactosemia, jarabe de arce, fenilcetonuria"],["bad","De la madre","HTLV, tuberculosis activa sin tratar, herpes en la mama, drogas, radiactivos"],["ok","Sí se puede","hepatitis B, covid, mastitis"]]]
+Aprendete las contraindicaciones. En el bebé, sobre todo la galactosemia. ~ Galactosemia, jarabe de arce, fenilcetonuria ~ Conarem 2022 y 2024
+En la madre: H T L V, tuberculosis activa sin dos semanas de tratamiento, y herpes en la mama. ~ HTLV, TB activa (<2 semanas de tratamiento), herpes mamario
+La trampa: hepatitis B y covid no contraindican. ~ Hepatitis B y covid: no contraindican ~ Conarem 2024 y FCM-UNA 2023
+== Problemas | ["cards",[["😣","Dolor de pezón: mal agarre"],["🔥","Mastitis: antibiótico y seguir vaciando"],["🟡","Ictericia: falta leche o es la leche"]]]
+El dolor de pezón casi siempre es por mala posición. ~ Dolor de pezón: mala posición y agarre
+En la mastitis se da antibiótico y se sigue amamantando. ~ Mastitis: antibiótico oral y seguir con la lactancia
+La ictericia de la lactancia es de la primera semana, por poca ingesta: la solución es más tomas. ~ Ictericia de la lactancia: poca ingesta; más tomas ~ Conarem Sub 2025
+La de la leche materna aparece después, con un bebé que crece bien. ~ Ictericia de la leche materna: más tardía, bebé sano
+== Guardar la leche | ["scale",[["ok","Heladera","48 horas"],["ok","Congelador","hasta 6 meses"],["warn","Descongelada","24 horas"],["bad","Microondas","nunca"]]]
+En la heladera, cuarenta y ocho horas. Congelada, hasta seis meses. ~ Heladera 48 h · Congelada 6 meses ~ Conarem Sub 2025
+Se entibia con agua tibia, nunca en microondas. ~ Nunca en microondas
+
+# 🍼 | Fórmulas y otras leches
+== La fórmula | ["cards",[["67","kcal por dl"],["140–200","ml/kg por día"],["2 h","fuera de la heladera"],["24 h","una vez preparada"]]]
+Tanto la fórmula como la leche humana dan unas sesenta y siete kilocalorías por decilitro. ~ 67 kcal/dl
+En los primeros tres meses toma de ciento cuarenta a doscientos mililitros por kilo por día. ~ 140–200 ml/kg/día en los primeros 3 meses ~ Conarem 2019
+Preparada, dura veinticuatro horas. Fuera de la heladera, dos. ~ Usar en 24 h; 2 h fuera de la heladera
+== Cuál elegir | ["scale",[["ok","Leche de vaca adaptada","la habitual"],["warn","Soja","galactosemia, déficit de lactasa, dieta vegetariana"],["warn","Muy hidrolizada","alergia a la proteína de vaca"],["bad","Aminoácidos","si falla la hidrolizada"]]]
+La de soja no tiene lactosa: sirve en galactosemia. Hay que agregarle metionina. ~ Soja: sin lactosa, con metionina agregada ~ Conarem 2021
+En alergia a la proteína de vaca, la muy hidrolizada. La parcial no sirve. ~ Alergia: extensamente hidrolizada, no la parcial
+Si aun así no crece, la de aminoácidos. ~ No responde: fórmula de aminoácidos
+== Leche de vaca y vitamina D | ["cards",[["12 meses","leche entera de vaca"],["🐐","Cabra: anemia por poco folato"],["☀️","Vitamina D: suplementar"]]]
+La leche entera de vaca, recién desde los doce meses. ~ Leche entera de vaca: desde los 12 meses ~ Conarem Sub 2025
+La de cabra tiene poco ácido fólico y da anemia. ~ Cabra: poco folato, anemia
+La leche materna tiene poca vitamina D, por eso se suplementa desde los primeros días. ~ Leche materna: escasa en vitamina D ~ Conarem Sub 2025
+Ojo con la dosis: el cursillo pone seiscientas unidades para lactantes, pero en el menor de un año son cuatrocientas. Seiscientas es desde el año. ~ 📝 Nota: <1 año, 400 UI/día; desde el año, 600. El PDF dice 600 para lactantes
+
+# 🥣 | Alimentación complementaria
+== Por qué a los 6 meses | ["cards",[["🥛","La leche sola ya no alcanza"],["🪑","Se sienta con apoyo"],["👅","Se va el reflejo de extrusión"],["🫘","Riñón e intestino maduros"]]]
+A los seis meses la leche sola ya no cubre todo. Esa es la razón principal. ~ A los 6 meses: la leche ya no alcanza ~ FCM-UNA 2024 y 2025
+Además se va el reflejo de extrusión, que empujaba la comida con la lengua. ~ Extrusión: empuja la comida con la lengua ~ FCM-UNA 2022
+== Cómo empezar | ["steps",["Una vez al día, 1–2 cucharadas","Puré en el centro de la lengua","Carne desde el principio, con puré","Agua desde que empieza a comer"]]
+Se empieza una vez al día, con una o dos cucharadas. ~ Al inicio: una vez al día ~ Conarem 2026
+El puré va al centro de la lengua, así no lo escupe. ~ En el centro de la lengua ~ Conarem 2026
+Y desde ese momento, agua. ~ Agua: desde la alimentación complementaria ~ Conarem 2023
+== Mes a mes | ["time",[["6 meses","puré espeso sin grumos: almuerzo"],["7–8 meses","se suma la cena"],["8 meses","algunos grumos, carne picadita"],["9–11 meses","mínimo 4 cucharadas por comida"]]]
+La consistencia tiene que ser espesa: mucho alimento en poco lugar. ~ 6 meses: puré espeso, sin grumos ~ FCM-UNA 2024
+De los nueve a once meses, no menos de cuatro cucharadas por comida. ~ 9–11 meses: mínimo 4 cucharadas ~ FCM-UNA 2024
+== No le gusta | ["cards",[["🙅","Neofobia: rechaza lo nuevo"],["10–15","veces hay que ofrecerlo"]]]
+Rechazar lo nuevo es normal, y se llama neofobia. ~ Neofobia: rechazo a lo nuevo ~ FCM-UNA 2022
+Hay que ofrecerlo de diez a quince veces antes de rendirse. ~ Ofrecer 10–15 veces
+== Después del año | ["cards",[["🎲","Conducta errática"],["🥛","2–2½ tazas de lácteos, de 2 a 8 años"],["🍽️","3 comidas y 2 meriendas"],["🍼","Fuera el biberón: 12–15 meses"]]]
+En el segundo año come de forma errática: un día todo, otro día nada. ~ Segundo año: conducta errática ~ FCM-UNA 2021
+De dos a ocho años, dos a dos tazas y media de lácteos por día. ~ Lácteos 2–8 años: 2–2½ tazas ~ Conarem 2026
+Verduras de todos los colores, y sin pantallas en la mesa. ~ Verduras cocidas de todos los colores ~ Conarem 2026
+== Cómo se mide | ["time",[["0–2 años","peso/edad, longitud/edad, perímetro cefálico"],["2–5 años","peso/talla, talla/edad"],["6 o más","IMC/edad, talla/edad"]]]
+Hasta los dos años se mide acostado. Desde los dos, de pie. ~ Desde los 2 años: talla de pie ~ FCM-UNA 2026
+De dos a cinco años se usa peso para la talla, y desde los seis, índice de masa corporal. ~ 2–5: peso/talla · ≥6: IMC/edad ~ FCM-UNA 2026
+En los vegetarianos vigilá hierro y vitamina B doce: el hierro vegetal se absorbe menos. ~ Vegetarianos: hierro (menos biodisponible), B12, zinc, calcio ~ Conarem Sub 2026
+Con esto cerramos la semana dos. ¡Muy bien, doc!
