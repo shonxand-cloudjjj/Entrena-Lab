@@ -1,7 +1,7 @@
 // Guion del gatito. Formato:
 // # emoji | título de la clase        (la clase que empieza con "R" en vez de emoji es el resumen)
 // == título de la escena | dibujo en JSON
-// frase que dice el gatito ~ punto que se anota en la pizarra ≈examen donde salió
+// frase que dice el gatito ~ punto que se anota en la pizarra ~ examen donde salió
 # R | Resumen de la Semana 1
 == Semana 1: el corazón | ["heart",{"hi":["lv"]}]
 ¡Hola! Hoy toca la semana uno: cardiología.
