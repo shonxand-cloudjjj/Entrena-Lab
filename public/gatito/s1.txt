@@ -4,7 +4,7 @@
 // frase que dice el gatito ~ punto que se anota en la pizarra ~ examen donde salió
 # R | Resumen de la Semana 1
 == Semana 1: el corazón | ["heart",{"hi":["lv"]}]
-¡Hola! Soy tu gatito doctor, y hoy toca la semana uno: cardiología.
+¡Hola! Hoy toca la semana uno: cardiología.
 Te cuento lo que más toman, rapidito. ~ Medicina Interna: cardiovascular
 == El electro | ["ecg","wpw"]
 Del electro, no te olvides de esta tríada: P R corto, onda delta y Q R S ancho. Eso es Wolff Parkinson White. ~ PR corto + onda delta + QRS ancho = WPW ~ Conarem 2023

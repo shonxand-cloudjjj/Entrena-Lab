@@ -1,4 +1,4 @@
-/* El gatito explica la semana: clases animadas con voz. Los guiones están en gatito/s<semana>.txt */
+/* Videos: el Doctor Meow (gatito) o el Dogtor (perrito) explican la semana, con voz. Los guiones están en gatito/s<semana>.txt */
 (()=>{
 const WEEKS=[1,2,3,4];// semanas que ya tienen guion
 const $=(s,r=document)=>r.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -171,6 +171,22 @@ const CAT=`<svg viewBox="0 0 150 170" aria-hidden="true"><path class="gt-tail" d
 <path d="M71 79H79L75 83Z" fill="#f08a9a"/><path class="gt-shut" d="M75 83Q70 90 65 86M75 83Q80 90 85 86" fill="none" stroke="#3a2a20" stroke-width="2" stroke-linecap="round"/><ellipse class="gt-mouth" cx="75" cy="89" rx="7" ry="6" fill="#a02a3c" stroke="#3a2a20" stroke-width="2"/>
 <path d="M44 80L22 77M44 85L24 90M106 80L128 77M106 85L126 90" stroke="#3a2a20" stroke-width="1.500" stroke-linecap="round"/></g></svg>`;
 
+const DOG=`<svg viewBox="0 0 150 170" aria-hidden="true"><path class="gt-tail" d="M110 148Q142 138 136 110Q130 102 126 112Q126 130 106 134Z" fill="#e7b169" stroke="#3a2a20" stroke-width="2.5"/>
+<path d="M36 166Q30 104 74 102Q120 104 114 166Z" fill="#fff" stroke="#3a2a20" stroke-width="2.5"/><path d="M60 104L74 130L90 104Z" fill="#f8e3c2" stroke="#3a2a20" stroke-width="2"/><path d="M74 130V166" stroke="#c9ced6" stroke-width="2"/><path d="M69 112L74 118L69 142L74 150L79 142L74 118L79 112Z" fill="#c2313f" stroke="#3a2a20" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M54 106Q48 136 60 142M96 106Q102 128 94 138" fill="none" stroke="#2f7d4f" stroke-width="3.5" stroke-linecap="round"/><circle cx="60" cy="145" r="6" fill="#cfd8df" stroke="#2f7d4f" stroke-width="3"/>
+<path d="M42 118Q28 134 38 150" fill="none" stroke="#3a2a20" stroke-width="15" stroke-linecap="round"/><path d="M42 118Q28 134 38 150" fill="none" stroke="#fff" stroke-width="10.500" stroke-linecap="round"/>
+<g class="gt-arm"><path d="M106 118L132 96" stroke="#3a2a20" stroke-width="15" stroke-linecap="round"/><path d="M106 118L132 96" stroke="#fff" stroke-width="10.500" stroke-linecap="round"/><circle cx="134" cy="94" r="8.500" fill="#e7b169" stroke="#3a2a20" stroke-width="2"/></g>
+<g class="gt-head"><ellipse cx="75" cy="62" rx="41" ry="40" fill="#e7b169" stroke="#3a2a20" stroke-width="2.500"/><path d="M75 24Q62 40 66 60H84Q88 40 75 24Z" fill="#f8e3c2"/>
+<path d="M44 30Q18 30 18 66Q20 96 34 94Q46 88 42 62Q42 46 52 34Z" fill="#b97a3a" stroke="#3a2a20" stroke-width="2.500" stroke-linejoin="round"/><path d="M106 30Q132 30 132 66Q130 96 116 94Q104 88 108 62Q108 46 98 34Z" fill="#b97a3a" stroke="#3a2a20" stroke-width="2.500" stroke-linejoin="round"/>
+<ellipse cx="75" cy="80" rx="23" ry="17" fill="#f8e3c2"/><g class="gt-eyes"><circle cx="59" cy="58" r="7" fill="#2a1d14"/><circle cx="91" cy="58" r="7" fill="#2a1d14"/><circle cx="61.500" cy="55.500" r="2.400" fill="#fff"/><circle cx="93.500" cy="55.500" r="2.400" fill="#fff"/></g><path d="M52 44Q58 40 64 43M86 43Q92 40 98 44" fill="none" stroke="#8a5a28" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="75" cy="71" rx="8" ry="5.500" fill="#2a1d14"/><path class="gt-shut" d="M75 76V81M75 81Q69 89 61 84M75 81Q81 89 89 84" fill="none" stroke="#2a1d14" stroke-width="2.200" stroke-linecap="round"/><g class="gt-mouth"><path d="M64 81Q75 78 86 81Q86 96 75 97Q64 96 64 81Z" fill="#8f2433" stroke="#2a1d14" stroke-width="2"/><path d="M69 90Q75 85 81 90Q80 97 75 97Q70 97 69 90Z" fill="#ff8a98"/></g>
+<path d="M36 40Q74 8 114 40" fill="none" stroke="#8b929b" stroke-width="5"/><circle cx="75" cy="24" r="9" fill="#e9eef2" stroke="#3a2a20" stroke-width="2.500"/><circle cx="75" cy="24" r="3" fill="#8fc7e8"/></g></svg>`;
+const PETS={meow:{n:'Doctor Meow',voz:'Doctor Miau',svg:CAT,pitch:1.25,d:'El michi: tranquilo y curioso',ok:'¡Bien ahí! ¿Seguimos con la próxima?',fin:'¡Terminaste la semana! Me gané un atún.'},
+ dog:{n:'Dogtor',voz:'Dogtor',svg:DOG,pitch:.85,d:'El perrito: alegre y compañero',ok:'¡Guau, qué bien! ¿Vamos por la próxima?',fin:'¡Terminaste la semana! Me gané un hueso.'}};
+let PET=PETS[lsGet('conarem-video-doc','meow')]?lsGet('conarem-video-doc','meow'):'meow';const pet=()=>PETS[PET];
+const petPick=()=>`<div class="gt-pets" role="group" aria-label="Quién explica">${Object.entries(PETS).map(([k,p])=>`<button data-pet="${k}" aria-pressed="${k===PET}"><span class="gt-cat">${p.svg}</span><span><b>${p.n}</b><small>${p.d}</small></span></button>`).join('')}</div>`;
+const greet=(t,n)=>t.replace(/^¡Hola!/,`¡Hola! Soy el ${n}.`);
+
 /* ---------- Estilo ---------- */
 const css=document.createElement('style');css.textContent=`
 #gatito{position:fixed;inset:0;z-index:95;display:none;flex-direction:column;background:linear-gradient(var(--bg),var(--bg)),light-dark(#fff,#141114);color:var(--ink);height:100dvh;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}#gatito.on{display:flex}
@@ -199,7 +215,9 @@ const css=document.createElement('style');css.textContent=`
 .gt-bars{display:flex;flex-direction:column;gap:13px;font-size:clamp(15px,1.7vw,18px)}.gt-bars div{display:grid;grid-template-columns:minmax(74px,26%) 1fr minmax(58px,auto);gap:10px;align-items:center;line-height:1.15}.gt-bars span{height:28px;border-radius:9px;background:color-mix(in srgb,var(--ink) 8%,transparent);overflow:hidden}.gt-bars i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#4f86dd,#1d3f86);animation:gtgrow .9s both;transform-origin:left}.gt-bars em{font-style:normal;font-weight:800;color:light-dark(#1d3f86,#a8c4ff)}
 @keyframes gtgrow{from{transform:scaleX(0)}}.gt-breath{animation:gtbreath 1.500s infinite ease-in-out alternate;transform-origin:190px 170px}@keyframes gtbreath{to{transform:scale(1.012,1.030)}}
 .gt-wk{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}.gt-wk button{border:1px solid var(--line);background:light-dark(#fff,#1d181c);border-radius:22px;min-height:44px;padding:0 16px;font-weight:700}.gt-wk button[aria-pressed=true]{background:var(--brandbg);color:#fff!important}
-div.gt-entry{cursor:default}.gt-entry .gt-wk{margin:9px 0 0}
+.gt-pets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 16px;max-width:860px}.gt-pets button{display:flex;align-items:center;gap:14px;text-align:left;font:inherit;color:inherit;cursor:pointer;background:light-dark(#fff,#1d181c);border:2px solid color-mix(in srgb,var(--ink) 18%,transparent);border-radius:18px;padding:12px 14px;line-height:1.25}.gt-pets button[aria-pressed=true]{border-color:var(--brand);box-shadow:0 0 0 2px var(--brand) inset}.gt-pets .gt-cat{width:clamp(66px,12vw,104px)}.gt-pets b{font-size:19px;display:block}.gt-pets small{color:var(--mute);font-size:14px;display:block;margin-top:2px}
+.gt-vw{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}.gt-vt{display:block;font-size:19px}.gt-vw .prog{margin:10px 0 12px;background:color-mix(in srgb,var(--ink) 14%,transparent)!important}.gt-vw .gt-wk{margin:0}.gt-vw .gt-wk button{font:inherit;font-weight:700;color:inherit;cursor:pointer}.gt-vw .gt-wk .gt-go{background:var(--brandbg);color:#fff!important}
+@media(max-width:700px){.gt-pets button{flex-direction:column;text-align:center;gap:6px;padding:10px 8px}.gt-pets small{font-size:13px}}
 .gt-mouth{opacity:0}.gt-on .gt-mouth{animation:gtmouth .28s infinite alternate;transform-origin:75px 85px}.gt-on .gt-shut{opacity:0}.gt-on .gt-head{animation:gthead 1.7s infinite ease-in-out;transform-origin:75px 104px}.gt-on .gt-arm{animation:gtarm 1.3s infinite alternate ease-in-out;transform-origin:106px 118px}
 .gt-tail{animation:gtarm 2s infinite alternate ease-in-out;transform-origin:112px 146px}.gt-eyes{animation:gtblink 4.200s infinite;transform-origin:75px 66px}
 .gt-sweep{animation:gtsweep 3.200s linear both}.gt-beat{animation:gtbeat 1s infinite;transform-origin:212px 120px}.gt-pulse{animation:gtpulse 1.200s infinite alternate ease-in-out;transform-box:fill-box;transform-origin:center}.gt-flow{stroke-dasharray:9 12;animation:gtflow 1s linear infinite}.gt-cell{animation:gtcell 5s linear infinite}.gt-narrow .gt-cell{animation-name:gtcelln}.gt-stop .gt-cell{animation-name:gtcells}
@@ -218,7 +236,7 @@ document.head.appendChild(css);
 const IC={x:'<svg viewBox="0 0 24 24"><path d="M6 4.600 12 10.600l6-6L19.400 6l-6 6 6 6-1.400 1.400-6-6-6 6L4.600 18l6-6-6-6z"/></svg>',play:'<svg viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></svg>',pause:'<svg viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>',prev:'<svg viewBox="0 0 24 24"><path d="M18 5v14L8 12zM5 5h2.500v14H5z"/></svg>',next:'<svg viewBox="0 0 24 24"><path d="M6 5v14l10-7zM16.500 5H19v14h-2.500z"/></svg>',von:'<svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9zM15 8.500v7a4 4 0 0 0 0-7zM15 4.500v2a6 6 0 0 1 0 11v2a8 8 0 0 0 0-15z"/></svg>',voff:'<svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9zM21.400 9.400 20 8l-2.300 2.300L15.400 8 14 9.400l2.300 2.300L14 14l1.400 1.400 2.300-2.300L20 15.400l1.400-1.400-2.300-2.300z"/></svg>'};
 const RATES=[1,1.25,1.5,.8];
 let W=0,C=[],ci=0,si=0,li=0,play=false,tok=0,tm=null,wake=null,muted=lsGet('conarem-gatito-voz','si')==='no',rate=+lsGet('conarem-gatito-vel','1')||1,pushed=false;
-const box=document.createElement('div');box.id='gatito';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-label','Clase con el gatito');document.body.appendChild(box);
+const box=document.createElement('div');box.id='gatito';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-label','Video de la semana');document.body.appendChild(box);
 const synth=window.speechSynthesis;
 function voice(){try{const v=synth.getVoices(),r=/^es[-_](PY|AR|419|MX|US)/i;return v.find(x=>r.test(x.lang)&&/enhanced|premium|mejorad|natural/i.test(x.name))||v.find(x=>r.test(x.lang))||v.find(x=>/^es/i.test(x.lang))}catch(e){return null}}
 function hush(){tok++;clearTimeout(tm);try{synth.cancel()}catch(e){};box.classList.remove('gt-on')}
@@ -226,7 +244,7 @@ async function keepOn(v){try{if(v&&!wake&&navigator.wakeLock)wake=await navigato
 function speak(text,done){const my=++tok,est=(900+text.length*68)/rate;let fin=false;const end=()=>{if(fin||my!==tok)return;fin=true;clearTimeout(tm);box.classList.remove('gt-on');tm=setTimeout(()=>{if(my===tok)done()},260)};
   box.classList.add('gt-on');clearTimeout(tm);
   if(muted||!synth){tm=setTimeout(end,est);return}
-  let began=false;const u=new SpeechSynthesisUtterance(text),v=voice();if(v)u.voice=v;u.lang=v?v.lang:'es-ES';u.rate=rate;u.pitch=1.2;
+  let began=false;const u=new SpeechSynthesisUtterance(text),v=voice();if(v)u.voice=v;u.lang=v?v.lang:'es-ES';u.rate=rate;u.pitch=pet().pitch;
   u.onstart=()=>{if(my!==tok)return;began=true;clearTimeout(tm);tm=setTimeout(end,est*2.2+4000)};u.onend=end;u.onerror=()=>{if(my!==tok||fin)return;clearTimeout(tm);tm=setTimeout(end,est)};
   box._u=u;// evita que el navegador descarte la frase
   // Si el aparato no arranca la voz, la clase sigue con el texto.
@@ -236,32 +254,35 @@ const sc=()=>C[ci].sc[si];
 const NUM={uno:1,dos:2,tres:3,cuatro:4,cinco:5,seis:6};
 const cap=t=>t.replace(/\bh C G\b/g,'hCG').replace(/\bI g ([AG])\b/g,'Ig$1').replace(/\bT H uno\b/g,'Th1').replace(/\bT H dos\b/g,'Th2').replace(/\b([A-Z]) (?=[A-Z]\b)/g,'$1').replace(/\ba ve efe\b/g,'aVF').replace(/\ba ve ele\b/g,'aVL').replace(/\bve (uno|dos|tres|cuatro|cinco|seis)\b/gi,(m,n)=>'V'+NUM[n]).replace(/punto jota/g,'punto J');
 function menu(){hush();play=false;keepOn(false);const s=seen(),R=C[0];
-  box.innerHTML=`<div class="gt-top"><b>Semana ${W} con el gatito</b><button class="gt-ic" data-g="close" aria-label="Cerrar">${IC.x}</button></div><div class="gt-main"><div class="gt-menu"><div class="gt-hero"><div class="gt-cat">${CAT}</div><div><h2>¿Qué vemos hoy?</h2><p class="mute">Mirá primero el resumen y después las clases que más te cuesten. Se escucha con la voz de tu aparato: subí el volumen.</p></div></div>
-  ${WEEKS.length>1?`<div class="gt-wk" role="group" aria-label="Elegir semana">${WEEKS.map(w=>`<button data-w="${w}" aria-pressed="${w===W}">Semana ${w}</button>`).join('')}</div>`:''}
+  box.innerHTML=`<div class="gt-top"><b>Semana ${W} con el ${pet().n}</b><button class="gt-ic" data-g="close" aria-label="Cerrar">${IC.x}</button></div><div class="gt-main"><div class="gt-menu"><div class="gt-hero"><div class="gt-cat">${pet().svg}</div><div><h2>¿Qué vemos hoy?</h2><p class="mute">Mirá primero el resumen y después las clases que más te cuesten. Se escucha con la voz de tu aparato: subí el volumen.</p></div></div>
+  ${petPick()}${WEEKS.length>1?`<div class="gt-wk" role="group" aria-label="Elegir semana">${WEEKS.map(w=>`<button data-w="${w}" aria-pressed="${w===W}">Semana ${w}</button>`).join('')}</div>`:''}
   <button class="gt-res" data-c="0"><b>▶ Resumen de la semana ${s[W+'-0']?'✓':''}</b><span>En un par de minutos, con lo que más toman</span></button>
   <h3 style="margin:22px 0 0">Clases por tema</h3><div class="gt-list">${C.slice(1).map((c,i)=>{const w=c.sc.reduce((a,x)=>a+x.l.reduce((b,y)=>b+y.say.split(' ').length,0),0);return `<button data-c="${i+1}"><em>${c.e}</em><span><b>${esc(c.t)}</b><small>${Math.max(1,Math.round(w/135))} min${s[W+'-'+(i+1)]?' · ✓ vista':''}</small></span></button>`}).join('')}</div></div></div>`;
   $('[data-c]',box).focus({preventScroll:true})}
 function open(c){ci=c;si=li=0;play=true;
   box.innerHTML=`<div class="gt-top"><button class="gt-ic" data-g="menu" aria-label="Volver a la lista"><svg viewBox="0 0 24 24"><path d="M15.500 4 7.500 12l8 8 1.500-1.500L10.500 12 17 5.500z"/></svg></button><b>${esc(C[c].t)}</b><button class="gt-ic" data-g="mute"></button><button class="gt-ic" data-g="close" aria-label="Cerrar">${IC.x}</button></div>
   <div class="gt-dots">${C[c].sc.map((x,i)=>`<button data-d="${i}" aria-label="Ir a: ${esc(x.t)}"><i></i></button>`).join('')}</div>
-  <div class="gt-board" aria-live="off"></div><div class="gt-talk"><div class="gt-cat">${CAT}</div><div class="gt-say"></div></div>
+  <div class="gt-board" aria-live="off"></div><div class="gt-talk"><div class="gt-cat">${pet().svg}</div><div class="gt-say"></div></div>
   <div class="gt-ctl"><button class="gt-txt" data-g="rate" aria-label="Velocidad"></button><button class="gt-ic" data-g="prev" aria-label="Anterior">${IC.prev}</button><button class="gt-ic gt-play" data-g="play"></button><button class="gt-ic" data-g="next" aria-label="Siguiente">${IC.next}</button><button class="gt-txt" data-g="again" aria-label="Repetir la frase">↻</button></div>`;
   keepOn(true);scene()}
 function ctl(){const p=$('[data-g=play]',box),m=$('[data-g=mute]',box);if(!p)return;p.innerHTML=play?IC.pause:IC.play;p.setAttribute('aria-label',play?'Pausa':'Seguir');m.innerHTML=muted?IC.voff:IC.von;m.setAttribute('aria-label',muted?'Activar la voz':'Silenciar la voz');$('[data-g=rate]',box).textContent=String(rate).replace('.',',')+'×';box.classList.toggle('pz',!play)}
 function scene(){const s=sc(),b=$('.gt-board',box);li=0;b.innerHTML=`<h2>${esc(s.t)}</h2><div class="gt-draw">${draw(s.d)}</div><ul class="gt-notes">${s.l.map((x,i)=>x.note?`<li data-n="${i}">${esc(x.note)}${x.ex?` <span class="gt-ex">${esc(x.ex)}</span>`:''}</li>`:'').join('')}</ul>`;b.scrollTop=0;
   box.querySelectorAll('.gt-dots button').forEach((d,i)=>d.classList.toggle('d',i<=si));line()}
-function line(){const s=sc(),x=s.l[li];$('.gt-say',box).textContent=cap(x.say);box.querySelectorAll('.gt-notes li').forEach(e=>{const n=+e.dataset.n;e.classList.toggle('v',n<=li);e.classList.toggle('now',n===li)});
+function line(){const s=sc(),x=s.l[li];$('.gt-say',box).textContent=cap(greet(x.say,pet().n));box.querySelectorAll('.gt-notes li').forEach(e=>{const n=+e.dataset.n;e.classList.toggle('v',n<=li);e.classList.toggle('now',n===li)});
   const now=$('.gt-notes li.now',box),b=$('.gt-board',box);if(now&&now.offsetTop+now.offsetHeight>b.scrollTop+b.clientHeight)b.scrollTo({top:now.offsetTop-b.clientHeight/2,behavior:'smooth'});
-  ctl();if(play)speak(x.say,adv);else hush()}
+  ctl();if(play)speak(greet(x.say,pet().voz),adv);else hush()}
 function adv(){if(li<sc().l.length-1){li++;line()}else if(si<C[ci].sc.length-1){si++;const my=tok;tm=setTimeout(()=>{if(my===tok)scene()},500)}else finish()}
 function finish(){hush();play=false;keepOn(false);const s=seen();s[W+'-'+ci]=1;lsSet('conarem-gatito',JSON.stringify(s));const n=C[ci+1];
   $('.gt-board',box).innerHTML=`<div class="gt-end"><h2>¡Clase terminada! 🐾</h2>${n?`<button class="btn pri" data-c="${ci+1}">Siguiente: ${esc(n.t)}</button>`:''}<button class="btn" data-c="${ci}">Verla otra vez</button><button class="btn" data-g="menu">Todas las clases</button></div>`;
-  $('.gt-say',box).textContent=n?'¡Bien ahí! ¿Seguimos con la próxima?':'¡Terminaste la semana! Me gané un atún.';ctl();li=sc().l.length-1;box.dataset.end='1'}
+  $('.gt-say',box).textContent=n?pet().ok:pet().fin;ctl();li=sc().l.length-1;box.dataset.end='1'}
 function go(d){delete box.dataset.end;hush();const m=si+d;if(d<0&&li>0){li=0;scene();return}if(m<0){scene();return}if(m>=C[ci].sc.length){finish();return}si=m;scene()}
-function close(){hush();play=false;keepOn(false);box.classList.remove('on');box.innerHTML='';document.documentElement.style.overflow='';if(pushed){pushed=false;history.back()}}
-function start(w,sw){fetch(`gatito/s${w}.txt`).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{C=parse(t);W=w;box.classList.add('on');document.documentElement.style.overflow='hidden';if(!sw)try{history.pushState({gatito:1},'',location.href);pushed=true}catch(e){}menu();const mn=$('.gt-main',box);if(mn)mn.scrollTop=0}).catch(()=>alert('No se pudo abrir la clase. Probá de nuevo con internet.'))}
+function close(){hush();play=false;keepOn(false);box.classList.remove('on');box.innerHTML='';document.documentElement.style.overflow='';if(pushed){pushed=false;history.back()}repaint()}
+function setPet(k){if(!PETS[k])return;PET=k;lsSet('conarem-video-doc',k)}
+const TX={},load=w=>TX[w]?Promise.resolve(TX[w]):fetch(`gatito/s${w}.txt`).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>TX[w]=parse(t));
+function start(w,sw,ci){load(w).then(c=>{C=c;W=w;box.classList.add('on');document.documentElement.style.overflow='hidden';if(!sw)try{history.pushState({gatito:1},'',location.href);pushed=true}catch(e){}if(ci!==undefined){open(ci);return}menu();const mn=$('.gt-main',box);if(mn)mn.scrollTop=0}).catch(()=>alert('No se pudo abrir la clase. Probá de nuevo con internet.'))}
 window.addEventListener('popstate',()=>{if(box.classList.contains('on')){pushed=false;close()}});
 box.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;e.stopPropagation();const d=t.dataset;
+  if(d.pet){setPet(d.pet);menu();return}
   if(d.w){if(+d.w!==W)start(+d.w,true);return}
   if(d.c!==undefined){delete box.dataset.end;hush();open(+d.c);return}if(d.d!==undefined){delete box.dataset.end;hush();si=+d.d;scene();return}
   switch(d.g){case 'close':close();break;case 'menu':delete box.dataset.end;menu();break;case 'prev':go(box.dataset.end?0:-1);break;case 'next':if(!box.dataset.end)go(1);break;
@@ -272,11 +293,21 @@ box.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return
 document.addEventListener('keydown',e=>{if(!box.classList.contains('on'))return;if(e.key==='Escape')close();else if(e.key==='ArrowRight'&&play)go(1);else if(e.key==='ArrowLeft'&&play)go(-1);else return;e.stopImmediatePropagation()},true);
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&play&&box.classList.contains('on')){play=false;hush();keepOn(false);ctl()}});
 
+/* ---------- Apartado Videos ---------- */
+const MAT=w=>[['🔪','Cirugía'],['🫀','Medicina Interna'],['👶','Pediatría'],['🤰','Ginecobstetricia']][w%4];
+window.videosPage=()=>{const s=seen();return `<h1>🎬 Videos</h1><p class="mute" style="max-width:64ch">Clases animadas con voz, con lo que ya salió en los exámenes. Elegí quién te explica.</p>${petPick()}
+  <div class="gt-vw">${WEEKS.map(w=>{const[e,m]=MAT(w),c=TX[w],n=c?c.length-1:0,v=c?c.slice(1).filter((x,i)=>s[w+'-'+(i+1)]).length:0;return `<div class="card"><b class="gt-vt">${e} Semana ${w}</b><span class="mute small">${m}${n?` · ${n} clases${v?` · viste ${v}`:''}`:''}</span><div class="prog"><i style="width:${n?v/n*100:0}%"></i></div><div class="gt-wk"><button class="gt-go" data-vid="${w}|0">▶ Resumen${s[w+'-0']?' ✓':''}</button><button data-vid="${w}">Clases por tema</button></div></div>`}).join('')}</div>`};
+function repaint(){if(location.hash==='#videos'){const a=$('#app');if(a)a.innerHTML=window.videosPage()}}
+const preload=()=>{if(location.hash==='#videos'&&WEEKS.some(w=>!TX[w]))Promise.all(WEEKS.map(w=>load(w).catch(()=>{}))).then(repaint)};
+document.addEventListener('click',e=>{const p=e.target.closest('#app [data-pet]');if(p){setPet(p.dataset.pet);repaint();$(`#app [data-pet="${PET}"]`)?.focus({preventScroll:true});return}
+  const v=e.target.closest('[data-vid]');if(v){const[w,c]=v.dataset.vid.split('|');start(+w,false,c===undefined?undefined:+c)}});
+window.addEventListener('hashchange',preload);preload();repaint();
+
 /* ---------- Entradas desde Repaso ---------- */
 function entry(){if(location.hash!=='#repaso')return;const app=$('#app');if(!app||app.querySelector('.gt-entry'))return;const h=app.querySelector('h1');if(!h)return;
   const m=h.textContent.match(/^\D*Semana (\d+)\b/i),list=/Repaso antes/i.test(h.textContent),w=m?+m[1]:0;if(!list&&!WEEKS.includes(w))return;
-  const after=list&&h.nextElementSibling?h.nextElementSibling:h,txt='Clases animadas con voz: un resumen corto y clases cortas, tema por tema';
-  after.insertAdjacentHTML('afterend',list?`<div class="card gt-entry"><span class="gt-cat">${CAT}</span><span><b>El gatito te explica cada semana</b><br><span class="mute small">${txt}</span><span class="gt-wk">${WEEKS.map(x=>`<button data-gatito="${x}">Semana ${x}</button>`).join('')}</span></span></div>`:`<button class="card gt-entry" data-gatito="${w}"><span class="gt-cat">${CAT}</span><span><b>El gatito te explica la semana ${w}</b><br><span class="mute small">${txt}</span></span></button>`)}
+  const after=list&&h.nextElementSibling?h.nextElementSibling:h;
+  after.insertAdjacentHTML('afterend',list?`<a class="card gt-entry" href="#videos" style="text-decoration:none"><span class="gt-cat">${pet().svg}</span><span><b>🎬 Videos de cada semana</b><br><span class="mute small">El Doctor Meow o el Dogtor te explican, con voz y dibujos: semanas ${WEEKS[0]} a ${WEEKS[WEEKS.length-1]}</span></span></a>`:`<button class="card gt-entry" data-gatito="${w}"><span class="gt-cat">${pet().svg}</span><span><b>El ${pet().n} te explica la semana ${w}</b><br><span class="mute small">Clases animadas con voz: un resumen corto y clases cortas, tema por tema</span></span></button>`)}
 document.addEventListener('click',e=>{const t=e.target.closest('[data-gatito]');if(t)start(+t.dataset.gatito)});
 const app=$('#app');if(app)new MutationObserver(entry).observe(app,{childList:true});entry();
 window.addEventListener('hashchange',()=>setTimeout(entry,50));

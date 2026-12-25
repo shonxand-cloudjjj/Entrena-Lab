@@ -1988,7 +1988,7 @@ function render(){try{if(!(RD.on&&location.hash==='#banco')&&!(RP.on&&location.h
   if(h==='examen'&&EX.fin)h='resultado';
   const hn={esquema:'repaso',hitos:'repaso',memorizar:'estudio',apartados:'estudio',gineco:'estudio',plan:'estudio',cronograma:'estudio',evaluaciones:'repaso'}[h]||h;document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+hn));
   const jump=h==='sin-anio';if(jump)h='anios';
-  const v={inicio:home,anios,repaso,simulacros:()=>simPage('sim'),turbos:()=>{TURX=true;return simPage('sim')},fcm:fcmPage,estudio,memorizar,apartados,gineco,plan,cronograma,evaluaciones,jugar,practicar,temas,paraexamen:paraExamen,esquema,hitos:hitosPage,banco,progreso,examen:examView,resultado:result}[h]||home;
+  const v={inicio:home,anios,repaso,simulacros:()=>simPage('sim'),turbos:()=>{TURX=true;return simPage('sim')},fcm:fcmPage,estudio,memorizar,apartados,gineco,plan,cronograma,evaluaciones,videos:()=>window.videosPage?window.videosPage():'<h1>🎬 Videos</h1><p class="empty">Cargando…</p>',jugar,practicar,temas,paraexamen:paraExamen,esquema,hitos:hitosPage,banco,progreso,examen:examView,resultado:result}[h]||home;
   $('#app').dataset.page=h;$('#app').innerHTML=v();navSync(h,hn);if(h==='inicio')try{peFoldHome()}catch(e){}if(h==='practicar')try{peFoldPractice()}catch(e){}try{if(INK.on){inkCur=null;inkSync()}}catch(e){}try{peRangeUpd()}catch(e){}
   if(h==='practicar')updAvail();
   if(jump)document.getElementById('sin-anio')?.scrollIntoView();
@@ -2930,7 +2930,7 @@ document.addEventListener('input',e=>{if(e.target.id==='mq'){MQ=e.target.value;c
 document.addEventListener('keydown',e=>{if(e.target.id==='mflip'&&(e.key==='Enter'||e.key===' ')){e.preventDefault();MFLIP=!MFLIP;render();$('#mflip')?.focus()}});
 /* ================= v52: menú, buscador, fuentes, lectura en voz alta, tiempos, ruleta ================= */
 /* ---------- Menú desplegable con orden editable ---------- */
-const NAVITEMS=[['practicar','✍️','Practicar'],['anios','📅','Por año'],['repaso','📚','Repaso'],['estudio','🧠','Estudio'],['jugar','🎡','Jugar'],['simulacros','⏱️','Simulacros'],['paraexamen','🎯','Para el examen'],['temas','🔥','Lo que más sale'],['banco','🗂️','Banco'],['progreso','📈','Progreso'],['plan','✅','Tareas de hoy'],['apartados','🔬','Apartados especiales']];
+const NAVITEMS=[['practicar','✍️','Practicar'],['anios','📅','Por año'],['repaso','📚','Repaso'],['videos','🎬','Videos'],['estudio','🧠','Estudio'],['jugar','🎡','Jugar'],['simulacros','⏱️','Simulacros'],['paraexamen','🎯','Para el examen'],['temas','🔥','Lo que más sale'],['banco','🗂️','Banco'],['progreso','📈','Progreso'],['plan','✅','Tareas de hoy'],['apartados','🔬','Apartados especiales']];
 const NAVPARENT={esquema:'repaso',gineco:'repaso',memorizar:'repaso',turbos:'simulacros',fcm:'simulacros'};
 const NAVDEF=NAVITEMS.map(x=>x[0]);
 let NAVORD=(()=>{try{const a=JSON.parse(localStorage.getItem('conarem-navord')||'null');if(Array.isArray(a)){const ok=a.filter(k=>NAVDEF.includes(k));return ok.concat(NAVDEF.filter(k=>!ok.includes(k)))}}catch(e){}return NAVDEF.slice()})();
