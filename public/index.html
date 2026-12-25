@@ -1403,7 +1403,7 @@ function rvBox(q){
 const SPK={rate:1};let RENDER_KEEP=false;
 const ABBR=[[/mg\/kg/gi,' miligramos por kilo'],[/mmHg/g,' milímetros de mercurio'],[/\bml\b|\bmL\b/g,' mililitros'],[/\bmg\b/g,' miligramos'],[/\bkg\b/g,' kilos'],[/\bcm\b/g,' centímetros'],[/≥/g,' mayor o igual a '],[/≤/g,' menor o igual a '],[/>/g,' mayor a '],[/</g,' menor a '],[/%/g,' por ciento'],[/\bx'/g,' por minuto'],[/\bvs\.?\b/g,' versus'],[/\bEj\.?\b/g,'por ejemplo'],[/·/g,', ']];
 function clean(t){t=String(t||'').replace(/<[^>]+>/g,' ').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&amp;/g,'&');ABBR.forEach(([r,v])=>t=t.replace(r,v));return t.replace(/\s+/g,' ').trim()}
-function esVoice(){try{const vs=speechSynthesis.getVoices();return vs.find(v=>/^es[-_](PY|AR|419|MX|US)/i.test(v.lang)&&/enhanced|premium|mejorad/i.test(v.name))||vs.find(v=>/^es[-_](PY|AR|419|MX|US)/i.test(v.lang))||vs.find(v=>/^es/i.test(v.lang))}catch(e){return null}}
+function esVoice(){try{const e=window.vozLectura&&window.vozLectura();if(e)return e;const vs=speechSynthesis.getVoices();return vs.find(v=>/^es[-_](PY|AR|419|MX|US)/i.test(v.lang)&&/enhanced|premium|mejorad/i.test(v.name))||vs.find(v=>/^es[-_](PY|AR|419|MX|US)/i.test(v.lang))||vs.find(v=>/^es/i.test(v.lang))}catch(e){return null}}
 function speak(text,btn){
   if(!('speechSynthesis' in window)){toast('Este navegador no permite leer en voz alta.');return}
   const synth=speechSynthesis;

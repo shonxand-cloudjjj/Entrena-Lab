@@ -229,6 +229,32 @@ const PETS={meow:{n:'Doctor Meow',voz:'Doctor Miau',svg:CAT,pitch:1.25,d:'El mic
  dog:{n:'Dogtor',voz:'Dogtor',svg:DOG,pitch:.85,d:'El perrito: alegre y compañero',ok:'¡Guau, qué bien! ¿Vamos por la próxima?',fin:'¡Terminaste la semana! Me gané un hueso.'}};
 let PET=PETS[lsGet('conarem-video-doc','meow')]?lsGet('conarem-video-doc','meow'):'meow';const pet=()=>PETS[PET];
 const petPick=()=>`<div class="gt-pets" role="group" aria-label="Quién explica">${Object.entries(PETS).map(([k,p])=>`<button data-pet="${k}" aria-pressed="${k===PET}"><span class="gt-cat">${p.svg}</span><span><b>${p.n}</b><small>${p.d}</small></span></button>`).join('')}</div>`;
+/* ---------- Voces: las que trae el aparato, de más natural a menos ---------- */
+const VZ={on:false,bad:new Set()},VW=()=>PET;
+const PAIS={AR:'Argentina',PY:'Paraguay',UY:'Uruguay',CL:'Chile',CO:'Colombia',PE:'Perú',VE:'Venezuela',BO:'Bolivia',EC:'Ecuador',MX:'México',US:'Estados Unidos',ES:'España',419:'Latinoamérica',CR:'Costa Rica',CU:'Cuba',DO:'Rep. Dominicana',GT:'Guatemala',HN:'Honduras',NI:'Nicaragua',PA:'Panamá',PR:'Puerto Rico',SV:'El Salvador'};
+const vCode=v=>((v.lang||'').split(/[-_]/).slice(1).find(x=>/^([A-Z]{2}|419)$/i.test(x))||'').toUpperCase();
+const vNat=v=>/natural|neural|premium|siri|network|wavenet|online/i.test(v.name+' '+v.voiceURI)?3:/enhanced|mejorad|google/i.test(v.name+' '+v.voiceURI)?2:/\b(eddy|flo|grandma|grandpa|abuel[ao]|reed|rocko|sandy|shelley)\b|espeak|compact/i.test(v.name+' '+v.voiceURI)?0:1;
+const vScore=v=>vNat(v)*10+({PY:6,AR:6,UY:6,419:5,US:5,MX:5,ES:1}[vCode(v)]??4)+(v.localService?.5:0);
+function voices(){try{const u=new Set();return speechSynthesis.getVoices().filter(v=>/^(es|spa)\b/i.test(v.lang)&&!u.has(v.voiceURI)&&u.add(v.voiceURI)).sort((a,b)=>vScore(b)-vScore(a)||a.name.localeCompare(b.name))}catch(e){return []}}
+const usable=v=>!VZ.bad.has(v.voiceURI)&&(v.localService||navigator.onLine!==false);
+function vozDe(q){const L=voices(),c=lsGet('conarem-voz-'+q,''),x=c&&L.find(v=>v.voiceURI===c);if(x&&usable(x))return x;
+  const A=L.filter(usable);if(q==='dog'&&!c&&A.length>1){const m=vozDe('meow'),t=A.filter(v=>v!==m&&vNat(v)===vNat(A[0]));if(t.length)return t[0]}return A[0]||L[0]||null}
+window.vozLectura=()=>vozDe('leer');
+const tono=()=>lsGet('conarem-voz-tono','natural')==='personaje'?PETS[PET].pitch:PET==='dog'?.95:1.05;
+const vName=v=>v.name.replace(/^(Microsoft|Google|Apple|Android)\s+/i,'').replace(/\s*Online\s*\(Natural\)/i,'').replace(/\s+-\s+.*$/,'').replace(/\s*\((Enhanced|Premium|Mejorada)\)/i,'').replace(/^es[-_]\w+[-_]x[-_](\w+)[-_](network|local)$/i,(m,a)=>'Voz '+a.toUpperCase());
+function vozPanel(){const L=voices(),q=VW(),c=lsGet('conarem-voz-'+q,''),cur=vozDe(q),tn=lsGet('conarem-voz-tono','natural');
+  return `<details class="card gt-vz" ${VZ.on?'open':''}><summary><b>🔊 Voz del ${esc(PETS[q].n)}</b> <span class="mute small">${cur?esc(vName(cur)):'sin voces en español'}</span></summary>
+  ${L.length?`<p class="small mute">Tocá una para escucharla y dejarla elegida. Las que dicen ✨ suelen sonar más naturales.</p><div class="gt-vl"><button data-voz="" aria-pressed="${!c}"><b>Automática</b><small>la más natural que encuentra</small></button>${L.map(v=>`<button data-voz="${esc(v.voiceURI)}" aria-pressed="${c===v.voiceURI}"><b>${vNat(v)>1?'✨ ':''}${esc(vName(v))}</b><small>${PAIS[vCode(v)]||'español'}${v.localService?'':' · con internet'}</small></button>`).join('')}</div>`:'<p class="small">Este aparato o navegador no ofrece voces en español. Las clases siguen con el texto en pantalla.</p>'}
+  <p class="small" style="font-weight:700;margin:14px 0 6px">Tono</p><div class="gt-wk"><button data-tono="natural" aria-pressed="${tn==='natural'}">Natural</button><button data-tono="personaje" aria-pressed="${tn!=='natural'}">De personaje</button></div>
+  ${cur?`<button class="btn" data-vlee="1">📖 Usar esta voz también para leer en voz alta</button>`:''}
+  <details class="gt-vh"><summary class="small">¿Suenan robóticas o hay pocas?</summary><p class="small">Las voces vienen del aparato, no de la app. Podés bajar mejores, gratis, y después volver a abrir la app:</p><ul class="small"><li><b>iPhone o iPad:</b> Ajustes, Accesibilidad, Contenido leído, Voces, Español. Bajá una «Mejorada» o «Premium». Algunas no aparecen en las páginas web.</li><li><b>Android:</b> en Ajustes buscá «texto a voz», abrí el motor de Google e instalá los datos de voz en español.</li><li><b>Computadora:</b> Microsoft Edge suele traer las más naturales en español.</li></ul></details></details>`}
+function probar(){hush();const v=vozDe(PET);if(!v)return;const u=new SpeechSynthesisUtterance(`¡Hola! Soy el ${PETS[PET].voz}. Así voy a explicarte las clases. ¿Te gusta cómo sueno?`);u.voice=v;u.lang=v.lang;u.rate=rate;u.pitch=tono();box._u=u;try{synth.speak(u)}catch(e){}}
+// true si el toque era del panel de voces
+function vozClick(e,redraw){const b=e.target.closest('[data-voz],[data-tono],[data-vlee]');if(!b)return false;const d=b.dataset,sel=d.voz!==undefined?`[data-voz="${CSS.escape(d.voz)}"]`:d.tono?`[data-tono="${d.tono}"]`:'[data-vlee]',top=b.closest('details').querySelector('.gt-vl')?.scrollTop||0;VZ.on=true;
+  if(d.vlee){const v=vozDe(PET);if(v)lsSet('conarem-voz-leer',v.voiceURI);b.textContent='✅ Listo: la lectura también usa esta voz';return true}
+  if(d.voz!==undefined){lsSet('conarem-voz-'+PET,d.voz);VZ.bad.delete(d.voz)}else lsSet('conarem-voz-tono',d.tono);
+  redraw();const n=document.querySelector((box.classList.contains('on')?'#gatito ':'#app ')+sel);if(n){const l=n.closest('.gt-vl');if(l)l.scrollTop=top;n.focus({preventScroll:true})}probar();return true}
+document.addEventListener('toggle',e=>{if(e.target.classList?.contains('gt-vz'))VZ.on=e.target.open},true);
 const greet=(t,n)=>t.replace(/^¡Hola!/,`¡Hola! Soy el ${n}.`);
 
 /* ---------- Estilo ---------- */
@@ -258,6 +284,7 @@ const css=document.createElement('style');css.textContent=`
 .gt-time{list-style:none;margin:0;padding:0 0 0 9px}.gt-time li{position:relative;border-left:4px solid #6f97de;padding:0 0 14px 20px;animation:gtpop .45s both;font-size:clamp(15px,1.7vw,18px);line-height:1.25}.gt-time li:last-child{padding-bottom:0;border-color:transparent}.gt-time li:before{content:"";position:absolute;left:-11px;top:2px;width:18px;height:18px;border-radius:50%;background:#1d3f86;border:3px solid #cfe0ff;box-sizing:border-box}.gt-time b{display:block;color:light-dark(#1d3f86,#a8c4ff)}
 .gt-bars{display:flex;flex-direction:column;gap:13px;font-size:clamp(15px,1.7vw,18px)}.gt-bars div{display:grid;grid-template-columns:minmax(74px,26%) 1fr minmax(58px,auto);gap:10px;align-items:center;line-height:1.15}.gt-bars span{height:28px;border-radius:9px;background:color-mix(in srgb,var(--ink) 8%,transparent);overflow:hidden}.gt-bars i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#4f86dd,#1d3f86);animation:gtgrow .9s both;transform-origin:left}.gt-bars em{font-style:normal;font-weight:800;color:light-dark(#1d3f86,#a8c4ff)}
 @keyframes gtgrow{from{transform:scaleX(0)}}.gt-breath{animation:gtbreath 1.500s infinite ease-in-out alternate;transform-origin:190px 170px}@keyframes gtbreath{to{transform:scale(1.012,1.030)}}
+.gt-vz{margin:0 0 16px}.gt-vz summary{cursor:pointer;min-height:32px;align-content:center}.gt-vl{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;max-height:300px;overflow:auto;padding:3px}.gt-vl button{text-align:left;font:inherit;color:inherit;cursor:pointer;border:1px solid var(--line);background:light-dark(#fff,#1d181c);border-radius:12px;padding:9px 12px;min-height:52px;overflow-wrap:anywhere}.gt-vl button b,.gt-vl button small{display:block}.gt-vl button small{opacity:.75}.gt-vl button[aria-pressed=true]{outline:3px solid var(--brandbg);outline-offset:-1px}.gt-vz .gt-wk button{font:inherit;font-weight:700;color:inherit;cursor:pointer}.gt-vh{margin-top:12px}
 .gt-wk{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}.gt-wk button{border:1px solid var(--line);background:light-dark(#fff,#1d181c);border-radius:22px;min-height:44px;padding:0 16px;font-weight:700}.gt-wk button[aria-pressed=true]{background:var(--brandbg);color:#fff!important}
 .gt-pets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 16px;max-width:860px}.gt-pets button{display:flex;align-items:center;gap:14px;text-align:left;font:inherit;color:inherit;cursor:pointer;background:light-dark(#fff,#1d181c);border:2px solid color-mix(in srgb,var(--ink) 18%,transparent);border-radius:18px;padding:12px 14px;line-height:1.25}.gt-pets button[aria-pressed=true]{border-color:var(--brand);box-shadow:0 0 0 2px var(--brand) inset}.gt-pets .gt-cat{width:clamp(66px,12vw,104px)}.gt-pets b{font-size:19px;display:block}.gt-pets small{color:var(--mute);font-size:14px;display:block;margin-top:2px}
 .gt-vw{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}.gt-vt{display:block;font-size:19px}.gt-vw .prog{margin:10px 0 12px;background:color-mix(in srgb,var(--ink) 14%,transparent)!important}.gt-vw .gt-wk{margin:0}.gt-vw .gt-wk button{font:inherit;font-weight:700;color:inherit;cursor:pointer}.gt-vw .gt-wk .gt-go{background:var(--brandbg);color:#fff!important}
@@ -282,14 +309,14 @@ const RATES=[1,1.25,1.5,.8];
 let W=0,C=[],ci=0,si=0,li=0,play=false,tok=0,tm=null,wake=null,muted=lsGet('conarem-gatito-voz','si')==='no',rate=+lsGet('conarem-gatito-vel','1')||1,pushed=false;
 const box=document.createElement('div');box.id='gatito';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-label','Video de la semana');document.body.appendChild(box);
 const synth=window.speechSynthesis;
-function voice(){try{const v=synth.getVoices(),r=/^es[-_](PY|AR|419|MX|US)/i;return v.find(x=>r.test(x.lang)&&/enhanced|premium|mejorad|natural/i.test(x.name))||v.find(x=>r.test(x.lang))||v.find(x=>/^es/i.test(x.lang))}catch(e){return null}}
+const voice=()=>vozDe(PET);
 function hush(){tok++;clearTimeout(tm);try{synth.cancel()}catch(e){};box.classList.remove('gt-on')}
 async function keepOn(v){try{if(v&&!wake&&navigator.wakeLock)wake=await navigator.wakeLock.request('screen');else if(!v&&wake){wake.release();wake=null}}catch(e){wake=null}}
 function speak(text,done){const my=++tok,est=(900+text.length*68)/rate;let fin=false;const end=()=>{if(fin||my!==tok)return;fin=true;clearTimeout(tm);box.classList.remove('gt-on');tm=setTimeout(()=>{if(my===tok)done()},260)};
   box.classList.add('gt-on');clearTimeout(tm);
   if(muted||!synth){tm=setTimeout(end,est);return}
-  let began=false;const u=new SpeechSynthesisUtterance(text),v=voice();if(v)u.voice=v;u.lang=v?v.lang:'es-ES';u.rate=rate;u.pitch=pet().pitch;
-  u.onstart=()=>{if(my!==tok)return;began=true;clearTimeout(tm);tm=setTimeout(end,est*2.2+4000)};u.onend=end;u.onerror=()=>{if(my!==tok||fin)return;clearTimeout(tm);tm=setTimeout(end,est)};
+  let began=false;const u=new SpeechSynthesisUtterance(text),v=voice();if(v)u.voice=v;u.lang=v?v.lang:'es-ES';u.rate=rate;u.pitch=tono();
+  u.onstart=()=>{if(my!==tok)return;began=true;clearTimeout(tm);tm=setTimeout(end,est*2.2+4000)};u.onend=end;u.onerror=e=>{if(my!==tok||fin)return;clearTimeout(tm);if(v&&!began&&!/interrupted|canceled|not-allowed/.test(e.error||'')&&!VZ.bad.has(v.voiceURI)&&voices().some(x=>x!==v&&usable(x))){VZ.bad.add(v.voiceURI);speak(text,done);return}tm=setTimeout(end,est)};
   box._u=u;// evita que el navegador descarte la frase
   // Si el aparato no arranca la voz, la clase sigue con el texto.
   tm=setTimeout(()=>{if(!began&&my===tok)tm=setTimeout(end,est)},2500);
@@ -299,7 +326,7 @@ const NUM={uno:1,dos:2,tres:3,cuatro:4,cinco:5,seis:6};
 const cap=t=>t.replace(/\bh C G\b/g,'hCG').replace(/\bI g ([AGME])\b/g,'Ig$1').replace(/\bT H uno\b/g,'Th1').replace(/\bT H dos\b/g,'Th2').replace(/\b([A-Z]) (?=[A-Z]\b)/g,'$1').replace(/\ba ve efe\b/g,'aVF').replace(/\ba ve ele\b/g,'aVL').replace(/\bve (uno|dos|tres|cuatro|cinco|seis)\b/gi,(m,n)=>'V'+NUM[n]).replace(/punto jota/g,'punto J');
 function menu(){hush();play=false;keepOn(false);const s=seen(),R=C[0];
   box.innerHTML=`<div class="gt-top"><b>Semana ${W} con el ${pet().n}</b><button class="gt-ic" data-g="close" aria-label="Cerrar">${IC.x}</button></div><div class="gt-main"><div class="gt-menu"><div class="gt-hero"><div class="gt-cat">${pet().svg}</div><div><h2>¿Qué vemos hoy?</h2><p class="mute">Mirá primero el resumen y después las clases que más te cuesten. Se escucha con la voz de tu aparato: subí el volumen.</p></div></div>
-  ${petPick()}${WEEKS.length>1?`<div class="gt-wk" role="group" aria-label="Elegir semana">${WEEKS.map(w=>`<button data-w="${w}" aria-pressed="${w===W}">Semana ${w}</button>`).join('')}</div>`:''}
+  ${petPick()}${vozPanel()}${WEEKS.length>1?`<div class="gt-wk" role="group" aria-label="Elegir semana">${WEEKS.map(w=>`<button data-w="${w}" aria-pressed="${w===W}">Semana ${w}</button>`).join('')}</div>`:''}
   <button class="gt-res" data-c="0"><b>▶ Resumen de la semana ${s[W+'-0']?'✓':''}</b><span>En un par de minutos, con lo que más toman</span></button>
   <h3 style="margin:22px 0 0">Clases por tema</h3><div class="gt-list">${C.slice(1).map((c,i)=>{const w=c.sc.reduce((a,x)=>a+x.l.reduce((b,y)=>b+y.say.split(' ').length,0),0);return `<button data-c="${i+1}"><em>${c.e}</em><span><b>${esc(c.t)}</b><small>${Math.max(1,Math.round(w/135))} min${s[W+'-'+(i+1)]?' · ✓ vista':''}</small></span></button>`}).join('')}</div></div></div>`;
   $('[data-c]',box).focus({preventScroll:true})}
@@ -325,7 +352,7 @@ function setPet(k){if(!PETS[k])return;PET=k;lsSet('conarem-video-doc',k)}
 const TX={},load=w=>TX[w]?Promise.resolve(TX[w]):fetch(`gatito/s${w}.txt`).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>TX[w]=parse(t));
 function start(w,sw,ci){load(w).then(c=>{C=c;W=w;box.classList.add('on');document.documentElement.style.overflow='hidden';if(!sw)try{history.pushState({gatito:1},'',location.href);pushed=true}catch(e){}if(ci!==undefined){open(ci);return}menu();const mn=$('.gt-main',box);if(mn)mn.scrollTop=0}).catch(()=>alert('No se pudo abrir la clase. Probá de nuevo con internet.'))}
 window.addEventListener('popstate',()=>{if(box.classList.contains('on')){pushed=false;close()}});
-box.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;e.stopPropagation();const d=t.dataset;
+box.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;e.stopPropagation();if(vozClick(e,()=>{const m=$('.gt-main',box),y=m?m.scrollTop:0;menu();$('.gt-main',box).scrollTop=y}))return;const d=t.dataset;
   if(d.pet){setPet(d.pet);menu();return}
   if(d.w){if(+d.w!==W)start(+d.w,true);return}
   if(d.c!==undefined){delete box.dataset.end;hush();open(+d.c);return}if(d.d!==undefined){delete box.dataset.end;hush();si=+d.d;scene();return}
@@ -339,13 +366,14 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden&&play&&box.
 
 /* ---------- Apartado Videos ---------- */
 const MAT=w=>[['🔪','Cirugía'],['🫀','Medicina Interna'],['👶','Pediatría'],['🤰','Ginecobstetricia']][w%4];
-window.videosPage=()=>{const s=seen();return `<h1>🎬 Videos</h1><p class="mute" style="max-width:64ch">Clases animadas con voz, con lo que ya salió en los exámenes. Elegí quién te explica.</p>${petPick()}
+window.videosPage=()=>{const s=seen();return `<h1>🎬 Videos</h1><p class="mute" style="max-width:64ch">Clases animadas con voz, con lo que ya salió en los exámenes. Elegí quién te explica.</p>${petPick()}${vozPanel()}
   <div class="gt-vw">${WEEKS.map(w=>{const[e,m]=MAT(w),c=TX[w],n=c?c.length-1:0,v=c?c.slice(1).filter((x,i)=>s[w+'-'+(i+1)]).length:0;return `<div class="card"><b class="gt-vt">${e} Semana ${w}</b><span class="mute small">${m}${n?` · ${n} clases${v?` · viste ${v}`:''}`:''}</span><div class="prog"><i style="width:${n?v/n*100:0}%"></i></div><div class="gt-wk"><button class="gt-go" data-vid="${w}|0">▶ Resumen${s[w+'-0']?' ✓':''}</button><button data-vid="${w}">Clases por tema</button></div></div>`}).join('')}</div>`};
 function repaint(){if(location.hash==='#videos'){const a=$('#app');if(a)a.innerHTML=window.videosPage()}}
 const preload=()=>{if(location.hash==='#videos'&&WEEKS.some(w=>!TX[w]))Promise.all(WEEKS.map(w=>load(w).catch(()=>{}))).then(repaint)};
-document.addEventListener('click',e=>{const p=e.target.closest('#app [data-pet]');if(p){setPet(p.dataset.pet);repaint();$(`#app [data-pet="${PET}"]`)?.focus({preventScroll:true});return}
+document.addEventListener('click',e=>{if(e.target.closest('#app')&&vozClick(e,repaint))return;const p=e.target.closest('#app [data-pet]');if(p){setPet(p.dataset.pet);repaint();$(`#app [data-pet="${PET}"]`)?.focus({preventScroll:true});return}
   const v=e.target.closest('[data-vid]');if(v){const[w,c]=v.dataset.vid.split('|');start(+w,false,c===undefined?undefined:+c)}});
-window.addEventListener('hashchange',preload);preload();repaint();
+try{let vt;synth&&synth.addEventListener('voiceschanged',()=>{clearTimeout(vt);vt=setTimeout(()=>{if(box.classList.contains('on')){if($('.gt-menu',box)&&!$('.gt-vz',box)?.open)menu()}else repaint()},200)});voices()}catch(e){}
+window.addEventListener('hashchange',()=>{if(!box.classList.contains('on')&&box._u&&!play){try{if(synth.speaking)synth.cancel()}catch(e){}}preload()});preload();repaint();
 
 /* ---------- Entradas desde Repaso ---------- */
 function entry(){if(location.hash!=='#repaso')return;const app=$('#app');if(!app||app.querySelector('.gt-entry'))return;const h=app.querySelector('h1');if(!h)return;
