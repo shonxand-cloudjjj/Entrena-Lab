@@ -1,0 +1,992 @@
+# R | Ginecología y Obstetricia: lo que más sale
+== ¡Hola! | ["steps", ["Anatomía materna: 100 %", "Infecciones ginecológicas: 89 %", "Síndrome de ovarios poliquísticos e hiperandrogenismo: 89 %", "Cáncer cervicouterino: 89 %", "Endometriosis: 78 %", "Incontinencia urinaria: 78 %"]]
+¡Hola! Hoy vemos los 20 temas de Ginecología y Obstetricia que más se repiten en la CONAREM. ~ 20 temas
+El porcentaje dice en cuántos años salió cada tema, de 2018 a 2026. Cien por ciento quiere decir que salió todos los años. ~ 100 % = todos los años
+Es una guía de lo que ya pasó: ayuda a elegir qué estudiar primero, pero no asegura qué van a tomar este año. ~ Guía, no garantía
+== El ranking | ["rank", [["Anatomía materna", "100", "100 %"], ["Infecciones ginecológicas", "89", "89 %"], ["Síndrome de ovarios poliquísticos e hiperandrogenismo", "89", "89 %"], ["Cáncer cervicouterino", "89", "89 %"], ["Endometriosis", "78", "78 %"], ["Incontinencia urinaria", "78", "78 %"]]]
+El único que salió todos los años es Anatomía materna. ~ Primero esto
+== También salen seguido | ["rank", [["Pérdida del embarazo en el primer y segundo trimestre", "78", "78 %"], ["Menopausia y la mujer madura", "78", "78 %"], ["Amenorrea", "78", "78 %"], ["Cáncer endometrial", "78", "78 %"], ["Cáncer vulvar", "78", "78 %"]]]
+Estos vienen después: también salieron muchas veces. ~ Del 7 al 11
+== Y además | ["rank", [["Emergencia obstétrica", "67", "67 %"], ["Sangrado uterino anormal", "67", "67 %"], ["Enfermedad trofoblástica gestacional", "67", "67 %"], ["Implantación y desarrollo placentario", "67", "67 %"], ["Fisiología materna", "67", "67 %"]]]
+Y estos completan la lista. ~ Del 12 al 16
+== Los últimos | ["rank", [["Embarazo ectópico", "67", "67 %"], ["Hemorragia posparto", "67", "67 %"], ["Dolor pélvico", "67", "67 %"], ["Lesiones preinvasivas del tracto anogenital inferior", "67", "67 %"]]]
+Y estos completan la lista. ~ Del 17 al 20
+== ¡Listo! | ["steps", ["Mirá la clase del tema", "Pensá la respuesta antes de escucharla", "Hacé las preguntas en la app"]]
+Ahora elegí un tema y lo vemos en detalle. ~ 20 clases
+
+# 🤰 | Anatomía materna
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Músculos", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Anatomía materna, de Ginecología y Obstetricia. Salió en todos los exámenes de 2018 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
+== Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
+Salió los nueve años seguidos, sin faltar ninguno. ~ 9 de 9 años
+Y antes también lo habían tomado en 2006, 2007, 2010 y 2013. ~ Antes: 2006, 2007, 2010 y 2013
+En tu banco hay 22 preguntas de la CONAREM sobre este tema. ~ 22 preguntas para practicar
+== Qué preguntan más | ["steps", ["Irrigación sanguínea pélvica", "Diafragma Pélvico", "Ligamentos", "Ovarios", "Trompas de Falopio"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Irrigación sanguínea pélvica
+== Músculos | ["cards",[["Elevador del ano","pubococcígeo, puborrectal, iliococcígeo"],["+ Coccígeo","= diafragma pélvico"],["Esfínter urogenital","uretral, uretrovaginal, compresor"]]]
+El diafragma pélvico es el elevador del ano más el coccígeo. ~ Diafragma pélvico: elevador del ano + coccígeo
+El elevador tiene tres partes: pubococcígeo, puborrectal e iliococcígeo. ~ Pubococcígeo, puborrectal, iliococcígeo ~ Conarem Sub 2023 y 2025
+El esfínter urogenital también son tres: uretral, uretrovaginal y compresor de la uretra. ~ Uretral + uretrovaginal + compresor de la uretra ~ Conarem Sub 2024
+El cuerpo perineal es lo que se corta en la episiotomía. ~ Episiotomía: corta el cuerpo perineal
+== Los ligamentos | ["cards",[["Redondo","del útero al labio mayor"],["Uteroovárico","del ovario al útero"],["Infundibulopélvico","del ovario a la pared pélvica"],["Cardinal y uterosacro","sostienen"]]]
+El redondo termina en el labio mayor. ~ Redondo: labio mayor
+El uteroovárico une el polo del ovario al útero. ~ Uteroovárico: ovario–útero ~ Conarem 2018
+El infundibulopélvico es el suspensorio del ovario: peritoneo de la fimbria a la pared pélvica. ~ Infundibulopélvico: suspensorio del ovario ~ Conarem 2021 y Sub 2022
+== Las arterias | ["steps",["Uterina (de la ilíaca interna)","Arqueadas","Radiales","Basales: capa basal","Espirales: capa funcional"]]
+La sangre va de la uterina a las arqueadas, de ahí a las radiales, y al final se divide. ~ Uterina → arqueadas → radiales → basales y espirales
+Las espirales irrigan la capa funcional, la que se cae en la menstruación. ~ Espirales: capa funcional, menstruación ~ Conarem 2019, 2020 y 2021
+== El conjunto | ["uterus","anat"]
+El útero es como una pera: arriba el cuerpo, abajo el cuello, y en el medio, el istmo. ~ Cuerpo + istmo + cérvix
+En el embarazo crece por hipertrofia, no por hiperplasia. Esa es la trampa. ~ Crece por hipertrofia muscular ~ FCM-UNA 2022
+De la trompa: intersticial, istmo, ampolla e infundíbulo. La más larga es la ampolla. ~ La ampolla es la más larga ~ Conarem 2026
+== Lo que tomaron: irrigación sanguínea pélvica | ["anios", [2019, 2020, 2021]]
+Irrigación sanguínea pélvica: durante el embarazo, la vasculatura uterina, proveniente sobre todo de las arterias uterina y ovárica, experimenta una marcada hipertrofia.
+En su trayecto, la arteria uterina emite las arterias arqueadas.
+Las arterias espirales enroscadas irrigan la capa funcional. ~ Lo tomaron en el examen ~ Conarem 2019, 2020 y 2021
+La irrigación de la pelvis proviene sobre todo de ramas de arteria ilíaca interna.
+== Lo que tomaron: diafragma Pélvico | ["anios", [2025]]
+Diafragma Pélvico: está compuesto por los músculos coccígeos y el elevador del ano.
+El elevador del ano contiene los músculos pubococcígeo, puborrectal e iliococcígeo. ~ Lo tomaron en el examen ~ Conarem Sub 2023, Conarem 2025
+El músculo pubococcígeo también se conoce como músculo pubovisceral y se subdivide con base en puntos de inserción y función.
+El parto vaginal puede dañar el músculo elevador del ano o su inervación.
+== Lo que tomaron: ligamentos | ["anios", [2021]]
+Ligamentos: Varios ligamentos se extienden desde la superficie uterina hasta las paredes laterales de la pelvis e incluyen los ligamentos redondos, anchos, cardinales y uterosacros.
+El ligamento redondo se origina un poco por debajo y por delante del origen de las trompas de Falopio y termina en la parte superior del labio mayor ipsilateral.
+Los ligamentos anchos son dos estructuras con forma de alas que se extienden desde los bordes uterinos laterales a las paredes laterales de la pelvis.
+El peritoneo que se extiende debajo del extremo fimbriado de la trompa de Falopio hacia la pared pélvica forma el ligamento infundibulopélvico, que también es el ligamento suspensorio del ovario. ~ Lo tomaron en el examen ~ Conarem 2021, Conarem Sub 2022
+== Lo que tomaron: ovarios | ["anios", [2018]]
+Ovarios: cada ovario casi siempre descansa en la fosa ovárica, que es una ligera depresión entre los vasos ilíacos externos e internos.
+El ligamento ovárico, también llamado ligamento uteroovárico, se origina en la parte posterolateral del cuerno uterino y se extiende al polo uterino del ovario. ~ Lo tomaron en el examen ~ Conarem 2018
+El ovario consiste en una corteza externa y una médula interna.
+Las fibras sensitivas aferentes siguen a la arteria ovárica e ingresan a la médula espinal en el nivel T10.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2025.", "La conformación del diafragma pélvico está dada por el elevador del ano acompañado por:"]]
+La respuesta es: Músculo coccígeo. ~ Músculo coccígeo ~ Conarem 2025
+El cursillo lo explica así. Diafragma Pélvico: está compuesto por los músculos coccígeos y el elevador del ano.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2024.", "La linfa de las estructuras de la vulva y el perineo, drenan en los grupos ganglionares:"]]
+La respuesta es: Inguinales. ~ Inguinales ~ Conarem 2024
+El cursillo lo explica así. Los linfáticos del tercio inferior, junto con los de la vulva, drenan sobre todo en los ganglios linfáticos inguinales.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2022.", "El ligamento infundíbulo pélvico es:"]]
+La respuesta es: El peritoneo que se extiende bajo la fimbria de la trompa de Falopio hacia la pared pélvica. ~ El peritoneo que se extiende bajo la fimbria de la trompa de Falopio hacia la pared pélvica ~ Conarem 2022
+El cursillo lo explica así. El peritoneo que se extiende debajo del extremo fimbriado de la trompa de Falopio hacia la pared pélvica forma el ligamento infundibulopélvico, que también es el ligamento suspensorio del ovario.
+
+# 🦠 | Infecciones ginecológicas
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Tratar", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Infecciones ginecológicas, de Ginecología y Obstetricia. Salió en el 89 % de los años, de 2018 a 2026. ~ Salió: 89 % de los años
+Para ubicarnos, esto dice el cursillo. Flora vaginal normal: la flora vaginal normal de una mujer asintomática en edad de reproducción consiste en múltiples especies aerobias y anaerobias.
+== Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 8: 2018, 2019, 2020, 2021, 2023, 2024, 2025 y 2026. ~ 8 de 9 años
+Y antes también lo habían tomado en 2007, 2008, 2009 y 2013. ~ Antes: 2007, 2008, 2009 y 2013
+En tu banco hay 28 preguntas de la CONAREM sobre este tema. ~ 28 preguntas para practicar
+== Qué preguntan más | ["steps", ["Linfogranuloma venéreo", "Vaginosis bacteriana", "Infección por el virus del herpes simple", "Sífilis", "Tricomonosis"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Linfogranuloma venéreo
+== Tratar | ["scale",[["ok","Vaginosis","metronidazol 500 c/12 h × 7 días"],["ok","Tricomonas","metronidazol; tratar a la pareja"],["ok","Cándida","fluconazol 150 mg única"]]]
+La vaginosis se trata con metronidazol durante siete días. ~ Metronidazol 500 mg × 7 días ~ Conarem 2019
+Clindamicina en crema debilita el látex: sin preservativo cinco días. ~ Clindamicina crema: látex 5 días ~ Conarem Sub 2026
+Solo en tricomonas se trata a la pareja siempre. ~ Pareja: tricomonas
+En la embarazada con cándida, óvulos, no pastilla. ~ Embarazo: azol tópico 7 días
+== La flora sana | ["steps",["Estrógeno","Glucógeno en la pared","Lactobacilos","Ácido láctico","pH 4–4,5"]]
+Los lactobacilos hacen ácido, y el ácido protege. ~ Lactobacillus: ácido láctico ~ Conarem Sub 2023
+Si faltan los que hacen peróxido, sube el p H. ~ ↓ lactobacilos: ↑ pH ~ Conarem 2025
+== Herpes | ["steps",["Entra por la piel","Sube por el nervio","Duerme en el ganglio","Baja y vuelve a salir"]]
+El virus del herpes queda escondido en el ganglio del nervio, y por eso vuelve. ~ Latente en el ganglio dorsal ~ Conarem Sub 2024
+En las jóvenes, hoy el tipo uno es la causa más común. ~ HSV-1: más común en jóvenes ~ Conarem Sub 2026
+La persona puede contagiar aunque en ese momento no tenga lesiones. ~ Excreción asintomática
+Aciclovir siete a diez días. Si repite mucho, todos los días. ~ Aciclovir; supresión si ≥6 por año
+== Sífilis | ["time",[["3 semanas","chancro"],["2 meses","palmas y plantas"],["Años","aorta, cerebro"]]]
+El chancro de la sífilis es una sola úlcera, que no duele y tiene el borde duro. ~ Primaria ~ Conarem 2023
+V D R L busca y sigue. F T A confirma. ~ VDRL/RPR: tamizaje · FTA-ABS: confirma
+Se cura con penicilina benzatínica, dos millones cuatrocientas mil unidades. ~ Benzatínica 2,4 MU
+== Lo que tomaron: linfogranuloma venéreo | ["anios", [2020, 2023]]
+Linfogranuloma venéreo: esta enfermedad genital ulcerosa se produce por los serotipos L1, L2 y L3 de C. trachomatis.
+A ambos lados del ligamento inguinal pueden confluir ganglios linfáticos dolorosos, lo cual crea un ¨signo del surco¨. ~ Lo tomaron en el examen ~ Conarem 2020 y 2023
+A continuación los ganglios se pueden romper y derivar a fístulas con drenaje crónico.
+El malestar general, la fiebre y las artralgias también pueden ser comórbidos.
+== Lo que tomaron: vaginosis bacteriana | ["anios", [2018, 2019, 2025]]
+Vaginosis bacteriana: ésta también se relaciona con una reducción importante de especies de Lactobacillus normales. ~ Lo tomaron en el examen ~ Conarem 2025
+La vaginosis bacteriana es la causa más frecuente de secreción vaginal en mujeres en etapa reproductiva.
+Los regímenes de tratamiento con un solo fármaco comprenden: metronidazol 500 mg VO 2 veces al día por 7 días, gel de metronidazol 1 aplicador por vía intravaginal 1 vez al día por 5 días, crema de clindamicina 1 aplicador por vía intravaginal por 7 días. ~ Lo tomaron en el examen ~ Conarem 2019
+La crema y los óvulos de clindamicina tienen una base oleosa y debilitan los condones y los diafragmas de caucho durante 5 días después de su uso. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+== Lo que tomaron: infección por el virus del herpes simple | ["anios", [2024]]
+Infección por el virus del herpes simple: tras cruzar la barrera epitelial, el virus penetra en las terminaciones de nervios sensitivos y es transportado por un mecanismo retrógrado por los axones hasta el ganglio de la raíz dorsal, en donde permanece en estado latente durante toda la vida. ~ Lo tomaron en el examen ~ Conarem Sub 2024
+El HSV-1 es la causa predominante de lesiones orales y a menudo se adquiere durante la niñez.
+Si la persona no tiene anticuerpos, la tasa de afectación en la paciente expuesta se acerca a 70%. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+El estándar previo para diagnosticar herpes genital era el cultivo de células. ~ Lo tomaron en el examen ~ Conarem 2024
+== Lo que tomaron: sífilis | ["anios", [2023]]
+Sífilis: la sífilis es una enfermedad de transmisión sexual causada por la espiroqueta Treponema pallidum.
+De éstas, las sífilis primaria y secundaria representan infección incidente.
+En forma clásica, es una úlcera no dolorosa aislada que tiene bordes redondeados y elevados y una base no infectada. ~ Lo tomaron en el examen ~ Conarem 2023
+Debido a que la sífilis es una infección sistémica, puede haber otras manifestaciones como fiebre o malestar general.
+== Pregunta de examen 1 | ["caso", ["📝", "Una mujer de 24 años con cervicitis mucopurulenta tiene diagnóstico confirmado de infección gonocócica no complicada.", "¿Cuál es el esquema terapéutico recomendado?"]]
+La respuesta es: Ceftriaxona 250 mg IM más azitromicina 1 g VO dosis única. ~ Ceftriaxona 250 mg IM más azitromicina 1 g VO dosis única ~ Conarem 2026
+El cursillo lo explica así. Tratamiento con dosis única de la infección gonocócica no complicada, de cuello uterino, uretra o recto, régimen recomendado Ceftriaxona, 250 mg vía IM y además Azitromicina, 1 g VO una vez.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2026.", "Después de la terapia de infección por Chlamydia en mujeres, las pruebas se repiten hasta:"]]
+La respuesta es: Los 12 meses después del tratamiento. ~ Los 12 meses después del tratamiento ~ Conarem 2026
+El cursillo lo explica así. Después de la terapia, las pruebas se repiten a los tres meses o en la siguiente oportunidad hasta 12 meses después del tratamiento.
+== Pregunta de examen 3 | ["caso", ["📝", "El virus Zika es de transmisión sexual.", "¿Hasta cuántos meses puede permanecer el virus en el semen, luego de la aparición de los síntomas?"]]
+La respuesta es: 6 meses. ~ 6 meses ~ Conarem 2021
+El cursillo lo explica así. Las evidencias publicadas han mostrado que se ha detectado el virus de Zika en el semen hasta 6 meses después de la aparición de los síntomas.
+
+# 🥚 | Síndrome de ovarios poliquísticos e hiperandrogenismo
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "¿Tiene mamas? ¿Tiene útero?", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Síndrome de ovarios poliquísticos e hiperandrogenismo, de Ginecología y Obstetricia. Salió en el 89 % de los años, de 2018 a 2026. ~ Salió: 89 % de los años
+== Cuándo salió | ["anios", [2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 8: 2018, 2019, 2021, 2022, 2023, 2024, 2025 y 2026. ~ 8 de 9 años
+Y antes también lo habían tomado en 2007, 2009, 2010 y 2012. ~ Antes: 2007, 2009, 2010 y 2012
+En tu banco hay 20 preguntas de la CONAREM sobre este tema. ~ 20 preguntas para practicar
+== Qué preguntan más | ["steps", ["Fisiopatología", "Signos y síntomas", "Síndrome de ovarios poliquísticos e hiperandrogenismo", "Útero bicorne", "Anomalías de la diferenciación sexual con cariotipo 46,XY"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Fisiopatología
+== ¿Tiene mamas? ¿Tiene útero? | ["scale",[["bad","Mamas no, útero sí","Turner, Kallmann"],["warn","Mamas sí, útero no","Rokitansky o insensibilidad"],["warn","Las dos sí","himen, poliquístico"]]]
+Mamas dicen que hay estrógeno. Útero dice que no hubo antimülleriana. ~ Mamas = estrógeno · Útero = sin AMH
+Sin útero y cuarenta y seis X X, con vello: Rokitansky. ~ Rokitansky: 46,XX, vello normal
+Sin útero, X Y y sin vello: insensibilidad a andrógenos. ~ Insensibilidad: 46,XY ~ Conarem 2018
+== Por qué | ["steps",["GnRH rápida","Sube LH más que FSH","La teca hace andrógenos","Insulina alta: más andrógenos","Hígado: menos SHBG","Más testosterona libre"]]
+L H más que F S H. ~ ↑ LH/FSH ~ Conarem 2021
+Como no ovula, le falta progesterona. ~ Progesterona baja ~ Conarem 2022
+Se cae el pelo por la cinco alfa reductasa. ~ Alopecia: 5α-reductasa ~ Conarem 2023
+== Dos de tres | ["cards",[["📅","No ovula o poco"],["🧔","Vello, acné, testosterona"],["🔍","Muchos folículos en la eco"]]]
+Rotterdam: dos de tres, y descartar lo demás. ~ Rotterdam: 2 de 3 ~ Conarem Sub 2025
+En la adolescente la ecografía no vale. ~ Adolescente: sin criterio ecográfico
+== Pérdidas repetidas | ["scale",[["warn","Coagulación","antifosfolípidos"],["warn","Útero","tabique"],["warn","Genes","cariotipo de los dos"]]]
+Anticoagulante lúpico, anticardiolipina y anti beta dos. ~ Antifosfolípidos ~ Conarem 2020
+Tabicado pierde más que bicorne. Se corta por histeroscopia. ~ Tabicado: histeroscopia
+El útero bicorne, en casos elegidos, se repara con la operación de Strassman. ~ Strassman ~ Conarem 2022
+== Lo que tomaron: fisiopatología | ["anios", [2019, 2021, 2024]]
+Síndrome de ovarios poliquísticos e hiperandrogenismo. Fisiopatología: la anovulación en las mujeres con SOP se caracteriza por la secreción inapropiada de gonadotropinas.
+De manera específica, las alteraciones en las pulsaciones de la hormona liberadora de gonadotropinas provocan mayor producción de hormona luteinizante (LH) que de hormona foliculoestimulante (FSH). ~ Lo tomaron en el examen ~ Conarem 2021
+La relación entre LH:FSH aumenta a más de 2:1 en cerca del 60% de las pacientes.
+En las mujeres con SOP, la concentración de globulina transportadora de hormonas sexuales es reducida, esta glucoproteína que se produce en el hígado fija la mayor parte de los esteroides sexuales. ~ Lo tomaron en el examen ~ Conarem 2019 y 2024
+== Lo que tomaron: signos y síntomas | ["anios", [2023]]
+Signos y síntomas: de manera específica, los andrógenos pueden contrarrestar el estrógeno para producir un endometrio atrófico, así que, con valores de andrógenos marcadamente altos, es posible observar amenorrea y una delgada franja endometrial. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+La virilización refleja aumento de los andrógenos y obliga a realizar una investigación en busca de un tumor productor de andrógenos en el ovario o la glándula suprarrenal. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+La alopecia androgénica femenina es un hallazgo menos común en mujeres con SOP. En su patogenia participan un exceso de actividad de la 5 -reductasa en α el folículo piloso. ~ Lo tomaron en el examen ~ Conarem 2023
+Las mujeres con SOP tienen un riesgo entre 2 y 3 veces mayor de padecer diabetes gestacional, hipertensión del embarazo, parto prematuro y mortalidad perinatal. ~ Lo tomaron en el examen ~ Conarem Sub 2025
+== Lo que tomaron: síndrome de ovarios poliquísticos e hiperandrogenismo | ["steps", ["Síndrome de ovarios poliquísticos e hiperandrogenismo"]]
+Síndrome de ovarios poliquísticos e hiperandrogenismo: es una endocrinopatía frecuente que se caracteriza por oligoovulación o anovulación, signos de hiperandrogenismo y un exceso de quistes en los ovarios. ~ Lo tomaron en el examen ~ Conarem Sub 2025
+El SOP es la endocrinopatía más habitual entre las mujeres en edad reproductiva y tiene una frecuencia aproximada de 6%-16%.
+La hipertecosis ovárica es una enfermedad poco común que a menudo se considera una variedad más grave del síndrome de ovarios poliquísticos y se caracteriza por la presencia de islotes de células de la teca luteínica distribuidos en el estroma ovárico.
+Las pacientes padecen hiperandrogenismo pronunciado y una significativa resistencia a la insulina.
+== Lo que tomaron: útero bicorne | ["anios", [2022]]
+Útero bicorne: se produce por la fusión incompleta de los conductos de Müller.
+Se caracteriza por dos cavidades endometriales separadas, pero comunicantes, y un solo cuello uterino.
+En mujeres con útero bicorne cabe esperar la culminación razonable de embarazos.
+La metroplastia de Strassman es una de las técnicas para reparar el útero bicorne. ~ Lo tomaron en el examen ~ Conarem 2022
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2025.", "¿Cuál es uno de los criterios diagnósticos fundamentales del síndrome de ovario poliquístico?"]]
+La respuesta es: Oligoovulación. ~ Oligoovulación ~ Conarem 2025
+El cursillo lo explica así. Criterios de Rotterdam (2 de 3 de los siguientes): clínicos o bioquímicos o ambos de hiperandrogenismo, oligoovulación o anovulación, morfología ovárica poliquística.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2024.", "La concentración de la globulina transportadora de hormonas sexuales en el contexto de un síndrome de ovario poliquístico se encuentra:"]]
+La respuesta es: Reducida. ~ Reducida ~ Conarem 2024
+El cursillo lo explica así. En las mujeres con SOP, la concentración de globulina transportadora de hormonas sexuales es reducida, esta glucoproteína que se produce en el hígado fija la mayor parte de los esteroides sexuales.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2022.", "Técnica quirúrgica indicada para reparar el útero bicorne, que consiste en la extirpación de la pared uterina interpuesta y reaproximación de las paredes anterior y posterior, es conocida como:"]]
+La respuesta es: Metroplastia de Strassman. ~ Metroplastia de Strassman ~ Conarem 2022
+El cursillo lo explica así. La metroplastia de Strassman es una de las técnicas para reparar el útero bicorne.
+
+# 🎗️ | Cáncer cervicouterino
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "FIGO", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Cáncer cervicouterino, de Ginecología y Obstetricia. Salió en el 89 % de los años, de 2018 a 2026. ~ Salió: 89 % de los años
+Para ubicarnos, esto dice el cursillo. Cáncer cervicouterino: es la enfermedad ginecológica neoplásica más común en todo el mundo.
+== Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2025, 2026]]
+De los últimos nueve años salió en 8: 2018, 2019, 2020, 2021, 2022, 2023, 2025 y 2026. ~ 8 de 9 años
+En tu banco hay 14 preguntas de la CONAREM sobre este tema. ~ 14 preguntas para practicar
+== Qué preguntan más | ["steps", ["Etapas clínicas del cáncer cervicouterino", "Fisiopatología", "Cáncer cervicouterino", "Histerectomía tipo 1, histerectomía extrafascial o histerect", "Tratamiento de la enfermedad primaria en etapa temprana"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Etapas clínicas del cáncer cervicouterino
+== FIGO | ["scale",[["ok","I","solo cuello; IA1: ≤3 mm"],["warn","IIA","vagina de arriba"],["bad","IIB","parametrio"],["bad","III","pared, vagina baja, riñón, ganglios"],["bad","IV","vejiga, recto, lejos"]]]
+En el estadio uno, el tumor está solamente en el cuello. ~ I: cuello ~ FCM-UNA 2022
+Toma vagina alta, sin parametrio: dos A. ~ IIA ~ Conarem 2021 y 2022
+Más de cuatro centímetros, dos A dos. ~ IIA2: >4 cm
+En la clasificación vieja, más de cuatro en el cuello era uno B dos. Hoy es uno B tres. ~ 📝 Nota: FIGO 2009 IB2 >4 cm = FIGO 2018 IB3 ~ Conarem 2020
+Para los ganglios, lo más exacto es sacarlos. ~ Linfadenectomía: la más precisa ~ Conarem Sub 2023
+Para ver si tomó el parametrio, el mejor estudio es la resonancia. ~ Parametrio: RM
+== Tratar | ["scale",[["ok","IA1","cono o histerectomía simple"],["ok","IB–IIA chico","radical + ganglios"],["bad","IIB o más","radio + cisplatino"]]]
+Si ya llegó al parametrio, no se opera: se trata con radioterapia y quimioterapia. ~ ≥IIB: quimiorradiación
+Radical: los vasos se ligan en su origen. Simple: en el istmo. ~ Tipo III: origen · Simple: istmo ~ Conarem 2025 y Sub 2026
+Quiere hijos y es chico: se saca solo el cuello. ~ Traquelectomía radical
+Dos B: cuarenta y cuatro por ciento a cinco años, en el examen. ~ IIB: 44 % ~ Conarem 2025
+== Cómo se ve | ["cards",[["🩸","Sangra después de relaciones"],["💧","Flujo feo"],["🦵","Pierna hinchada, espalda, riñón: avanzado"]]]
+Sangrado con las relaciones: mirá el cuello. ~ Sangrado poscoital
+Epidermoide, el más común. Es de mujeres más jóvenes. ~ Edad más joven ~ FCM-UNA 2023
+Cuando el tumor crece hacia adentro, suele ulcerarse. ~ Infiltrante: ulcerado ~ Conarem Sub 2025
+Si ves una lesión, biopsia. El Papanicolaou puede dar normal. ~ Lesión visible: biopsia
+== Lo que tomaron: fisiopatología | ["steps", ["Fisiopatología"]]
+Cáncer cervicouterino. Fisiopatología: la mayoría de las pacientes depura con facilidad el HPV, aquellas con infecciones persistentes pueden desarrollar lesiones displásicas preinvasivas del cuello uterino.
+El crecimiento puede ser infiltrante, y en estos casos es frecuente observar lesiones ulceradas si está acompañado de necrosis. ~ Lo tomaron en el examen ~ Conarem Sub 2025
+El tipo de diseminación de los tumores por lo general sigue el drenaje linfático del cuello uterino.
+Cuando hay diseminación hematógena se producen metástasis distantes.
+== Lo que tomaron: cáncer cervicouterino | ["steps", ["Cáncer cervicouterino"]]
+Cáncer cervicouterino: no se observa invasión parametrial evidente.
+== Lo que tomaron: histerectomía tipo 1, histerectomía extrafascial o histerect | ["steps", ["Histerectomía tipo 1, histerectomía extrafascial o histerect"]]
+Histerectomía tipo 1, histerectomía extrafascial o histerectomía simple: se retiran el útero y el cuello uterino, pero no requiere escisión del parametrio o del paracolpos.
+Los vasos uterinos se ligan a nivel istmo uterino. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+Es apropiada en casos de patologías ginecológicas benignas, enfermedad preinvasiva del cuello uterino y cáncer cervicouterino en etapa IA1.
+== Lo que tomaron: tratamiento de la enfermedad primaria en etapa temprana | ["anios", [2019]]
+Cáncer cervicouterino. Tratamiento de la enfermedad primaria en etapa temprana: los cánceres epidermoides en etapa IA1 pueden tratarse de forma eficaz solo con conización del cuello uterino, sin embargo, se prefiere realizar una histerectomía extrafascial total (histerectomía de tipo 1) a mujeres que han terminado de procrear. ~ Lo tomaron en el examen ~ Conarem 2019
+Si se desea preservar la fertilidad, pueden tratarse con traquelectomía radical y linfadenectomía.
+Los cánceres en las etapas IB y IIA pueden tratarse con cirugía o quimiorradiación.
+Después de la recuperación de la cirugía se aplica radiación a toda la pelvis y se administra braquiterapia con quimioterapia concomitante. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2026.", "En la histerectomía simple, los vasos uterinos se ligan en:"]]
+La respuesta es: El istmo uterino. ~ El istmo uterino ~ Conarem 2026
+El cursillo lo explica así. Los vasos uterinos se ligan a nivel istmo uterino.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2025.", "En el cáncer de cuello uterino estadio IIIB se caracteriza por infiltración a:"]]
+La respuesta es: Pared pélvica. ~ Pared pélvica ~ Conarem 2025
+El cursillo lo explica así. Etapa II: el carcinoma se extiende más allá del cuello uterino pero no alcanza la pared pélvica; involucra a la vagina, pero no llega al tercio inferior.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2023.", "Dentro de los carcinomas cervicouterinos mixtos, el componente escamoso en el carcinoma adenoescamoso se encuentra:"]]
+La respuesta es: Poca queratinización y diferenciación celular. ~ Poca queratinización y diferenciación celular ~ Conarem 2023
+El cursillo lo explica así. El componente escamoso está poco diferenciado y exhibe poca queratinización.
+
+# 🌸 | Endometriosis
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Cómo llega", "Estudiar", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Endometriosis, de Ginecología y Obstetricia. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
+Para ubicarnos, esto dice el cursillo. Endometriosis: es una afección ginecológica frecuente en la que el tejido endometrial emerge fuera de la cavidad uterina.
+== Cuándo salió | ["anios", [2019, 2020, 2021, 2022, 2023, 2025, 2026]]
+De los últimos nueve años salió en 7: 2019, 2020, 2021, 2022, 2023, 2025 y 2026. ~ 7 de 9 años
+Y antes también lo habían tomado en 2012. ~ Antes: 2012
+En tu banco hay 22 preguntas de la CONAREM sobre este tema. ~ 22 preguntas para practicar
+== Qué preguntan más | ["steps", ["Fisiopatología", "Valoración diagnóstica", "Adenomiosis", "Tratamiento", "Endometriosis"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Fisiopatología
+== Cómo llega | ["steps",["La regla va también para atrás","Las células se pegan","Las defensas no limpian","Se fabrican su estrógeno","Inflaman y duelen"]]
+Le pasa a casi todas, pero solo algunas no lo limpian. ~ Menstruación retrógrada + falla inmune ~ Conarem 2020
+No le hace caso a la progesterona: tiene mucho receptor beta y poco alfa. ~ ↑ER-β, ↓ER-α: resistencia a progesterona ~ Conarem 2021, 2022 y 2023
+Duele porque la inflamación vuelve más sensibles a los nervios de la zona. ~ Dolor: sensibilización nerviosa ~ Conarem Sub 2025
+== Estudiar | ["scale",[["ok","Laparoscopia","el estándar"],["ok","Eco transvaginal","endometrioma: vidrio esmerilado"],["ok","Resonancia","la profunda"]]]
+Un quiste de ovario con puntitos finos adentro es un endometrioma. ~ Endometrioma ~ Conarem Sub 2023 y Sub 2025
+El estudio que la confirma es la laparoscopia. ~ Laparoscopía ~ Conarem Sub 2025
+Hoy se puede empezar a tratar sin operar. ~ Tratamiento empírico: válido
+== Lo que tomaron: fisiopatología | ["anios", [2020, 2021, 2022, 2023, 2026]]
+Endometriosis. Fisiopatología: el estrógeno interviene como causa de la endometriosis y tiene múltiples orígenes. ~ Lo tomaron en el examen ~ EU FCM-UNA 2025
+De modo específico, la excreción patológica excesiva del receptor β estrogénico en la endometriosis suprime la expresión del receptor de tal hormona, α lo cual disminuye la inducción del receptor de progesterona en las células endometriosicas. ~ Lo tomaron en el examen ~ Conarem 2022; Conarem 2023
+En consecuencia, la disfunción del sistema inmunitario es un mecanismo probable para el establecimiento de la endometriosis. ~ Lo tomaron en el examen ~ Conarem 2020
+La resonancia magnética de cerebros de pacientes con dolor pélvico crónico, con o sin endometriosis, muestra reducción constante en el volumen de la sustancia gris talámica. ~ Lo tomaron en el examen ~ Conarem 2026
+== Lo que tomaron: valoración diagnóstica | ["anios", [2025]]
+Endometriosis. Valoración diagnóstica: con la endometriosis, los niveles de CA-125 pueden elevarse y correlacionarse de forma positiva con la gravedad de la enfermedad, parece ser una mejor prueba de diagnóstico para las etapas III o IV. La ecografía transvaginal es una herramienta inicial para obtener imágenes.
+La laparoscopia constituye el método primario utilizado para el diagnóstico de la endometriosis. ~ Lo tomaron en el examen ~ Conarem Sub 2025
+La resonancia magnética permite aclarar la anatomía en busca de hallazgos ecográficos equívocos, y ofrece resolución superior en las interfaces de los tejidos blandos.
+En algunos casos de endometriosis por infiltrantes profundos, la resonancia magnética es útil en la planificación preoperatoria. ~ Lo tomaron en el examen ~ Conarem 2025
+== Lo que tomaron: adenomiosis | ["anios", [2025]]
+Adenomiosis: se caracteriza por agrandamiento del útero, causado por restos ectópicos de endometrio tanto glándulas como estroma, ubicados en planos profundos dentro del miometrio; estos restos pueden estar dispersos en todo el miometrio -adenomiosis difusa-, o pueden formar una colección nodular localizada -adenomiosis focal.
+La paridad y la edad son factores de riesgo significativos para la adenomiosis.
+Aproximadamente un tercio de las mujeres con adenomiosis tiene síntomas, y el sangrado menstrual abundante y la dismenorrea son comunes quizá 10% se queja de dispareunia. ~ Lo tomaron en el examen ~ Conarem 2025
+La gravedad de los síntomas se correlaciona con el número creciente de focos ectópicos y el grado de invasión.
+== Lo que tomaron: tratamiento | ["anios", [2025]]
+Endometriosis. Tratamiento: para el tratamiento médico los fármacos incluyen antiinflamatorios no esteroideos, anticonceptivos orales combinados, progestágenos orales, andrógenos, agonistas y antagonistas de GnRH e inhibidores de aromatasa. ~ Lo tomaron en el examen ~ FCM-UNA 2023
+Los regímenes iniciales adecuados incluyen fármacos antiinflamatorios no esteroideos combinados con anticonceptivos orales en combinación o con un progestágeno. ~ Lo tomaron en el examen ~ Conarem 2025
+Los ACO constituyen los elementos básicos para el tratamiento inicial del dolor de la endometriosis.
+El régimen ininterrumpido disminuye la frecuencia de dismenorrea y mejora el dolor pélvico crónico.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2026.", "En pacientes con dolor pélvico crónico con o sin endometriosis, los estudios de resonancia magnética cerebral han mostrado:"]]
+La respuesta es: Reducción constante del volumen de sustancia gris talámica. ~ Reducción constante del volumen de sustancia gris talámica ~ Conarem 2026
+El cursillo lo explica así. La resonancia magnética de cerebros de pacientes con dolor pélvico crónico, con o sin endometriosis, muestra reducción constante en el volumen de la sustancia gris talámica.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2025.", "¿Cuál es el método auxiliar más indicado para el diagnóstico de endometriosis profunda?"]]
+La respuesta es: Resonancia magnética. ~ Resonancia magnética ~ Conarem 2025
+El cursillo lo explica así. En algunos casos de endometriosis por infiltrantes profundos, la resonancia magnética es útil en la planificación preoperatoria.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2023.", "En los mecanismos hormonales implicados en la génesis de los implantes endometriósicos ocurre:"]]
+La respuesta es: Se suprime la expresión del receptor α estrogénico, lo cual disminuye la inducción del receptor de progesterona. ~ Se suprime la expresión del receptor α estrogénico, lo cual disminuye la inducción del receptor de progesterona ~ Conarem 2023
+El cursillo lo explica así. De modo específico, la excreción patológica excesiva del receptor β estrogénico en la endometriosis suprime la expresión del receptor de tal hormona, α lo cual disminuye la inducción del receptor de progesterona en las células endometriosicas.
+
+# 💧 | Incontinencia urinaria
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Tratar", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Incontinencia urinaria, de Ginecología y Obstetricia. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
+Para ubicarnos, esto dice el cursillo. Incontinencia urinaria: la incontinencia urinaria se define como la salida involuntaria de orina.
+== Cuándo salió | ["anios", [2019, 2021, 2022, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 7: 2019, 2021, 2022, 2023, 2024, 2025 y 2026. ~ 7 de 9 años
+En tu banco hay 15 preguntas de la CONAREM sobre este tema. ~ 15 preguntas para practicar
+== Qué preguntan más | ["steps", ["Tratamiento de la incontinencia urinaria de esfuerzo", "Teorías de la continencia: 3.1 Incontinencia de esfuerzo de", "Fármacos que pueden contribuir a la incontinencia", "Factores de riesgo", "Tratamiento de la incontinencia urinaria de urgencia"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Tratamiento de la incontinencia urinaria de esfuerzo
+== Tratar | ["scale",[["ok","Todas","Kegel, bajar de peso"],["ok","Esfuerzo","cabestrillo en uretra media"],["ok","Urgencia","horarios, mirabegrón, oxibutinina, bótox"]]]
+El tratamiento quirúrgico es una cinta que sostiene la uretra, el cabestrillo. ~ Uretra media ~ Conarem 2023
+Si la cinta sale por arriba del pubis, se llama retropúbica. ~ Retropúbico ~ Conarem Sub 2026
+Burch fija al ligamento de Cooper, el iliopectíneo. ~ Burch: iliopectíneo ~ Conarem 2022 y Sub 2023
+Las inyecciones en la uretra se usan cuando lo que está débil es el esfínter. ~ Inyección: esfínter intrínseco ~ Conarem Sub 2025
+Anticolinérgico: boca seca, pulso rápido, y confunde al anciano. ~ Taquicardia ~ Conarem Sub 2023
+== Tose o corre | ["scale",[["warn","Esfuerzo","tose, ríe: uretra floja"],["warn","Urgencia","de golpe, no llega"],["warn","Rebosa","gotea siempre, vejiga llena"]]]
+Cae la presión de cierre de la uretra. ~ ↓ presión de cierre ~ Conarem 2023
+Urgencia, muchas veces de día y de noche: vejiga hiperactiva. ~ Vejiga hiperreactiva ~ Conarem Sub 2023
+El sobrepeso es un factor de riesgo por sí solo. ~ IMC ~ Conarem 2021
+Aumenta el riesgo haber tenido partos, no el no haberlos tenido. ~ Nuliparidad: no es riesgo ~ FCM-UNA 2026
+== Remedios culpables | ["scale",[["warn","Relajan la vejiga","opiáceos, anticolinérgicos"],["warn","Abren la uretra","bloqueantes alfa: prazosina"],["warn","Más orina","diuréticos"]]]
+Los opiáceos hacen que la vejiga no se vacíe, se llene de más y rebose. ~ Opiáceos: retención ~ Conarem 2024
+Los bloqueantes alfa aflojan la uretra, y la orina se escapa. ~ α-bloqueantes ~ Conarem Sub 2023
+== Estudiar | ["steps",["Orina: descartar infección","Diario de 3 días","Tos con vejiga llena","Residuo"]]
+Residuo mayor a ciento cincuenta: no vacía. ~ Residuo >150 ml: retención
+== Lo que tomaron: tratamiento de la incontinencia urinaria de esfuerzo | ["anios", [2022]]
+Incontinencia urinaria. Tratamiento de la incontinencia urinaria de esfuerzo: a ambos lados de ésta, las ramas del cabestrillo se llevan hacia la pared abdominal inferior y se fijan; para este procedimiento se usan trócares cortantes que atraviesan el espacio retropúbico. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+Se realiza una modificación de los procedimientos con cinta vaginal sin tensión y cinta transobturador con los cabestrillos de mínima invasión, a veces llamados “microcabestrillos”. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+La uretropexia retropúbica es un tratamiento efectivo para la incontinencia de esfuerzo, este grupo incluye los procedimientos de colposuspensión de Burch y de Marshall-Marchetti-Kranz. ~ Lo tomaron en el examen ~ Conarem 2022
+La técnica de Bruch aprovecha la fuerza muscular del ligamento ileopectíneo (de Cooper) para elevar la pared vaginal anterior y el tejido fibromuscular periuretral y perivesical. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+== Lo que tomaron: Teorías de la continencia: 3.1 Incontinencia de esfuerzo de | ["anios", [2019, 2023]]
+Teorías de la continencia: 3.1 Incontinencia de esfuerzo de origen anatómico: 3.1 Incontinencia de esfuerzo de origen anatómico: el aumento de la presión intraabdominal se transmitir por igual a vejiga, base vesical y uretra, y se contrarresta por el tono de lo tejidos de sostén que proporcionan los músculos elevadores del ano y el tejido conjuntivo vaginal.
+El resultado es una reducción de las presiones de cierre uretral y la incapacidad para resistir el incremento de la elevación vesical, lo que a su vez provoca incontinencia. ~ Lo tomaron en el examen ~ Conarem 2023 y 2019
+Los defectos en cualquiera o varios de estos componentes pueden causar fuga de orina, por lo que se les han llamado defectos intrínsecos del esfínter.
+El tratamiento dirigido a la restauración de la integridad uretral incluye inyección transuretral de sustancias que aumentan el volumen, procedimientos quirúrgicos de cabestrillo y fortalecimiento muscular del piso pélvico. ~ Lo tomaron en el examen ~ Conarem Sub 2025
+== Lo que tomaron: fármacos que pueden contribuir a la incontinencia | ["anios", [2024]]
+Fármacos que pueden contribuir a la incontinencia: Alcohol: por su efecto diurético, de sedación e inmovilidad.
+Agonistas adrenérgicos: por contracción del esfínter uretral interno. α Antagonistas adrenérgicos α: por relajación del esfínter uretral interno. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+Diuréticos: por aumentar la frecuencia y la urgencia urinarias.
+Narcóticos: por relajar la vejiga, producir sedación y retención fecal. ~ Lo tomaron en el examen ~ Conarem 2024
+== Lo que tomaron: factores de riesgo | ["anios", [2021]]
+Incontinencia urinaria. Factores de riesgo: el IMC es un factor de riesgo significativo e independiente para la incontinencia urinaria de todos los tipos. ~ Lo tomaron en el examen ~ Conarem 2021
+La EPOC en mujeres mayores de 60 años aumenta de manera importante el riesgo.
+La histerectomía no parece aumentar las tasas de incontinencia urinaria. ~ La histerectomía no parece aumentar las tasas de incontinencia urinaria
+Factores de riesgo para la incontinencia urinaria: edad, obesidad, tabaquismo, embarazo, parto, menopausia, daño cognitivo, daño funcional, aumento crónico de la presión intraabdominal, tos crónica, estreñimiento, riesgo laboral. ~ Lo tomaron en el examen ~ EU FCM-UNA 2026
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2026.", "Para la colocación de los cabestrillos mediouretrales, cuando se colocan los trócares a través de una incisión vaginal suburetral por fuera de la uretra y se exteriorizan por vía suprapúbica a través de dos incisiones en la vagina, se denomina acceso:"]]
+La respuesta es: Retropúbico. ~ Retropúbico ~ Conarem 2026
+El cursillo lo explica así. Para el acceso retropúbico existen varios equipos comerciales y uno que se usa a menudo es la cinta vaginal sin tensión.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2023.", "El cuadro clínico caracterizado por una urgencia urinaria con o sin incontinencia acompañado con polaquiuria diurna y nicturia corresponde a:"]]
+La respuesta es: Vejiga hiperreactiva. ~ Vejiga hiperreactiva ~ Conarem 2023
+El cursillo lo explica así. La vejiga hiperreactiva describe la urgencia urinaria, con o sin incontinencia, y por lo general con polaquiuria diurna y nicturia.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2023.", "El tipo de fármacos que produce relajación del esfínter uretral interno y que contribuye a la incontinencia urinaria:"]]
+La respuesta es: Antagonistas adrenérgicos α. ~ Antagonistas adrenérgicos α ~ Conarem 2023
+El cursillo lo explica así. Agonistas adrenérgicos: por contracción del esfínter uretral interno. α Antagonistas adrenérgicos α: por relajación del esfínter uretral interno.
+
+# 🕊️ | Pérdida del embarazo en el primer y segundo trimestre
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Mirá el cuello", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Pérdida del embarazo en el primer y segundo trimestre, de Ginecología y Obstetricia. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
+Para ubicarnos, esto dice el cursillo. Nomenclatura: se define aborto como la pérdida o interrupcion del embarazo con un feto de <20 semanas de gestacion o con un peso <500 g.
+== Cuándo salió | ["anios", [2019, 2021, 2022, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 7: 2019, 2021, 2022, 2023, 2024, 2025 y 2026. ~ 7 de 9 años
+Y antes también lo habían tomado en 2008, 2009 y 2013. ~ Antes: 2008, 2009 y 2013
+En tu banco hay 14 preguntas de la CONAREM sobre este tema. ~ 14 preguntas para practicar
+== Qué preguntan más | ["steps", ["Aborto diferido", "Factores", "Aborto retenido", "Aborto espontáneo en el primer trimestre", "Aborto inducido"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Aborto diferido
+== Mirá el cuello | ["scale",[["ok","Amenaza","cerrado, sangra, está vivo"],["warn","Incompleto","abierto, quedaron restos"],["ok","Completo","ya cerró, endometrio fino"],["bad","Retenido","cerrado, no hay vida"]]]
+Amenaza: sangra, cuello cerrado, y el bebé vive. ~ Amenaza ~ FCM-UNA 2023
+Completo: salió todo y el cuello se cierra. ~ Completo: cuello cerrado ~ FCM-UNA 2022
+Retenido o diferido: no hay vida, y el cuerpo no se enteró. ~ Retenido: cuello cerrado, sin vitalidad ~ Conarem 2021
+== La definición | ["cards",[["<20","semanas"],["<500 g","de peso"],["80 %","antes de las 12 semanas"]]]
+Antes de las veinte semanas, o menos de quinientos gramos. ~ <20 semanas o <500 g
+La mitad tiene un problema cromosómico. Lo más frecuente, trisomía. ~ Cromosómico: trisomía ~ Conarem Sub 2023
+La monosomía X es la anomalía específica más frecuente. La triploidía se asocia a la mola parcial. ~ Triploidía: degeneración molar ~ Conarem 2019
+== Confirmar que no hay vida | ["cards",[["≥7 mm","corona-rabadilla sin latido"],["≥25 mm","saco sin embrión"],["7 días","repetir si hay duda"]]]
+Embrión de siete milímetros o más sin latido, o saco de veinticinco sin embrión. ~ ≥7 mm sin latido o saco ≥25 mm vacío
+En el examen de dos mil veintidós, la opción más cercana era diez milímetros. ~ En el examen marcaron 10 mm ~ Conarem 2022
+Si hay dudas, dos ecografías con siete días de diferencia. ~ Sin latido en 2 ecos, 7 días ~ FCM-UNA 2026
+== Vaciar | ["scale",[["ok","Menos de 13 semanas","aspiración manual, AMEU"],["warn","13 a 22 semanas","legrado, después de la expulsión"]]]
+Hasta las trece semanas, aspiración manual. Después, legrado. ~ <13 semanas: AMEU · 13–22: legrado
+En el diferido, antes se prepara el cuello con misoprostol. En el examen: ochocientos microgramos vaginal cada tres horas, dos dosis. ~ Diferido: misoprostol 800 µg vaginal c/3 h, 2 dosis ~ Conarem 2026
+Si está inestable o infectada, evacuación inmediata. ~ Inestable o infectada: evacuar ya
+== Lo que tomaron: aborto diferido | ["anios", [2026]]
+Aborto diferido: puede ser necesaria la maduración cervical con misoprostol 800 µg por vía vaginal cada 3 horas (hasta 2 dosis), o 600 µg sublingual cada tres horas (hasta 2 dosis) previo a AMEU. ~ Lo tomaron en el examen ~ Conarem 2026
+== Lo que tomaron: factores | ["anios", [2019]]
+Pérdida del embarazo en el primer y segundo trimestre. Factores: las anomalias mas frecuentes son la trisomía, que se identifica en 50% a 60% de los abortos; la monosomia del cromosoma X, que ocurre en 9% a 13% y la triploidia, en 11% a 12% de los casos. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+La triploidía diandrica de origen paterno se forma por lo general a partir de la fecundación de un óvulo haploide normal por dos espermatozoides haploides y conduce a un embarazo molar parcial. ~ Lo tomaron en el examen ~ Conarem 2019
+En las mujeres sometidas a tratamiento oncologico, la radiacion terapeutica directa puede provocar un aborto espontaneo.
+Los traumatismos rara vez causan aborto espontaneo en el primer trimestre.
+== Lo que tomaron: aborto retenido | ["anios", [2021, 2022]]
+Aborto retenido: se refiere a los productos de la concepcion de un producto no viable que se han retenido durante dias o semanas en un utero con orificio cercicouterino cerrado. ~ Lo tomaron en el examen ~ Conarem 2021
+El diagnóstico es imprescindible antes de la intervención y evita la interrupción de un embarazo intrauterino potencialmente viable.
+Las herramientas principales son la ecografía transvaginal y las concentraciones de β-hCG. La ausencia de embrión en un saco con un diámetro medio del saco >25 mm significa embrión no viable. ~ Lo tomaron en el examen ~ Conarem 2022
+Con la muerte embrionaria o fetal confirmada, las opciones incluyen la observación expectante, la cirugía o el tratamiento farmacológico.
+== Lo que tomaron: aborto espontáneo en el primer trimestre | ["steps", ["Aborto espontáneo en el primer trimestre"]]
+Aborto espontáneo en el primer trimestre: más del 80% de los abortos espontáneos ocurre en las primeras 12 semanas de gestación. ~ Más del 80% de los abortos espontáneos ocurre en las primeras 12 semanas de gestación
+Con los abortos del primer trimestre, la muerte del embrion o el feto antecede casi siempre a la expulsión espontanea.
+== Pregunta de examen | ["caso", ["📝", "Para una paciente con un aborto diferido de 12 semanas, sin signos de infección,", "¿cuál es el régimen de misoprostol recomendado por la FIGO 2017 previo a la Aspiración Manual Endouterina (AMEU)?"]]
+La respuesta es: 800 µg vía vaginal cada 3 horas (hasta 2 dosis). ~ 800 µg vía vaginal cada 3 horas (hasta 2 dosis) ~ Conarem 2026
+El cursillo lo explica así. Aborto diferido: puede ser necesaria la maduración cervical con misoprostol 800 µg por vía vaginal cada 3 horas (hasta 2 dosis), o 600 µg sublingual cada tres horas (hasta 2 dosis) previo a AMEU.
+
+# 🌡️ | Menopausia y la mujer madura
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Insuficiencia ovárica", "Sofocos", "Y 2 temas más", "Lo que tomaron, textual"]]
+Hoy vemos Menopausia y la mujer madura, de Ginecología y Obstetricia. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
+== Cuándo salió | ["anios", [2019, 2021, 2022, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 7: 2019, 2021, 2022, 2023, 2024, 2025 y 2026. ~ 7 de 9 años
+Y antes también lo habían tomado en 2009. ~ Antes: 2009
+En tu banco hay 14 preguntas de la CONAREM sobre este tema. ~ 14 preguntas para practicar
+== Qué preguntan más | ["steps", ["Termorregulación central", "Menopausia y la mujer madura", "Factores de riesgo para desarrollar osteoporosis: Factores d", "Valoración", "Endometrio"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Termorregulación central
+== Insuficiencia ovárica | ["cards",[["<40","años"],["🔥","Sofocos"],["🧬","Turner, X frágil"],["💊","Hormonas hasta los 50"]]]
+El síntoma más común son los sofocos. ~ IOP: sofocos ~ Conarem Sub 2025
+Dos F S H de más de treinta o cuarenta, con un mes. ~ FSH >30–40, dos veces ~ Conarem Sub 2026
+Se le dan hormonas hasta los cincuenta, para cuidar hueso y corazón. ~ Reemplazo hasta la edad de menopausia
+== Sofocos | ["steps",["Baja el estrógeno","El termostato se achica","Vasodilata: calor","Suda","Tiembla"]]
+Se abren los vasos de la piel. ~ Vasodilatación periférica ~ Conarem Sub 2023
+Si le sacaron los ovarios, son más bruscos. ~ Quirúrgica: más graves ~ Conarem 2022
+El sobrepeso y el tabaco empeoran los sofocos. ~ IMC alto, tabaco ~ Conarem 2025
+== Hormonas | ["scale",[["ok","Con útero","estrógeno + progesterona"],["ok","Sin útero","solo estrógeno"],["ok","Ventana","<60 años o <10 de menopausia"],["bad","No","cáncer de mama, trombosis, sangrado sin estudiar, infarto"]]]
+Estrógeno solo, con útero, da cáncer de endometrio. ~ Con útero: agregar progestágeno
+Las hormonas que se dan por la piel causan menos trombosis que las pastillas. ~ Transdérmico: menos TEV
+Relaciones con dolor: ospemifeno, o estrógeno local. ~ Ospemifeno ~ Conarem Sub 2024
+Con calcio muy bajo, cautela con el estrógeno. ~ Hipocalcemia pronunciada ~ Conarem Sub 2026
+== El camino | ["time", [["Transición", "ciclos que varían"], ["12 meses después", "recién se dice menopausia"]]]
+Al inicio los ciclos cambian, y todavía ovula. ~ Transición temprana: intervalos variables ~ Conarem Sub 2025
+F S H alta, irregular y sin ovular. ~ Transición: ↑ FSH ~ Conarem 2023
+Si llega antes de los cuarenta años, es precoz. ~ Precoz: <40 años ~ Conarem 2018
+== Lo que tomaron: Termorregulación central | ["anios", [2022]]
+Termorregulación central: de los muchos síntomas menopáusicos que pueden afectar la calidad de vida, los más frecuentes son los que se relacionan con la termorregulación disfuncional.
+Los sofocos individuales suelen durar de 1 a 5 minutos y la temperatura de la piel aumenta debido a la vasodilatación periférica. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+Se sospecha que los bochornos se deben al retiro de estrógenos o a fluctuaciones rápidas de sus niveles.
+Entre los riesgos que implica su uso, la terapia hormonal menopáusica aumenta el de cardiopatía coronaria si se inicia en mujeres de ≥60 años o ≥10 años después de la menopausia.
+== Lo que tomaron: menopausia y la mujer madura | ["steps", ["Menopausia y la mujer madura"]]
+Menopausia y la mujer madura: la menopausia se refiere al año siguiente al cese completo de la menstruación y posmenopausia.
+La edad promedio a la cual las mujeres experimentan su último período menstrual es 51,5 años.
+En el sistema STRAW, el punto de referencia es el periodo menstrual final, al que preceden 5 etapas y le siguen 2 etapas. ~ Lo tomaron en el examen ~ Conarem Sub 2025
+En la transición menopáusica temprana (etapa -2), que por lo general comienza a fines de la 5ta década de vida (periodo aproximado de entre los 45 y 50 años de edad), los niveles de FSH aumentan un poco para mejorar la respuesta folicular ovárica, lo que eleva los niveles de estrógeno.
+== Lo que tomaron: factores de riesgo para desarrollar osteoporosis: Factores d | ["anios", [2021]]
+Factores de riesgo menores: artritis reumatoide, antecedentes de hipertiroidismo, terapia crónica con anticonvulsivos, deficiencia del consumo dietético de calcio, tabaquismo, consumo excesivo de alcohol, consumo desmedido de cafeína, peso <57 kg, pérdida de peso >10% a los 25 años, terapia crónica con heparina.
+== Lo que tomaron: valoración | ["anios", [2019]]
+Menopausia y la mujer madura. Valoración: el diagnóstico de transición a la menopausia se realiza con la documentación de síntomas apropiados para la edad y una exploración física minuciosa.
+Si se desarrolla insuficiencia ovárica antes de los 40 años, por lo general es patológica.
+Las concentraciones de FSH >40 mIU/mL se utilizan para documentar insuficiencia ovárica relacionada con la menopausia. ~ Lo tomaron en el examen ~ Conarem 2019
+
+# 📅 | Amenorrea
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "El camino", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Amenorrea, de Ginecología y Obstetricia. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
+Para ubicarnos, esto dice el cursillo. Amenorrea: la amenorrea se ha definido clásicamente como primaria (sin menstruación previa) o secundaria (interrupción de la menstruación).
+== Cuándo salió | ["anios", [2018, 2019, 2021, 2022, 2023, 2025, 2026]]
+De los últimos nueve años salió en 7: 2018, 2019, 2021, 2022, 2023, 2025 y 2026. ~ 7 de 9 años
+En tu banco hay 13 preguntas de la CONAREM sobre este tema. ~ 13 preguntas para practicar
+== Qué preguntan más | ["steps", ["Amenorrea", "Causas de hipogonadismo hipogonadotrópico : Trastornos hipot", "Valoración", "Trastornos anatómicos", "Hipogonadismo hipogonadotrópico"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Amenorrea
+== El camino | ["steps",["β-hCG","TSH y prolactina","FSH","Alta: ovario","Baja: hipófisis o hipotálamo","Normal: útero, poliquístico"]]
+Si la prolactina pasa de cien, se pide una resonancia para buscar un tumor. ~ PRL >100: RM ~ Conarem Sub 2025
+Si las hormonas de la hipófisis están altas, el que falla es el ovario. ~ Hiper: ovario ~ Conarem 2021
+El hipo empieza arriba, en el hipotálamo. ~ Hipo: hipotálamo ~ Conarem Sub 2023
+== Semen | ["scale",[["warn","Pocos","oligo"],["warn","Lentos","asteno"],["warn","Feos","terato"],["bad","Ninguno","azoospermia"]]]
+Si los espermatozoides se mueven poco, se llama astenospermia. ~ Astenospermia ~ Conarem Sub 2024
+Muy pocos con cariotipo normal: cromosoma Y. ~ Microdeleción del Y ~ Conarem Sub 2024
+Si sale alterado, se repite a los tres meses, que es lo que tardan en formarse. ~ Repetir a los 3 meses
+== Hueso | ["cards",[["💊","Corticoide >3 meses"],["👵","Edad, fractura"],["🚬","Tabaco"],["📉","T ≤ −2,5"]]]
+Corticoide más de tres meses: riesgo mayor. ~ Corticoide >3 meses ~ Conarem 2021
+== Lo que tomaron: amenorrea | ["anios", [2018, 2021]]
+Amenorrea: implica disfunción primaria dentro del ovario en lugar de disfunción hipotalámica o hipofisaria. ~ Lo tomaron en el examen ~ Conarem 2021
+La insuficiencia ovárica prematura se define como la pérdida de los ovocitos y de las células de sostén circundantes antes de los 40 años de edad. ~ Lo tomaron en el examen ~ Conarem 2018
+El diagnóstico se establece con la medición en dos ocasiones de las concentraciones séricas de FSH, que se encuentra por arriba del intervalo de 30 a 40 mUI/mL, obtenidas ambas muestras con intervalo de al menos un mes. ~ Lo tomaron en el examen ~ Conarem 2021, Conarem Sub 2026
+La disgenesia gonadal es la causa más frecuente de insuficiencia ovárica prematura. ~ La disgenesia gonadal es la causa más frecuente de insuficiencia ovárica prematura
+== Lo que tomaron: causas de hipogonadismo hipogonadotrópico : Trastornos hipot | ["anios", [2022]]
+Amenorrea. Causas de hipogonadismo hipogonadotrópico : Trastornos hipotalámicos: Trastornos hipotalámicos: hipogonadismo hipogonadotrópico idiopático, síndrome de Kallmann, trastornos de la alimentación, ejercicio extenuante, estrés, tumores, radioterapia, traumatismos, infecciones, enfermedades infiltrantes, seudociesis. ~ Lo tomaron en el examen ~ Conarem 2022
+Trastornos adenohipofisarios: hipoplasia hipofisaria, macroadenoma, metástasis, radiación, traumatismos, infarto (síndrome de Sheehan), enfermedades infiltrativas.
+== Lo que tomaron: valoración | ["anios", [2018, 2022]]
+Amenorrea. Valoración: la revisión de los síntomas puede ser de utilidad, los bochornos y la resequedad vaginal sugieren hipogonadismo hipergonadotrópico, es decir, insuficiencia ovárica prematura. ~ Lo tomaron en el examen ~ Conarem Sub 2025
+Exploración física, el aspecto general puede ser de utilidad en la valoración de mujeres con amenorrea.
+Se miden las concentraciones séricas de testosterona en mujeres con sospecha de SOP o con signos clínicos de exceso de andrógenos. ~ Lo tomaron en el examen ~ Conarem 2018
+La medición de 17-OH progesterona se dirige a identificar a las pacientes con hiperplasia suprarrenal congénita no clásica. ~ Lo tomaron en el examen ~ Conarem 2022
+== Lo que tomaron: trastornos anatómicos | ["steps", ["Las adherencias también conocidas como sinequias uterinas y, cuando producen síntomas", "Como síndrome de Asherman"]]
+Trastornos anatómicos: las anomalías anatómicas que causan amenorrea pueden percibirse en términos generales como trastornos hereditarios o adquiridos del aparato reproductor bajo (útero, cuello uterino, vagina e introito).
+De estos dos, las causas hereditarias se presentarán generalmente en menarcas adolescentes.
+Las adherencias también conocidas como sinequias uterinas y, cuando producen síntomas, como síndrome de Asherman. ~ Las adherencias también conocidas como sinequias uterinas y, cuando producen síntomas ~ FCM-UNA 2022
+Si se requiere información sobre la permeabilidad de las trompas de Falopio, la histerosalpingografía ofrece información con respecto a la permeabilidad tanto de la cavidad uterina como de las trompas de Falopio. ~ Lo tomaron en el examen ~ Conarem 2019
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2026.", "¿Cuál es el criterio diagnóstico establecido para confirmar insuficiencia ovárica prematura en una paciente menor de 40 años?"]]
+La respuesta es: Dos mediciones de FSH sérica >30-40 mUI/ml obtenidos con intervalo de al menos un mes. ~ Dos mediciones de FSH sérica >30-40 mUI/ml obtenidos con intervalo de al menos un mes ~ Conarem 2026
+El cursillo lo explica así. El diagnóstico se establece con la medición en dos ocasiones de las concentraciones séricas de FSH, que se encuentra por arriba del intervalo de 30 a 40 mUI/mL, obtenidas ambas muestras con intervalo de al menos un mes.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2023.", "El defecto primario en el hipogonadismo hipogonadotrópico se encuentra en:"]]
+La respuesta es: Hipotálamo. ~ Hipotálamo ~ Conarem 2023
+El cursillo lo explica así. Hipogonadismo hipogonadotrópico: implica que la anomalía primaria se encuentra en el eje hipotálamo-hipofisario.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2021.", "En el hipogonadismo hipergonadotrófico, es característico:"]]
+La respuesta es: Una disfunción primaria de los ovarios. ~ Una disfunción primaria de los ovarios ~ Conarem 2021
+El cursillo lo explica así. La disminución de la función ovárica (hipogonadismo) puede ser consecuencia de la falta de estimulación por gonadotropinas (hipogonadismo hipogonadotrópico) o por insuficiencia primaria del ovario (hipergonadismo hipogonadotrópico).
+
+# 🎗️ | Cáncer endometrial
+== De qué hablamos | ["steps", ["Qué preguntan más", "El riesgo", "Diagnóstico y etapa", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Cáncer endometrial, de Ginecología y Obstetricia. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
+Para ubicarnos, esto dice el cursillo. Hiperplasia endometrial: la hiperplasia endometrial es el único precursor directo conocido de enfermedad invasora.
+== Qué preguntan más | ["steps", ["Hiperplasia endometrial", "Cáncer endometrial", "Diagnóstico", "Carcinoma endometrial tipo II", "Subtipos histológicos"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Hiperplasia endometrial
+== El riesgo | ["steps",["Grasa fabrica estrógeno","No ovula: sin progesterona","Crece sin freno","Hiperplasia","Atipia: 29 %"]]
+El riesgo principal es recibir estrógeno durante años sin progesterona que lo frene. ~ Estrógeno sin oposición
+La obesidad aumenta el riesgo, porque la grasa fabrica estrógeno. ~ Obesidad ~ Conarem 2020
+Hiperplasia con atipia: veintinueve por ciento progresa. ~ Atípica: 29 % ~ Conarem Sub 2026
+Anticonceptivos un año protegen, por el progestágeno. ~ ACO ≥1 año: protege ~ Conarem 2022
+También lo aumentan el tamoxifeno y el síndrome de Lynch. ~ ↑: tamoxifeno, Lynch
+== Diagnóstico y etapa | ["layers",["IA: menos de la mitad del músculo","IB: la mitad o más","II: cuello","III: anexos, vagina, ganglios","IV: vejiga, intestino, lejos"]]
+Toda mujer que sangra después de la menopausia necesita una biopsia. ~ Sangrado posmenopáusico: biopsia
+Si el endometrio se ve irregular en la ecografía, es sospechoso de cáncer. ~ Patrón heterogéneo: cáncer ~ Conarem 2024
+C A ciento veinticinco, el único marcador útil. ~ CA-125 ~ Conarem Sub 2024
+Cuanto más entra en el músculo, más viaja. ~ Invasión miometrial profunda
+Se opera casi siempre: útero, trompas y ovarios. ~ Histerectomía + anexectomía bilateral
+Si vuelve, lo que importa es dónde. ~ Recaída: el sitio ~ Conarem Sub 2024
+== Lo que tomaron: hiperplasia endometrial | ["anios", [2022, 2024]]
+Hiperplasia endometrial: el endometrio anovulatorio o expuesto de manera prolongada a los estrógenos y sin atipia se denomina hiperplasia endometrial. ~ Lo tomaron en el examen ~ Conarem Sub 2025
+En la ecografía, los cambios endometriales quísticos sugieren pólipos, el endometrio engrosado en forma homogénea indica hiperplasia y el patrón estructural heterogéneo sugiere cáncer. ~ Lo tomaron en el examen ~ Conarem 2024
+La histerectomía es el tratamiento preferible para mujeres con hiperplasia endometrial atípica porque el riesgo de progresión al cáncer se aproxima a 29%. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+La resolución de la hiperplasia se confirma con biopsias endometriales en serie cada tres meses hasta que se documente la respuesta. ~ Lo tomaron en el examen ~ Conarem 2022
+== Lo que tomaron: cáncer endometrial | ["anios", [2020, 2022]]
+Cáncer endometrial: el cáncer endometrial es la neoplasia ginecológica más frecuente (en EEUU) y entre los factores de riesgo se encuentran la obesidad y la edad avanzada. ~ El cáncer endometrial es la neoplasia ginecológica más frecuente ~ Conarem 2020
+La menarca a edad temprana y la menopausia a edad avanzada se relacionan con un aumento del riesgo.
+Las mujeres con SOP carecen de ovulación, por lo que tienen mayor riesgo de padecer cáncer endometrial.
+El tamoxifeno aumenta entre 2-3 veces el riesgo de padecer cáncer endometrial por su efecto estrogénico sin oposición sobre el endometrio.
+== Lo que tomaron: diagnóstico | ["steps", ["Diagnóstico"]]
+Cáncer endometrial. Diagnóstico: en premenopáusicas, el médico debe mantener un índice alto de sospecha ante un antecedente de menstruación prolongada y abundante o goteo intermenstrual.
+El único marcador tumoral útil es la cuantificación de la concentración sérica de CA-125. ~ El único marcador tumoral útil es la cuantificación de la concentración sérica de CA-125 ~ Conarem Sub 2024
+Los tumores de grado 2 tienen un pronóstico intermedio.
+El sitio de recaída por lo general es el factor pronóstico más importante de supervivencia; según las circunstancias, la mejor estrategia incluye cirugía, radiación, quimioterapia o una combinación de estos tratamientos. ~ Lo tomaron en el examen ~ Conarem Sub 2024
+== Lo que tomaron: carcinoma endometrial tipo II | ["anios", [2021]]
+Carcinoma endometrial tipo II: estrógeno a largo plazo ausente, posmenopáusico, hiperplasia ausente, raza negra, grado/malignidad alto, invasión miometrial profunda, subtipos específicos son el seroso y el de células claras, comportamiento agresivo. ~ Lo tomaron en el examen ~ Conarem 2021; Conarem Sub 2026
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2026.", "El carcinoma endometrioide de ovario se incluye dentro de los tumores:"]]
+La respuesta es: Tipo I. ~ Tipo I ~ Conarem 2026
+El cursillo lo explica así. El carcinoma seroso representa 5 a 10% de todos los cánceres endometriales y tipifica a los tumores de tipo II de alta malignidad que surgen del endometrio atrófico de mujeres mayores.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2026.", "La hiperplasia compleja atípica presenta una progresión a cáncer aproximada de:"]]
+La respuesta es: 29%. ~ 29% ~ Conarem 2026
+El cursillo lo explica así. La histerectomía es el tratamiento preferible para mujeres con hiperplasia endometrial atípica porque el riesgo de progresión al cáncer se aproxima a 29%.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2024.", "En una ecografía transvaginal, si se encuentran cambios estructurales anormales en el endometrio, caracterizado por un patrón estructural heterogéneo se sugiere:"]]
+La respuesta es: Cáncer endometrial. ~ Cáncer endometrial ~ Conarem 2024
+El cursillo lo explica así. En la ecografía, los cambios endometriales quísticos sugieren pólipos, el endometrio engrosado en forma homogénea indica hiperplasia y el patrón estructural heterogéneo sugiere cáncer.
+
+# 🎗️ | Cáncer vulvar
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Tratar", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Cáncer vulvar, de Ginecología y Obstetricia. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
+== Cuándo salió | ["anios", [2018, 2020, 2021, 2022, 2023, 2024, 2025]]
+De los últimos nueve años salió en 7: 2018, 2020, 2021, 2022, 2023, 2024 y 2025. ~ 7 de 9 años
+En tu banco hay 9 preguntas de la CONAREM sobre este tema. ~ 9 preguntas para practicar
+== Qué preguntan más | ["steps", ["Cáncer vulvar", "Estadificación y pronóstico", "Tratamiento", "Enfermedad de Paget de la vulva"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Cáncer vulvar
+== Tratar | ["steps",["Sacar con 1–2 cm sanos","Invade ≤1 mm: sin ganglios","Más, o >2 cm: ganglios","Centinela si <4 cm","Pierna hinchada"]]
+Un margen de uno a dos centímetros es buen pronóstico. ~ Margen 1–2 cm ~ Conarem Sub 2024
+Si mide más de dos centímetros, hay que estudiar los ganglios de la ingle. ~ >2 cm: linfadenectomía ~ Conarem 2022
+La secuela más común es que se le hinchen las piernas, por el linfedema. ~ Linfedema ~ Conarem 2020
+== Lo que tomaron: cáncer vulvar | ["anios", [2023, 2024]]
+Cáncer vulvar: muchas de las neoplasias en la vulva se diagnostican en etapa temprana.
+Las neoplasias escamosas surgen de manera predominante en el vestíbulo, en el borde que limita el epitelio escamoso y estratificado y queratinizado de la vulva, que está en sentido lateral, y la mucosa escamosa no queratinizada que está en sentido medial, esta franja de demarcación se ha denominado línea de Hart. ~ Lo tomaron en el examen ~ Conarem 2023
+El superficial se sitúa entre la fascia perineal superficial o fascia de Colles y la membrana perineal (fascia perineal profunda). ~ Lo tomaron en el examen ~ Conarem 2024
+Los linfáticos de la vulva y el tercio distal de la vagina drenan en el grupo de ganglios inguinales superficiales. ~ Lo tomaron en el examen ~ Conarem 2024
+== Lo que tomaron: estadificación y pronóstico | ["anios", [2018, 2021]]
+Estadificación y pronóstico: las metástasis hacia los ganglios linfáticos son el factor predictivo de cáncer vulvar único más importante, porque reducen 50% la tasa de supervivencia a largo plazo. ~ Lo tomaron en el examen ~ Conarem 2018 y 2021, Conarem Sub 2025
+Las metástasis hematógenas son la ruta más frecuente de diseminación del tumor. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+Los márgenes quirúrgicos que están libres de tumor disminuyen la tasa de recurrencia local del tumor.
+De este modo, como mínimo, se desea un margen de 2 cm libre de tumor. ~ Lo tomaron en el examen ~ Conarem Sub 2024
+== Lo que tomaron: tratamiento | ["anios", [2020, 2022]]
+Cáncer vulvar. Tratamiento: los procedimientos potenciales, en orden de radicalidad creciente, son escisión local amplia, vulvectomía parcial radical y vulvectomía completa radical.
+Se recomienda la linfadenectomía inguinofemoral en todos los carcinomas epidermoides de la vulva que invadan a una profundidad >1 mm en la primera biopsia, o que tengan un diámetro >2 cm, sea cual sea la profundidad de la invasión. ~ Lo tomaron en el examen ~ Conarem 2022
+De las complicaciones postoperatorias de la linfadenectomía inguinofemoral, la más frecuente es el linfedema, seguido por el linfocele. ~ Lo tomaron en el examen ~ Conarem 2020
+La evidencia de que las metástasis ganglionares aumenten el riesgo de recurrencia en la vulva no es concluyente.
+== Lo que tomaron: enfermedad de Paget de la vulva | ["steps", ["Enfermedad de Paget de la vulva"]]
+Enfermedad de Paget de la vulva: aparece como un área eccematoide, roja y con rezumamiento.
+Las lesiones a menudo están localizadas en los labios mayores, el núcleo central del perineo o el clítoris.
+Se acompaña de enfermedad de Paget invasora o adenocarcinoma de vulva en 10-20% de los casos. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+El 20% de las mujeres con enfermedad de Paget extramamaria mostrará un carcinoma extravulvar.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2024.", "En la vulva la aponeurosis perineal superficial se denomina:"]]
+La respuesta es: Fascia de Colles. ~ Fascia de Colles ~ Conarem 2024
+El cursillo lo explica así. El superficial se sitúa entre la fascia perineal superficial o fascia de Colles y la membrana perineal (fascia perineal profunda).
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2024.", "La linfa de las estructuras de la vulva y el perineo, drenan en los grupos ganglionares:"]]
+La respuesta es: Inguinales. ~ Inguinales ~ Conarem 2024
+El cursillo lo explica así. Los linfáticos de la vulva y el tercio distal de la vagina drenan en el grupo de ganglios inguinales superficiales.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2023.", "Las neoplasias escamosas vulvares se desarrollan predominantemente en:"]]
+La respuesta es: Línea de Hart. ~ Línea de Hart ~ Conarem 2023
+El cursillo lo explica así. Las neoplasias escamosas surgen de manera predominante en el vestíbulo, en el borde que limita el epitelio escamoso y estratificado y queratinizado de la vulva, que está en sentido lateral, y la mucosa escamosa no queratinizada que está en sentido medial, esta franja de demarcación se ha denominado línea de Hart.
+
+# 🚨 | Emergencia obstétrica
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Histerectomía", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Emergencia obstétrica, de Ginecología y Obstetricia. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+== Cuándo salió | ["anios", [2020, 2021, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 6: 2020, 2021, 2023, 2024, 2025 y 2026. ~ 6 de 9 años
+En tu banco hay 29 preguntas de la CONAREM sobre este tema. ~ 29 preguntas para practicar
+== Qué preguntan más | ["steps", ["Hemorragia grave o shock hipovolémico", "Compresión abdominal de la aorta (CAA)", "Colocación del TANN", "Funciones de los miembros del equipo de emergencia: Asistent", "Shock moderado"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Hemorragia grave o shock hipovolémico
+== Histerectomía | ["scale",[["ok","Tipo I","extrafascial: enfermedad benigna"],["warn","Tipo II","uterina a la altura del uréter"],["bad","Tipo III","uterina en su origen: radical"]]]
+En la radical, la arteria uterina se liga donde nace, en la ilíaca interna. ~ Tipo III: uterinas en el origen ilíaco ~ Conarem 2025
+En la del parto cuesta encontrar el cuello, porque está borrado y dilatado. ~ Periparto: cuello borrado y dilatado ~ Conarem 2023
+El uréter pasa por debajo de la arteria uterina: agua debajo del puente. ~ Riesgo: lesión del uréter
+== Primeros minutos | ["steps",["Oxígeno, dos vías, cristaloide rápido","Comprimir la aorta","Tranexámico","Crioprecipitado o fibrinógeno","Sangre"]]
+Se pasa cristaloide tibio y rápido, y se le da oxígeno. ~ Cristaloides + O₂ ~ Conarem 2025
+Compresión de aorta con el puño, arriba del ombligo. Está bien hecha si el pulso femoral desaparece. ~ CAA: sin pulso femoral ~ Conarem 2020 y 2026
+Después del tranexámico, crioprecipitado de cuatro a seis, o un gramo de fibrinógeno. ~ 4–6 crioprecipitados o 1 g de fibrinógeno ~ Conarem 2026
+Si ya está en shock, hay que transfundirle sangre. ~ Transfundir si hay shock ~ Conarem 2020
+== Quién hace qué | ["cards",[["👩‍⚕️","Coordinador: decide"],["1️⃣","Asistente 1: cabeza, aire, signos"],["2️⃣","Asistente 2: vías, sangre, fármacos"],["🏃","Circulante"]]]
+El asistente uno está en la cabecera: vía aérea y signos vitales. ~ Asistente 1: aire, signos, escala ~ Conarem 2024
+La escala de alerta en rojo: control cada cinco a diez minutos. ~ EAPO roja: cada 5–10 min ~ Conarem 2023
+Si después de tres intentos no hay vía, se pasa a la intraósea. ~ 3 intentos: intraósea ~ Conarem 2026
+== Sepsis | ["cards",[["≤100","sistólica"],["≥22","respiraciones"],["🧠","Confusa"],["≥65","meta de presión media"]]]
+Dos de tres: presión, respiración y conciencia. ~ qSOFA: PAS ≤100, FR ≥22, conciencia ~ Conarem 2026
+Noradrenalina para tener sesenta y cinco de media. ~ PAM ≥65 mmHg ~ Conarem 2025
+== Lo que tomaron: hemorragia grave o shock hipovolémico | ["anios", [2020]]
+Hemorragia grave o shock hipovolémico: durante el choque tiende a ocurrir coagulación intravascular diseminada que se instala en la primera hora o antes.
+== Lo que tomaron: compresión abdominal de la aorta (CAA) | ["anios", [2026]]
+Compresión abdominal de la aorta (CAA): palpar la arteria femoral con cuatro dedos paralelos y justos por debajo del ligamento inguinal para comprobarla adecuación de la compresión.
+Si el pulso es palpable durante la compresión, la presión ejercida por el puño es insuficiente.
+Si el pulso femoral no es palpable, la presión ejercida es adecuada. ~ Lo tomaron en el examen ~ Conarem 2026
+== Lo que tomaron: colocación del TANN | ["anios", [2026]]
+Colocación del TANN: consiste en cinco segmentos que comprimen las piernas (segmentos 1, 2 y 3), la pelvis (segmento 4) y el abdomen (segmento 5).
+El segmento abdominal incluye una bola de compresión de espuma que presiona en la zona del útero.
+El TANN se retira por segmento cuando el sangrado se ha reducido y la estabilidad hemodinámica de la paciente se ha mantenido durante al menos dos horas (PA >90 mmHg, frecuencia cardíaca <100 lpm y la concentración de hemoglobina de >7 g/dl).
+Se puede usar la mnemotecnia de los 20: la liberación de la TANN comienza desde los segmentos inferiores (igual que al colocarlo), con intervalos de 20 minutos entre cada segmento y valiéndose de mediciones clínicas (pulso y PAS) antes de retirar cada segmento. ~ Lo tomaron en el examen ~ Conarem 2026
+== Lo que tomaron: funciones de los miembros del equipo de emergencia: Asistent | ["anios", [2024]]
+Funciones de los miembros del equipo de emergencia: Asistente 1: Asistente 1: se encarga de las vías aéreas, la ventilación, el control de signos vitales y estado de conciencia registrando estos datos en la escala de alerta precoz. ~ Lo tomaron en el examen ~ Conarem 2024
+Asistente 2: se encarga de la canalización de la vía venosa periférica, la hidratación parenteral y en evitar la hipotermia.
+Coordinador: organiza el grupo, supervisa las acciones individuales, informa al equipo, coordina una respuesta, facilita explicaciones, se centra en el cuidado integral del paciente.
+Se encargará de leer el protocolo de atención como ayuda cognitiva.
+== Pregunta de examen 1 | ["caso", ["📝", "Sobre la técnica de compresión abdominal de la aorta (CAA) en el choque hipovolémico,", "¿cómo debe verificarse que la presión ejercida es la adecuada?"]]
+La respuesta es: El pulso femoral no debe ser palpable durante la compresión. ~ El pulso femoral no debe ser palpable durante la compresión ~ Conarem 2026
+El cursillo lo explica así. Si el pulso es palpable durante la compresión, la presión ejercida por el puño es insuficiente.
+== Pregunta de examen 2 | ["caso", ["📝", "En la fase de compensación de una emergencia obstétrica, ante la imposibilidad de lograr un acceso venoso periférico,", "¿cuántos intentos sin éxito se recomienda realizarse antes de pasar a una vía intraósea?"]]
+La respuesta es: 3 intentos. ~ 3 intentos ~ Conarem 2026
+El cursillo lo explica así. Si el acceso IV resulta imposible en un espacio de dos minutos y tres intentos sin éxito, será necesario considerar la posibilidad de efectuar un acceso intraóseo.
+== Pregunta de examen 3 | ["caso", ["📝", "Durante el pinzamiento vaginal de las arterias uterinas,", "¿cuál es la indicación específica para la recolocación de las pinzas y la progresión a una histerectomía obstétrica?"]]
+La respuesta es: En casos refractarios al manejo. ~ En casos refractarios al manejo ~ Conarem 2026
+El cursillo lo explica así. En casos refractarios al manejo se procede a recolocación de pinzas y se pasa a la paciente a histerectomía obstétrica.
+
+# 🩸 | Sangrado uterino anormal
+== De qué hablamos | ["steps", ["Qué preguntan más", "Tratar", "PALM-COEIN", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Sangrado uterino anormal, de Ginecología y Obstetricia. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+== Qué preguntan más | ["steps", ["Diagnóstico", "Sangrado uterino anormal", "Leiomiomas (miomas)", "Contraindicaciones para la ablación endometrial", "Etiología"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Diagnóstico
+== Tratar | ["scale",[["ok","Tranexámico","solo los días de regla"],["ok","DIU hormonal","el mejor médico"],["ok","Ablación","no si quiere hijos o hiperplasia"]]]
+Tranexámico tapa los sitios de lisina del plasminógeno. ~ Tranexámico ~ Conarem 2019
+La ablación del endometrio no se hace si hay hiperplasia, porque podría esconder un cáncer. ~ Ablación: no en hiperplasia ~ Conarem 2021
+== PALM-COEIN | ["scale",[["warn","Se ve","Pólipo, Adenomiosis, Leiomioma, Maligno"],["warn","No se ve","Coagulación, Ovulación, Endometrio, Iatrogenia"]]]
+Lo que se ve en la imagen, y lo que no. ~ PALM: estructural · COEIN: no
+El sangrado que aparece entre una regla y otra se llama metrorragia. ~ Intermenstrual: metrorragia ~ FCM-UNA 2021
+Se considera abundante cuando se pierden más de ochenta mililitros. ~ Abundante: >80 ml
+== FIGO | ["mioma",{}]
+Cero, uno y dos: adentro de la cavidad. Son los que sangran. ~ 0–2: submucosos, sangran
+Tres toca el endometrio, pero es todo intramural. ~ 3: contacto con el endometrio ~ Conarem 2026
+Los tipos cinco a siete crecen hacia afuera, y molestan porque aprietan otros órganos. ~ 5–7: subserosos, comprimen
+Cada mioma nace de una sola célula, y son independientes. ~ Monoclonales e independientes ~ Conarem 2023
+== Quién y qué hacer | ["scale",[["warn","Riesgo","obesidad, no tuvo hijos, raza negra"],["ok","Protege","hijos, anticonceptivos"],["ok","Submucoso","histeroscopia"],["ok","Quiere hijos","miomectomía"],["ok","No quiere","histerectomía, embolización"]]]
+Las mujeres con más peso tienen más miomas. ~ IMC alto ~ FCM-UNA 2021
+Si el mioma no da síntomas, solo se controla. ~ Asintomático: observar
+Análogos de GnRH antes de operar, para achicar. ~ GnRH preoperatorio: 3 meses
+== Lo que tomaron: diagnóstico | ["steps", ["Diagnóstico"]]
+Sangrado uterino anormal. Diagnóstico: el objetivo diagnóstico es la exclusión de embarazo o cáncer.
+En mujeres posmenopáusicas con sangrado uterino anormal, la necesidad de excluir cáncer se intensifica y por lo general está indicada una biopsia endometrial.
+La ecografía transvaginal permite la valoración del endometrio, miometrio, superficies del útero y los anexos.
+En las posmenopáusicas con sangrado uterino anormal, el grosor del endometrio se ha correlacionado con el riesgo de cáncer endometrial, en ellas, un grosor endometrial >4 mm por lo general requiere evaluación adicional por medio de una ecografía con infusión de solución salina, histeroscopia o biopsia endometrial.
+== Lo que tomaron: sangrado uterino anormal | ["anios", [2020]]
+Sangrado uterino anormal: en circunstancias normales, las mujeres menstrúan cada 28 ± 7 días.
+El sangrado prolongado dura >8 días por cada periodo menstrual.
+Sangrado intermenstrual define el sangrado, por lo general breve, que ocurre entre menstruaciones bastante normales; este término reemplaza a metrorragia. ~ Lo tomaron en el examen ~ FCM-UNA 2021
+El sangrado por supresión se refiere al sangrado predecible que se produce por una declinación súbita de la concentración de progesterona. ~ Lo tomaron en el examen ~ Conarem 2020
+== Lo que tomaron: leiomiomas (miomas) | ["anios", [2023]]
+Leiomiomas (miomas): son neoplasias benignas de músculo liso que generalmente se originan a partir del miometrio.
+Cada leiomioma se deriva de un solo miocito progenitor; después de su génesis, son tumores sensibles a estrógeno y progesterona. ~ Lo tomaron en el examen ~ Conarem 2023
+La progesterona se considera el mitógeno crucial para el crecimiento y desarrollo del leiomioma uterino y, a su vez, el estrógeno funciona para regular en dirección ascendente y mantener los receptores de progesterona. ~ Lo tomaron en el examen ~ Conarem Sub 2025
+Los ejemplos son menarquia temprana, obesidad y síndrome de ovario poliquístico. ~ Lo tomaron en el examen ~ FCM-UNA 2021
+== Lo que tomaron: etiología | ["anios", [2019]]
+Sangrado uterino anormal. Etiología: el sangrado uterino verdadero por lo general se produce por exposición aumentada a estrógeno endógeno o exógeno.
+Se sospecha un cuerpo extraño cuando se desarrolla en niñas sin signos de pubertad o sin hallazgos locales. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+Después de la adolescencia, aumentan las tasas de hemorragia por embarazo y ETS. Durante la perimenopausia, como ocurre con las niñas perimenárquicas, el sangrado uterino anovulatorio por disfunción del eje hipotálamo-hipófisis-ovárico es un hallazgo más frecuente. ~ Lo tomaron en el examen ~ Conarem 2019
+Con el envejecimiento aumentan los riesgos de crecimiento neoplásico benigno y maligno.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2025.", "¿Cuál es el factor mitógeno más decisivo para la proliferación de leiomiomas:"]]
+La respuesta es: Progesterona. ~ Progesterona ~ Conarem 2025
+El cursillo lo explica así. La progesterona se considera el mitógeno crucial para el crecimiento y desarrollo del leiomioma uterino y, a su vez, el estrógeno funciona para regular en dirección ascendente y mantener los receptores de progesterona.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2024.", "En una ecografía transvaginal, si se encuentran cambios estructurales anormales en el endometrio, caracterizado por un patrón estructural heterogéneo, se sugiere:"]]
+La respuesta es: Cáncer endometrial. ~ Cáncer endometrial ~ Conarem 2024
+El cursillo lo explica así. En las posmenopáusicas con sangrado uterino anormal, el grosor del endometrio se ha correlacionado con el riesgo de cáncer endometrial, en ellas, un grosor endometrial >4 mm por lo general requiere evaluación adicional por medio de una ecografía con infusión de solución salina, histeroscopia o biopsia endometrial.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2019.", "Las hemorragias uterinas en la perimenopausia y en la adolescencia son determinadas por:"]]
+La respuesta es: Disfunción del eje hipotálamo-hipófisis-ovario. ~ Disfunción del eje hipotálamo-hipófisis-ovario ~ Conarem 2019
+El cursillo lo explica así. Después de la adolescencia, aumentan las tasas de hemorragia por embarazo y ETS. Durante la perimenopausia, como ocurre con las niñas perimenárquicas, el sangrado uterino anovulatorio por disfunción del eje hipotálamo-hipófisis-ovárico es un hallazgo más frecuente.
+
+# 🍇 | Enfermedad trofoblástica gestacional
+== De qué hablamos | ["steps", ["Qué preguntan más", "Completa o parcial", "Tratar y seguir", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Enfermedad trofoblástica gestacional, de Ginecología y Obstetricia. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+== Qué preguntan más | ["steps", ["Mola hidatiforme", "Tratamiento", "Enfermedad trofoblástica gestacional", "Coriocarcinoma gestacional", "Diagnóstico"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Mola hidatiforme
+== Completa o parcial | ["scale",[["bad","Completa","46,XX, todo paterno, sin embrión, hCG altísima"],["warn","Parcial","69,XXX o XXY, con algo de tejido fetal"]]]
+Completa: diploide, todo del padre, sin bebé. ~ Completa: 46,XX, sin embrión ~ Conarem 2020, 2025 y 2026
+La mola parcial es triploide: tiene sesenta y nueve cromosomas en vez de cuarenta y seis. ~ Parcial: triploide, 69 ~ Conarem 2025
+== Tratar y seguir | ["steps",["Radiografía de tórax","Aspiración y legrado","Anti-D si es Rh negativo","β-hCG hasta que sea indetectable","Y cada mes, 6 meses más"]]
+Se vacía con aspiración. La quimio preventiva no es de rutina. ~ Aspiración; sin quimio profiláctica
+Después de vaciarla, se mide la h C G varias veces hasta que desaparezca. ~ Seguimiento: β-hCG seriada ~ Conarem 2026
+Ya negativa, una vez por mes, seis meses, y sin embarazarse. ~ Cada 30 días por 6 meses ~ Conarem 2024
+== Cómo se ve | ["mola",{}]
+Útero más grande de lo que toca, sangrado, muchos vómitos, y a veces preeclampsia temprana. ~ Útero grande, sangrado, hiperémesis
+En la ecografía, el útero se ve lleno de puntitos blancos, como copos de nieve. ~ Eco: copos o tormenta de nieve ~ Conarem 2021
+Al microscopio, vellosidades hinchadas y trofoblasto que prolifera. ~ Micro: vellosidades edematosas ~ Conarem 2021
+== Cómo se forma | ["scale",[["bad","Completa","óvulo vacío + espermatozoide que se duplica"],["warn","Parcial","óvulo normal + dos espermatozoides"]]]
+La completa es toda del papá, porque el óvulo vino vacío. ~ Completa: androgénesis
+La parcial tiene un juego de la mamá y dos del papá. ~ Parcial: 1 materno + 2 paternos
+La completa se hace maligna más seguido: quince a veinte por ciento. La parcial, menos de cinco. ~ Riesgo de NTG: completa 15–20 % · Parcial 1–5 %
+== Lo que tomaron: mola hidatiforme | ["anios", [2020, 2021, 2025, 2026]]
+Mola hidatiforme: una mola completa tiene vellosidades coriónicas anormales que presentan como una masa de vesículas claras que varían en tamaño y forman racimos que cuelgan de delgados pedículos. ~ Lo tomaron en el examen ~ Conarem 2021 y 2025
+Por lo general, son 46,XX y son resultado de androgénesis, es decir, ambos juegos de cromosomas son paternos. ~ Lo tomaron en el examen ~ Conarem 2020, 2025 y 2026
+Las molas parciales poseen un cariotipo triploide, que puede ser 69,XXX, 69,XXX, o, de manera mucho menos frecuente, 69,XYY. Éstas están compuestas de dos juegos haploides de cromosomas paternos que se aportaron mediante dispermia y de un juego haploide materno. ~ Lo tomaron en el examen ~ Conarem 2025
+El embarazo molar sin tratamiento casi siempre provoca sangrado uterino; las náuseas y vómitos pueden ser importantes.
+== Lo que tomaron: tratamiento | ["anios", [2024, 2026]]
+Enfermedad trofoblástica gestacional. Tratamiento: la evaluación preoperatoria intenta identificar posibles complicaciones como la preeclampsia, el hipertiroidismo, la anemia, la enfermedad metastásica y los desequilibrios hidroelectrolíticos por hiperemesis y.
+La vigilancia después del tratamiento se efectúa mediante medición seriada de la β-hCG para detectar proliferación trofoblástica persistente o renovada. ~ Lo tomaron en el examen ~ Conarem 2026
+Una vez que la β-hCG es indetectable, su desaparición se confirma al medir la concentración cada mes durante 6 meses más. ~ Lo tomaron en el examen ~ Conarem 2024
+Después de estos 6 meses, se interrumpe el monitoreo y se permite el embarazo.
+== Lo que tomaron: enfermedad trofoblástica gestacional | ["steps", ["Enfermedad trofoblástica gestacional"]]
+Enfermedad trofoblástica gestacional: abarca un grupo de tumores caracterizados por una proliferación anormal del trofoblasto.
+El trofoblasto produce gonadotropina coriónica humana, por lo que la medición de esta hormona peptídica en el suero es esencial para el diagnóstico, el tratamiento y la vigilancia.
+Se dividen en mola hidatiforme (mola hidatiforme completa benigna, mola hidatiforme parcial, mola invasora maligna) que se caracteriza por poseer vellosidades, y en neoplasias malignas trofoblásticas no molares (coriocarcinoma, tumor trofoblástico del sitio placentario y tumor trofoblástico epitelioide), que carecen de vellosidades.
+Las formas malignas de la enfermedad trofoblástica gestacional se denominan neoplasias trofoblásticas gestacionales e incluyen a la mola invasiva, el coriocarcinoma, el tumor trofoblástico del sitio placentario y el tumor trofoblástico epitelioide.
+== Lo que tomaron: Coriocarcinoma gestacional | ["anios", [2023]]
+Coriocarcinoma gestacional: es la variedad más común de neoplasia trofoblástica después de un embarazo de término o un aborto y solo una tercera parte ocurre tras un embarazo molar. ~ Lo tomaron en el examen ~ Conarem 2023
+Invade al miometrio y vasos sanguíneos para producir hemorragia y necrosis.
+Casi siempre emite metástasis desde las primeras etapas y se disemina por vía hematógena, más frecuentemente a pulmones y vagina.
+Se acompañan a menudo de quistes de la teca luteínica.
+== Pregunta de examen 1 | ["caso", ["📝", "Se evalúa a una paciente con diagnóstico de enfermedad trofoblástica gestacional. La biopsia revela proliferación trofoblástica extensa, atipia trofoblástica pronunciada y ausencia de embrión.", "¿Cuál es el diagnóstico más probable?"]]
+La respuesta es: Mola hidatiforme completa. ~ Mola hidatiforme completa ~ Conarem 2025
+El cursillo lo explica así. La neoplasia trofoblástica gestacional es más frecuente después de una mola hidatidiforme completa.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2023.", "Constituye la variedad más común de neoplasia trofoblástica después de un embarazo de término o un aborto:"]]
+La respuesta es: Coriocarcinoma gestacional. ~ Coriocarcinoma gestacional ~ Conarem 2023
+El cursillo lo explica así. Coriocarcinoma gestacional: es la variedad más común de neoplasia trofoblástica después de un embarazo de término o un aborto y solo una tercera parte ocurre tras un embarazo molar.
+
+# 🌱 | Implantación y desarrollo placentario
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "El blastocisto", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Implantación y desarrollo placentario, de Ginecología y Obstetricia. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+== Cuándo salió | ["anios", [2019, 2020, 2021, 2023, 2024, 2025]]
+De los últimos nueve años salió en 6: 2019, 2020, 2021, 2023, 2024 y 2025. ~ 6 de 9 años
+Y antes también lo habían tomado en 2008, 2009, 2010, 2012 y 2013. ~ Antes: 2008, 2009, 2010, 2012 y 2013
+En tu banco hay 18 preguntas de la CONAREM sobre este tema. ~ 18 preguntas para practicar
+== Qué preguntan más | ["steps", ["Amnios", "Implantación y desarrollo placentario", "Blastocisto", "Ciclo ovárico-endometrial", "Fecundación"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Amnios
+== El blastocisto | ["blasto",{}]
+Adentro, la masa celular interna, que será el bebé. Afuera, el trofoblasto, que será la placenta. ~ Interna: embrión · Externa: trofoblasto
+De ciento siete células, solo ocho forman el embrión. Son muchas menos que las de afuera. ~ 107 células: 8 embrión y 99 trofoblasto ~ Conarem 2025
+== El viaje | ["time",[["Día 0","fecundación en la trompa"],["Día 3","mórula entra al útero"],["Día 4–5","blastocisto"],["Día 6–7","implantación"]]]
+La fecundación es en la trompa, y dentro del primer día después de ovular. ~ Fecundación: en la trompa, <24 h
+A los tres días entra al útero como una mora: la mórula. ~ Mórula: día 3
+Y se implanta como blastocisto, a los seis o siete días. ~ Implantación: blastocisto, 6–7 días ~ Conarem 2019
+El lugar habitual es la pared posterior, arriba. ~ Sitio: pared posterior y superior
+== hCG | ["bars",[["4 semanas",12,"sube"],["9 semanas",100,"pico"],["16 semanas",18,"baja"],["Término",20,"estable"]]]
+Tiene dos subunidades. La alfa es igual en L H, F S H y T S H. La beta es la propia. ~ Dos subunidades: α y β ~ Conarem 2020
+En un embarazo normal, la h C G se duplica cada dos días, más o menos. ~ Se duplica cada 2 días ~ Conarem 2019
+El pico es a los sesenta o setenta días. ~ Máximo: 60–70 días ~ Conarem 2025
+Su trabajo: mantener vivo el cuerpo lúteo. ~ Mantiene el cuerpo lúteo
+== El amnios | ["cards",[["💪","Da la resistencia"],["🚫","Sin vasos"],["💧","Regula el líquido"],["34 semanas","máximo de líquido"]]]
+Es la capa más interna, no tiene vasos, y da toda la resistencia. ~ Fuerza de tensión: amnios ~ Conarem 2023
+El amnios también deja pasar agua y sales, y así mantiene estable el líquido. ~ Homeostasis del líquido amniótico ~ Conarem 2025
+== Lo que tomaron: amnios | ["anios", [2023, 2025]]
+Amnios: al término, el amnios es una membrana resistente y firme, pero flexible.
+El amnios es identificable por primera vez en el séptimo u octavo días del desarrollo embrionario.
+Hasta cerca de la semana 34 de gestación, el líquido amniótico aumenta con la edad gestacional, después de ese momento el volumen disminuye.
+El amnios es metabólicamente activo, participa en el transporte de solutos y agua para la homeostasis del fluido amniótico y produce compuestos bioactivos. ~ Lo tomaron en el examen ~ Conarem 2025
+== Lo que tomaron: implantación y desarrollo placentario | ["anios", [2019, 2020]]
+Implantación y desarrollo placentario: es una glucoproteína con actividad biológica similar a la de la LH. Está compuesta de dos subunidades diferentes, ⍺ y β. ~ Lo tomaron en el examen ~ Conarem 2020
+Está estructuralmente relacionada con otras tres hormonas LH, FSH y TSH, ya que comparten una subunidad alfa común, pero la subunidad β es diferente.
+Más tarde en el primer trimestre, la hCG se produce casi de manera exclusiva en el sincitiotrofoblasto y alcanza su concentración máxima alrededor de las nueve semanas de gestación.
+Los niveles plasmáticos aumentan con mucha rapidez, duplicándose cada 2 días en el primer trimestre. ~ Lo tomaron en el examen ~ Conarem 2019
+== Lo que tomaron: blastocisto | ["anios", [2025]]
+Blastocisto: cuatro o cinco días después de la fecundación, el blastocisto de 58 células se diferencia en cinco células productoras de embrión (masa celular interna) y las 53 células externas restantes (trofoectodermo) se destinan a formar el trofoblasto.
+En el blastocisto de 107 células, las ocho células que darán lugar al embrión están rodeadas por 99 células trofoblásticas. ~ Lo tomaron en el examen ~ Conarem 2025
+El blastocisto se libera de la zona pelúcida por la secreción de proteasas específicas de las glándulas endometriales de la fase secretora.
+== Lo que tomaron: ciclo ovárico-endometrial | ["steps", ["Ciclo ovárico-endometrial"]]
+Ciclo ovárico-endometrial: la ovulación cíclica continúa durante casi 40 años entre la menarca y la menopausia.
+Sin anticoncepción existen cerca de 400 oportunidades de embarazo, las cuales están reguladas por interacciones complejas del eje hipotálamo-hipófisis-ovario.
+El endometrio experimenta cambios cíclicos reproducidos fielmente como preparación para el embarazo.
+Los contribuyentes esenciales a este proceso incluyen la hormona liberadora de gonadotropina (GnRH), las gonadotropinas como la hormona foliculoestimulante (FSH) y hormona luteinizante (LH) y las hormonas esteroides sexuales estrógenos y progesterona.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2025.", "En el embarazo, la concentración sérica de hCG alcanza su nivel máximo entre los:"]]
+La respuesta es: 60 y 70 días. ~ 60 y 70 días ~ Conarem 2025
+El cursillo lo explica así. La molécula de hCG es detectable en el plasma de las mujeres embarazadas 7 a 9 días después de la secreción súbita de LH que precede a la ovulación.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2023.", "Toda la fuerza tensil, así como la resistencia al desgarre y la rotura de las membranas fetales, radica en:"]]
+La respuesta es: El amnios. ~ El amnios ~ Conarem 2023
+El cursillo lo explica así. Amnios: al término, el amnios es una membrana resistente y firme, pero flexible.
+
+# 🤰 | Fisiología materna
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Las hormonas de la grasa", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Fisiología materna, de Ginecología y Obstetricia. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+== Cuándo salió | ["anios", [2019, 2020, 2021, 2022, 2025, 2026]]
+De los últimos nueve años salió en 6: 2019, 2020, 2021, 2022, 2025 y 2026. ~ 6 de 9 años
+Y antes también lo habían tomado en 2009 y 2012. ~ Antes: 2009 y 2012
+En tu banco hay 16 preguntas de la CONAREM sobre este tema. ~ 16 preguntas para practicar
+== Qué preguntan más | ["steps", ["Coagulación y fibrinolisis", "Leptina", "Otras adipocitoquinas", "Volumen sanguíneo", "Aparato urinario"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Coagulación y fibrinolisis
+== Las hormonas de la grasa | ["scale",[["ok","Leptina","tejido adiposo; pico en el 2.º trimestre"],["ok","Adiponectina","sensibiliza a la insulina"],["warn","Grelina","estómago: hambre"]]]
+Fuera del embarazo, la leptina viene del tejido adiposo. ~ Leptina: tejido adiposo ~ Conarem 2020
+En la embarazada llega al máximo en el segundo trimestre. ~ Leptina: pico en el 2.º trimestre ~ Conarem Sub 2021 y 2022
+La adiponectina se relaciona con la energía y el crecimiento del feto. ~ Adiponectina: lípidos y crecimiento fetal ~ Conarem 2021
+== Coagulación | ["cards",[["450","mg/100 mL de fibrinógeno"],["⬆️","Casi todos los factores"],["XI y XIII","no aumentan"],["⬇️","Plaquetas, un poco"]]]
+El embarazo es un estado procoagulante: se prepara para sangrar en el parto. ~ Estado procoagulante
+El fibrinógeno sube casi cincuenta por ciento, a unos cuatrocientos cincuenta. ~ Fibrinógeno +50 %: 450 mg/100 mL ~ Conarem 2019 y 2026
+Suben todos los factores, menos el once y el trece. ~ No suben: XI y XIII
+== Volumen | ["cards",[["⬆️⬆️","Plasma: sube mucho"],["⬆️","Glóbulos rojos: suben menos"],["=","Sangre más diluida"]]]
+La sangre aumenta de cuarenta a cuarenta y cinco por ciento, hacia las treinta y dos semanas. ~ +40–45 % a las 32–34 semanas ~ Conarem 2026
+Pero sube más el plasma que los glóbulos rojos. ~ Más plasma que eritrocitos (+450 mL)
+Por eso la hemoglobina baja. Es hemodilución, no hemoconcentración. ~ Hemodilución fisiológica ~ FCM-UNA 2022
+== Uréteres | ["cards",[["86 %","dilatación del lado derecho"],["Hidronefrosis","fisiológica"]]]
+El útero comprime los uréteres y se dilatan, sobre todo el derecho. ~ Dilatación derecha: 86 % ~ Conarem 2025
+En la ecografía parece una hidronefrosis, y es fisiológica. ~ Hidronefrosis: cambio normal ~ FCM-UNA 2023
+== Lo que tomaron: coagulación y fibrinolisis | ["anios", [2019, 2026]]
+Coagulación y fibrinolisis: en la gestación normal se incrementa la coagulación y la fibrinólisis, pero se mantienen equilibradas.
+Existe aumento de la concentración de todos los factores de coagulación, excepto XI y XIII. El nivel y la tasa de generación de trombina aumentan de manera progresiva.
+La concentración de fibrinógeno se eleva en casi 50%. ~ Lo tomaron en el examen ~ Conarem 2019
+Al final de la gestación, el promedio es de 450 mg/100 mL, con un intervalo de 300 a 600 mg/100 mL. La actividad fibrinolítica se reduce en el embarazo normal. ~ Lo tomaron en el examen ~ Conarem 2026
+== Lo que tomaron: leptina | ["anios", [2020]]
+Leptina: hormona peptídica secretada principalmente por el tejido adiposo en los no gestantes. ~ Lo tomaron en el examen ~ Conarem 2020
+Entre las gestantes de peso normal, los niveles séricos de leptina aumentan y alcanzan su punto máximo durante el 2do trimestre y se estabilizan hasta el término del embarazo en concentraciones 2 a 4 veces más elevadas en comparación con las no embarazadas. ~ Lo tomaron en el examen ~ Conarem Sub 2021 y 2022
+En todos los casos, sus concentraciones decrecen después del parto, lo que refleja la cantidad significativa que produce la placenta.
+Niveles más bajos están relacionados con restricción del crecimiento fetal.
+== Lo que tomaron: otras adipocitoquinas | ["anios", [2021]]
+Otras adipocitoquinas: la adiponectina es un péptido producido principalmente en la grasa materna pero no en la placenta.
+Puede participar en el embarazo temprano para asegurar una fuente de glucógeno y proporcionar energía al feto. ~ Lo tomaron en el examen ~ Conarem 2021
+La grelina es un péptido secretado principalmente por el estómago en respuesta al hambre, también se expresa en la placenta y tal vez participa en el crecimiento fetal y la proliferación celular.
+Coopera con otros factores neuroendocrinos en la homeostasis energética.
+== Lo que tomaron: volumen sanguíneo | ["anios", [2026]]
+Volumen sanguíneo: la hipervolemia promedia de 40 a 45% por encima del volumen de sangre en las no gestantes después de las 32-34 semanas de gestación. ~ Lo tomaron en el examen ~ Conarem 2026
+Existe un mayor agregado de plasma que eritrocitos a la circulación materna, el incremento en el volumen de eritrocitos tiene un promedio de 450 mL.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2026.", "Durante la gestación normal, las concentraciones de fibrinógeno plasmático al final del embarazo alcanzan en promedio:"]]
+La respuesta es: 450 mg/100 mL. ~ 450 mg/100 mL ~ Conarem 2026
+El cursillo lo explica así. Al final de la gestación, el promedio es de 450 mg/100 mL, con un intervalo de 300 a 600 mg/100 mL. La actividad fibrinolítica se reduce en el embarazo normal.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2025.", "En el embarazo, la concentración sérica de hCG alcanza su nivel máximo entre los:"]]
+La respuesta es: 60 y 70 días. ~ 60 y 70 días ~ Conarem 2025
+El cursillo lo explica así. El tamaño máximo de la hipófisis puede llegar a 12 mm en los primeros días del puerperio, involuciona de manera rápida y alcanza el tamaño normal a los 6 meses posparto.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2022.", "Durante el embarazo las causas de la hiperlipidemia materna son:"]]
+La respuesta es: La resistencia a la insulina y la estimulación estrogénica. ~ La resistencia a la insulina y la estimulación estrogénica ~ Conarem 2022
+El cursillo lo explica así. Las causas de la hiperlipidemia son la resistencia a la insulina y la estimulación estrogénica.
+
+# 📍 | Embarazo ectópico
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Tratamiento", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Embarazo ectópico, de Ginecología y Obstetricia. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+== Cuándo salió | ["anios", [2018, 2019, 2021, 2023, 2025, 2026]]
+De los últimos nueve años salió en 6: 2018, 2019, 2021, 2023, 2025 y 2026. ~ 6 de 9 años
+Y antes también lo habían tomado en 2006 y 2008. ~ Antes: 2006 y 2008
+En tu banco hay 16 preguntas de la CONAREM sobre este tema. ~ 16 preguntas para practicar
+== Qué preguntan más | ["steps", ["Embarazo tubárico", "Médico", "Diagnóstico", "Embarazo ectópico", "Embarazo ovárico"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Embarazo tubárico
+== Tratamiento | ["scale",[["ok","Metotrexato","estable, masa chica, sin latido, β baja"],["warn","Laparoscopia","estable y necesita cirugía"],["bad","Laparotomía","inestable"]]]
+Dosis única, cincuenta por metro cuadrado. Múltiple, uno por kilo, los días uno, tres, cinco y siete. ~ Única 50 mg/m² · Múltiple 1 mg/kg ~ Conarem 2025
+Masa de hasta cuatro centímetros en la pregunta del examen. ~ Masa no >40 mm ~ Conarem 2021
+La beta se controla los días cuatro y siete. Tiene que bajar más de quince por ciento. ~ Días 4 y 7: baja >15 %
+La salpingostomía es para conservar la fertilidad. ~ Salpingostomía: desea fertilidad ~ Conarem Sub 2023
+== Dónde | ["ecto",{}]
+Noventa y cinco por ciento en la trompa, y de esos, la ampolla. ~ Ampolla 70 %, istmo 12 %, fimbria 11 % ~ Conarem 2018 y FCM-UNA 2023
+El mayor riesgo es haber tenido una cirugía de trompas. ~ Riesgo: cirugía tubaria ~ Conarem 2019
+== Los números | ["cards",[[">25","progesterona: lo descarta"],["β-hCG","no distingue ectópico de aborto"],["Masa anexial","separada del ovario"]]]
+Progesterona mayor a veinticinco: embarazo dentro del útero y vivo. ~ >25 ng/ml: excluye ectópico ~ Conarem 2025
+La beta seriada no diferencia un ectópico de un embarazo que no evoluciona. ~ β-hCG seriada: no distingue ~ FCM-UNA 2025
+== Los raros | ["scale",[["bad","Intersticial","rompe tarde: 8–16 semanas, sangra mucho"],["warn","Ovárico","criterios de Spiegelberg"],["warn","Cervical","metotrexato"],["warn","Cicatriz de cesárea","cada vez más común"]]]
+El embarazo en el ovario se confirma con los criterios de Spiegelberg. ~ Ovárico: Spiegelberg ~ Conarem 2026
+== Lo que tomaron: embarazo tubárico | ["anios", [2018, 2019]]
+Embarazo tubárico: casi 95% de los embarazos ectópicos se implantan en los diversos segmentos de la trompa de Falopio.
+La ampolla es el sitio más frecuente (70%), seguido del istmo (12%), fimbriales (11%) y tubáricos intersticiales (2%). ~ Lo tomaron en el examen ~ Conarem 2018 y FCM-UNA 2023
+Las cirugías de la trompa por un embarazo tubárico previo, para restauración de la fecundidad o para esterilización, confieren el riesgo más alto de implantación tubárica. ~ Lo tomaron en el examen ~ Conarem 2019
+Con cualquier forma de anticoncepción, el número absoluto de embarazos ectópicos disminuye porque previenen el embarazo de manera efectiva.
+== Lo que tomaron: médico | ["anios", [2021]]
+Médico: para la mayoría se prefiere el tratamiento médico a fin de evitar los riesgos quirúrgicos.
+Los criterios que lo descalifican son rotura de una trompa de Falopio y contraindicaciones farmacológicas.
+La mejor candidata para la terapia médica es la mujer que está asintomática, motivada y que cumple con el régimen.
+Algunos predictores clásicos de éxito de la terapia médica incluyen un bajo nivel inicial de -hCG, embarazo ectópico pequeño y ausencia de β actividad cardiaca embrionaria. ~ Lo tomaron en el examen ~ Conarem 2021
+== Lo que tomaron: diagnóstico | ["anios", [2025]]
+Embarazo ectópico. Diagnóstico: existe consenso en considerar que los valores seriados de β-hCG no permiten diferenciar entre un embarazo ectópico y una gestación intrauterina anormal no evolutiva. ~ Lo tomaron en el examen ~ EU FCM-UNA 2025
+La determinación de la progesterona solo nos informa sobre las posibilidades evolutivas de la gestación, pero no permite distinguir entre un embarazo ectópico y una gestación intrauterina.
+Un valor de progesterona sérica >25 ng/ml sugiere un embarazo intrauterino vivo y descarta embarazo ectópico. ~ Lo tomaron en el examen ~ Conarem 2025
+La visualización directa de las trompas de Falopio y la pelvis por laparoscopia ofrece un diagnóstico confiable en la mayoría de los casos y también permite una transición fácil al tratamiento quirúrgico definitivo.
+== Lo que tomaron: embarazo ectópico | ["anios", [2025]]
+Embarazo ectópico: dosis múltiple: metotrexato 1 mg/kg días 1, 3, 5 y 7. ~ Lo tomaron en el examen ~ Conarem 2025
+El seguimiento de la terapia de dosis única requiere determinaciones de -hCG sérica los días 4 y 7 después de la inyección inicial.
+Si el nivel no disminuye β >15% entre esos días, entonces se requiere una segunda dosis de MTX.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2025.", "El nivel de progesterona sérica que excluye el embarazo ectópico con una sensibilidad del 92% es de:"]]
+La respuesta es: >25 ng/ml. ~ >25 ng/ml ~ Conarem 2025
+El cursillo lo explica así. Un valor de progesterona sérica >25 ng/ml sugiere un embarazo intrauterino vivo y descarta embarazo ectópico.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2021.", "En un embarazo ectópico, ¿en qué caso se puede realizar tratamiento farmacológico (no quirúrgico)?"]]
+La respuesta es: Diámetro de la masa ectópica no > 40 mm. ~ Diámetro de la masa ectópica no > 40 mm ~ Conarem 2021
+El cursillo lo explica así. El nivel inicial de β-hCG sérica es el mejor indicador pronóstico para una dosis única de MTX. Cuando la masa ectópica es ≤3.5 cm, la tasa de éxito es del 93% con una sola dosis de MTX. Protocolos de tratamiento médico del embarazo ectópico.
+
+# 🩸 | Hemorragia posparto
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Prevenir", "Las cuatro T", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Hemorragia posparto, de Ginecología y Obstetricia. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+Para ubicarnos, esto dice el cursillo. Hemorragia posparto (HPP): es la pérdida sanguínea >500 ml en las primeras 24 h tras un parto vaginal o >1000 ml tras una cesárea, o la presencia de signos y síntomas de inestabilidad hemodinámica o necesidad de transfusión sanguínea.
+== Cuándo salió | ["anios", [2019, 2020, 2021, 2024, 2025, 2026]]
+De los últimos nueve años salió en 6: 2019, 2020, 2021, 2024, 2025 y 2026. ~ 6 de 9 años
+Y antes también lo habían tomado en 2009, 2012 y 2013. ~ Antes: 2009, 2012 y 2013
+En tu banco hay 12 preguntas de la CONAREM sobre este tema. ~ 12 preguntas para practicar
+== Qué preguntan más | ["steps", ["Hemorragia posparto", "Prevención de la hemorragia postparto", "Rotura uterina", "Tratamiento de la hemorragia postparto por atonía uterina"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Hemorragia posparto
+== Prevenir | ["steps",["Oxitocina 10 UI IM","Tracción controlada del cordón","Masaje del útero"]]
+Diez unidades de oxitocina apenas sale el bebé, a todas. ~ Oxitocina 10 UI ~ Conarem 2019 y 2025
+== Las cuatro T | ["bars",[["Tono",70,"70 %"],["Trauma",19,"desgarros"],["Tejido",10,"restos"],["Trombina",3,"coagulación"]]]
+Siete de cada diez son porque el útero no se contrae. ~ Tono: 70 %
+Útero duro y sigue sangrando: buscá un desgarro. ~ Útero firme + sangrado: trauma
+Se llama hemorragia a más de quinientos en el parto, o mil en la cesárea. ~ >500 ml vaginal, >1.000 cesárea
+== Lo que tomaron: hemorragia posparto | ["anios", [2024, 2026]]
+Hemorragia posparto (HPP): - Si se acompaña de sangrado y atonía/hipotonía uterina use los oxitócicos que se pueden administrar juntos o en forma secuencial: oxitocina 10 U IM ó 5U EV, diluido, pasar lentamente en 5 minutos.
+El resto de fármacos uterotónicos están indicados en caso de que no esté disponible la oxitocina, o si no cede el sangrado tras su utilización: ergometrina 0,2 mg IM o EV, misoprostol 1 dosis de 800 µg sublingual preferente o por vía oral o rectal, ácido tranexámico 1 g EV. ~ Lo tomaron en el examen ~ Conarem 2026; Conarem 2024
+== Lo que tomaron: prevención de la hemorragia postparto | ["anios", [2019, 2025]]
+Hemorragia posparto (HPP). Prevención de la hemorragia postparto: se recomienda el uso de agentes uterotónicos para la prevención de la HPP durante el alumbramiento, para todos los partos. ~ Lo tomaron en el examen ~ Conarem 2025
+La oxitocina (10 UI IM) es el uterotónico recomendado para la prevención de la HPP. ~ Lo tomaron en el examen ~ Conarem 2019
+Si se dispone de carbetocina puede administrarse, dosis única de 100 mcg/cc IV en bolo en un lapso de por lo menos un minuto después de haber finalizado el parto.
+En los lugares en los que no se dispone de oxitocina, se recomienda el uso de otros agentes uterotónicos inyectables (ergometrina/metilergometrina o la combinación farmacológica fija de oxitocina y ergometrina) o misoprostol oral.
+== Lo que tomaron: hemorragia posparto | ["anios", [2020]]
+Hemorragia posparto (HPP): - Considere la terapia transfusional si hemoglobina si es menor de 7g/dl o presenta shock. ~ Lo tomaron en el examen ~ Conarem 2020
+== Lo que tomaron: rotura uterina | ["steps", ["Rotura uterina"]]
+Rotura uterina: presencia de una solución de continuidad en la pared del útero gestante.
+La rotura es completa cuando involucra todo el espesor de la pared uterina e incluso el peritoneo visceral.
+El producto y la placenta pueden exteriorizarse del útero de forma total o parcial.
+El mayor factor de riesgo es la cesárea previa.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2024.", "En el protocolo de manejo del tratamiento de atonía-hipotonía uterina, la dosis recomendada de misoprostol es:"]]
+La respuesta es: 800 µg por vía sublingual. ~ 800 µg por vía sublingual ~ Conarem 2024
+El cursillo lo explica así. El resto de fármacos uterotónicos están indicados en caso de que no esté disponible la oxitocina, o si no cede el sangrado tras su utilización: ergometrina 0,2 mg IM o EV, misoprostol 1 dosis de 800 µg sublingual preferente o por vía oral o rectal, ácido tranexámico 1 g EV.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2020.", "En una hemorragia posparto, considerar la terapia transfusional:"]]
+La respuesta es: Presencia de shock. ~ Presencia de shock ~ Conarem 2020
+El cursillo lo explica así. - Considere la terapia transfusional si hemoglobina si es menor de 7g/dl o presenta shock.
+
+# ⚠️ | Dolor pélvico
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Otros", "Crónico", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Dolor pélvico, de Ginecología y Obstetricia. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+== Cuándo salió | ["anios", [2019, 2021, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 6: 2019, 2021, 2023, 2024, 2025 y 2026. ~ 6 de 9 años
+Y antes también lo habían tomado en 2007 y 2012. ~ Antes: 2007 y 2012
+En tu banco hay 11 preguntas de la CONAREM sobre este tema. ~ 11 preguntas para practicar
+== Qué preguntan más | ["steps", ["Síndrome de congestión pélvica", "Síndrome de remanente ovárico y de retención ovárica", "Dismenorrea", "Etiología urológica", "Dispareunia"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Síndrome de congestión pélvica
+== Otros | ["scale",[["ok","Dismenorrea primaria","joven, primer día; ibuprofeno"],["warn","Al entrar","vulvitis"],["warn","Profunda","endometriosis"],["warn","Vejiga dolorosa","duele al llenarse"]]]
+Dismenorrea primaria: después de descartar lo demás. ~ Primaria: descartar secundarias ~ Conarem Sub 2026
+Si le duele al comienzo de la penetración, la causa suele ser una vulvitis. ~ Dispareunia de inserción: vulvitis ~ Conarem Sub 2023
+Vejiga que duele al llenarse y mejora al orinar: mastocitos y pared permeable. ~ Cistitis intersticial ~ Conarem 2019
+Remanente o retención: cambia si el pedacito quedó sin querer o a propósito. ~ Retención vs remanente: cantidad de tejido ~ Conarem 2021
+== Crónico | ["cards",[["🌋","Endometriosis: la primera"],["🦋","Congestión: várices"],["🚽","Intestino irritable"],["💧","Vejiga dolorosa"],["🪢","Pudendo"]]]
+Más de seis meses. La primera es la endometriosis. ~ Crónico: endometriosis
+Congestión: vena ovárica de seis milímetros o más, y peor parada. ~ Vena ovárica ≥6 mm ~ Conarem 2024
+Las venas dilatadas de la pelvis liberan sustancias que causan dolor. ~ Mediadores nociceptivos ~ Conarem 2019
+El dolor crónico cambia el cerebro: menos tálamo. ~ ↓ sustancia gris talámica ~ Conarem 2026
+== Lo que tomaron: síndrome de congestión pélvica | ["anios", [2019, 2024]]
+Síndrome de congestión pélvica: el flujo sanguíneo retrógrado a través de válvulas incompetentes a menudo hace que las venas ováricas o pélvicas estén tortuosas y congestionadas.
+El resultado es dolor, sensación de presión y pesadez pélvicos crónicos, y se conoce como síndrome de congestión pélvica.
+Se desconoce la causa del dolor en la congestión pélvica, pero se sugieren la dilatación de grandes vasos, la estasis concomitante y la liberación de mediadores nociceptivos locales son mecanismos sugerentes. ~ Lo tomaron en el examen ~ Conarem 2019
+A fin de investigar inicialmente los casos sospechosos se recomienda ecografía transvaginal o venografía por tomografía computarizada o resonancia magnética.
+== Lo que tomaron: síndrome de remanente ovárico y de retención ovárica | ["anios", [2021]]
+Síndrome de remanente ovárico y de retención ovárica: después de la ooforectomía, los remanentes de un ovario extirpado pueden generar síntomas conocidos como síndrome de remanente ovárico.
+El síndrome de retención ovárica, incluye síntomas derivados de un ovario dejado de manera intencional al momento de una operación ginecológica anterior.
+Aunque se distinguen por la cantidad de tejido ovárico implicado, ambos síndromes tienen síntomas casi idénticos, y se diagnostican y tratan de manera similar. ~ Lo tomaron en el examen ~ Conarem 2021
+== Lo que tomaron: dismenorrea | ["steps", ["Dismenorrea"]]
+Dismenorrea: el término dismenorrea primaria describe el dolor menstrual cíclico sin una alteración identificable relacionada, mientras que la dismenorrea secundaria a menudo es complicación de la endometriosis, leiomiomas, enfermedad inflamatoria pélvica, adenomiosis, pólipos endometriales y obstrucción de la salida menstrual. ~ Lo tomaron en el examen ~ Conarem Sub 2026; Conarem Sub 2025
+La dismenorrea primaria empieza más a menudo poco después de la menarca.
+La mayor duración o intensidad del dolor tienen una relación definitiva con la edad más temprana al momento de la menarca, con períodos menstruales prolongados, tabaquismo y mayor índice de masa corporal.
+Se cree que los ACO mejoran la dismenorrea porque reducen la síntesis de prostaglandina.
+== Lo que tomaron: etiología urológica | ["anios", [2019]]
+Dolor pélvico. Etiología urológica: la disuria y picazón son síntomas importantes de la uretritis infecciosa.
+Se desconoce la causa exacta del síndrome de cistitis intersticial/ dolor vesical.
+Dos teorías actuales se refieren a una mayor permeabilidad de la mucosa vesical o a la activación de los mastocitos. ~ Lo tomaron en el examen ~ Conarem 2019
+El hallazgo más frecuente lo constituyen las glomerulaciones, pequeñas petequias o hemorragias submucosas.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2024.", "Los hallazgos ecográficos con Doppler aplicado en un síndrome de congestión pélvica por varicosidades pélvicas incluyen:"]]
+La respuesta es: Vena ovárica tortuosa y dilatada con diámetro de 6 mm. ~ Vena ovárica tortuosa y dilatada con diámetro de 6 mm ~ Conarem 2024
+El cursillo lo explica así. Los hallazgos ecográficos con Doppler aplicado incluyen una vena ovárica tortuosa y dilatada, con diámetro ≥6 mm, flujo sanguíneo lento 3 cm/s y una vena ≤.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2023.", "Se considera como una causa de dispareunia de inserción:"]]
+La respuesta es: Vulvitis. ~ Vulvitis ~ Conarem 2023
+El cursillo lo explica así. De los casos de dispareunia por inserción, la mayoría se debe a vulvodinia, vulvitis, mala lubricación o síntomas genitourinarios de menopausia.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2021.", "El síndrome de retención ovárica se diferencia del síndrome de remanente ovárico por:"]]
+La respuesta es: La cantidad de tejido ovárico. ~ La cantidad de tejido ovárico ~ Conarem 2021
+El cursillo lo explica así. Aunque se distinguen por la cantidad de tejido ovárico implicado, ambos síndromes tienen síntomas casi idénticos, y se diagnostican y tratan de manera similar.
+
+# 🔬 | Lesiones preinvasivas del tracto anogenital inferior
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "El virus", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Lesiones preinvasivas del tracto anogenital inferior, de Ginecología y Obstetricia. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+Para ubicarnos, esto dice el cursillo. Lesiones preinvasivas del tracto anogenital inferior: el término neoplasia intraepitelial se refiere a lesiones epiteliales epidermoides que son precursoras potenciales del cáncer invasivo.
+== Cuándo salió | ["anios", [2020, 2022, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 6: 2020, 2022, 2023, 2024, 2025 y 2026. ~ 6 de 9 años
+En tu banco hay 8 preguntas de la CONAREM sobre este tema. ~ 8 preguntas para practicar
+== Qué preguntan más | ["steps", ["Virus del papiloma humano", "Vacunas", "Lesión intraepitelial escamosa de alto grado vulvar", "Colposcopia", "Lesiones preinvasivas del tracto anogenital inferior"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Virus del papiloma humano
+== El virus | ["steps",["Se contagia por contacto","90 % se va en 2 años","16 o 18 que se queda","CIN 2–3","10–15 años: cáncer"]]
+El virus se contagia por el contacto directo, piel con piel. ~ Contacto directo ~ Conarem Sub 2023
+La mayoría de las mujeres lo elimina sola. ~ 90 % aclara en 2 años
+Tabaco y defensas bajas lo ayudan a quedarse. ~ Persiste: tabaco, VIH
+Anticonceptivos por muchos años suben un poco el riesgo. ~ ACO prolongados: ↑ leve
+La vacuna genera muchísima más defensa que la infección natural. ~ Muy inmunogénica ~ Conarem 2020
+== Vulva | ["scale",[["warn","Tipo usual","joven, virus, varias"],["bad","Diferenciado","mayor, liquen, una: peor"]]]
+La lesión de tipo usual se ve como verrugas, y aparece en mujeres jóvenes. ~ VIN usual: jóvenes ~ Conarem 2020
+== Los grados | ["bars",[["CIN 1",12,"1 %"],["CIN 2",30,"5 %"],["CIN 3",60,">12 %"]]]
+C I N tres pasa a invasor en más del doce por ciento. ~ CIN 3: >12 % ~ Conarem 2024
+C I N uno se mira dos años antes de tocar. ~ CIN 1: tratar si persiste >2 años
+== Lo que tomaron: virus del papiloma humano | ["anios", [2025]]
+Virus del papiloma humano: el VPH causa casi todos los cánceres cervicales y alrededor de 90% de los cánceres anales, 70% de los vaginales y 40% de los cánceres de la vulva.
+El VPH de alto riesgo tipo 16 es el más oncógeno, produce el mayor porcentaje de lesiones CIN 3 (45%) y cánceres cervicales (55%). ~ Lo tomaron en el examen ~ Conarem 2025, Conarem Sub 2026
+Juntos, los VPH de alto riesgo tipo 16 y 18 causan cerca del 70% de los cánceres cervicales en todo el mundo.
+El HPV genital se transmite por contacto directo, en general sexual, con la piel genital, las membranas mucosas o los líquidos corporales de una persona con la infección por HPV; se supone que las infecciones por HPV inaparentes (subclínicas) son altas. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+== Lo que tomaron: vacunas | ["anios", [2020]]
+Vacunas: en la actualidad, sólo hay una vacuna disponible en Estados Unidos.
+Las partículas resultantes similares al virus son muy inmunógenas pero no infecciosas, ya que carecen del DNA viral. ~ Lo tomaron en el examen ~ Conarem 2020
+Si la vacuna se inicia antes de los 15 años, sólo se necesitan 2 dosis.
+La segunda dosis se administra entre 6 y 12 meses después de la primera.
+== Lo que tomaron: lesión intraepitelial escamosa de alto grado vulvar | ["anios", [2020]]
+Lesión intraepitelial escamosa de alto grado vulvar: antes VIN de tipo habitual (VIN 2, VIN 3, carcinoma in situ vulvar), mujeres más jóvenes, enfermedad multicéntrica y multifocal, infección por el HPV oncógeno común, fumar cigarrillos, otras enfermedades de transmisión sexual, inmunosupresión. ~ Lo tomaron en el examen ~ Conarem 2020
+== Lo que tomaron: colposcopia | ["anios", [2022]]
+Colposcopia: su objetivo principal es identificar lesiones invasivas o preinvasivas para biopsia y manejo posterior.
+Para comenzar, la solución salina normal ayuda a eliminar el moco cervical y permite la evaluación inicial de los patrones vasculares y los contornos de la superficie.
+La solución de ácido acético del 3% al 5% es mucolítica y ejerce sus efectos blanqueadores, denominados acetoblanquearniento, tal vez por desnaturalización reversible de las proteínas celulares. ~ Lo tomaron en el examen ~ Conarem 2022
+Debido a la maduración incompleta, el epitelio displásico tiene un contenido de glucógeno más bajo, no se tiñe por completo y aparece amarillo.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2026.", "Desde el punto de vista clínico los tipos de HPV se clasifican de alto riesgo y bajo riesgo. EI HPV más oncogénico y que representa el mayor porcentaje de cánceres cervicales es:"]]
+La respuesta es: HPV 16. ~ HPV 16 ~ Conarem 2026
+El cursillo lo explica así. El riesgo de progresión hasta cáncer invasivo aumenta con la gravedad de la CIN. Se cree que las lesiones de grado bajo son manifestaciones de infección aguda por HPV y alrededor de 90% desaparece en unos pocos años.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2024.", "En la historia natural de la neoplasia intraepitelial cervicouterina, el porcentaje de progresión del CIN 3 a invasión, corresponde a:"]]
+La respuesta es: Mayor al 12%. ~ Mayor al 12% ~ Conarem 2024
+El cursillo lo explica así. El VPH de alto riesgo tipo 16 es el más oncógeno, produce el mayor porcentaje de lesiones CIN 3 (45%) y cánceres cervicales (55%).
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2020.", "Sobre la neoplasia vulvar intraepitelial VIN el tipo usual verrugoso:"]]
+La respuesta es: Afecta a las mujeres jóvenes. ~ Afecta a las mujeres jóvenes ~ Conarem 2020
+El cursillo lo explica así. Lesión intraepitelial escamosa de alto grado vulvar: antes VIN de tipo habitual (VIN 2, VIN 3, carcinoma in situ vulvar), mujeres más jóvenes, enfermedad multicéntrica y multifocal, infección por el HPV oncógeno común, fumar cigarrillos, otras enfermedades de transmisión sexual, inmunosupresión.
+Con esto cerramos lo que más sale en Ginecología y Obstetricia. ¡Muy bien!

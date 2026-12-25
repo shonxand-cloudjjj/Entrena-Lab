@@ -43,7 +43,7 @@ La osmolalidad depende de sodio, glucosa y urea. Normal: doscientos noventa a tr
 # ⚖️ | Volumen: falta o sobra
 == De qué hablamos | ["steps", ["Entenderlo a fondo", "Lo que se pierde por día", "Falta volumen", "Cómo reponer", "Una pregunta de examen"]]
 Dejamos atrás «El agua del cuerpo» y empezamos Volumen: falta o sobra. ~ Cirugía, semana 4
-== Entenderlo a fondo | ["steps", ["Intercambio normal de líquidos y electrolitos", ")", "Alteraciones en el equilibrio de los líquidos", "Tratamiento preoperatorio con líquidos"]]
+== Entenderlo a fondo | ["steps", ["Intercambio normal de líquidos y electrolitos", "Alteraciones en el equilibrio de los líquidos", "Tratamiento preoperatorio con líquidos"]]
 Intercambio normal de líquidos y electrolitos: las pérdidas diarias de agua incluyen 800 a 1200 ml por orina, 250 ml por heces y 600 ml por pérdidas insensibles.
 ): los riñones deben excretar un mínimo de 500 a 800 ml de orina al día para eliminar los productos del metabolismo, independientemente de la ingesta oral.
 Alteraciones en el equilibrio de los líquidos: la alteración más común de los líquidos en pacientes quirúrgicos es el déficit de volumen extracelular, que puede ser agudo o crónico.

@@ -1,0 +1,237 @@
+# R | Salud Pública: lo que más sale
+== ¡Hola! | ["steps", ["Sistema Nacional de Salud, Ley 1032 y Política Nacional: 100 %", "Atención primaria, USF y redes integradas: 100 %", "Estadísticas vitales y epidemiología: 100 %", "Promoción de la salud: 86 %", "Salud materna, niñez y adolescencia: 86 %"]]
+¡Hola! Hoy vemos los 5 temas de Salud Pública que más se repiten en la CONAREM. ~ 5 temas
+El porcentaje dice en cuántos años salió cada tema, de 2020 a 2026. Cien por ciento quiere decir que salió todos los años. ~ 100 % = todos los años
+Es una guía de lo que ya pasó: ayuda a elegir qué estudiar primero, pero no asegura qué van a tomar este año. ~ Guía, no garantía
+== El ranking | ["rank", [["Sistema Nacional de Salud, Ley 1032 y Política Nacional", "100", "100 %"], ["Atención primaria, USF y redes integradas", "100", "100 %"], ["Estadísticas vitales y epidemiología", "100", "100 %"], ["Promoción de la salud", "86", "86 %"], ["Salud materna, niñez y adolescencia", "86", "86 %"]]]
+Salieron todos los años: Sistema Nacional de Salud, Ley 1032 y Política Nacional, Atención primaria, USF y redes integradas y Estadísticas vitales y epidemiología. ~ Primero esto
+== ¡Listo! | ["steps", ["Mirá la clase del tema", "Pensá la respuesta antes de escucharla", "Hacé las preguntas en la app"]]
+Ahora elegí un tema y lo vemos en detalle. ~ 5 clases
+
+# 🏛️ | Sistema Nacional de Salud, Ley 1032 y Política Nacional
+== De qué hablamos | ["steps", ["Qué preguntan más", "Palabras que se confunden", "Ley 1032 del 96", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Sistema Nacional de Salud, Ley 1032 y Política Nacional, de Salud Pública. Salió en todos los exámenes de 2020 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
+== Qué preguntan más | ["steps", ["Sistema Nacional de Salud (SNS)", "Política Nacional de Salud 2015–2030", "Habitantes por km2", "Valores : Derecho a la salud", "Funciones y el rol que cumplen los actores institucionales s"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Sistema Nacional de Salud (SNS)
+== Palabras que se confunden | ["scale",[["ok","Equidad","sin diferencias INJUSTAS"],["ok","Solidaridad","trabajar juntos por el bien común"],["ok","Acceso universal","sin barreras"],["ok","Cobertura","el sistema tiene CAPACIDAD"]]]
+Equidad quiere decir que no haya diferencias injustas entre las personas. ~ Equidad ~ Conarem 2018 y 2024
+Acceso quiere decir que no haya barreras para atenderse. ~ Acceso: sin barreras ~ Conarem 2018, 2023 y 2026
+Cobertura es que haya con qué responder: locales, personal, remedios y plata. ~ Cobertura: capacidad de responder ~ Conarem 2019 y 2024
+Las industrias que venden lo que hace mal son determinantes comerciales. ~ Determinantes comerciales: barrera ~ Conarem 2025
+== Ley 1032 del 96 | ["cards",[["🎯","Objetivo: distribuir con equidad"],["🧱","Pilar: atención integral"],["📜","Fundamento: derecho a la salud"],["👥","Para toda la población"]]]
+Objetivo, distribuir de forma equitativa y justa los recursos. ~ Objetivo ~ Conarem 2025 y 2026
+Su pilar básico es la atención integral. ~ Pilar: atención integral ~ Conarem 2026
+Fundamento, una política que haga real el derecho a la salud. ~ Fundamento: vigencia del derecho a la salud ~ Conarem 2026
+Los beneficiarios son todos los habitantes, no solo los que aportan. ~ Beneficiarios: la población total ~ Conarem 2023
+== Las tres direcciones | ["scale",[["ok","Dirección Médica Nacional","normas y gerencia"],["ok","Fondo Nacional de Salud","la plata"],["ok","Superintendencia","acredita y controla la calidad"]]]
+La Dirección Médica Nacional pone las normas y gerencia los servicios. ~ Dirección Médica Nacional ~ Conarem 2018
+El Fondo Nacional de Salud se ocupa del financiamiento. ~ Fondo Nacional de Salud ~ Conarem 2021
+La Superintendencia de Salud acredita los servicios y controla la calidad. ~ SUPSALUD ~ Conarem 2020 y 2022
+Acreditar es evaluar cada tanto, para garantizar calidad. ~ Acreditación: evaluación periódica ~ Conarem 2023
+== Paraguay en números | ["cards",[["74,9","años de vida"],["2,4","hijos por mujer"],["51,9 %","cesáreas (2021)"],["19,7 %","tiene IPS"],["72,9 %","sin seguro"],["0,2","hab/km²: Alto Paraguay"]]]
+Uno de cada cinco tiene I P S, sobre todo en la ciudad. ~ IPS ≈20 %, urbana ~ Conarem 2019, 2020 y 2026
+El departamento menos poblado es Alto Paraguay. ~ Alto Paraguay: 0,2 hab/km² ~ Conarem 2023
+Lo que más mata en el país son las enfermedades del aparato circulatorio. ~ Circulatorio ~ Conarem 2021, 2023 y 2024
+La punta de la pirámide se ensancha, y eso quiere decir que la población envejece. ~ Cúspide ancha: envejecimiento ~ Conarem 2026
+Si la pregunta da un año, usá el dato de ese año: en dos mil dieciocho, cesáreas cincuenta coma nueve. ~ 2018: cesárea 50,9 %, fecundidad 2,5 ~ Conarem 2021
+== Lo que tomaron: sistema Nacional de Salud (SNS) | ["steps", ["(Conarem 2018, 2019 y 2020)", "(Conarem 2026)", "(Conarem 2025 y 2026)"]]
+Sistema Nacional de Salud (SNS): El Sistema Nacional de Salud del Paraguay fue creado mediante la Ley N.º 1032/96, en cumplimiento de una política nacional que posibilite la plena vigencia del derecho a la salud de toda la población. ~ Lo tomaron en el examen ~ Conarem 2018, 2019 y 2020; Conarem 2026
+Tiene el objetivo de distribuir de manera equitativa y justa los recursos nacionales en el Sector Salud. ~ Lo tomaron en el examen ~ Conarem 2025 y 2026
+La finalidad primordial es prestar servicios a todas las personas de manera equitativa, oportuna y eficiente, sin discriminación de ninguna clase, mediante acciones de promoción, recuperación y rehabilitación integral del enfermo.
+Opera con los subsectores públicos, privados o mixtos, de seguros de salud y de las universidades.
+== Lo que tomaron: política Nacional de Salud 2015–2030 | ["steps", ["(Conarem 2022)", "Acceso universal", "(Conarem 2018, 2023 y 2026)"]]
+Política Nacional de Salud 2015–2030: La Política Nacional de Salud es un conjunto de enunciados que orientan el rumbo de las determinaciones y acciones que el Estado Paraguayo está decidido a realizar en el periodo 2015-2030 para garantizar el ejercicio pleno del derecho a la salud de todos los habitantes del Paraguay. ~ Lo tomaron en el examen ~ Conarem 2022
+De este modo, el país se compromete a responder al acceso universal a la salud y la cobertura universal de salud que se encuentran en el núcleo de los desafíos. ~ Acceso universal
+Tiene su origen en el Estado y sus instituciones, pero pretende desarrollar oportunidades para potenciar las capacidades públicas, del sector privado y de las comunidades en beneficio de la salud.
+El acceso universal se entiende como la ausencia de barreras de tipo geográfico, económico, sociocultural, de organización o de género y se logra a través de la eliminación progresiva de las barreras que impiden que todas las personas utilicen servicios integrales de salud, determinados a nivel nacional, de manera equitativa. ~ Acceso universal ~ Conarem 2018, 2023 y 2026
+== Lo que tomaron: habitantes por km2 | ["steps", ["(Conarem 2023)", "(Conarem 2020 y 2026)", "(Conarem 2019 y 2022)"]]
+Habitantes por km2: porcentaje de la población por tipo de seguro médico, según área de residencia (Año 2018): IPS: Total país: 19.7, Zona Urbana: 24.8, Zona Rural: 11.3. ~ Lo tomaron en el examen ~ Conarem 2020 y 2026; Conarem 2019 y 2022
+Otro tipo de seguro: Total país: 7.7, Zona Urbana: 10.3, Zona Rural: 3.4.
+No tiene seguro: Total país: 72.9, Zona Urbana: 64.8, Zona Rural: 86.0.
+== Lo que tomaron: valores : Derecho a la salud | ["anios", [2018, 2020, 2021, 2022, 2024]]
+Valores : Derecho a la salud: valores: Derecho a la salud: La carta fundacional de la Organización Mundial de la Salud establece que “El goce del grado máximo de salud que se pueda lograr es uno de los derechos fundamentales de todo ser humano sin distinción de raza, religión, ideología política o condición económica o social”. ~ Lo tomaron en el examen ~ Conarem 2018, 2020, 2021, 2022 y 2024
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2026.", "Cuando en el contexto de los sistemas de salud basados en APS se habla de eliminar barreras geográficas, financieras y socioculturales, eso se define como:"]]
+La respuesta es: Acceso y cobertura universales. ~ Acceso y cobertura universales ~ Conarem 2026
+El cursillo lo explica así. El acceso universal se entiende como la ausencia de barreras de tipo geográfico, económico, sociocultural, de organización o de género y se logra a través de la eliminación progresiva de las barreras que impiden que todas las personas utilicen servicios integrales de salud, determinados a nivel nacional, de manera equitativa.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2026.", "Según el marco contextual de la Política Nacional de Salud 2015–2030, el Sistema Nacional de Salud de Paraguay se caracteriza por ser un Sistema:"]]
+La respuesta es: Segmentado y fragmentado. ~ Segmentado y fragmentado ~ Conarem 2026
+El cursillo lo explica así. El Sistema Nacional de Salud, está integrado por instituciones públicas y privadas, caracterizándose por su segmentación y fragmentación sostenido por un alto gasto proveniente de los hogares y con coberturas territoriales asimétricas.
+== Pregunta de examen 3 | ["caso", ["📝", "De acuerdo a los Indicadores Básicos de Salud 2024,", "¿qué indicador evalúa directamente la calidad del control prenatal?"]]
+La respuesta es: Porcentaje de madres con 4 o más controles prenatales. ~ Porcentaje de madres con 4 o más controles prenatales ~ Conarem 2026
+El cursillo lo explica así. Porcentaje de madres con 4 o más controles prenatales: Número de nacidos vivos de madres con 4 o más consultas de atención prenatal, en relación al número total de Nacidos Vivos de madres residentes en determinado espacio geográfico, en el año considerado.
+
+# 🏘️ | Atención primaria, USF y redes integradas
+== De qué hablamos | ["steps", ["Qué preguntan más", "Valores, principios y elementos", "Alma-Ata", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Atención primaria, USF y redes integradas, de Salud Pública. Salió en todos los exámenes de 2020 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
+== Qué preguntan más | ["steps", ["Fundamentos y evolución de la APS", "Atención primaria, USF y redes integradas", "Unidad de Salud de la Familia Estándar", "Principios"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Fundamentos y evolución de la APS
+== Valores, principios y elementos | ["scale",[["ok","Valores: 3","derecho, equidad, solidaridad"],["ok","Principios: 7","participación, justicia social, sostenibilidad, intersectorialidad…"],["ok","Elementos","primer contacto, cobertura, equipo"]]]
+En la atención primaria los valores son tres, no cuatro. ~ APS: 3 valores
+Participación, justicia social, sostenibilidad e intersectorialidad: principios. ~ Principios ~ Conarem 2018
+Necesita un marco legal sólido, y recursos que se sostengan. ~ Marco legal + recursos sostenibles ~ Conarem 2019 y 2022
+Se adapta a cualquier país, y hay evidencia de que funciona. ~ Adaptable, con evidencia ~ Conarem 2025
+== Alma-Ata | ["cards",[["🔬","Con ciencia"],["👍","Aceptada por la gente"],["💵","A un costo que se pueda"],["🗣️","Con participación"]]]
+Alma Ata la definió como atención con métodos prácticos, científicos y socialmente aceptables. ~ APS: Alma-Ata ~ Conarem 2018 y 2023
+Es lo esencial, lo más cerca posible de la casa. ~ Primer contacto
+No es solo atender: coordina con otros sectores. ~ Intersectorial ~ Conarem 2018 y 2023
+== Entrar a la comunidad | ["steps",["Inserción: presentarse","Territorializar: mapa y gente","Censo de familias","Vulnerabilidad","Dispensarizar","Planificar"]]
+Territorializar es ordenar el área y planificar según lo que se encuentra. ~ Territorialización ~ Conarem 2021
+En la comunidad indígena, primero se habla con el líder, y se respeta su organización. ~ Respetar territorio, líderes y cultura ~ Conarem 2025
+== Principios | ["cards",[["🛡️","Profiláctico"],["🔄","Dinámico"],["➡️","Continuo"],["👤","Individualizado"],["🧩","Integral"],["🌍","Universal"],["👥","En equipo"]]]
+Dinámico: la persona puede cambiar de grupo. ~ Principios de dispensarización ~ Conarem 2021
+Para contar como dispensarizado tiene que ser del territorio, y estar evaluado y al día. ~ Criterio: pertenecer al territorio ~ Conarem 2022
+== Lo que tomaron: Fundamentos y evolución de la APS | ["steps", ["(Conarem 2018 y 2023)", "(Conarem 2018)"]]
+Fundamentos y evolución de la APS: forma una parte integral tanto del sistema sanitario del país (del que es el eje central y el foco principal) como del desarrollo social y económico de la comunidad.
+Es el primer nivel de contacto de los individuos, las familias y las comunidades con el sistema nacional de salud, acercando la atención sanitaria al máximo posible al lugar donde las personas viven y trabajan, constituyendo el primer elemento del proceso de atención sanitaria continuada.
+== Lo que tomaron: atención primaria, USF y redes integradas | ["anios", [2019, 2022]]
+Atención primaria de salud (APS): está conformado por un conjunto de elementos estructurales y funcionales esenciales que garantizan la cobertura y el acceso universal a los servicios, los cuales son aceptables para la población y promueven la equidad.
+Un sistema de salud basado en la APS requiere un sólido marco legal, institucional y organizativo, además de recursos humanos, económicos y tecnológicos adecuados y sostenibles. ~ Lo tomaron en el examen ~ Conarem 2019 y 2022
+== Lo que tomaron: atención primaria, USF y redes integradas | ["anios", [2025]]
+Atención primaria de salud (APS): emplea prácticas óptimas de organización y gestión en todos los niveles del sistema para lograr calidad, eficiencia y efectividad, y desarrolla mecanismos activos con el fin de maximizar la participación individual y colectiva en materia de salud.
+Un sistema de salud de esta naturaleza promueve acciones intersectoriales para abordar otros determinantes de la salud y la equidad.
+La reorientación de los Sistemas de Salud hacia la APS requiere un mayor énfasis en la promoción y la prevención.
+La APS es reconocida como uno de los componentes fundamentales de un sistema de salud efectivo; este reconocimiento se sustenta en la evidencia de su impacto sobre la salud y desarrollo de la población. ~ Lo tomaron en el examen ~ Conarem 2025
+== Lo que tomaron: principios | ["anios", [2018]]
+Principios: Dar respuesta a las necesidades de salud de la población, servicios orientados hacia la calidad, responsabilidad y rendición de cuentas de los gobiernos, la participación, la justicia social, la sostenibilidad, la intersectorialidad. ~ Lo tomaron en el examen ~ Conarem 2018
+Sirven de puente entre los valores sociales y los elementos estructurales y funcionales del sistema de salud.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2025.", "La Atención Primaria de Salud (APS) es reconocida como componente clave de los Sistemas de Salud; este reconocimiento se sustenta en:"]]
+La respuesta es: La evidencia de su impacto sobre la salud y desarrollo de la población. ~ La evidencia de su impacto sobre la salud y desarrollo de la población ~ Conarem 2025
+El cursillo lo explica así. La APS es reconocida como uno de los componentes fundamentales de un sistema de salud efectivo; este reconocimiento se sustenta en la evidencia de su impacto sobre la salud y desarrollo de la población.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2025.", "Las experiencias acumuladas desde el desarrollo de la Estrategia de Atención Primaria de Salud, tanto en países desarrollados como en proceso de desarrollo han demostrado que:"]]
+La respuesta es: Puede ser adaptada a los distintos contextos políticos, sociales y culturales. ~ Puede ser adaptada a los distintos contextos políticos, sociales y culturales ~ Conarem 2025
+El cursillo lo explica así. Así mismo, las experiencias acumuladas tanto en países desarrollados como en proceso de desarrollo han demostrado que la APS puede ser adaptada a los distintos contextos políticos, sociales y culturales.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2024.", "Indique a qué tipo de programación se hace referencia cuando es posible la participación de diversos actores de una colectividad (políticos, religiosos, profesionales de la salud, educadores, etc.):"]]
+La respuesta es: Comunitaria. ~ Comunitaria ~ Conarem 2024
+El cursillo lo explica así. Está basada en el trabajo en equipo; integrado por profesionales de la salud y diferentes actores de la comunidad.
+
+# 📊 | Estadísticas vitales y epidemiología
+== De qué hablamos | ["steps", ["Qué preguntan más", "Certificado de defunción", "El tiempo", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Estadísticas vitales y epidemiología, de Salud Pública. Salió en todos los exámenes de 2020 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
+Para ubicarnos, esto dice el cursillo. Estadísticas vitales y Epidemiología Básica: Es el estudio de la frecuencia y distribución de los eventos de salud y de sus determinantes en las poblaciones humanas, y la aplicación de este estudio en la prevención y control de los problemas de salud. ~ Lo tomaron en el examen ~ Conarem 2026
+== Qué preguntan más | ["steps", ["Propósito de las estadísticas vitales", "Conducta humana", "Estructura de la población", ") Causa directa", "Estadísticas vitales y epidemiología"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Propósito de las estadísticas vitales
+== Certificado de defunción | ["layers",["a) lo último que pasó: causa inmediata","b) lo que lo provocó","c) y eso, por qué","Última línea: CAUSA BÁSICA"]]
+Arriba, la inmediata. En la última línea, la básica. ~ De inmediata a básica ~ Conarem 2026
+Se arruinó: anular, no romper, y mandarlo. ~ Anular, no destruir ~ Conarem 2025
+Tinta azul, imprenta, sin siglas y sin dejar en blanco. ~ Tinta azul, sin abreviaturas
+No sabés la causa exacta: la más probable, según la clínica. ~ La más probable ~ Conarem 2026
+Si la muerte fue violenta o dudosa, interviene el médico forense. ~ Violenta o dudosa: forense
+== El tiempo | ["scale",[["ok","Incubación","hasta los SÍNTOMAS"],["warn","Latencia","hasta que CONTAGIA"]]]
+De la exposición a los síntomas: incubación. ~ Incubación ~ Conarem 2026
+Período patogénico: se rompió el equilibrio y el cuerpo ya cambió. ~ Patogénico ~ Conarem 2023
+La cadena: agente, reservorio, salida, transmisión, entrada y huésped. ~ Cadena: 6 eslabones ~ Conarem 2025
+== Las palabras exactas | ["scale",[["ok","Infectividad","entra y se multiplica"],["warn","Patogenicidad","ENFERMA al infectado"],["bad","Virulencia","enferma GRAVE"],["bad","Letalidad","mata a los enfermos"]]]
+Patogenicidad es la capacidad del germen de producir enfermedad en el que infectó. ~ Patogenicidad ~ Conarem 2024
+La epidemiología estudia la frecuencia, la distribución y los determinantes de las enfermedades. ~ Epidemiología ~ Conarem 2026
+== Vigilar | ["scale",[["ok","Pasiva","te mandan los datos: barata"],["warn","Activa","vos salís a buscar"],["warn","Centinela","algunos lugares elegidos"],["ok","Universal","todos notifican"]]]
+La vigilancia es reunir información para poder actuar. ~ Vigilancia: información para la acción
+Los eventos obligatorios usan más la universal. ~ ENO: universal ~ Conarem 2024
+En la vigilancia centinela participan solo algunos sitios elegidos. ~ Centinela ~ Conarem 2021
+== Lo que tomaron: propósito de las estadísticas vitales | ["anios", [2019, 2022]]
+Propósito de las estadísticas vitales: recopilar información sobre la frecuencia, las características y la importancia de los sucesos importantes para compilar, analizar, evaluar y difundir la información resultante. ~ Lo tomaron en el examen ~ Conarem 2019 y 2022
+Procedimientos para la gestión de los certificados de nacido vivo y defunción en la recolección de los datos: Distribución.
+Validación y análisis (Local/Regional/Nacional).
+Procesamiento de datos, producción y difusión de la información (Local/Regional/Nacional).
+== Lo que tomaron: conducta humana | ["anios", [2023, 2024]]
+Conducta humana: Comportamiento sexual; uso de drogas; viajes; dieta; actividades al aire libre; uso de guarderías. ~ Lo tomaron en el examen ~ Conarem 2023 y 2024
+== Lo que tomaron: estructura de la población | ["anios", [2026]]
+Estructura de la población: Las pirámides de los censos de 1950 hasta 1992 presentan base ancha, producto de elevadas tasas de natalidad y cúspides angostas, que resultan de niveles elevados de mortalidad.
+A partir del censo 2002, se observan cambios en la estructura, puesto que la base se torna más reducida y la cúspide se ensancha, lo que indica el inicio de un proceso de envejecimiento de la población, como resultado de menores tasas de natalidad y mortalidad respectivamente. ~ Lo tomaron en el examen ~ Conarem 2026
+== Lo que tomaron: ) Causa directa | ["anios", [2026]]
+) Causa directa: de esta manera, la causa básica, registrada en el último renglón de la Parte I. ~ Lo tomaron en el examen ~ Conarem 2026
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2026.", "Una definición operativa útil para planificar prevención y control requiere estudiar frecuencia, distribución y determinantes de eventos de salud. Eso corresponde a:"]]
+La respuesta es: Epidemiología. ~ Epidemiología ~ Conarem 2026
+El cursillo lo explica así. Epidemiología: Es el estudio de la frecuencia y distribución de los eventos de salud y de sus determinantes en las poblaciones humanas, y la aplicación de este estudio en la prevención y control de los problemas de salud.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2026.", "En un brote, el tiempo entre la exposición y la aparición de síntomas corresponde a:"]]
+La respuesta es: Período de incubación. ~ Período de incubación ~ Conarem 2026
+El cursillo lo explica así. El período de incubación es el tiempo que transcurre desde la infección hasta la presentación de síntomas.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2026.", "Una pirámide poblacional “ensanchada” en la parte superior sugiere principalmente:"]]
+La respuesta es: Envejecimiento poblacional. ~ Envejecimiento poblacional ~ Conarem 2026
+El cursillo lo explica así. A partir del censo 2002, se observan cambios en la estructura, puesto que la base se torna más reducida y la cúspide se ensancha, lo que indica el inicio de un proceso de envejecimiento de la población, como resultado de menores tasas de natalidad y mortalidad respectivamente.
+
+# 📣 | Promoción de la salud
+== De qué hablamos | ["steps", ["Qué preguntan más", "Las cuatro categorías", "Ottawa, 1986", "Comunicar", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Promoción de la salud, de Salud Pública. Salió en el 86 % de los años, de 2020 a 2026. ~ Salió: 86 % de los años
+== Qué preguntan más | ["steps", ["Actuar como mediador", "Carta de Ottawa", "Prerrequisitos para la Salud", "Promoción de la salud", "Diferencias entre Promoción de la Salud y Prevención de la E"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Actuar como mediador
+== Las cuatro categorías | ["cards",[["🌳","Ambientales: agua, aire, suelo"],["👥","Socioeconómicos y culturales"],["🏥","Servicios de salud"],["🧬","Biológicos"]]]
+Donde nacés, vivís y trabajás pesa más que tus genes. ~ Circunstancias donde se nace, vive y trabaja
+== Ottawa, 1986 | ["cards",[["🕊️","Paz"],["📚","Educación"],["🏠","Vivienda"],["🍲","Alimentación"],["💵","Renta"],["🌳","Ecosistema estable"],["⚖️","Justicia social y equidad"]]]
+Sin eso, no hay salud que alcance. ~ Prerrequisitos ~ Conarem 2021 y 2023
+Fijate: ecosistema estable. Si dice inestable, es la trampa. ~ Ecosistema ESTABLE
+La definición: dar a la gente los medios para controlar y mejorar su salud. ~ Dar control sobre la propia salud
+== Comunicar | ["steps",["Conocer la realidad","Decidir cómo intervenir","Ejecutar","Monitorear y evaluar"]]
+Público primario es el que tiene que cambiar. El secundario influye en él. ~ Primario: cambia · Secundario: influye
+Adaptar el mensaje a quién lo recibe. ~ Adaptar el mensaje ~ Conarem 2025
+Sala de situación: C controla, T trabaja, D decide. ~ Salas C, T y D
+== Lo que tomaron: actuar como mediador | ["anios", [2018, 2019, 2023]]
+Actuar como mediador: a los grupos sociales y profesionales y al personal sanitario les corresponde especialmente asumir la responsabilidad de actuar como mediadores entre los intereses antagónicos y a favor de la salud.
+== Lo que tomaron: Carta de Ottawa | ["anios", [2018, 2019, 2022]]
+Carta de Ottawa: La primera Conferencia Internacional sobre la Promoción de la Salud reunida en Ottawa el día 21 de noviembre de 1986 emite la presente CARTA dirigida a la consecución del objetivo "Salud para Todos en el año 2000". ~ Lo tomaron en el examen ~ Conarem 2018, 2019 y 2022
+La promoción de la salud consiste en proporcionar a los pueblos los medios necesarios para mejorar su salud y ejercer un mayor control sobre la misma.
+Para alcanzar un estado adecuado de bienestar físico, mental y social un individuo o grupo debe ser capaz de identificar y realizar sus aspiraciones, de satisfacer sus necesidades y de cambiar o adaptarse al medio ambiente.
+== Lo que tomaron: Prerrequisitos para la Salud | ["anios", [2021, 2023]]
+Prerrequisitos para la Salud: La paz, la educación, la vivienda. la alimentación, la renta, un ecosistema estable, la justicia social y la equidad. ~ Lo tomaron en el examen ~ Conarem 2021 y 2023
+Cualquier mejora de la salud ha de basarse necesariamente en estos prerrequisitos.
+== Lo que tomaron: promoción de la salud | ["steps", ["La prevención secundaria", "(Conarem 2019 y 2022)"]]
+Promoción de la Salud y Comunicación: el papel que tienen ellos más allá de aplicar un procedimiento al individuo, va dirigido a generar condiciones para que individuos y grupos desarrollen la capacidad de actuar, se empoderen y tomen decisiones positivas para su salud y el bienestar colectivo.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2022.", "La carta de Ottawa, se considera como marco de referencia de:"]]
+La respuesta es: La promoción de la salud. ~ La promoción de la salud ~ Conarem 2022
+El cursillo lo explica así. Carta de Ottawa: La primera Conferencia Internacional sobre la Promoción de la Salud reunida en Ottawa el día 21 de noviembre de 1986 emite la presente CARTA dirigida a la consecución del objetivo "Salud para Todos en el año 2000".
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2022.", "La prevención suele clasificarse en cuatro categorías o niveles, que se corresponden con las diferentes fases de desarrollo de la enfermedad, el diagnóstico y tratamiento precoz, corresponde a:"]]
+La respuesta es: Prevención secundaria. ~ Prevención secundaria ~ Conarem 2022
+El cursillo lo explica así. Diferencias entre Promoción de la Salud y Prevención de la Enfermedad: En prevención primaria, secundaria y terciaria se enfocan a reducir los factores de riesgo y las enfermedades, así como a proteger individuos y grupos contra riesgos específicos.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2019.", "La reorientación de los servicios sanitarios y la formulación e implantación de políticas públicas saludables están entre las estrategias de:"]]
+La respuesta es: La promoción de la salud. ~ La promoción de la salud ~ Conarem 2019
+El cursillo lo explica así. La reorientación de los servicios sanitarios: El sector sanitario debe jugar un papel cada vez mayor en la promoción de la salud de forma tal que trascienda la mera responsabilidad de proporcionar servicios clínicos y médicos.
+
+# 🤰 | Salud materna, niñez y adolescencia
+== De qué hablamos | ["steps", ["Qué preguntan más", "Anticoncepción y derechos", "Control prenatal", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Salud materna, niñez y adolescencia, de Salud Pública. Salió en el 86 % de los años, de 2020 a 2026. ~ Salió: 86 % de los años
+== Qué preguntan más | ["steps", ["Consentimiento informado", "Pesquisa de anticuerpos irregulares (PAI)", "Tdpa", "Elementos clave en la elección informada", "Atención prenatal eficiente"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Consentimiento informado
+== Anticoncepción y derechos | ["scale",[["ok","1","sin límites"],["ok","2","beneficio mayor que riesgo"],["warn","3","riesgo mayor que beneficio"],["bad","4","riesgo inaceptable"]]]
+En la categoría dos, el beneficio del método es mayor que el riesgo. ~ Categoría 2 ~ Conarem 2020
+Consentimiento escrito, solo para lo definitivo: ligadura y vasectomía. ~ Ligadura y vasectomía ~ Conarem 2020 y 2024
+No hace falta el permiso de la pareja. ~ Decide solo la persona
+Elegir bien informado es respeto, autonomía y conversación de ida y vuelta. ~ Elección informada ~ Conarem 2025
+== Control prenatal | ["cards",[["⏰","Precoz"],["🔁","Periódico"],["🧩","Completo"],["🌍","Amplia cobertura"]]]
+Precoz, periódico, completo y de amplia cobertura. ~ Prenatal eficiente ~ Conarem 2019
+Cuatro controles o más es el indicador. ~ ≥4 controles ~ Conarem 2026
+El ácido fólico se da para prevenir los defectos del tubo neural. ~ Ácido fólico: tubo neural ~ Conarem 2023
+El texto de este año dice cinco miligramos, desde dos meses antes. El examen de dos mil veinticuatro marcó tres meses. ~ 📝 Nota: para mí, 3 meses antes (0,4 mg; con riesgo, 5 mg)
+== Vacunas en el embarazo | ["scale",[["ok","Tdpa","una dosis desde las 20 semanas"],["ok","Influenza","desde las 20 semanas"],["ok","Td","si le faltan dosis"],["bad","Rubéola","no; en el puerperio sí"]]]
+En el embarazo se ponen la vacuna Td o Tdpa, y la de la influenza. ~ Td/Tdpa + influenza ~ Conarem 2021
+Rubéola tiene virus vivo: se espera al puerperio. ~ Rubéola: puerperio ~ Conarem 2022
+== Adolescentes | ["cards",[["10–19","años"],["🤝","Servicios amigables"],["🤐","Confidencialidad"],["👂","Escuchar sin juzgar"]]]
+La atención tiene que ser integral, amigable, y con un equipo de distintas profesiones. ~ Servicios amigables e integrales ~ Conarem 2025
+Constitución: artículo sesenta y ocho, salud. Sesenta y uno, planificación familiar. ~ Art. 68: salud · Art. 61: planificación
+== Lo que tomaron: consentimiento informado | ["steps", ["(Conarem 2019 y 2022)", "(Conarem 2020 y 2024)"]]
+Consentimiento informado: Es un procedimiento legal y formal en el que la persona, primero se informa plenamente sobre los beneficios y riesgos para recibir un método o servicio, procediendo luego a su consentimiento por escrito. ~ Lo tomaron en el examen ~ Conarem 2019 y 2022
+Las únicas opciones anticonceptivas que requieren del consentimiento informado por escrito son la anticoncepción quirúrgica voluntaria definitiva femenina o masculina. ~ Lo tomaron en el examen ~ Conarem 2020 y 2024
+No es necesario pedir el consentimiento de la pareja.
+== Lo que tomaron: Pesquisa de anticuerpos irregulares (PAI) | ["anios", [2023, 2024]]
+Pesquisa de anticuerpos irregulares (PAI): En el caso de gestantes Rh positivo se solicita en la primera consulta y al tercer trimestre.
+En el caso de las gestantes Rh negativo: se solicita en la primera consulta, y al segundo y tercer trimestre.
+Para el fenotipo Rh y Kell se solicita en cualquier momento del embarazo y forma parte del perfil pre transfusional de mujeres en edad fértil.
+Desde dos meses antes del embarazo debe tomar ácido fólico 5 mg /día para prevenir malformaciones del tubo neural; y continuar tomándolo durante todo el embarazo y periodo de lactancia. ~ Lo tomaron en el examen ~ Conarem 2023 y 2024
+== Lo que tomaron: tdpa | ["anios", [2021, 2022]]
+Tdpa: cuando se desconoce el antecedente de vacuna antitetánica o que no haya iniciado el esquema se debe considerar a las mujeres embarazadas como no vacunadas.
+Los escenarios para aplicación de Tdpa en gestantes comprenden si tienen menos de 20 semanas de gestación, se debe aplicar Td ante el primer contacto con la embarazada y continuar luego con Tdpa. (esquema Td, Tdpa).
+La dosis de la vacuna triple bacteriana acelular (Tdpa) puede ser administrada con un intervalo mínimo de 4 semanas con la vacuna doble bacteriana Td (tétanos – difteria).
+Para un mejor control, a toda mujer gestante de 20 semanas se le deberá aplicar primeramente una sola dosis de Tdpa y continuar luego con la aplicación de las dosis de vacuna Td que falten, de acuerdo al estado vacunal de la embarazada, antes del nacimiento del bebé. ~ Lo tomaron en el examen ~ Conarem 2021
+== Lo que tomaron: elementos clave en la elección informada | ["anios", [2025]]
+Elementos clave en la elección informada: Respeto por la elección individual y la autonomía.
+Opciones de métodos o tratamientos disponibles.
+Tiempo para preguntas y reflexión (si se desea).
+Derecho de reconsiderar en cualquier momento.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2025.", "Algunos de los elementos claves en la elección informada en la planificación familiar son:"]]
+La respuesta es: El respeto por la elección individual y la autonomía, la comunicación bidireccional. ~ El respeto por la elección individual y la autonomía, la comunicación bidireccional ~ Conarem 2025
+El cursillo lo explica así. Elementos clave en la elección informada: Respeto por la elección individual y la autonomía.
+== Pregunta de examen 2 | ["caso", ["📝", "En el cuidado de la salud de la embarazada,", "¿cuál es la vitamina que se indica para prevenir en los recién nacidos malformaciones del tubo neural?"]]
+La respuesta es: Ácido fólico. ~ Ácido fólico ~ Conarem 2023
+El cursillo lo explica así. Desde dos meses antes del embarazo debe tomar ácido fólico 5 mg /día para prevenir malformaciones del tubo neural; y continuar tomándolo durante todo el embarazo y periodo de lactancia.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2020.", "Los criterios médicos de elegibilidad en el marco de la planificación familiar, clasifica los métodos en 4 categorías, la categoría 2 corresponde a:"]]
+La respuesta es: Los beneficios de usar el método superan los posibles riesgos. ~ Los beneficios de usar el método superan los posibles riesgos ~ Conarem 2020
+El cursillo lo explica así. Categoría 2: Los beneficios de usar el método superan los posibles riesgos.
+Con esto cerramos lo que más sale en Salud Pública. ¡Muy bien!

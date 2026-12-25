@@ -1,0 +1,743 @@
+# R | Cirugía: lo que más sale
+== ¡Hola! | ["steps", ["Colon, recto y ano: 100 %", "Esófago y hernia diafragmática: 100 %", "Páncreas: 100 %", "Vesícula biliar y sistema biliar extrahepático: 100 %", "Traumatismos: 100 %", "Hígado: 100 %"]]
+¡Hola! Hoy vemos los 14 temas de Cirugía que más se repiten en la CONAREM. ~ 14 temas
+El porcentaje dice en cuántos años salió cada tema, de 2018 a 2026. Cien por ciento quiere decir que salió todos los años. ~ 100 % = todos los años
+Es una guía de lo que ya pasó: ayuda a elegir qué estudiar primero, pero no asegura qué van a tomar este año. ~ Guía, no garantía
+== El ranking | ["rank", [["Colon, recto y ano", "100", "100 %"], ["Esófago y hernia diafragmática", "100", "100 %"], ["Páncreas", "100", "100 %"], ["Vesícula biliar y sistema biliar extrahepático", "100", "100 %"], ["Traumatismos", "100", "100 %"], ["Hígado", "100", "100 %"]]]
+Salieron todos los años: Colon, recto y ano, Esófago y hernia diafragmática, Páncreas, Vesícula biliar y sistema biliar extrahepático, Traumatismos, Hígado y Tráquea, pared torácica, pulmón, mediastino y pleura. ~ Primero esto
+== También salen seguido | ["rank", [["Tráquea, pared torácica, pulmón, mediastino y pleura", "100", "100 %"], ["Estómago", "78", "78 %"], ["Enfermedades arteriales", "78", "78 %"], ["Infecciones quirúrgicas", "78", "78 %"]]]
+Estos vienen después: también salieron muchas veces. ~ Del 7 al 10
+== Y además | ["rank", [["Intestino delgado", "67", "67 %"], ["Mama", "67", "67 %"], ["Quemaduras", "67", "67 %"], ["Enfermedad venosa y linfática", "67", "67 %"]]]
+Y estos completan la lista. ~ Del 11 al 14
+== ¡Listo! | ["steps", ["Mirá la clase del tema", "Pensá la respuesta antes de escucharla", "Hacé las preguntas en la app"]]
+Ahora elegí un tema y lo vemos en detalle. ~ 14 clases
+
+# 🚪 | Colon, recto y ano
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Qué se saca", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Colon, recto y ano, de Cirugía. Salió en todos los exámenes de 2018 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
+Para ubicarnos, esto dice el cursillo. Colon, recto y ano: La prueba de sangre oculta en materia fecal se ha utilizado como prueba de detección de neoplasias de colon en individuos asintomáticos con riesgo promedio.
+== Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
+Salió los nueve años seguidos, sin faltar ninguno. ~ 9 de 9 años
+Y antes también lo habían tomado en 2011 y 2013. ~ Antes: 2011 y 2013
+En tu banco hay 65 preguntas de la CONAREM sobre este tema. ~ 65 preguntas para practicar
+== Qué preguntan más | ["steps", ["Enfermedad diverticular", "Consideraciones quirúrgicas", "Hemorroides", "Síndrome de Lynch (cáncer de colon hereditario no polipósico", "Seudoobstrucción colónica (síndrome de Ogilvie)"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Enfermedad diverticular
+== Qué se saca | ["colon","ap"]
+Derecha: ileocólica, cólica derecha y rama derecha de la media. ~ Derecha: ileocólica + CD + rama derecha CM ~ Conarem Sub 2026
+Arriba y medio del recto: resección anterior baja. ~ RAB: recto superior y medio ~ Conarem 2020
+Si se saca todo el colon junto con el ano, queda una ileostomía de Brooke, que es definitiva. ~ Proctocolectomía total: Brooke ~ Conarem 2025
+Tumor muy bajo que toma el esfínter: Miles. ~ Miles: abdominoperineal
+La fascia que separa recto de próstata o vagina: Denonvilliers. ~ Denonvilliers ~ Conarem 2025 y Sub 2023
+== Estomas | ["scale",[["ok","Marcar antes","parado, sentado y acostado"],["warn","Ileostomía","mucho líquido: se deshidrata"],["warn","Colostomía","hernia al lado"]]]
+El lugar del estoma se marca antes de operar, con el paciente parado y sentado. ~ Marcar el sitio antes ~ Conarem Sub 2024
+Con los años, hernia al lado del estoma. ~ Tardía: hernia paraostomal ~ Conarem 2022
+Color normal: rojo húmedo. Negro: no le llega sangre. ~ Negro: isquemia
+== Familias | ["scale",[["bad","Poliposis familiar","APC: miles; 100 % a los 50"],["bad","Lynch","reparadores: pocos pólipos, derecho, endometrio"],["ok","Peutz-Jeghers","manchas en el labio"]]]
+Miles de pólipos después de la pubertad. ~ PAF ~ Conarem 2024
+La causa es una mutación del gen A P C, que normalmente frena los tumores. ~ APC ~ FCM-UNA 2022
+Lynch es más común que la poliposis. ~ Lynch: reparación de ADN ~ Conarem Sub 2026
+Tres familiares, dos generaciones, uno antes de los cincuenta. ~ Ámsterdam 3-2-1: <50 años ~ Conarem 2020
+Lynch también da endometrio, ovario y estómago. ~ Lynch II: otros carcinomas ~ Conarem 2018
+== Absceso y fístula | ["scale",[["ok","Interesfinteriana","la más común"],["warn","Transesfinteriana","viene del isquiorrectal"],["bad","Extraesfinteriana","la más rara"]]]
+Absceso se abre hoy. Antibiótico solo no sirve. ~ Absceso: drenar
+El absceso isquiorrectal suele dejar una fístula que atraviesa el esfínter. ~ Transesfinteriana ~ Conarem Sub 2023
+La fístula extraesfinteriana es la menos frecuente. ~ Extraesfinteriana ~ FCM-UNA 2026
+Si el prolapso del recto es chico, se repara con la técnica de Delorme. ~ Delorme ~ Conarem Sub 2023
+Presión de reposo: cuarenta a ochenta, del interno. ~ Reposo: 40–80 mmHg ~ Conarem Sub 2024
+== Lo que tomaron: enfermedad diverticular | ["anios", [2018, 2022, 2023, 2025, 2026]]
+Enfermedad diverticular: la diverticulitis ocurre en 10 a 25% de las personas con diverticulosis. ~ Lo tomaron en el examen ~ Conarem 2018
+Los abscesos más grandes se tratan mejor con drenaje percutáneo guiado por tomografía computarizada y antibióticos. ~ Lo tomaron en el examen ~ Conarem 2022
+Las fístulas colovesicales son las más frecuentes, seguidas de las fístulas colovaginales y coloentéricas, las fístulas colocutáneas son raras. ~ Lo tomaron en el examen ~ Conarem 2023
+La hemorragia diverticular se detiene espontáneamente en el 80% de los pacientes, la angiografía logra ser diagnóstica y terapéutica. ~ Lo tomaron en el examen ~ Conarem Sub 2024; EU FCM-UNA 2026
+== Lo que tomaron: consideraciones quirúrgicas | ["anios", [2020, 2025]]
+Consideraciones quirúrgicas: La resección de emergencia puede ser necesaria debido a una obstrucción, perforación o hemorragia.
+Los vasos ileocólicos, los vasos cólicos derechos y las ramas derechas de los vasos cólicos medios se ligan y se cortan. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+Proctocolectomía total: se extirpa todo el colon, el recto y el ano, y el íleon se lleva a la piel como una ileostomía de Brooke. ~ Lo tomaron en el examen ~ Conarem 2025
+Resección anterior baja: se usa para extirpar lesiones en el recto superior y medio. ~ Lo tomaron en el examen ~ Conarem 2020
+== Lo que tomaron: hemorroides | ["anios", [2023, 2024]]
+Hemorroides: el esfuerzo excesivo, el aumento de la presión abdominal y las heces duras aumentan la congestión venosa del plexo hemorroidal y causan el prolapso del tejido hemorroidal.
+Las hemorroides internas se ubican cerca de la línea dentada y están cubiertas por una mucosa anorrectal insensible, pueden sangrar, pero rara vez son dolorosas a menos que desarrollen trombosis y necrosis. ~ Lo tomaron en el examen ~ Conarem 2024
+Las hemorroides de cuarto grado tienen prolapso, pero no pueden reducirse y corren riesgo de estrangulación. ~ Lo tomaron en el examen ~ Conarem 2023
+El sangrado de las hemorroides de primer y segundo grados suele mejorar con la adición de fibra dietética, ablandadores de heces, aumento de la ingesta de líquidos y evitando la tensión.
+== Lo que tomaron: síndrome de Lynch (cáncer de colon hereditario no polipósico | ["steps", ["Es más frecuente que la FAP", "70% de los individuos afectados desarrolla cáncer colorrectal"]]
+Síndrome de Lynch (cáncer de colon hereditario no polipósico, HNPCC): Es más frecuente que la FAP. Es extremadamente raro (1 a 3%). ~ Es más frecuente que la FAP
+Los defectos genéticos asociados con el síndrome de Lynch surgen de errores en la reparación de errores de emparejamiento, y su resultado fenotípico es la MSI. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+Se hereda en patrón autosómico dominante y se caracteriza por el desarrollo de carcinoma colorrectal a una edad temprana (edad promedio 40-45 años). 70% de los individuos afectados desarrolla cáncer colorrectal, aparecen en el colon proximal con más frecuencia y tienen un mejor pronóstico independientemente de la etapa. ~ 70% de los individuos afectados desarrolla cáncer colorrectal
+El diagnóstico se realiza en base a los antecedentes familiares.
+== Pregunta de examen 1 | ["caso", ["📝", "Es la fascia que separa el recto de la próstata y las vesículas seminales en varones y de la vagina en mujeres.", "¿A cuál nos referimos?"]]
+La respuesta es: De Denonvilliers. ~ De Denonvilliers ~ Conarem 2025
+El cursillo lo explica así. En la pared anterior, la fascia de Denonvilliers separa el recto de la próstata y las vesículas seminales en los hombres y de la vagina en las mujeres.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2024.", "En la seudoobstrucción del colon (síndrome de Ogilvie):"]]
+La respuesta es: No hay una obstrucción mecánica. ~ No hay una obstrucción mecánica ~ Conarem 2024
+El cursillo lo explica así. Seudoobstrucción colónica (síndrome de Ogilvie): Es un trastorno funcional en el que el colon se dilata masivamente en ausencia de obstrucción mecánica.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2024.", "El tratamiento médico de las enfermedades inflamatorias del intestino se dirige a disminuir la inflamación y aliviar los síntomas. Una de las drogas utilizadas como primera línea es:"]]
+La respuesta es: Sulfasalazina. ~ Sulfasalazina ~ Conarem 2024
+El cursillo lo explica así. Tratamiento no quirúrgico: Salicilatos: La sulfasalazina (azulfidina), ácido 5-acetil salicílico (5-ASA) y los compuestos afines son agentes de primera línea en el tratamiento médico de la enfermedad inflamatoria intestinal leve a moderada.
+
+# 🥄 | Esófago y hernia diafragmática
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Por qué sube el ácido", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Esófago y hernia diafragmática, de Cirugía. Salió en todos los exámenes de 2018 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
+Para ubicarnos, esto dice el cursillo. Esófago y hernia diafragmática: la enfermedad por reflujo gastroesofágico (ERGE) es el trastorno más común del tubo digestivo por el que los pacientes buscan tratamiento médico.
+== Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
+Salió los nueve años seguidos, sin faltar ninguno. ~ 9 de 9 años
+Y antes también lo habían tomado en 2011 y 2013. ~ Antes: 2011 y 2013
+En tu banco hay 54 preguntas de la CONAREM sobre este tema. ~ 54 preguntas para practicar
+== Qué preguntan más | ["steps", ["Carcinoma de esófago", "Enfermedad por reflujo gastroesofágico", "Acalasia", "Valoración de la función esofágica", "Hernia mixta o combinada deslizante por rodamiento, tipo III"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Carcinoma de esófago
+== Por qué sube el ácido | ["esto","hiato"]
+El esfínter está flojo, o hay una hernia. ~ Falla el EEI ± hernia hiatal
+El síntoma más común del reflujo es la acidez. ~ Pirosis: el síntoma principal ~ FCM-UNA 2021
+Puede tener síntomas sin lesiones, y lesiones sin síntomas. ~ Síntomas ≠ esofagitis ~ FCM-UNA 2022
+Un poco de reflujo es normal, de día y parado. ~ Fisiológico: despierto y de pie ~ Conarem Sub 2024
+== Otros que confunden | ["scale",[["warn","Anillado o felino","eosinofílica: joven alérgico"],["warn","Sacacorchos","espasmo difuso"],["warn","Esclerodermia","falla abajo, arriba bien"]]]
+Si en la endoscopia el esófago tiene anillos, pensá en una esofagitis eosinofílica. ~ Eosinofílica ~ Conarem 2023
+Dolor de pecho y sacacorchos: espasmo, se confirma con manometría. ~ Espasmo difuso: manometría ~ Conarem Sub 2024
+Esclerodermia: el tercio de arriba, que es estriado, funciona. ~ Peristalsis proximal normal ~ Conarem Sub 2023
+== Dos cánceres | ["scale",[["bad","Epidermoide","tercio medio; tabaco, alcohol, mate caliente"],["bad","Adenocarcinoma","abajo; Barrett, obesidad"]]]
+En el mundo, el epidermoide es el más común. ~ Epidermoide ~ Conarem 2018
+Los lugares más frecuentes son el tercio medio, para uno, y el cardias, para el otro. ~ Tercio medio y cardias ~ Conarem Sub 2026
+== Estadificar y tratar | ["scale",[["ok","Mucosa","endoscopía"],["warn","T2 o ganglios","quimiorradio → cirugía"],["bad","Metástasis","stent, paliar"]]]
+La profundidad en la pared se mide con una ecoendoscopia. ~ T: ecoendoscopía ~ Conarem 2020 y Sub 2023
+Si está en el tercio medio, se opera por tres campos, o por la vía transhiatal. ~ Medio: McKeown o transhiatal ~ Conarem 2018
+Si vuelve después de quimio y radio: esofagectomía de salvamento. ~ De salvamento ~ Conarem 2024
+== Lo que tomaron: carcinoma de esófago | ["anios", [2018, 2020]]
+Carcinoma de esófago: el carcinoma epidermoide conforma la mayoría de los carcinomas del esófago en el mundo. ~ Lo tomaron en el examen ~ Conarem 2018
+El factor etiológico más importante para la aparición de adenocarcinoma es un esófago de Barret como complicación de la ERGE. ~ Lo tomaron en el examen ~ FCM-UNA 2021
+Con un endoscopio es factible determinar la profundidad de la penetración tumoral de la pared y la presencia de metástasis ganglionares con una precisión del 80%. ~ Lo tomaron en el examen ~ Conarem 2020, Sub 2025
+Se calcula que sólo 8% de las neoplasias malignas primarias del esófago se produce en el segmento cervical, 3% torácico superior, 32% torácico medio, 25% torácico inferior y 32% en cardias. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+== Lo que tomaron: enfermedad por reflujo gastroesofágico | ["anios", [2022]]
+Enfermedad por reflujo gastroesofágico: los síntomas considerados como indicadores de ERGE son pirosis o regurgitación ácida. ~ Lo tomaron en el examen ~ FCM-UNA 2021
+En un estudio de complicaciones de la ERGE, el 100% de los pacientes con esófago de Barret presentó EEI con anomalías estructurales, así como el 89% de los pacientes con estenosis del esófago y el 77% de los pacientes con esofagitis erosiva. ~ Lo tomaron en el examen ~ Conarem 2022
+El tratamiento de primera línea incluye un fármaco antisecretor, por lo general un inhibidor de la bomba de protones (IBP).
+Después de una fundoplicatura Nissen, el aumento esperado es de un nivel dos veces mayor que la presión gástrica en reposo (es decir, 12 mmHg para una presión gástrica de 6 mmHg).Con todos los tipos de fundoplicatura la longitud de la válvula reconstruida debe ser de al menos 3 cm. ~ Lo tomaron en el examen ~ Conarem Sub 2026; Conarem Sub 2023
+== Lo que tomaron: acalasia | ["anios", [2023, 2026]]
+Acalasia: es una alteración primaria de la motilidad esofágica (del EEI).
+Surge a causa de una degeneración neurológica idiopática o infecciosa.
+Con el paso del tiempo la alteración funcional causa cambios anatómicos que se tornan aparentes en estudios radiográficos, como la dilatación del esófago con estrechamiento progresivo en forma de pico de ave en el extremo distal.
+Las características manométricas son: relajación incompleta del EEI <75%, ausencia de peristalsis en el cuerpo esofágico, presión del EEI elevada ≤26 mmHg, e incremento de las presiones basales intraesofágicas en relación con la basal gástrica. ~ Lo tomaron en el examen ~ Conarem 2026; Conarem Sub 2024; Conarem 2023
+== Lo que tomaron: valoración de la función esofágica | ["anios", [2023]]
+Esófago y hernia diafragmática. Valoración de la función esofágica: la primera prueba diagnóstica en pacientes con sospecha de enfermedad esofágica es la endoscopia del tubo digestivo, está indicada en cualquier paciente con disfagia. ~ Lo tomaron en el examen ~ Conarem 2023
+El reflujo gastroesofágico no siempre se acompaña de alteraciones mucosas visibles, los pacientes pueden tener síntomas significativos de reflujo a pesar de un resultado en apariencia normal durante la endoscopia. ~ Lo tomaron en el examen ~ FCM-UNA 2022
+La manometría esofágica es una técnica que se utiliza ampliamente para valorar la función motora del esófago y sus esfínteres, está indicada siempre que se sospeche una anomalía motora del esófago. ~ Lo tomaron en el examen ~ Conarem Sub 2024
+La impedancia esofágica es una tecnología más nueva introducida hace una década en el ámbito clínico, permite la medición de la función esofágica y el reflujo gastroesofágico de una manera que antes no era posible.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2026.", "La impedancia esofágica es una tecnología nueva que se usa selectivamente para el diagnóstico de:"]]
+La respuesta es: Reflujo gastro esofágico. ~ Reflujo gastro esofágico ~ Conarem 2026
+El cursillo lo explica así. La impedancia esofágica es una tecnología más nueva introducida hace una década en el ámbito clínico, permite la medición de la función esofágica y el reflujo gastroesofágico de una manera que antes no era posible.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2024.", "La técnica de resección de un cáncer esofágico que permanece sintomático después de la falla de la radio-quimioterapia definitiva se conoce como:"]]
+La respuesta es: Esofagectomía de salvamento. ~ Esofagectomía de salvamento ~ Conarem 2024
+El cursillo lo explica así. La esofagectomía de salvamento es la nomenclatura aplicada a la esofagectomía que se realiza después de la falla de la radiación y la quimioterapia definitivas.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2023.", "Cuál es una característica que se presenta a nivel esofágico en el transcurso de la esclerodermia:"]]
+La respuesta es: En la manometría se detecta peristalsis normal de la porción estriada proximal del esófago. ~ En la manometría se detecta peristalsis normal de la porción estriada proximal del esófago ~ Conarem 2023
+El cursillo lo explica así. Constituye una alteración manométrica que se detecta en enfermos con dolor torácico y se caracteriza por contracciones peristálticas del esófago con amplitud máxima mayor que dos desviaciones estándar con respecto a los valores normales de referencia.
+
+# 🥞 | Páncreas
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Qué tan grave", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Páncreas, de Cirugía. Salió en todos los exámenes de 2018 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
+Para ubicarnos, esto dice el cursillo. Páncreas: el páncreas es un órgano retroperitoneal situado en una posición oblicua hacia arriba, desde la arcada duodenal hasta el hilio esplénico.
+== Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
+Salió los nueve años seguidos, sin faltar ninguno. ~ 9 de 9 años
+En tu banco hay 48 preguntas de la CONAREM sobre este tema. ~ 48 preguntas para practicar
+== Qué preguntan más | ["steps", ["Pancreatitis aguda", "Neoplasias del páncreas endocrino", "Neoplasias del páncreas exocrino", "Categorías de gravedad de la pancreatitis aguda : Pancreatit", "Hallazgos que contraindican la resección"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Pancreatitis aguda
+== Qué tan grave | ["scale",[["ok","Leve","sin falla ni complicación"],["warn","Moderada","falla <48 h o complicación"],["bad","Grave","falla >48 h"]]]
+Cuarenta y ocho horas, esa es la línea. ~ <48 h: transitoria ~ Conarem 2022
+Para el examen, si la necrosis está infectada, la pancreatitis ya es grave. ~ Necrosis infectada: grave ~ Conarem 2024, 2025 y Sub 2023
+Por Atlanta, sin falla de órgano sería moderada. ~ 📝 Nota: Atlanta 2012, sin falla >48 h = moderadamente grave
+Ranson biliar al ingreso: L D H mayor a cuatrocientos. ~ Ranson biliar: LDH >400 ~ Conarem Sub 2025
+== Las colecciones | ["time",[["<4 sem, líquido","colección aguda"],[">4 sem, líquido","pseudoquiste"],["<4 sem, necrosis","colección necrótica"],[">4 sem, necrosis","necrosis con pared"]]]
+Cuatro semanas es lo que tarda en hacerse la pared. ~ Corte: 4 semanas
+Una colección de líquido con pared propia es un pseudoquiste. ~ Pseudoquiste: >4 semanas ~ Conarem Sub 2024
+Si adentro hay también partes sólidas, se llama necrosis encapsulada. ~ WON ~ Conarem 2026
+== Neuroendocrinos | ["scale",[["warn","Insulinoma","el más común; benigno; Whipple"],["bad","Gastrinoma","úlceras que vuelven, diarrea"],["bad","Vipoma","agua, potasio bajo, sin ácido"],["bad","Glucagonoma","mancha que migra, diabetes"],["warn","Somatostatinoma","cálculos, diabetes, grasa"]]]
+Hipoglucemia con síntomas, que se va con azúcar. ~ Tríada de Whipple ~ Conarem 2020
+Insulina y péptido C altos. Si el péptido C es bajo, se la inyectó. ~ Péptido C ↑: insulinoma · ↓: insulina externa
+El gastrinoma se busca en el triángulo de Passaro, entre el páncreas, el duodeno y el cístico. ~ Passaro ~ Conarem 2022
+El examen marcó páncreas. Hoy se ve más en el duodeno. ~ 📝 Nota: Conarem 2023, páncreas; la mayoría es duodenal
+Diarrea de agua y potasio bajo: vipoma. ~ Vipoma ~ Conarem Sub 2023
+Si tiene cálculos, diabetes y grasa en la materia fecal, pensá en un somatostatinoma. ~ Somatostatinoma ~ Conarem 2026
+== Adenocarcinoma | ["bili","tum"]
+Los dos síntomas principales son el dolor y el color amarillo. ~ Dolor + ictericia ~ Conarem Sub 2024
+Diabetes nueva en un flaco mayor: buscalo. ~ Diabetes de reciente inicio
+Casi siempre se descubre cuando ya no se puede operar. ~ Irresecable al diagnóstico ~ Conarem 2019
+Metástasis en hígado o peritoneo: no se opera. ~ Contraindica: metástasis, implantes ~ Conarem 2023 y 2024
+Whipple en centros sin experiencia: más de veinte por ciento de mortalidad. ~ Poca experiencia: >20 % ~ Conarem 2018
+== Lo que tomaron: pancreatitis aguda | ["steps", ["Las causas más frecuentes son cálculos biliares y consumo de alcohol", "Lo más frecuente es que la pancreatitis yatrógena sea una complicación de la CPRE"]]
+Pancreatitis aguda: es un trastorno inflamatorio caracterizado por edema y cuando es grave por necrosis. ~ Lo tomaron en el examen ~ Conarem 2024 y Sub 2025
+Un paciente con pancreatitis aguda puede tener una cifra normal de amilasa sérica, como en pacientes con hiperlipidemia, en donde los valores podrían parecer normales por la interferencia de los lípidos con la cuantificación química. ~ Lo tomaron en el examen ~ Conarem 2023
+Conforme la enfermedad se agrava, hay hemoconcentración por la pérdida de líquido hacia el tercer espacio, esto también puede afectar los niveles de amilasa. ~ Lo tomaron en el examen ~ Conarem 2023
+Una estrategia considerable es el uso cada vez más frecuente del drenaje percutáneo con catéter en pacientes con sospecha de complicaciones infectadas. ~ Lo tomaron en el examen ~ Conarem 2020 y 2026
+== Lo que tomaron: neoplasias del páncreas endocrino | ["anios", [2020, 2022, 2026]]
+Neoplasias del páncreas endocrino: éstos se presentan con un síndrome clínico típico conocido como tríada de Whipple que consiste en hipoglucemia en ayuno sintomática, concentración sérica comprobada de glucosa <50 mg/100 ml y alivio de los síntomas con la administración de glucosa. ~ Lo tomaron en el examen ~ Conarem 2020
+En 70 a 90% de los pacientes se encuentra el gastrinoma primario en el triángulo de Passaro, un área delimitada por un triángulo cuyos puntos se localizan en la unión del conducto cístico con el colédoco, la segunda y tercera porciones del duodeno y el cuello y cuerpo del páncreas. ~ Lo tomaron en el examen ~ Conarem 2022
+Los tumores que secretan polipéptido intestinal vasoactivo (VIPomas) presentan un síndrome clínico habitual conocido como WDHA que consiste en diarrea acuosa, hipopotasemia y aclorhidria. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+Debido a que la somatostatina inhibe las secreciones pancreáticas y biliares, los pacientes con un somatostatinoma presentan cálculos biliares debido a la estasis biliar, diabetes por la inhibición de la secreción de insulina y esteatorrea secundaria, por la inhibición de la secreción exocrina pancreática y la secreción de bilis. ~ Lo tomaron en el examen ~ Conarem 2026
+== Lo que tomaron: neoplasias del páncreas exocrino | ["anios", [2019, 2023]]
+Neoplasias del páncreas exocrino: el riesgo también aumenta si un padre o hermano tiene la enfermedad.
+El 52% de los casos de cáncer pancreático se diagnostica cuando ya existen metástasis (estadio a distancia, irresecable). ~ Lo tomaron en el examen ~ Conarem 2019
+La mayoría de los pacientes presenta dolor e ictericia. ~ Lo tomaron en el examen ~ Conarem Sub 2024
+Los pacientes con enfermedad local avanzada y no susceptible de resección (ver apartado 5.1.) se tratan con quimioterapia y quizá radiación, los pacientes con enfermedad metastásica en etapa IV se tratan con quimioterapia sistémica. ~ Lo tomaron en el examen ~ Conarem 2023
+== Lo que tomaron: categorías de gravedad de la pancreatitis aguda : Pancreatit | ["anios", [2019, 2024]]
+Categorías de gravedad de la pancreatitis aguda : Pancreatitis leve: Pancreatitis leve: sin disfunción orgánica y sin complicaciones locales o sistémicas. ~ Lo tomaron en el examen ~ Conarem 2019, 2024 y Sub 2023
+Pancreatitis moderada: disfunción orgánica transitoria y/o complicación local estéril.
+Pancreatitis grave: disfunción orgánica persistente o complicaciones locales infectadas.
+Pancreatitis crítica: complicaciones locales infectadas con disfunción orgánica persistente.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2026.", "¿Cuál de las neoplasias del páncreas endocrino se manifiesta con un cuadro clínico que se caracteriza por la presencia de cálculos biliares, diabetes y esteatorrea secundaria?"]]
+La respuesta es: Somatostatinoma. ~ Somatostatinoma ~ Conarem 2026
+El cursillo lo explica así. Debido a que la somatostatina inhibe las secreciones pancreáticas y biliares, los pacientes con un somatostatinoma presentan cálculos biliares debido a la estasis biliar, diabetes por la inhibición de la secreción de insulina y esteatorrea secundaria, por la inhibición de la secreción exocrina pancreática y la secreción de bilis.
+== Pregunta de examen 2 | ["caso", ["📝", "Paciente femenino de 60 años, internada con diagnóstico de pancreatitis aguda, sin falla orgánica actualmente. Se solicita una TAC contrastada de abdomen donde se constata necrosis pancreática infectada.", "¿A qué categoría de gravedad pertenece esta paciente?"]]
+La respuesta es: Grave. ~ Grave ~ Conarem 2025
+El cursillo lo explica así. Pancreatitis aguda: es un trastorno inflamatorio caracterizado por edema y cuando es grave por necrosis.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2024.", "Es una sustancia producida por el páncreas exócrino:"]]
+La respuesta es: Tripsinógeno. ~ Tripsinógeno ~ Conarem 2024
+El cursillo lo explica así. Las enzimas producidas por el páncreas exocrino son: amilasa, tripsinógeno (forma activa tripsina), quimotripsinógeno (forma activa quimotripsina), proelastasa (forma activa elastasa), procarboxipeptidasa A y B (forma activa carboxipeptidasa A y B), lipasa pancreática, fosfolipasa A2 y esterasa del colesterol.
+
+# 🟢 | Vesícula biliar y sistema biliar extrahepático
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Se parece", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Vesícula biliar y sistema biliar extrahepático, de Cirugía. Salió en todos los exámenes de 2018 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
+== Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
+Salió los nueve años seguidos, sin faltar ninguno. ~ 9 de 9 años
+Y antes también lo habían tomado en 2011 y 2013. ~ Antes: 2011 y 2013
+En tu banco hay 46 preguntas de la CONAREM sobre este tema. ~ 46 preguntas para practicar
+== Qué preguntan más | ["steps", ["Colecistitis aguda", "Carcinoma de la vesícula biliar", "Quistes (biliares) del colédoco", "Coledocolitiasis", "Colangitis esclerosante primaria"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Colecistitis aguda
+== Se parece | ["scale",[["warn","Fitz-Hugh-Curtis","joven, flujo, hígado normal"],["bad","Sin piedras","en terapia, ayuno: grave"]]]
+Joven con dolor derecho y flujo: Fitz Hugh Curtis. ~ Fitz-Hugh-Curtis ~ Conarem 2020
+Sin piedras: cinco a diez por ciento, en pacientes críticos. ~ Alitiásica: 5–10 % ~ FCM-UNA 2021
+== Cáncer de vesícula | ["scale",[["ok","T1a","ya está con la vesícula"],["warn","T2–T3","reoperar: hígado y ganglios"]]]
+Nueve de cada diez pacientes con cáncer de vesícula tienen piedras. ~ >90 % con colelitiasis ~ Conarem Sub 2025
+Alto en Chile, México y pueblos nativos. ~ Epidemiología ~ Conarem 2024
+T dos o T tres por casualidad: volver a operar. ~ T2–T3: ampliar ~ Conarem 2019
+== Quistes del colédoco | ["scale",[["bad","I","todo el conducto: sacar"],["warn","II","bolsita al costado: sacar la bolsita"],["ok","III","en el duodeno: esfinterotomía"],["bad","IVa","adentro y afuera"],["bad","V","Caroli"]]]
+El tipo uno se saca, y se une el conducto al intestino. ~ I: resección + Roux ~ Conarem 2019
+El tipo dos es un divertículo, y se saca. El tipo tres se trata cortando el esfínter por endoscopia. ~ II: divertículo · III: esfinterotomía ~ Conarem Sub 2025
+El tipo cuatro A toma los conductos de adentro y de afuera del hígado. ~ IVa ~ Conarem 2023
+Se sacan porque con los años pueden volverse un cáncer. ~ Riesgo de colangiocarcinoma
+== Esclerosante | ["cards",[["📿","Rosario en la resonancia"],["🩸","Colitis ulcerosa: 2 de 3"],["🎗️","Colangiocarcinoma"]]]
+Dos de cada tres pacientes con colangitis esclerosante tienen también colitis ulcerosa. ~ CEP: colitis ulcerosa ~ Conarem 2021
+También se asocia a la tiroiditis de Riedel. ~ Riedel ~ Conarem 2026
+== Lo que tomaron: colecistitis aguda | ["anios", [2020, 2021, 2023, 2024]]
+Colecistitis aguda: en 90-95% de los pacientes la colecistitis aguda es secundaria a cálculos biliares. ~ Lo tomaron en el examen ~ FCM-UNA 2022 y 2021
+Alrededor de 80% de los pacientes con colecistitis aguda tiene un antecedente consistente con colecistitis crónica. ~ Lo tomaron en el examen ~ Conarem 2024
+La ecografía es el estudio radiológico más útil para el diagnóstico de colecistitis aguda. ~ Lo tomaron en el examen ~ Conarem 2023
+Se prefiere la colecistectomía temprana en el transcurso de las 72 horas de inicio de la enfermedad. ~ Lo tomaron en el examen ~ Conarem Sub 2024
+== Lo que tomaron: carcinoma de la vesícula biliar | ["steps", ["La colelitiasis es el factor de riesgo más importante para el carcinoma vesicular", "La vesícula en porcelana se acompaña de una incidencia mayor de carcinoma"]]
+Carcinoma de la vesícula biliar: es una afección maligna poco común que aparece de manera predominante en la edad avanzada.
+La incidencia es en especial alta en poblaciones nativas de EEUU, México y Chile. ~ Lo tomaron en el examen ~ Conarem 2024
+La colelitiasis es el factor de riesgo más importante para el carcinoma vesicular y hasta 85% de los pacientes con este tipo de tumor vesicular tiene cálculos biliares. ~ La colelitiasis es el factor de riesgo más importante para el carcinoma vesicular ~ Conarem Sub 2025
+Cuando la tumoración invade el tejido conjuntivo perimuscular sin extenderse más allá de la serosa o el hígado (T2), debe practicarse una colecistectomía extendida, con resección de los segmentos hepáticos IVb y V además de linfadenectomía del conducto cístico y ganglios linfáticos. ~ Lo tomaron en el examen ~ Conarem 2019
+== Lo que tomaron: quistes (biliares) del colédoco | ["anios", [2019, 2022]]
+Quistes (biliares) del colédoco: son dilataciones quísticas congénitas del árbol biliar extrahepático, del intrahepático o de ambos. ~ Lo tomaron en el examen ~ Conarem 2022
+En los tipos I y II son ideales la escisión de las dilataciones del árbol biliar extrahepático, incluida la colecistectomía, con una hepatoyeyunoanastomosis en Y de Roux. ~ Lo tomaron en el examen ~ Conarem 2019
+Para el tipo III se recomienda la esfinterotomía y vigilancia. ~ Lo tomaron en el examen ~ Conarem Sub 2025
+Los quistes tipo V (enfermedad de Caroli) pueden provocar cirrosis e insuficiencia hepática y requerir trasplante.
+== Lo que tomaron: Coledocolitiasis | ["anios", [2021]]
+Coledocolitiasis: la gran mayoría de los cálculos ductales en países occidentales se forma en la vesícula biliar y migra a través del conducto cístico hacia el colédoco.
+Los síntomas también pueden ser intermitentes, como dolor e ictericia transitoria.
+Con frecuencia se observa aumento de la bilirrubina sérica, fosfatasa alcalina y transaminasas.
+Por lo general, la ecografía es útil para comprobar cálculos en la vesícula biliar y para determinar el tamaño del colédoco. ~ Lo tomaron en el examen ~ Conarem 2021
+== Pregunta de examen 1 | ["caso", ["📝", "Paciente femenino, de 35 años, es portadora de un quiste del colédoco de tipo III.", "¿Qué tratamiento se recomienda realizar?"]]
+La respuesta es: Esfinterotomía. ~ Esfinterotomía ~ Conarem 2025
+El cursillo lo explica así. Para el tipo III se recomienda la esfinterotomía y vigilancia.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2025.", "Según la clasificación de los quistes biliares, cuando se constata un divertículo sacular de un conducto biliar extrahepático corresponde a tipo:"]]
+La respuesta es: II. ~ II ~ Conarem 2025
+El cursillo lo explica así. Tipo II: divertículo sacular de un conducto biliar extrahepático, es raro.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2021.", "La colangitis esclerosante primaria en casi dos tercios de los individuos se acompaña de:"]]
+La respuesta es: Colitis ulcerosa. ~ Colitis ulcerosa ~ Conarem 2021
+El cursillo lo explica así. La primaria se asocia en casi dos tercios de los individuos a colitis ulcerosa, también a tiroiditis de Riedel o fibrosis retroperitoneal.
+
+# 🚑 | Traumatismos
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Batiente", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Traumatismos, de Cirugía. Salió en todos los exámenes de 2018 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
+Para ubicarnos, esto dice el cursillo. Traumatismos: el traumatismo es la alteración celular debida al intercambio de energía del entorno que supera la resistencia del cuerpo, y que se complica con la muerte celular por isquemia o reperfusión.
+== Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
+Salió los nueve años seguidos, sin faltar ninguno. ~ 9 de 9 años
+Y antes también lo habían tomado en 2011 y 2013. ~ Antes: 2011 y 2013
+En tu banco hay 45 preguntas de la CONAREM sobre este tema. ~ 45 preguntas para practicar
+== Qué preguntan más | ["steps", ["Abdomen", "Traumatismos", "Hígado", "Hipotensión persistente", "Síndrome compartimental abdominal"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Abdomen
+== Batiente | ["cards",[["3+","costillas seguidas"],["2+","lugares cada una"],["🔄","Movimiento paradójico"]]]
+Tres o más costillas seguidas, rotas en dos lugares. Un pedazo flota y se mueve al revés. ~ Evidente si respira espontáneamente ~ Conarem Sub 2026
+== Penetrante | ["scale",[["bad","Bala en la cara anterior","laparotomía"],["ok","Bala en cuadrante superior derecho, estable","tomografía y observar"],["warn","Toracoabdominal","laparoscopia: mirar el diafragma"],["warn","Flanco o espalda","TC con contraste"]]]
+Bala que entra al abdomen por adelante: nueve de cada diez tienen lesión grave. Laparotomía. ~ Bala anterior: laparotomía ~ Conarem 2024
+La excepción es el cuadrante superior derecho en un paciente estable. ~ CSD aislado y estable: TC y observación ~ Conarem 2019
+Herida toracoabdominal: laparoscopia, porque el diafragma se lastima sin avisar. ~ Toracoabdominal: laparoscopia ~ Conarem 2019
+== Hígado y bazo | ["bars",[["Grado I",1,"<1 cm"],["Grado II",3,"1–3 cm"],["Grado III",5,">3 cm"]]]
+Laceración de menos de uno, de uno a tres, y de más de tres centímetros. ~ 1–3 cm: grado II ~ Conarem 2026
+Con estabilidad, casi todos se manejan sin operar. ~ Estable: manejo no quirúrgico
+La angiografía puede embolizar y frenar la hemorragia. ~ Angioembolización hepática ~ Conarem 2023
+En quirófano, el sangrado del hígado se controla con compresas alrededor. ~ Taponamiento perihepático ~ Conarem 2020
+Si sacás el bazo, vacuná contra neumococo, Haemophilus y meningococo. ~ Esplenectomía: vacunar a los 14 días
+== Trauma cerrado | ["steps",["FAST","Inestable y positivo: laparotomía","Estable y positivo: tomografía","Inestable y negativo: aspirado peritoneal"]]
+Todo depende de la estabilidad. Inestable con F A S T positivo, al quirófano. ~ Inestable + FAST (+): laparotomía ~ Conarem 2024
+Si el paciente está estable, hay tiempo para una tomografía. ~ Estable: TC
+Panza dura como tabla, también se opera. ~ Rigidez abdominal: cirugía urgente ~ Conarem 2024
+== Lo que tomaron: abdomen | ["anios", [2019, 2024, 2026]]
+Abdomen: la presencia de rigidez abdominal o el compromiso hemodinámico son indicaciones para la exploración quirúrgica de urgencia. ~ Lo tomaron en el examen ~ Conarem 2024
+Las heridas en la cara anterior del tronco (entre el cuarto espacio intercostal y la sínfisis del pubis) debida a proyectiles, indica penetración peritoneal y deben valorarse por laparotomía. ~ Lo tomaron en el examen ~ Conarem 2024
+La excepción es el traumatismo penetrante aislado en el cuadrante superior derecho, donde puede considerarse la observación sin tratamiento quirúrgico. ~ Lo tomaron en el examen ~ Conarem 2019
+Clasificación de lesiones de órganos sólidos de la Asociación Americana para la Cirugía de Traumatismo. Grado de lesión hepática. ~ Lo tomaron en el examen ~ Conarem 2026, Conarem Sub 2025
+== Lo que tomaron: traumatismos | ["anios", [2018, 2022, 2023]]
+Traumatismos: la presión arterial sistólica debe encontrarse en 60 mmHg para que pueda palparse el pulso carotídeo, 70 mmHg para el femoral y 80 mmHg para el radial. ~ Lo tomaron en el examen ~ Conarem 2022
+La lesión más importante que pone en riesgo la vida es el hemotórax masivo, que se define como la presencia en la cavidad pleural de >1500 ml de sangre. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+El taponamiento cardíaco es la segunda lesión en importancia que pone en riesgo la vida, éste ocurre más frecuentemente luego de heridas torácicas penetrantes. ~ Lo tomaron en el examen ~ Conarem 2018
+El diagnóstico de hemopericardio se confirma mejor mediante ecografía. ~ Lo tomaron en el examen ~ Conarem 2023
+== Lo que tomaron: hígado | ["anios", [2020, 2023]]
+Hígado: el gran tamaño del hígado lo convierte en el más susceptible al traumatismo cerrado y con frecuencia se afecta en heridas penetrantes del torso.
+La angiografía puede utilizarse para controlar la hemorragia hepática, la indicación para realizarla es la transfusión de 4 U de concentrados de eritrocitos en 6 h o 6 U en 24 h, sin inestabilidad hemodinámica. ~ Lo tomaron en el examen ~ Conarem 2023
+La mayor parte de las lesiones hepáticas puede controlarse con taponamiento perihepático eficaz. ~ Lo tomaron en el examen ~ Conarem 2020
+Las lesiones del hilio hepático deben corregirse de inmediato.
+== Lo que tomaron: hipotensión persistente | ["anios", [2018, 2022]]
+Hipotensión persistente: se debe considerar las cuatro categorías del estado de choque (hemorrágico, cardiógeno, neurógeno y séptico) que pueden ser la causa.
+El neumotórax a tensión es la causa más frecuente de insuficiencia cardíaca en pacientes traumatizados. ~ Lo tomaron en el examen ~ Conarem 2022
+La búsqueda rápida del origen de la hemorragia incluye la inspección visual, ecografía abdominal dirigida para el traumatismo (FAST) y radiografías torácica y pélvica. ~ Lo tomaron en el examen ~ Conarem 2018
+Cada fractura costal puede producir 100 a 200 ml de hemorragia, las fracturas tibiales de 300 a 500 ml, las de fémur de 800 a 1000 ml, y las pélvicas >2.000 ml. ~ Lo tomaron en el examen ~ FCM UNA 2025
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2024.", "El esquema de valoración en trauma de un paciente con traumatismo cerrado de abdomen, hemodinámicamente inestable con fucosed assessment with sonography in trauma (FAST) positivo, indica realizar:"]]
+La respuesta es: Laparotomía. ~ Laparotomía ~ Conarem 2024
+El cursillo lo explica así. Los pacientes con FAST positiva no tienen indicación inmediata para laparotomía, si se encuentran estables desde el punto de vista hemodinámico deben someterse a TC. La TC también está indicada para sujetos hemodinámicamente estables con signos poco fiables en la exploración física.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2023.", "Sobre el objetivo de la reanimación inicial hídrica en trauma:"]]
+La respuesta es: Consiste en restablecer la perfusión hística. ~ Consiste en restablecer la perfusión hística ~ Conarem 2023
+El cursillo lo explica así. El objetivo de la reanimación con líquidos consiste en restablecer la perfusión hística.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2023.", "Durante la valoración primaria relacionada con la circulación en un paciente politraumatizado, cuál es la lesión más importante que pone en riesgo la vida?"]]
+La respuesta es: Hemotórax masivo. ~ Hemotórax masivo ~ Conarem 2023
+El cursillo lo explica así. La valoración primaria relacionada con la circulación debe identificar rápidamente cuatro lesiones que ponen en riesgo la vida: hemotórax masivo, taponamiento cardiaco, hemoperitoneo masivo y fracturas pélvicas inestables con hemorragia.
+
+# 🟤 | Hígado
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Child-Pugh", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Hígado, de Cirugía. Salió en todos los exámenes de 2018 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
+Para ubicarnos, esto dice el cursillo. Hígado: el hígado es el órgano más grande del cuerpo con un peso aproximado de 1.500 g.
+== Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
+Salió los nueve años seguidos, sin faltar ninguno. ~ 9 de 9 años
+Y antes también lo habían tomado en 2011 y 2013. ~ Antes: 2011 y 2013
+En tu banco hay 35 preguntas de la CONAREM sobre este tema. ~ 35 preguntas para practicar
+== Qué preguntan más | ["steps", ["Sistema de calificación de Child-Turcotte-Pugh", "Lesiones hepáticas benignas", "Absceso hepático piógeno", "Colangiocarcinoma", "Opciones terapéuticas para el cáncer hepático"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Sistema de calificación de Child-Turcotte-Pugh
+== Child-Pugh | ["cards",[["🟡","Bilirrubina"],["🥚","Albúmina"],["🩸","INR"],["💧","Ascitis"],["🧠","Encefalopatía"]]]
+Cinco cosas, de uno a tres puntos cada una. ~ 5 variables, 1–3 puntos
+A: cinco a seis. B: siete a nueve. C: diez a quince. ~ A 5–6 · B 7–9 · C 10–15 ~ Conarem 2020
+Operar a un C: ocho de cada diez mueren. ~ C: mortalidad 80 % ~ Conarem 2019
+== Tumores buenos | ["scale",[["ok","Hemangioma","se llena desde el borde; no biopsiar"],["bad","Adenoma","anticonceptivos; sangra; operar"],["ok","Hiperplasia focal","cicatriz en el centro; nada"]]]
+Hemangioma: la tomografía se llena de afuera hacia adentro. ~ Hemangioma: realce centrípeto
+El adenoma del hígado se relaciona con los anticonceptivos. ~ Adenoma: ACO ~ Conarem 2021
+Es el benigno que se opera aunque no moleste. ~ Adenoma: resecar ~ Conarem 2019
+== Hepatocarcinoma | ["cards",[["🫀","Cirrosis"],["🦠","Hepatitis B sin cirrosis"],["🩻","Brilla y se lava"],["🔎","Eco cada 6 meses"]]]
+Se llena rápido y se vacía rápido: no hace falta biopsia en el cirrótico. ~ Realce arterial + lavado: diagnóstico
+Si se puede, el mejor tratamiento es sacarlo. ~ Resección ~ Conarem 2020
+Con cirrosis: trasplante si es uno de cinco, o tres de tres. ~ Milán: 1 ≤5 cm o 3 ≤3 cm
+Lo que importa es cuánto hígado queda. ~ Hígado residual ~ Conarem 2019
+Es lo más común que se ve en el hígado. ~ Tumor más común: metástasis colorrectal
+Couinaud: dos y tres es el lateral izquierdo. Seis y siete, el posterior derecho. ~ II–III: lateral izq · VI–VII: posterior der ~ Conarem 2018 y Sub 2023
+La maniobra de Pringle consiste en apretar la tríada portal, para cortar el sangrado del hígado. ~ Pringle ~ Conarem Sub 2023
+== Colangiocarcinoma | ["scale",[["bad","Klatskin","donde se juntan los conductos"],["warn","Bismuth IIIb","llega al izquierdo"],["bad","Bismuth IV","los dos lados"]]]
+El tumor de Klatskin está arriba, donde se juntan los dos conductos del hígado. ~ Klatskin: tercio superior ~ Conarem 2018
+Tres B: izquierdo secundario. Cuatro: los dos. ~ IIIb: izquierdo · IV: ambos ~ Conarem 2025 y Sub 2023
+== Lo que tomaron: sistema de calificación de Child-Turcotte-Pugh | ["anios", [2019, 2020]]
+Sistema de calificación de Child-Turcotte-Pugh: este sistema demostró su utilidad para predecir los factores de riesgo de operaciones intraabdominales realizadas en pacientes cirróticos.
+La calificación se deriva de cinco variables: concentración de bilirrubinas, concentración de albúmina, INR, encefalopatía y ascitis.
+Se considera clase A con 5 a 6 puntos, B con 7 a 9 puntos y C con 10 a 15 puntos. ~ Lo tomaron en el examen ~ Conarem 2020, Sub 2023, 2024 y 2026
+Numerosos estudios han demostrado tasas de mortalidad quirúrgica general de 10% para pacientes con cirrosis clase A, 30% con cirrosis de clase B y 75 a 80% para la clase C. ~ Lo tomaron en el examen ~ Conarem 2019
+== Lo que tomaron: lesiones hepáticas benignas | ["anios", [2019, 2021]]
+Lesiones hepáticas benignas: los hemangiomas son las masas sólidas benignas más comunes en el hígado. ~ Lo tomaron en el examen ~ Conarem 2021 y FCM-UNA 2026
+En la tomografía con contraste bifásico presentan realce periférico nodular asimétrico con relleno centrípeto y progresivo a lo largo del tiempo. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+El uso de estrógenos actual o previo (ACO) es un factor de riesgo claro para el desarrollo de adenomas hepáticos. ~ Lo tomaron en el examen ~ Conarem 2021
+Conllevan un riesgo significativo de rotura espontánea con hemorragia intraperitoneal y también tienen riesgo de transformación maligna, por lo tanto, se recomienda la resección quirúrgica si son grandes (> 4-5 cm). ~ Lo tomaron en el examen ~ Conarem 2019
+== Lo que tomaron: absceso hepático piógeno | ["anios", [2023, 2025]]
+Absceso hepático piógeno: es el absceso hepático más común en EEUU, pueden ser únicos o múltiples y se les detecta más a menudo en el lóbulo derecho. ~ Lo tomaron en el examen ~ Conarem 2025; Conarem 2023
+El cuadro inicial suele ser el de dolor en el cuadrante superior derecho del hígado y fiebre.
+La administración de antibióticos sobre bases empíricas debe abarcar a los microorganismos gramnegativos y anaerobios.
+El drenaje quirúrgico laparoscópico o por técnica abierta a veces se torna necesario.
+== Lo que tomaron: colangiocarcinoma | ["anios", [2020]]
+Colangiocarcinoma: es la segunda neoplasia primaria más común en el hígado.
+Es un adenocarcinoma de los conductos biliares.
+El colangiocarcinoma en casos de colangitis esclerosante primaria con frecuencia es multicéntrico.
+En el colangiocarcinoma periférico, la ausencia de mucobilia, los tipos tumorales no papilares, las etapas tumorales avanzadas, ausencia de hepatectomía y la falta de quimioterapia posoperatoria son factores pronósticos independientes que afectan de manera adversa la supervivencia general. ~ Lo tomaron en el examen ~ Conarem 2020
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2025.", "La causa más común de hepatopatía crónica es:"]]
+La respuesta es: Infección crónica por Hepatitis C. ~ Infección crónica por Hepatitis C ~ Conarem 2025
+El cursillo lo explica así. La infección crónica por hepatitis C constituye la causa más común de hepatopatía crónica y la indicación más frecuente para el trasplante de hígado.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2024.", "¿A qué clasificación de Child-Turcotte-Pugh corresponde un varón de 50 años con cirrosis hepática, bilirrubina de 4 mg/dl, albúmina 2 g/dl, INR 2,5, sin encefalopatía ni ascitis?"]]
+La respuesta es: Clase C. ~ Clase C ~ Conarem 2024
+El cursillo lo explica así. Los individuos con cirrosis clase A de Child también pueden considerarse para resección.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2023.", "Acerca del absceso hepático piógeno:"]]
+La respuesta es: Es más frecuente en el lóbulo derecho. ~ Es más frecuente en el lóbulo derecho ~ Conarem 2023
+El cursillo lo explica así. Absceso hepático piógeno: es el absceso hepático más común en EEUU, pueden ser únicos o múltiples y se les detecta más a menudo en el lóbulo derecho.
+
+# 🫁 | Tráquea, pared torácica, pulmón, mediastino y pleura
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "El nódulo", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Tráquea, pared torácica, pulmón, mediastino y pleura, de Cirugía. Salió en todos los exámenes de 2018 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
+Para ubicarnos, esto dice el cursillo. Tráquea, pared torácica, pulmón, mediastino y pleura: el cáncer pulmonar es la principal causa de muerte por cáncer.
+== Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
+Salió los nueve años seguidos, sin faltar ninguno. ~ 9 de 9 años
+Y antes también lo habían tomado en 2011. ~ Antes: 2011
+En tu banco hay 31 preguntas de la CONAREM sobre este tema. ~ 31 preguntas para practicar
+== Qué preguntan más | ["steps", ["Signos y síntomas relacionados con cáncer pulmonar primario", "Nódulo pulmonar solitario", "Neoplasias mediastínicas", "Lesión traqueal", "Derrame pleural"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Signos y síntomas relacionados con cáncer pulmonar primario
+== El nódulo | ["scale",[["ok","Tranquilo","calcio central, liso, 2 años igual"],["bad","Sospechoso","espículas, >2 cm, crece, fumador"]]]
+Menos de tres centímetros, rodeado de pulmón sano, sin atelectasia. ~ <3 cm, sin atelectasia ~ Conarem 2021
+Casi siempre se lo encuentra por casualidad, en un estudio pedido por otra cosa. ~ Hallazgo incidental ~ Conarem Sub 2024
+Si tiene rayitas alrededor, como un sol, es sospechoso de cáncer. Eso se llama corona radiata. ~ Corona radiata: maligno ~ Conarem Sub 2026
+Lo primero es buscar una placa vieja. ~ Comparar con imágenes previas
+== Pancoast | ["steps",["Tumor en la punta","Plexo braquial: duele el brazo","Ganglio estrellado: Horner","Costillas"]]
+Dolor de hombro y brazo, con párpado caído y pupila chica. ~ Horner: ptosis, miosis, anhidrosis
+Toma ganglio estrellado, pared y plexo braquial. ~ Pancoast ~ Conarem 2019
+Quimio con radio primero, y después cirugía. ~ Quimiorradioterapia → cirugía
+== Los tipos | ["bars",[["Adenocarcinoma",45,"periférico, no fumador"],["Epidermoide",25,"central, calcio alto"],["Microcítico",15,"central, hormonas"],["Células grandes",5,""]]]
+El adenocarcinoma es el más común, y aparece en la periferia. ~ Adenocarcinoma: el más frecuente
+El epidermoide es central, se cavita y sube el calcio. ~ Epidermoide: central, hipercalcemia
+El microcítico, neuroendocrino grado cuatro, fabrica hormonas. ~ Microcítico: paraneoplásicos (SIADH, Cushing) ~ Conarem 2021
+Y es el que más hincha la cara, por la vena cava. ~ Vena cava superior: neuroendocrino grado IV ~ Conarem 2020
+== Mediastino, por compartimentos | ["scale",[["warn","Anterior","timoma, tiroides, teratoma, linfoma"],["ok","Medio","quistes, ganglios"],["warn","Posterior","tumores de nervios"]]]
+Adelante, las cuatro T: timoma, tiroides, teratoma y terrible linfoma. ~ Anterior: 4 T
+En el adulto, los tumores de células germinales aparecen en el mediastino anterior. ~ Células germinativas: anterior ~ Conarem Sub 2023
+Los tumores mesenquimatosos pueden aparecer en cualquiera de los compartimentos. ~ Mesenquimatosos: cualquier lugar ~ Conarem 2025
+Timoma con debilidad que empeora a la tarde: miastenia. ~ Timoma: miastenia gravis
+== Lo que tomaron: signos y síntomas relacionados con cáncer pulmonar primario | ["anios", [2019, 2020, 2021, 2022]]
+Signos y síntomas relacionados con cáncer pulmonar primario: los síntomas pulmonares incluyen tos, disnea, sibilancias, hemoptisis, neumonía y absceso pulmonar. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+El síndrome de Pancoast se produce en tumores que se originan en el ápice posterior (surco superior), existe dolor en la pared torácica apical o en el hombro, síndrome de Horner por invasión del ganglio simpático estelar y dolor radicular en el miembro torácico superior por invasión de las raíces del plexo braquial. ~ Lo tomaron en el examen ~ Conarem 2019 y Sub 2026
+El síndrome de vena cava superior es resultado de la compresión por ganglios linfáticos mediastínicos aumentados de tamaño o de un tumor ubicado hacia la línea media que invade la vena cava superior, los síntomas incluyen hinchazón de la cara, cuello y brazos, cefalea y edema conjuntival. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+Se observa más a menudo con el cáncer pulmonar NEC grado IV. ~ Lo tomaron en el examen ~ Conarem 2020
+== Lo que tomaron: nódulo pulmonar solitario | ["anios", [2021]]
+Nódulo pulmonar solitario: se describe como una lesión esférica única, bien circunscrita, ≤3 cm de diámetro y completamente rodeada por parénquima pulmonar aireado normal.
+No suele observarse atelectasia, aumento de tamaño del hilio o derrame pleural. ~ Lo tomaron en el examen ~ Conarem 2021
+La mayor parte de los casos se detectan de manera incidental. ~ Lo tomaron en el examen ~ Conarem Sub 2024
+Los datos en la TC característicos de cáncer incluyen crecimiento con el paso del tiempo, aumento de densidad en la TC, tamaño >3 cm, bordes irregulares, lobulados o espiculados y signo de la corona radiada. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+== Lo que tomaron: neoplasias mediastínicas | ["anios", [2025]]
+Neoplasias mediastínicas: la hiperplasia tímica se reporta más a menudo después de quimioterapia para linfoma o tumores de células germinativas.
+El compartimiento anterior se afecta más a menudo, con afección ocasional del compartimiento medio y de los ganglios linfáticos hiliares.
+Tumores de células germinativas: 11%, compartimiento anterior. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+Tumores mesenquimatosos: 7%, todos los compartimientos. ~ Lo tomaron en el examen ~ Conarem 2025
+== Lo que tomaron: lesión traqueal | ["anios", [2020]]
+Lesión traqueal: la inflación excesiva de los globos endotraqueales es la causa más común de lesiones secundarias a intubación endotraqueal.
+La inflación excesiva y por periodos prolongados puede ocasionar cicatrización y estenosis.
+El estridor y la disnea de esfuerzo son los síntomas primarios de estenosis traqueal. ~ Lo tomaron en el examen ~ Conarem 2020
+El tiempo para el inicio de los síntomas por lo general varía de 2 a 12 semanas, pero pueden aparecer hasta 1 o 2 años después.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2026.", "¿Cuáles son considerados tumores pulmonares de Pancoast?"]]
+La respuesta es: Cualquiera de los tumores del surco superior. ~ Cualquiera de los tumores del surco superior ~ Conarem 2026
+El cursillo lo explica así. El síndrome de Pancoast se produce en tumores que se originan en el ápice posterior (surco superior), existe dolor en la pared torácica apical o en el hombro, síndrome de Horner por invasión del ganglio simpático estelar y dolor radicular en el miembro torácico superior por invasión de las raíces del plexo braquial.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2025.", "¿Cuál de los tumores mediastínicos en adultos pueden ubicarse en cualquiera de los compartimientos?"]]
+La respuesta es: Mesenquimatosos. ~ Mesenquimatosos ~ Conarem 2025
+El cursillo lo explica así. Tumores mesenquimatosos: 7%, todos los compartimientos.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2024.", "En relación al absceso pulmonar:"]]
+La respuesta es: La mayor parte está causada por broncoaspiración. ~ La mayor parte está causada por broncoaspiración ~ Conarem 2024
+El cursillo lo explica así. La mayor parte de los abscesos pulmonares son infecciones por bacterias supurativas como consecuencia de broncoaspiración, y suelen ser polimicrobianos.
+
+# 🍽️ | Estómago
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Johnson", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Estómago, de Cirugía. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
+== Cuándo salió | ["anios", [2019, 2020, 2021, 2022, 2023, 2024, 2026]]
+De los últimos nueve años salió en 7: 2019, 2020, 2021, 2022, 2023, 2024 y 2026. ~ 7 de 9 años
+Y antes también lo habían tomado en 2011 y 2013. ~ Antes: 2011 y 2013
+En tu banco hay 33 preguntas de la CONAREM sobre este tema. ~ 33 preguntas para practicar
+== Qué preguntan más | ["steps", ["Adenocarcinoma", "Síndrome de vaciamiento gástrico rápido (dumping)", "Secreción de ácido", "Tumores carcinoides", "Síndrome de Roux"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Adenocarcinoma
+== Johnson | ["scale",[["ok","I","curvatura menor: ácido bajo"],["warn","II","gástrica + duodenal: ácido alto"],["warn","III","prepilórica: ácido alto"],["ok","IV","alta, cerca del cardias: bajo"],["warn","V","por AINE, cualquier lado"]]]
+Dos y tres son las del ácido. ~ II y III: acidez alta ~ Conarem 2021
+== Los otros | ["scale",[["ok","Linfoma MALT","se cura matando al Helicobacter"],["warn","GIST","CD117; sangra; imatinib"],["ok","Carcinoide I","anemia perniciosa, gastrina alta"],["bad","Carcinoide III","gastrina normal, agresivo"]]]
+El linfoma del estómago está causado, casi siempre, por el Helicobacter. ~ MALT: H. pylori ~ Conarem 2019
+G I S T nace en la célula de Cajal. ~ GIST: célula de Cajal ~ Conarem Sub 2026
+Carcinoide uno: anemia perniciosa. El tres no tiene gastrina alta. ~ Tipo I: anemia perniciosa ~ Conarem 2020
+== Dumping | ["scale",[["warn","Temprano","15–30 min: mareo, diarrea, calor"],["warn","Tardío","2–3 h: hipoglucemia"]]]
+Temprano: la comida cae de golpe y arrastra agua. Mejora acostado. ~ Temprano: mejora acostado ~ Conarem 2021
+Tardío: se pasó de insulina, y mejora con azúcar. ~ Tardío: hipoglucemia 2–3 h ~ Conarem 2023
+Lo primero es comer porciones chicas, sin tomar líquido con la comida y con poco azúcar. ~ 1.º: dieta ~ Conarem 2020
+Si con la dieta no alcanza, se usa octreótido. ~ Octreótido ~ Conarem 2022
+== Vasos y pliegues | ["scale",[["bad","Dieulafoy","arteria gorda que sangra sin úlcera"],["warn","Ménétrier","pliegues gigantes, pierde proteína"]]]
+Arteria grande y torcida bajo la mucosa: Dieulafoy. ~ Dieulafoy ~ Conarem 2022
+== Lo que tomaron: adenocarcinoma | ["anios", [2019, 2021, 2024, 2026]]
+Adenocarcinoma: Recientemente se ha sugerido que la infección por EBV es un paso tardío de la carcinogénesis gástrica. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+La gastritis por reflujo de bilis o álcali se ha considerado como un precursor, y el mayor número de casos se ha reportado después de la gastroenterostomía de Billroth II. ~ Lo tomaron en el examen ~ Conarem 2026
+El cáncer gástrico en fase temprana es aquel adenocarcinoma que se limita a la mucosa y la submucosa del estómago, sin tomar en cuenta la condición de los ganglios linfáticos. ~ Lo tomaron en el examen ~ Conarem 2021
+La operación estándar para cáncer gástrico es la gastrectomía subtotal radical. ~ Lo tomaron en el examen ~ Conarem 2019
+== Lo que tomaron: síndrome de vaciamiento gástrico rápido (dumping) | ["anios", [2020, 2021, 2022, 2023]]
+Síndrome de vaciamiento gástrico rápido (dumping): se cree que los síntomas son consecuencia del paso súbito de una carga hiperosmolar al intestino delgado por la ablación del píloro o por la disminución de la distensibilidad gástrica.
+En el vaciamiento rápido temprano o precoz, típicamente 15 a 30 minutos después de los alimentos el paciente presenta diaforesis, debilidad, mareo y taquicardia. ~ Lo tomaron en el examen ~ Conarem 2021
+El tratamiento médico del síndrome de vaciamiento gástrico rápido consiste en tratamiento dietético y, si falla la manipulación dietética, la administración de un análogo de la somatostatina (octreótido). ~ Lo tomaron en el examen ~ Conarem 2020; Conarem 2022
+La hipoglucemia posprandial o reactiva, también denominada dumping tardío, ocurre tras un periodo más prolongado de 2 a 3 h después de una comida y mejora mediante la administración de azúcar. ~ Lo tomaron en el examen ~ Conarem 2023
+== Lo que tomaron: secreción de ácido | ["anios", [2021]]
+Secreción de ácido: se describen 4 tipos de úlcera gástrica.
+La de tipo I es la más común, se localiza cerca de la incisura angular de la curvatura menor, casi siempre tienen secreción de ácido normal o disminuida.
+Tanto las úlceras gástricas de tipo II como las de tipo III se relacionan con secreción de ácido gástrico normal o elevada. ~ Lo tomaron en el examen ~ Conarem 2021
+Las úlceras gástricas tipo IV se desarrollan cerca de la unión gastroesofágica y se relacionan con producción de ácido normal o disminuida.
+== Lo que tomaron: tumores carcinoides | ["anios", [2020]]
+Tumores carcinoides: se originan de células similares a las enterocromafines gástricas y algunas tienen potencial maligno.
+Se clasifican en tres tipos: el tipo I es el más frecuente, ocurren en personas con hipergastrinemia crónica secundaria a anemia perniciosa o gastritis atrófica crónica. ~ Lo tomaron en el examen ~ Conarem 2020
+Los carcinoides gástricos tipo III son tumores esporádicos, casi siempre son solitarios y son más frecuentes en varones, no se relacionan con hipergastrinemia. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+La concentración plasmática de cromogranina A se eleva en pacientes con carcinoide gástrico.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2026.", "El riesgo de padecer un cáncer de estómago en el remanente gástrico posterior a una gastrectomía subtotal es mayor cuando la restitución del tránsito realizado fue:"]]
+La respuesta es: Gastroenterostomía de Billroth II. ~ Gastroenterostomía de Billroth II ~ Conarem 2026
+El cursillo lo explica así. La gastritis por reflujo de bilis o álcali se ha considerado como un precursor, y el mayor número de casos se ha reportado después de la gastroenterostomía de Billroth II.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2026.", "Con relación a las neoplasias del intestino legado, aquellas que tienen su origen en la célula intersticial de Cajal son:"]]
+La respuesta es: Tumores del estroma gastrointestinal. ~ Tumores del estroma gastrointestinal ~ Conarem 2026
+El cursillo lo explica así. Tumor del estroma gastrointestinal (GIST): surgen de las células intersticiales de Cajal y son una forma distintiva de leiomioma y leiomiosarcoma que se originan a partir de músculo liso.
+== Pregunta de examen 3 | ["caso", ["📝", "Teniendo en cuenta los problemas posteriores a la gastrectomía,", "¿cómo se denomina la hipoglucemia posprandial que ocurre 2 a 3 horas posteriores a la ingesta de alimentos, y que mejora mediante la administración de azúcar?"]]
+La respuesta es: Dumping tardío. ~ Dumping tardío ~ Conarem 2023
+El cursillo lo explica así. La hipoglucemia posprandial o reactiva, también denominada dumping tardío, ocurre tras un periodo más prolongado de 2 a 3 h después de una comida y mejora mediante la administración de azúcar.
+
+# 🦵 | Enfermedades arteriales
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Carótida", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Enfermedades arteriales, de Cirugía. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
+Para ubicarnos, esto dice el cursillo. Enfermedades arteriales: el síndrome doloroso de la enfermedad arterial se divide en agudo y crónico.
+== Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2023, 2024, 2026]]
+De los últimos nueve años salió en 7: 2018, 2019, 2020, 2021, 2023, 2024 y 2026. ~ 7 de 9 años
+Y antes también lo habían tomado en 2013. ~ Antes: 2013
+En tu banco hay 23 preguntas de la CONAREM sobre este tema. ~ 23 preguntas para practicar
+== Qué preguntan más | ["steps", ["Aneurismas de la aorta abdominal (AAA)", "Reparación del AAA", "Clasificación de Rutherford", "Arteriopatía carotídea", "Principios básicos del tratamiento endovascular"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Aneurismas de la aorta abdominal (AAA)
+== Carótida | ["scale",[["bad","Con síntomas y 70–99 %","endarterectomía en 2 semanas"],["warn","Sin síntomas y >60 %","algunos se benefician"],["ok","100 %","no se opera"]]]
+La placa de la carótida se busca con una ecografía Doppler. ~ Eco-Doppler dúplex
+En asintomáticos con más de sesenta por ciento, operar baja el riesgo a la mitad. ~ Reduce 53 % el ACV ipsolateral ~ Conarem 2026
+Si está tapada del todo, no se toca. ~ Oclusión completa: médico
+== Claudicación | ["scale",[["warn","Fontaine II","duele al caminar"],["bad","III","duele en reposo"],["bad","IV","úlcera, gangrena"]]]
+Dolor en reposo: tres. Con úlcera: cuatro. ~ Fontaine III: reposo · IV: úlcera
+Rutherford: claudicación grave es grado uno, categoría tres. ~ Rutherford I-3: claudicación grave ~ Conarem 2021
+Categoría cinco es pérdida menor de tejido. ~ Rutherford 5: pérdida menor ~ Conarem 2020
+La pantorrilla se queja por la femoral superficial. ~ Pantorrilla: femoral superficial ~ Conarem 2019
+Dolor en los glúteos, impotencia y pulsos femorales ausentes forman el síndrome de Leriche. ~ Leriche: aortoilíaca
+== Isquemia aguda | ["cards",[["😖","Dolor"],["⚪","Pálida"],["🚫","Sin pulso"],["🧊","Fría"],["🖐️","No siente"],["🦿","No mueve"]]]
+Seis P. Cuando no siente y no mueve, el tiempo se acabó. ~ 6 P; parestesia y parálisis: tardías
+Lo más común es un coágulo del corazón que frena en la femoral. ~ Embolia: bifurcación femoral
+Heparina ya, y Fogarty. Hay seis horas. ~ Heparina + embolectomía <6 h
+El stent recubierto se usa cuando hay una arteria rota o una fístula. ~ Stent cubierto: rotura, fístula AV ~ Conarem Sub 2026
+== Crónica | ["scale",[["warn","Angina intestinal","duele después de comer"],["warn","Miedo a comer","baja de peso"],["ok","Ligamento arcuato","comprime el tronco celíaco"]]]
+Come, le duele, y deja de comer. ~ Dolor posprandial + pérdida de peso
+La compresión del tronco celíaco da isquemia crónica. ~ Tronco celíaco: crónica ~ Conarem Sub 2023
+== Lo que tomaron: aneurismas de la aorta abdominal (AAA) | ["anios", [2018, 2023, 2024]]
+Aneurismas de la aorta abdominal (AAA): se asocia a ateroesclerosis, la edad, el sexo masculino, el tabaquismo, los antecedentes familiares, la hipertensión, la enfermedad arterial coronaria y la EPOC. ~ Lo tomaron en el examen ~ Conarem Sub 2024
+El riesgo de rotura es bastante bajo para aneurismas con tamaño <5.5 cm. ~ Lo tomaron en el examen ~ Conarem 2018
+La mayor parte de los AAA no provoca síntomas y por lo común se encuentran de forma incidental durante un estudio diagnóstico. ~ Lo tomaron en el examen ~ Conarem 2024
+Riesgo estimado de rotura (%) Aorta normal (2-3 cm): anual 0, en 5 años 0 (a menos que se desarrolle AAA). ~ Lo tomaron en el examen ~ Conarem 2023
+== Lo que tomaron: reparación del AAA | ["anios", [2023]]
+Reparación del AAA: el tratamiento convencional de los AAA incluye la sustitución del segmento aneurismático con un injerto protésico, con realización de la operación a través de una gran incisión abdominal.
+La principal ventaja de la reparación abierta convencional es que el AAA se elimina en forma permanente porque es sustituido por un injerto aórtico protésico, no existe riesgo de recurrencia del aneurisma o rotura tardía.
+La colocación de endoprótesis cubierta endovascular constituye un tratamiento con mínima penetración corporal para los AAA infrarrenales y sólo se necesitan uno o dos días de hospitalización. ~ Lo tomaron en el examen ~ Conarem 2023
+Para pacientes que se encuentran en alto riesgo para la intervención quirúrgica a causa de la edad o enfermedades concomitantes, la reparación endovascular es una mejor alternativa que implica mínima penetración corporal.
+== Lo que tomaron: clasificación de Rutherford | ["anios", [2020, 2021]]
+Enfermedades arteriales. Clasificación de Rutherford: tiene cuatro grados (0-III) y siete categorías (0-6). ~ Lo tomaron en el examen ~ Conarem 2020 y 2021
+Grado II, categoría 4: dolor isquémico en reposo.
+Grado III, categoría 5: pérdida menor de tejido.
+Grado III, categoría 6: pérdida mayor de tejido.
+== Lo que tomaron: arteriopatía carotídea | ["anios", [2026]]
+Arteriopatía carotídea: la placa oclusiva aterosclerótica es la patología observada más a menudo en la bifurcación de la arteria carótida.
+Las apoplejías isquémicas son ocasionadas por hipoperfusión por oclusión arterial o disminución del flujo sanguíneo.
+En pacientes con estenosis carotídea asintomática superior al 60% la endarterectomía produjo una reducción del riesgo en 53% en comparación con el tratamiento médico. ~ Lo tomaron en el examen ~ Conarem 2026
+La causa más común de apoplejía posoperatoria es la embolia.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2026.", "¿Cuál es la indicación preferentemente del uso de los stents recubiertos, teniendo en cuenta los principios básicos de la terapia endovascular?"]]
+La respuesta es: Tratamiento de lesiones vasculares traumáticas, incluidas la rotura arterial y las fístulas arteriovenosas. ~ Tratamiento de lesiones vasculares traumáticas, incluidas la rotura arterial y las fístulas arteriovenosas ~ Conarem 2026
+El cursillo lo explica así. Los stents recubiertos se utilizan para el tratamiento de lesiones vasculares traumáticas, incluido la rotura arterial y las fístulas arteriovenosas.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2023.", "El síndrome de compresión del tronco celíaco podría ser una causa principalmente de isquemia mesentérica:"]]
+La respuesta es: Crónica. ~ Crónica ~ Conarem 2023
+El cursillo lo explica así. Los pacientes con isquemia mesentérica crónica tal vez presenten dolor abdominal posprandial y pérdida de peso, el paciente tiene temor de comer a causa del dolor.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2021.", "Según la clasificación de Rutherford de la enfermedad oclusiva de las arterias de las extremidades inferiores, cuando hay una claudicación grave corresponde a:"]]
+La respuesta es: Grado I Categoría 3. ~ Grado I Categoría 3 ~ Conarem 2021
+El cursillo lo explica así. Grado I, categoría 3: claudicación grave.
+
+# 🦠 | Infecciones quirúrgicas
+== De qué hablamos | ["steps", ["Qué preguntan más", "SIRS", "Factores de riesgo", "La que no espera", "Mordedura humana", "Lo que tomaron, textual"]]
+Hoy vemos Infecciones quirúrgicas, de Cirugía. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
+Para ubicarnos, esto dice el cursillo. Infecciones quirúrgicas: la infección se define por la identificación de microorganismos en el tejido o torrente sanguíneo.
+== Qué preguntan más | ["steps", ["Infecciones de piel y tejidos blandos", "Infecciones quirúrgicas", "B) Heridas limpias/contaminadas (clase II)", "Infecciones intraabdominales", "Variables inflamatorias"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Infecciones de piel y tejidos blandos
+== SIRS | ["cards",[["🌡️",">38,3 °C o <36 °C"],["💓",">90 lpm"],["🔬","Leucocitos >12.000 o <4.000"],["🧪","PCR o procalcitonina >2 DE"]]]
+Es la respuesta inflamatoria: fiebre o hipotermia, taquicardia, taquipnea, y leucocitos altos o bajos. ~ Temperatura, FC >90, taquipnea, leucocitos
+La procalcitonina de más de dos desviaciones también cuenta. ~ Procalcitonina >2 DE ~ Conarem 2020
+La trombocitopenia es una variable de disfunción de órganos. ~ Trombocitopenia: disfunción orgánica ~ Conarem 2022
+Septicemia, en la definición clásica: infección más S I R S. ~ Clásica: infección + SIRS ~ Conarem 2022
+== Factores de riesgo | ["cards",[["🧑","Paciente: diabetes, obesidad, tabaco, desnutrición"],["🔪","Local: hipoxia, hipotermia, cirugía larga"],["🦠","Microbio: toxinas, resistencia, internación larga"]]]
+Te preguntan de qué grupo es cada factor. Hipoxia e hipotermia son locales. ~ Locales: hipoxia, hipotermia, cirugía larga ~ Conarem 2019
+Diabetes, obesidad y tabaco son del paciente. ~ Del paciente: diabetes, obesidad, tabaquismo
+Y afeitar antes de operar aumenta el riesgo. ~ Tonsurado preoperatorio: aumenta el riesgo ~ FCM-UNA 2021
+== La que no espera | ["layers",["Piel: puede verse casi normal","Subcutáneo: líquido grisáceo","Fascia: necrosis que avanza","Músculo"]]
+La infección necrosante es una carrera. La pista: dolor desproporcionado. ~ Dolor desproporcionado
+Otras pistas: líquido gris, vesículas o crepitación. ~ Líquido grisáceo, vesículas, crepitación
+Va a quirófano ya, con antibióticos de amplio espectro y penicilina G. Sin eso muere casi siempre. ~ Cirugía inmediata + amplio espectro + penicilina G
+Afecta más las extremidades, el periné y el tronco. ~ Más frecuente: extremidades ~ Conarem 2023
+La perfusión de la fascia es clave: si llega poca sangre, avanza. ~ Mala perfusión de la fascia: factor importante ~ Conarem Sub 2023
+== Mordedura humana | ["cards",[["Eikenella corrodens","la típica"],["Sí","estafilococo, estreptococo, bacteroides"],["No","Clostridium tetani"]]]
+En la mordedura humana hay bacterias de la piel y de la boca. La famosa es la Eikenella. ~ Eikenella corrodens
+La que no va en la lista es Clostridium tetani. ~ No coloniza: Clostridium tetani ~ Conarem 2025
+== Lo que tomaron: infecciones de piel y tejidos blandos | ["anios", [2023, 2025]]
+Infecciones de piel y tejidos blandos: los enfermos con frecuencia desarrollan estado de choque septicémico sin una causa obvia.
+Se afectan más a menudo las extremidades, el perineo, el tronco y el dorso. ~ Lo tomaron en el examen ~ Conarem 2023
+Alrededor del 50% se trata de infecciones polimicrobianas y el resto se debe a un organismo aislado (S. pyogenes, P. aeruginosa o Clostridium perfringens).
+Éstas consisten en microorganismos aerobios grampositivos Staphylococcus aureus, Staphylococcus epidermidis, y especies del género Streptococcus, así como anaerobios que comprenden especies del género Peptococcus, especies de Peptostreptococcus, especies de Bacteroides y Eikenella corrodens (anaerobio facultativo). ~ Lo tomaron en el examen ~ Conarem 2025
+== Lo que tomaron: infecciones quirúrgicas | ["anios", [2022]]
+Infecciones quirúrgicas: en personas sanas con defensas intactas las infecciones se acompañan de manifestaciones locales (rubor, calor, dolor) y sistémicas (temperatura elevada, aumento del recuento leucocitario, taquicardia o taquipnea).
+Las manifestaciones sistémicas citadas conforman el SIRS. La septicemia se define como una infección documentada o sospechada con algunos de los síntomas del SIRS. ~ Lo tomaron en el examen ~ Conarem 2022
+La disfunción del órgano se cuantifica por un aumento mayor o igual a 2 puntos en la Evaluación Secuencial del Fallo Orgánico (SOFA, Sequential Organ Failure Assisment).
+Las definiciones de Sepsis-3 consideran que el término sepsis grave es redundante, ya que según esta definición toda sepsis implica disfunción orgánica.
+== Lo que tomaron: B) Heridas limpias/contaminadas (clase II) | ["anios", [2021]]
+B) Heridas limpias/contaminadas (clase II): ejemplos: colecistectomía, cirugía electiva de tubo digestivo no colónica, con índices de infección esperados 2.1%-9.5%; cirugía colorrectal, con índice de infección esperado de 4%-14%. ~ Lo tomaron en el examen ~ Conarem 2021
+== Lo que tomaron: infecciones intraabdominales | ["anios", [2026]]
+Infecciones intraabdominales: el tratamiento consiste en antibioticoterapia por 14-21 días.
+La peritonitis bacteriana secundaria es debida a la contaminación de la cavidad peritoneal por perforación o inflamación e infección graves de un órgano intraabdominal (apendicitis, perforación de cualquier parte del tubo digestivo, diverticulitis).
+El control efectivo del origen y la terapia con antibióticos se asocian con bajas tasas de fracaso y una tasa de mortalidad de aproximadamente 5 a 6%. ~ Lo tomaron en el examen ~ Conarem 2026
+Los pacientes en quienes fracasa el tratamiento habitual desarrollan un absceso intraabdominal, fuga de una anastomosis gastrointestinal que conduce a peritonitis posoperatoria o peritonitis terciaria (persistente).
+
+# 🌀 | Intestino delgado
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Meckel", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Intestino delgado, de Cirugía. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+Para ubicarnos, esto dice el cursillo. Obstrucción del intestino delgado: es el trastorno quirúrgico que se encuentra con mayor frecuencia en esta parte del cuerpo.
+== Cuándo salió | ["anios", [2021, 2022, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 6: 2021, 2022, 2023, 2024, 2025 y 2026. ~ 6 de 9 años
+Y antes también lo habían tomado en 2013. ~ Antes: 2013
+En tu banco hay 20 preguntas de la CONAREM sobre este tema. ~ 20 preguntas para practicar
+== Qué preguntan más | ["steps", ["Enfermedad de Crohn", "Divertículo de Meckel", "Neoplasias del intestino delgado", "Intestino delgado", "Obstrucción del intestino delgado"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Enfermedad de Crohn
+== Meckel | ["cards",[["2 %","de la gente"],["2 pies","de la válvula (60 cm)"],["2 años","edad típica"],["2","mucosas: gástrica y pancreática"]]]
+Está a dos pies de la válvula, que son unos sesenta centímetros. Dos centímetros es la trampa. ~ A 60 cm, no 2 cm ~ Conarem 2025
+En el niño sangra sin dolor. En el adulto obstruye. ~ Niño: sangrado indoloro · Adulto: obstrucción
+Tiene todas las capas de la pared, por eso es un divertículo verdadero. ~ Divertículo verdadero
+== Lo que tomaron: enfermedad de Crohn | ["anios", [2021]]
+Enfermedad de Crohn: la operación se reserva para sujetos cuya enfermedad no responde al tratamiento médico o manifiesta complicaciones. ~ Lo tomaron en el examen ~ Conarem Sub 2024
+Aunque la cirugía para la enfermedad de Crohn generalmente se planifica, un escenario poco común, pero no raro, es el descubrimiento intraquirúrgico de la inflamación limitada al íleon terminal durante las operaciones realizadas para una supuesta apendicitis.
+Ambas condiciones deben ser tratadas médicamente; por lo general no se indica la resección del íleon.
+El procedimiento usual de elección es la resección intestinal segmentaria de las regiones con enfermedad evidente a simple vista, seguida de anastomosis primaria. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+== Lo que tomaron: divertículo de Meckel | ["anios", [2025]]
+Divertículo de Meckel: los divertículos de Meckel se denominan divertículos verdaderos porque sus paredes contienen todas las capas que se encuentran en el intestino delgado normal.
+Casi 60% de los divertículos de Meckel tienen mucosa heterotópica, >60% consiste en mucosa gástrica. ~ Lo tomaron en el examen ~ Conarem 2025
+Una regla mnemotécnica útil, aunque general, que describe los divertículos de Meckel es la “regla de los dos”: 2% de prevalencia, predominancia masculina 2:1, localización a 2 pies (60 cm) proximales de la válvula ileocecal en adultos y la mitad de los que presentan síntomas son menores de 2 años de edad. ~ Lo tomaron en el examen ~ Conarem 2025
+El tratamiento quirúrgico de los divertículos de Meckel sintomáticos consiste en una diverticulectomía con extirpación de las bandas que unen el divertículo a la pared del abdomen o el mesenterio intestinal.
+== Lo que tomaron: neoplasias del intestino delgado | ["anios", [2025]]
+Neoplasias del intestino delgado: los adenomas son las neoplasias benignas más comunes del intestino delgado. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+Los adenocarcinomas y adenomas por lo general se encuentran en el duodeno, excepto en pacientes con enfermedad de Crohn, en quienes la mayor parte se sitúa en el íleon.
+Es posible observar a los tumores que se ubican en el duodeno y tomarles una biopsia mediante una EGD. Si es posible, se realiza resección quirúrgica o extirpación endoscópica de las neoplasias benignas que causan síntomas.
+Los GIST tienen mayor predisposición a acompañarse de una hemorragia manifiesta que las otras neoplasias malignas del intestino delgado. ~ Lo tomaron en el examen ~ Conarem 2025
+== Lo que tomaron: intestino delgado | ["anios", [2024]]
+Intestino delgado: el intestino delgado es el principal sitio de la digestión y absorción de nutrientes.
+Es el reservorio más grande del cuerpo que contiene células inmunitariamente activas y productoras de hormonas y, por lo tanto, se conceptualiza como el órgano más grande de los sistemas inmunitario y endocrino.
+Casi toda la irrigación del duodeno proviene de ramas de las arterias celíaca y mesentérica superior; la irrigación de la porción distal del duodeno, del yeyuno y del íleon proviene de la arteria mesentérica superior. ~ Lo tomaron en el examen ~ Conarem 2024
+La vena mesentérica superior se encarga del drenaje venoso.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2025.", "La mucosa heterotópica más frecuente del divertículo de Meckel es:"]]
+La respuesta es: Gástrica. ~ Gástrica ~ Conarem 2025
+El cursillo lo explica así. Casi 60% de los divertículos de Meckel tienen mucosa heterotópica, >60% consiste en mucosa gástrica.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2025.", "Los tumores del estroma gastrointestinal (GIST) de intestino delgado, a diferencia de las otras neoplasias malignas, tiene mayor predisposición a acompañarse de:"]]
+La respuesta es: Hemorragia. ~ Hemorragia ~ Conarem 2025
+El cursillo lo explica así. Los GIST tienen mayor predisposición a acompañarse de una hemorragia manifiesta que las otras neoplasias malignas del intestino delgado.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2024.", "La irrigación del intestino delgado proviene de:"]]
+La respuesta es: Arteria celíaca (tronco celíaco) y mesentérica superior. ~ Arteria celíaca (tronco celíaco) y mesentérica superior ~ Conarem 2024
+El cursillo lo explica así. Casi toda la irrigación del duodeno proviene de ramas de las arterias celíaca y mesentérica superior; la irrigación de la porción distal del duodeno, del yeyuno y del íleon proviene de la arteria mesentérica superior.
+
+# 🎀 | Mama
+== De qué hablamos | ["steps", ["Qué preguntan más", "Riesgo según la biopsia", "Lo que sale del pezón", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Mama, de Cirugía. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+Para ubicarnos, esto dice el cursillo. Mama: El cáncer de mama es el cáncer más frecuente en las mujeres entre 20 y 59 años.
+== Qué preguntan más | ["steps", ["Patología de trastornos proliferativos sin atipia", "Carcinoma de mama invasivo", "A) Carcinoma lobular in situ", "Enfermedad de Mondor", "Aberraciones del desarrollo normal e involución"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Patología de trastornos proliferativos sin atipia
+== Riesgo según la biopsia | ["bars",[["No proliferativa",12,"× 1"],["Proliferativa sin atipia",30,"× 1,5–2"],["Con atipia",65,"× 4"],["Atipia + familia",100,"× 9"]]]
+Quistes y fibroadenoma: no suben el riesgo. ~ No proliferativas: sin riesgo
+Adenosis esclerosante, hiperplasia florida y papiloma: un poco. ~ Sin atipia: adenosis esclerosante ~ Conarem 2020, 2025 y Sub 2024
+La hiperplasia con atipia multiplica por cuatro el riesgo de cáncer. ~ Hiperplasia atípica: × 4 ~ Conarem Sub 2024
+== Lo que sale del pezón | ["scale",[["ok","Leche, los dos lados","prolactina, fármacos"],["ok","Verde, varios conductos","ectasia"],["warn","Sangre, un conducto","papiloma"],["bad","Sangre + masa","cáncer"]]]
+Un solo conducto y con sangre: papiloma. ~ Telorrea sanguinolenta: papiloma ~ FCM-UNA 2026
+== Infecciones | ["scale",[["warn","Mastitis","seguir amamantando + antibiótico"],["warn","Absceso","aspirar con ecografía + antibiótico"],["bad","No mejora","biopsia: cáncer inflamatorio"]]]
+Con mastitis se sigue dando el pecho. ~ Mastitis: no suspender la lactancia
+El absceso hoy se aspira. Cirugía si no se resuelve. ~ Absceso: aspiración repetida guiada
+Mastitis que no mejora, en quien no amamanta: biopsia. ~ Refractaria: descartar inflamatorio
+Un cordón tenso y doloroso es Mondor. Se va solo. ~ Mondor: AINE y calor ~ Conarem Sub 2023
+== La axila | ["steps",["Ganglios que no se tocan","Centinela: azul y radiactivo","Negativo: no se toca más","Positivo: según cuántos"]]
+El centinela te ahorra vaciar la axila. ~ Centinela: axila clínicamente negativa ~ Conarem Sub 2025
+== Lo que tomaron: patología de trastornos proliferativos sin atipia | ["anios", [2020, 2025]]
+Patología de trastornos proliferativos sin atipia: incluyen adenosis esclerosante, cicatrices radiales, lesiones esclerosantes complejas, hiperplasia epitelial ductal y papilomas intraductales. ~ Lo tomaron en el examen ~ Conarem 2020, 2025 y Sub 2024
+La adenosis esclerosante se caracteriza por lóbulos mamarios distorsionados y generalmente se presenta en el contexto de múltiples microquistes, pero en ocasiones se presenta como una masa palpable, las calcificaciones benignas se asocian a menudo; pueden tratarse mediante observación.
+La hiperplasia ductal leve se caracteriza por la presencia de tres o cuatro capas celulares sobre la membrana basal.
+La hiperplasia ductal moderada se caracteriza por la presencia de cinco o más capas celulares sobre la membrana basal.
+== Lo que tomaron: carcinoma de mama invasivo | ["anios", [2023]]
+Carcinoma de mama invasivo: Se han descrito como de origen lobular o ductal.
+Las células de Paget (células grandes, pálidas y vacuoladas) son patognomónicas de este cáncer.
+El tratamiento incluye tumorectomía o mastectomía.
+Ocurre con más frecuencia en las mujeres perimenopáusicas o posmenopáusicas en la quinta a sexta décadas de la vida como una masa solitaria y firme, tiene márgenes más definidos y muestran una configuración estrellada central con rayas blancas o amarillas calcáreas que se extienden hacia los tejidos circundantes de las mamas. ~ Lo tomaron en el examen ~ Conarem 2023
+== Lo que tomaron: A) Carcinoma lobular in situ | ["anios", [2022]]
+A) Carcinoma lobular in situ: la edad promedio de diagnóstico es de 45 años.
+El cáncer de mama invasivo se desarrolla en 25 a 35% de las mujeres con carcinoma lobular in situ, se puede desarrollar en cualquiera de las dos mamas.
+En mujeres con antecedente de carcinoma lobular in situ, hasta 65% de los cánceres invasivos posteriores es de origen ductal, no lobular.
+El carcinoma lobular in situ se considera el marcador de mayor riesgo de cáncer de mama invasivo en lugar de un precursor anatómico.
+== Lo que tomaron: enfermedad de Mondor | ["steps", ["Enfermedad de Mondor"]]
+Enfermedad de Mondor: Es una variante de la tromboflebitis que afecta a las venas superficiales de la pared torácica anterior y la mama.
+Se describe como “flebitis en cuerda”, una vena trombosada que se presenta como una estructura sensible similar a una cuerda. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+Se presenta con dolor agudo en la cara lateral de mama o en la pared torácica anterior.
+Cuando el diagnóstico es incierto o hay una masa cerca, se indica biopsia.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2025.", "Es un trastorno proliferativo de la mama:"]]
+La respuesta es: Adenosis esclerosante. ~ Adenosis esclerosante ~ Conarem 2025
+El cursillo lo explica así. La adenosis esclerosante se considera un trastorno de las fases tanto proliferativa como involutiva del ciclo mamario.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2024.", "Es una anomalía con mayor riesgo relativo a desarrollar cáncer de mama:"]]
+La respuesta es: Afectación ductal por células de hiperplasia ductal atípica. ~ Afectación ductal por células de hiperplasia ductal atípica ~ Conarem 2024
+El cursillo lo explica así. Las personas con diagnóstico de hiperplasia ductal atípica tienen un mayor riesgo de desarrollar cáncer de mama.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2024.", "En cuanto a los trastornos benignos de la mama, corresponde a un trastorno proliferativo sin atipia:"]]
+La respuesta es: Adenosis esclerosante. ~ Adenosis esclerosante ~ Conarem 2024
+El cursillo lo explica así. Patología de trastornos proliferativos sin atipia: incluyen adenosis esclerosante, cicatrices radiales, lesiones esclerosantes complejas, hiperplasia epitelial ductal y papilomas intraductales.
+
+# 🔥 | Quemaduras
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Los tipos", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Quemaduras, de Cirugía. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+Para ubicarnos, esto dice el cursillo. Quemaduras. Valoración inicial del paciente quemado: una situación potencialmente letal es el edema rápido y grave de la vía respiratoria causado por la lesión térmica directa por inhalación por humo.
+== Cuándo salió | ["anios", [2019, 2021, 2022, 2023, 2025, 2026]]
+De los últimos nueve años salió en 6: 2019, 2021, 2022, 2023, 2025 y 2026. ~ 6 de 9 años
+En tu banco hay 13 preguntas de la CONAREM sobre este tema. ~ 13 preguntas para practicar
+== Qué preguntan más | ["steps", ["Clasificación de las quemaduras", "Valoración inicial del paciente quemado", "Profundidad de la quemadura", "Reanimación", "Complicaciones"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Clasificación de las quemaduras
+== Los tipos | ["scale",[["bad","Flama","la que más interna y mata"],["warn","Eléctrica","arritmias, rabdomiólisis: ECG"],["warn","Ácido","coagulación"],["bad","Álcali","licuefacción: más profunda"]]]
+La causa más común de internación es la flama. ~ Flama: principal causa de internación ~ Conarem 2022
+Ácido, necrosis por coagulación. Álcali, por licuefacción. ~ Ácido: coagulación ~ Conarem 2026
+La excepción es el ácido fluorhídrico, que también licúa. ~ Fluorhídrico: licuefacción
+Lavado con agua treinta minutos. El polvo se cepilla primero. ~ Irrigar ≥30 min; polvo: retirarlo en seco
+== Profundidad | ["layers",["1.º grado: epidermis. Duele, sin ampollas","2.º grado: dermis. Ampollas, duele mucho","3.º grado: todo el espesor. Duro, no duele","4.º grado: músculo y hueso"]]
+La segunda es la que más duele, y hace ampollas. ~ 2.º grado: ampollas y mucho dolor
+La tercera no duele, porque quemó los nervios. Toma todo el espesor de la piel. ~ Todo el espesor: tercer grado ~ Conarem 2021
+== La regla de los 9 | ["body","nueves"]
+Cabeza nueve, cada brazo nueve, cada pierna dieciocho, y el tronco dieciocho adelante y dieciocho atrás. ~ Cabeza 9 · Brazo 9 · Pierna 18 · Tronco 18+18
+Por ejemplo, un brazo y una pierna completos suman veintisiete por ciento. ~ Brazo + pierna: 27 % ~ Conarem 2025
+Las de primer grado no se cuentan. ~ No contar las de primer grado
+== Complicaciones | ["cards",[["🎈","Compartimental abdominal"],["💉","Infección del catéter"],["🦵","Trombosis: hasta 25 %"],["🔪","Circunferencial: escarotomía"]]]
+Si le das mucho líquido, puede hacer compartimental: sube la presión en la vía aérea. ~ Presión alta en la vía aérea ~ Conarem 2023
+Tiene mucho riesgo de infección por el catéter. ~ Infección del torrente sanguíneo ~ Conarem Sub 2023
+La quemadura que rodea un brazo aprieta como torniquete: escarotomía. ~ Circunferencial: escarotomía
+== Lo que tomaron: clasificación de las quemaduras | ["anios", [2019, 2022, 2026]]
+Quemaduras. Clasificación de las quemaduras: las ocasionadas por flama son la causa más común de hospitalización por quemaduras y también poseen la tasa más alta de mortalidad. ~ Lo tomaron en el examen ~ Conarem 2022
+El síndrome compartimental y la rabdomiolisis son habituales en las lesiones eléctricas de alto voltaje y por lo tanto debe mantenerse la vigilancia en busca de compromiso neurológico o vascular.
+Las quemaduras químicas son menos comunes pero potencialmente graves. ~ Lo tomaron en el examen ~ Conarem 2019
+Por lo general, las quemaduras químicas ácidas provocan necrosis por coagulación y las quemaduras alcalinas causan necrosis por licuefacción ( con la excepción del ácido fluorhídrico, que también causa necrosis por licuefacción). ~ Lo tomaron en el examen ~ Conarem 2026
+== Lo que tomaron: valoración inicial del paciente quemado | ["anios", [2025]]
+Quemaduras. Valoración inicial del paciente quemado: los individuos con quemaduras agudas nunca deben recibir antibióticos profilácticos, ya que esta medida favorece el desarrollo de infecciones micóticas y por microorganismos resistentes.
+Las regiones anterior y posterior del tronco representan 18% cada una, extremidad inferior 18%, cada extremidad superior 9% y la cabeza 9%. ~ Lo tomaron en el examen ~ Conarem 2025
+La aparición de síntomas neurológicos inesperados hacen surgir la sospecha y en tal caso deben medirse las concentraciones de carboxihemoglobina arterial, porque la oximetría de pulso puede estar falsamente elevada.
+Los pacientes afectados pueden tener acidosis láctica persistente o elevación del segmento ST. El tratamiento consiste en administrar tiosulfato de sodio, hidroxicobalamina y oxígeno al 100%.
+== Lo que tomaron: profundidad de la quemadura | ["anios", [2021]]
+Profundidad de la quemadura: las quemaduras se clasifican como superficiales (primer grado), de espesor parcial (segundo grado), de espesor total (tercer grado) y que afectan a tejidos blandos subyacentes (cuarto grado). ~ Lo tomaron en el examen ~ Conarem 2021
+Las quemaduras de primer grado son dolorosas y no forman vesículas; las de segundo grado tienen afectación térmica, son muy dolorosas, forman ampollas y presentan exudado; las de tercer grado son duras, indoloras y no palidecen a la presión.
+== Lo que tomaron: reanimación | ["anios", [2025]]
+Reanimación: las fórmulas más utilizadas (las de Parkland o Baxter) consisten en la administración de 3-4 ml/kg por porcentaje de superficie quemada de solución de Ringer Lactato, de la cual la mitad se administra en las primeras 8 h después de la quemadura, y la mitad restante en las siguientes 16 h.
+El método más común para ajustar la reanimación es la medición de la presión arterial y la diuresis.
+Como en cualquier persona con enfermedad grave, la presión arterial media ideal es de 60 mmHg para asegurar una óptima perfusión a los órganos.
+La diuresis ideal debe mantenerse en 30 ml/h en adultos y 1 a 1.5 ml/kg/h en pacientes pediátricos. ~ Lo tomaron en el examen ~ Conarem 2025
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2026.", "¿Qué tipo de quemaduras provocan por lo general necrosis por coagulación?"]]
+La respuesta es: Químicas ácidas. ~ Químicas ácidas ~ Conarem 2026
+El cursillo lo explica así. Por lo general, las quemaduras químicas ácidas provocan necrosis por coagulación y las quemaduras alcalinas causan necrosis por licuefacción ( con la excepción del ácido fluorhídrico, que también causa necrosis por licuefacción).
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2023.", "La reanimación masiva de pacientes quemados puede precipitar el síndrome compartimental intraabdominal, que se caracteriza por:"]]
+La respuesta es: Elevación de la presión en las vías respiratorias. ~ Elevación de la presión en las vías respiratorias ~ Conarem 2023
+El cursillo lo explica así. La reanimación masiva de pacientes quemados puede precipitar el síndrome compartimental abdominal, caracterizado por aumento de la presión en las vías respiratorias, hipoventilación, disminución de la diuresis y compromiso hemodinámico.
+== Pregunta de examen 3 | ["caso", ["📝", "Paciente presenta una quemadura que afecta todo el espesor de la piel. En base a la clasificación de la profundidad de las quemaduras,", "¿a qué grado pertenece?"]]
+La respuesta es: Tercer grado. ~ Tercer grado ~ Conarem 2021
+El cursillo lo explica así. Profundidad de la quemadura: las quemaduras se clasifican como superficiales (primer grado), de espesor parcial (segundo grado), de espesor total (tercer grado) y que afectan a tejidos blandos subyacentes (cuarto grado).
+
+# 🦵 | Enfermedad venosa y linfática
+== De qué hablamos | ["steps", ["Qué preguntan más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Enfermedad venosa y linfática, de Cirugía. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+== Qué preguntan más | ["steps", ["Valoración del sistema venoso", "Tromboembolia venosa (TEV)", "Enfermedad venosa y linfática"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Valoración del sistema venoso
+== Lo que tomaron: valoración del sistema venoso | ["anios", [2018, 2021]]
+Enfermedad venosa y linfática. Valoración del sistema venoso: la insuficiencia venosa crónica puede provocar cambios característicos en la piel y los tejidos subcutáneos del miembro afectado.
+Es consecuencia de la incapacidad de las válvulas venosas, la obstrucción venosa, o ambas.
+La prueba de Trendelenburg es una maniobra clínica que ayuda a precisar si existe insuficiencia de las válvulas venosas y a cuál de los tres sistemas venosos (superficial, profundo o perforante) afecta. ~ Lo tomaron en el examen ~ Conarem 2018 y 2021
+Las válvulas de la safena interna se consideran competentes si la segunda parte de la prueba es negativa, e insuficientes si esta es positiva.
+== Lo que tomaron: tromboembolia venosa (TEV) | ["anios", [2022]]
+Tromboembolia venosa (TEV): de los pacientes con TEV sintomáticos, un tercio desarrolla embolia pulmonar (EP) y dos tercios TVP. Los tres fenómenos de Virchow (estasis del flujo, daño endotelial e hipercoagulabilidad) contribuyen a la evolución del TEV. ~ Lo tomaron en el examen ~ Conarem Sub 2025
+La hipercoagulabilidad relativa es el más importante en la mayoría de los casos de TEV espontánea, en tanto que la estasis y el daño endotelial tienen más importancia en los enfermos con TEV secundaria. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+Los factores de riesgo hereditarios incluyen: factor V de Leiden, protrombina 20210A, deficiencia de antitrombina, deficiencia de proteína C, deficiencia de proteína S, factor XI de elevación, disfibrinogenemia. ~ Lo tomaron en el examen ~ Conarem Sub 2024
+La TVP masiva que da lugar a obliteración de vías venosas profundas principales sin afectar a las venas colaterales causa flegmasia cerulea dolens, que se caracteriza por dolor, edema con godete y palidez de la extremidad afectada, sin cianosis. ~ Lo tomaron en el examen ~ Conarem 2022
+== Lo que tomaron: enfermedad venosa y linfática | ["steps", ["Enfermedad venosa y linfática"]]
+Enfermedad venosa y linfática: las venas de las extremidades inferiores se dividen en superficiales, profundas y perforantes.
+El sistema venoso superficial está constituido por la vena safena interna o mayor, la safena externa o menor y las tributarias.
+Las venas profundas siguen la trayectoria de las arterias mayores de la extremidad.
+Los sistemas venosos superficial y profundo se conectan por medio de numerosas venas perforantes que atraviesan la fascia profunda.
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2021.", "La prueba de Trendelenburg sirve para:"]]
+La respuesta es: Estudiar la competencia del sistema venoso profundo y perforante. ~ Estudiar la competencia del sistema venoso profundo y perforante ~ Conarem 2021
+El cursillo lo explica así. La prueba de Trendelenburg es una maniobra clínica que ayuda a precisar si existe insuficiencia de las válvulas venosas y a cuál de los tres sistemas venosos (superficial, profundo o perforante) afecta.
+Con esto cerramos lo que más sale en Cirugía. ¡Muy bien!

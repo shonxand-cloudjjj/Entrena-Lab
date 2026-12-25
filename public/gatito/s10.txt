@@ -72,7 +72,7 @@ La forma más frecuente es la ileocólica, donde el final del intestino delgado 
 == De qué hablamos | ["steps", ["Entenderlo a fondo", "¿Cuánto dura?", "Los culpables", "Lo que viene después", "Y 2 temas más", "Una pregunta de examen"]]
 En la clase anterior vimos «Invaginación». Ahora pasamos a otro tema: Diarrea aguda: ¿quién fue?. ~ Pediatría, semana 10
 Para ubicarnos, esto dice el cursillo. Diarrea aguda: la diarrea prolongada es una diarrea de inicio precoz (7-13 días de duración), mientras que la crónica dura más de 14 días (algunos autores usan 30 días para la definición de crónica).
-== Entenderlo a fondo | ["steps", ["Diarrea viral", "Complicaciones", ")"]]
+== Entenderlo a fondo | ["steps", ["Diarrea viral", "Complicaciones"]]
 Diarrea viral: los síntomas de GEA por rotavirus suelen comenzar con vómitos seguidos por la expulsión de heces acuosas no sanguinolentas, asociados a fiebre en la mitad de los casos.
 Diarrea aguda. Complicaciones: en raras ocasiones, la hiperplasia linfoide asociada provoca una invaginación.
 La complicación más temida de la diarrea pediátrica es el síndrome urémico hemolítico (SHU), que es la causa principal de insuficiencia renal adquirida en la infancia.
@@ -101,7 +101,7 @@ El cursillo lo explica así. Diarrea viral: los síntomas de GEA por rotavirus s
 # 🏠 | Planes A, B y C
 == De qué hablamos | ["steps", ["Entenderlo a fondo", "¿Cómo está?", "Plan A", "Plan B", "Y 4 temas más", "Una pregunta de examen"]]
 Ya vimos «Diarrea aguda: ¿quién fue?». El tema que sigue es Planes A, B y C. ~ Pediatría, semana 10
-== Entenderlo a fondo | ["steps", ["Tratamiento", ")", "Tratamiento de rehidratación con líquidos de la diarrea", "Reposición de las pérdidas durante el mantenimiento"]]
+== Entenderlo a fondo | ["steps", ["Tratamiento", "Tratamiento de rehidratación con líquidos de la diarrea", "Reposición de las pérdidas durante el mantenimiento"]]
 Diarrea aguda. Tratamiento: se recomienda la suplementación con zinc en los niños de países en vías de desarrollo.
 La deshidratación debe evaluarse y corregirse con rapidez, en 4-6 h según el grado de deshidratación y los requerimientos diarios estimados.
 ): plan C tratar rápidamente la deshidratación grave, consiste en obtener un acceso venoso e indicar expansión de volumen con suero fisiológico o ringer lactato a 10-20 cc/ kg a ser administrado en 1 hora por vía intravenosa,se puede repetir esta dosis hasta 3 veces, de acuerdo a la respuesta.

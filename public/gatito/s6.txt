@@ -114,7 +114,7 @@ El dos es el que toman: letárgico, hipotónico y en flexión. ~ Estadio 2: let�
 == Mal pronóstico | ["cards",[["pH <6,7","90 % muere o queda dañado"],[">25","déficit de base"],["0–3","Apgar a los 5 minutos"]]]
 Un pH menor a seis coma siete es de muy mal pronóstico. ~ pH <6,7 y déficit de base >25 ~ Conarem 2021
 La resonancia es la imagen más sensible. ~ Imagen más sensible: resonancia
-== Enfriar | ["steps",["Empezar antes de las 6 horas","33–34 °C","Durante 72 horas","Recalentar lento: <0,5 °C por hora"]]
+== Enfriar | ["steps", ["Empezar antes de las 6 horas", "Durante 72 horas", "Recalentar lento: <0,5 °C por hora"]]
 La hipotermia protege el cerebro, pero hay que empezar antes de las seis horas. ~ Hipotermia: <6 h, 33–34 °C, 72 h
 Si el bebé tiene convulsiones, el primer remedio es el fenobarbital. ~ Convulsiones: fenobarbital
 == Por qué hay que apurarse | ["time",[["Primeros minutos","falta energía, se hinchan las células"],["1–6 horas","ventana: parece mejorar"],["6–72 horas","segunda ola de muerte neuronal"]]]
@@ -278,7 +278,7 @@ El cursillo lo explica así. Si el niño no respira o su frecuencia cardiaca es 
 # 🍬 | Azúcar, calcio y magnesio
 == De qué hablamos | ["steps", ["Entenderlo a fondo", "Hipoglucemia", "Qué hacer", "Calcio y magnesio", "Qué más mirar", "Una pregunta de examen"]]
 Ya vimos «Reanimación». El tema que sigue es Azúcar, calcio y magnesio. ~ Pediatría, semana 6
-== Entenderlo a fondo | ["steps", ["Tratamiento", ")", "Tratamiento de hipoglucemia en RN de madre diabética"]]
+== Entenderlo a fondo | ["steps", ["Tratamiento", "Tratamiento de hipoglucemia en RN de madre diabética"]]
 Trastornos metabólicos. Tratamiento: Si un RN presenta síntomas que posiblemente se deban a hipoglucemia, según lo determinado mediante tira reactiva, se debe enviar una muestra de sangre al laboratorio, solicitando dosaje de glucosa plasmática e iniciar inmediatamente el tratamiento.
 ): NO se recomienda el uso de suero glucosado por vía oral ni por SOG, porque puede producir intolerancia digestiva y aumento de liberación de insulina, pudiendo presentar el RN hipoglicemia de rebote al cabo de 1 a 2 horas.
 Los lactantes con hipoglucemia sintomática poseen un peor pronóstico para lograr un desarrollo intelectual normal que los lactantes asintomáticos.

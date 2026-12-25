@@ -1,0 +1,649 @@
+# R | Medicina Interna: lo que más sale
+== ¡Hola! | ["steps", ["Diabetes mellitus: 100 %", "Trastornos de la glándula tiroides: 78 %", "Trastornos de la corteza suprarrenal: 78 %", "Cardiopatía isquémica: 78 %", "Taquiarritmias supraventriculares: 78 %", "Asma: 78 %"]]
+¡Hola! Hoy vemos los 13 temas de Medicina Interna que más se repiten en la CONAREM. ~ 13 temas
+El porcentaje dice en cuántos años salió cada tema, de 2018 a 2026. Cien por ciento quiere decir que salió todos los años. ~ 100 % = todos los años
+Es una guía de lo que ya pasó: ayuda a elegir qué estudiar primero, pero no asegura qué van a tomar este año. ~ Guía, no garantía
+== El ranking | ["rank", [["Diabetes mellitus", "100", "100 %"], ["Trastornos de la glándula tiroides", "78", "78 %"], ["Trastornos de la corteza suprarrenal", "78", "78 %"], ["Cardiopatía isquémica", "78", "78 %"], ["Taquiarritmias supraventriculares", "78", "78 %"], ["Asma", "78", "78 %"]]]
+El único que salió todos los años es Diabetes mellitus. ~ Primero esto
+== También salen seguido | ["rank", [["Nefrología: glomerulopatías", "67", "67 %"], ["Convulsiones y epilepsia", "67", "67 %"], ["Electrocardiograma", "67", "67 %"], ["Úlcera péptica", "67", "67 %"]]]
+Estos vienen después: también salieron muchas veces. ~ Del 7 al 10
+== Y además | ["rank", [["Enfermedad de Alzheimer y otras demencias", "67", "67 %"], ["Nefrología: lesión aguda renal", "44", "44 %"], ["Nefrología: nefropatía crónica", "44", "44 %"]]]
+Y estos completan la lista. ~ Del 11 al 13
+== Y nefrología | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]]
+Algún tema de nefrología salió en 8 de los últimos nueve años. ~ Nefrología: 8 de 9 años
+Pero va cambiando cuál: por separado, ningún tema llega al cien por ciento. El que más se repite es glomerulopatías. ~ Glomerulopatías: 67 %
+== ¡Listo! | ["steps", ["Mirá la clase del tema", "Pensá la respuesta antes de escucharla", "Hacé las preguntas en la app"]]
+Ahora elegí un tema y lo vemos en detalle. ~ 13 clases
+
+# 🍬 | Diabetes mellitus
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Las pastillas", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Diabetes mellitus, de Medicina Interna. Salió en todos los exámenes de 2018 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
+Para ubicarnos, esto dice el cursillo. Diabetes mellitus (DM): grupo de trastornos metabólicos frecuentes que comparten el fenotipo de la hiperglucemia.
+== Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
+Salió los nueve años seguidos, sin faltar ninguno. ~ 9 de 9 años
+Y antes también lo habían tomado en 2007, 2009 y 2010. ~ Antes: 2007, 2009 y 2010
+En tu banco hay 29 preguntas de la CONAREM sobre este tema. ~ 29 preguntas para practicar
+== Qué preguntan más | ["steps", ["Tratamiento de la DM2", "Elección del tratamiento inicial de la DM2", "Diabetes mellitus", "Complicaciones de la DM", "Cetoacidosis diabética (CAD)"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Tratamiento de la DM2
+== Las pastillas | ["scale",[["ok","Metformina","menos azúcar del hígado; no con TFG <30"],["ok","SGLT2","corazón, riñón, peso"],["ok","GLP-1","peso; náuseas"],["warn","Sulfonilureas","hipoglucemia"],["warn","Pioglitazona","peso, edema, fracturas"]]]
+Metformina frena la fábrica de azúcar del hígado. ~ ↓ producción hepática ~ Conarem 2019 y 2020
+Los S G L T dos hacen orinar azúcar: bajan peso y presión sin hipoglucemia. ~ iSGLT2 ~ Conarem 2024
+La liraglutida, además de bajar el azúcar, ayuda a bajar de peso. ~ Liraglutida: ↓ peso ~ Conarem 2018
+Hipoglucemia antes del almuerzo, y toma glimepirida: es ella. ~ Glimepirida: hipoglucemia ~ Conarem 2021
+== A quién le toca qué | ["steps",["Obeso recién diagnosticado: metformina","Corazón o riñón enfermo: + SGLT2","Obesidad: + GLP-1","Clearance 27 y HbA1c 8,4: insulina basal"]]
+Obeso, con dieta que no alcanzó: metformina. ~ Metformina ~ Conarem 2025
+Con el riñón en veintisiete, insulina basal. ~ TFG 27: insulina basal ~ Conarem 2021
+Si es hipertenso y diabético, conviene el enalapril, porque protege al riñón. ~ HTA + DM: enalapril ~ Conarem 2021
+== Lo que daña | ["cards",[["👁️","Retina: fondo de ojo anual"],["🫘","Riñón: albúmina en orina"],["🦶","Nervio: guante y calcetín"],["🫀","Corazón: lo que mata"]]]
+El nervio se daña desde la punta de los pies, parejo. ~ Polineuropatía distal simétrica ~ FCM-UNA 2026 y Conarem Sub 2025
+Dolor fuerte en cadera y muslo de un lado, con debilidad: radiculoplexopatía. ~ Radiculoplexopatía ~ Conarem 2020
+== Los números | ["bars",[["Ayunas",63,"≥126"],["2 horas",100,"≥200"],["HbA1c",65,"≥6,5 %"]]]
+Hay diabetes si la glucosa en ayunas es de ciento veintiséis o más, en dos días distintos. ~ Ayunas ≥126 mg/dl ~ FCM-UNA 2025
+Prediabetes: hemoglobina glicada de cinco coma siete a seis coma cuatro. ~ Prediabetes: 5,7–6,4 % ~ FCM-UNA 2022
+Con síntomas y más de doscientos, ya está. ~ ≥200 + síntomas: diagnóstico
+== Lo que tomaron: tratamiento de la DM2 | ["anios", [2018, 2019, 2021]]
+Diabetes mellitus (DM). Tratamiento de la DM2: la metformina (biguanida) disminuye la producción hepática de glucosa y mejora ligeramente la utilización periférica del azúcar. ~ Lo tomaron en el examen ~ Conarem 2019
+Tienen el potencial de provocar hipoglucemia profunda y persistente, particularmente en ancianos. ~ Lo tomaron en el examen ~ Conarem 2021
+El aumento de peso es un efecto secundario del tratamiento con sulfonilureas.
+No estimulan el incremento ponderal, de hecho, muchos pacientes presentan pérdida de peso moderado e inhibición del apetito. ~ Lo tomaron en el examen ~ Conarem 2018
+== Lo que tomaron: elección del tratamiento inicial de la DM2 | ["anios", [2022, 2024, 2025]]
+Elección del tratamiento inicial de la DM2: los algoritmos terapéuticos sugieren la metformina como tratamiento inicial. ~ Lo tomaron en el examen ~ Conarem 2025
+En el tratamiento de combinación con fármacos hipoglucemiantes, los mecanismos de acción del primer y del segundo fármacos deben ser diferentes.
+Con base en demostraciones recientes de los efectos cardiovasculares beneficiosos en ciertos individuos con DM2 y alto riesgo cardiovascular o enfermedad cardiovascular, en esta población de pacientes debe considerarse el empleo de empagliflozina, canagliflozina y liraglutida. ~ Lo tomaron en el examen ~ Conarem 2024 y 2022
+El aumento de peso y la hipoglucemia son los principales efectos adversos del tratamiento con insulina.
+== Lo que tomaron: diabetes mellitus | ["anios", [2021, 2024]]
+Diabetes mellitus (DM): los inhibidores del cotransportador 2 de sodio-glucosa (como canagliflozina) inhiben la reabsorción renal y aumentan la excreción urinaria de glucosa.
+La pérdida de glucosa en orina puede favorecer una reducción leve de peso, su uso se asocia con un efecto diurético y reducción en la presión arterial sistólica. ~ Lo tomaron en el examen ~ Conarem 2024
+A causa del incremento en la glucosa en orina, son más comunes las infecciones urinarias y genitales micóticas.
+Se debe considerar la insulina como tratamiento inicial en sujetos delgados o en los que sufrieron una pérdida de peso intensa, en personas con nefropatía o hepatopatía de base que impiden el empleo de antidiabéticos orales, en hospitalizados o con enfermedad aguda. ~ Lo tomaron en el examen ~ Conarem 2021
+== Lo que tomaron: complicaciones de la DM | ["anios", [2020, 2021]]
+Diabetes mellitus (DM). Complicaciones de la DM: es necesario utilizar IECA o ARA-II para reducir la albuminuria y la declinación concomitante de la TFG. ~ Lo tomaron en el examen ~ Conarem 2021
+La forma más común de neuropatía diabética es la polineuropatía distal simétrica, ocurre con mayor frecuencia con pérdida sensitiva distal y dolor, de forma típica se presenta durante el reposo y empeora por las noches. ~ Lo tomaron en el examen ~ Conarem Sub 2025, EU FCM-UNA 2026
+La polirradiculopatía diabética es un síndrome caracterizado por dolor grave e incapacitante en la distribución de una o más raíces nerviosas, la implicación del plexo lumbar o del nervio femoral puede provocar dolor intenso en los muslos o la cadera. ~ Lo tomaron en el examen ~ Conarem 2020
+Los callos grandes a menudo son precursores de ulceraciones o se generan sobre ellas.
+== Pregunta de examen 1 | ["caso", ["📝", "Un paciente de 60 años con diagnóstico reciente de diabetes mellitus tipo 2 tiene un índice de masa corporal de 32 kg/m² y presenta hiperglucemia persistente a pesar de dieta y ejercicio.", "¿Cuál es el tratamiento farmacológico más adecuado en este caso?"]]
+La respuesta es: Iniciar tratamiento con metformina. ~ Iniciar tratamiento con metformina ~ Conarem 2025
+El cursillo lo explica así. Elección del tratamiento inicial de la DM2: se puede utilizar insulina como fármaco terapéutico inicial en individuos que experimentan hiperglucemia grave (200-300 mg/100 ml) o en los que tienen síntomas por la hiperglucemia.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2025.", "¿Cuál es la forma más frecuente de neuropatía diabética?"]]
+La respuesta es: Polineuropatía sensitiva y sensitivo-motora distal simétrica. ~ Polineuropatía sensitiva y sensitivo-motora distal simétrica ~ Conarem 2025
+El cursillo lo explica así. La forma más común de neuropatía diabética es la polineuropatía distal simétrica, ocurre con mayor frecuencia con pérdida sensitiva distal y dolor, de forma típica se presenta durante el reposo y empeora por las noches.
+
+# 🦋 | Trastornos de la glándula tiroides
+== De qué hablamos | ["steps", ["Qué preguntan más", "Cómo se ve", "Graves", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Trastornos de la glándula tiroides, de Medicina Interna. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
+== Qué preguntan más | ["steps", ["Enfermedad de Graves", "Trastornos de la glándula tiroides", "Tratamiento del hipotiroidismo", "Hipotiroidismo", "Causas importantes de tirotoxicosis: Hipertiroidismo primari"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Enfermedad de Graves
+== Cómo se ve | ["tiro","hipo"]
+Todo va lento: frío, sueño, estreñimiento, piel seca y pulso bajo. ~ Bradicardia, piel seca, ↑ peso ~ Conarem Sub 2025
+La presión que sube es la diastólica. ~ HTA diastólica ~ Conarem 2025
+La piel se hincha sin dejar marca. ~ Mixedema: sin fóvea
+En el mundo falta yodo. Donde hay yodo, es Hashimoto. ~ Mundo: yodo · Con yodo: Hashimoto
+== Graves | ["tiro","graves"]
+El paciente típico es joven, con la tiroides agrandada de forma pareja y los ojos saltones. ~ Bocio difuso, autoinmune, jóvenes ~ Conarem Sub 2024
+El ojo y la tiroides comparten el receptor de T S H. ~ Autoantígeno: receptor de TSH ~ FCM-UNA 2021
+== Tratar | ["steps",["Betabloqueante para los síntomas","Metimazol 12–18 meses","Yodo radiactivo o cirugía","Embarazo, 1.er trimestre: PTU"]]
+En la mayoría de los pacientes se empieza con metimazol. ~ Metimazol: inicial ~ Conarem Sub 2025
+Fiebre y dolor de garganta tomando metimazol: suspender y pedir hemograma hoy. ~ Agranulocitosis ~ Conarem Sub 2026
+El propiltiouracilo puede causar una falla grave del hígado. ~ PTU: hepatotoxicidad
+== Gammagrafía | ["scale",[["bad","Capta todo","Graves"],["warn","Capta un punto","adenoma tóxico"],["ok","No capta","tiroiditis, pastillas"]]]
+Si la T S H está baja y hay un nódulo, se pide una gammagrafía para ver si está caliente. ~ Nódulo caliente: gammagrafía ~ Conarem 2021
+Duele el cuello después de un resfrío: De Quervain. Ibuprofeno y betabloqueante, sin antitiroideos. ~ De Quervain: AINE; antitiroideos no ~ FCM-UNA 2023
+== Lo que tomaron: enfermedad de Graves | ["steps", ["Enfermedad de Graves"]]
+Enfermedad de Graves: es un bocio difuso hiperfuncionante de base autoinmune que causa del 60 a 80% de las tirotoxicosis. ~ Lo tomaron en el examen ~ Conarem Sub 2024
+La oftalmopatía de Graves, con aumento de los músculos extraoculares, se debe a que el TSH-R es un autoantígeno compartido expresado en la órbita. ~ Lo tomaron en el examen ~ FCM-UNA 2021
+La oftalmopatía tiroidea grave con afectación del nervio óptico es una urgencia que se trata con pulsos de metilprednisolona por vía IV (500 mg semanales por 6 semanas, luego 250 mg semanales por 6 semanas), esquema preferible a los glucocorticoides orales. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+El tratamiento inicial recomendado en la mayoría de los casos es el metimazol, que junto con el propiltiouracilo y el carbimazol, inhibe la función de la TPO reduciendo la oxidación y organificación del yoduro. ~ Lo tomaron en el examen ~ Conarem Sub 2025
+== Lo que tomaron: trastornos de la glándula tiroides | ["anios", [2026]]
+Trastornos de la glándula tiroides: la glándula tiroides produce dos hormonas relacionadas, tiroxina (T4) y triyodotironina (T3).
+Las células C medulares de la tiroides producen calcitonina, una hormona hipocalcemiante.
+La TSH es el mejor marcador fisiológico de la acción de las hormonas tiroideas. ~ Lo tomaron en el examen ~ Conarem 2026
+El déficit de yodo sigue siendo la causa más frecuente de deficiencia mental prevenible.
+== Lo que tomaron: tratamiento del hipotiroidismo | ["anios", [2018, 2019]]
+Trastornos de la glándula tiroides. Tratamiento del hipotiroidismo: si no existe función tiroidea residual, la dosis diaria de levotiroxina suele ser de 100 a 150 μg, ingerida al menos 30 minutos antes del desayuno.
+En el hipotiroidismo subclínico, el tratamiento se recomienda si la TSH es >10 mIU/L, si la paciente desea concebir o está embarazada, o si existen síntomas, anticuerpos TPO positivos o enfermedad cardiaca con TSH <10 mIU/L. ~ Lo tomaron en el examen ~ Conarem 2018
+Durante el embarazo, los requerimientos de levotiroxina aumentan hasta en un 45%.
+Los pacientes ancianos suelen requerir un 20% menos de dosis debido a la reducción en la masa corporal magra y cambios metabólicos.
+== Lo que tomaron: hipotiroidismo | ["anios", [2026]]
+Hipotiroidismo: La deficiencia de yodo sigue siendo la causa más frecuente de hipotiroidismo en el mundo, provocando bocio endémico y cretinismo, aunque es una causa poco frecuente de hipotiroidismo del adulto en regiones con suficiencia de yodo. ~ La deficiencia de yodo sigue siendo la causa más frecuente de hipotiroidismo en el mundo
+El hipotiroidismo neonatal ocurre en aproximadamente 1 de cada 2 000 a 4 000 recién nacidos y, aunque puede ser transitorio, en la mayoría de los casos es permanente.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2026.", "¿Cuál es el mecanismo fisiopatológico responsable del hipertiroidismo en la enfermedad de Graves?"]]
+La respuesta es: Estimulación del receptor de TSH por inmunoglobulinas circulantes. ~ Estimulación del receptor de TSH por inmunoglobulinas circulantes ~ Conarem 2026
+El cursillo lo explica así. Casi todos los pacientes con hipotiroidismo autoinmune y hasta 80% de los pacientes con enfermedad de Graves poseen anticuerpos contra TPO. La inmunoglobulina estimulante de la tiroides (TSI) son anticuerpos que estimulan al receptor de TSH en la enfermedad de Graves.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2026.", "¿Cuál es el mejor marcador fisiológico de la acción de las hormonas tiroideas y el marcador de primera línea para el diagnóstico de disfunción tiroidea?"]]
+La respuesta es: Hormona estimulante de la tiroides (TSH). ~ Hormona estimulante de la tiroides (TSH) ~ Conarem 2026
+El cursillo lo explica así. La TSH es el mejor marcador fisiológico de la acción de las hormonas tiroideas.
+== Pregunta de examen 3 | ["caso", ["📝", "Paciente con enfermedad de Graves.", "¿Cuál es el tratamiento inicial recomendado en la mayoría de los casos?"]]
+La respuesta es: Metimazol. ~ Metimazol ~ Conarem 2025
+El cursillo lo explica así. El tratamiento inicial recomendado en la mayoría de los casos es el metimazol, que junto con el propiltiouracilo y el carbimazol, inhibe la función de la TPO reduciendo la oxidación y organificación del yoduro.
+
+# ⚡ | Trastornos de la corteza suprarrenal
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Paso a paso", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Trastornos de la corteza suprarrenal, de Medicina Interna. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
+== Cuándo salió | ["anios", [2018, 2019, 2021, 2022, 2023, 2025, 2026]]
+De los últimos nueve años salió en 7: 2018, 2019, 2021, 2022, 2023, 2025 y 2026. ~ 7 de 9 años
+Y antes también lo habían tomado en 2005, 2008, 2009, 2010, 2011 y 2013. ~ Antes: 2005, 2008, 2009, 2010, 2011 y 2013
+En tu banco hay 29 preguntas de la CONAREM sobre este tema. ~ 29 preguntas para practicar
+== Qué preguntan más | ["steps", ["Insuficiencia suprarrenal", "Síndrome de Cushing", "Exceso de mineralocorticoides", "Diagnóstico", "Tratamiento"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Insuficiencia suprarrenal
+== Paso a paso | ["steps",["Confirmar: dexametasona 1 mg a la noche","A la mañana, el cortisol sigue alto","Medir ACTH","Baja: suprarrenal → tomografía","Alta: hipófisis o ectópico → resonancia"]]
+En el sano, la dexametasona apaga el cortisol. En el Cushing, no. ~ No suprime: Cushing ~ Conarem 2025
+Confirmado, lo que sigue es A C T H. ~ Causa: ACTH plasmática ~ Conarem 2022 y FCM-UNA 2024
+Adenoma suprarrenal: independiente de A C T H. ~ Adenoma suprarrenal: ACTH baja ~ Conarem 2026
+Muy pigmentado, potasio bajo y fumador: ectópico, del pulmón. ~ Ectópico: ACTH muy alta, hipopotasemia
+== Aldosterona | ["cards",[["📈","HTA difícil"],["🍌","Potasio bajo"],["⬇️","Renina baja"],["➗","Cociente >30"]]]
+Sospechala en alguien con hipertensión difícil de controlar y potasio bajo. ~ HTA + hipopotasemia
+Cociente alto. Después, muestra de las venas para saber de qué lado. ~ Aldosterona/renina >30 → cateterismo venoso
+De un lado: operar. De los dos: espironolactona. ~ Unilateral: adrenalectomía ~ Conarem Sub 2026
+El regaliz imita esto, porque frena la enzima once beta. ~ 11β-HSD2: inactiva el cortisol ~ Conarem 2026
+== Cushing | ["cards",[["🌕","Cara de luna"],["🟣","Estrías violetas >1 cm"],["💪","No sube escaleras"],["🩹","Piel fina, moretones"]]]
+Lo más común es gordura central y piel fina. ~ Obesidad central + piel delgada ~ Conarem 2023
+La causa número uno somos nosotros: los corticoides recetados. ~ 1.ª causa: glucocorticoides
+== Lo que tomaron: insuficiencia suprarrenal | ["anios", [2018, 2019, 2021, 2026]]
+Insuficiencia suprarrenal: es mucho más común la insuficiencia suprarrenal que se presenta por la supresión del eje hipotálamo-hipofisario como consecuencia del tratamiento con glucocorticoides exógenos, los síntomas asociados se producen si los glucocorticoides se interrumpen de manera súbita. ~ Lo tomaron en el examen ~ Conarem 2021 y 2018
+La insuficiencia suprarrenal primaria es ocasionada con más frecuencia por la suprarrenalitis autoinmune. ~ Lo tomaron en el examen ~ Conarem 2026
+En la insuficiencia suprarrenal secundaria sólo se observa deficiencia de glucocorticoides. ~ Lo tomaron en el examen ~ Conarem 2019
+La secreción de andrógenos suprarrenales se altera en ambos casos. ~ Lo tomaron en el examen ~ FCM-UNA 2022
+== Lo que tomaron: síndrome de Cushing | ["anios", [2023, 2026]]
+Síndrome de Cushing: puede ser dependiente de ACTH (adenoma hipofisario corticotropo, secreción ectópica de ACTH) o independiente de ACTH (adenoma y carcinoma corticosuprarrenales, hiperplasia macronodular o micronodular), así como iatrógena por administración de glucocorticoides exógenos. ~ Lo tomaron en el examen ~ Conarem 2026
+Entre los signos típicos del exceso crónico de cortisol están la piel delgada y brillante, la obesidad central, la hipertensión (habitualmente diastólica) la facies de luna llena y la plétora. ~ Lo tomaron en el examen ~ Conarem 2023
+Hallazgos con mayor valor discriminatorio incluyen las estrías violáceas y anchas (>1 cm), la presencia de equimosis o hematomas fáciles ante traumatismos mínimos, y la debilidad de los músculos proximales (miopatía). ~ Lo tomaron en el examen ~ Conarem 2026
+En casos con niveles muy elevados de cortisol, este puede saturar la enzima renal 11β-hidroxiesteroide deshidrogenasa tipo 2, provocando efectos mineralocorticoides como hipopotasemia y edema. ~ Lo tomaron en el examen ~ Conarem 2026
+== Lo que tomaron: exceso de mineralocorticoides | ["anios", [2025]]
+Exceso de mineralocorticoides: la causa más frecuente es el aldosteronismo primario, el cual refleja un exceso de producción de aldosterona en la zona glomerulosa suprarrenal.
+El método de elección para valorar la causa es la TC de cortes finos.
+En pacientes >40 años candidatos a cirugía, se requiere un muestreo de vena suprarrenal (AVS) para lateralizar la producción, ya que la TC puede mostrar incidentalomas no funcionales comunes a esa edad.
+Si tras esta prueba el cortisol plasmático es >1.8 µg/dL (50 nmol/L) en pacientes sin signos clínicos clásicos de síndrome de Cushing, se establece el diagnóstico de hipercortisolismo subclínico autónomo o exceso leve de cortisol autónomo (MACE). ~ Lo tomaron en el examen ~ Conarem Sub 2026
+== Lo que tomaron: diagnóstico | ["anios", [2022, 2025]]
+Trastornos de la corteza suprarrenal. Diagnóstico: el diagnóstico de síndrome de Cushing se basa en la corroboración del hipercortisolismo endógeno por medio de estudios de laboratorio.
+La medición del cortisol libre en orina de 24 h es una técnica de detección inicial precisa y rentable.
+Puede considerarse como confirmado el diagnóstico cuando los resultados de varias pruebas coinciden con dicho trastorno.
+La valoración de pacientes con síndrome de Cushing confirmado inicia con el diagnóstico diferencial de exceso de cortisol dependiente o independiente de ACTH. ~ Lo tomaron en el examen ~ FCM-UNA 2024 y Conarem 2022
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2026.", "¿Cuál es la causa más frecuente de insuficiencia suprarrenal primaria en países desarrollados?"]]
+La respuesta es: Suprarrenalitis autoinmunitaria. ~ Suprarrenalitis autoinmunitaria ~ Conarem 2026
+El cursillo lo explica así. La insuficiencia suprarrenal primaria es ocasionada con más frecuencia por la suprarrenalitis autoinmune.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2026.", "¿Cuál es la enzima responsable de inactivar el cortisol a cortisona en el riñón para evitar la activación excesiva del receptor de mineralocorticoides?"]]
+La respuesta es: 11β-hidroxiesteroide deshidrogenasa tipo 2. ~ 11β-hidroxiesteroide deshidrogenasa tipo 2 ~ Conarem 2026
+El cursillo lo explica así. En casos con niveles muy elevados de cortisol, este puede saturar la enzima renal 11β-hidroxiesteroide deshidrogenasa tipo 2, provocando efectos mineralocorticoides como hipopotasemia y edema.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2019.", "La insuficiencia suprarrenal secundaria se caracteriza por presentar:"]]
+La respuesta es: Déficit de secreción de glucocorticoides y mineralocorticoides normales. ~ Déficit de secreción de glucocorticoides y mineralocorticoides normales ~ Conarem 2019
+El cursillo lo explica así. Las manifestaciones clínicas de la insuficiencia suprarrenal primaria (enfermedad de Addison) se caracterizan por la pérdida de la secreción de glucocorticoides y de mineralocorticoides.
+
+# 💔 | Cardiopatía isquémica
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Estudios", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Cardiopatía isquémica, de Medicina Interna. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
+Para ubicarnos, esto dice el cursillo. Cardiopatía isquémica (CI): es un trastorno en el cual parte del miocardio recibe una cantidad insuficiente de sangre y oxígeno.
+== Cuándo salió | ["anios", [2018, 2021, 2022, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 7: 2018, 2021, 2022, 2023, 2024, 2025 y 2026. ~ 7 de 9 años
+Y antes también lo habían tomado en 2008, 2009 y 2010. ~ Antes: 2008, 2009 y 2010
+En tu banco hay 20 preguntas de la CONAREM sobre este tema. ~ 20 preguntas para practicar
+== Qué preguntan más | ["steps", ["Control del dolor", "Arteriografía coronaria", "Fibrinolisis", "Síndrome coronario agudo sin elevación del segmento ST (SCAS", "Antiplaquetarios"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Control del dolor
+== Estudios | ["steps",["Prueba de esfuerzo: la más usada","Eco o perfusión de esfuerzo: más sensibles","AngioTC coronaria: la más sensible, para descartar"]]
+La más utilizada es la prueba de esfuerzo. Es positiva si el S T baja más de cero coma un milivoltios. ~ Prueba de esfuerzo: ST ↓ >0,1 mV por >0,08 s
+La que tiene mayor sensibilidad y especificidad entre las no invasivas es la angiotomografía coronaria. ~ Mayor sensibilidad (99 %) y especificidad (89 %): angioTC ~ FCM-UNA 2022 y Conarem 2023
+Si sale normal, descarta la enfermedad obstructiva.
+== Reperfundir | ["steps",["ST ≥2 mm en 2 precordiales contiguas, o ≥1 mm en 2 de miembros","Angioplastia primaria: preferida","Si no hay: fibrinolítico en 30 minutos","Buscar flujo TIMI 3"]]
+Lo que salva es abrir la arteria. Mirá el electro: dos milímetros en precordiales contiguas, o uno en miembros. ~ Clave: identificar candidatos a reperfusión ~ FCM-UNA 2025
+La angioplastia es mejor si se hace a tiempo, sobre todo si hay shock o riesgo de sangrado. ~ Angioplastia: más eficaz; preferida en shock o riesgo de sangrado
+Si toca fibrinolítico, dentro de los treinta minutos de la llegada. ~ Fibrinolítico: ≤30 min de la llegada ~ Conarem 2018
+El flujo ideal es TIMI tres, completo y normal. TIMI cero es oclusión total. ~ TIMI 3: flujo completo y normal ~ Conarem Sub 2023
+== Antiplaquetarios | ["steps",["AAS: al menos 162 mg de acción rápida","Más un inhibidor P2Y12: clopidogrel, prasugrel o ticagrelor","Doble terapia durante 12 meses","Después, seguir con AAS solo"]]
+Aspirina ya: mínimo ciento sesenta y dos miligramos, de acción rápida. ~ AAS: dosis inicial mínima 162 mg ~ Conarem Sub 2023
+Sumale clopidogrel, prasugrel o ticagrelor. Los dos últimos protegen más, pero sangran más. ~ + P2Y12: prasugrel y ticagrelor, más eficaces y más sangrado
+La doble terapia dura un año. ~ Doble antiagregación: 12 meses ~ Conarem 2024
+Como anticoagulante, la enoxaparina es mejor que la heparina no fraccionada. ~ Enoxaparina mejor que heparina no fraccionada
+== Infarto del ventrículo derecho | ["heart",{"hi":["rv"],"dead":"rv"}]
+Caso clásico: infarto inferior, hipotenso, yugulares ingurgitadas y pulmones limpios. ~ Infarto inferior + hipotensión + yugulares + pulmón limpio
+Pedí ve cuatro derecha. ~ ST elevado en V4R
+Ese ventrículo necesita llenarse: solución salina, no nitratos. ~ Expansión con volumen ~ Conarem Sub 2026
+== Lo que tomaron: control del dolor | ["anios", [2024]]
+Control del dolor: la nitroglicerina sublingual, además de disminuir o eliminar el dolor, reduce la demanda y mejora el aporte de oxígeno al miocardio.
+Las contraindicaciones para su uso son hipotensión, infarto del ventrículo derecho y uso reciente <24 hs de inhibidores de la 5-fosfodiesterasa (sildenafilo). ~ Lo tomaron en el examen ~ Conarem 2024
+Están contraindicados en pacientes con insuficiencia cardíaca.
+Se recomienda evitar el uso de glucocorticoides o de AINEs (a excepción del AAS).
+== Lo que tomaron: Arteriografía coronaria | ["anios", [2023]]
+Arteriografía coronaria: se utiliza para detectar o excluir obstrucción coronaria grave.
+Alternativas no invasivas a la misma son la angiografía con TC y por RMN. La angiografía coronaria por tomografía computada tiene una sensibilidad de 99% y especificidad de 89%, las más altas entre los métodos de imágenes cardíacas no invasivas. ~ Lo tomaron en el examen ~ FCM-UNA 2022 y Conarem 2023
+La sensibilidad extremadamente elevada de este método lo hace muy eficaz para descartar la presencia de coronariopatía, con un valor predictivo negativo elevado.
+Un estudio normal descarta de manera eficaz una coronariopatía obstructiva y evita la necesidad de estudios adicionales.
+== Lo que tomaron: Fibrinolisis | ["anios", [2018]]
+Fibrinolisis: si no hay contraindicaciones, deben administrarse fibrinolíticos en los 30 minutos de presentación (menos o igual 30 min entre la llegada del enfermo y la colocación de venoclisis). ~ Lo tomaron en el examen ~ Conarem 2018
+El activador de plasminógeno hístico, la reteplasa y la tenecteplasa son más eficaces que la estreptocinasa.
+La hemorragia es la complicación más frecuente y grave.
+== Lo que tomaron: Antiplaquetarios | ["anios", [2024]]
+Antiplaquetarios: el tratamiento inicial comprende al AAS en una dosis mínima de 162 mg de un preparado de acción rápida (VO sin cubierta entérica, o IV). ~ Lo tomaron en el examen ~ Conarem Sub 2023
+Después se recomienda usar dosis menores (75 a 100 mg/día), porque conservan la eficacia y ocasionan con menor frecuencia hemorragia.
+La combinación de AAS y clopidogrel (tratamiento antiplaquetario doble) produce disminución relativa del 20% en la cifra de muerte de origen cardiovascular o apoplejía.
+El tratamiento antiplaquetario doble debe mantenerse durante un año, cuando menos, especialmente en quienes tienen una endoprótesis con liberación de fármacos colocada para evitar la trombosis en su interior. ~ Lo tomaron en el examen ~ Conarem 2024
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2023.", "Presenta mayor sensibilidad y especificidad para el diagnóstico de coronariopatía:"]]
+La respuesta es: Angiografía coronaria por tomografía computada. ~ Angiografía coronaria por tomografía computada ~ Conarem 2023
+El cursillo lo explica así. Alternativas no invasivas a la misma son la angiografía con TC y por RMN. La angiografía coronaria por tomografía computada tiene una sensibilidad de 99% y especificidad de 89%, las más altas entre los métodos de imágenes cardíacas no invasivas.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2023.", "En el síndrome coronario agudo sin elevación del ST (NSTE-ACS), la dosis mínima de ácido acetil salicílico de un preparado de acción rápida (ingerible sin capa entérica, o intravenoso) es de:"]]
+La respuesta es: 162 mg. ~ 162 mg ~ Conarem 2023
+El cursillo lo explica así. Antiplaquetarios: el tratamiento inicial comprende al AAS en una dosis mínima de 162 mg de un preparado de acción rápida (VO sin cubierta entérica, o IV).
+
+# 💓 | Taquiarritmias supraventriculares
+== De qué hablamos | ["steps", ["Qué preguntan más", "Sinusal", "Vía accesoria", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Taquiarritmias supraventriculares, de Medicina Interna. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
+Para ubicarnos, esto dice el cursillo. Taquiarritmias supraventriculares: se originan por la conducción a través de la aurícula o nódulo AV a los ventrículos.
+== Qué preguntan más | ["steps", ["Taquicardia sinusal no fisiológica", "F) Prevención de apoplejía", "Vías accesorias y Síndrome de Wolff-Parkinson-White", "Tratamiento de las TPSV", "Taquiarritmias supraventriculares"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Taquicardia sinusal no fisiológica
+== Sinusal | ["cards",[["🏃","Fisiológica: ejercicio, estrés"],["🛋️","Inapropiada: en reposo"],["🧍","Postural: al ponerse de pie"]]]
+La taquicardia sinusal casi siempre es una respuesta normal al ejercicio, al estrés o a una enfermedad. ~ Fisiológica: >100 lpm con motivo
+La inapropiada es rara: mujeres de veinte a cuarenta años, con el corazón acelerado en reposo. Ahí sirve la ivabradina. ~ Inapropiada: responde a ivabradina ~ Conarem 2022
+Si aparece al ponerse de pie, es la taquicardia postural ortostática. ~ Postural ortostática: al pasar de acostado a parado
+== Vía accesoria | ["ecg","wpw"]
+Con una vía accesoria, como en Wolff Parkinson White, la taquicardia más común es la reentrada ortodrómica. ~ La más común por vía accesoria: reentrada AV ortodrómica ~ Conarem Sub 2023
+Ortodrómica quiere decir que baja por el camino normal y vuelve por el atajo.
+Pilotos, policías y militares necesitan estudio electrofisiológico. ~ Ocupación de riesgo: estudio electrofisiológico
+== CHA₂DS₂-VASc | ["cards",[["C","Insuficiencia cardíaca: 1"],["H","Hipertensión: 1"],["A₂","75 años o más: 2"],["D","Diabetes: 1"],["S₂","ACV o AIT previo: 2"],["V","Enf. vascular: 1"],["A","65 a 74 años: 1"],["Sc","Sexo femenino: 1"]]]
+Este puntaje mide el riesgo de apoplejía, no el de sangrado. ¡Esa es la trampa! ~ Mide riesgo de apoplejía, no de sangrado ~ Conarem 2024
+Todo vale un punto, menos dos cosas que valen doble: tener setenta y cinco años o más, y el A C V previo. ~ Valen 2: ≥75 años y ACV/AIT previo ~ Conarem Sub 2022 y 2024
+Desde un punto se recomienda anticoagular, salvo que ese punto sea solo por ser mujer. ~ ≥1 punto: anticoagular, salvo que sea solo por sexo femenino
+== Qué anticoagulante | ["scale",[["ok","Mayoría","dabigatrán, rivaroxabán, apixabán, edoxabán"],["bad","EM reumática o válvula mecánica","warfarina"]]]
+Para la mayoría sirven los anticoagulantes directos. El dabigatrán inhibe la trombina, y los que terminan en xabán, el factor diez A. ~ Dabigatrán: trombina · -xabán: factor Xa
+Pero con estenosis mitral reumática o válvula mecánica, solo warfarina. ~ EM reumática o válvula mecánica: warfarina ~ Conarem 2022
+== Lo que tomaron: taquicardia sinusal no fisiológica | ["anios", [2022]]
+Taquicardia sinusal no fisiológica: la Taquicardia sinusal inapropiada es poco común, afecta a mujeres en el 3er o 4to decenio de la vida, la frecuencia sinusal se acelera de forma espontánea en reposo, desproporcionada al estrés o esfuerzo.
+La ivabradina ha sido eficaz en el tratamiento. ~ Lo tomaron en el examen ~ Conarem 2022
+En el Síndrome de taquicardia postural ortostática la taquicardia surge con el cambio de decúbito supino a la bipedestación.
+A veces proviene de disfunción del sistema nervioso autónomo post infección viral y puede mostrar resolución espontánea en 3 a 12 meses.
+== Lo que tomaron: F) Prevención de apoplejía | ["anios", [2024]]
+F) Prevención de apoplejía: si la duración de la fibrilación auricular supera las 48 horas o se desconoce su fecha de inicio, existe una mayor preocupación por la tromboembolia después de la cardioversión, incluso en pacientes considerados de bajo riesgo de apoplejía.
+== Lo que tomaron: vías accesorias y Síndrome de Wolff-Parkinson-White | ["steps", ["Vías accesorias y Síndrome de Wolff-Parkinson-White"]]
+Vías accesorias y Síndrome de Wolff-Parkinson-White: las vías accesorias se asocian con una variedad de arritmias que incluyen TPSV de complejos estrechos, taquicardias de complejos anchos y, más raramente, muerte súbita.
+El síndrome de WPW se define como un QRS preexcitado durante el ritmo sinusal y episodios de TPSV. Los adultos que tienen preexcitación tienen riesgo de muerte súbita.
+Se recomienda estudio electrofisiológico para personas en ocupaciones para la cual un episodio de arritmia pondría a otros en riesgo, como policías, militares y pilotos.
+La taquicardia más común causada por una vía accesoria (AP) es la taquicardia supraventricular paroxística designada reentrada AV ortodrómica. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+== Lo que tomaron: tratamiento de las TPSV | ["anios", [2020]]
+Taquiarritmias supraventriculares. Tratamiento de las TPSV: el tratamiento de las TPSV con QRS estrecho depende del cuadro clínico inicial.
+Si hay hipotensión, pérdida de conciencia o disnea, está justificada la cardioversión.
+En individuos estables el tratamiento inicial aprovecha el hecho de que la mayoría de las TPSV responden a maniobras vagales y fármacos simpaticolíticos y vagotónicos.
+== Pregunta de examen 1 | ["caso", ["📝", "Paciente con taquicardia supraventricular paroxística sintomática sin respuesta a maniobras vagales.", "¿Cuál es el tratamiento de elección?"]]
+La respuesta es: Adenosina IV. ~ Adenosina IV ~ Conarem 2025
+El cursillo lo explica así. Si no son eficaces las maniobras vagales, la adenosina IV interrumpirá la mayor parte de las TPSV.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2023.", "La taquicardia más común causada por una vía accesoria (AP) es la taquicardia paroxística supraventricular (PSTV) designada como:"]]
+La respuesta es: Reentrada AV ortodrómica. ~ Reentrada AV ortodrómica ~ Conarem 2023
+El cursillo lo explica así. La taquicardia más común causada por una vía accesoria (AP) es la taquicardia supraventricular paroxística designada reentrada AV ortodrómica.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2022.", "¿Cuál es el anticoagulante que se recomienda para pacientes con fibrilación auricular y estenosis mitral reumática o válvulas cardíacas mecánicas?"]]
+La respuesta es: Warfarina. ~ Warfarina ~ Conarem 2022
+El cursillo lo explica así. La warfarina es el fármaco de elección en pacientes con estenosis mitral reumática o válvulas cardíacas mecánicas, ya que los nuevos anticoagulantes no se han probado en cardiopatía reumática y el dabigatrán no previene eventos tromboembólicos en presencia de válvulas mecánicas.
+
+# 🌬️ | Asma
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Qué es", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Asma, de Medicina Interna. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
+Para ubicarnos, esto dice el cursillo. Asma: es una enfermedad caracterizada por la obstrucción episódica e hiperreactividad de las vías respiratorias, casi siempre acompañadas de inflamación de las vías respiratorias.
+== Cuándo salió | ["anios", [2019, 2020, 2022, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 7: 2019, 2020, 2022, 2023, 2024, 2025 y 2026. ~ 7 de 9 años
+Y antes también lo habían tomado en 2012. ~ Antes: 2012
+En tu banco hay 13 preguntas de la CONAREM sobre este tema. ~ 13 preguntas para practicar
+== Qué preguntan más | ["steps", ["Procesos infecciosos", "Asma", "Ejercicio y aire frío/seco", "Agonistas β", "Objetivos del tratamiento del asma"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Procesos infecciosos
+== Qué es | ["flow","rev"]
+El cursillo aclara que hoy el asma no está en el temario, pero ya la tomaron, así que la vemos rápido. ~ Hoy fuera del temario, pero ya salió
+Es una obstrucción que va y viene, por inflamación e hiperreactividad. ~ Obstrucción episódica y reversible
+La de ejercicio aparece cuando termina el esfuerzo. ~ Por ejercicio: la crisis es al final ~ Conarem 2023
+== Löffler | ["cards",[["🪱","Ascaris: el clásico"],["🦠","Anquilostomas"],["🔄","Strongyloides"],["🚫","Fasciola: no"]]]
+Infiltrados que van y vienen, con eosinofilia, porque una larva pasa por el pulmón: Ascaris. ~ Löffler: Ascaris ~ Conarem 2022
+La Fasciola no lo causa. Esa era la trampa. ~ Fasciola: no ~ FCM-UNA 2023
+== Las sistémicas | ["scale",[["bad","Poliangeítis eosinófila","asma + neuropatía + senos paranasales; ANCA en 66 %"],["bad","Hipereosinófilo",">1.500, daño de órganos, ANCA negativo"],["warn","Aspergilosis alérgica","asma + IgE alta + bronquiectasia central"]]]
+La granulomatosis eosinófila con poliangeítis es el antiguo Churg Strauss: asma de adulto, eosinofilia y mononeuritis. ~ Es un trastorno eosinofílico primario ~ Conarem Sub 2025
+El síndrome hipereosinófilo es más de varones, y daña el corazón. ~ Hipereosinófilo: más en varones ~ Conarem Sub 2024
+== Eosinófila aguda | ["cards",[["🔥","Fiebre, menos de 1 mes"],["🫁","Falla respiratoria hipoxémica"],["25 %","de eosinófilos en el lavado"],["💊","Corticoides: responde rápido"]]]
+Varón joven, que empezó a fumar hace poco, con insuficiencia respiratoria hipoxémica. ~ Criterio: insuficiencia respiratoria hipoxémica ~ Conarem 2019
+En el lavado hay más de veinticinco por ciento de eosinófilos, pero en sangre al principio pueden ser normales. ~ Lavado >25 % de eosinófilos
+Responde muy bien a corticoides y no vuelve. ~ Corticoides: sin recaídas
+== Lo que tomaron: procesos infecciosos | ["anios", [2022]]
+Procesos infecciosos: las causas infecciosas de eosinofilia pulmonar provienen del ataque de helmintos.
+El síndrome de Loffler comprende infiltrados pulmonares transitorios con eosinofilia que surgen debido al paso de helmintos por los pulmones, generalmente larvas de Ascaris. ~ Lo tomaron en el examen ~ Conarem 2022
+El síndrome de Loffler también puede presentarse en respuesta a anquilostomiasis con ataque de Ancylostoma duodenale o Necator americanus. ~ Lo tomaron en el examen ~ FCM-UNA 2023
+La infección crónica por Strongyloides stercoralis puede ocasionar síntomas recidivantes de vías respiratorias con eosinofilia periférica entre una y otra exacerbaciones.
+== Lo que tomaron: asma | ["steps", ["Asma"]]
+Asma: El asma es la enfermedad crónica más frecuente acompañada de morbilidad y mortalidad significativas, afecta a casi 241 millones de personas en todo el mundo.
+El asma es más prevalente entre los niños (8.4%) que en los adultos (7.7%).
+En los niños, la prevalencia es más alta entre los varones (índice varones: mujeres, 2:1), con una tendencia hacia una más alta prevalencia en mujeres en la edad adulta.
+En algunos pacientes, el asma se resuelve conforme llegan a la adultez solo para “recurrir” más tarde en la vida.
+== Lo que tomaron: ejercicio y aire frío/seco | ["steps", ["Ejercicio y aire frío/seco"]]
+Ejercicio y aire frío/seco: El ejercicio puede desencadenar broncoconstricción asmática en los pacientes con la enfermedad.
+La hiperventilación que ocurre con el ejercicio seca el recubrimiento de las vías respiratorias, lo que cambia la tonicidad de las células de recubrimiento e induce la liberación de mediadores broncoconstrictores.
+== Lo que tomaron: agonistas β | ["steps", ["Agonistas β"]]
+Agonistas β: la acción principal es relajar a las células del músculo liso en todo el árbol respiratorio.
+No ejercen efectos sobre las células inflamatorias de las vías respiratorias.
+Se administran por inhalación para atenuar sus efectos secundarios.
+Se administra más a menudo con un inhalador de dosis medida.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2025.", "De los infiltrados pulmonares con eosinofilia, el que constituye un trastorno eosinofílico primario es:"]]
+La respuesta es: Granulomatosis eosinofílica con poliangeítis. ~ Granulomatosis eosinofílica con poliangeítis ~ Conarem 2025
+El cursillo lo explica así. Granulomatosis eosinófila con poliangitis: conocida antes como angitis alérgica granulomatosa o síndrome de Churg-Strauss, se caracteriza por vasculitis eosinófila que puede afectar múltiples órganos y sistemas, incluidos los pulmones, corazón, tubo digestivo o el sistema nervioso.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2023.", "¿Cuáles son los fármacos de primera elección para mantenimiento en individuos con asma persistente?"]]
+La respuesta es: Corticoides inhalados. ~ Corticoides inhalados ~ Conarem 2023
+El cursillo lo explica así. Los corticoides sistémicos pueden utilizarse si existen síntomas persistentes a pesar del uso de fármacos inhalados contra el asma.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2022.", "La causa infecciosa de eosinofilia pulmonar, síndrome de Löffler, es:"]]
+La respuesta es: Ascaris. ~ Ascaris ~ Conarem 2022
+El cursillo lo explica así. El síndrome de Loffler comprende infiltrados pulmonares transitorios con eosinofilia que surgen debido al paso de helmintos por los pulmones, generalmente larvas de Ascaris.
+
+# 🫘 | Nefrología: glomerulopatías
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Los dos síndromes", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Nefrología: glomerulopatías, de Medicina Interna. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+== Cuándo salió | ["anios", [2019, 2020, 2021, 2022, 2024, 2025]]
+De los últimos nueve años salió en 6: 2019, 2020, 2021, 2022, 2024 y 2025. ~ 6 de 9 años
+Y antes también lo habían tomado en 2005, 2006, 2007, 2008, 2010, 2011 y 2013. ~ Antes: 2005, 2006, 2007, 2008, 2010, 2011 y 2013
+En tu banco hay 22 preguntas de la CONAREM sobre este tema. ~ 22 preguntas para practicar
+== Qué preguntan más | ["steps", ["Glomerulonefritis por anticuerpos anti membrana basal del gl", "Nefrología: glomerulopatías", "Enfermedad por adelgazamiento de la membrana basal", "Nefropatía diabética"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Glomerulonefritis por anticuerpos anti membrana basal del gl
+== Los dos síndromes | ["scale",[["bad","Nefrítico","1–2 g de proteínas, hematuria, hipertensión, creatinina alta"],["warn","Nefrótico",">3 g de proteínas, albúmina baja, edema, colesterol alto"]]]
+Nefrítico: orina oscura, presión alta y cara hinchada. ~ Nefrítico: hipertensión y cilindros ~ FCM-UNA 2025
+Nefrótico: pierde más de tres gramos de proteína por día. ~ Nefrótico: >3 g/24 h, edema, trombosis ~ FCM-UNA 2022
+== Pulmón y riñón | ["scale",[["bad","Goodpasture","anti-membrana basal: hemoptisis + nefritis"],["bad","ANCA anti-PR3","granulomatosis: senos, pulmón, riñón"],["bad","ANCA anti-MPO","poliangeítis microscópica, Churg-Strauss"]]]
+Tose sangre y orina sangre: Goodpasture o ANCA. ~ Síndrome pulmonar-renal
+En la biopsia del Goodpasture, necrosis focal o segmentaria. ~ Goodpasture: necrosis focal o segmentaria ~ Conarem 2021
+Pérdida rápida de función con ANCA: rápidamente progresiva. Corticoide más ciclofosfamida o rituximab. ~ ANCA: rápidamente progresiva ~ Conarem 2019
+== En el adulto | ["scale",[["bad","Membranosa","anti-PLA2R en 70 %; la que más trombosa"],["warn","Focal y segmentaria","VIH: forma colapsante"],["warn","Diabética","la más común de enfermedad terminal"]]]
+Membranosa: el anticuerpo es contra el receptor de fosfolipasa A dos. ~ Anti-PLA2R tipo M: membranosa ~ Conarem 2020
+Y es la que más trombosis hace, sobre todo de la vena renal. ~ Trombosis de la vena renal
+En el V I H, focal y segmentaria. ~ VIH: focal y segmentaria colapsante
+== Membrana basal | ["scale",[["bad","Alport","hematuria + sordera + ojo; ligado a X"],["ok","Membrana delgada","solo hematuria, familiar y benigna"]]]
+Si hay sangre en la orina y además sordera, pensá en el síndrome de Alport. ~ Alport: sordera, lenticono, colágeno IV
+Hematuria sola, sin proteinuria ni hipertensión, en varios de la familia: membrana delgada. ~ Membrana fina: sin proteinuria ni hipertensión ~ Conarem 2022
+== Lo que tomaron: glomerulonefritis por anticuerpos anti membrana basal del gl | ["anios", [2021]]
+Glomerulonefritis por anticuerpos anti membrana basal del glomérulo: si el cuadro inicial comprende hemorragia pulmonar y glomerulonefritis, se habla del síndrome de Goodpasture.
+El síndrome afecta a dos grupos de edad, varones jóvenes >30 años de edad y varones y mujeres de 60 a 70 años.
+En los jóvenes se manifiesta en forma explosiva, con hemoptisis, descenso repentino de hemoglobina, fiebre, disnea y hematuria.
+En forma típica se identifica necrosis focal o segmentaria. ~ Lo tomaron en el examen ~ Conarem 2021
+== Lo que tomaron: Nefrología: glomerulopatías | ["steps", ["Nefrología: glomerulopatías"]]
+Glomerulopatías: se conocen muchas formas de glomerulopatías cuya patogenia depende en forma variable de la presencia de mutaciones genéticas, infecciones, exposición a toxinas, autoinmunidad, aterosclerosis, hipertensión, embolias, trombosis o diabetes mellitus.
+A menudo se desconoce la causa y por ello la lesión recibe el nombre de idiopática.
+La hipertensión y la aterosclerosis causan estrés tensional, isquemia o la presencia de oxidantes lípidos que originan la llamada glomeruloesclerosis crónica.
+La enfermedad contra la membrana basal glomerular que produce el síndrome de Goodpasture lesiona primordialmente a los pulmones y riñones.
+== Lo que tomaron: enfermedad por adelgazamiento de la membrana basal | ["anios", [2022]]
+Enfermedad por adelgazamiento de la membrana basal: se caracteriza por hematuria persistente o recurrente y no suele acompañarse de proteinuria, hipertensión, hipofunción renal ni enfermedad extrarrenal. ~ Lo tomaron en el examen ~ Conarem 2022
+No todos los casos son familiares pero por lo general se manifiesta durante la infancia en varios miembros de la familia y también se le conoce como hematuria familiar benigna.
+== Lo que tomaron: Nefrología: glomerulopatías | ["steps", ["Nefrología: glomerulopatías"]]
+Glomerulopatías: sin tratamiento, la lesión de clase IV presenta el peor pronóstico para los riñones.
+Los sujetos con nefritis lúpica de clase V tienen predisposición a padecer trombosis de la vena renal u otras complicaciones trombóticas.
+Los pacientes con nefritis lúpica tienen un aumento marcado en la mortalidad, en comparación con la población general.
+La proteinuria también se atenúa con inhibidores del sistema renina-angiotensina.
+== Pregunta de examen 1 | ["caso", ["📝", "Un paciente de 45 años presenta hematuria microscópica persistente sin proteinuria.", "¿Cuál es la causa más probable?"]]
+La respuesta es: Nefropatía por IgA. ~ Nefropatía por IgA ~ Conarem 2025
+El cursillo lo explica así. Los dos síntomas más comunes de la nefropatía por IgA son episodios recurrentes de hematuria macroscópica durante o inmediatamente después de una infección de vías aéreas superiores, a menudo acompañados de proteinuria o hematuria microscópica asintomática persistente.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2022.", "La enfermedad por adelgazamiento de la membrana basal se caracteriza por hematuria persistente o recurrente y no suele acompañarse por:"]]
+La respuesta es: Proteinuria, hipertensión arterial, hipoperfusión renal. ~ Proteinuria, hipertensión arterial, hipoperfusión renal ~ Conarem 2022
+El cursillo lo explica así. Enfermedad por adelgazamiento de la membrana basal: se caracteriza por hematuria persistente o recurrente y no suele acompañarse de proteinuria, hipertensión, hipofunción renal ni enfermedad extrarrenal.
+== Pregunta de examen 3 | ["caso", ["📝", "En un paciente afectado por síndrome de Goodpasture,", "¿qué se identifica en la biopsia renal en forma típica?"]]
+La respuesta es: Necrosis focal o segmentaria. ~ Necrosis focal o segmentaria ~ Conarem 2021
+El cursillo lo explica así. En forma típica se identifica necrosis focal o segmentaria.
+
+# ⚡ | Convulsiones y epilepsia
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "El fármaco según la persona", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Convulsiones y epilepsia, de Medicina Interna. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+Para ubicarnos, esto dice el cursillo. Convulsiones y epilepsia: una convulsión es un episodio paroxístico producido por descargas anormales, excesivas o actividad neuronal sincrónica en el cerebro.
+== Cuándo salió | ["anios", [2018, 2020, 2021, 2023, 2024, 2025]]
+De los últimos nueve años salió en 6: 2018, 2020, 2021, 2023, 2024 y 2025. ~ 6 de 9 años
+Y antes también lo habían tomado en 2013. ~ Antes: 2013
+En tu banco hay 17 preguntas de la CONAREM sobre este tema. ~ 17 preguntas para practicar
+== Qué preguntan más | ["steps", ["Tratamiento", "Convulsiones generalizadas", "Características clínicas de una convulsión tónico-clónica ge", "Diagnóstico diferencial de las convulsiones", "Status epiléptico"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Tratamiento
+== El fármaco según la persona | ["scale", [["ok", "Varios remedios", "levetiracetam"], ["bad", "Quiere embarazo", "no valproico"], ["warn", "Cálculos renales", "no topiramato"]]]
+Si el paciente tuvo cálculos en el riñón, evitá el topiramato. ~ Topiramato: cálculos ~ FCM-UNA y Conarem Sub 2024
+En la mujer que quiere hijos, el examen marcó carbamazepina. ~ Deseo de embarazo: carbamazepina ~ Conarem Sub 2024
+Hoy se prefieren lamotrigina o levetiracetam, con ácido fólico. ~ 📝 Nota: preferir lamotrigina o levetiracetam
+Dos fármacos bien usados que fallan: refractaria. Temporal, se opera. ~ Lobectomía temporal ~ Conarem Sub 2025
+== Tipos | ["scale",[["warn","Focal","un lado; puede estar despierto o no"],["bad","Tónico-clónica","todo el cuerpo"],["ok","Ausencia","segundos, no se cae, sin confusión"]]]
+Focal puede ser con o sin conciencia, y puede extenderse. ~ Focal: ± conciencia, puede generalizar ~ FCM-UNA 2022
+Ausencia: se apaga unos segundos, y vuelve como si nada. ~ Ausencia: sin confusión posterior ~ Conarem 2018 y Sub 2025
+Las crisis de ausencia tienen una causa genética. ~ Ausencias: base genética ~ Conarem Sub 2023
+En el mayor de sesenta y cinco, la causa es vascular. ~ >65 años: ACV ~ Conarem Sub 2025
+== ¿Desmayo o convulsión? | ["scale",[["ok","Desmayo","sacude <15 segundos, vuelve rápido"],["bad","Convulsión","minutos, lengua mordida, confuso"],["warn","Psicógena","ojos cerrados, prolactina normal"]]]
+En el desmayo puede sacudirse, pero menos de quince segundos. ~ Síncope: <15 s ~ Conarem 2020
+Prolactina a los treinta minutos: sube en la orgánica. ~ Prolactina a los 30 min ~ Conarem 2024
+== El estado | ["steps",["5 minutos: ya es","Aire, glucosa, tiamina","Lorazepam o diazepam","Fenitoína, valproato o levetiracetam","Midazolam o propofol + EEG"]]
+El primer remedio para cortar la convulsión es una benzodiacepina. ~ Diazepam ~ Conarem 2025
+El cursillo dice quince a treinta minutos. Para tratar, son cinco. ~ 📝 Nota: hoy el límite para tratar es 5 min
+== Lo que tomaron: tratamiento | ["anios", [2021]]
+Convulsiones y epilepsia. Tratamiento: en mujeres jóvenes en edad reproductiva con epilepsia del lóbulo temporal o de inicio focal que desean concebir, la carbamazepina es una opción de primera línea apropiada, debiendo evitarse el ácido valproico debido a su elevado riesgo de teratogénesis (como defectos del tubo neural) e hiperandrogenismo que altera la fertilidad. ~ Lo tomaron en el examen ~ Conarem Sub 2024
+El levetiracetam tiene la ventaja de carecer de interacciones farmacológicas conocidas, lo que resulta muy útil en ancianos y pacientes que toman otros medicamentos. ~ Lo tomaron en el examen ~ Conarem 2021
+Por otro lado, al considerar esquemas terapéuticos o de profilaxis (como en la migraña), fármacos como el topiramato están contraindicados o deben evitarse en pacientes con antecedentes de cálculos urinarios/nefrolitiasis por su riesgo demostrado de inducir cálculos renales. ~ Lo tomaron en el examen ~ Conarem Sub 2024
+Finalmente, en casos de epilepsia del lóbulo temporal resistente a fármacos con un foco confirmado en el hipocampo, la mejor opción terapéutica es la lobectomía temporal (resección quirúrgica anteromedial), la cual logra que hasta un 70% de los pacientes queden libres de crisis. ~ Lo tomaron en el examen ~ Conarem Sub 2025
+== Lo que tomaron: convulsiones generalizadas | ["anios", [2018]]
+Convulsiones generalizadas: las crisis de ausencia típicas se caracterizan por breves y repentinos lapsos de pérdida de conciencia sin pérdida del control postural, dura solo unos segundos, la conciencia se recupera tan rápido como se perdió y no hay confusión postictal. ~ Lo tomaron en el examen ~ Conarem 2018 y FCM-UNA 2022
+Las crisis de ausencia típicas constituyen un grupo de epilepsia de origen genético que casi siempre empiezan durante la niñez o al principio de la adolescencia. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+La hiperventilación tiende a provocar descargas electrográficas e incluso las propias crisis.
+La contracción de los músculos mandibulares provoca la mordedura de la lengua.
+== Lo que tomaron: características clínicas de una convulsión tónico-clónica ge | ["anios", [2020]]
+Características clínicas de una convulsión tónico-clónica generalizada en comparación con un síncope: el factor desencadenante inmediato en la convulsión generalmente es ninguno, en el síncope son estrés emocional, maniobra de Valsalva, hipotensión ortostática o causa cardíaca.
+La transición a la inconsciencia en la convulsión es inmediata, en el síncope es gradual durante segundos.
+La duración de la pérdida de conocimiento en la convulsión es de minutos, en el síncope es de segundos.
+La duración de los movimientos tónico-clónicos en la convulsión es de 30-60 segundos, en el síncope nunca es más de 15 segundos. ~ Lo tomaron en el examen ~ Conarem 2020
+== Lo que tomaron: diagnóstico diferencial de las convulsiones | ["anios", [2024]]
+Convulsiones y epilepsia. Diagnóstico diferencial de las convulsiones: las crisis psicógenas son comportamientos de naturaleza no epiléptica que simulan convulsiones y que forman parte de una reacción de conversión causada por un estrés psicológico.
+Suelen durar más que las epilépticas y aparecer y desaparecer en minutos u horas.
+Cuando las observaciones clínicas no son diagnósticas, el control con video-EEG suele ser de utilidad.
+El otro problema diagnóstico más frecuente es distinguir entre una crisis generalizada y un síncope.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2025.", "¿Cuál es la característica de convulsiones de ausencia típicas?"]]
+La respuesta es: Breves y repentinos lapsos de pérdida de conciencia sin pérdida del control postural. ~ Breves y repentinos lapsos de pérdida de conciencia sin pérdida del control postural ~ Conarem 2025
+El cursillo lo explica así. Convulsiones generalizadas: las crisis de ausencia típicas se caracterizan por breves y repentinos lapsos de pérdida de conciencia sin pérdida del control postural, dura solo unos segundos, la conciencia se recupera tan rápido como se perdió y no hay confusión postictal.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2013.", "Es uno de los fármacos de primera elección en cuadros epilecticos tónicas-clonicas generalizados primarios:"]]
+La respuesta es: Lamotrigina. ~ Lamotrigina ~ Conarem 2013
+El cursillo lo explica así. La lamotrigina, el ácido valproico y el levetiracetam se consideran la mejor opción inicial para el tratamiento de las convulsiones tónico-clónicas generalizadas primarias.
+
+# 📈 | Electrocardiograma
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Potasio bajo", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Electrocardiograma, de Medicina Interna. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+== Cuándo salió | ["anios", [2020, 2021, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 6: 2020, 2021, 2023, 2024, 2025 y 2026. ~ 6 de 9 años
+Y antes también lo habían tomado en 2006, 2007, 2008, 2009 y 2012. ~ Antes: 2006, 2007, 2008, 2009 y 2012
+En tu banco hay 14 preguntas de la CONAREM sobre este tema. ~ 14 preguntas para practicar
+== Qué preguntan más | ["steps", ["Factores metabólicos y farmacológicos", "Electrocardiograma", "Bloqueos", "Isquemia e infarto"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Factores metabólicos y farmacológicos
+== Potasio bajo | ["ecg","lok"]
+Con el potasio bajo aparece la onda U, prominente, después de la T. ~ Hipopotasemia: onda U prominente ~ Conarem 2025
+== Isquemia: qué pared | ["cards",[["DII · DIII · aVF","Cara inferior"],["V1–V6 · DI · aVL","Cara anterior"],["ST ↓ en V1–V3","Cara posterior"],["V3R–V4R","Ventrículo derecho"]]]
+Para ubicar la pared: dos, tres y a ve efe miran la cara inferior, la que apoya en el diafragma. ~ Inferior o diafragmática: DII, DIII, aVF ~ Conarem 2021
+De ve uno a ve seis, con uno y a ve ele, es la anterior. ~ Anterior: V1–V6, DI, aVL
+La posterior se ve en espejo: S T descendido de ve uno a ve tres. ~ Posterior: ST descendido en V1–V3
+Y para el ventrículo derecho hay que pedir las precordiales derechas. ~ VD: ST elevado en precordiales derechas ~ Conarem 2026
+== Las ondas | ["ecg","normal"]
+Miremos un latido normal. La onda P es la aurícula que se despolariza. ~ P: despolarización auricular
+El complejo Q R S es el ventrículo que se despolariza. ~ QRS: despolarización ventricular
+Y desde el S T hasta la onda T, el ventrículo se repolariza. ~ ST-T-U: repolarización ventricular
+El punto jota es justo donde termina el Q R S y empieza el S T. Ese lo tomaron. ~ Punto J: fin del QRS e inicio del ST ~ Conarem 2020
+== Mobitz dos | ["ecg","m2"]
+En el Mobitz dos no hay aviso: el P R es siempre igual y, de repente, una P no conduce. ~ Mobitz II: PR fijo y P que no conduce ~ Conarem 2025
+== Lo que tomaron: factores metabólicos y farmacológicos | ["anios", [2025]]
+Electrocardiograma (ECG). Factores metabólicos y farmacológicos: La hiperpotasemia produce ondas T estrechas y acuminadas (picudas); si la concentración de extracelular de K+ aumenta, aparecen alteraciones de la conducción AV, disminución de la amplitud de la onda P y aumento del intervalo QRS; casos graves muestran un patrón de onda sinusal. ~ La hiperpotasemia produce ondas T estrechas y acuminadas (picudas)
+La hipopotasemia se acompaña de ondas U prominentes. ~ Lo tomaron en el examen ~ Conarem 2025
+Los digitálicos acortan el QT y producen una deformación característica en cubeta del complejo ST-T (cubeta digitálica).
+Respecto a los antiarrítmicos, el intervalo QT se prolonga con fármacos que aumentan la duración del potencial de acción como los de tipo 1A (quinidina, procainamida) y tipo III (amiodarona, sotalol); además, los antiarrítmicos de clase 1 pueden causar retraso en la conducción intraventricular (prolongación del QRS).
+== Lo que tomaron: Electrocardiograma | ["anios", [2020]]
+Electrocardiograma (ECG): es el registro gráfico de los potenciales eléctricos generados por el corazón.
+Las ondas del ECG se designan con las letras del alfabeto, la letra P representa la despolarización auricular, el complejo QRS la despolarización ventricular, el complejo ST-T-U (segmento ST, onda T y onda U) la repolarización ventricular.
+El punto J es la unión entre el extremo final del complejo QRS y el inicio del segmento ST. ~ Lo tomaron en el examen ~ Conarem 2020
+== Lo que tomaron: bloqueos | ["anios", [2023]]
+Bloqueos: la deficiencia intrínseca de la conducción por la rama izquierda o derecha provoca prolongación del QRS. En el bloqueo completo de rama, el QRS mide >120 ms, si es incompleto, varía entre 100-120 ms. ~ En el bloqueo completo de rama, el QRS mide >120 ms,
+El bloqueo de rama puede ocurrir en diversas situaciones.
+La prolongación del QRS a veces obedece a la preexcitación ventricular por una vía anómala, como en el Síndrome de Wolff-Parkinson-White (WPW).
+Triada diagnóstica del síndrome de WPW: complejo QRS ancho, intervalo PR corto, desvanecimiento de la porción inicial del QRS (ondas delta). ~ Lo tomaron en el examen ~ Conarem 2023
+== Lo que tomaron: Electrocardiograma | ["anios", [2025]]
+Electrocardiograma (ECG): el bloqueo de conducción AV se diagnostica por ECG. En el bloqueo AV de 1er grado (PR >200 ms), el sitio en el que ocurre el retraso se sitúa en el nódulo AV de forma típica.
+En el bloqueo AV de 2do grado hay insuficiencia intermitente de la conducción de impulsos de la aurícula al ventrículo: en el tipo I de Mobitz existe prolongación progresiva del intervalo PR, con acortamiento del RR; en el tipo II hay ineficacia intermitente de la conducción de la onda P, sin cambios en PR o RR. ~ Lo tomaron en el examen ~ Conarem 2025
+En el bloqueo AV completo o de 3er grado existe falla completa de la conducción de aurícula a ventrículo.
+El QRS ancho sugiere retraso en el sistema de conducción distal, el QRS angosto sugiere retraso en nódulo AV o en el Haz de His.
+== Pregunta de examen 1 | ["caso", ["📝", "En el bloqueo AV de segundo grado tipo Mobitz II,", "¿cuál es la característica distintiva en el electrocardiograma?"]]
+La respuesta es: Onda P no conducida sin prolongación del PR. ~ Onda P no conducida sin prolongación del PR ~ Conarem 2025
+El cursillo lo explica así. En el bloqueo AV de 2do grado hay insuficiencia intermitente de la conducción de impulsos de la aurícula al ventrículo: en el tipo I de Mobitz existe prolongación progresiva del intervalo PR, con acortamiento del RR; en el tipo II hay ineficacia intermitente de la conducción de la onda P, sin cambios en PR o RR.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2024.", "Se produce elevación convexa del punto J que es distintiva (onda de Osborn) con prolongación de la repolarización en:"]]
+La respuesta es: Hipotermia. ~ Hipotermia ~ Conarem 2024
+El cursillo lo explica así. La hipotermia prolonga la repolarización con una elevación convexa del punto J (onda de Osborn).
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2023.", "Electrocardiograma que muestra un intervalo PR corto, onda delta y una prolongación del QRS hace pensar en:"]]
+La respuesta es: Síndrome de Wolff-Parkinson-White. ~ Síndrome de Wolff-Parkinson-White ~ Conarem 2023
+El cursillo lo explica así. La prolongación del QRS a veces obedece a la preexcitación ventricular por una vía anómala, como en el Síndrome de Wolff-Parkinson-White (WPW).
+
+# 🔥 | Úlcera péptica
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Helicobacter", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Úlcera péptica, de Medicina Interna. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+== Cuándo salió | ["anios", [2019, 2020, 2021, 2023, 2024, 2025]]
+De los últimos nueve años salió en 6: 2019, 2020, 2021, 2023, 2024 y 2025. ~ 6 de 9 años
+Y antes también lo habían tomado en 2006, 2007, 2009 y 2010. ~ Antes: 2006, 2007, 2009 y 2010
+En tu banco hay 13 preguntas de la CONAREM sobre este tema. ~ 13 preguntas para practicar
+== Qué preguntan más | ["steps", ["Úlcera péptica", "Tratamiento", "Síndrome de Zollinger-Ellison", "Gastritis"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Úlcera péptica
+== Helicobacter | ["cards",[["💨","Urea en aliento: control"],["💩","Antígeno en heces: control"],["🧫","Cultivo: lento y caro"],["🩸","Serología: no sirve de control"]]]
+También causa linfoma MALT, que se cura con antibiótico. ~ Linfoma MALT ~ Conarem 2019
+El cultivo es lento, costoso y depende de la experiencia. ~ Cultivo ~ Conarem 2023
+Para ver si se fue: aliento o heces, cuatro semanas después. ~ Erradicación: urea en aliento o antígeno ~ FCM-UNA 2026
+== Los protectores | ["cards",[["💪","Dexlansoprazol: el más potente"],["🫁","Uso largo: neumonía"],["🦠","Y C. difficile"]]]
+Usados mucho tiempo, más neumonía de la comunidad. ~ IBP prolongado: neumonía extrahospitalaria ~ Conarem 2020
+En el examen, el más potente fue dexlansoprazol. ~ Más potente: dexlansoprazol ~ Conarem 2021
+== Duodenal o gástrica | ["scale",[["ok","Duodenal","duele en ayunas y de noche, calma al comer"],["bad","Gástrica","duele al comer; biopsia siempre"]]]
+La duodenal te despierta de noche y mejora comiendo. ~ Duodenal: 90 min–3 h después de comer, nocturna
+La úlcera del estómago siempre se biopsia, porque puede ser un cáncer. ~ Gástrica: biopsiar
+Las dos causas principales son el Helicobacter y los antiinflamatorios. ~ Úlcera duodenal: H. pylori ~ Conarem Sub 2025
+== Úlceras raras | ["scale",[["bad","Zollinger-Ellison","gastrinoma, MEN 1"],["warn","Gastritis A","autoinmune, cuerpo, anemia perniciosa"],["warn","Gastritis B","H. pylori, antro"]]]
+Si tiene muchas úlceras y no se curan, pensá en un gastrinoma, que es un tumor que produce gastrina. ~ Zollinger-Ellison: gastrinoma ~ Conarem Sub 2024
+== Lo que tomaron: úlcera péptica | ["anios", [2019, 2023]]
+Úlcera péptica: las úlceras se definen como roturas en la superficie de la mucosa con un tamaño >5 mm, producen un defecto o excavación local y son causadas por inflamación activa.
+H. pylori también puede ser importante en la aparición de linfomas de tipo MALT y adenocarcinoma gástrico. ~ Lo tomaron en el examen ~ Conarem 2019
+Los estudios iniciales sugieren que >90% de todas las úlceras duodenales estaba vinculado con H. pylori, pero la bacteria está presente en sólo 30% a 60% de los individuos que presentan úlcera gástrica y en 50% a 70% de los pacientes con úlcera duodenal. ~ Lo tomaron en el examen ~ Conarem Sub 2025
+El cultivo de la bacteria es una técnica lenta, costosa y que depende de la experiencia, pero permite conocer la sensibilidad a los antimicrobianos. ~ Lo tomaron en el examen ~ Conarem 2023
+== Lo que tomaron: tratamiento | ["anios", [2020, 2021]]
+Úlcera péptica. Tratamiento: el isómero R de lansoprazol, dexlansoprazol, fue aprobado para uso clínico, son los inhibidores del ácido más potentes disponibles. ~ Lo tomaron en el examen ~ Conarem 2021
+La supresión prolongada del ácido gástrico se ha vinculado con una mayor frecuencia de neumonía extrahospitalaria e infección tanto extra- como hospitalaria por Clostridium difficile. ~ Lo tomaron en el examen ~ Conarem 2020
+La erradicación de H. pylori se vincula con una disminución notable de la recurrencia de úlcera.
+La prueba preferida para documentar la erradicación son los estudios de laboratorio basados en pruebas de antígenos monoclonales en heces o la prueba del aliento con urea marcada. ~ Lo tomaron en el examen ~ FCM-UNA 2026
+== Lo que tomaron: síndrome de Zollinger-Ellison | ["steps", ["Síndrome de Zollinger-Ellison"]]
+Síndrome de Zollinger-Ellison: se define por diátesis grave de úlcera péptica secundaria a hipersecreción gástrica de ácido por liberación no regulada de gastrina a partir de gastrinomas. ~ Lo tomaron en el examen ~ Conarem Sub 2024
+Los gastrinomas pueden ser esporádicos (80%) o estar en relación con MEN-1.
+La úlcera péptica es la manifestación clínica más frecuente.
+Los IBP son el tratamiento preferido, la curación definitiva se consigue mediante una intervención quirúrgica.
+== Lo que tomaron: gastritis | ["steps", ["Gastritis"]]
+Gastritis: es la inflamación histológicamente demostrada de la mucosa gástrica.
+Las causas más frecuentes de gastritis aguda son infecciosas.
+La gastritis crónica de tipo B o de predominio antrales la modalidad más frecuente, se debe a infección por H. pylori y se vincula con un riesgo de cáncer de estómago y de linfoma MALT gástrico.
+La metaplasia intestinal es un importante factor predisponente para el cáncer gástrico.
+== Pregunta de examen 1 | ["caso", ["📝", "Paciente con dolor epigástrico urente postprandial, aliviado con antiácidos. Endoscopía muestra una úlcera duodenal.", "¿Cuál es la causa más probable?"]]
+La respuesta es: Helicobacter pylori. ~ Helicobacter pylori ~ Conarem 2025
+El cursillo lo explica así. Los factores de riesgo más frecuentes incluyen Helicobacter pylori y AINES. Las úlceras gástricas son menos frecuentes que las duodenales.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2024.", "Se observa el síndrome de Zollinger- Ellison en:"]]
+La respuesta es: Gastrinoma. ~ Gastrinoma ~ Conarem 2024
+El cursillo lo explica así. Síndrome de Zollinger-Ellison: se define por diátesis grave de úlcera péptica secundaria a hipersecreción gástrica de ácido por liberación no regulada de gastrina a partir de gastrinomas.
+== Pregunta de examen 3 | ["caso", ["📝", "Entre los métodos invasivos y no invasivos de detección para H. pylori,", "¿cuál de las citadas posee una técnica lenta, costosa y que depende de la experiencia?"]]
+La respuesta es: Cultivo. ~ Cultivo ~ Conarem 2023
+El cursillo lo explica así. El cultivo de la bacteria es una técnica lenta, costosa y que depende de la experiencia, pero permite conocer la sensibilidad a los antimicrobianos.
+
+# 🧠 | Enfermedad de Alzheimer y otras demencias
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Quién es quién", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Enfermedad de Alzheimer y otras demencias, de Medicina Interna. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+== Cuándo salió | ["anios", [2018, 2020, 2021, 2022, 2023, 2024]]
+De los últimos nueve años salió en 6: 2018, 2020, 2021, 2022, 2023 y 2024. ~ 6 de 9 años
+En tu banco hay 11 preguntas de la CONAREM sobre este tema. ~ 11 preguntas para practicar
+== Qué preguntan más | ["steps", ["Demencia frontotemporal", "Enfermedad de Alzheimer (EA)", "Otras causas de demencia", "Demencia vascular"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Demencia frontotemporal
+== Quién es quién | ["scale",[["warn","Alzheimer","memoria reciente; hipocampo"],["warn","Vascular","escalones, infartos"],["warn","Lewy","ve cosas, parkinson, fluctúa"],["warn","Frontotemporal","apático, desinhibido, come de más"]]]
+Al principio, la imagen del Alzheimer puede ser normal. ~ Alzheimer precoz: imagen normal ~ Conarem 2021
+Si la causa son muchos infartos chiquitos, la demencia es vascular. ~ Vascular ~ Conarem 2020
+Apatía, desinhibición, comer de más y manías: frontotemporal. ~ Frontotemporal ~ Conarem 2022 y 2023
+El electroencefalograma no sirve para diagnosticar el Alzheimer. ~ EEG: no característico ~ Conarem Sub 2023
+== Lo que tomaron: demencia frontotemporal | ["anios", [2018, 2022, 2023]]
+Demencia frontotemporal: se refiere a un grupo de síndromes clínicos vinculados por la degeneración lobular frontotemporal subyacente.
+Comienza en el quinto a séptimo decenios de vida y es casi tan prevalente como la enfermedad de Alzheimer en este grupo de edad.
+La variante conductual es el síndrome de demencia frontotemporal más frecuente, la disfunción social y emocional se manifiesta como apatía, desinhibición, compulsividad, pérdida de la empatía e ingestión excesiva de alimento, muchas veces acompañados de deficiencias en el control ejecutivo. ~ Lo tomaron en el examen ~ Conarem 2018; Conarem 2022 y 2023
+La marca distintiva patológica macroscópica es la atrofia focal de la corteza frontal, insular o temporal.
+== Lo que tomaron: enfermedad de Alzheimer (EA) | ["anios", [2021]]
+Enfermedad de Alzheimer (EA): es la causa más frecuente de demencia en el anciano. ~ Es la causa más frecuente de demencia en el anciano
+En la etapa temprana de la EA deben descartarse otras causas de demencia.
+Los estudios de neuroimagen estructural como la TC y la RMN no muestran un patrón único específico en la EA y pueden ser normales en la fase temprana de la enfermedad. ~ Lo tomaron en el examen ~ Conarem 2021
+La diabetes aumenta tres veces el riesgo de EA. El donepezilo, la rivastigmina, la galantamina y la memantina están aprobados para el tratamiento.
+== Lo que tomaron: otras causas de demencia | ["anios", [2024]]
+Otras causas de demencia: la enfermedad de Creutzfeldt-Jakob es un trastorno de progresión rápida que se acompaña de demencia, signos corticales focales, rigidez y mioclono, lo que causa la muerte en menos de un año después de los primeros síntomas.
+La deficiencia de tiamina (vit B1) causa encefalopatía de Wernicke. ~ La deficiencia de tiamina (vit B1) causa encefalopatía de Wernicke
+El cuadro clínico es el de un paciente desnutrido, con frecuencia alcohólico, con confusión, ataxia y diplopía. ~ Lo tomaron en el examen ~ Conarem 2024
+La deficiencia de tiamina prolongada puede ocasionar el síndrome de Korsakoff, donde el paciente es incapaz de recordar nueva información a pesar de que la memoria inmediata, la capacidad de atención y el nivel de conciencia sean normales.
+== Lo que tomaron: demencia vascular | ["anios", [2020]]
+Demencia vascular: el daño cognitivo vascular y la demencia vascular se refieren a los déficits cognitivos y al comportamiento en un espectro de gravedad que se relaciona con la enfermedad vascular cerebral. ~ Lo tomaron en el examen ~ Conarem 2020
+La edad se mantiene como el factor de riesgo más importante para la enfermedad cerebrovascular y el accidente vascular cerebral.
+Los marcadores de enfermedad de pequeño vaso en las neuroimágenes, como zonas hiperintensas en la sustancia blanca de supuesto origen vascular, microhemorragias, microinfartos corticales y aumento de espacios de Virchow-Robin elevan el riesgo de demencia.
+Un infarto con situación estratégica en el tálamo, ganglios basales o giro angular también puede producir disfunción cognitiva marcada y demencia.
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2023.", "En la demencia frontotemporal, los trastornos neuropsiquiátricos característicos son:"]]
+La respuesta es: Apatía, comer en exceso, desinhibición, compulsividad. ~ Apatía, comer en exceso, desinhibición, compulsividad ~ Conarem 2023
+El cursillo lo explica así. La variante conductual es el síndrome de demencia frontotemporal más frecuente, la disfunción social y emocional se manifiesta como apatía, desinhibición, compulsividad, pérdida de la empatía e ingestión excesiva de alimento, muchas veces acompañados de deficiencias en el control ejecutivo.
+
+# 🫘 | Nefrología: lesión aguda renal
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Las tres causas", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Nefrología: lesión aguda renal, de Medicina Interna. Salió en el 44 % de los años, de 2018 a 2026. ~ Salió: 44 % de los años
+== Cuándo salió | ["anios", [2020, 2021, 2023, 2024]]
+De los últimos nueve años salió en 4: 2020, 2021, 2023 y 2024. ~ 4 de 9 años
+Y antes también lo habían tomado en 2006, 2009 y 2013. ~ Antes: 2006, 2009 y 2013
+En tu banco hay 12 preguntas de la CONAREM sobre este tema. ~ 12 preguntas para practicar
+== Qué preguntan más | ["steps", ["Valoración diagnóstica", "IRA intrínseca", "Nefrología: lesión aguda renal", "Azoemia prerrenal"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Valoración diagnóstica
+== Las tres causas | ["kidney","ira"]
+Antes del riñón, en el riñón o después del riñón. Ese es todo el esquema. ~ Prerrenal, intrínseca, posrenal
+En la calle, las causas más comunes son falta de volumen, insuficiencia cardíaca, fármacos y obstrucción. ~ Extrahospitalaria: hipovolemia, IC, fármacos, obstrucción ~ Conarem 2019
+Se define por la creatinina que sube cero coma tres en dos días, o cincuenta por ciento en una semana. ~ Creatinina +0,3 en 48 h o +50 % en 7 días
+O por orinar menos de cero coma cinco mililitros por kilo por hora, más de seis horas. ~ Diuresis <0,5 ml/kg/h por >6 h
+== Prerrenal | ["cards",[["FeNa <1 %","guarda el sodio"],["BUN/Cr >20",""],[">1.018","densidad"],[">500","mOsm/kg en orina"]]]
+Es la más común. El riñón está sano, pero no le llega sangre, y entonces guarda agua y sodio. ~ La más común; se revierte rápido
+Sodio en orina de cuatro y osmolaridad de quinientos: prerrenal. ~ Na urinario 4, 500 mOsm: prerrenal ~ FCM-UNA 2023, Conarem 2024 y Sub 2025
+El combo peligroso es antiinflamatorio más I E C A. ~ AINE + IECA o ARA-II: alto riesgo
+== Posrenal y anuria | ["scale",[["warn","Posrenal","próstata, vejiga neurógena, sonda tapada"],["bad","Anuria total de entrada","obstrucción completa u oclusión de arteria renal"]]]
+En la obstruida, el sedimento puede ser normal, o tener sangre y leucocitos. ~ Posrenal: sedimento normal, hematuria o piuria ~ FCM-UNA 2022
+Anuria completa desde el inicio es rara. Pensá en obstrucción total o en la arteria renal tapada. ~ Anuria inicial: arteria renal ocluida ~ Conarem 2024
+== ¿Cuándo diálisis? | ["steps",["Potasio que no baja","Acidosis que no corrige","Volumen: edema pulmonar","Uremia: pericarditis, encefalopatía, sangrado","Algunos tóxicos"]]
+Cuando lo médico no alcanza: potasio, acidosis, volumen o uremia. ~ Refractarios: K, acidosis, volumen, uremia
+== Lo que tomaron: valoración diagnóstica | ["anios", [2024]]
+Lesión aguda renal. Valoración diagnóstica: la IRA se define por el aumento de la creatinina sérica de 0.3 mg/100 mL en 48 h o 50% más de la cifra basal en el lapso de una semana, o disminución del volumen de orina a <0.5 mL/kg de peso por hora por lapsos mayores de 6 h.
+La anuria completa en el comienzo de la evolución de IRA es poco común, excepto en las situaciones siguientes: obstrucción completa de vías urinarias, oclusión de arteria renal, choque séptico sobreagudo, isquemia grave a menudo con necrosis cortical, o glomerulonefritis proliferativa grave o vasculitis. ~ Lo tomaron en el examen ~ Conarem 2024
+La disminución de la diuresis (oliguria <400 ml/24h) suele denotar IRA más grave respecto a cuando se conserva la diuresis.
+La IRA a menudo causa hiperpotasemia, hiperfosfatemia e hipocalcemia.
+== Lo que tomaron: IRA intrínseca | ["anios", [2020, 2021, 2023]]
+IRA intrínseca: la IRA complica más de la mitad de los casos de septicemia grave y aumenta mucho el peligro de muerte.
+Los riñones reciben el 20% del gasto cardiaco y explican el 10% del consumo de oxígeno en reposo.
+La evolución clínica más frecuente de la IRA relacionada a medios de contraste se caracteriza por incremento del nivel de depuración de creatinina que comienza 24 a 48 h después de la exposición, alcanza un máximo en 3 a 5 días y muestra resolución en el plazo de una semana. ~ Lo tomaron en el examen ~ Conarem 2021 y 2023
+El cisplatino y el carboplatino se acumulan en la zona proximal de los túbulos y causan necrosis y apoptosis.
+== Lo que tomaron: Nefrología: lesión aguda renal | ["anios", [2019]]
+Lesión aguda renal: la lesión o injuria renal aguda (IRA) se caracteriza por el fallo en la filtración y excreción renal en días o semanas, lo cual produce retención de productos nitrogenados y de desechos que normalmente son eliminados por los riñones.
+Son un grupo heterogéneo de cuadros que comparten manifestaciones diagnósticas, como incremento de la concentración de creatinina sérica, acompañada generalmente de menor volumen urinario.
+La IRA se vincula con un riesgo mucho mayor de muerte en pacientes hospitalizados, particularmente aquellos internados en la UTI, además, eleva el riesgo de aparición o agravación de nefropatía crónica.
+Las causas frecuentes de IRA extrahospitalaria son hipovolemia, insuficiencia cardíaca, efectos adversos de fármacos y obstrucción de vías urinarias. ~ Lo tomaron en el examen ~ Conarem 2019
+== Lo que tomaron: azoemia prerrenal | ["anios", [2024]]
+Azoemia prerrenal: constituye la forma más común de IRA. Se refiere al incremento de la concentración de creatinina sérica o nitrógeno ureico sanguíneo, por el flujo plasmático renal y la presión hidrostática intraglomerular insuficientes para apoyar la filtración glomerular normal.
+La combinación de AINEs CON IECA o ARA-II tiene un riesgo muy alto de azoemia prerrenal.
+Los datos de laboratorio en la IRA prerrenal son: proporción BUN/creatinina >20; FeNa <1%; cilindros hialinos en el sedimento urinario; densidad de la orina >1.018; y osmolalidad de orina >500 mOsm/kg. ~ Lo tomaron en el examen ~ FCM-UNA 2023, Conarem 2024 y Conarem sub 2025
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2024.", "En un paciente que cursa con anuria completa de inicio temprano en la evolución de la lesión renal aguda, esta condición sería causada por:"]]
+La respuesta es: Oclusión de las arterias renales. ~ Oclusión de las arterias renales ~ Conarem 2024
+El cursillo lo explica así. La anuria completa en el comienzo de la evolución de IRA es poco común, excepto en las situaciones siguientes: obstrucción completa de vías urinarias, oclusión de arteria renal, choque séptico sobreagudo, isquemia grave a menudo con necrosis cortical, o glomerulonefritis proliferativa grave o vasculitis.
+
+# 🫘 | Nefrología: nefropatía crónica
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Los estadios", "Ecografía y biopsia", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Nefrología: nefropatía crónica, de Medicina Interna. Salió en el 44 % de los años, de 2018 a 2026. ~ Salió: 44 % de los años
+== Cuándo salió | ["anios", [2018, 2021, 2022, 2025]]
+De los últimos nueve años salió en 4: 2018, 2021, 2022 y 2025. ~ 4 de 9 años
+Y antes también lo habían tomado en 2011 y 2013. ~ Antes: 2011 y 2013
+En tu banco hay 7 preguntas de la CONAREM sobre este tema. ~ 7 preguntas para practicar
+== Qué preguntan más | ["steps", ["Manifestaciones clínicas y de laboratorio", "Valoración diagnóstica", "Nefrología: nefropatía crónica"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Manifestaciones clínicas y de laboratorio
+== Los estadios | ["bars",[["1",100,"≥90"],["2",75,"60–89"],["3",45,"30–59"],["4",22,"15–29"],["5",10,"<15"]]]
+Se clasifica por el filtrado glomerular. En el uno y el dos no hay síntomas. ~ Estadio 2: 60–89 ml/min ~ Conarem 2011
+La causa más frecuente es la diabetes. ~ Primera causa: nefropatía diabética
+Para seguirla, relación albúmina creatinina en la primera orina. ~ Albúmina/creatinina en la primera orina
+== Ecografía y biopsia | ["scale",[["warn","Riñones chicos","crónica: no biopsiar"],["warn","Grandes a pesar de todo","diabetes, amiloidosis, VIH"]]]
+El primer estudio es la ecografía. Si los riñones están chiquitos, el daño es crónico. ~ Ecografía: estudio inicial ~ Conarem 2021
+La excepción es la diabetes, que los agranda. ~ Diabetes, amiloide y VIH: tamaño normal o grande
+== Lo que tomaron: manifestaciones clínicas y de laboratorio | ["steps", ["La hipertensión es una de las complicaciones más frecuentes de la ERC", "Los IECA y ARA-II disminuyen el ritmo de deterioro de la función renal"]]
+Nefropatía crónica. Manifestaciones clínicas y de laboratorio: las concentraciones reducidas de calcitriol contribuyen al hiperparatiroidismo, porque causan hipocalcemia y también por un efecto directo en la transcripción del gen de la PTH. Estos cambios empiezan a ocurrir cuando la GFR desciende a <60 mL/min. ~ Lo tomaron en el examen ~ FCM-UNA 2025
+La osteopatía adinámica se caracteriza por disminución en el volumen y la mineralización ósea; algunas complicaciones relacionadas son la mayor incidencia de fracturas y dolor óseo, y una mayor calcificación de vasos y miocardio. ~ Lo tomaron en el examen ~ Conarem 2025
+La pericarditis urémica es indicación absoluta para iniciar urgentemente la diálisis o para intensificarla en pacientes que están sometidos a ella. ~ Lo tomaron en el examen ~ Conarem 2022 y 2024
+La causa primaria de la anemia es la producción insuficiente de eritropoyetina (EPO) por los riñones afectados. ~ Lo tomaron en el examen ~ Conarem sub 2026
+== Lo que tomaron: valoración diagnóstica | ["anios", [2021]]
+Nefropatía crónica. Valoración diagnóstica: el paciente no muestra signos ni síntomas manifiestos de nefropatía hasta que aparece la insuficiencia renal.
+El estudio de imagen más útil es la ecografía. ~ Lo tomaron en el examen ~ Conarem 2021
+La detección de riñones pequeños refuerza el diagnóstico de ERC crónica, con excepción de la nefropatía diabética que aumenta el tamaño de los riñones (también la amiloidosis y la nefropatía por VIH).
+Si ambos riñones son pequeños, no conviene obtener material de biopsia.
+== Lo que tomaron: Nefrología: nefropatía crónica | ["steps", ["Nefrología: nefropatía crónica"]]
+Nefropatía crónica: las nefropatías crónicas o enfermedad renal crónica (ERC) incluyen diferentes procesos fisiopatológicos que se acompañan de anomalías de la función renal y deterioro progresivo de la tasa de filtrado glomerular (TFG).
+El término nefropatía en etapa terminal denota una etapa de la ERC en la que la acumulación de toxinas, líquido y electrolitos conduce a la muerte, a menos que se eliminen con diálisis o trasplante.
+La causa más frecuente de ERC es la nefropatía diabética, casi siempre secundaria a diabetes mellitus tipo 2.
+Los pacientes con diagnóstico reciente de ERC a menudo también padecen hipertensión.
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2022.", "Es indicación absoluta para iniciar diálisis urgente o intensificar la diálisis en pacientes ya tratados con este procedimiento:"]]
+La respuesta es: Pericarditis urémica. ~ Pericarditis urémica ~ Conarem 2022
+El cursillo lo explica así. La pericarditis urémica es indicación absoluta para iniciar urgentemente la diálisis o para intensificarla en pacientes que están sometidos a ella.
+Con esto cerramos lo que más sale en Medicina Interna. ¡Muy bien!

@@ -1,0 +1,619 @@
+# R | Pediatría: lo que más sale
+== ¡Hola! | ["steps", ["Vacunas: 100 %", "Crecimiento y desarrollo: 89 %", "Emergencias y reanimación pediátrica: 89 %", "Diarrea crónica: 89 %", "Diarrea aguda: 78 %", "Parasitosis: 78 %"]]
+¡Hola! Hoy vemos los 12 temas de Pediatría que más se repiten en la CONAREM. ~ 12 temas
+El porcentaje dice en cuántos años salió cada tema, de 2018 a 2026. Cien por ciento quiere decir que salió todos los años. ~ 100 % = todos los años
+Es una guía de lo que ya pasó: ayuda a elegir qué estudiar primero, pero no asegura qué van a tomar este año. ~ Guía, no garantía
+== El ranking | ["rank", [["Vacunas", "100", "100 %"], ["Crecimiento y desarrollo", "89", "89 %"], ["Emergencias y reanimación pediátrica", "89", "89 %"], ["Diarrea crónica", "89", "89 %"], ["Diarrea aguda", "78", "78 %"], ["Parasitosis", "78", "78 %"]]]
+El único que salió todos los años es Vacunas. ~ Primero esto
+== También salen seguido | ["rank", [["Enfermedades glomerulares", "78", "78 %"], ["Nutrición en Pediatría", "67", "67 %"], ["Recién nacido sano normal", "67", "67 %"], ["Cardiopatías congénitas no cianóticas", "67", "67 %"], ["Enfermedades exantemáticas", "67", "67 %"], ["Déficits y exceso de micronutrientes", "67", "67 %"]]]
+Estos vienen después: también salieron muchas veces. ~ Del 7 al 12
+== ¡Listo! | ["steps", ["Mirá la clase del tema", "Pensá la respuesta antes de escucharla", "Hacé las preguntas en la app"]]
+Ahora elegí un tema y lo vemos en detalle. ~ 12 clases
+
+# 💉 | Vacunas
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Los hitos", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Vacunas, de Pediatría. Salió en todos los exámenes de 2018 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
+Para ubicarnos, esto dice el cursillo. Vacunas: la inmunización es una de las medidas preventivas más beneficiosas y rentables de las que disponemos, es el proceso de inducir inmunidad contra una enfermedad específica.
+== Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
+Salió los nueve años seguidos, sin faltar ninguno. ~ 9 de 9 años
+Y antes también lo habían tomado en 2011, 2012, 2013 y 2017. ~ Antes: 2011, 2012, 2013 y 2017
+En tu banco hay 48 preguntas de la CONAREM sobre este tema. ~ 48 preguntas para practicar
+== Qué preguntan más | ["steps", ["Esquema regular de vacunación, Paraguay : Recién nacido", "Vacunas en situaciones especiales", "Vacuna contra la varicela", "Vacuna contra la fiebre amarilla", "Inmunización activa"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Esquema regular de vacunación, Paraguay : Recién nacido
+== Los hitos | ["time",[["2 meses","sonríe"],["4","sostiene la cabeza"],["6–7","se sienta, gira"],["9","pinza, gatea, extraña"],["12","camina, papá mamá"],["24","2–3 palabras, corre"]]]
+A los siete meses, el bebé se da vuelta solo. ~ 7 meses: gira ~ Conarem 2025
+Miedo a extraños: seis a ocho meses. ~ Extraños: 6–8 meses ~ Conarem 2026
+A los doce meses obedece una orden sencilla, sin que le hagas gestos. ~ Orden sin gestos: 12 meses ~ Conarem 2024
+Dos años: sube escaleras de a uno, garabatea y ayuda a desvestirse. ~ 24 meses ~ Conarem 2023 y 2024
+El niño entiende muchas palabras antes de poder decirlas. ~ Receptivo antes que expresivo ~ Conarem 2021
+== Del nacimiento al año | ["time",[["Al nacer","BCG, hepatitis B"],["2 y 4 meses","rotavirus, hexavalente, neumococo 13"],["6 meses","hexavalente, influenza"],["12 meses","neumococo, SPR, fiebre amarilla, influenza"]]]
+Es el esquema regular de Paraguay, dos mil veintiséis. ~ PAI Paraguay 2026
+A los doce: triple viral, amarilla y neumococo. ~ 12 meses: SPR, AA, PCV13 ~ Conarem 2020
+B C G cuida de las formas graves. ~ BCG: miliar y meníngea ~ FCM-UNA 2026 y Conarem Sub 2023
+== Herida y tétanos | ["scale",[["ok","Limpia","vacuna si pasaron 10 años"],["bad","Sucia","vacuna si pasaron 5; inmunoglobulina si no completó 3"]]]
+Si la herida está sucia y no está bien vacunado, recibe la vacuna y también la inmunoglobulina. ~ Tdpa + inmunoglobulina ~ Conarem Sub 2025
+== Quién no recibe vivas | ["cards",[["🤰","Embarazo"],["🛡️","Inmunodeficiencia grave"],["💊","Prednisona ≥2 mg/kg 14 días"],["💉","Inmunoglobulina reciente"]]]
+V I H sin síntomas y con buenas defensas: sí recibe la triple viral. ~ VIH asintomático: SPR sí ~ Conarem 2019
+Polio oral, no en V I H. ~ OPV: no en VIH ~ FCM-UNA 2022
+Una mancha en la piel no contraindica. ~ Rash: no contraindica ~ Conarem 2022
+Después de inmunoglobulina de varicela, cinco meses. ~ VariZIG: esperar 5 meses ~ Conarem Sub 2023
+Amarilla: nunca en menores de seis meses. ~ Fiebre amarilla: no <6 meses ~ Conarem 2023
+El que tiene un déficit de complemento puede recibir todas las vacunas. ~ Complemento: todas ~ Conarem Sub 2023
+== Lo que tomaron: esquema regular de vacunación, Paraguay : Recién nacido | ["anios", [2020, 2022, 2023, 2024, 2025]]
+Esquema regular de vacunación, Paraguay : Recién nacido: en el caso de que un menor tenga un atraso en su esquema de vacunación, es importante continuar el esquema en el primer contacto, de manera que se disminuya la posibilidad de oportunidades perdidas, siempre y cuando no haya contraindicaciones evidentes. ~ Lo tomaron en el examen ~ Conarem 2023
+== Lo que tomaron: vacunas en situaciones especiales | ["steps", ["Vacunas en situaciones especiales"]]
+Vacunas en situaciones especiales: las vacunas vivas atenuadas generalmente están contraindicadas en personas inmunodeprimidas.
+Por lo general, los niños prematuros pueden vacunarse a la misma edad cronológica que los niños nacidos a término, de acuerdo con el calendario de vacunación infantil recomendado.
+En general, las vacunas pueden administrarse simultáneamente el mismo día, ya sean inactivadas o vivas.
+En general, si se necesita inmunoglobulina, debe administrarse al menos dos semanas después de la vacuna contra el sarampión.
+== Lo que tomaron: vacuna contra la varicela | ["anios", [2024]]
+Vacuna contra la varicela: se deben administrar dos dosis de la vacuna de la varicela, la primera a los 12-15 meses de edad y la segunda a los 4-6 años de edad.
+La segunda dosis se puede administrar antes de los 4 años siempre que hayan transcurrido al menos 3 meses desde la primera dosis.
+== Lo que tomaron: vacuna contra la fiebre amarilla | ["anios", [2023]]
+Vacuna contra la fiebre amarilla: es una suspensión de virus vivos atenuados, la eficacia es superior al 95%.
+Una dosis de vacuna contra la fiebre amarilla es suficiente para conferir inmunidad sostenida y protección de por vida contra la enfermedad, por lo tanto no se necesitan refuerzos.
+Está contraindicada en menores de 6 meses, personas mayores de 59 años, embarazo y madres lactando en los primeros seis meses, pacientes inmunocomprometidos, VIH sintomáticos, hipersensibilidad al huevo o proteínas de aves y estados febriles agudos. ~ Lo tomaron en el examen ~ Conarem 2023, FCM-UNA 2026
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2024.", "La edad mínima de vacunación para la varicela es de:"]]
+La respuesta es: 12 meses. ~ 12 meses ~ Conarem 2024
+El cursillo lo explica así. Vacuna contra la varicela: se deben administrar dos dosis de la vacuna de la varicela, la primera a los 12-15 meses de edad y la segunda a los 4-6 años de edad.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2024.", "Según el esquema de vacunación del PAI, la vacuna hexavalente se administra:"]]
+La respuesta es: 4 dosis, a los 2, 4, 6 y 18 meses. ~ 4 dosis, a los 2, 4, 6 y 18 meses ~ Conarem 2024
+El cursillo lo explica así. Vacuna contra la varicela: se deben administrar dos dosis de la vacuna de la varicela, la primera a los 12-15 meses de edad y la segunda a los 4-6 años de edad.
+== Pregunta de examen 3 | ["caso", ["📝", "Juan ha recibido inmunoglobulina contra la varicela-zóster (VariZIG) y para prevenir la varicela deben recibir posteriormente la vacuna contra la varicela adecuada para su edad.", "¿Cuánto tiempo debe retrasarse la inmunización después de la administración de VariZIG?"]]
+La respuesta es: 5 meses. ~ 5 meses ~ Conarem 2023
+El cursillo lo explica así. Vacuna contra la varicela: se deben administrar dos dosis de la vacuna de la varicela, la primera a los 12-15 meses de edad y la segunda a los 4-6 años de edad.
+
+# 📏 | Crecimiento y desarrollo
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Cuándo se van", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Crecimiento y desarrollo, de Pediatría. Salió en el 89 % de los años, de 2018 a 2026. ~ Salió: 89 % de los años
+== Cuándo salió | ["anios", [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 8: 2019, 2020, 2021, 2022, 2023, 2024, 2025 y 2026. ~ 8 de 9 años
+Y antes también lo habían tomado en 2012 y 2017. ~ Antes: 2012 y 2017
+En tu banco hay 48 preguntas de la CONAREM sobre este tema. ~ 48 preguntas para practicar
+== Qué preguntan más | ["steps", ["La edad preescolar", "6 meses", "12 meses", "24 meses", "2 meses"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: La edad preescolar
+== Cuándo se van | ["time",[["2–3 meses","prensión palmar"],["4 meses","tónico cervical asimétrico"]]]
+La prensión palmar se va entre los dos y tres meses. ~ Prensión palmar: desaparece a los 2–3 meses ~ Conarem 2023
+El tónico cervical, cerca de los cuatro. Recién ahí puede jugar con las dos manos en el medio. ~ Tónico cervical asimétrico: 4 meses ~ Conarem 2020
+== Talla y cabeza | ["time",[["Al año","talla +50 %, cabeza +10 cm"],["24 meses","mitad de la talla adulta y 85 % del perímetro cefálico"],["6–12 años","3–3,5 kg y 6–7 cm por año"]]]
+Al año creció la mitad de lo que medía, y la cabeza sumó diez centímetros. ~ 1 año: talla +50 %, PC +10 cm ~ Conarem Sub 2024
+A los dos años mide la mitad de su talla de adulto. ~ 24 meses: mitad de la talla adulta ~ Conarem 2019
+Y tiene ochenta y cinco por ciento del perímetro de la cabeza. ~ 2 años: 85 % del perímetro craneal ~ Conarem 2020
+En la edad escolar crece seis o siete centímetros y tres kilos y pico por año. Si dicen cinco kilos, es falso. ~ Escolar: 3–3,5 kg y 6–7 cm/año ~ Conarem 2021
+== Dientes, ojos y piernas | ["time",[["6 meses","primeros dientes: incisivos inferiores"],["Al caminar","genu varo: paréntesis"],["3 años","20 dientes y genu valgo"],["Escolar","visión 20/20"]]]
+A los tres años están los veinte dientes de leche. ~ 3 años: 20 dientes primarios ~ Conarem 2022
+Cuando empieza a caminar tiene las piernas en paréntesis, y en la edad preescolar se juntan las rodillas: genu valgo. ~ Preescolar: genu valgo y pie plano leve ~ Conarem Sub 2024 y 2026
+Ve veinte treinta a los cuatro años y veinte veinte en edad escolar. ~ 4 años: 20/30 · Escolar: 20/20
+== El lenguaje | ["bars",[["15 meses",6,"4–6"],["18 meses",15,"10–15"],["2 años",75,"50–100"]]]
+Primero entiende y después habla: el lenguaje receptivo precede al expresivo. ~ Receptivo antes que expresivo ~ Conarem 2021
+A los dieciocho meses tiene diez a quince palabras, y a los dos años, entre cincuenta y cien. ~ 18 m: 10–15 · 24 m: 50–100 palabras ~ Conarem 2023
+Con unas cincuenta palabras ya empieza a armar frases. ~ Combina palabras al llegar a ~50 ~ Conarem Sub 2024
+De los dos a los cinco años, la frase tiene tantas palabras como años tiene el niño. ~ 2–5 años: palabras por frase = edad
+== Lo que tomaron: la edad preescolar | ["anios", [2021, 2022, 2026]]
+La edad preescolar: el niño preescolar tiene genu valgo y pie plano leve. ~ Lo tomaron en el examen ~ Conarem Sub 2024, Conarem Sub 2026
+A los 3 años han brotado los 20 dientes primarios. ~ Lo tomaron en el examen ~ Conarem 2022
+Se observa el juego cooperativo en paralelo en actividades simples como construir torres de cubos y actividades de interpretación de papeles. ~ Lo tomaron en el examen ~ Conarem 2026
+Las rabietas que duran más de 15 minutos o se repiten con regularidad más de tres veces al día pueden reflejar problemas médicos, emocionales, del desarrollo o sociales subyacentes. ~ Lo tomaron en el examen ~ Conarem 2021
+== Lo que tomaron: 6 meses | ["anios", [2020, 2023]]
+6 meses: a los 4 meses de edad se duplica el peso al nacer. ~ Lo tomaron en el examen ~ FCM-UNA 2021, FCM-UNA 2022
+La desaparición del reflejo cervical tónico asimétrico permite que el lactante comience a examinar y manipular con ambas manos los objetos situados en la línea media. ~ Lo tomaron en el examen ~ Conarem 2020
+Aproximadamente el 70% de los lactantes duermen 6-8 horas seguidas a los 6 meses de edad. ~ Lo tomaron en el examen ~ Conarem 2023
+El inicio de los juegos aumenta el desarrollo social.
+== Lo que tomaron: 12 meses | ["anios", [2026]]
+12 meses: -12 meses: la velocidad de crecimiento se frena.
+Hacia el primer año, el peso al nacer se triplica, la longitud ha aumentado en 50%, el perímetro cefálico ha aumentado en 10 cm.
+Se produce la erupción de los dientes, que suele comenzar con los incisivos centrales inferiores.
+A los 6-8 meses se desarrolla la ansiedad ante extraños, es frecuente que las separaciones resulten más difíciles. ~ Lo tomaron en el examen ~ Conarem 2026
+== Lo que tomaron: 24 meses | ["anios", [2019, 2020, 2023]]
+24 meses: a los 24 meses los niños miden aproximadamente la mitad de su talla adulta final. ~ Lo tomaron en el examen ~ Conarem 2019
+A los 2 años se ha adquirido el 85% del perímetro craneal adulto. ~ Lo tomaron en el examen ~ Conarem 2020
+Se produce el aumento de la dependencia hacia los 18 meses.
+El vocabulario aumenta de 10-15 palabras a los 18 meses, a entre 50 y 100 a los 2 años. ~ Lo tomaron en el examen ~ Conarem 2023
+== Pregunta de examen 1 | ["caso", ["📝", "En la exploración del desarrollo de un lactante, el pediatra observa que el niño puede soltar un juguete intencionadamente para alcanzar otro.", "¿A qué edad suele aparecer estabilidad de liberación voluntaria?"]]
+La respuesta es: 9 meses. ~ 9 meses ~ Conarem 2026
+El cursillo lo explica así. La depresión posparto puede aparecer entre la primera semana y seis meses tras el parto, puede afectar adversamente al crecimiento y desarrollo del neonato.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2026.", "La ansiedad frente a extraños en un niño suele aparecer con mayor frecuencia alrededor de:"]]
+La respuesta es: 6-8 meses. ~ 6-8 meses ~ Conarem 2026
+El cursillo lo explica así. A los 6-8 meses se desarrolla la ansiedad ante extraños, es frecuente que las separaciones resulten más difíciles.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2024.", "Hacia el primer cumpleaños, los niños han aumentado su perímetro cefálico en:"]]
+La respuesta es: 10 cm. ~ 10 cm ~ Conarem 2024
+El cursillo lo explica así. Hacia el primer año, el peso al nacer se triplica, la longitud ha aumentado en 50%, el perímetro cefálico ha aumentado en 10 cm.
+
+# 🚨 | Emergencias y reanimación pediátrica
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Oxígeno", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Emergencias y reanimación pediátrica, de Pediatría. Salió en el 89 % de los años, de 2018 a 2026. ~ Salió: 89 % de los años
+Para ubicarnos, esto dice el cursillo. Emergencias y reanimación pediátrica: los traumatismos son la principal causa de muerte en los niños y los adultos jóvenes y son responsables de un mayor número de muertes infantiles que la suma del resto de causas.
+== Cuándo salió | ["anios", [2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 8: 2018, 2019, 2021, 2022, 2023, 2024, 2025 y 2026. ~ 8 de 9 años
+Y antes también lo habían tomado en 2012, 2013 y 2017. ~ Antes: 2012, 2013 y 2017
+En tu banco hay 44 preguntas de la CONAREM sobre este tema. ~ 44 preguntas para practicar
+== Qué preguntan más | ["steps", ["RCP de alta calidad", "Reconocimiento y tratamiento del shock", "Indicación de intubación endotraqueal", "Parada cardiaca", "Valoración primaria"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: RCP de alta calidad
+== Oxígeno | ["scale",[["ok","Cánula","hasta 4 L: 24–40 %"],["ok","Venturi","exacto"],["warn","Con reservorio","10–15 L: 90 %"],["bad","Bolsa y máscara","no respira bien"]]]
+Seis respiraciones por minuto: no alcanza con oxígeno, ventilá. ~ Bradipnea: ventilar con bolsa ~ Conarem 2025
+Si no sabés intubar, la bolsa es más segura. ~ Bolsa-máscara: más segura ~ Conarem Sub 2024
+La máscara Venturi se usa con un flujo de cinco a diez litros. ~ Venturi: 5–10 L ~ Conarem Sub 2023
+== Después | ["steps",["ABCDE","AVDI: Alerta, Voz, Dolor, Inconsciente","SAMPLE","Reevaluar siempre"]]
+En la escala rápida de conciencia, la letra D quiere decir que solo responde al dolor. ~ D: dolor ~ Conarem 2023
+SAMPLE: la L es última comida, y la E, eventos. ~ L: última ingesta · E: eventos ~ Conarem 2021 y Sub 2024
+Un lactante: cien a ciento cincuenta latidos. ~ 2 meses: 100–150 lpm ~ FCM-UNA 2022
+== Ritmos | ["scale",[["bad","Se descargan","fibrilación y taquicardia sin pulso"],["warn","No","asistolia, actividad sin pulso: adrenalina"]]]
+Dos, cuatro, y después cuatro o más. ~ 2 → 4 → ≥4 J/kg ~ Conarem 2018 y Sub 2026
+Si la arritmia no cede con las descargas, se usa amiodarona o lidocaína. ~ Lidocaína ~ Conarem Sub 2026
+Después de la adrenalina, buscá la causa. ~ H y T ~ Conarem Sub 2023
+== Con pulso | ["scale",[["warn","Lento","oxígeno, ventilar; comprimir; adrenalina"],["ok","Bloqueo o vagal","atropina"],["warn","Rapidísimo sin P","soplar una pajita; adenosina"]]]
+Si el pulso está lento, primero se le da oxígeno y se lo vuelve a evaluar. ~ Bradicardia: O₂ y reevaluar ~ Conarem 2019
+La atropina se reserva para cuando hay un bloqueo del corazón. ~ Atropina: bloqueo ~ Conarem Sub 2024
+Sin onda P, fijo y rápido: que sople una pajita. ~ TSV estable: maniobra vagal ~ Conarem 2019
+Satura mal y de un lado no entra aire: el tubo se fue a la derecha. ~ Verificar el tubo ~ Conarem 2025
+== Lo que tomaron: RCP de alta calidad | ["anios", [2019, 2021, 2024]]
+RCP de alta calidad: comprimir fuerte, más de ⅓ del diámetro anteroposterior del tórax y rápido, al menos 100 por minuto, y permitir que el tórax se reexpanda. ~ Lo tomaron en el examen ~ Conarem 2021
+Minimizar las interrupciones entre las compresiones. ~ Lo tomaron en el examen ~ Conarem 2024
+Rotar a la persona que realiza las compresiones cada 2 minutos.
+Si hay control avanzado de la vía aérea: 8 a 10 ventilaciones por minuto con compresiones torácicas continuas.
+== Lo que tomaron: reconocimiento y tratamiento del shock | ["anios", [2024, 2025, 2026]]
+Reconocimiento y tratamiento del shock: cuando fracasan los mecanismos compensadores, el shock progresa hasta el shock descompensado, el cual se define por hipotensión y disfunción orgánica. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+El shock hipovolémico es el tipo más frecuente de shock en los niños, por lo general se asocia a pérdidas de líquidos por diarreas graves.
+Cuando la hipovolemia se debe al desarrollo de un tercer espacio por el desplazamiento de líquidos intravasculares hacia el compartimento extravascular, el shock se define como distributivo. ~ Lo tomaron en el examen ~ Conarem Sub 2023, Conarem 2025
+Se caracteriza por la presencia de un bajo gasto cardiaco y produce una perfusión tisular inadecuada. ~ Lo tomaron en el examen ~ Conarem Sub 2024
+== Lo que tomaron: indicación de intubación endotraqueal | ["anios", [2022, 2025]]
+Indicación de intubación endotraqueal: cuando persiste una hipoxemia o una hipoventilación significativas está indicada la intubación endotraqueal e instaurar ventilación mecánica. ~ Lo tomaron en el examen ~ Conarem 2022
+Debe verificarse la colocación correcta del TET auscultando los ruidos respiratorios, comprobando la elevación simétrica del tórax y analizando el dióxido de carbono (CO2). ~ Lo tomaron en el examen ~ Conarem 2025
+Para confirmar la posición correcta del tubo es necesario hacer una radiografía de tórax.
+Hay pocas contraindicaciones absolutas a la intubación traqueal, pero los expertos suelen estar de acuerdo en que, en el contexto de una obstrucción completa y conocida de las vías respiratorias, debería evitarse el intento de intubación endotraqueal y practicarse en su lugar una cricotiroidotomía de urgencia.
+== Lo que tomaron: parada cardiaca | ["anios", [2018]]
+Parada cardiaca: la parada cardíaca en los niños suele ser el resultado final de una isquemia orgánica y tisular progresiva secundaria a hipoxia tisular, acidosis y agotamiento de nutrientes en los estadios finales del deterioro respiratorio, el shock o la insuficiencia cardíaca.
+Cuando se produce una parada cardíaca súbita suele asociarse sobre todo a una arritmia, en especial a fibrilación ventricular (FV) o taquicardia ventricular (TV) sin pulso.
+En los niños con TV o FV sin pulso está indicada la desfibrilación de urgencia a dosis inicial de 2 J/kg y luego reanudar inmediatamente la RCP tras la descarga sin esperar a comprobar el ritmo. ~ Lo tomaron en el examen ~ Conarem 2018; Conarem Sub 2026
+En la TV o la FV refractarias puede administrarse un antiarrítmico IV, como amiodarona o lidocaína. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2026.", "En el manejo de la fibrilación ventricular refractaria a la desfibrilación puede administrarse:"]]
+La respuesta es: Lidocaína. ~ Lidocaína ~ Conarem 2026
+El cursillo lo explica así. En la TV o la FV refractarias puede administrarse un antiarrítmico IV, como amiodarona o lidocaína.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2025.", "Silvia de 8 meses de edad es llevada rápidamente al centro asistencial después de haber sufrido un episodio crítico con pérdida de conocimiento y convulsiones. Como primera respuesta, usted decide:"]]
+La respuesta es: Aplicar la estrategia de evaluación general rápida y sistemática. ~ Aplicar la estrategia de evaluación general rápida y sistemática ~ Conarem 2025
+El cursillo lo explica así. Evaluación de urgencia de un niño: La primera respuesta a una emergencia pediátrica de cualquier etiología consiste en una valoración general rápida y sistemática del escenario y del niño para identificar las amenazas inmediatas que rodean el caso.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2024.", "En relación a la Ventilación con presión positiva mediante mascarilla-válvula-bolsa reservorio, podemos afirmar que:"]]
+La respuesta es: Es más segura cuando el reanimador carece de suficiente experiencia en intubación. ~ Es más segura cuando el reanimador carece de suficiente experiencia en intubación ~ Conarem 2024
+El cursillo lo explica así. La ventilación con un dispositivo de mascarilla-válvula-bolsa reservorio puede ser tan eficaz como la intubación endotraqueal y más segura cuando el reanimador carece de suficiente experiencia en la técnica de intubación.
+
+# 💧 | Diarrea crónica
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Lactosa", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Diarrea crónica, de Pediatría. Salió en el 89 % de los años, de 2018 a 2026. ~ Salió: 89 % de los años
+== Cuándo salió | ["anios", [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 8: 2019, 2020, 2021, 2022, 2023, 2024, 2025 y 2026. ~ 8 de 9 años
+Y antes también lo habían tomado en 2017. ~ Antes: 2017
+En tu banco hay 15 preguntas de la CONAREM sobre este tema. ~ 15 preguntas para practicar
+== Qué preguntan más | ["steps", ["Enfermedad celíaca", "Diarrea crónica", "Malabsorción de carbohidratos", "Etiología", "Evaluación de los pacientes"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Enfermedad celíaca
+== Lactosa | ["cards",[["💥","Diarrea explosiva y ácida"],["pH <5","en heces"],["💨","Hidrógeno en el aliento"]]]
+Después de una diarrea, el intestino queda sin lactasa por un tiempo. ~ Lactosa: secundaria a postenteritis ~ FCM-UNA 2023 y 2025
+Heces ácidas y explosivas, con la cola irritada. ~ Heces pH <5, sustancias reductoras >2+ ~ Conarem Sub 2026
+El test de hidrógeno en el aliento dice qué azúcar es. ~ Test de hidrógeno: identifica el azúcar ~ Conarem 2021
+== El diagnóstico | ["steps",["Anti-TG2 IgA + IgA total","IgA baja: pedir TG2 IgG","Menos de 10 veces: biopsia","10 veces o más: antiendomisio + HLA"]]
+Siempre con I g A total. Si le falta I g A, el resultado sale falsamente negativo. ~ Negativos: pedir IgA total y TG2 IgG ~ Conarem Sub 2026
+Si está diez veces más alto, con antiendomisio y HLA positivos, se confirma sin biopsia. ~ ≥10 veces + EMA + HLA: sin biopsia ~ Conarem Sub 2025
+De los anticuerpos, el antiendomisio es el más específico. ~ Antiendomisio: el más sensible y específico ~ Conarem 2019
+== Tratamiento | ["cards",[["🚫","Sin gluten, de por vida"],["📉","Los anticuerpos bajan"]]]
+Dieta sin gluten para siempre. Los anticuerpos bajan, y sirven para ver si la cumple. ~ Anti-TG2 baja con la dieta ~ Conarem Sub 2025
+== El cuadro | ["cards",[["📉","No crece"],["🎈","Panza hinchada"],["💩","Diarrea crónica"],["🩸","Anemia ferropénica"]]]
+Es una respuesta inmune al gluten, en personas con HLA DQ dos o DQ ocho. ~ HLA-DQ2 (>90 %) o DQ8
+Fuera del intestino, lo más frecuente es la anemia ferropénica que no responde al hierro. ~ Anemia ferropénica refractaria ~ Conarem 2020
+Es la forma más grave de la enteropatía por proteínas de los alimentos. ~ Forma más grave de enteropatía ~ Conarem 2024
+== Lo que tomaron: enfermedad celíaca | ["anios", [2019, 2020]]
+Enfermedad celíaca: es un trastorno mediado por mecanismos inmunitarios causada por la ingestión de gluten del trigo y prolaminas relacionadas del centeno y la cebada en personas con susceptibilidad genética.
+Los anticuerpos específicos abarcan a autoanticuerpos anti-TG2 (transglutaminasa), anticuerpos antiendomisio y anticuerpos frente a formas desaminadas de péptidos de gliadina. ~ Lo tomaron en el examen ~ Conarem 2019
+Una de las manifestaciones extraintestinales más frecuentes es la anemia ferropénica, que suele ser refractaria al tratamiento con hierro. ~ Lo tomaron en el examen ~ Conarem 2020
+El planteamiento inicial en los pacientes sintomáticos consiste en comprobar la existencia de anticuerpos IgA anti-TG2 y la cantidad de IgA sérica total para descartar un déficit de IgA. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+== Lo que tomaron: diarrea crónica | ["anios", [2022, 2026]]
+Diarrea crónica: la diarrea crónica se define como un volumen de heces >10 g/kg/día en lactantes/niños pequeños, y >200 g/día en niños mayores, con una duración de 4 semanas. ~ Lo tomaron en el examen ~ Conarem 2026
+La diarrea persistente comienza de forma aguda, pero dura más de 14 días.
+La diarrea secretora se caracteriza por flujos activos de agua y electrolitos hacia la luz intestinal.
+La diarrea osmótica depende de la alimentación oral y los volúmenes de heces no suelen ser tan masivos.
+== Lo que tomaron: malabsorción de carbohidratos | ["anios", [2021]]
+Malabsorción de carbohidratos: la determinación de carbohidratos en heces determinando el pH y la cantidad de sustancias reductoras es una prueba de cribado sencilla.
+La naturaleza de la diarrea puede ser de utilidad: la diarrea acuosa explosiva sugiere malabsorción de carbohidratos.
+Unas heces ácidas con un pH <5 y una sustancia reductora >2+ sugieren una malabsorción de hidratos de carbono. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+La prueba del hidrógeno en el aliento se utiliza para identificar el carbohidrato específico. ~ Lo tomaron en el examen ~ Conarem 2021
+== Lo que tomaron: etiología | ["anios", [2020]]
+Diarrea crónica. Etiología: las infecciones entéricas son la causa más frecuente de diarrea persistente o crónica. ~ Las infecciones entéricas son la causa más frecuente de diarrea persistente o crónica
+En los países desarrollados, la diarrea infecciosa crónica suele seguir una evolución benigna y la etiología suele ser viral, sobre todo por rotavirus y norovirus. ~ Lo tomaron en el examen ~ Conarem 2020
+Algunas mutaciones genéticas raras pueden causar malabsorción de carbohidratos, pero lo más frecuente es que la intolerancia a la lactosa sea secundaria a una deficiencia de lactasa causada por una lesión de la mucosa intestinal (síndrome postenteritis). ~ Lo tomaron en el examen ~ FCM-UNA 2023-2025
+Es la causa principal de diarrea crónica en niños por lo demás sanos.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2026.", "Juanito, de 10 años, presenta diarrea de 1 año de evolución, heces con sangre y moco, tenesmo y urgencia. Peso y talla conservados. No masa abdominal. El diagnóstico más probable es:"]]
+La respuesta es: Colitis ulcerosa. ~ Colitis ulcerosa ~ Conarem 2026
+El cursillo lo explica así. Colitis Ulcerosa: La presentación típica de la colitis ulcerosa es la presencia de sangre, moco y pus en las heces y diarrea.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2024.", "José de 3 años, viene porque la madre lo ve pequeño y delgado. Consulta con el gastroenterólogo infantil y le hace el diagnóstico de diarrea crónica de etiología inflamatoria/inmunológica. Entre las causas más probables se encuentra:"]]
+La respuesta es: Enfermedad celíaca. ~ Enfermedad celíaca ~ Conarem 2024
+El cursillo lo explica así. Los primeros estudios diagnósticos de un niño con diarrea deben incluir siempre una valoración con calprotectina y lactoferrina fecal, así como pruebas serológicas para enfermedad celíaca.
+
+# 💧 | Diarrea aguda
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Lo que viene después", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Diarrea aguda, de Pediatría. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
+Para ubicarnos, esto dice el cursillo. Diarrea aguda: la diarrea aguda se define como la de presentación súbita >10 ml/kg/día en lactantes y >200 g/24 horas en niños más mayores, de <14 días de duración.
+== Cuándo salió | ["anios", [2018, 2020, 2022, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 7: 2018, 2020, 2022, 2023, 2024, 2025 y 2026. ~ 7 de 9 años
+Y antes también lo habían tomado en 2012 y 2013. ~ Antes: 2012 y 2013
+En tu banco hay 23 preguntas de la CONAREM sobre este tema. ~ 23 preguntas para practicar
+== Qué preguntan más | ["steps", ["Diarrea aguda", "Diarrea bacteriana", "Reposición de las pérdidas durante el mantenimiento", "Método del peso corporal para el cálculo del volumen diario", "Tratamiento de rehidratación con líquidos de la diarrea"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Diarrea aguda
+== Lo que viene después | ["cards",[["🫘","E. coli Shiga: SHU"],["🦵","C. jejuni: Guillain-Barré"],["🩹","Yersinia: falsa apendicitis"]]]
+El Campylobacter jejuni puede disparar, semanas después, un síndrome de Guillain Barré. ~ Guillain-Barré: C. jejuni ~ Conarem 2022
+La E. coli con toxina Shiga, el síndrome urémico hemolítico, entre dos y catorce días después. ~ SHU: 5–10 % de E. coli Shiga
+Por eso el antibiótico no es de rutina: puede empeorar. ~ Antibiótico: limitado ~ FCM-UNA 2023
+== Los culpables | ["scale",[["ok","Rotavirus","vómitos y luego agua, sin sangre"],["bad","Shigella","disentería: sangre, fiebre, pujo"],["warn","Campylobacter","pollo crudo, leche sin pasteurizar"],["warn","Parásitos","dos semanas o más, heces grasosas"]]]
+El rotavirus da una diarrea muy líquida, sin sangre. ~ Rotavirus: acuosa, no sanguinolenta ~ FCM-UNA 2025
+El Campylobacter se contagia por pollo mal cocido o leche sin pasteurizar. ~ Pollo crudo o leche sin pasteurizar: C. jejuni ~ Conarem 2020
+Si la diarrea dura dos semanas o más, pensá en un parásito. ~ Parásitos: 2 semanas o más ~ FCM-UNA 2025
+== Plan A | ["steps",["Más líquidos","Seguir comiendo","Zinc 10–14 días","Cuándo volver enseguida","Cuándo volver a control"]]
+El plan A son cinco reglas que se le enseñan a la mamá para la casa. ~ Plan A: 5 reglas ~ Conarem 2026
+Por cada diarrea, si pesa menos de diez kilos, cincuenta a cien mililitros de suero oral. ~ <10 kg: 50–100 ml por episodio ~ Conarem 2023
+Si pesa más de diez, cien a doscientos. ~ >10 kg: 100–200 ml por episodio
+== Holliday | ["steps",["Primeros 10 kg: 100 ml por kilo","De 11 a 20: 50 ml por kilo","Más de 20: 20 ml por kilo"]]
+Cien, cincuenta y veinte. Por kilo y por día. ~ 100 – 50 – 20 ml/kg/día
+Trece kilos: mil, más tres por cincuenta. Mil ciento cincuenta. ~ 13 kg: 1.150 ml ~ Conarem 2018
+Ocho kilos sin deshidratación: ochocientos, más suero oral por cada deposición. ~ 8 kg: 800 ml + SRO por deposición ~ Conarem 2023
+El objetivo es evitar deshidratación, desorden de sales, cetosis y perder proteína. ~ Objetivo del mantenimiento ~ Conarem Sub 2026
+== Lo que tomaron: diarrea aguda | ["anios", [2026]]
+Diarrea aguda: plan C tratar rápidamente la deshidratación grave, consiste en obtener un acceso venoso e indicar expansión de volumen con suero fisiológico o ringer lactato a 10-20 cc/ kg a ser administrado en 1 hora por vía intravenosa,se puede repetir esta dosis hasta 3 veces, de acuerdo a la respuesta.
+El ondansetrón reduce la incidencia de vómitos, lo que permite una rehidratación oral más eficaz.
+Los fármacos antipropulsivos están contraindicados en los niños con disentería.
+La suspensión del antibiótico responsable, si es posible, es el primer paso.
+== Lo que tomaron: diarrea bacteriana | ["anios", [2020, 2022]]
+Diarrea bacteriana: la toxina de C. difficile se asocia con varios síndromes clínicos, el más frecuente consiste en diarrea acuosa moderada, febrícula y dolor abdominal leve.
+C. jejuni produce diarrea, retortijones, fiebre y vómitos, con una periodo de incubación de 1-5 días.
+Los factores de riesgo para esta infección son el consumo de aves de corral crudas o poco cocinadas, leche no pasteurizada y agua superficial no tratada. ~ Lo tomaron en el examen ~ Conarem 2020
+Se ha identificado a C. jejuni como el desencadenante de hasta en el 40% de los pacientes con síndrome de Guillain-Barré, y se lo aísla en los coprocultivos realizados en los pacientes con este síndrome al inicio de los síntomas neurológicos en más del 25% de las ocasiones. ~ Lo tomaron en el examen ~ Conarem 2022
+== Lo que tomaron: reposición de las pérdidas durante el mantenimiento | ["anios", [2023]]
+Reposición de las pérdidas durante el mantenimiento: en niños <10 kg de peso se debe dar 50-100 ml de SRO por cada episodio diarreico o vómito, hasta 500 ml/día. ~ Lo tomaron en el examen ~ Conarem 2023
+En niños >10 kg se debe dar 100-200 ml SRO por cada episodio diarreico o vómito, hasta 1 l/día.
+En adolescentes y adultos a demanda, hasta 2 l/día.
+En caso de incapacidad de beber, administrar por sonda nasogástrica o administrar glucosa al 5% y suero salino fisiológico con 20 mEq/l de cloruro de potasio por vía IV. Los objetivos de los líquidos de mantenimiento son evitar la deshidratación, los trastornos electrolíticos, la cetoacidosis, la degradación de las proteínas. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+== Lo que tomaron: método del peso corporal para el cálculo del volumen diario | ["anios", [2018, 2023]]
+Método del peso corporal para el cálculo del volumen diario del mantenimiento: Peso corporal de 0-10 kg: 100 ml/kg de líquido al día. ~ Lo tomaron en el examen ~ Conarem 2018 y 2023
+Peso corporal de 11-20 kg: 1.000 ml + 50 ml/kg por cada kg >10 kg de líquido al día.
+Peso corporal de >20 kg: 1.500 ml + 20 ml/kg por cada kg >20 kg de líquido al día.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2022.", "La especie de Campylobacter asociada a síndrome de Guillen-Barré es:"]]
+La respuesta es: C. jejuni. ~ C. jejuni ~ Conarem 2022
+El cursillo lo explica así. Se ha identificado a C. jejuni como el desencadenante de hasta en el 40% de los pacientes con síndrome de Guillain-Barré, y se lo aísla en los coprocultivos realizados en los pacientes con este síndrome al inicio de los síntomas neurológicos en más del 25% de las ocasiones.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2020.", "¿Cuál es el patógeno que causa diarrea crónica más frecuentemente en países industrializados que en países en vías de desarrollo?"]]
+La respuesta es: Rotavirus. ~ Rotavirus ~ Conarem 2020
+El cursillo lo explica así. Etiología de la GEA: los rotavirus son la causa más frecuente de GEA en los niños a nivel mundial.
+
+# 🪱 | Parasitosis
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Ascaris", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Parasitosis, de Pediatría. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
+== Cuándo salió | ["anios", [2020, 2021, 2022, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 7: 2020, 2021, 2022, 2023, 2024, 2025 y 2026. ~ 7 de 9 años
+Y antes también lo habían tomado en 2012 y 2013. ~ Antes: 2012 y 2013
+En tu banco hay 19 preguntas de la CONAREM sobre este tema. ~ 19 preguntas para practicar
+== Qué preguntan más | ["steps", ["Tratamiento", "Amebiasis", "Enterobiasis", "Estrongiloidiasis", "Escabiosis"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Tratamiento
+== Ascaris | ["steps",["Traga los huevos","La larva pasa por el pulmón","Vuelve y crece en el intestino","Muchos: se hace un ovillo"]]
+En el pulmón da tos con eosinófilos. En el intestino, puede tapar. ~ Löffler → obstrucción ~ Conarem 2023 y 2024
+También se mete en la vía biliar. ~ Obstrucción intestinal o biliar ~ FCM-UNA 2023
+Tratamiento común: albendazol, o mebendazol cien miligramos dos veces por día, tres días. ~ Mebendazol 100 mg c/12 h × 3 días ~ FCM-UNA 2021
+Si está obstruido, piperazina, que los paraliza. ~ Obstrucción: piperazina ~ Conarem Sub 2025
+== Los que entran por la piel | ["scale",[["bad","Uncinaria","anemia ferropénica; no obstruye"],["bad","Strongyloides","diarrea, larva currens; grave con corticoides"],["warn","Larva cutánea","camino rojo que pica: perro y gato"]]]
+Uncinaria chupa sangre: anemia. Lo que no hace es obstruir. ~ Uncinaria: anemia, no obstruye ~ FCM-UNA 2024
+Entre uno y dos años, albendazol doscientos. ~ 12–24 meses: albendazol 200 mg ~ Conarem Sub 2026
+Strongyloides entra por la piel, de la tierra. ~ Larvas filariformes por la piel ~ Conarem 2026
+Se trata con ivermectina. Hacelo antes de dar corticoides, porque se disemina. ~ Ivermectina; antes de corticoides
+Caminito rojo que avanza y pica: larva migrans cutánea. ~ Tracto serpiginoso: larva migrans ~ FCM-UNA 2023
+== Ameba y Giardia | ["scale",[["bad","Entamoeba","sangre y moco; absceso en el hígado"],["warn","Giardia","sin sangre, grasosa, gases, no crece"]]]
+Ameba: colon y sangre. Metronidazol, y después un amebicida luminal. ~ Metronidazol + paromomicina ~ Conarem 2021
+La Giardia vive en el duodeno, y causa materia fecal con grasa y muchos gases. ~ Diarrea, hinchazón, flatulencia ~ FCM-UNA 2024
+Alcanzan diez quistes, y el cloro no los mata. Hay que hervir el agua. ~ 10–100 quistes; resisten cloro y UV ~ Conarem Sub 2026
+Más en déficit de I g A y en fibrosis quística. ~ Inmunodeficiencia, fibrosis quística ~ Conarem Sub 2023
+== Toxocara | ["scale",[["bad","Visceral","1–2 años, cachorro, hígado grande, eosinófilos"],["bad","Ocular","mayor, un ojo, sin eosinofilia"]]]
+Come tierra y juega con cachorros: Toxocara canis. ~ Larva migrans visceral: T. canis ~ Conarem Sub 2025
+Puede dañar un ojo, y se confunde con un tumor. ~ Ocular: leucocoria, estrabismo
+En ojo o cerebro, tres a cuatro semanas de tratamiento, con corticoide. ~ Ojo o SNC: 3–4 semanas ~ Conarem Sub 2024
+== Lo que tomaron: tratamiento | ["steps", ["Tratamiento"]]
+Parasitosis. Tratamiento: ningún fármaco es útil durante la fase pulmonar de la infección. ~ Ningún fármaco es útil durante la fase pulmonar de la infección
+La ascariasis intestinal se puede tratar con albendazol 400 mg VO en dosis única, mebendazol 100 mg VO cada 12 horas por 3 días o 500 mg VO en dosis única, y con Ivermectina 150-200 μg/kg VO en dosis única. ~ Lo tomaron en el examen ~ FCM-UNA 2021
+El tratamiento de elección de la obstrucción intestinal o biliar es el citrato de piperazina que provoca parálisis neuromuscular del parásito y una expulsión rápida de los gusanos. ~ Lo tomaron en el examen ~ Conarem Sub 2025
+En los casos de obstrucción grave puede ser necesaria la cirugía.
+== Lo que tomaron: Amebiasis | ["anios", [2021]]
+Amebiasis: Entamoeba histolytica parasita la luz del tracto gastrointestinal.
+Los trofozoítos son responsables de la invasión y destrucción tisular.
+La enfermedad extraintestinal suele afectar al hígado.
+La amebiasis invasora se trata con un nitroimidazol, como metronidazol o tinidazol, y después un amebicida luminal como paromomicina. ~ Lo tomaron en el examen ~ Conarem 2021
+== Lo que tomaron: Enterobiasis | ["anios", [2022]]
+Enterobiasis: la infección por oxiuros se debe a Enterobius vermicularis, que es un nematodo pequeño que habita en el ciego, en el apéndice y en las áreas adyacentes del íleon y del colon ascendente.
+Debido al corto ciclo vital del gusano adulto, es probable que el parasitismo crónico sea consecuencia de reinfecciones.
+La infección por Enterobius es inocua y rara vez causa problemas.
+Las complicaciones más frecuentes pueden ser picor y sueño interrumpido debido al prurito perineal o perianal. ~ Lo tomaron en el examen ~ FCM-UNA 2023
+== Lo que tomaron: Estrongiloidiasis | ["anios", [2026]]
+Estrongiloidiasis: está causada por el nematodo Strongyloides stercoralis.
+Los humanos suelen infectarse por el contacto de la piel con tierra contaminada con larvas infecciosas. ~ Lo tomaron en el examen ~ Conarem 2026
+La estrongiloidiasis gastrointestinal se caracteriza por indigestión, dolor abdominal, vómitos, diarrea, esteatorrea, enteropatía con pérdida de proteínas, desnutrición y pérdida de peso.
+La ivermectina es el fármaco de elección en la estrongiloidiasis no complicada.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2026.", "José de 14 meses con diagnóstico de uncinariasis, inicia tratamiento farmacológico acorde a las recomendaciones de la OMS. Indique la dosis recomendada de albendazol:"]]
+La respuesta es: 200 mg en dosis única. ~ 200 mg en dosis única ~ Conarem 2026
+El cursillo lo explica así. La ascariasis intestinal se puede tratar con albendazol 400 mg VO en dosis única, mebendazol 100 mg VO cada 12 horas por 3 días o 500 mg VO en dosis única, y con Ivermectina 150-200 μg/kg VO en dosis única.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2025.", "¿Cuál es el agente etiológico de la Larva Migrans Visceral?"]]
+La respuesta es: Toxocara canis. ~ Toxocara canis ~ Conarem 2025
+El cursillo lo explica así. La mayoría de los casos de toxocariasis humana se debe al gusano redondo del perro, Toxocara canis, mientras que Toxocara cati, es el responsable de muchos menos casos de larva migrans visceral.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2024.", "El tratamiento para la Toxocariasis en el caso de enfermedad ocular o del sistema nervioso central debe durar:"]]
+La respuesta es: 3 a 4 semanas. ~ 3 a 4 semanas ~ Conarem 2024
+El cursillo lo explica así. El tratamiento con antihelmínticos en el caso de enfermedad ocular o del sistema nervioso central debe ampliarse (3-4 semanas).
+
+# 🫘 | Enfermedades glomerulares
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Qué pasó", "Tratar", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Enfermedades glomerulares, de Pediatría. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
+Para ubicarnos, esto dice el cursillo. Nefropatía por IgA (Berger): es la enfermedad glomerular crónica más frecuente en los niños.
+== Cuándo salió | ["anios", [2019, 2020, 2022, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 7: 2019, 2020, 2022, 2023, 2024, 2025 y 2026. ~ 7 de 9 años
+Y antes también lo habían tomado en 2011 y 2012. ~ Antes: 2011 y 2012
+En tu banco hay 15 preguntas de la CONAREM sobre este tema. ~ 15 preguntas para practicar
+== Qué preguntan más | ["steps", ["Glomerulonefritis aguda postestreptocócica (GNAPE)", "Enfermedades glomerulares", "Nefropatía por IgA (Berger)", "Glomerulonefritis membranoproliferativa (GNMP)"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Glomerulonefritis aguda postestreptocócica (GNAPE)
+== Qué pasó | ["steps",["Garganta o piel con estreptococo","1–2 semanas (piel: 3–6)","Complejos en el glomérulo","Se inflama y se tapa","Orina oscura, presión, edema"]]
+Garganta: una a dos semanas. Piel: tres a seis. ~ Faringitis: 1–2 semanas ~ Conarem Sub 2024
+Tuvo granitos con pus en las piernas, y ahora orina oscuro: posinfecciosa. ~ Pústulas previas: GN posinfecciosa ~ Conarem 2022
+Es típica del escolar, de cinco a doce años. ~ Escolar: 5–12 años
+Hay dos preguntas que se contradicen: una dice dos a cinco años, y otra dice que eso no corresponde. ~ 📝 Nota: Conarem 2023 marca 2–5 años; el pico real es 5–12 ~ Conarem Sub 2025
+== Tratar | ["steps",["Poca sal, poco líquido","Furosemida","Nifedipina si la presión no baja","Penicilina: para no contagiar"]]
+El antibiótico no cambia el riñón. Corta el contagio. ~ Antibiótico: no modifica la GN ~ FCM-UNA 2021
+La sangre microscópica puede seguir uno o dos años, y está bien. ~ Microhematuria: 1–2 años ~ Conarem 2020
+== Lo que tomaron: glomerulonefritis aguda postestreptocócica (GNAPE) | ["anios", [2019, 2022, 2023]]
+Glomerulonefritis aguda postestreptocócica (GNAPE): constituye un ejemplo clásico de síndrome nefrítico agudo, caracterizado por la instauración repentina de hematuria macroscópica, edema, HTA e insuficiencia renal. ~ Lo tomaron en el examen ~ Conarem 2019 y 2022
+Aparece tras una infección faríngea o cutánea causada por cepas nefritógenas del estreptococo β-hemolítico del grupo A. Durante las estaciones frías, la GNAPE suele deberse a una faringitis, mientras que en los meses más cálidos suele deberse a pioderma o infecciones cutáneas.
+Los glomérulos muestran proliferación difusa de células mesangiales con aumento de la matriz mesangial.
+== Lo que tomaron: enfermedades glomerulares | ["anios", [2019, 2020, 2024]]
+Enfermedades glomerulares: los pacientes pueden desarrollar grados variables de edema, hipertensión y oliguria, y presentan riesgo de padecer un cuadro de encefalopatía o de insuficiencia cardiaca secundario a la hipertensión o a la hipervolemia. ~ Lo tomaron en el examen ~ Conarem 2019
+Aunque la excreción de proteínas en orina y la hipertensión se suelen normalizar en 4-6 semanas tras el inicio del cuadro, es posible que la hematuria microscópica persista 1-2 años. ~ Lo tomaron en el examen ~ Conarem 2020
+El 60% de los pacientes presentan hipertensión, que se acompaña de encefalopatía hipertensiva en el 10% de los pacientes. ~ Lo tomaron en el examen ~ Conarem 2024
+La antibioticoterapia no influye en la evolución natural de la GNAPE. ~ Lo tomaron en el examen ~ FCM-UNA 2021
+== Lo que tomaron: nefropatía por IgA (Berger) | ["steps", ["Nefropatía por IgA (Berger)"]]
+Nefropatía por IgA (Berger): se caracteriza por el predominio de IgA en los depósitos mesangiales del glomérulo en ausencia de enfermedades sistémicas.
+No produce una lesión renal significativa en la mayoría de los niños.
+El tratamiento consiste en un control adecuado de la presión arterial y de la proteinuria.
+Los IECA y ARA-II disminuyen la proteinuria y enlentecen la tasa de progresión de la enfermedad.
+== Lo que tomaron: glomerulonefritis membranoproliferativa (GNMP) | ["steps", ["Glomerulonefritis membranoproliferativa (GNMP)"]]
+Glomerulonefritis membranoproliferativa (GNMP): se presenta con más frecuencia en la infancia o en los adultos jóvenes.
+Se clasifica en enfermedad primaria (idiopática) y secundaria.
+La forma secundaria se asocia a infecciones subagudas y crónicas (hepatitis B y C, sífilis, endocarditis bacteriana).
+La GNMP tipo I es la más frecuente, se debe al atrapamiento subendotelial de inmunocomplejos, la presencia de semilunas es un signo de mal pronóstico.
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2019.", "La presencia de hematuria, hipertensión arterial, edema, hepato esplenomegalia o insuficiencia cardiaca orientan hacia una:"]]
+La respuesta es: Glomerulonefritis aguda. ~ Glomerulonefritis aguda ~ Conarem 2019
+El cursillo lo explica así. Glomerulonefritis aguda postestreptocócica (GNAPE): constituye un ejemplo clásico de síndrome nefrítico agudo, caracterizado por la instauración repentina de hematuria macroscópica, edema, HTA e insuficiencia renal.
+
+# 🍼 | Nutrición en Pediatría
+== De qué hablamos | ["steps", ["Qué preguntan más", "Técnica", "Cómo funciona", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Nutrición en Pediatría, de Pediatría. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+Para ubicarnos, esto dice el cursillo. Nutrición en Pediatría: la nutrición de los primeros años desempeña una función importante en el origen de enfermedades de la edad adulta, como la diabetes mellitus tipo 2, la hipertensión, la obesidad y el síndrome metabólico.
+== Qué preguntan más | ["steps", ["Lactancia materna", "Alimentación complementaria", "Alimentación de niños pequeños y preescolares", "Composición del calostro", "Leches artificiales de soja"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Lactancia materna
+== Técnica | ["cards",[["🕐","A demanda: 8–12 veces al día"],["👄","Boca bien abierta"],["📐","Oído, hombro y cadera en línea"],["🤱","El bebé va al pecho"]]]
+A demanda quiere decir según las señales de hambre del bebé. ~ A demanda: según señales de hambre ~ Conarem 2026
+Cuerpo pegado, nariz al pezón, y oído, hombro y cadera en la misma línea. ~ Oído, hombro y cadera alineados ~ FCM-UNA 2023
+Buen agarre: la boca bien abierta. ~ Buen agarre: boca bien abierta ~ Conarem Sub 2025
+¿Cómo sé que alcanza? Gana de veinte a treinta gramos por día después del décimo día. ~ Mejor indicador: gana 20–30 g/día ~ Conarem Sub 2026
+== Cómo funciona | ["steps",["El bebé succiona","Prolactina: produce la leche","Oxitocina: la hace salir","Mama llena: se frena la producción"]]
+El principal estímulo es la succión, o la extracción. Cuanto más mama, más leche hay. ~ Estímulo principal: succión o extracción ~ Conarem 2026
+Prolactina produce. Oxitocina expulsa. ~ Prolactina: produce · Oxitocina: salida ~ FCM-UNA 2025
+== Cómo empezar | ["steps",["Una vez al día, 1–2 cucharadas","Puré en el centro de la lengua","Carne desde el principio, con puré","Agua desde que empieza a comer"]]
+Se empieza una vez al día, con una o dos cucharadas. ~ Al inicio: una vez al día ~ Conarem 2026
+El puré va al centro de la lengua, así no lo escupe. ~ En el centro de la lengua ~ Conarem 2026
+Y desde ese momento, agua. ~ Agua: desde la alimentación complementaria ~ Conarem 2023
+== Después del año | ["cards",[["🎲","Conducta errática"],["🥛","2–2½ tazas de lácteos, de 2 a 8 años"],["🍽️","3 comidas y 2 meriendas"],["🍼","Fuera el biberón: 12–15 meses"]]]
+En el segundo año come de forma errática: un día todo, otro día nada. ~ Segundo año: conducta errática ~ FCM-UNA 2021
+De dos a ocho años, dos a dos tazas y media de lácteos por día. ~ Lácteos 2–8 años: 2–2½ tazas ~ Conarem 2026
+Verduras de todos los colores, y sin pantallas en la mesa. ~ Verduras cocidas de todos los colores ~ Conarem 2026
+== Lo que tomaron: lactancia materna | ["anios", [2026]]
+Lactancia materna: la lactancia a demanda o guiada por el bebé es aquella en la cual el recién nacido se alimenta según las señales de hambre. ~ Lo tomaron en el examen ~ Conarem 2026
+La succión del recién nacido estimula las terminaciones nerviosas del pezón y la areola, enviando la orden al cerebro de la madre, que responde liberando las hormonas prolactina y oxitocina. ~ Lo tomaron en el examen ~ FCM-UNA 2023
+Cuanto más mama el bebé (o cuanto más se extrae la leche la madre) estas hormonas se liberan en mayor cantidad y hay mayor producción de leche. ~ Lo tomaron en el examen ~ Conarem 2026
+La extracción de la leche materna se recomienda para estimular la bajada de leche en los primeros días tras el parto, para el confort de la mama, para mantener o aumentar la producción de la leche, también en caso de internación del recién nacido que no pueda ser amamantado.
+== Lo que tomaron: alimentación complementaria | ["anios", [2023, 2026]]
+Alimentación complementaria: la alimentación complementaria es necesaria a partir del sexto mes del bebé porque la leche materna sola ya no aporta la totalidad de los nutrientes necesarios. ~ Lo tomaron en el examen ~ FCM-UNA 2024, FCM-UNA 2025
+En la primera semana en la que se comienza a alimentarlos, el puré debe ser colocado en el centro de la lengua, para que el bebé no lo escupa, porque saca la lengua instintivamente, como lo hace para succionar. ~ Lo tomaron en el examen ~ Conarem 2026
+Se debe administrar agua al bebé desde el momento que recibe la alimentación complementaria y ofrecer mayor cantidad en épocas muy calurosas. ~ Lo tomaron en el examen ~ Conarem 2023
+Al inicio, es común que la niña o el niño rechace algunos alimentos porque tienen texturas y sabores diferentes a lo que consumen, lo cual se conoce como “neofobia”. ~ Lo tomaron en el examen ~ FCM-UNA 2022
+== Lo que tomaron: alimentación de niños pequeños y preescolares | ["anios", [2026]]
+Alimentación de niños pequeños y preescolares: la conducta alimentaria es errática, los niños consumen una variedad limitada de alimentos y con frecuencia solo les gusta un alimento concreto durante un periodo de tiempo y después lo rechazan. ~ Lo tomaron en el examen ~ FCM-UNA 2021
+En el segundo año de vida, la autoalimentación se convierte en una norma y permite que el niño limite su ingesta.
+Se debe ofrecer verduras cocinadas de todos los colores en las comidas (espinaca, acelga, zanahoria, zapallo, zapallito, tomate, cebolla, locote y otras). ~ Lo tomaron en el examen ~ Conarem 2026
+Las cantidades diarias recomendadas de productos lácteos en niños de 2 a 8 años es de 2 a 2 ½ tazas. ~ Lo tomaron en el examen ~ Conarem 2026
+== Lo que tomaron: composición del calostro | ["anios", [2025]]
+Composición del calostro: el calostro o primera leche dura los primeros cinco días post parto y se caracteriza por ser espeso amarillento. ~ Lo tomaron en el examen ~ FCM-UNA 2024
+Se produce en poca cantidad (2 a 20 mL por día), lo que se ajusta al tamaño del estómago del bebé.
+El calostro facilita el tránsito intestinal en el recién nacido ayudando a eliminar el meconio. ~ Lo tomaron en el examen ~ FCM-UNA 2024, Conarem 2025
+Luego cambian las características del calostro a leche de transición, entre los 5 a 10 días, y posteriormente a leche madura.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2026.", "La lactancia a demanda o guiada por el bebé es aquella en la cual el bebé se alimenta:"]]
+La respuesta es: Según las señales de hambre del recién nacido. ~ Según las señales de hambre del recién nacido ~ Conarem 2026
+El cursillo lo explica así. La lactancia a demanda o guiada por el bebé es aquella en la cual el recién nacido se alimenta según las señales de hambre.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2026.", "Indique las cantidades recomendadas de leche en niños de 2 a 8 años:"]]
+La respuesta es: 2-2½ tazas. ~ 2-2½ tazas ~ Conarem 2026
+El cursillo lo explica así. Las cantidades diarias recomendadas de productos lácteos en niños de 2 a 8 años es de 2 a 2 ½ tazas.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2025.", "RN de término sano, con 50 horas de vida, alimentado con lactancia materna exclusiva, sin signos de hemólisis y bilirrubinemia total de 14 mg/dl. Consigne la medida terapéutica más adecuada:"]]
+La respuesta es: Lactancia materna exclusiva, 8-10 tomas al día. ~ Lactancia materna exclusiva, 8-10 tomas al día ~ Conarem 2025
+El cursillo lo explica así. Se recomienda que los lactantes sean alimentados exclusivamente con leche materna durante 6 meses, y continuar tras la introducción de la alimentación complementaria durante 1 año o más.
+
+# 👶 | Recién nacido sano normal
+== De qué hablamos | ["steps", ["Qué preguntan más", "Colores de la piel", "Granitos que no preocupan", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Recién nacido sano normal, de Pediatría. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+== Qué preguntan más | ["steps", ["Piel", "Cráneo", "Recién nacido sano normal", "Valoración del RN según su edad gestacional (EG)", "Corazón"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Piel
+== Colores de la piel | ["baby",{"k":"acro","l":[["acrocianosis",70,60,122,112],["cuerpo rosado",330,190,236,150]]}]
+Manos y pies azules con el cuerpo rosado es acrocianosis: es circulación periférica lenta, no te asustes. ~ Acrocianosis: inestabilidad vasomotora, común
+Con el frío, la piel se pone moteada: cutis marmorata. Es normal. ~ Moteado por frío: normal ~ Conarem 2025
+Mitad roja y mitad pálida es el arlequín: raro, pasajero e inofensivo. ~ Arlequín: transitorio e inocuo
+En el prematuro extremo la piel es gelatinosa y translúcida. ~ Piel gelatinosa y translúcida: prematuro extremo ~ Conarem 2024
+== Granitos que no preocupan | ["cards",[["🔴","Eritema tóxico: eosinófilos, 50 % de los de término"],["⚪","Milia: queratina retenida"],["🦷","Perlas de Epstein: milia en la boca"],["🟤","Melanosis pustulosa: neutrófilos"]]]
+El eritema tóxico asusta por el nombre, pero es benigno. Aparece en los primeros tres días y se va solo en una semana. ~ Eritema tóxico: benigno, autolimitado, eosinófilos
+La trampa: no es infeccioso. ~ No es de causa infecciosa ~ FCM-UNA 2022 y Conarem 2026
+La melanosis pustulosa tiene neutrófilos, y la milia es queratina retenida. ~ Melanosis pustulosa: neutrófilos · Milia: queratina
+== Fontanelas | ["skull","font"]
+Palpá las suturas y las dos fontanelas. La anterior mide unos veinte milímetros, más o menos diez. ~ Fontanela anterior: 20 ± 10 mm
+Si es muy grande: acondroplasia, hidrocefalia, rubéola congénita, raquitismo, osteogénesis imperfecta o trisomías. ~ Grande: acondroplasia, hidrocefalia, rubéola, trisomías ~ Conarem 2020
+Si es muy chica: microcefalia, craneosinostosis o hipertiroidismo congénito. ~ Chica: microcefalia, craneosinostosis, hipertiroidismo
+Y una tercera fontanela sugiere trisomía veintiuno. ~ Tercera fontanela: trisomía 21
+== Los reflejos | ["cards",[["👄","Búsqueda: gira y abre la boca"],["✊","Prensión: cierra la mano"],["🤺","Tónico cervical: esgrimista"],["👁️","Glabelar: parpadea"],["🍼","Succión"],["🦶","Marcha automática"]]]
+Estos reflejos son normales en el recién nacido. El glabelar también: que esté presente no es signo de daño. ~ Glabelar presente: normal ~ Conarem 2025
+La succión ya es fuerte y coordinada con la deglución desde las treinta y cuatro semanas. ~ Succión sincronizada: 34 semanas ~ FCM-UNA 2026
+== Lo que tomaron: piel | ["anios", [2024, 2026]]
+Piel: el moteado se observa en la cutis marmorata, que se caracteriza por el moteado reticular del tronco y las extremidades y se asocia a la hipotermia.
+La palidez puede ser debida a asfixia, anemia, shock o edema.
+La piel de los recién nacidos prematuros es fina y delicada y suele ser de un color rojo oscuro, en los prematuros extremos la piel es casi gelatinosa y translúcida. ~ Lo tomaron en el examen ~ Conarem 2024
+Es una erupción benigna, autolimitada, evanescente y presente en alrededor del 50% de los recién nacidos a término, los lactantes pretérmino se ven menos afectados. ~ Lo tomaron en el examen ~ FCM-UNA 2022, Conarem 2026
+== Lo que tomaron: cráneo | ["anios", [2020]]
+Cráneo: se debe valorar el perímetro cefálico en una gráfica de crecimiento para identificar una cabeza excesivamente pequeña (microcefalia) o excesivamente grande (macrocefalia).
+La fusión prematura de las suturas (sinostosis craneal) provoca un reborde duro inamovible sobre la sutura y un cráneo con forma anómala.
+La persistencia de unas fontanelas anterior (20 ± 10 mm) y posterior excesivamente grandes se ha relacionado con distintos trastornos como acondroplasia, rubéola congénita, hidrocefalia, crecimiento intrauterino retardado, osteogénesis imperfecta, prematuridad, trisomías 13, 18 y 21, raquitismo. ~ Lo tomaron en el examen ~ Conarem 2020
+La hemorragia subgaleal (especialmente asociada a un trastorno hemorrágico) requiere un reconocimiento rápido porque una hemorragia extensa puede provocar un shock hipovolémico.
+== Lo que tomaron: recién nacido sano normal | ["steps", ["Recién nacido sano normal"]]
+Recién nacido sano normal: el meconio (las primeras heces negras y espesas del lactante) suele expulsarse en las primeras 12 horas tras el nacimiento; el 99% de los niños nacidos a término y el 95% de los prematuros expulsan meconio en las 48 horas siguientes al nacimiento.
+La exploración física suele ser suficiente para el diagnóstico del ano imperforado si la abertura anal está ausente o en una posición ectópica.
+En las niñas con ano imperforado se debe comprobar que los orificios de la uretra y de la vagina están separados.
+== Lo que tomaron: corazón | ["anios", [2020]]
+Corazón: La auscultación es la principal técnica de examen para la evaluación cardiaca.
+Los niños prematuros suelen tener una frecuencia cardiaca en reposo mayor, de hasta 160 lpm. ~ Lo tomaron en el examen ~ Conarem 2020
+Los soplos transitorios suelen indicar el cierre del conducto arterioso.
+Los niños con una SatO2 <95% deberían derivarse para su evaluación y realización de un ecocardiograma.
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2024.", "Usted está evaluando a un recién nacido en la sala de partos y se percata que su piel es casi gelatinosa y translúcida; esto se debe a que:"]]
+La respuesta es: El recién nacido es prematuro extremo. ~ El recién nacido es prematuro extremo ~ Conarem 2024
+El cursillo lo explica así. La piel de los recién nacidos prematuros es fina y delicada y suele ser de un color rojo oscuro, en los prematuros extremos la piel es casi gelatinosa y translúcida.
+
+# 💙 | Cardiopatías congénitas no cianóticas
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "CIA", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Cardiopatías congénitas no cianóticas, de Pediatría. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+Para ubicarnos, esto dice el cursillo. Cardiopatías congénitas no cianóticas: las cardiopatías más frecuentes son aquellas que producen una sobrecarga de volumen, y dentro de ellas, las más frecuentes son los cortocircuitos de izquierda a derecha.
+== Cuándo salió | ["anios", [2018, 2020, 2021, 2022, 2023, 2025]]
+De los últimos nueve años salió en 6: 2018, 2020, 2021, 2022, 2023 y 2025. ~ 6 de 9 años
+Y antes también lo habían tomado en 2011 y 2017. ~ Antes: 2011 y 2017
+En tu banco hay 14 preguntas de la CONAREM sobre este tema. ~ 14 preguntas para practicar
+== Qué preguntan más | ["steps", ["Cardiopatías congénitas no cianóticas", "Defecto tipo ostium secundum", "Conducto arterioso persistente", "Comunicación interauricular", "Estenosis de la válvula pulmonar con tabique interventricula"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Cardiopatías congénitas no cianóticas
+== CIA | ["cong","cia"]
+En la comunicación interauricular, el segundo ruido se escucha desdoblado, y siempre igual al respirar. ~ R2 desdoblado fijo
+La de la fosa oval se llama ostium secundum. ~ Ostium secundum ~ Conarem 2021
+Suele no dar síntomas en la infancia, y se descubre de adulto. ~ Asintomática en la infancia
+En el niño con síndrome de Down, la cardiopatía típica es el canal auriculoventricular. ~ Down: canal AV
+== Ductus | ["cong","cap"]
+Soplo continuo, como una máquina, y pulsos saltones. ~ Soplo en maquinaria, pulso saltón
+Es la del prematuro, y de la rubéola. ~ Prematuro; rubéola ~ Conarem 2022
+En el prematuro se cierra con ibuprofeno, indometacina o paracetamol. En el de término no funciona. ~ Prematuro: ibuprofeno/indometacina
+== Las dos familias | ["scale",[["bad","Poco flujo al pulmón","Fallot, atresia tricuspídea o pulmonar, Ebstein"],["bad","Mucho flujo","transposición, tronco, retorno anómalo"]]]
+Mirá la placa: ¿pulmones negros o blancos? ~ Rx: flujo bajo o alto
+La comunicación interauricular no pone azul al niño. ~ CIA seno venoso: no cianótica ~ Conarem 2025
+Si está azul pero el pulmón tiene mucha sangre, pensá en la transposición de los grandes vasos. ~ TGA: hiperflujo ~ Conarem 2020
+== Tratar | ["scale",[["ok","Hipovolémico o séptico","20 ml/kg y reevaluar"],["bad","Cardiogénico","5–10 ml/kg despacio + inotrópico"],["warn","Séptico","antibiótico en 1 hora; adrenalina o noradrenalina"]]]
+Si aparece hígado grande, pará: el corazón no puede. ~ Hígado que crece: frenar líquidos
+Con corazón enfermo, cinco a diez por kilo. ~ Cardiogénico: 5–10 ml/kg ~ Conarem 2020
+Si en pocos minutos no conseguís una vena, ponés una aguja intraósea. ~ Intraósea
+La hipovolemia no es causa de cardiogénico. ~ Cardiogénico: no hipovolemia ~ Conarem Sub 2024
+== Lo que tomaron: cardiopatías congénitas no cianóticas | ["anios", [2020, 2025, 2026]]
+Cardiopatías congénitas no cianóticas: se clasifica en función de la fisiopatología y pueden ser cardiopatías congénitas cianóticas con flujo sanguíneo reducido o con flujo sanguíneo aumentado.
+Entre las cardiopatías frecuentes de este grupo se incluyen la atresia tricuspídea, la tetralogía de Fallot, la tetralogía de Fallot con atresia pulmonar, la atresia pulmonar con tabique íntegro y varias formas de ventrículo único con estenosis pulmonar. ~ Lo tomaron en el examen ~ Conarem 2025
+Entre las cardiopatías de este grupo se encuentran la transposición de grandes arterias, el retorno venoso pulmonar anómalo total y el tronco arterial. ~ Lo tomaron en el examen ~ Conarem 2020
+En un recién nacido con sospecha de cardiopatía congénita cianótica, si la ecocardiografía no está disponible de forma inmediata, debe iniciarse una perfusión de prostaglandina E ante la posibilidad de una cardiopatía ductus-dependiente, sin retrasar el tratamiento. ~ Lo tomaron en el examen ~ Conarem 2026
+== Lo que tomaron: defecto tipo ostium secundum | ["anios", [2021]]
+Defecto tipo ostium secundum: el defecto está localizado en la región de la fosa oval, son la forma más frecuente de CIA y se asocian a válvulas AV estructuralmente normales. ~ Son la forma más frecuente de CIA y se asocian a válvulas AV estructuralmente normales ~ Conarem 2021
+Los niños con CIA de este tipo suelen estar asintomáticos y la cardiopatía suele descubrirse de forma fortuita.
+En la mayoría de los casos de CIA el signo característico es que el segundo ruido se encuentra ampliamente desdoblado y fijo en su desdoblamiento durante todas las fases de la respiración.
+Si se debe realizar el cierre de la CIA, el momento para llevar a cabo la cirugía suele ser tras el primer año de vida y antes de iniciar el periodo escolar.
+== Lo que tomaron: conducto arterioso persistente | ["anios", [2022]]
+Conducto arterioso persistente: el cierre funcional del ductus suele ocurrir tiempo después del nacimiento, pero si permanece permeable la sangre aórtica se desvía de izquierda a derecha hacia la arteria pulmonar.
+El CAP afecta al doble de mujeres que de hombres.
+Los CAP pequeños no suelen causar ningún síntoma, los grandes producen IC similar a la que se aprecia en niños con CIV grandes.
+El soplo sistólico continuo clásico del CAP se describe como un ruido de maquinaria.
+== Lo que tomaron: comunicación interauricular | ["steps", ["Comunicación interauricular"]]
+Comunicación interauricular: pueden producirse en cualquier parte del tabique interauricular (ostium secundum, ostium primum o seno venoso).
+La mayoría de los casos de CIA son esporádicos.
+En lactantes, la presencia de un foramen oval permeable (FOP) aislado con incompetencia de su mecanismo valvular es un hallazgo ecocardiográfico frecuente.
+No suele tener importancia hemodinámica y no se considera una CIA.
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2021.", "Las comunicaciones interauriculares (CIA) pueden producirse en cualquier parte del tabique interauricular. Cuando están localizadas en la región de la fosa oval se denominan ostium:"]]
+La respuesta es: Secundum. ~ Secundum ~ Conarem 2021
+El cursillo lo explica así. Comunicación interauricular: pueden producirse en cualquier parte del tabique interauricular (ostium secundum, ostium primum o seno venoso).
+
+# 🔴 | Enfermedades exantemáticas
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Las clásicas", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Enfermedades exantemáticas, de Pediatría. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+Para ubicarnos, esto dice el cursillo. Sarampión: se caracteriza por fiebre alta, enantema, tos, coriza, conjuntivitis y un exantema marcado.
+== Cuándo salió | ["anios", [2018, 2019, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 6: 2018, 2019, 2023, 2024, 2025 y 2026. ~ 6 de 9 años
+Y antes también lo habían tomado en 2017. ~ Antes: 2017
+En tu banco hay 11 preguntas de la CONAREM sobre este tema. ~ 11 preguntas para practicar
+== Qué preguntan más | ["steps", ["Sarampión", "Escarlatina", "Virus de Epstein-Barr (VEB)", "Roséola (sexta enfermedad o exantema súbito)"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Sarampión
+== Las clásicas | ["scale",[["bad","Sarampión","tos, ojos, Koplik; baja de la cara"],["ok","Rubéola","leve, ganglios de la nuca"],["warn","Escarlatina","lija, pliegues, se pela"],["ok","Quinta","cachetada; parvovirus"],["ok","Sexta","fiebre 3 días, después manchas"]]]
+Sarampión: tos, mocos y ojos rojos, tres C, y después brota desde la cara. ~ Sarampión: 3 C + Koplik
+Quinta: cachetada roja y encaje en los brazos. ~ Eritema infeccioso: parvovirus B19
+En la sexta enfermedad, las manchas aparecen justo cuando baja la fiebre. ~ Súbito: HHV-6 ~ Conarem 2018
+== Lo que tomaron: sarampión | ["steps", ["El tratamiento del sarampión consiste en medidas sintomáticas", "La vacunación es la estrategia de prevención más eficaz y segura"]]
+Sarampión: el enantema (manchas de Koplik) es el signo patognomónico del sarampión, debuta como unas lesiones rojizas individuales con unos puntos de color blanco azulado en el centro, en la cara interna de las mejillas, a la altura de los premolares. ~ Lo tomaron en el examen ~ FCM-UNA 2021
+El exantema se desvanece en unos 7 días siguiendo la misma progresión de su inicio, dejando una fina descamación cutánea. ~ Lo tomaron en el examen ~ Conarem Sub 2025
+Se debe obtener confirmación serológica mediante la identificación de anticuerpos IgM; el aislamiento del virus a partir de la sangre, de la orina o de secreciones respiratorias puede llevarse a cabo mediante cultivo o mediante la reacción en cadena de la polimerasa. ~ Lo tomaron en el examen ~ Conarem 2023
+La neumonía es la causa más frecuente de fallecimiento por sarampión.
+== Lo que tomaron: Escarlatina | ["steps", ["Escarlatina"]]
+Escarlatina: es una faringitis asociada a un exantema característico causada por estreptococos del grupo A (EGA) productor de exotoxina pirogénica.
+Se trata de una erupción difusa eritematosa, papular, que produce una coloración roja intensa de la piel, que se blanquea a la presión.
+Es más intensa a lo largo del pliegue del codo, las axilas y las ingles (líneas de Pastia). ~ Lo tomaron en el examen ~ Conarem Sub 2024
+La lengua suele estar recubierta y las papilas hinchadas.
+== Lo que tomaron: virus de Epstein-Barr (VEB) | ["anios", [2019]]
+Virus de Epstein-Barr (VEB): la mononucleosis infecciosa es el síndrome clínico mejor conocido de los causados por el VEB. Se transmite a través de las secreciones orales.
+La primoinfección en los adolescentes y adultos se manifiesta en el 30-50% de los casos por la tríada clásica de astenia, faringitis y linfadenopatías generalizadas.
+El periodo de incubación en los adolescentes es de 30-50 días. ~ Lo tomaron en el examen ~ Conarem 2019
+La exploración física se caracteriza por adenopatías generalizadas (90%), esplenomegalia (50%) y hepatomegalia (10%).
+== Lo que tomaron: Roséola (sexta enfermedad o exantema súbito) | ["anios", [2018]]
+Roséola (sexta enfermedad o exantema súbito): se caracteriza por la aparición brusca de fiebre alta, que puede acompañarse de irritabilidad.
+Los signos asociados son escasos, pero pueden consistir en congestión leve de la faringe, la conjuntiva palpebral o el tímpano, y en un aumento de tamaño de los ganglios suboccipitales.
+La duración media de la enfermedad debida a primoinfección por el VHH-6B es de 6 días, y el 15% de los niños presenta fiebre durante 6 días o más. a roséola suele ser una enfermedad benigna autolimitada, su diagnóstico permite descartar otros trastornos más graves que causan fiebre y exantema.
+Una historia de 3 días de fiebre alta en un lactante de 10 meses sin datos de toxemia, con exantema maculopapular en el tronco que se blanquea por presión, sugiere su diagnóstico. ~ Lo tomaron en el examen ~ Conarem 2018
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2019.", "Cuál es el periodo de incubación de la mononucleosis infecciosa en adolescentes?"]]
+La respuesta es: 30-50 días. ~ 30-50 días ~ Conarem 2019
+El cursillo lo explica así. El periodo de incubación en los adolescentes es de 30-50 días.
+
+# 🥕 | Déficits y exceso de micronutrientes
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Dar y no pasarse", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Déficits y exceso de micronutrientes, de Pediatría. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+Para ubicarnos, esto dice el cursillo. Déficit: Los signos más característicos y específicos son las lesiones oculares.
+== Cuándo salió | ["anios", [2018, 2019, 2020, 2023, 2024, 2025]]
+De los últimos nueve años salió en 6: 2018, 2019, 2020, 2023, 2024 y 2025. ~ 6 de 9 años
+Y antes también lo habían tomado en 2017. ~ Antes: 2017
+En tu banco hay 10 preguntas de la CONAREM sobre este tema. ~ 10 preguntas para practicar
+== Qué preguntan más | ["steps", ["Zinc", "Biotina (B )", "Déficit de micronutrientes minerales", "Vitamina A", "Vitamina D"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Zinc
+== Dar y no pasarse | ["scale",[["ok","Menor de 1 año","400 UI por día"],["warn","Leche materna","trae poca"],["bad","Exceso","calcio alto: vómitos, poliuria, cálculos"]]]
+Todo bebé con pecho necesita gotas de vitamina D. ~ 400 UI/día en <1 año ~ Conarem Sub 2025
+El joven del gimnasio con suplementos y calcio alto: exceso de vitamina D. ~ Hipercalcemia: exceso de D ~ Conarem Sub 2023
+== Vitamina A | ["time",[["Primero","ve mal de noche"],["Después","ojo seco, manchas de Bitot"],["Al final","úlcera y ceguera"]]]
+Es la primera causa de ceguera infantil evitable. ~ 1.ª causa de ceguera prevenible
+Manchas de Bitot: como espuma blanca en la conjuntiva. ~ Bitot: placas espumosas
+La forma que trabaja en la célula es el ácido retinoico. ~ Forma más activa: ácido retinoico ~ Conarem 2019
+Mucha también es mala: fontanela abombada y dolor de cabeza. ~ Exceso: seudotumor cerebral
+== Zinc y yodo | ["scale",[["warn","Zinc","no crece, dermatitis en boca y ano, diarrea"],["bad","Yodo","1.ª causa evitable de daño cognitivo"]]]
+El zinc hace falta para crecer y para que funcionen cientos de enzimas. ~ Zinc: crecimiento lineal, enzimas ~ Conarem 2023 y 2024
+El yodo y el hierro son los que protegen el desarrollo del cerebro. ~ Yodo y hierro: potencial cognitivo ~ Conarem 2018
+== Vitamina C | ["cards",[["🦷","Encías hinchadas y violetas"],["🦵","Le duele que lo alcen"],["🩹","No cicatriza"],["🍊","Cítricos, guayaba"]]]
+Sin vitamina C no hay buen colágeno: escorbuto. ~ Escorbuto: encías, dolor de piernas, rosario
+Ayuda a absorber el hierro. Dalos juntos. ~ Mejora la absorción de hierro
+El rosario del escorbuto es puntiagudo y duele. El del raquitismo es redondo y no duele. ~ Rosario: escorbuto doloroso · raquitismo indoloro
+== Lo que tomaron: zinc | ["anios", [2023, 2024]]
+Zinc: es esencial para el crecimiento adecuado y un importante catalizador de 100 enzimas específicas.
+Se encuentra en carnes, mariscos, legumbres, cereales enriquecidos y cereales integrales.
+El déficit de zinc puede asociarse a retraso o alteración del crecimiento lineal. ~ Lo tomaron en el examen ~ Conarem 2023 y 2024
+La deficiencia crónica de zinc se asocia a enanismo, hipogonadismo, dermatitis e inmunodeficiencia de linfocitos T. Los suplementos de zinc interfieren con la absorción de hierro y viceversa, por tanto, si se utilizan suplementos, las dosis deberían ser escalonadas.
+== Lo que tomaron: biotina (B ) | ["anios", [2020]]
+Biotina (B ): los signos de deficiencia de biotina se han descrito en personas que consumen gran cantidad de clara de huevo no cocinada durante largos periodos de tiempo. ~ Lo tomaron en el examen ~ Conarem 2020
+La clínica asociada a la deficiencia incluye dermatitis escamosa, conjuntivitis, cabello fino y alopecia.
+La deficiencia de biotina puede ser tratada con 1 a 10 mg de biotina VO.
+== Lo que tomaron: déficit de micronutrientes minerales | ["anios", [2018]]
+Déficit de micronutrientes minerales: salvo la deficiencia de hierro, la deficiencia de los demás oligoelementos es infrecuente en países desarrollados, aunque algunas de estas deficiencias tienen importancia como problemas de salud pública en algunos países en vías de desarrollo (yodo, zinc, selenio).
+El encéfalo en desarrollo tiene un riesgo especial de sufrir daños por determinadas deficiencias (hierro, yodo). ~ Lo tomaron en el examen ~ Conarem 2018
+== Lo que tomaron: vitamina A | ["anios", [2019]]
+Vitamina A: es un micronutriente liposoluble que no puede ser sintetizado, por lo que debe proceder obligatoriamente de la dieta.
+El término vitamina A se usa para denominar un grupo de compuestos que poseen la actividad biológica del retinol trans.
+El ácido retinoico trans es la forma requerida para la diferenciación celular y la regulación de la transcripción genética y es la forma con mayor actividad biológica de la vitamina A. ~ Lo tomaron en el examen ~ Conarem 2019
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2020.", "Los niños que consumen gran cantidad de clara de huevo no cocinada durante largos periodos de tiempo pueden presentar signos de deficiencia de:"]]
+La respuesta es: Biotina. ~ Biotina ~ Conarem 2020
+El cursillo lo explica así. Biotina (B ): los signos de deficiencia de biotina se han descrito en personas que consumen gran cantidad de clara de huevo no cocinada durante largos periodos de tiempo.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2018.", "Indique los micronutrientes cuyo déficit produce pérdida de potencial cognitivo:"]]
+La respuesta es: Yodo y hierro. ~ Yodo y hierro ~ Conarem 2018
+El cursillo lo explica así. Déficit de micronutrientes minerales: salvo la deficiencia de hierro, la deficiencia de los demás oligoelementos es infrecuente en países desarrollados, aunque algunas de estas deficiencias tienen importancia como problemas de salud pública en algunos países en vías de desarrollo (yodo, zinc, selenio).
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2017.", "La muerte por deficiencia de tiamina suele ser secundaria a:"]]
+La respuesta es: Afectación cardiaca. ~ Afectación cardiaca ~ Conarem 2017
+El cursillo lo explica así. La muerte en la deficiencia de tiamina suele ser secundaria a la afectación cardiaca.
+Con esto cerramos lo que más sale en Pediatría. ¡Muy bien!
