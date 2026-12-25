@@ -1,0 +1,222 @@
+// Semana 18. Mismo formato que s1.txt
+# R | Resumen de la Semana 18
+== Semana 18: respirar, convulsionar y latir | ["cong","normal"]
+¡Hola! Hoy toca Pediatría: asma, cefalea, convulsiones, hormonas y corazón.
+Vamos con lo que más toman. ~ Pediatría: asma, neuro, endocrino, cardio
+== Asma | ["flow","rev"]
+La tos que vuelve en el niño casi siempre es hiperreactividad bronquial. ~ Tos recurrente: hiperreactividad bronquial ~ Conarem 2022 y Sub 2024
+Síntomas todos los días: persistente moderada. ~ Diarios: persistente moderada ~ Conarem 2018
+== Neuro | ["scale",[["ok","Febril simple","menos de 15 minutos, una sola"],["bad","Estado epiléptico","más de 5 minutos"],["bad","Cefalea + HTA + pulso lento","presión en el cerebro"]]]
+Simple dura menos de quince minutos. ~ Febril simple: <15 min ~ Conarem 2024
+Más de cinco minutos: se trata como estado epiléptico. ~ >5 min ~ FCM-UNA 2026
+Lo que obliga a pedir imagen en una cefalea es el examen anormal. ~ Examen neurológico anormal ~ Conarem 2018 y 2020
+== Diabetes | ["cards",[["💧","Orina mucho, toma mucho"],["🍎","Aliento a manzana"],["🧠","Edema cerebral: lo temido"]]]
+Lo más temido de la cetoacidosis en el niño es el edema cerebral. ~ CAD: edema cerebral ~ Conarem 2025
+== Corazón | ["cong","fallot"]
+Azul y no mejora con oxígeno: prostaglandina ya. ~ Cianosis que no responde a O₂: PGE1 ~ Conarem Sub 2023
+Cianótica con mucho flujo al pulmón: transposición. ~ Hiperflujo + cianosis: TGA ~ Conarem 2020
+En prematuros, el ductus. ~ Prematuro: ductus ~ Conarem 2022
+== ¡Listo! | ["cards",[["🫀","10 clases cortas"],["🐾","Un tema a la vez"]]]
+Ese fue el resumen. Elegí una clase y la vemos despacio.
+
+# 🌬️ | Asma en el niño
+== Qué sibila y qué es asma | ["scale",[["warn","Con cada resfrío y nada más","sibilante transitorio"],["bad","También sin resfrío, eccema, mamá asmática","asma"]]]
+No todo niño que silba es asmático. ~ Sibilancias ≠ asma
+Los predictores: padre asmático, eccema, sensibilización, y silbar sin resfrío. ~ Predice asma: padres, atopia, sibilancias sin resfrío
+Una bronquiolitis leve de ambulatorio no cuenta como factor. ~ Bronquiolitis leve: no es factor ~ Conarem 2022
+Tos seca y sibilancias espiratorias que van y vienen, peor de noche. ~ Tos seca + sibilancias intermitentes ~ FCM-UNA 2021
+== Cuánto tiene | ["scale",[["ok","Intermitente","hasta 2 días por semana"],["warn","Leve","más de 2, no todos"],["warn","Moderada","todos los días; FEV1 60–80 %"],["bad","Grave","todo el día; <60 %"]]]
+Contá los días por semana con síntomas. ~ Clasificar por días con síntomas
+Diario, con algo de limitación: moderada. ~ Diario: persistente moderada ~ Conarem 2018
+== Tratar | ["steps",["Rescate: salbutamol","Persistente: corticoide inhalado","No alcanza: subir o sumar LABA","Grave y alérgico: omalizumab","Siempre con aerocámara"]]
+Toda persistente lleva corticoide inhalado. ~ Persistente: CI, el más eficaz
+Antes de subir, revisá la técnica, si lo usa y si alguien fuma en casa. ~ Técnica, adherencia, humo
+El corticoide inhalado quita como un centímetro de talla. El asma mal controlada quita más. ~ CI: ≈1 cm de talla final
+== La crisis | ["scale",[["warn","Moderada","habla en frases, SpO₂ 90–95"],["bad","Grave","palabras, usa músculos, <90"],["bad","Tórax silencioso","casi no entra aire: por parar"]]]
+Salbutamol cada veinte minutos en la primera hora, oxígeno y corticoide. ~ Salbutamol c/20 min + O₂ + prednisolona
+Si no silba más pero está peor, no mejoró: no entra aire. ~ Tórax silente: paro inminente
+Sulfato de magnesio en la que no cede. ~ Refractaria: magnesio IV
+== Caso | ["caso",["🫁","Niño de 7 años en crisis hace 6 horas. Estaba en 60 respiraciones, ahora 24. Somnoliento, PaCO₂ 48.","¿Está mejorando?"]]
+Al revés. Se está cansando. ~ Agotamiento respiratorio
+En una crisis, el dióxido de carbono tiene que estar bajo. Normal o alto es alarma. ~ PaCO₂ normal o alta en crisis: grave
+Terapia intensiva: magnesio, adrenalina o salbutamol en vena, y preparar el tubo. ~ UTI + magnesio + ventilación
+
+# 🤕 | Cefalea
+== Migraña o tensional | ["scale",[["warn","Migraña","late, los dos lados en el niño, náusea, 2 h; familia"],["ok","Tensional","aprieta, no impide jugar"]]]
+En el niño la migraña es más corta y bilateral, en la frente. ~ Migraña infantil: breve y bifrontal
+Se calma durmiendo, y casi siempre la mamá la tiene. ~ Mejora con el sueño; 90 % antecedente familiar
+Ibuprofeno temprano, y dormir y comer a horario. ~ Ibuprofeno precoz + hábitos
+Si es más de una por semana, preventivo. ~ >1 por semana: profilaxis
+== Las alarmas | ["cards",[["🌙","Lo despierta"],["🤮","Vómito a la mañana"],["🧠","Examen anormal"],["👶","Menos de 6 años"],["😤","Con la tos"],["📈","Cada vez peor"]]]
+El dato clave es el examen neurológico anormal. ~ Examen anormal: neuroimagen ~ Conarem 2018 y 2020
+Si lo despierta o vomita a la mañana, también. ~ Despierta, vómito matinal: RM
+El estudio es la resonancia. En urgencia, tomografía. ~ Elección: RM
+== Cushing | ["cards",[["⬆️","Presión"],["⬇️","Pulso"],["🌬️","Respira raro"]]]
+Presión alta, pulso lento y respiración irregular: el cerebro no tiene lugar. ~ Tríada de Cushing: hipertensión endocraneana ~ Conarem 2026
+Cabecera a treinta grados, manitol o salino hipertónico, y neurocirugía. ~ 30°, manitol o salino 3 %, tomografía
+== Caso | ["caso",["👀","Chica de 15 años con sobrepeso, toma isotretinoína. Cefalea diaria, ve borroso, papilas hinchadas. Resonancia normal.","¿Qué es?"]]
+Papila hinchada con resonancia normal: hipertensión intracraneal idiopática. ~ Pseudotumor cerebri
+Disparan: sobrepeso, vitamina A, tetraciclinas. ~ Obesidad, vitamina A, tetraciclinas
+Punción: presión alta, líquido normal. Acetazolamida, y bajar de peso. ~ PL >25–28 cmH₂O; acetazolamida
+El riesgo es que se quede sin visión. ~ Riesgo: ceguera
+
+# 🔥 | Convulsión febril
+== Simple o compleja | ["scale",[["ok","Simple","menos de 15 min, todo el cuerpo, una en 24 h"],["warn","Compleja","más de 15, un lado, o se repite"]]]
+Entre seis meses y cinco años. Fuera de esa edad, no es febril. ~ 6–60 meses ~ Conarem 2018
+Simple: menos de quince minutos, generalizada y única. ~ Simple: <15 min ~ Conarem 2024
+== Qué se hace | ["steps",["Buscar de dónde viene la fiebre","Mirar si hay signos de meningitis","Menos de 6 meses: punción lumbar","Tranquilizar a los padres"]]
+Ya está jugando y tiene otitis: calmá a la familia, y explicá la alarma. ~ Informar y dar signos de alarma ~ Conarem 2025
+No lleva electro, ni tomografía, ni anticonvulsivante. ~ Simple: sin EEG, TC ni fármacos
+Si piden un electro, que sea pasadas dos semanas. Antes sale lento y no dice nada. ~ EEG: después de 2 semanas ~ Conarem 2021
+Los antitérmicos dan confort, pero no previenen otra crisis. ~ Antitérmicos: no previenen
+== Qué le decís a la mamá | ["cards",[["1 de 3","repite"],["1–2 %","tendrá epilepsia"],["🛏️","De costado, nada en la boca"],["⏱️","Más de 5 min: ambulancia"]]]
+Una de cada tres se repite. No daña el cerebro. ~ Recurre ≈30 %; no deja secuelas
+De costado, sin meterle nada en la boca, y mirar el reloj. ~ Lateral, no introducir objetos
+== Caso | ["caso",["🌡️","Bebé de 4 meses con fiebre de 39 y una convulsión de 3 minutos. Ahora parece bien.","¿Febril simple?"]]
+Tiene cuatro meses: está fuera de la edad. ~ <6 meses: no es febril simple
+A esa edad la meningitis no avisa con rigidez. Punción lumbar. ~ <6 meses: punción lumbar siempre
+Y antibiótico hasta tener el resultado. ~ Antibiótico empírico
+
+# ⚡ | Epilepsia y estado epiléptico
+== Los síndromes | ["scale",[["ok","Ausencias","5–8 años, segundos, mirada fija; etosuximida"],["bad","West","bebé, espasmos; ACTH o vigabatrina"],["bad","Lennox","varias crisis, retraso"],["warn","Janz","adolescente, sacudidas a la mañana; valproato"]]]
+Se queda colgado unos segundos, muchas veces por día: ausencias. ~ Ausencias: 3 Hz, etosuximida
+Si lo hacés soplar fuerte, aparece en el consultorio. ~ Se provoca con hiperventilación
+Mioclónica benigna del lactante: puede irse entre los tres y cinco años. ~ Remite a los 3–5 años ~ Conarem 2022
+Bebé que se dobla en salvas al despertar: West. Es urgente. ~ West: espasmos + hipsarritmia
+== El reloj del estado | ["time",[["0–5 min","aire, costado, glucemia"],["5 min","midazolam o diazepam"],["10 min","repetir la dosis"],["20 min","fenitoína, levetiracetam o valproato"],["40 min","anestesia"]]]
+Más de cinco minutos ya no va a parar sola. ~ Estado: >5 min ~ FCM-UNA 2026
+Benzodiacepina. Si no hay vena, midazolam en la nariz o el músculo. ~ Sin vía: midazolam IN o IM
+Siempre glucemia. ~ Medir glucosa
+Cuarenta y cinco minutos sin despertar entre crisis: estado convulsivo. ~ Estado convulsivo ~ Conarem 2022
+Lo primero siempre es la evaluación rápida y ordenada: aire, respiración, circulación. ~ ABC sistemático ~ Conarem 2025
+== Caso | ["caso",["🧒","Niño de 6 años. La maestra dice que se distrae: se queda fijo 10 segundos, parpadea, y sigue. 20 veces por día.","¿Déficit de atención?"]]
+El distraído vuelve si lo tocás. Éste no. ~ No responde al estímulo: ausencia
+Lo hacés soplar tres minutos, y aparece. ~ Hiperventilación: la reproduce
+Electro con punta onda de tres por segundo, y etosuximida. ~ Punta-onda 3 Hz → etosuximida
+Carbamazepina las empeora. ~ Carbamazepina: empeora ausencias
+
+# 🐢 | Hipotiroidismo
+== Congénito | ["cards",[["🟡","Amarillo que no se va"],["👅","Lengua grande"],["🎈","Hernia umbilical"],["💤","Dormilón, estreñido"],["🔘","Fontanela posterior abierta"]]]
+Nace casi normal, porque la hormona de la mamá lo cubre. ~ Asintomático al nacer
+Por eso se busca en todos con la prueba del talón. ~ Tamizaje neonatal
+La causa es que la glándula se formó mal. ~ Disgenesia tiroidea ~ Conarem 2019
+Levotiroxina antes de las dos semanas, y el cerebro se salva. ~ Tratar antes de los 14 días
+A los dos años el cerebro ya tiene el ochenta por ciento del tamaño adulto. ~ 2 años: ≈80 % del volumen ~ Conarem 2020
+== Adquirido | ["steps",["Hashimoto","Deja de crecer","Bocio firme","Piel seca, frío, sueño","Las notas siguen bien"]]
+Lo primero es que deja de crecer. ~ 1.er signo: frena el crecimiento
+Hashimoto: anticuerpos anti peroxidasa. ~ Anti-TPO +
+Down, Turner y diabetes tipo uno: controlar la tiroides cada año. ~ Tamizar: Down, Turner, DM1
+== Caso | ["caso",["👶","Resultado del talón a los 8 días: TSH 92. El bebé come y se ve bien.","¿Repetís y esperás?"]]
+No esperes. Sacás sangre de vena para confirmar, y empezás el mismo día. ~ TSH muy alta: tratar sin esperar
+Levotiroxina, diez a quince microgramos por kilo. ~ 10–15 µg/kg/día
+Triturada con un poquito de agua, lejos de la soja y del hierro. ~ No mezclar con soja, hierro ni calcio
+Cada semana que pasa se pierde inteligencia. ~ Retraso: pérdida de CI
+
+# 🍬 | Diabetes
+== Tipo 1 y tipo 2 | ["scale",[["bad","Tipo 1","autoinmune, flaco, cetosis, insulina"],["warn","Tipo 2","obeso, cuello oscuro, familia, metformina"]]]
+En la uno falta insulina. La resistencia es de la dos. ~ Resistencia: DM2, no DM1 ~ Conarem 2020
+Más de doscientos con síntomas ya es diagnóstico. ~ >200 mg/dl + síntomas
+El nene que vuelve a mojar la cama: pedile glucemia. ~ Enuresis nueva: glucemia
+== Cetoacidosis | ["steps",["Líquidos: 10–20 ml/kg","Una hora después: insulina 0,1 U/kg/h, sin bolo","Potasio cuando orina","Glucosa al suero al bajar de 250–300","Bicarbonato: casi nunca"]]
+Dolor de panza, vómitos, seco, y sigue orinando: cetoacidosis. ~ Seco pero con poliuria: CAD ~ Conarem 2021
+Primero agua. La insulina, una hora después, y sin bolo. ~ Insulina: 0,05–0,1 U/kg/h, sin bolo
+Potasio casi desde el principio, porque se desploma. ~ Reponer potasio
+== Lo temido | ["cards",[["🤕","Cefalea"],["🐌","Pulso lento"],["😴","Se duerme"],["💧","Se orina"],["🧂","Manitol o salino 3 %"]]]
+Venía mejorando y a las horas le duele la cabeza y se duerme: edema cerebral. ~ 4–12 h: edema cerebral ~ Conarem 2025
+Manitol ya. No esperes la tomografía. ~ Manitol 0,5–1 g/kg inmediato
+== Todos los días | ["scale",[["ok","Basal + bolo","una lenta y una rápida por comida"],["warn","Alba","sube a la madrugada por hormonas"],["warn","Somogyi","rebote de una hipoglucemia"]]]
+Amanece alto. ¿Alba o Somogyi? Medí a las tres de la mañana. ~ Glucemia a las 3 a. m.: baja en Somogyi
+Hipoglucemia: quince gramos de azúcar, esperar quince minutos. Si está inconsciente, glucagón. ~ 15 g y 15 min; inconsciente: glucagón
+== Caso | ["caso",["🥤","Niña de 9 años: 3 semanas de sed, bajó 5 kilos. Vómitos, respira profundo. Glucemia 510, pH 7,08, K 4,2.","¿Bicarbonato?"]]
+No. Aumenta el riesgo de edema cerebral. ~ Bicarbonato: ↑ edema cerebral
+P H menor a siete diez: cetoacidosis grave. Terapia intensiva. ~ pH <7,1: grave
+El potasio parece normal, pero le falta. Hay que ponerlo en el suero. ~ K normal = déficit corporal
+El azúcar baja en horas. Lo que tarda es la acidosis: no cortes la insulina. ~ No suspender insulina hasta cerrar el gap
+
+# 👂 | Soplos y pistas
+== Inocente o no | ["scale",[["ok","Inocente","suave, sistólico, cambia al moverse, R2 normal"],["bad","Patológico","fuerte, diastólico, con frémito, R2 raro"]]]
+Uno de cada tres niños tiene un soplo inocente. ~ Inocente: hasta 30 %
+Diastólico nunca es inocente, salvo el zumbido venoso, que se va al acostarse. ~ Diastólico: siempre estudiar
+Que no haya soplo no descarta una cardiopatía. ~ Sin soplo ≠ corazón sano
+== Cómo se ve la falla | ["cards",[["🍼","Se cansa al mamar"],["💦","Suda al comer"],["⚖️","No sube de peso"],["🫁","Respira rápido"],["🫀","Hígado grande"]]]
+Para un bebé, comer es hacer ejercicio. ~ IC del lactante: suda y se cansa al mamar
+En el mayor, no aguanta el recreo, o le duele la panza. ~ Escolar: fatiga, dolor abdominal
+Furosemida, I E C A y más calorías. ~ Furosemida, IECA, dieta hipercalórica
+== ¿Está azul de verdad? | ["scale",[["ok","Manos y pies","acrocianosis: normal"],["bad","Lengua y labios","central: corazón o pulmón"],["bad","Solo las piernas","ductus al revés"]]]
+Mirá la lengua. ~ Cianosis central: lengua
+Prueba de oxígeno al cien por ciento: si no sube, es corazón. ~ Hiperoxia: no sube → cardiopatía
+Saturación en mano derecha y pie, a todos, antes del alta. ~ Tamizaje: oximetría pre y posductal
+== Caso | ["caso",["👣","Recién nacido de 24 horas. Mano derecha 98 %, pie 89 %.","¿Qué te dice?"]]
+Hay nueve puntos de diferencia: la sangre azul va a las piernas por el ductus. ~ Diferencia >3 %: anormal
+Coartación, arco interrumpido o hipertensión pulmonar. ~ Coartación, arco interrumpido, HPPRN
+Ecocardiograma hoy, y prostaglandina si se descompensa. ~ Ecocardiograma + PGE1
+
+# 🩷 | Cardiopatías rosadas
+== Los agujeros | ["cong","civ"]
+La sangre pasa de la izquierda, que tiene más presión, a la derecha. ~ Izquierda → derecha
+La más común de todas es la comunicación interventricular. ~ CIV: la más frecuente
+Las chiquitas hacen mucho ruido y se cierran solas. ~ Pequeñas: cierran 30–50 %
+Las grandes dan falla a las cuatro a seis semanas, cuando baja la presión del pulmón. ~ Grandes: IC a las 4–6 semanas
+== CIA | ["cong","cia"]
+Segundo ruido desdoblado y siempre igual. ~ R2 desdoblado fijo
+La de la fosa oval se llama ostium secundum. ~ Ostium secundum ~ Conarem 2021
+Suele no dar síntomas hasta adulto. ~ Asintomática en la infancia
+Síndrome de Down: canal auriculoventricular. ~ Down: canal AV
+== Ductus | ["cong","cap"]
+Soplo continuo, como una máquina, y pulsos saltones. ~ Soplo en maquinaria, pulso saltón
+Es la del prematuro, y de la rubéola. ~ Prematuro; rubéola ~ Conarem 2022
+En el prematuro se cierra con ibuprofeno, indometacina o paracetamol. En el de término no funciona. ~ Prematuro: ibuprofeno/indometacina
+== Los tapones | ["scale",[["bad","Coartación","brazos altos, piernas bajas; Turner"],["warn","Estenosis pulmonar","balón; Noonan"],["warn","Estenosis aórtica","bicúspide; síncope con ejercicio"]]]
+Palpá los pulsos femorales a todos. ~ Coartación: femorales débiles
+Coartación grave en el recién nacido: prostaglandina. ~ Neonato: PGE1
+Estenosis pulmonar grave: falla derecha y cianosis. ~ EP crítica: falla derecha + cianosis ~ Conarem 2018
+== Eisenmenger | ["steps",["Años de mucho flujo","Las arterias del pulmón se endurecen","La presión se da vuelta","Se pone azul","Ya no se puede cerrar"]]
+Por eso las grandes se cierran temprano. ~ Eisenmenger: inversión, inoperable
+== Caso | ["caso",["🏃","Varón de 11 años, dolor de piernas al correr. Presión del brazo 148/85, de la pierna 95/60. Muescas en las costillas.","¿Qué tiene?"]]
+Alta arriba, baja abajo: coartación. ~ Coartación de aorta
+Las muescas son arterias que se agrandaron para rodear el tapón. ~ Muescas costales: colaterales
+Todo niño hipertenso: presión en brazo y pierna. ~ HTA infantil: medir 4 miembros
+
+# 💙 | Cardiopatías azules
+== Las dos familias | ["scale",[["bad","Poco flujo al pulmón","Fallot, atresia tricuspídea o pulmonar, Ebstein"],["bad","Mucho flujo","transposición, tronco, retorno anómalo"]]]
+Mirá la placa: ¿pulmones negros o blancos? ~ Rx: flujo bajo o alto
+La interauricular no es cianótica. ~ CIA seno venoso: no cianótica ~ Conarem 2025
+Azul con mucho flujo: transposición. ~ TGA: hiperflujo ~ Conarem 2020
+== Fallot | ["cong","fallot"]
+Cuatro cosas: pulmonar estrecha, agujero, aorta que cabalga y ventrículo derecho grueso. ~ Estenosis pulmonar + CIV + cabalgamiento + HVD
+Tiene poco flujo al pulmón, no mucho. ~ Hipoflujo, no hiperflujo ~ Conarem Sub 2023
+Corazón en bota. ~ Rx: bota o zueco
+== La crisis azul | ["steps",["Llora y se pone muy azul","Rodillas al pecho","Oxígeno y calma","Morfina","Líquidos, propranolol, fenilefrina"]]
+Rodillas contra el pecho: sube la presión abajo y empuja la sangre al pulmón. ~ Genupectoral: ↑ resistencia sistémica
+Por eso los más grandes se ponen en cuclillas. ~ Cuclillas: mecanismo compensador
+== Transposición | ["cong","tga"]
+Dos circuitos que no se tocan. Vive mientras haya un agujero que mezcle. ~ Circuitos en paralelo
+Muy azul en las primeras horas, y de madre diabética. ~ Cianosis precoz; madre diabética, varón
+Corazón en huevo. ~ Rx: huevo
+Prostaglandina, abrir el tabique con balón, y operar en las primeras semanas. ~ PGE1 → Rashkind → Jatene
+== Caso | ["caso",["💙","Recién nacido de 10 horas. Azul, satura 68 %, no sube con oxígeno al 100 %. Sin soplo, pulmones limpios. No hay ecógrafo.","¿Esperás el traslado?"]]
+No mejora con oxígeno: es corazón. ~ Hiperoxia negativa: cardiopatía
+Prostaglandina E ya, sin esperar la ecografía. ~ PGE1 sin demora ~ Conarem Sub 2023
+Puede dejar de respirar: tené listo para intubar. ~ PGE1: riesgo de apnea
+Y trasladar. ~ Traslado con infusión
+
+# 🚨 | Shock en el niño
+== Los tipos | ["scale",[["bad","Hipovolémico","diarrea, sangre: el más común"],["bad","Distributivo","séptico, anafilaxia, medular"],["bad","Cardiogénico","miocarditis, arritmia"],["bad","Obstructivo","tensión, taponamiento, embolia, ductus que se cierra"]]]
+Falta líquido, se abren los caños, falla la bomba, o algo tapa. ~ Volumen, tono, bomba, obstrucción
+Pierde el tono de los vasos: distributivo. ~ Distributivo: tono vasomotor ~ Conarem 2025
+Se cierra un ductus del que dependía: obstructivo. ~ Cierre del ductus: obstructivo ~ Conarem 2024
+== Lo que avisa | ["steps",["Taquicardia: lo primero","Relleno lento, frío","Orina poco","Confuso","Presión baja: muy tarde"]]
+El niño mantiene la presión hasta el final. Si bajó, casi paró. ~ Hipotensión: signo tardío
+Presión mínima: setenta más el doble de la edad. ~ PAS mínima: 70 + 2 × edad
+== Tratar | ["scale",[["ok","Hipovolémico o séptico","20 ml/kg y reevaluar"],["bad","Cardiogénico","5–10 ml/kg despacio + inotrópico"],["warn","Séptico","antibiótico en 1 hora; adrenalina o noradrenalina"]]]
+Después de cada bolo tocá el hígado y escuchá el pulmón. ~ Reevaluar: hepatomegalia, crepitantes
+Si aparece hígado grande, pará: el corazón no puede. ~ Hígado que crece: frenar líquidos
+Con corazón enfermo, cinco a diez por kilo. ~ Cardiogénico: 5–10 ml/kg ~ Conarem 2020
+Sin vena en minutos, intraósea. ~ Intraósea
+La hipovolemia no es causa de cardiogénico. ~ Cardiogénico: no hipovolemia ~ Conarem Sub 2024
+== Caso | ["caso",["👶","Bebé de 9 días. Dejó de comer, gris, FC 195, hígado a 5 cm, pulsos femorales que no se palpan. Le pasaron 40 ml/kg y está peor.","¿Sepsis?"]]
+Puede ser. Pero empeoró con líquidos, tiene hígado grande y no hay femorales. ~ Empeora con volumen: cardíaco
+Nueve días es justo cuando se cierra el ductus: coartación crítica. ~ 1.ª–2.ª semana: ductus-dependiente
+Prostaglandina, inotrópico, y antibiótico igual. ~ PGE1 + inotrópico + antibiótico
+En todo recién nacido en shock, pensá en las tres: sepsis, corazón y suprarrenal. ~ Neonato en shock: sepsis, ductus, suprarrenal
+Con esto cerramos la semana dieciocho. ¡Llegaste lejísimos, doc!

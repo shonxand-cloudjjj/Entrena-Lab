@@ -1,0 +1,213 @@
+// Semana 16. Mismo formato que s1.txt
+# R | Resumen de la Semana 16
+== Semana 16: laparoscopia, piel y mama | ["mama","partes"]
+¡Hola! Hoy toca Cirugía: laparoscopia, piel y mama.
+Lo que más cae es mama. Vamos. ~ Cirugía: mínima invasión, piel, mama
+== Piel | ["lunar",{}]
+El basocelular más común es el nodular: una perlita rosada. ~ Basocelular nodular: pápula perlada ~ Conarem 2024 y 2026
+Piel que se despega con el dedo, después de un fármaco: Stevens Johnson. ~ Nikolsky + fármaco: SJS/NET ~ Conarem Sub 2025
+== Mama benigna | ["scale",[["ok","Adenosis esclerosante","proliferativa sin atipia"],["bad","Hiperplasia atípica","riesgo × 4"],["warn","Mondor","un cordón que duele"]]]
+Adenosis esclerosante: proliferativa sin atipia. ~ Adenosis esclerosante ~ Conarem 2020, 2025 y Sub 2024
+Cordón doloroso en el pecho: Mondor. ~ Mondor: flebitis superficial ~ Conarem Sub 2023
+== Cáncer de mama | ["cards",[["🪨","Dura, mal definida, no duele"],["⚪","Microcalcificaciones: in situ"],["🔪","4 cm, N0–N1: conservadora"]]]
+Masa dura y solitaria en la perimenopausia: ductal invasivo. ~ Ductal invasivo ~ Conarem 2023
+Microcalcificaciones: ductal in situ. ~ DCIS: microcalcificaciones ~ Conarem Sub 2024
+Hasta cuatro centímetros con pocos ganglios, cirugía conservadora. ~ ≤4 cm, N0–N1: conservadora ~ FCM-UNA 2022 y 2025
+== ¡Listo! | ["cards",[["🎀","10 clases cortas"],["🐾","Un tema a la vez"]]]
+Ese fue el resumen. Elegí una clase y la vemos despacio.
+
+# 🔭 | Laparoscopia
+== Por qué se infla | ["steps",["CO₂: se absorbe rápido y no se prende fuego","Presión de 12–15 mmHg","Ver y trabajar","Al final se saca el gas"]]
+Se usa dióxido de carbono porque se disuelve bien. Si una burbuja va a la sangre, es menos peligrosa. ~ CO₂: soluble y no inflamable
+El aire no sirve, porque el nitrógeno casi no se absorbe. ~ Aire: nitrógeno poco soluble
+== Lo que le hace al cuerpo | ["scale",[["warn","El gas","hipercapnia, acidosis, taquicardia"],["warn","La presión","menos retorno venoso, menos orina, diafragma alto"]]]
+El gas se absorbe y acidifica. La presión aplasta la vena cava. ~ Gas: acidosis respiratoria · Presión: ↓ retorno
+La sangre se queda en las piernas, y eso favorece la trombosis. ~ Estasis venosa: trombosis ~ Conarem 2019
+Por eso medias neumáticas y heparina. ~ Prevención: compresión + heparina
+== Dos sustos | ["scale",[["bad","Bradicardia al inflar","reflejo vagal: desinflar, atropina"],["bad","Hipotensión + soplo en rueda de molino","embolia de gas"]]]
+Al inflar, el peritoneo se estira y el vago frena el corazón. ~ Arritmia más común: bradicardia
+Se desinfla y se da atropina. ~ Desinflar + atropina
+Embolia: de costado izquierdo, cabeza abajo, para atrapar la burbuja en el ventrículo derecho. ~ Durant: decúbito lateral izquierdo, cabeza baja
+== Entrar sin lastimar | ["cards",[["📍","Ombligo: el lugar más fino"],["✂️","Hasson: abierta"],["🤰","Embarazada: 2.º trimestre"]]]
+Si ya lo operaron, entrá con técnica abierta: Hasson. ~ Cirugías previas: Hasson
+En la embarazada también, y mejor en el segundo trimestre. ~ Embarazo: 2.º trimestre, Hasson
+== Caso | ["caso",["💓","Colecistectomía laparoscópica. Al inflar, la frecuencia cae de 80 a 32.","¿Qué hacés primero?"]]
+Lo primero es sacar el gas. ~ 1.º desinflar
+Atropina, y cuando se recupera, inflar despacio y con menos presión. ~ Atropina; reinflar lento a menor presión
+
+# 🧴 | Piel que se despega y piel que se infecta
+== Stevens Johnson | ["bars",[["SJS",10,"<10 %"],["Intermedio",22,"10–30 %"],["NET",35,">30 %"]]]
+Es la misma enfermedad. Cambia cuánta piel se pierde. ~ <10 % SJS · >30 % NET
+Empieza hasta ocho semanas después de un fármaco nuevo. ~ Hasta 8 semanas del fármaco
+Si frotás y la piel se desliza, Nikolsky positivo. ~ Nikolsky + ~ Conarem Sub 2025
+Los culpables: anticonvulsivos, sulfas, alopurinol, oxicams y nevirapina. ~ Midazolam: no ~ Conarem 2025
+== Tratarlo | ["steps",["Suspender el fármaco","Unidad de quemados","Líquidos, calor, curación","Cuidar los ojos"]]
+Se maneja como un gran quemado. ~ Unidad de quemados
+El factor que más cambia el pronóstico es suspender temprano. ~ Suspender precozmente
+La mucosa se toma en nueve de cada diez. ~ Mucosas: 90 %
+== Infecciones, de afuera hacia adentro | ["layers",["Impétigo: costra color miel","Erisipela: borde neto, dermis alta","Celulitis: borde difuso, dermis profunda","Fascitis: dolor enorme, gas"]]
+Erisipela tiene el borde marcado. La celulitis, no. ~ Erisipela: borde neto · Celulitis: difuso
+Lo leve se trata con mupirocina. ~ Leve: mupirocina al 2 % ~ Conarem Sub 2024
+Absceso chico: abrirlo. Muchas veces sin antibiótico. ~ Absceso simple: drenaje
+Gas en los tejidos: fascitis necrosante. Quirófano ya. ~ Gas: patognomónico, desbridar
+== Mordeduras | ["scale",[["warn","Perro y gato","Pasteurella; la del gato se infecta más"],["bad","Humana","Eikenella, estafilococo; mano: grave"]]]
+Todas llevan amoxicilina con clavulánico. ~ Amoxicilina-clavulánico 3–7 días
+En la humana, Eikenella. Clostridium tetani no vive ahí. ~ Humana: Eikenella; C. tetani no ~ Conarem 2025
+== Caso | ["caso",["🦵","Diabético con la pierna roja hace un día. Dolor desproporcionado, piel violácea, crepita. Presión 88/50.","¿Resonancia?"]]
+Dolor que no coincide con lo que se ve, y crepita. ~ Dolor desproporcionado + crepitación
+No esperes la imagen. Se diagnostica abriendo. ~ Exploración quirúrgica inmediata
+Desbridar todo, y antibiótico amplio con clindamicina, que frena la toxina. ~ Clindamicina: inhibe toxinas
+
+# 🦋 | Lesiones benignas de la piel
+== Bultos comunes | ["scale",[["ok","Quiste epidermoide","puntito negro en el centro; el más común"],["ok","Lipoma","blando, se mueve; tumor subcutáneo más común"],["ok","Hemangioma","bebé: crece y se va solo"]]]
+Quiste: tiene un poro. Hay que sacarlo con la cápsula, o vuelve. ~ Quiste epidermoide: extirpar con cápsula
+Lipoma mayor de cinco centímetros, duro o que crece rápido: descartar sarcoma. ~ >5 cm o profundo: RM, descartar liposarcoma
+Hemangioma que molesta: propranolol. ~ Hemangioma: propranolol
+== Las que avisan | ["scale",[["warn","Queratosis actínica","áspera, en zonas de sol: hacia espinocelular"],["ok","Queratosis seborreica","pegada, marrón, de viejo: benigna"]]]
+Queratosis actínica: se siente más de lo que se ve. ~ Actínica: 60–65 % de los espinocelulares
+Muchas seborreicas de golpe: buscá un cáncer digestivo. ~ Leser-Trélat: cáncer gástrico
+== Úlceras raras | ["scale",[["bad","Pioderma gangrenoso","borde violeta; no la operes"],["warn","Hidradenitis","axila e ingle: nódulos y túneles"]]]
+Úlcera con borde violáceo que empeora si la limpiás: pioderma. Asociada a colitis. ~ Pioderma: asociado a EII ~ Conarem Sub 2023
+Se trata con corticoides, no con bisturí. ~ Corticoide; desbridar empeora
+Hidradenitis: axilas e ingles, fumadores y obesidad. ~ Hidradenitis: glándulas apocrinas
+== Caso | ["caso",["🦵","Mujer de 38 años con colitis ulcerosa. Úlcera en la pierna, borde violáceo, duele mucho. La limpiaron en quirófano y se duplicó.","¿Qué es?"]]
+Empeoró al operarla: eso se llama patergia. ~ Patergia: empeora con el trauma
+Pioderma gangrenoso: corticoides, y tratar la colitis. ~ Pioderma gangrenoso: inmunosupresión
+
+# ☀️ | Cáncer de piel
+== Los dos comunes | ["scale",[["warn","Basocelular","el más común; perla con vasitos; no viaja"],["bad","Espinocelular","costra que sangra; puede viajar"]]]
+Labio de arriba y párpado: basocelular. Labio de abajo: espinocelular. ~ Labio superior: basocelular · Inferior: espinocelular
+El nodular es el más frecuente. ~ Nodular: pápula rosada perlada ~ Conarem 2024 y 2026
+El espinocelular sale sobre cicatrices y quemaduras: Marjolin. ~ Marjolin: espinocelular ~ Conarem 2020
+En la cara se opera con Mohs: se saca capa por capa mirando el borde. ~ Mohs: cara, recidivas
+== Melanoma | ["lunar",{}]
+A de asimetría, B de bordes, C de color, D de diámetro, E de evolución. ~ ABCDE; >6 mm
+La E es la que más vale: un lunar que cambia. ~ Evolución: el más importante
+El más común es el de extensión superficial. ~ Extensión superficial: 50–70 %
+== Lo que decide | ["layers",["In situ: margen 0,5–1 cm","Hasta 1 mm: margen 1 cm","1 a 2 mm: 1–2 cm + ganglio centinela","Más de 2 mm: margen 2 cm + centinela"]]
+El grosor de Breslow manda. ~ Pronóstico: espesor de Breslow
+Si ya hay ganglios, lo que vale es cuántos. ~ Con ganglios: número afectado
+Viaja a pulmón e hígado. El del ojo, solo al hígado. ~ Metástasis: pulmón, hígado · Ocular: hígado
+== Caso | ["caso",["🟤","Hombre de 45 años. Lunar en la espalda de 9 mm, tres colores, creció en 4 meses.","¿Lo raspás, le sacás un pedazo o todo?"]]
+Todo, con uno a tres milímetros de borde sano. ~ Biopsia escisional con 1–3 mm
+Raspar te hace perder el grosor, que es el dato más importante. ~ No afeitar: se pierde el Breslow
+Con el resultado se amplía el margen y se decide el centinela. ~ Después: ampliar + centinela
+
+# 🌸 | Mama benigna
+== Por edad | ["time",[["15–25","fibroadenoma: se escapa entre los dedos"],["25–40","quistes, dolor con la regla"],["35–55","ectasia, papiloma"],["Más de 50","pensá en cáncer"]]]
+La edad ya te dice mucho. ~ Edad: orienta el diagnóstico
+Fibroadenoma: joven, firme, móvil, no duele. ~ Fibroadenoma: 15–25 años
+Más de tres centímetros es gigante, y se saca. ~ >3 cm o crece: extirpar
+Si crece muy rápido y es enorme, tumor filoides. ~ Crece rápido: filoides
+== Lo que sale del pezón | ["scale",[["ok","Leche, los dos lados","prolactina, fármacos"],["ok","Verde, varios conductos","ectasia"],["warn","Sangre, un conducto","papiloma"],["bad","Sangre + masa","cáncer"]]]
+Un solo conducto y con sangre: papiloma. ~ Telorrea sanguinolenta: papiloma ~ FCM-UNA 2026
+Leche en los dos lados, sin embarazo: prolactina y T S H. ~ Bilateral lechosa: prolactina, TSH
+== Infecciones | ["scale",[["warn","Mastitis","seguir amamantando + antibiótico"],["warn","Absceso","aspirar con ecografía + antibiótico"],["bad","No mejora","biopsia: cáncer inflamatorio"]]]
+Con mastitis se sigue dando el pecho. ~ Mastitis: no suspender la lactancia
+El absceso hoy se aspira. Cirugía si no se resuelve. ~ Absceso: aspiración repetida guiada
+Mastitis que no mejora, en quien no amamanta: biopsia. ~ Refractaria: descartar inflamatorio
+Un cordón tenso y doloroso es Mondor. Se va solo. ~ Mondor: AINE y calor ~ Conarem Sub 2023
+== Riesgo según la biopsia | ["bars",[["No proliferativa",12,"× 1"],["Proliferativa sin atipia",30,"× 1,5–2"],["Con atipia",65,"× 4"],["Atipia + familia",100,"× 9"]]]
+Quistes y fibroadenoma: no suben el riesgo. ~ No proliferativas: sin riesgo
+Adenosis esclerosante, hiperplasia florida y papiloma: un poco. ~ Sin atipia: adenosis esclerosante ~ Conarem 2020, 2025 y Sub 2024
+La atípica lo multiplica por cuatro. ~ Hiperplasia atípica: × 4 ~ Conarem Sub 2024
+== Caso | ["caso",["👧","Chica de 19 años. Bolita de 2 cm en la mama, lisa, se mueve, no duele, hace 6 meses igual.","¿Mamografía?"]]
+A su edad la mama es densa, y la mamografía no ve nada. Ecografía. ~ <30 años: ecografía
+Si es típico, se controla en seis meses. ~ Típico: control
+Si crece, duele o ella lo quiere, se saca. ~ Crece o preocupa: extirpar
+
+# 🎀 | Cáncer de mama: riesgo y diagnóstico
+== Quién tiene más riesgo | ["cards",[["👵","Edad"],["👨‍👩‍👧","Familia, BRCA"],["⏳","Regla temprana, menopausia tardía"],["🚫👶","Sin hijos o tarde"],["☢️","Radiación en el tórax"],["🍷","Alcohol, obesidad"]]]
+Cuantos más años con estrógeno, más riesgo. ~ Más exposición a estrógenos
+Lo que más pesa es ser mujer y la edad. ~ Mayor riesgo: sexo y edad
+Radioterapia por un Hodgkin de joven: setenta y cinco veces más. ~ Radioterapia en manto: × 75
+== BRCA | ["scale",[["bad","BRCA1","mama y ovario 40 %; triple negativo"],["bad","BRCA2","mama 85 %, ovario 20 %; varón; con receptores"]]]
+Uno: triple negativo, más agresivo. Dos: con receptores, y también en varones. ~ BRCA1: triple negativo · BRCA2: receptor +, varón
+== Triple prueba | ["steps",["Examen","Imagen: mamografía o ecografía","Biopsia con aguja gruesa"]]
+Tienen que coincidir las tres. Si una no cierra, se sigue. ~ Examen + imagen + histología
+Mamografía desde los cuarenta o cincuenta. En la joven, ecografía. ~ Tamizaje: mamografía
+Lo malo: masa con espículas y microcalcificaciones agrupadas. ~ Espículas, microcalcificaciones agrupadas
+== BI-RADS | ["bars",[["1–2",8,"normal, benigno"],["3",14,"control en 6 meses"],["4",55,"biopsia"],["5",96,"casi seguro cáncer"]]]
+Tres, controlás. Cuatro y cinco, biopsia. ~ 3: control 6 meses · 4–5: biopsia
+Cero es que falta estudio. Seis, que ya está confirmado. ~ 0: incompleto · 6: confirmado
+== Caso | ["caso",["🪨","Mujer de 54 años. Masa dura de 2,5 cm, bordes mal definidos, no duele, la piel se hunde.","¿Qué es lo más probable?"]]
+Dura, sola, mal definida y sin dolor: ductal invasivo. ~ Ductal invasivo ~ Conarem 2023
+La piel se hunde porque el tumor tira de los ligamentos de Cooper. ~ Retracción: ligamentos de Cooper
+El cursillo escribe «márgenes más definidos». Tiene que ser mal definidos. ~ 📝 Nota: el PDF dice «más definidos»; son mal definidos
+Mamografía, ecografía y aguja gruesa. ~ Mamografía + eco + aguja gruesa
+
+# 🔬 | Los tipos de cáncer de mama
+== In situ | ["scale",[["warn","Lobulillar","casualidad, en las dos mamas; marca riesgo"],["bad","Ductal","microcalcificaciones; es precursor"]]]
+El lobulillar avisa que hay riesgo, en cualquiera de las dos. ~ LCIS: marcador, bilateral
+Solo existe en la mujer, porque el varón no tiene lobulillos. ~ LCIS: solo en la mujer ~ Conarem 2022
+El ductal es el que se transforma ahí mismo. Se ve como microcalcificaciones. ~ DCIS: microcalcificaciones ~ Conarem Sub 2024
+La E cadherina los separa: el lobulillar la perdió. ~ E-cadherina negativa: lobulillar
+== Invasores | ["bars",[["Ductal",80,"80 %"],["Lobulillar",10,"10 %"],["Especiales",10,"tubular, mucinoso, medular"]]]
+Ocho de cada diez son ductales. ~ Ductal: 80 %
+El lobulillar no hace bolita: se mete en fila india, y a veces es bilateral. ~ Lobulillar: fila india, mal visible, bilateral
+Tubular y mucinoso tienen buen pronóstico. ~ Buen pronóstico: tubular, mucinoso
+== Los que engañan | ["scale",[["bad","Paget","eccema en UN pezón que no cura"],["bad","Inflamatorio","mama roja, caliente, piel de naranja"]]]
+Eccema de un solo pezón que no mejora con crema: biopsia. ~ Paget: eccema unilateral del pezón
+Mama roja que no mejora con antibiótico: inflamatorio. La piel de naranja es linfa tapada. ~ Inflamatorio: linfáticos dérmicos invadidos
+== El apellido | ["cards",[["ER/PR +","hormonas: tamoxifeno"],["HER2 +","trastuzumab"],["Triple −","solo quimio"]]]
+A todo tumor se le pregunta: estrógeno, progesterona y H E R dos. ~ ER, PR y HER2 en todos
+Eso decide el tratamiento. ~ Define la terapia
+Lo que más pronostica son los ganglios de la axila. ~ Pronóstico: ganglios axilares
+
+# 🔪 | Tratar el cáncer de mama
+== Conservar o sacar | ["scale",[["ok","Conservadora + radio","hasta 4 cm, N0 o N1: vive igual"],["warn","Mastectomía","multicéntrico, no puede irradiarse"]]]
+Sacar solo el tumor, más radioterapia, da la misma vida que sacar toda la mama. ~ Misma supervivencia
+Hasta cuatro centímetros y pocos ganglios: conservadora. ~ ≤4 cm, N0–N1 ~ FCM-UNA 2022 y 2025
+Sin radio no vale: vuelve. ~ Conservadora: siempre con radioterapia
+No se puede: embarazada temprana, multicéntrico, irradiada antes. ~ Contraindica: 1.er trimestre, multicéntrico, radio previa
+== La axila | ["steps",["Ganglios que no se tocan","Centinela: azul y radiactivo","Negativo: no se toca más","Positivo: según cuántos"]]
+El centinela te ahorra vaciar la axila. ~ Centinela: axila clínicamente negativa ~ Conarem Sub 2025
+Vaciar da brazo hinchado, uno de cada cinco. ~ Linfedema: ≈20 %
+Si se lastima el torácico largo, el omóplato se levanta: escápula alada. ~ Torácico largo: escápula alada
+== Radical modificada | ["layers",["Saca la mama","Saca los ganglios de la axila","CONSERVA el pectoral mayor","Radical de Halsted: lo sacaba"]]
+La modificada conserva el pectoral mayor. Esa es la modificación. ~ Radical modificada: conserva el pectoral mayor
+En una pregunta de dos mil veinticinco figura como correcta que lo elimina. El texto del cursillo y el Schwartz dicen que se conserva. ~ 📝 Nota: la pregunta Sub 2025 marca «elimina»; el libro dice que lo preserva
+Lo que más se complica es el seroma. ~ Complicación más frecuente: seroma
+== Remedios | ["scale",[["ok","Antes de la menopausia","tamoxifeno: trombosis, endometrio"],["ok","Después","inhibidor de aromatasa: hueso"],["warn","HER2","trastuzumab: corazón"],["warn","Neoadyuvante","achicar para conservar"]]]
+Tamoxifeno: ojo con la trombosis y con el sangrado del útero. ~ Tamoxifeno: TEV, cáncer de endometrio
+Aromatasa: cuida el hueso. ~ Aromatasa: osteoporosis
+Trastuzumab: ecocardiograma cada tres meses. ~ Trastuzumab: controlar FEVI
+== Caso | ["caso",["🎀","Mujer de 48 años. Ductal de 3 cm, axila libre, ER+, HER2+, FEVI 62 %. Mama grande.","¿Armás el plan?"]]
+Tres centímetros y axila libre: puede conservar. ~ Conservadora + centinela + radio
+H E R dos positivo y más de dos centímetros: quimio con trastuzumab antes de operar. ~ HER2+ >2 cm: neoadyuvancia
+Y después, hormonas cinco a diez años. ~ Endocrina: 5–10 años
+
+# 🤰 | Mama en situaciones especiales
+== Embarazo y varón | ["scale",[["warn","Embarazada","biopsia sin esperar; quimio desde el 2.º trimestre"],["warn","Varón","masa dura detrás de la areola; BRCA2"]]]
+En la embarazada el problema es que se demora el diagnóstico. ~ Toda masa >2 semanas: estudiar
+Se puede operar, y dar quimio desde el segundo trimestre. Radio y hormonas, después del parto. ~ No: radio, tamoxifeno, trastuzumab
+En el varón casi siempre tiene receptores: tamoxifeno. ~ Varón: receptor +, tamoxifeno
+== Ginecomastia | ["cards",[["👶","Recién nacido"],["🧑","Pubertad"],["👴","Vejez"],["💊","Espironolactona, cimetidina"],["🫀","Cirrosis, testículo"]]]
+Es normal en tres momentos: al nacer, en la pubertad y en la vejez. ~ Fisiológica: neonatal, puberal, senil
+La puberal se va sola en uno o dos años. ~ Puberal: observar
+Si duele o sale de golpe, revisá fármacos, hígado y testículos. ~ Fármacos, hígado, tumor testicular
+== Avanzado | ["scale",[["warn","III: grande o axila fija","quimio → cirugía → radio"],["bad","IV: metástasis","controlar, no curar"]]]
+Piel, pared o ganglios fijos: primero quimio. ~ Localmente avanzado: neoadyuvancia
+Va a hueso, pulmón, hígado y cerebro. ~ Metástasis: hueso, pulmón, hígado, SNC
+Axila con metástasis y mama normal: resonancia. ~ Primario oculto: RM de mama
+== Caso | ["caso",["🦴","Tuvo cáncer de mama hace 6 años. Dolor de espalda que la despierta, y hoy le cuesta caminar.","¿Esperás el turno?"]]
+Dolor nocturno y debilidad: la médula se está comprimiendo. ~ Compresión medular: urgencia
+Dexametasona ya, resonancia de toda la columna, y radio o cirugía. ~ Dexametasona → RM → radio o cirugía
+Que camine cuando empezás predice si va a volver a caminar. ~ Pronóstico: función al inicio
+
+# 🧪 | Tumores de partes blandas
+== ¿Cuándo sospechar un sarcoma? | ["cards",[["📏","Más de 5 cm"],["⬇️","Profundo"],["📈","Crece"],["😖","Duele"]]]
+Un bulto profundo de más de cinco centímetros es sarcoma hasta demostrar lo contrario. ~ >5 cm, profundo o que crece
+Resonancia primero, y después aguja gruesa. ~ RM → biopsia con aguja gruesa
+Viaja por sangre al pulmón, casi nunca a ganglios. ~ Metástasis: pulmón
+== No es de partes blandas | ["scale",[["ok","Partes blandas","lipoma, angiosarcoma, leiomioma"],["warn","Fibroepitelial","fibroadenoma, filoides"]]]
+El fibroadenoma tiene epitelio, así que no es de partes blandas. ~ Fibroadenoma: no ~ FCM-UNA 2026
+Brazo hinchado hace años después de una mastectomía, con manchas violetas: angiosarcoma. ~ Stewart-Treves: angiosarcoma
+== Otros de piel | ["scale",[["bad","Merkel","bolita roja que crece rápido, anciano: muy agresivo"],["warn","Kaposi","violeta; HHV-8, VIH, trasplante"]]]
+Kaposi en V I H mejora con antirretrovirales. ~ Kaposi: HHV-8; antirretrovirales
+Merkel: margen amplio, centinela y radio. ~ Merkel: poliomavirus, muy agresivo
+== Caso | ["caso",["💪","Hombre de 50 años. Bulto en el muslo de 9 cm, firme, no se mueve, creció en 5 meses. No le duele.","¿Lo sacás con anestesia local?"]]
+¡No! Si lo sacás a ciegas dejás tumor y arruinás la cirugía buena. ~ No resecar sin estudiar
+Resonancia, y biopsia siguiendo la línea de la futura incisión. ~ RM + aguja gruesa planificada
+Después, resección amplia con radioterapia. ~ Resección amplia ± radioterapia
+Con esto cerramos la semana dieciséis. ¡Bravo, doc!

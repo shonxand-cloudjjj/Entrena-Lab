@@ -1,0 +1,222 @@
+// Semana 14. Mismo formato que s1.txt
+# R | Resumen de la Semana 14
+== Semana 14: nutrición, anemia y parásitos | ["cards",[["⚖️","Desnutrición y curvas"],["💊","Vitaminas"],["🩸","Anemias"],["🪱","Parásitos"]]]
+¡Hola! Hoy toca Pediatría: nutrición, vitaminas, anemias y parásitos.
+Es de las semanas que más caen. Vamos. ~ Pediatría: nutrición, anemia, parasitosis
+== Las curvas | ["scale",[["bad","Peso / talla","aguda"],["warn","Talla / edad","crónica"],["warn","Peso / edad","global"]]]
+Talla baja para la edad es desnutrición crónica. ~ Talla/edad: crónica ~ Conarem 2019 y Sub 2025
+El prematuro se corrige según cuánto pesó. ~ <1.000 g: 3 años · <1.500: 2 · <2.500: 1 ~ Conarem 2018 y 2022
+== Micronutrientes | ["cards",[["🧠","Yodo y hierro: inteligencia"],["📏","Zinc: crecimiento"],["🥚","Clara cruda: biotina"],["🤱","Pecho: poca vitamina D"]]]
+Yodo y hierro son los que quitan potencial cognitivo. ~ Yodo y hierro ~ Conarem 2018
+La leche materna tiene poca vitamina D. ~ Suplementar vitamina D ~ Conarem Sub 2025
+== Anemia | ["cards",[["🧊","Come hielo o tierra: hierro"],["💊","3–6 mg/kg de hierro elemental"],["📅","Hierro desde el 4.º mes"]]]
+Pálido y come hielo: falta hierro. ~ Pica y pagofagia: ferropenia ~ Conarem Sub 2024
+La dosis se calcula en hierro elemental. ~ 3–6 mg/kg/día de hierro elemental ~ FCM-UNA 2022 y 2026
+== Parásitos | ["cards",[["🌙","Pica de noche atrás: oxiuros"],["🪢","Ovillo que tapa: Ascaris"],["🐕","Perro: Toxocara"],["🦶","Pie descalzo: uncinaria, Strongyloides"]]]
+Panza hinchada y elimina lombrices: obstrucción por Ascaris. ~ Obstrucción intestinal: Ascaris ~ Conarem 2023 y Sub 2024
+Entamoeba: metronidazol. ~ Amebiasis: metronidazol ~ Conarem 2021
+== ¡Listo! | ["cards",[["🥣","11 clases cortas"],["🐾","Un tema a la vez"]]]
+Ese fue el resumen. Elegí una clase y la vemos despacio.
+
+# 📏 | Medir y clasificar
+== Qué índice para qué edad | ["scale",[["ok","0 a 2 años","peso/edad, talla/edad, perímetro cefálico"],["ok","2 a 5 años","peso/talla, talla/edad, PC hasta los 3"],["ok","5 a 19 años","IMC/edad, talla/edad"]]]
+Cada edad tiene su curva. De dos a cinco años, peso para la talla. ~ 2–5 años: P/T, T/E y PC hasta los 3 ~ Conarem Sub 2025 y FCM-UNA 2026
+El perímetro cefálico se mide hasta los tres años, porque muestra cómo crece el cerebro. ~ PC: hasta los 3 años ~ Conarem 2025 y 2026
+Se mide del occipucio a la frente, por encima de las cejas. ~ Occipucio a región supraciliar ~ Conarem 2026
+Y a partir de los dos años la talla se toma de pie. ~ Desde los 2 años: de pie ~ FCM-UNA 2026
+== Qué significa cada una | ["scale",[["bad","Peso / talla bajo","aguda: emaciado, pasó hace poco"],["warn","Talla / edad baja","crónica: viene de lejos"],["warn","Peso / edad bajo","global: mezcla las dos"]]]
+El peso cae en semanas. La talla tarda meses en frenarse. ~ Peso: rápido · Talla: lento
+Por eso la talla baja cuenta una historia larga. ~ Talla/edad: desnutrición crónica ~ Conarem 2019 y Sub 2025
+En mayores de dos años, la aguda se ve en peso para la talla. ~ >2 años, aguda: P/T ~ Conarem 2021
+== Los escalones | ["bars",[["Riesgo",30,"−1 a −2"],["Moderada",60,"−2 a −3"],["Grave",95,"menos de −3"]]]
+Menos uno, riesgo. Menos dos, moderada. Menos tres, grave. ~ −1: riesgo · −2: moderada · −3: grave
+Con la talla es distinto: debajo de menos dos ya es talla baja. ~ Talla baja: <−2 DE
+Edema en los dos pies es grave, aunque el peso esté bien. ~ Edema bilateral: siempre grave
+Hacia arriba: más de uno, sobrepeso, y más de dos, obesidad. En percentiles, noventa y cinco. ~ Obesidad: >+2 DE o IMC ≥p95 ~ Conarem 2022
+== Caso | ["caso",["📊","Niña de 3 años. P/T entre −1 y −2, T/E entre −2 y −3, PC normal.","¿Diagnóstico completo?"]]
+Vamos una por una.
+Peso para la talla en menos uno: riesgo de desnutrición. ~ P/T −1 a −2: riesgo
+Talla en menos dos: talla baja. Cabeza normal. ~ T/E −2 a −3: talla baja
+Se dice todo junto: riesgo de desnutrición, talla baja, normocéfala. ~ Riesgo de desnutrición + talla baja + normocéfalo ~ Conarem 2025
+
+# 🐣 | Edad corregida
+== A quién y cómo | ["steps",["Nació antes de las 37 semanas","Y pesó menos de 2.500 gramos","40 menos semanas de gestación","Restar eso de la edad"]]
+Tienen que cumplirse las dos cosas: prematuro y menos de dos kilos y medio. ~ <37 semanas y <2.500 g ~ Conarem Sub 2025
+Un bebé de término con bajo peso no se corrige. ~ De término: edad cronológica
+== Hasta cuándo | ["bars",[["<1.000 g",95,"3 años"],["<1.500 g",65,"2 años"],["<2.500 g",35,"1 año"]]]
+Cuanto más chico, más tiempo se le da: tres, dos y un año. ~ 3 – 2 – 1 años ~ Conarem 2018, 2022 y Sub 2025
+Ojo: en otra pregunta del cursillo se corrige por semanas. Mirá qué dato te dan, peso o semanas. ~ 📝 Nota: hay dos criterios; por peso (Ministerio) o por semanas (Nelson)
+== Caso | ["caso",["🧮","Nació de 32 semanas con 1.400 g. Hoy tiene 6 meses.","¿Edad corregida y hasta cuándo?"]]
+Cuarenta menos treinta y dos: ocho semanas, dos meses. ~ 40 − 32 = 8 semanas
+Seis menos dos: cuatro meses. En la curva lo ubicás en cuatro. ~ Edad corregida: 4 meses ~ Conarem 2022
+Pesó mil cuatrocientos: se corrige hasta los dos años. ~ 1.400 g: hasta los 2 años ~ Conarem 2018
+
+# 🥣 | Desnutrición grave
+== Las dos caras | ["scale",[["bad","Marasmo","piel y hueso, irritable, con hambre"],["bad","Kwashiorkor","edema, apático, no quiere comer"],["bad","Mixto","las dos cosas"]]]
+El marasmo se adapta: se come su propia grasa y músculo. ~ Marasmo: falta de energía, adaptado
+El kwashiorkor no se adapta: se hincha, y el hígado se llena de grasa. ~ Kwashiorkor: edema, hígado graso
+El edema empieza en los dos pies. ~ Edema: inicia en ambos pies ~ Conarem 2025
+Y la piel se descama como pintura vieja. ~ Dermatosis en «pintura desconchada» ~ Conarem 2024 y FCM-UNA 2025
+== Con una cinta | ["cards",[["<115 mm","perímetro del brazo: grave"],["6–59","meses de edad"],["10 s","apretar los dos pies"]]]
+Con una cinta en el brazo ya podés detectarlo, en cualquier lugar. ~ Perímetro braquial <115 mm: grave
+Para el edema, apretá los dos pies diez segundos. ~ Fóvea bilateral tras 10 s
+== El orden del tratamiento | ["steps",["Azúcar, calor y antibiótico","Rehidratar despacio, por boca","Electrolitos: potasio, magnesio, zinc","F-75: poco y seguido","Transición de 3 días","F-100: que crezca"]]
+Los primeros días no se busca que engorde. Se busca que no se muera. ~ Estabilizar: evitar hipoglucemia, hipotermia, infección ~ Conarem 2025
+Antibiótico siempre, aunque no tenga fiebre: no tiene fuerza ni para hacer fiebre. ~ Antibiótico de rutina
+El hierro no se da al principio, porque alimenta a las bacterias. ~ Hierro: recién en rehabilitación
+Señales de que pasó la etapa: vuelve el apetito y baja el edema. ~ Pasa de fase: apetito + baja el edema
+== Vitamina A | ["cards",[["50.000","UI: menos de 6 meses"],["100.000","UI: 6 a 12 meses"],["200.000","UI: más de 1 año"]]]
+A los ocho meses, cien mil unidades. ~ 6–12 meses: 100.000 UI ~ Conarem Sub 2023 y Sub 2026
+== Caso | ["caso",["⚠️","Niño grave. Al tercer día le dan F-100 a voluntad. Al quinto: taquicardia, hígado grande, no respira bien, fósforo de 0,9.","¿Qué pasó?"]]
+Comió demasiado rápido: síndrome de realimentación.
+La insulina metió el fósforo, el potasio y el magnesio en la célula. ~ ↓Fósforo, ↓K, ↓Mg
+Volver atrás con la comida, y reponer. ~ Reducir aporte + reponer
+La alarma es un pulso y una respiración que suben de golpe. ~ Alerta: ↑FC y ↑FR
+
+# 👁️ | Vitamina A y D
+== Vitamina A | ["time",[["Primero","ve mal de noche"],["Después","ojo seco, manchas de Bitot"],["Al final","úlcera y ceguera"]]]
+Es la primera causa de ceguera infantil evitable. ~ 1.ª causa de ceguera prevenible
+Manchas de Bitot: como espuma blanca en la conjuntiva. ~ Bitot: placas espumosas
+La forma que trabaja en la célula es el ácido retinoico. ~ Forma más activa: ácido retinoico ~ Conarem 2019
+Mucha también es mala: fontanela abombada y dolor de cabeza. ~ Exceso: seudotumor cerebral
+== Vitamina D | ["steps",["Sin vitamina D no entra calcio","Baja el calcio, sube la PTH","Baja el fósforo","El hueso no se endurece: raquitismo"]]
+El hueso crece, pero blando. ~ Raquitismo: mala mineralización
+El cursillo dice alta mineralización. Es al revés: mala mineralización. ~ 📝 Nota: el PDF dice «alta mineralización»; es deficiente
+Muñecas anchas, rosario en las costillas, piernas arqueadas y fosfatasa alcalina alta. ~ Rosario, muñecas anchas, FA alta
+== Dar y no pasarse | ["scale",[["ok","Menor de 1 año","400 UI por día"],["warn","Leche materna","trae poca"],["bad","Exceso","calcio alto: vómitos, poliuria, cálculos"]]]
+Todo bebé con pecho necesita gotas de vitamina D. ~ 400 UI/día en <1 año ~ Conarem Sub 2025
+El joven del gimnasio con suplementos y calcio alto: exceso de vitamina D. ~ Hipercalcemia: exceso de D ~ Conarem Sub 2023
+== Caso | ["caso",["🦴","Lactante de 14 meses, piel oscura, solo pecho, sin gotas ni sol. Piernas arqueadas. Calcio normal, fósforo bajo, FA 1.200.","¿Qué es?"]]
+Piel oscura, poco sol y pecho sin gotas: raquitismo nutricional.
+El calcio puede estar normal, porque la P T H lo saca del hueso. ~ Calcio normal por PTH alta
+Radiografía de muñeca: metáfisis en copa y deshilachada. ~ Rx: metáfisis en copa
+Si con vitamina D no mejora, pensá en el riñón o en la forma hereditaria. ~ No responde: raquitismo hipofosfatémico
+
+# 🍊 | Vitaminas B, C y minerales
+== Las B | ["scale",[["bad","B1 tiamina","beriberi: corazón y nervios; ronquera"],["warn","B2","boca y ojos: queilosis"],["bad","B3 niacina","pelagra: diarrea, dermatitis, demencia"],["bad","B6","convulsiones del lactante; isoniazida"]]]
+Beriberi: corazón, nervios, y ronquera por el nervio laríngeo. ~ B1: beriberi, Wernicke
+Pelagra son las tres D, en pueblos que comen maíz. ~ B3: diarrea, dermatitis, demencia
+Lactante que convulsiona y no responde: piridoxina. ~ Convulsión rebelde: B6, 100 mg
+== Biotina, folato y B12 | ["scale",[["warn","Biotina","clara de huevo cruda"],["bad","Folato","leche de cabra, tubo neural"],["bad","B12","mamá vegana, íleon; da síntomas neurológicos"]]]
+Mucha clara cruda: falta biotina, porque la avidina la atrapa. ~ Clara cruda: déficit de biotina ~ Conarem 2020
+Las dos hacen anemia de glóbulos grandes. Solo la B doce toca los nervios. ~ B12: síntomas neurológicos
+== Vitamina C | ["cards",[["🦷","Encías hinchadas y violetas"],["🦵","Le duele que lo alcen"],["🩹","No cicatriza"],["🍊","Cítricos, guayaba"]]]
+Sin vitamina C no hay buen colágeno: escorbuto. ~ Escorbuto: encías, dolor de piernas, rosario
+Ayuda a absorber el hierro. Dalos juntos. ~ Mejora la absorción de hierro
+El rosario del escorbuto es puntiagudo y duele. El del raquitismo es redondo y no duele. ~ Rosario: escorbuto doloroso · raquitismo indoloro
+== Zinc y yodo | ["scale",[["warn","Zinc","no crece, dermatitis en boca y ano, diarrea"],["bad","Yodo","1.ª causa evitable de daño cognitivo"]]]
+Zinc: crecimiento y cientos de enzimas. ~ Zinc: crecimiento lineal, enzimas ~ Conarem 2023 y 2024
+Yodo y hierro protegen el cerebro. ~ Yodo y hierro: potencial cognitivo ~ Conarem 2018
+No des zinc y hierro a la misma hora, porque compiten. ~ Zinc e hierro: separar
+== Caso | ["caso",["🌽","Niño de 5 años desnutrido que come casi solo maíz. Manchas oscuras en cuello y manos, justo donde da el sol. Diarrea.","¿Qué falta?"]]
+La mancha en el cuello es el collar de Casal. ~ Collar de Casal: niacina
+Pelagra: niacina, y comida variada. ~ Pelagra: B3
+
+# 🩸 | Anemia: por dónde empezar
+== El número | ["bars",[["6–59 meses",80,"<11"],["5–11 años",85,"<11,5"],["12–14 años",92,"<12"]]]
+El corte depende de la edad: once, once y medio, doce. ~ 11 – 11,5 – 12 g/dl ~ Conarem 2024
+Los primeros tres estudios: hemograma, frotis y reticulocitos. ~ Hemograma, frotis, reticulocitos ~ Conarem Sub 2026
+== El camino | ["steps",["¿Reticulocitos altos? Se rompen o se pierden","¿Bajos? No se fabrican","Mirar el tamaño: VCM","Chico: hierro, talasemia","Grande: folato, B12"]]
+Los reticulocitos te dicen si la médula está respondiendo. ~ Altos: hemólisis o sangrado · Bajos: producción
+El tamaño ordena el resto. ~ Micro, normo o macrocítica
+== Cómo se adapta | ["cards",[["💓","Late más"],["🫁","Saca más oxígeno"],["🧠","Manda sangre al cerebro"],["👂","Soplo por flujo"]]]
+Sube el gasto cardíaco. Lo que no baja es el consumo de oxígeno. ~ No disminuye el consumo de O₂ ~ FCM-UNA 2024
+Por eso muchas veces se oye un soplo. ~ Soplo funcional ~ FCM-UNA 2026
+La palidez recién se ve con siete u ocho. ~ Palidez visible: Hb 7–8
+== Las que confunden | ["scale",[["ok","Fisiológica","6–8 semanas de vida: no tratar"],["warn","Enfermedad crónica","hierro bajo, ferritina ALTA"],["warn","Rasgo talasémico","VCM muy bajo, muchos glóbulos rojos"]]]
+En la inflamación, la ferritina está alta. En la ferropenia, baja. ~ Enfermedad crónica: ferritina alta ~ Conarem Sub 2026
+Si dividís el tamaño por el número de glóbulos rojos y da menos de trece, es talasemia. ~ Mentzer: VCM/GR <13 talasemia
+== Caso | ["caso",["🐐","Lactante de 8 meses alimentado con leche de cabra. Anemia, VCM 108, neutrófilos hipersegmentados.","¿Qué falta?"]]
+Glóbulos grandes y neutrófilos con muchos lóbulos: megaloblástica.
+La leche de cabra casi no tiene folato. ~ Leche de cabra: déficit de folato ~ Conarem Sub 2026
+Antes de dar folato, asegurate de que no falte B doce. El folato corrige la sangre, pero no el nervio. ~ Medir B12 antes de dar folato
+
+# 🧲 | Anemia ferropénica
+== Por qué pasa | ["time",[["0–6 meses","vive de las reservas"],["9–24 meses","pico: poca carne, mucha leche"],["Adolescente","crece y menstrúa"]]]
+Nace con hierro para unos cuatro a seis meses. Después depende de la comida. ~ Reservas: 4–6 meses
+La leche de vaca tiene poco hierro y hace sangrar el intestino. ~ Leche de vaca: poco hierro + microsangrado
+El hierro del pecho es poco, pero se absorbe dos o tres veces mejor. ~ Pecho: se absorbe 2–3 veces más ~ FCM-UNA 2024
+== El laboratorio | ["cards",[["⬇️","Ferritina: lo primero en caer"],["⬇️","Hierro y saturación"],["⬆️","Transferrina"],["⬆️","RDW y plaquetas"]]]
+Primero se vacía el depósito, después baja el hierro, y al final la hemoglobina. ~ Ferritina → hierro → Hb
+Células chicas, pálidas y de distinto tamaño. ~ Microcítica, hipocrómica, RDW alto
+== Prevenir y tratar | ["scale",[["ok","Prevenir","con pecho, desde el 4.º mes"],["ok","Tratar","3–6 mg/kg/día de hierro elemental"],["warn","Leche de vaca","menos de 500–700 ml después del año"]]]
+Con lactancia exclusiva, hierro desde el cuarto mes. ~ Hierro desde los 4 meses ~ FCM-UNA 2022
+De tres a seis por kilo, de hierro elemental, no de sal. ~ Hierro elemental ~ FCM-UNA 2022 y 2026
+Lejos de la leche y con jugo de naranja. ~ Con vitamina C, lejos de la leche
+Se sigue dos o tres meses después de normalizar, para llenar el depósito. ~ Seguir 2–3 meses más
+== Caso | ["caso",["🧊","Niña de 18 meses, pálida, irritable, mastica hielo. Toma litro y medio de leche de vaca por día. Hb 7,2, VCM 62.","¿Cómo sabés que el hierro funciona?"]]
+Hielo, mucha leche y células chicas: ferropénica. ~ Pagofagia ~ Conarem Sub 2024
+Con el tratamiento, a la semana suben los reticulocitos. ~ 5–10 días: pico de reticulocitos
+Al mes, la hemoglobina subió un punto o más. ~ 1 mes: +1 g/dl o más
+Si no, casi siempre es que no lo toma, o sigue con tanta leche. ~ No responde: adherencia, leche, celíaca, sangrado
+
+# 🔴 | Anemias hemolíticas
+== Las pistas | ["cards",[["⬆️","Reticulocitos"],["🟡","Bilirrubina indirecta"],["⬆️","LDH"],["⬇️","Haptoglobina"],["🫃","Bazo grande"]]]
+Se rompe la célula, y se derrama todo. ~ ↑Retis, ↑BI, ↑LDH, ↓haptoglobina
+Coombs positivo, autoinmune. Negativo, mirá la forma. ~ Coombs: separa la inmune
+== Drepanocítica | ["scale",[["bad","Fiebre","urgencia: ceftriaxona, neumococo"],["bad","Dolor","vasooclusión; dactilitis en el bebé"],["bad","Bazo que crece de golpe","secuestro: shock"],["bad","Tórax agudo","fiebre + infiltrado"]]]
+Con fiebre no se espera: ya no tiene bazo que lo defienda. ~ Fiebre: emergencia, asplenia funcional
+Dedos hinchados en un bebé es lo primero. ~ 1.ª manifestación: dactilitis
+Osteomielitis por Salmonella. ~ Osteomielitis: Salmonella y S. aureus
+Hidroxiurea, vacunas y penicilina preventiva. ~ Hidroxiurea, penicilina, vacunas
+== Esferocitosis y G6PD | ["scale",[["warn","Esferocitosis","familia, bazo grande, CHCM alta, cálculos"],["warn","G6PD","varón; habas, sulfas, infección"]]]
+Esferocitosis: sacar el bazo la cura, desde los seis años. ~ Esplenectomía: ≥6 años, vacunar antes
+Orina oscura uno o dos días después de comer habas: G seis P D. ~ G6PD: hemólisis a las 24–48 h
+No midas la enzima en plena crisis: sale falsamente normal. ~ No medir G6PD durante la crisis
+== Parvovirus | ["steps",["Frena la médula una semana","Al sano no le pasa nada","Al que tiene hemólisis se le cae la Hb","Reticulocitos en cero"]]
+Hemólisis crónica que de golpe empeora, sin reticulocitos: parvovirus B diecinueve. ~ Crisis aplásica: parvovirus B19
+== Talasemia mayor | ["cards",[["👶","Desde los 6 meses"],["💀","Cara y cráneo que crecen"],["🩸","Transfusiones"],["🧲","Hierro de más: quelantes"]]]
+Aparece a los seis meses, cuando se acaba la hemoglobina fetal. ~ Beta talasemia mayor: 2.º semestre
+Vive de transfusiones, y el hierro acumulado daña el corazón. ~ Transfusión + quelación
+En el síndrome urémico hemolítico, esquistocitos y plaquetas bajas. ~ SHU: esquistocitos + trombocitopenia ~ Conarem Sub 2025
+
+# 🪱 | Gusanos del intestino
+== Ascaris | ["steps",["Traga los huevos","La larva pasa por el pulmón","Vuelve y crece en el intestino","Muchos: se hace un ovillo"]]
+En el pulmón da tos con eosinófilos. En el intestino, puede tapar. ~ Löffler → obstrucción ~ Conarem 2023 y 2024
+También se mete en la vía biliar. ~ Obstrucción intestinal o biliar ~ FCM-UNA 2023
+Tratamiento común: albendazol, o mebendazol cien miligramos dos veces por día, tres días. ~ Mebendazol 100 mg c/12 h × 3 días ~ FCM-UNA 2021
+Si está obstruido, piperazina, que los paraliza. ~ Obstrucción: piperazina ~ Conarem Sub 2025
+== Los que entran por la piel | ["scale",[["bad","Uncinaria","anemia ferropénica; no obstruye"],["bad","Strongyloides","diarrea, larva currens; grave con corticoides"],["warn","Larva cutánea","camino rojo que pica: perro y gato"]]]
+Uncinaria chupa sangre: anemia. Lo que no hace es obstruir. ~ Uncinaria: anemia, no obstruye ~ FCM-UNA 2024
+Entre uno y dos años, albendazol doscientos. ~ 12–24 meses: albendazol 200 mg ~ Conarem Sub 2026
+Strongyloides entra por la piel, de la tierra. ~ Larvas filariformes por la piel ~ Conarem 2026
+Se trata con ivermectina. Hacelo antes de dar corticoides, porque se disemina. ~ Ivermectina; antes de corticoides
+Caminito rojo que avanza y pica: larva migrans cutánea. ~ Tracto serpiginoso: larva migrans ~ FCM-UNA 2023
+== Oxiuros y Trichuris | ["scale",[["ok","Oxiuros","pica de noche, no duerme; cinta adhesiva"],["bad","Trichuris","disentería, prolapso rectal"]]]
+El hombre es el único huésped del oxiuro. No le eches la culpa al perro. ~ Único huésped: el hombre ~ Conarem 2022
+Pica de noche y no duerme. ~ Prurito nocturno, sueño interrumpido ~ FCM-UNA 2023
+Se trata toda la familia, y se repite a las dos semanas. ~ Albendazol a todos; repetir a las 2 semanas
+== Caso | ["caso",["🤢","Niño de 5 años, zona rural. Vómitos, panza hinchada hace 2 días, vomitó una lombriz. Se palpa una masa que se mueve.","¿Le das albendazol?"]]
+Masa, vómitos y lombriz: ovillo de Ascaris. ~ Obstrucción por Ascaris
+Cuidado: al matarlos todos juntos se puede tapar peor. ~ Albendazol en obstrucción: puede empeorar
+Ayuno, sonda, suero y piperazina. Si hay peritonitis, cirugía. ~ Sonda + hidratación + piperazina
+
+# 🔬 | Protozoos y tejidos
+== Ameba y Giardia | ["scale",[["bad","Entamoeba","sangre y moco; absceso en el hígado"],["warn","Giardia","sin sangre, grasosa, gases, no crece"]]]
+Ameba: colon y sangre. Metronidazol, y después un amebicida luminal. ~ Metronidazol + paromomicina ~ Conarem 2021
+Giardia: duodeno, heces grasosas y flatulencia. ~ Diarrea, hinchazón, flatulencia ~ FCM-UNA 2024
+Alcanzan diez quistes, y el cloro no los mata. Hay que hervir el agua. ~ 10–100 quistes; resisten cloro y UV ~ Conarem Sub 2026
+Más en déficit de I g A y en fibrosis quística. ~ Inmunodeficiencia, fibrosis quística ~ Conarem Sub 2023
+== Toxocara | ["scale",[["bad","Visceral","1–2 años, cachorro, hígado grande, eosinófilos"],["bad","Ocular","mayor, un ojo, sin eosinofilia"]]]
+Come tierra y juega con cachorros: Toxocara canis. ~ Larva migrans visceral: T. canis ~ Conarem Sub 2025
+Puede dañar un ojo, y se confunde con un tumor. ~ Ocular: leucocoria, estrabismo
+En ojo o cerebro, tres a cuatro semanas de tratamiento, con corticoide. ~ Ojo o SNC: 3–4 semanas ~ Conarem Sub 2024
+== Taenia solium | ["steps",["Come cerdo crudo: tenia en el intestino","Come los huevos: quistes en el cuerpo","Quiste en el cerebro: convulsión"]]
+El que come cerdo tiene la tenia. El que traga los huevos tiene la cisticercosis. No es lo mismo. ~ Carne: teniasis · Huevos: cisticercosis
+Primera convulsión en un niño de zona rural: neurocisticercosis. ~ Neurocisticercosis: convulsiones
+Albendazol con corticoide y anticonvulsivante. Primero mirá el fondo de ojo. ~ Albendazol + corticoide
+
+# 🦟 | Sarna y piojos
+== Escabiosis | ["cards",[["🌙","Pica de noche"],["👨‍👩‍👧","Toda la familia"],["🖐️","Entre los dedos, muñecas"],["👶","Lactante: palmas, plantas, cabeza"]]]
+Pica de noche y a todos en la casa: sarna. ~ Prurito nocturno + convivientes
+La marca típica es el surco. ~ Lesión clásica: túnel o surco
+En el lactante aparece en cabeza, palmas y plantas. ~ Lactante: cuero cabelludo, palmas, plantas
+== Tratamiento | ["steps",["Permetrina al 5 %, 8–14 horas","Lactante: también la cabeza","A toda la casa el mismo día","Lavar ropa y sábanas","Repetir en una semana"]]
+En el lactante la crema va en todo el cuerpo, incluida la cabeza. ~ <2 años: incluir cuero cabelludo ~ Conarem Sub 2026
+Grave o inmunodeprimido: ivermectina por boca. ~ Grave: ivermectina oral ~ Conarem Sub 2023
+La picazón puede seguir dos a cuatro semanas, y no es fracaso. ~ Prurito residual: 2–4 semanas
+== Piojos | ["cards",[["👧","3–12 años"],["🤝","Cabeza con cabeza"],["🚫","Lindano y malatión: no en lactantes"]]]
+Se contagia de cabeza a cabeza. No vuelan ni saltan. ~ Contacto directo
+Revisá la nuca y detrás de las orejas. ~ Liendres: nuca y retroauricular
+Lindano y malatión no van en recién nacidos ni lactantes. ~ Malatión y lindano: no en lactantes
+Con esto cerramos la semana catorce. ¡Excelente, doc!
