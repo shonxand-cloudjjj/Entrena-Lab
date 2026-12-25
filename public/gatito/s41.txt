@@ -103,7 +103,7 @@ Si te dijeran que a ella le toca otro hospital por no tener seguro, sería segme
 Son las competencias y acciones para mejorar la salud de la población. ~ FESP ~ Conarem 2018 y 2021
 Hoy están ordenadas en cuatro grupos. ~ 4 grupos: evaluación, políticas, recursos, acceso
 == Hay dos listas | ["scale",[["warn","La de Paraguay","3 promoción · 8 recursos humanos"],["ok","La renovada de la OPS","3 investigación · 6 recursos humanos"]]]
-Ésta es la trampa: el número cambia según la lista. ~ 📝 Nota: dos numeraciones distintas
+Ésta es la trampa: el número cambia según la lista. ~ 📝 Nota: valen las dos; si no aclaran, la de Paraguay
 En la de Paraguay, la tres es promoción de la salud. ~ Paraguay: FESP 3, promoción ~ Conarem 2023
 En la renovada, la tres es investigación. ~ Renovada: FESP 3, investigación
 Recursos humanos es la ocho en una, y la seis en la otra. ~ RR. HH.: 8 (Paraguay) o 6 (renovada) ~ Conarem 2024
@@ -142,7 +142,7 @@ Se resuelve la mayoría de los problemas, y cuesta menos. ~ APS: más costo-efic
 # 🩺 | La USF por dentro
 == El equipo | ["cards",[["👩‍⚕️","Médico"],["🩺","Lic. enfermería"],["🤰","Lic. obstetricia"],["💉","Auxiliar o técnico"],["🦷","Odontólogo: 1 cada 3 USF"],["🏘️","Agente: hasta 1.000 personas"]]]
 Un odontólogo cada tres U S F. ~ Odontólogo: 1 cada 3 USF
-La pregunta de dos mil veinte dice cada dos. Es la norma vieja. ~ 📝 Nota: Conarem 2020 dice cada 2
+La pregunta de dos mil veinte dice cada dos. Es la norma vieja. ~ 📝 Nota: para mí, 1 cada 3 (Conarem 2020 decía 2)
 Un agente comunitario cada mil habitantes. ~ Agente comunitario: hasta 1.000
 == Los tipos | ["scale",[["ok","Estándar","L–V 7 a 15; 3.500–5.000"],["ok","Extendida","L–V 7 a 21"],["warn","Satélite","hasta 1.000; la lleva enfermera u obstetra"],["warn","Móvil","itinerante, desde la Región"],["ok","Ampliada","24 horas, con laboratorio"]]]
 Estándar urbana: tres mil quinientos a cinco mil. ~ Estándar ~ Conarem 2020, 2023 y 2024
@@ -204,7 +204,7 @@ Y para saber por qué no vacunan, un grupo focal. ~ Creencias y miedos: grupo fo
 Precoz, periódico, completo y de amplia cobertura. ~ Prenatal eficiente ~ Conarem 2019
 Cuatro controles o más es el indicador. ~ ≥4 controles ~ Conarem 2026
 Ácido fólico, para el tubo neural. ~ Ácido fólico: tubo neural ~ Conarem 2023
-El texto de este año dice cinco miligramos, desde dos meses antes. El examen de dos mil veinticuatro marcó tres meses. ~ 📝 Nota: texto, 5 mg desde 2 meses antes · Conarem 2024, 3 meses
+El texto de este año dice cinco miligramos, desde dos meses antes. El examen de dos mil veinticuatro marcó tres meses. ~ 📝 Nota: para mí, 3 meses antes (0,4 mg; con riesgo, 5 mg)
 == Vacunas en el embarazo | ["scale",[["ok","Tdpa","una dosis desde las 20 semanas"],["ok","Influenza","desde las 20 semanas"],["ok","Td","si le faltan dosis"],["bad","Rubéola","no; en el puerperio sí"]]]
 Td o Tdpa, e influenza. ~ Td/Tdpa + influenza ~ Conarem 2021
 Rubéola tiene virus vivo: se espera al puerperio. ~ Rubéola: puerperio ~ Conarem 2022
@@ -279,7 +279,7 @@ El tío fue el primero que se detectó: caso índice. ~ Tío: caso índice
 Y primero controlás: fuente, transmisión y susceptibles. No esperes el informe final. ~ Control inmediato
 == Definir un caso | ["scale",[["warn","Sospechoso","clínica, sin laboratorio"],["warn","Probable","clínica, laboratorio no definitivo"],["bad","Confirmado","laboratorio definitivo o nexo"],["ok","Descartado","laboratorio negativo"]]]
 Confirmado puede no tener síntomas. ~ Confirmado: con o sin síntomas
-Un simulacro define sospechoso como «sin evidencia definitiva». En el texto, eso es probable. ~ 📝 Nota: simulacro y texto difieren
+Un simulacro define sospechoso como «sin evidencia definitiva». En el texto, eso es probable. ~ 📝 Nota: para mí, sospechoso es SIN laboratorio
 
 # 🌎 | IAAS, clima y alimentación
 == Infección en el hospital | ["cards",[["🚿","Sonda urinaria"],["🌬️","Respirador"],["🔪","Herida operatoria"],["🩸","Catéter CENTRAL"]]]
