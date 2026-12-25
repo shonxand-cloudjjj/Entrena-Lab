@@ -4116,7 +4116,14 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.getElement
 
 let DEFER=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();DEFER=e;$('#instbtn').style.display='inline-flex'});
 $('#instbtn').onclick=()=>{if(DEFER){DEFER.prompt();DEFER=null;$('#instbtn').style.display='none'}};
-if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}
+if('serviceWorker' in navigator){const SW=navigator.serviceWorker,had=!!SW.controller;let reg=null,last=0;
+  // busca versión nueva al abrir y cada vez que se vuelve a la app; si hay, avisa (no recarga solo para no cortar un examen)
+  const look=()=>{if(reg&&document.visibilityState==='visible'&&Date.now()-last>60000){last=Date.now();reg.update().catch(()=>{})}};
+  window.addEventListener('load',()=>SW.register('sw.js',{updateViaCache:'none'}).then(r=>{reg=r;look()}).catch(()=>{}));
+  document.addEventListener('visibilitychange',look);window.addEventListener('pageshow',look);
+  SW.addEventListener('controllerchange',()=>{if(!had||document.getElementById('nuevaV'))return;
+    document.body.insertAdjacentHTML('beforeend','<div id="nuevaV" role="status" style="position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:100000;margin:auto;max-width:460px;background:#111;color:#fff;border-radius:14px;padding:12px 14px;display:flex;gap:10px;align-items:center;box-shadow:0 8px 30px rgba(0,0,0,.35);font-size:16px"><span style="flex:1">✨ Hay una versión nueva</span><button type="button" style="font:inherit;font-weight:700;background:#fff;color:#111;border:0;border-radius:10px;min-height:44px;padding:0 14px">Actualizar</button><button type="button" aria-label="Después" style="font:inherit;background:transparent;color:#fff;border:0;min-width:44px;min-height:44px">✕</button></div>');
+    const d=document.getElementById('nuevaV'),[a,b]=d.querySelectorAll('button');a.onclick=()=>location.reload();b.onclick=()=>d.remove()})}
 load();
 fetch('repaso/index.json').then(r=>r.json()).then(d=>{RI=d;if(B.length)render()}).catch(()=>{});
 fetch('memo.json').then(r=>r.json()).then(d=>{MEMO=d;if(B.length)render()}).catch(()=>{});
