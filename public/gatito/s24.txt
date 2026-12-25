@@ -1,0 +1,206 @@
+// Semana 24. Mismo formato que s1.txt
+# R | Resumen de la Semana 24
+== Semana 24: del esófago al íleon | ["esto","ulcera"]
+¡Hola! Hoy toca Cirugía: esófago, estómago, obesidad e intestino delgado.
+Vamos con lo que más toman. ~ Cirugía: esófago, estómago, delgado
+== Esófago | ["eso","aca"]
+No hay ondas, y el esfínter no se abre: acalasia. ~ Acalasia: aperistalsis + relajación incompleta ~ Conarem 2023 y 2026
+Dificultad para tragar: primero endoscopía. ~ Disfagia: endoscopía ~ Conarem 2020 y 2023
+== Estómago | ["scale",[["ok","Temprano","mucosa y submucosa"],["warn","Estadificar la T","ecoendoscopía"],["warn","Dumping","dieta, octreótido"]]]
+Temprano es que no pase de la submucosa, aunque haya ganglios. ~ Temprano: mucosa y submucosa ~ Conarem 2021
+Para saber cuánto entró: ecoendoscopía. ~ T: ecoendoscopía ~ Conarem 2024
+== Obesidad | ["esto","roux"]
+Treinta y cinco con enfermedades, o cuarenta solo. ~ IMC ≥35 + comorbilidad ~ Conarem 2024 y 2025
+Restringe y malabsorbe: Y de Roux. ~ Mixta: Y de Roux ~ Conarem 2022
+== Delgado | ["gut","crohn"]
+Crohn: íleon terminal y ciego, en todo el grosor. ~ Crohn: íleon terminal, transmural ~ Conarem 2021 y 2023
+Meckel: la mucosa extra es gástrica. ~ Meckel: mucosa gástrica ~ Conarem 2025
+== ¡Listo! | ["cards",[["🍽️","9 clases cortas"],["🐾","Un tema a la vez"]]]
+Ese fue el resumen. Elegí una clase y la vemos despacio.
+
+# 🔥 | Reflujo y Barrett
+== Por qué sube el ácido | ["esto","hiato"]
+El esfínter está flojo, o hay una hernia. ~ Falla el EEI ± hernia hiatal
+La acidez es lo más común. ~ Pirosis: el síntoma principal ~ FCM-UNA 2021
+Puede tener síntomas sin lesiones, y lesiones sin síntomas. ~ Síntomas ≠ esofagitis ~ FCM-UNA 2022
+Un poco de reflujo es normal, de día y parado. ~ Fisiológico: despierto y de pie ~ Conarem Sub 2024
+== Estudiar | ["scale",[["ok","Endoscopía","mirar el daño"],["ok","pH de 24 h","demostrar el ácido"],["ok","Manometría","antes de operar"],["ok","Impedancia","reflujo que no es ácido"]]]
+Antes de operar, manometría: para no operar una acalasia. ~ Manometría antes de la cirugía
+La impedancia sirve para el reflujo. ~ Impedancia: reflujo ~ Conarem 2026
+Savary tres: erosiones en todo el contorno. ~ Savary-Miller 3: circunferencial ~ FCM-UNA 2021
+== Barrett | ["eso","barrett"]
+Tanto ácido, que el esófago se disfraza de intestino. ~ Barrett: metaplasia intestinal
+Es el que tiene el esfínter más dañado. ~ Barrett: mayor defecto del EEI ~ Conarem 2022
+Multiplica por cuarenta el riesgo de adenocarcinoma. ~ Adenocarcinoma: × 40
+Sin displasia, control. Con displasia alta, ablación. ~ Displasia alta: ablación o resección endoscópica
+== Operar | ["esto","nissen"]
+Nissen: el fondo del estómago abraza todo el esófago. ~ Nissen: 360°
+La válvula mide al menos tres centímetros. ~ Funduplicatura ≥3 cm ~ Conarem Sub 2023
+La presión queda al doble de la gástrica. ~ Presión: 2 × la gástrica ~ Conarem Sub 2026
+Si mueve mal, una parcial, para que pueda tragar. ~ Mala motilidad: Toupet o Dor
+== Caso | ["caso",["🤢","Operado de Nissen hace 5 días. Vomita, dolor en el pecho, no puede eructar.","¿Es normal?"]]
+No eructar puede ser normal al principio. Dolor y vómitos, no. ~ Gas-bloat: esperable; dolor + vómitos: alarma
+Puede haberse subido la funduplicatura al tórax. ~ Herniación aguda del envoltorio
+Esofagograma ya, y si se confirma, reoperar temprano. ~ Esofagograma → reoperar
+
+# 🎭 | Acalasia, hernias y otros
+== Acalasia | ["eso","aca"]
+Le cuesta tragar sólidos y líquidos, desde el principio. ~ Disfagia a sólidos y líquidos
+Se murieron las neuronas que relajan. ~ Pérdida de neuronas de Auerbach
+La manometría confirma. ~ Manometría: elección ~ Conarem 2023
+En Paraguay, pedí Chagas. ~ Descartar Chagas
+Heller: cortar el músculo, con una funduplicatura parcial. ~ Heller + Dor ~ Conarem 2018
+== Hernias del hiato | ["scale",[["ok","I: deslizante","sube la unión: reflujo; 95 %"],["bad","II: paraesofágica","sube el fondo: se estrangula"],["bad","III y IV","mixta, con otros órganos"]]]
+Tipo dos: el fondo rueda al lado del esófago. ~ Tipo II: fondo gástrico ~ Conarem 2021
+La paraesofágica con síntomas se opera. ~ Paraesofágica sintomática: cirugía
+Dolor, arcadas sin vómito, y la sonda no pasa: vólvulo gástrico. ~ Borchardt: vólvulo gástrico
+== Otros que confunden | ["scale",[["warn","Anillado o felino","eosinofílica: joven alérgico"],["warn","Sacacorchos","espasmo difuso"],["warn","Esclerodermia","falla abajo, arriba bien"]]]
+Esófago con anillos: esofagitis eosinofílica. ~ Eosinofílica ~ Conarem 2023
+Dolor de pecho y sacacorchos: espasmo, se confirma con manometría. ~ Espasmo difuso: manometría ~ Conarem Sub 2024
+Esclerodermia: el tercio de arriba, que es estriado, funciona. ~ Peristalsis proximal normal ~ Conarem Sub 2023
+== Caso | ["caso",["⚖️","Hombre de 68 años. Le cuesta tragar hace 3 meses, bajó 14 kilos. La manometría parece acalasia.","¿Heller?"]]
+Mayor, rápido y con tanta pérdida de peso: cuidado. ~ >60 años, <6 meses, pérdida de peso
+Un cáncer del cardias puede imitarla: seudoacalasia. ~ Seudoacalasia: cáncer del cardias
+Endoscopía con biopsia, y tomografía o ecoendoscopía, antes de cortar nada. ~ Endoscopía + ecoendoscopía primero
+
+# 💥 | Perforación y cáusticos
+== Desgarros | ["scale",[["ok","Mallory-Weiss","mucosa; sangra; para solo"],["bad","Boerhaave","todo el grosor; aire y pus"]]]
+Mallory sangra. Boerhaave se rompe. ~ Mallory: sangra · Boerhaave: perfora
+Mallory: arterial, y a veces masivo. ~ Sangrado arterial ~ Conarem 2025
+Boerhaave es del lado izquierdo, abajo. ~ Borde izquierdo distal ~ Conarem 2018
+== Perforación | ["steps",["Vómito, dolor","Aire bajo la piel del cuello","Esofagograma hidrosoluble","Antibiótico, ayuno","Cerrar en 24 horas"]]
+Vómito, dolor de pecho y crepita el cuello: Mackler. ~ Tríada de Mackler
+El esofagograma da el diagnóstico en nueve de diez. ~ Esofagograma: 90 % ~ Conarem Sub 2023
+Antes de un día, cerrar. Después, drenar y desviar. ~ <24 h: cierre primario
+== Cáusticos | ["scale",[["bad","Álcali","licúa: esófago, más profundo"],["warn","Ácido","costra: estómago"],["bad","No","vomitar, neutralizar, sonda a ciegas"]]]
+La soda cáustica sigue entrando. El ácido hace costra. ~ Álcali: licuefacción · Ácido: coagulación
+Endoscopía en las primeras veinticuatro horas. ~ Endoscopía <24 h
+Grado dos: úlceras con exudado y membranas. ~ Grado 2 ~ Conarem 2019
+Grado tres: laparotomía exploradora. ~ Grado 3: laparotomía ~ Conarem Sub 2024
+== Caso | ["caso",["🧴","Mujer que tomó soda cáustica hace 2 horas. Babea, ronca, estridor. Presión normal.","¿Endoscopía ya?"]]
+Primero la vía aérea: ronca y con estridor se está cerrando. ~ Estridor: intubar temprano
+Nada de vómito, ni leche, ni vinagre. ~ No emesis, no neutralizar
+Tomografía y endoscopía ese mismo día. ~ TC + endoscopía 12–24 h
+Y cuando está estable, preguntar por qué la tomó, y no dejarla sola. ~ Evaluación de salud mental
+
+# 🎗️ | Cáncer de esófago
+== Dos cánceres | ["scale",[["bad","Epidermoide","tercio medio; tabaco, alcohol, mate caliente"],["bad","Adenocarcinoma","abajo; Barrett, obesidad"]]]
+En el mundo, el epidermoide es el más común. ~ Epidermoide ~ Conarem 2018
+Los lugares: tercio medio y cardias. ~ Tercio medio y cardias ~ Conarem Sub 2026
+== Lo que cuenta | ["steps",["Se atora con carne","Después con puré","Después con agua","Baja de peso","Tos al tragar: fístula"]]
+Cuando no puede ni con sólidos, ya está tapado dos tercios. ~ Disfagia progresiva: >60 % ocluido
+Solo pasa líquidos: grado cuatro. ~ Solo líquidos: grado IV ~ Conarem 2021
+Tose al tragar: fístula con la tráquea, por el tumor. ~ Fístula: causa maligna ~ Conarem Sub 2023
+Ronquera: suele ser el recurrente izquierdo. ~ Ronquera: recurrente izquierdo
+== Estadificar y tratar | ["scale",[["ok","Mucosa","endoscopía"],["warn","T2 o ganglios","quimiorradio → cirugía"],["bad","Metástasis","stent, paliar"]]]
+Profundidad: ecoendoscopía. ~ T: ecoendoscopía ~ Conarem 2020 y Sub 2023
+Tercio medio: tres campos o transhiatal. ~ Medio: McKeown o transhiatal ~ Conarem 2018
+Si vuelve después de quimio y radio: esofagectomía de salvamento. ~ De salvamento ~ Conarem 2024
+== Caso | ["caso",["🌡️","Día 7 de una esofagectomía con unión en el cuello. Fiebre, la herida roja, sale saliva.","¿Reoperás?"]]
+Se abrió la unión. ~ Fuga anastomótica
+En el cuello es más común pero menos grave: se abre la herida y se cura. ~ Cervical: abrir la herida y curaciones
+En el tórax es sepsis: drenar, stent o cirugía. ~ Torácica: mediastinitis, drenaje urgente
+
+# 🕳️ | Úlcera
+== De dónde sale | ["esto","ulcera"]
+Helicobacter o antiinflamatorios. Casi no hay más. ~ H. pylori y AINE
+Duodenal: duele con hambre y de noche. Gástrica: duele al comer. ~ Duodenal: 2–3 h después · Gástrica: al comer
+Toda úlcera gástrica se biopsia, y se vuelve a mirar. ~ Gástrica: biopsia y control
+== Johnson | ["scale",[["ok","I","curvatura menor: ácido bajo"],["warn","II","gástrica + duodenal: ácido alto"],["warn","III","prepilórica: ácido alto"],["ok","IV","alta, cerca del cardias: bajo"],["warn","V","por AINE, cualquier lado"]]]
+Dos y tres son las del ácido. ~ II y III: acidez alta ~ Conarem 2021
+== Helicobacter | ["scale",[["ok","Buscar","histología, aire espirado, heces"],["ok","Tratar","IBP + bismuto + metronidazol + tetraciclina, 14 días"],["ok","Confirmar","aire espirado a las 4 semanas"]]]
+Se trata siempre después de sacar un cáncer temprano. ~ Indicación: tras resección de cáncer temprano ~ Conarem Sub 2024
+Hay que confirmar que se fue. ~ Erradicación: prueba del aliento
+== Se complica | ["scale",[["bad","Sangra","la más común y la que más mata"],["bad","Perfora","dolor de cuchillo, aire bajo el diafragma"],["warn","Tapa","vomita comida de ayer"]]]
+Sangra: endoscopía en veinticuatro horas. ~ Sangrado: endoscopía <24 h
+Forrest uno y dos A: se tratan por endoscopía. ~ Forrest Ia, Ib, IIa: terapia endoscópica
+Duodenal perforada: parche de epiplón. ~ Duodenal perforada: Graham
+Gástrica perforada y estable: gastrectomía distal, porque puede ser cáncer. ~ Gástrica estable: gastrectomía distal ~ Conarem 2024
+== Caso | ["caso",["🤮","Hombre de 60 años, úlcera de años. Vomita comida del día anterior, sin bilis. pH 7,55, potasio 2,6, cloro 80.","¿Qué suero?"]]
+Se tapó la salida, y perdió ácido. ~ Estenosis pilórica
+Alcalosis con cloro y potasio bajos. ~ Alcalosis hipoclorémica hipopotasémica
+Salino con potasio, sonda, y recién después endoscopía. ~ Salino 0,9 % + KCl
+Y biopsia: la mitad son cáncer. ~ Descartar cáncer
+
+# 🎯 | Cáncer gástrico y otros tumores
+== Riesgo | ["steps",["H. pylori","Gastritis atrófica","Metaplasia","Displasia","Cáncer"]]
+Es una escalera de años. ~ Cascada de Correa
+Sal, humo y tabaco suben. La aspirina parece bajar. ~ AAS: ↓ riesgo ~ Conarem Sub 2024
+Epstein Barr también participa. ~ Epstein-Barr ~ Conarem Sub 2026
+Si le sacaron parte del estómago con Billroth dos, tiene más riesgo. ~ Muñón: Billroth II ~ Conarem 2026
+== Temprano y avanzado | ["layers",["T1: mucosa y submucosa = temprano","T2: músculo","T3: subserosa","T4: sale a la serosa"]]
+Subserosa: T tres. ~ T3: subserosa ~ Conarem Sub 2025
+Polipoide es tipo uno. ~ Temprano tipo I: polipoide ~ Conarem 2021
+Ganglio en la clavícula izquierda: Virchow. En el ombligo: hermana María José. ~ Virchow, María José, Krukenberg
+== Operar | ["scale",[["ok","Mucosa chico","endoscopía"],["warn","Distal","gastrectomía subtotal"],["bad","Alto o difuso","gastrectomía total + D2"]]]
+Ganglios sospechosos en la curvatura menor alta: total con D dos. ~ Total + D2 ~ Conarem 2019
+Quimio antes y después, en los avanzados. ~ Quimioterapia perioperatoria
+== Los otros | ["scale",[["ok","Linfoma MALT","se cura matando al Helicobacter"],["warn","GIST","CD117; sangra; imatinib"],["ok","Carcinoide I","anemia perniciosa, gastrina alta"],["bad","Carcinoide III","gastrina normal, agresivo"]]]
+Linfoma gástrico: culpable, el Helicobacter. ~ MALT: H. pylori ~ Conarem 2019
+G I S T nace en la célula de Cajal. ~ GIST: célula de Cajal ~ Conarem Sub 2026
+Carcinoide uno: anemia perniciosa. El tres no tiene gastrina alta. ~ Tipo I: anemia perniciosa ~ Conarem 2020
+== Caso | ["caso",["🩸","Hombre de 55 años. Vomitó sangre. Endoscopía: bulto liso de 6 cm, mucosa sana con una úlcera en la punta. Biopsia normal.","¿Descartás tumor?"]]
+Está debajo de la mucosa, por eso la pinza no lo agarra. ~ Subepitelial: biopsia superficial negativa
+Ecoendoscopía con aguja: C D ciento diecisiete positivo. GIST. ~ CD117 (c-KIT) +
+Se saca con borde, sin ganglios y sin romperlo. ~ Resección en cuña, sin linfadenectomía
+Imatinib después, si el riesgo es alto. ~ Alto riesgo: imatinib 3 años
+
+# ⚡ | Después de operar el estómago
+== Dumping | ["scale",[["warn","Temprano","15–30 min: mareo, diarrea, calor"],["warn","Tardío","2–3 h: hipoglucemia"]]]
+Temprano: la comida cae de golpe y arrastra agua. Mejora acostado. ~ Temprano: mejora acostado ~ Conarem 2021
+Tardío: se pasó de insulina, y mejora con azúcar. ~ Tardío: hipoglucemia 2–3 h ~ Conarem 2023
+Comidas chicas, sin líquido ni azúcar. ~ 1.º: dieta ~ Conarem 2020
+Si no alcanza, octreótido. ~ Octreótido ~ Conarem 2022
+== Otros | ["scale",[["warn","Gastritis por bilis","dolor que NO mejora al vomitar"],["warn","Asa aferente","dolor que SÍ mejora al vomitar"],["warn","Diarrea","vagotomía troncal"]]]
+¿Se le pasa al vomitar? Sí: asa aferente. No: bilis. ~ Alivia al vomitar: asa aferente
+Falta B doce, hierro y calcio. ~ Déficit: B12, hierro, calcio
+== Vasos y pliegues | ["scale",[["bad","Dieulafoy","arteria gorda que sangra sin úlcera"],["warn","Ménétrier","pliegues gigantes, pierde proteína"]]]
+Arteria grande y torcida bajo la mucosa: Dieulafoy. ~ Dieulafoy ~ Conarem 2022
+== Caso | ["caso",["😵","Mujer operada de bypass hace 2 meses. Vomitó 3 semanas. Hoy confusa, ve doble, camina mal. Le ponen suero glucosado y empeora.","¿Qué le faltaba?"]]
+Confusión, ojos y marcha: Wernicke. ~ Wernicke: confusión, oftalmoplejía, ataxia
+Le faltaba tiamina, y la glucosa terminó de gastarla. ~ Glucosa sin tiamina: la precipita
+Tiamina quinientos en vena, tres veces por día, antes del azúcar. ~ Tiamina 500 mg IV c/8 h
+
+# ⚖️ | Cirugía de la obesidad
+== Quién | ["bars",[["IMC ≥40",100,"siempre"],["35–40",80,"con enfermedad"],["30–35",55,"diabetes difícil"]]]
+Treinta y cinco con diabetes, presión o apnea. ~ ≥35 + comorbilidad ~ Conarem 2024 y 2025
+Las guías nuevas ya bajan el corte a treinta y cinco para todos. ~ 📝 Nota: ASMBS 2022, ≥35 sin importar comorbilidad
+== Qué | ["esto","roux"]
+Banda: solo aprieta. ~ Banda: restrictiva ~ Conarem 2022
+Manga: saca el fondo, donde se fabrica el hambre. ~ Manga: ↓ grelina; más reflujo
+Y de Roux: bolsita chica y desvío. ~ Y de Roux: restricción + malabsorción ~ Conarem 2022
+Con reflujo fuerte, Roux y no manga. ~ ERGE: preferir Roux
+== Lo que se complica | ["time",[["Días","fuga: el pulso sube"],["Semanas","trombosis, estenosis"],["Meses","hernia interna, cálculos"],["Años","vitaminas"]]]
+Pulso mayor a ciento veinte después de operar: fuga, hasta demostrar lo contrario. ~ FC >120: sospechar fuga
+Lo que más mata es la embolia. ~ Mortalidad: TEP y fuga
+Hierro, B doce, calcio y vitamina D para siempre. ~ Suplementos de por vida
+== Caso | ["caso",["🌀","Mujer con bypass hace 14 meses, bajó 50 kilos. Cólicos después de comer, hoy dolor fuerte continuo. Tomografía: vasos en remolino.","¿Gastritis?"]]
+Remolino en los vasos: el intestino se metió por un agujero. ~ Signo del remolino: hernia interna
+Es urgencia, aunque la panza esté blanda. ~ Riesgo de isquemia
+Laparoscopia hoy, y cerrar los defectos. ~ Exploración inmediata
+
+# 🪢 | Intestino delgado
+== Obstrucción | ["scale",[["warn","Bridas","ya lo operaron: 75 %"],["warn","Hernia","nunca lo operaron"],["bad","Estrangulada","fiebre, dolor fijo, lactato"]]]
+¿Lo operaron antes? Bridas. ¿No? Revisá las ingles. ~ Operado: bridas · Virgen: hernia
+Dolor que no cede, fiebre, pulso rápido y acidosis: estrangulada. ~ Estrangulación ~ Conarem 2022
+Bridas sin alarma: sonda, suero y esperar uno a tres días. ~ No complicada: conservador 48–72 h
+== Crohn | ["gut","crohn"]
+Salta pedazos, y toma toda la pared. ~ Transmural y salteado ~ Conarem 2021
+Íleon terminal y ciego. ~ Íleon terminal ~ Conarem 2023
+No se cura operando. Se saca solo lo que molesta. ~ Resección segmentaria ~ Conarem Sub 2026
+Estrecheces varias: plastia, para no quedarse sin intestino. ~ Estricturoplastia: preservar intestino
+Pioderma y eritema nodoso en la piel. ~ Pioderma gangrenoso ~ Conarem Sub 2026
+== Meckel | ["cards",[["2 %","de la gente"],["2 pies","de la válvula (60 cm)"],["2 años","edad típica"],["2","mucosas: gástrica y pancreática"]]]
+Son dos pies, no dos centímetros. ~ A 60 cm, no 2 cm ~ Conarem 2025
+En el niño sangra sin dolor. En el adulto obstruye. ~ Niño: sangrado indoloro · Adulto: obstrucción
+Tiene todas las capas: es verdadero. ~ Divertículo verdadero
+== Tumores y fístulas | ["scale",[["ok","Adenoma","el benigno más común"],["warn","GIST","sangra"],["bad","Carcinoide","calor en la cara, diarrea"],["warn","Fístula","90 % cierra en 5 semanas"]]]
+Adenoma, el benigno. G I S T, el que sangra. ~ Adenoma · GIST: hemorragia ~ Conarem 2025 y Sub 2023
+Rubor y diarrea: carcinoide con metástasis en el hígado. ~ Síndrome carcinoide: 5-HIAA en orina
+No cierra si hay cuerpo extraño, radiación, infección, tumor u obstrucción. ~ FRIEND: no cierra la fístula
+Masa que se mueve en un solo sentido: quiste del mesenterio. ~ Signo de Tillaux ~ Conarem 2023
+== Caso | ["caso",["🪨","Mujer de 78 años, nunca operada, sin hernias. Obstrucción. Radiografía: aire en la vía biliar y una piedra en la fosa derecha.","¿Bridas?"]]
+Aire en la vía biliar, obstrucción y piedra: íleo biliar. ~ Tríada de Rigler
+La piedra pasó por una fístula y se trabó antes de la válvula. ~ Fístula colecistoduodenal
+Abrir el intestino y sacarla. La vesícula, otro día, si está delicada. ~ Enterolitotomía
+Con esto cerramos la semana veinticuatro. ¡Qué estómago, doc!

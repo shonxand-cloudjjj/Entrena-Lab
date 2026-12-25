@@ -1,0 +1,201 @@
+// Semana 19. Mismo formato que s1.txt
+# R | Resumen de la Semana 19
+== Semana 19: lo que mata y lo que salva | ["cards",[["🔪","Cesárea"],["🌡️","Puerperio e infección"],["📈","Hipertensión"],["🩸","Hemorragia y Código Rojo"]]]
+¡Hola! Hoy toca Obstetricia: cesárea, puerperio, hipertensión y hemorragias.
+Código Rojo cae todos los años. Vamos. ~ Obstetricia: cesárea, puerperio, hemorragias
+== Hipertensión | ["scale",[["bad","HELLP","se rompe la sangre, sube el hígado, bajan las plaquetas"],["bad","Grave","160/110 o más"]]]
+HELLP es hemólisis, enzimas altas y plaquetas bajas. ~ HELLP: hemólisis, ↑ enzimas, ↓ plaquetas ~ Conarem 2020
+Con ciento sesenta sobre ciento veinte, labetalol veinte miligramos. ~ Labetalol 20 mg IV ~ Conarem 2022
+== Sangrado | ["prev",{}]
+Rojo y sin dolor es placenta previa. Oscuro, con dolor y útero duro es desprendimiento. ~ Rojo, indoloro, sin contracciones: previa ~ Conarem 2024
+== Hemorragia posparto | ["steps",["Oxitocina 10 UI","Ergometrina","Misoprostol 800 µg sublingual","Ácido tranexámico","Balón, suturas, cirugía"]]
+Prevenir es dar oxitocina apenas nace el bebé. ~ Oxitocina 10 UI IM ~ Conarem 2019 y 2025
+Si no alcanza, misoprostol ochocientos, debajo de la lengua. ~ Misoprostol 800 µg SL ~ Conarem 2024 y 2026
+== Diabetes gestacional | ["time",[["1.ª consulta","glucemia en ayunas"],["<92","está bien por ahora"],["24–28 sem","prueba de tolerancia"]]]
+Menos de noventa y dos: se repite con la curva entre las veinticuatro y veintiocho semanas. ~ <92: PTOG a las 24–28 semanas ~ Conarem 2020 y 2021
+== ¡Listo! | ["cards",[["🤱","9 clases cortas"],["🐾","Un tema a la vez"]]]
+Ese fue el resumen. Elegí una clase y la vemos despacio.
+
+# 🔪 | Cesárea e histerectomía
+== La cesárea paso a paso | ["layers",["Piel: Pfannenstiel, arriba del pubis","Aponeurosis: transversal","Peritoneo","Útero: segmento inferior, transversal"]]
+Pfannenstiel es el corte transversal, justo arriba del pubis. ~ Pfannenstiel: transversal suprapúbica
+En el útero se corta el segmento de abajo, que sangra menos y cicatriza mejor. ~ Segmentaria transversa: menos sangrado y rotura
+El corte vertical en el cuerpo, la clásica, deja el útero débil para siempre. ~ Clásica: próximo parto por cesárea
+Antibiótico antes del corte, no después de pinzar el cordón. ~ Cefazolina en los 60 min previos
+== Parto después de una cesárea | ["scale",[["ok","A favor","parto vaginal previo, cicatriz segmentaria, inicio espontáneo"],["bad","En contra","clásica, rotura previa, placenta previa"]]]
+Haber tenido un parto vaginal es lo que más ayuda. ~ Mejor predictor: parto vaginal previo
+El riesgo de rotura con una segmentaria es menor al uno por ciento. ~ Rotura: 0,5–1 %
+Lo primero que avisa es el corazón del bebé. ~ Primer signo de rotura: alteración de la FCF
+== Histerectomía | ["scale",[["ok","Tipo I","extrafascial: enfermedad benigna"],["warn","Tipo II","uterina a la altura del uréter"],["bad","Tipo III","uterina en su origen: radical"]]]
+En la radical, la arteria uterina se liga donde nace, en la ilíaca interna. ~ Tipo III: uterinas en el origen ilíaco ~ Conarem 2025
+En la del parto cuesta encontrar el cuello, porque está borrado y dilatado. ~ Periparto: cuello borrado y dilatado ~ Conarem 2023
+El uréter pasa por debajo de la arteria uterina: agua debajo del puente. ~ Riesgo: lesión del uréter
+== Caso | ["caso",["💥","Mujer con una cesárea previa, en trabajo de parto con 8 cm. Dolor súbito, el latido fetal cae a 70 y la cabeza, que estaba encajada, sube.","¿Qué pasó?"]]
+La presentación sube: el bebé se está saliendo del útero. ~ Ascenso de la presentación: rotura uterina
+Laparotomía ya. No se espera ninguna ecografía. ~ Cesárea de emergencia
+Después se decide si se repara o se saca el útero, según el sangrado. ~ Reparar o histerectomía
+
+# 🤱 | Puerperio normal
+== El cuerpo vuelve | ["time",[["Al salir la placenta","útero en el ombligo"],["2 semanas","ya no se palpa"],["6 semanas","tamaño normal"]]]
+El útero baja un dedo por día. ~ Involución: ≈1 cm por día
+A las dos semanas ya entró a la pelvis. ~ 2 semanas: intrapélvico
+Los entuertos son esos cólicos, peores en la que ya tuvo hijos y al dar el pecho. ~ Entuertos: multípara, lactancia; ceden al 3.er día
+Si siguen, pensá en infección. ~ Persistentes: infección uterina ~ Conarem 2024
+== Loquios | ["time",[["Días 1–3","rubra: rojos"],["Días 4–10","serosa: rosados"],["Desde el 10","alba: blancos"]]]
+Rojo, rosado y blanco, en ese orden. ~ Rubra → serosa → alba ~ Conarem 2021
+Si huelen mal, no son normales. ~ Fétidos: infección
+La vagina queda seca por falta de estrógenos, y eso molesta en las relaciones. ~ Hipoestrogenismo: sequedad ~ Conarem 2023
+== La leche | ["steps",["Sale la placenta","Cae la progesterona","La prolactina fabrica","La succión libera oxitocina","La leche sale"]]
+La prolactina fabrica, y la oxitocina empuja. ~ Prolactina: produce · Oxitocina: eyecta
+El calostro trae inmunoglobulina A. ~ Calostro: IgA secretora
+No amamanta: V I H, galactosemia del bebé, tuberculosis activa sin tratar, quimioterapia. ~ Contraindica: VIH, galactosemia, TBC activa sin tratar
+== Caso | ["caso",["😢","Mujer de 26 años, 3 semanas después del parto. Llora todos los días, no duerme aunque el bebé duerma, dice que su hija estaría mejor sin ella.","¿Es la tristeza normal?"]]
+La tristeza común empieza a los pocos días y se va antes de las dos semanas. ~ Tristeza puerperal: <2 semanas
+Esto dura más y es más hondo: depresión posparto. ~ Depresión posparto: >2 semanas
+Hay que preguntarle directamente si pensó en hacerse daño, a ella o al bebé. ~ Evaluar el riesgo, no dejarla sola
+Sertralina se puede dar mientras amamanta, junto con psicoterapia. ~ Sertralina + psicoterapia
+
+# 🌡️ | Infección puerperal
+== Fiebre después del parto | ["cards",[["🫁","Pulmón: día 1"],["💧","Orina: día 1–2"],["🔴","Útero: día 2–3"],["🩹","Herida: día 4–7"],["🍼","Mama: semana 2–3"]]]
+La fecha en que empieza la fiebre te dice de dónde viene. ~ El día orienta el foco
+Fiebre puerperal: treinta y ocho grados, dos de los primeros diez días, sin contar el primero. ~ ≥38 °C, días 2 a 10 ~ Conarem 2021
+Hay otra versión de la pregunta que marca «las primeras veinticuatro horas». La definición clásica las excluye. ~ 📝 Nota: el primer día no cuenta
+== Endometritis | ["scale",[["bad","Riesgo mayor","la cesárea"],["warn","También","trabajo largo, bolsa rota, muchos tactos"]]]
+Fiebre, útero que duele y loquios con mal olor. ~ Fiebre + útero doloroso + loquios fétidos
+La cesárea multiplica el riesgo. ~ Principal factor: cesárea
+Son varios gérmenes juntos: clindamicina con gentamicina. ~ Clindamicina + gentamicina
+Con alergia grave a la penicilina, la que cubre los grampositivos es la vancomicina. ~ Alergia tipo I: vancomicina ~ Conarem 2024
+== Si no baja en tres días | ["cards",[["🧱","Flemón parametrial"],["🫧","Absceso"],["🩹","Herida infectada"],["🩸","Tromboflebitis pélvica"]]]
+Nueve de cada diez mejoran en dos o tres días. Si no, buscá otra cosa. ~ 90 % mejora en 48–72 h
+El flemón es un endurecimiento en la base del ligamento ancho. ~ Flemón: base del ligamento ancho ~ Conarem 2023
+La herida infectada aparece hacia el cuarto día. ~ Herida: desde el 4.º día
+== Caso | ["caso",["📈","Mujer en el día 6 de una cesárea. Endometritis tratada hace 4 días. Se siente bien, pero sigue con picos de fiebre. Tomografía sin absceso.","¿Qué queda?"]]
+Se ve bien, pero tiene picos: fiebre enigmática. ~ Buen estado + picos de fiebre
+Tromboflebitis pélvica séptica: coágulos infectados en las venas del ovario. ~ Tromboflebitis pélvica séptica
+Se sigue el antibiótico, y muchos agregan heparina. ~ Antibiótico ± heparina
+
+# 🍬 | Vómitos, diabetes y tiroides
+== Hiperemesis | ["scale",[["ok","Náusea común","empieza a las 5–6 semanas, se va a las 16"],["bad","Hiperemesis","pierde >5 % del peso, cetonas, potasio bajo"]]]
+Lo que la define es que pierde peso y se le alteran los electrolitos. ~ Trastorno hidroelectrolítico ~ Conarem 2021
+Diarrea no tiene. Si hay, buscá otra causa. ~ No incluye diarrea ~ FCM-UNA 2022
+Antes de poner glucosa, tiamina. Si no, le provocás un Wernicke. ~ Tiamina antes que glucosa
+Cuando es muy fuerte, descartá mola y embarazo gemelar. ~ Descartar mola y gemelar
+== Diabetes gestacional | ["bars",[["Ayunas",55,"≥92"],["1 hora",100,"≥180"],["2 horas",85,"≥153"]]]
+Un solo valor alterado ya hace el diagnóstico. ~ PTOG 75 g: un valor basta
+La placenta produce hormonas que frenan la insulina. ~ Lactógeno placentario: resistencia
+El azúcar cruza y la insulina no. El bebé fabrica su propia insulina, y crece. ~ Hiperinsulinismo fetal ~ FCM-UNA 2022
+Por eso es grande de hombros, y al nacer se queda sin azúcar. ~ Macrosomía, distocia de hombros, hipoglucemia neonatal
+Dieta y caminar primero. Si no alcanza, insulina. ~ Dieta + ejercicio → insulina
+== Tiroides | ["time",[["8–12 sem","la hCG estimula la tiroides"],["14–18 sem","T4 vuelve a lo normal"]]]
+La hormona del embarazo se parece a la T S H. Por eso sube la T cuatro un tiempo. ~ hCG estimula el receptor de TSH
+Se normaliza sola entre las catorce y dieciocho semanas. ~ Tirotoxicosis transitoria: 14–18 sem ~ Conarem 2022
+Si es Graves: propiltiouracilo el primer trimestre, después metimazol. ~ 1.er trimestre: PTU
+== Caso | ["caso",["🍼","Bebé de 4.400 g, hijo de madre diabética. A la hora está tembloroso y flojito.","¿Qué medís primero?"]]
+Glucemia, ya. ~ Glucemia inmediata
+Se cortó el azúcar de la mamá, pero él sigue con la insulina alta. ~ Hiperinsulinismo persistente
+Alimentarlo pronto. Si tiene síntomas o es muy baja, glucosa en vena. ~ Alimentar o glucosa al 10 % 2 ml/kg
+A la mamá, curva de control entre las cuatro y doce semanas. ~ Madre: PTOG a las 4–12 semanas
+
+# 📈 | Hipertensión en el embarazo
+== Las cuatro | ["scale",[["warn","Crónica","antes de las 20 semanas"],["warn","Gestacional","después de las 20, sin proteína"],["bad","Preeclampsia","después de las 20, con proteína o daño"],["bad","Eclampsia","convulsiona"]]]
+La frontera son las veinte semanas. ~ Corte: 20 semanas
+Alta a las diecisiete semanas: es crónica. ~ 17 semanas con HTA: crónica ~ Conarem 2018
+Proteinuria significativa: trescientos miligramos en un día. ~ ≥300 mg/24 h o cociente ≥0,3
+== Por qué pasa | ["steps",["Las arterias del útero no se abren","Placenta con poca sangre","Suelta sustancias a la madre","Se daña el endotelio","Presión, edema, riñón, hígado"]]
+Es una enfermedad de la placenta. Por eso se cura cuando sale. ~ Curación: extraer la placenta
+Aspirina baja antes de las dieciséis semanas en la de alto riesgo. ~ Prevención: AAS desde las 12 sem
+== Grave | ["cards",[["160/110","o más"],["🤕","Cefalea, ve luces"],["🫃","Dolor arriba a la derecha"],["🩸","Plaquetas <100.000"],["🫘","Creatinina >1,1"]]]
+Presión de ciento sesenta sobre ciento diez, y reflejos exaltados. ~ ≥160/110 + hiperreflexia ~ Conarem 2019
+Bajar la presión: labetalol, hidralazina o nifedipina. ~ Labetalol 20 mg ~ Conarem 2022
+Y magnesio para que no convulsione: cuatro gramos de carga y uno por hora. ~ Sulfato de magnesio: 4 g + 1 g/h
+Se controla con el reflejo rotuliano. Si se pierde, parar y dar gluconato de calcio. ~ Toxicidad: arreflexia → gluconato de calcio
+== HELLP | ["scale",[["bad","H","hemólisis: esquistocitos, LDH >600"],["bad","EL","enzimas: AST o ALT >70"],["bad","LP","plaquetas <100.000"]]]
+Las transaminasas pasan de setenta. ~ AST/ALT >70 UI/L ~ Conarem 2022
+La versión de examen que dice «disminución de enzimas» está mal: suben. ~ 📝 Nota: las enzimas hepáticas SUBEN
+La forma de nacer la decide cómo está la mamá. ~ Vía del parto: según estado materno ~ FCM-UNA 2025
+== Caso | ["caso",["⚡","Mujer de 19 años, 35 semanas. Convulsiona en la sala de espera. Presión 170/115.","¿Diazepam?"]]
+Primero, de costado y vía aérea. ~ Lateral izquierdo + O₂
+Magnesio, que es mejor que el diazepam en la eclampsia. ~ Sulfato de magnesio: elección
+Bajar la presión sin desplomarla, a ciento cuarenta o ciento cincuenta. ~ Meta: 140–150/90–100
+Cuando está estable, que nazca, sin importar las semanas. ~ Estabilizar → finalizar
+
+# ⏱️ | Parto prematuro
+== Quién y cuándo | ["bars",[["Extremo",28,"<28 sem"],["Muy prematuro",32,"28–32"],["Tardío",37,"34–36,6"]]]
+Antes de las treinta y siete semanas es prematuro. ~ <37 semanas ~ FCM-UNA 2021
+El que más lo repite es el que ya tuvo uno. ~ Mayor riesgo: prematuro previo
+Cuello corto: menos de veinticinco milímetros antes de la semana veinticuatro. Progesterona vaginal. ~ Cérvix <25 mm: progesterona
+== Las tres medicinas | ["steps",["Nifedipina: gana 48 horas","Betametasona: madura el pulmón","Magnesio: cuida el cerebro (<32)","Penicilina si no se sabe del estreptococo"]]
+El tocolítico no evita el parto. Solo compra dos días. ~ Tocólisis: 48 horas
+Esos días son para el corticoide: dos dosis, entre las veinticuatro y treinta y cuatro semanas. ~ Betametasona 12 mg c/24 h × 2 (24–34 sem)
+Magnesio antes de las treinta y dos semanas baja la parálisis cerebral. ~ <32 sem: neuroprotección
+== Cuándo no frenar | ["cards",[["🦠","Corioamnionitis"],["🩸","Desprendimiento"],["⚡","Preeclampsia grave"],["🐣","Restricción grave"],["💔","Feto muerto"]]]
+Si adentro está peor que afuera, no lo frenes. ~ No frenar si el útero es más peligroso
+Restricción del crecimiento es contraindicación en el examen. ~ Contraindica: RCIU ~ Conarem 2023
+== Caso | ["caso",["🤰","30 semanas. Contracciones cada 4 minutos hace 3 horas, cuello de 3 cm. Sin fiebre, latido normal.","¿Qué le das?"]]
+Tiene cambios en el cuello: es trabajo de parto pretérmino. ~ Contracciones + cambios cervicales
+Nifedipina, betametasona, magnesio y penicilina. ~ Nifedipina + betametasona + magnesio + penicilina
+No juntes nifedipina con mucho magnesio sin controlar la presión. ~ Vigilar hipotensión
+Trasladarla con el bebé adentro. El mejor transporte es el útero. ~ Traslado in útero
+
+# 🩸 | Sangrado de la segunda mitad
+== Las dos que se comparan | ["scale",[["ok","Placenta previa","roja, sin dolor, útero blando, bebé bien"],["bad","Desprendimiento","oscura, dolor, útero de madera, bebé mal"]]]
+Previa: roja, sin dolor y de a poco. ~ Previa: roja, indolora ~ Conarem 2024
+En la previa el útero está blando. ~ Tono uterino normal ~ FCM-UNA 2021
+No metas los dedos hasta tener la ecografía. ~ Previa: NO hacer tacto
+Desprendimiento: hipertensión, golpe, cocaína y tabaco. ~ DPPNI: HTA, trauma, cocaína
+== Placenta previa | ["prev",{}]
+Cesárea si tapa el cuello, entre las treinta y seis y treinta y siete semanas. ~ Oclusiva: cesárea 36–37 sem
+Previa con cesáreas anteriores: sospechá acretismo. ~ Previa + cesárea previa: acretismo
+El acretismo a veces sangra poco o se confunde con otras cosas. ~ Acretismo: sangrado inespecífico ~ Conarem 2023
+== Útero de Couvelaire | ["steps",["Se despega la placenta","La sangre queda atrapada","Se mete en el músculo","Útero morado y flojo","Se gasta la coagulación"]]
+La sangre infiltra el músculo y el útero queda morado. ~ Couvelaire: desprendimiento ~ FCM-UNA 2023
+Es la causa obstétrica más común de coagulación intravascular. ~ DPPNI: causa de CID
+La sangre que ves afuera puede ser poca, aunque adentro haya mucha. ~ Sangrado oculto: el shock no coincide
+== Caso | ["caso",["🪵","34 semanas, hipertensa. Dolor continuo, útero duro como madera, poco sangrado oscuro. Presión 90/60. Sin latido fetal.","¿Cesárea?"]]
+Feto muerto y madre en shock: desprendimiento grave. ~ DPPNI grado III
+Primero la mamá: sangre, plasma y fibrinógeno. ~ Reponer sangre y fibrinógeno
+Con el bebé muerto, si está estable, se prefiere el parto vaginal. ~ Feto muerto: vía vaginal si está estable
+Fibrinógeno menor a doscientos predice que va a sangrar feo. ~ Fibrinógeno <200: grave
+
+# 🟥 | Hemorragia posparto
+== Las cuatro T | ["bars",[["Tono",70,"70 %"],["Trauma",19,"desgarros"],["Tejido",10,"restos"],["Trombina",3,"coagulación"]]]
+Siete de cada diez son porque el útero no se contrae. ~ Tono: 70 %
+Útero duro y sigue sangrando: buscá un desgarro. ~ Útero firme + sangrado: trauma
+Se llama hemorragia a más de quinientos en el parto, o mil en la cesárea. ~ >500 ml vaginal, >1.000 cesárea
+== Prevenir | ["steps",["Oxitocina 10 UI IM","Tracción controlada del cordón","Masaje del útero"]]
+Diez unidades de oxitocina apenas sale el bebé, a todas. ~ Oxitocina 10 UI ~ Conarem 2019 y 2025
+== Tratar | ["steps",["Masaje + oxitocina","Ergometrina (no en hipertensa)","Misoprostol 800 µg sublingual","Ácido tranexámico 1 g","Balón o traje","B-Lynch, ligaduras, histerectomía"]]
+Si oxitocina y ergometrina fallan: misoprostol ochocientos sublingual. ~ Misoprostol 800 µg SL ~ Conarem 2024 y 2026
+Tranexámico antes de las tres horas. Después no sirve. ~ Tranexámico: <3 h
+B Lynch son tirantes que aprietan el útero. ~ B-Lynch: sutura de compresión ~ Conarem 2021
+== Caso | ["caso",["🎾","Tiran del cordón y aparece una masa roja en la vagina. No se palpa el fondo del útero. Shock que no coincide con la sangre perdida.","¿Qué es?"]]
+No se palpa el fondo: el útero se dio vuelta. ~ Inversión uterina
+No saques la placenta todavía. ~ No retirar la placenta
+Relajar el útero, empujarlo con el puño a su lugar, y recién ahí oxitocina. ~ Tocolítico → reponer → oxitocina
+
+# 🚨 | Código Rojo
+== Cuánto perdió | ["scale",[["warn","Leve","1.000–1.500 ml: pulso 91–100"],["warn","Moderado","1.500–2.000: agitada, 101–120, PAS 70–79"],["bad","Grave","más de 2.000: letárgica, >120, PAS <70"]]]
+Se clasifica por el peor signo. ~ Manda el parámetro más alterado
+Agitada, pálida, sudorosa, ciento diez de pulso, setenta y cinco de sistólica: moderado. ~ Shock moderado ~ Conarem 2021
+El índice de shock es pulso dividido sistólica. Cero coma nueve o más, grave. ~ Índice de shock ≥0,9
+Primero actúa el simpático: cierra la piel para cuidar el cerebro. ~ Respuesta simpática ~ Conarem 2020
+== Quién hace qué | ["cards",[["👩‍⚕️","Coordinador: decide"],["1️⃣","Asistente 1: cabeza, aire, signos"],["2️⃣","Asistente 2: vías, sangre, fármacos"],["🏃","Circulante"]]]
+El asistente uno está en la cabecera: vía aérea y signos vitales. ~ Asistente 1: aire, signos, escala ~ Conarem 2024
+La escala de alerta en rojo: control cada cinco a diez minutos. ~ EAPO roja: cada 5–10 min ~ Conarem 2023
+Tres pinchazos fallidos: vía intraósea. ~ 3 intentos: intraósea ~ Conarem 2026
+== Primeros minutos | ["steps",["Oxígeno, dos vías, cristaloide rápido","Comprimir la aorta","Tranexámico","Crioprecipitado o fibrinógeno","Sangre"]]
+Cristaloide tibio y rápido, con oxígeno. ~ Cristaloides + O₂ ~ Conarem 2025
+Compresión de aorta con el puño, arriba del ombligo. Está bien hecha si el pulso femoral desaparece. ~ CAA: sin pulso femoral ~ Conarem 2020 y 2026
+Después del tranexámico, crioprecipitado de cuatro a seis, o un gramo de fibrinógeno. ~ 4–6 crioprecipitados o 1 g de fibrinógeno ~ Conarem 2026
+Si está en shock, sangre. ~ Transfundir si hay shock ~ Conarem 2020
+== El traje | ["steps",["Se pone de los tobillos al abdomen","Se saca en el mismo orden","Empezar por el segmento 1","Esperar 20 minutos entre cada uno"]]
+Se retira por abajo, de a uno, cada veinte minutos, y solo si lleva dos horas estable. ~ TANN: desde el segmento 1, cada 20 min ~ Conarem 2026
+Si le baja la presión, se vuelve a cerrar. ~ Cae la PAS 20 mmHg: volver a colocar
+== Sepsis | ["cards",[["≤100","sistólica"],["≥22","respiraciones"],["🧠","Confusa"],["≥65","meta de presión media"]]]
+Dos de tres: presión, respiración y conciencia. ~ qSOFA: PAS ≤100, FR ≥22, conciencia ~ Conarem 2026
+Noradrenalina para tener sesenta y cinco de media. ~ PAM ≥65 mmHg ~ Conarem 2025
+== Caso | ["caso",["🆘","Diez minutos después del parto: 1.800 ml, somnolienta, pulso 128, presión 72/40.","¿Leve, moderado o grave?"]]
+La cantidad dice moderado, pero el pulso y la conciencia dicen grave. ~ Vale el peor signo: grave
+Activá Código Rojo en voz alta, con hora. ~ Activar y anotar la hora
+Compresión de aorta, tranexámico, y sangre cero negativo sin cruzar. ~ O negativo sin cruzar en 15 min
+Con esto cerramos la semana diecinueve. ¡Salvaste vidas hoy, doc!

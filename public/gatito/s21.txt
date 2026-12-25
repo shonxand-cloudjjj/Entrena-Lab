@@ -1,0 +1,214 @@
+// Semana 21. Mismo formato que s1.txt
+# R | Resumen de la Semana 21
+== Semana 21: hormonas | ["tiro","graves"]
+¡Hola! Hoy toca Medicina Interna: endocrinología y metabolismo.
+Es la semana que más preguntas tiene. Vamos. ~ Medicina Interna: endocrino
+== Tiroides | ["scale",[["warn","TSH alta, T4 baja","hipotiroidismo primario"],["bad","TSH baja, T4 alta","hipertiroidismo"]]]
+Para empezar, siempre la T S H. ~ 1.ª línea: TSH ~ Conarem 2026
+Graves: anticuerpos que aprietan el botón del receptor. ~ Graves: anticuerpos anti-receptor de TSH ~ Conarem 2026
+== Suprarrenal | ["scale",[["bad","Le sobra cortisol","estrías violetas anchas"],["bad","Le falta","presión baja, sodio bajo, potasio alto"]]]
+Estrías violáceas de más de un centímetro: Cushing. ~ Cushing: estrías >1 cm ~ Conarem 2026
+Hipotenso, sin azúcar, sodio bajo y potasio alto: insuficiencia suprarrenal. ~ Addison ~ Conarem 2018
+== Diabetes | ["scale",[["ok","SGLT2","cuida corazón y riñón, baja de peso"],["ok","GLP-1","baja de peso"],["warn","Pioglitazona","sube de peso, edema"]]]
+Empagliflozina para el que tiene corazón enfermo. ~ iSGLT2: ↓ riesgo CV ~ Conarem 2024
+La que engorda: pioglitazona. ~ Pioglitazona: ↑ peso ~ Conarem 2022 y FCM-UNA 2026
+== Feocromocitoma | ["cards",[["🤕","Cefalea"],["💦","Sudor"],["💓","Palpitaciones"],["🧪","Metanefrinas libres"]]]
+Cefalea, sudor y palpitaciones: metanefrinas. ~ Metanefrinas plasmáticas libres ~ Conarem 2026
+== ¡Listo! | ["cards",[["🦋","10 clases cortas"],["🐾","Un tema a la vez"]]]
+Ese fue el resumen. Elegí una clase y la vemos despacio.
+
+# 🧠 | Hipófisis
+== Le falta todo | ["steps",["GH: lo primero","FSH y LH","TSH","ACTH: lo último y lo peor"]]
+Cuando la hipófisis se apaga, se van en ese orden. ~ GH → FSH/LH → TSH → ACTH
+Después de radiar el cráneo, aparece entre cinco y quince años. ~ Radiación: 5–15 años ~ Conarem Sub 2023
+Parto con mucho sangrado, y no le baja la leche: Sheehan. ~ Sheehan: sin lactancia tras hemorragia ~ Conarem 2019
+No huele y no tuvo pubertad: Kallmann. ~ Kallmann: anosmia + hipogonadismo
+Regla de oro: primero cortisol, y después tiroides. Al revés lo matás. ~ Hidrocortisona ANTES que levotiroxina
+== Prolactina | ["scale",[["warn","Mujer","sin regla, leche"],["warn","Varón","sin deseo, infertilidad, pierde visión"],["ok","Causas","embarazo, risperidona, metoclopramida, hipotiroidismo"]]]
+El hombre consulta tarde, cuando ya le aprieta el nervio de la vista. ~ Varón: libido, infertilidad, visión ~ Conarem 2024
+Se trata con cabergolina, aunque sea grande. Es el único tumor de hipófisis que no se opera de entrada. ~ Prolactinoma: cabergolina
+== Acromegalia | ["cards",[["💍","No le entra el anillo"],["👟","Más número de zapato"],["😤","Ronca, suda"],["🧪","IGF-1"]]]
+Primero I G F uno. Se confirma si la hormona no baja con azúcar. ~ Inicial: IGF-1 ~ FCM-UNA 2025
+Cirugía por la nariz. ~ Cirugía transesfenoidal
+Mueren del corazón, y tienen más pólipos: colonoscopia. ~ Riesgo: CV, pólipos de colon
+== Caso | ["caso",["💥","Hombre de 50 años con un adenoma. Cefalea de trueno, ve doble, vómitos, presión 80/50.","¿Meningitis?"]]
+Adenoma, cefalea súbita y visión doble: sangró adentro. ~ Apoplejía hipofisaria
+La presión está baja porque se quedó sin A C T H. ~ Falla aguda de ACTH
+Hidrocortisona ya, antes de la resonancia, y neurocirugía. ~ Hidrocortisona 100 mg IV inmediata
+
+# 🐌 | Hipotiroidismo
+== Cómo se ve | ["tiro","hipo"]
+Todo va lento: frío, sueño, estreñimiento, piel seca y pulso bajo. ~ Bradicardia, piel seca, ↑ peso ~ Conarem Sub 2025
+La presión que sube es la diastólica. ~ HTA diastólica ~ Conarem 2025
+La piel se hincha sin dejar marca. ~ Mixedema: sin fóvea
+En el mundo falta yodo. Donde hay yodo, es Hashimoto. ~ Mundo: yodo · Con yodo: Hashimoto
+== Tratar | ["scale",[["ok","Joven","1,6 µg/kg de levotiroxina"],["warn","Anciano o corazón enfermo","empezar con 12,5–25"],["bad","Embarazada","subir 30 %; TSH <2,5"]]]
+En el embarazo, la meta del primer trimestre es menos de dos coma cinco. ~ Gestante: TSH <2,5 ~ Conarem 2019 y 2020
+En ayunas, lejos del hierro y del calcio. Control a las seis semanas. ~ TSH a las 6–8 semanas
+== Subclínico | ["scale",[["ok","TSH <10, sin síntomas","mirar"],["warn","TSH ≥10, embarazo, síntomas","tratar"]]]
+T S H alta con T cuatro normal: subclínico. Muchos no necesitan pastilla. ~ Subclínico: tratar si TSH ≥10 ~ Conarem 2018
+== El enfermo grave | ["cards",[["⬇️","T3 baja"],["➖","TSH normal"],["➖","T4 normal"],["🚫","No tratar"]]]
+En la terapia intensiva la T tres baja sola. No se toca. ~ Eutiroideo enfermo: T3 baja
+== Caso | ["caso",["🥶","Mujer de 78 años, dejó la levotiroxina. Temperatura 33, somnolienta, pulso 42, sodio 122.","¿Qué le das primero?"]]
+Fría, lenta y dormida: coma mixedematoso. ~ Coma mixedematoso
+Hidrocortisona primero, porque puede faltarle cortisol. ~ Hidrocortisona 100 mg antes
+Levotiroxina en vena, y calentarla por fuera despacio. ~ Levotiroxina IV + calentar pasivo
+
+# 🔥 | Hipertiroidismo
+== Graves | ["tiro","graves"]
+Joven, bocio parejo y ojos saltones. ~ Bocio difuso, autoinmune, jóvenes ~ Conarem Sub 2024
+El ojo y la tiroides comparten el receptor de T S H. ~ Autoantígeno: receptor de TSH ~ FCM-UNA 2021
+El tabaco empeora los ojos. El yodo radiactivo también. ~ Orbitopatía: no tabaco; cuidado con yodo-131
+== Gammagrafía | ["scale",[["bad","Capta todo","Graves"],["warn","Capta un punto","adenoma tóxico"],["ok","No capta","tiroiditis, pastillas"]]]
+¿Fabrica de más, o se está derramando? Eso contesta. ~ Alta captación: fabrica · Baja: se derrama
+Nódulo que podría estar caliente: gammagrafía. ~ Nódulo caliente: gammagrafía ~ Conarem 2021
+Duele el cuello después de un resfrío: De Quervain. Ibuprofeno y betabloqueante, sin antitiroideos. ~ De Quervain: AINE; antitiroideos no ~ FCM-UNA 2023
+== Tratar | ["steps",["Betabloqueante para los síntomas","Metimazol 12–18 meses","Yodo radiactivo o cirugía","Embarazo, 1.er trimestre: PTU"]]
+Metimazol en la mayoría. ~ Metimazol: inicial ~ Conarem Sub 2025
+Fiebre y dolor de garganta tomando metimazol: suspender y pedir hemograma hoy. ~ Agranulocitosis ~ Conarem Sub 2026
+Propiltiouracilo puede destruir el hígado. ~ PTU: hepatotoxicidad
+== Tormenta | ["steps",["Propranolol","PTU 500–1.000 mg","Una hora después, yodo","Hidrocortisona","Enfriar; nunca aspirina"]]
+Fiebre alta, delirio y taquicardia. ~ Tormenta: fiebre, delirio, FC >140
+Propranolol en dosis altas. ~ Propranolol ~ FCM-UNA 2025
+Si das el yodo antes, le das leña al fuego. ~ Yodo DESPUÉS del antitiroideo
+La aspirina suelta más hormona. ~ AAS: contraindicada
+== Caso | ["caso",["🤒","Mujer con metimazol hace 6 semanas. Fiebre 39,2, dolor de garganta, úlceras en la boca. Neutrófilos 280.","¿Amigdalitis?"]]
+Con ese hemograma, no. Es agranulocitosis. ~ Neutrófilos <500: agranulocitosis
+Suspender, antibiótico amplio y factor estimulante. ~ Suspender + antibiótico + G-CSF ~ Conarem Sub 2026
+Y no se le da nunca más, ni metimazol ni propiltiouracilo. ~ No rotar a PTU
+
+# 🎗️ | Nódulo y cáncer de tiroides
+== El nódulo | ["steps",["TSH","TSH baja: gammagrafía","TSH normal o alta: ecografía","Sospechoso: aguja fina"]]
+El caliente casi nunca es cáncer. ~ Nódulo caliente: benigno
+Feo en la ecografía: oscuro, con puntitos de calcio, más alto que ancho. ~ Hipoecoico, microcalcificaciones, más alto que ancho
+Punción con aguja fina. ~ PAAF
+== Los tipos | ["scale",[["ok","Papilar","80 %; ganglios; el mejor"],["warn","Folicular","sangre: hueso y pulmón"],["bad","Medular","calcitonina, familia, MEN 2"],["bad","Anaplásico","anciano, crece en semanas"]]]
+Papilar: el más común, va por linfa. ~ Papilar: vía linfática
+Folicular: la aguja no alcanza. Hay que ver si rompe la cápsula. ~ Folicular: requiere pieza quirúrgica
+Calcitonina alta con familiares: medular. ~ Medular: calcitonina ~ Conarem 2021
+== Las familias | ["scale",[["warn","MEN 1","Paratiroides, Páncreas, Pituitaria"],["bad","MEN 2A","medular, feocromocitoma, paratiroides"],["bad","MEN 2B","medular, feo, neuromas, marfanoide"]]]
+Uno: tres P. ~ MEN 1: 3 P ~ Conarem Sub 2026
+En la uno, lo primero que aparece es el calcio alto. ~ MEN 1: hiperparatiroidismo 90 %
+Medular: antes de operar, buscá el feocromocitoma. ~ Medular: descartar feocromocitoma antes
+== Caso | ["caso",["👨‍👩‍👦","Hombre de 34 años con medular. Tiene un hijo de 5 años.","¿Qué hacés con el nene?"]]
+Un cuarto son hereditarios: estudio del gen R E T a los dos. ~ Protooncogén RET
+Si el nene lo tiene, se saca la tiroides antes de que aparezca el cáncer. ~ Tiroidectomía profiláctica
+Y a los dos, metanefrinas y calcio. ~ Metanefrinas + calcio
+
+# 🌙 | Cushing y aldosterona
+== Cushing | ["cards",[["🌕","Cara de luna"],["🟣","Estrías violetas >1 cm"],["💪","No sube escaleras"],["🩹","Piel fina, moretones"]]]
+Lo más común es gordura central y piel fina. ~ Obesidad central + piel delgada ~ Conarem 2023
+La causa número uno somos nosotros: los corticoides recetados. ~ 1.ª causa: glucocorticoides
+== Paso a paso | ["steps",["Confirmar: dexametasona 1 mg a la noche","A la mañana, el cortisol sigue alto","Medir ACTH","Baja: suprarrenal → tomografía","Alta: hipófisis o ectópico → resonancia"]]
+En el sano, la dexametasona apaga el cortisol. En el Cushing, no. ~ No suprime: Cushing ~ Conarem 2025
+Confirmado, lo que sigue es A C T H. ~ Causa: ACTH plasmática ~ Conarem 2022 y FCM-UNA 2024
+Adenoma suprarrenal: independiente de A C T H. ~ Adenoma suprarrenal: ACTH baja ~ Conarem 2026
+Muy pigmentado, potasio bajo y fumador: ectópico, del pulmón. ~ Ectópico: ACTH muy alta, hipopotasemia
+== Aldosterona | ["cards",[["📈","HTA difícil"],["🍌","Potasio bajo"],["⬇️","Renina baja"],["➗","Cociente >30"]]]
+Hipertensión resistente con potasio bajo. ~ HTA + hipopotasemia
+Cociente alto. Después, muestra de las venas para saber de qué lado. ~ Aldosterona/renina >30 → cateterismo venoso
+De un lado: operar. De los dos: espironolactona. ~ Unilateral: adrenalectomía ~ Conarem Sub 2026
+El regaliz imita esto, porque frena la enzima once beta. ~ 11β-HSD2: inactiva el cortisol ~ Conarem 2026
+== Feocromocitoma | ["steps",["Metanefrinas","Tomografía","Alfa primero: 7–14 días","Líquido y sal","Beta después","Cirugía"]]
+Si das betabloqueante primero, le provocás una crisis. ~ Alfa ANTES que beta
+La regla del diez ya quedó corta: hasta cuatro de cada diez son hereditarios. ~ 📝 Nota: hoy ≈30–40 % hereditario
+== Caso | ["caso",["📈","Hombre de 41 años, 3 antihipertensivos y sigue en 170/105. Potasio 2,9. Tomografía: nódulo de 1,5 cm en la derecha.","¿Operás?"]]
+Todavía no. El nódulo puede ser casualidad. ~ Nódulo ≠ culpable
+Cociente aldosterona renina, confirmar, y muestra de venas. ~ Confirmar + cateterismo
+Si es la derecha, laparoscopia. ~ Adrenalectomía laparoscópica ~ Conarem Sub 2026
+
+# 🧂 | Insuficiencia suprarrenal
+== Primaria o secundaria | ["scale",[["bad","Primaria","ACTH alta, piel oscura, POTASIO alto"],["warn","Secundaria","ACTH baja, pálido, potasio normal"]]]
+En la primaria falta todo. En la secundaria la aldosterona sigue. ~ Secundaria: mineralocorticoide normal ~ Conarem 2019
+Se pone oscuro porque la A C T H estimula la melanina. ~ ↑ACTH: hiperpigmentación
+Causa: autoinmune en países ricos. Acá, pensá también en tuberculosis. ~ Autoinmune ~ Conarem 2026
+== Lo que se ve | ["cards",[["😩","Cansado, flaco"],["🧂","Quiere sal"],["⬇️","Sodio"],["⬆️","Potasio"],["🍬","Azúcar baja"]]]
+Se marea al pararse, sodio bajo, potasio alto y azúcar baja. ~ Hiponatremia + hiperpotasemia + hipoglucemia ~ Conarem 2018
+Se confirma con cosintropina: el cortisol no sube. ~ Prueba de cosintropina
+== Tratar | ["scale",[["ok","Todos los días","hidrocortisona 15–25 mg + fludrocortisona"],["warn","Fiebre o cirugía","doble o triple"],["bad","Crisis","100 mg IV + salino 1 L/h"]]]
+En la primaria van los dos. ~ Hidrocortisona + fludrocortisona ~ FCM-UNA 2026
+En la crisis no se espera el laboratorio. ~ Crisis: tratar sin esperar
+== Caso | ["caso",["💊","Tomó prednisona 6 meses por su artritis y la dejó de golpe. A los 5 días: astenia, somnolencia, 70/40, glucemia 55, sodio 122.","¿Sepsis?"]]
+Dejó el corticoide de golpe y sus glándulas estaban dormidas. ~ Supresión suprarrenal ~ Conarem 2021
+Cien de hidrocortisona, salino y glucosa. ~ Hidrocortisona 100 mg + salino glucosado
+Quien toma más de tres semanas, se baja de a poco. ~ >3 semanas: descenso gradual
+
+# 🍬 | Diabetes: diagnóstico y pastillas
+== Los números | ["bars",[["Ayunas",63,"≥126"],["2 horas",100,"≥200"],["HbA1c",65,"≥6,5 %"]]]
+Ayunas ciento veintiséis, dos veces. ~ Ayunas ≥126 mg/dl ~ FCM-UNA 2025
+Prediabetes: hemoglobina glicada de cinco coma siete a seis coma cuatro. ~ Prediabetes: 5,7–6,4 % ~ FCM-UNA 2022
+Con síntomas y más de doscientos, ya está. ~ ≥200 + síntomas: diagnóstico
+== Las pastillas | ["scale",[["ok","Metformina","menos azúcar del hígado; no con TFG <30"],["ok","SGLT2","corazón, riñón, peso"],["ok","GLP-1","peso; náuseas"],["warn","Sulfonilureas","hipoglucemia"],["warn","Pioglitazona","peso, edema, fracturas"]]]
+Metformina frena la fábrica de azúcar del hígado. ~ ↓ producción hepática ~ Conarem 2019 y 2020
+Los S G L T dos hacen orinar azúcar: bajan peso y presión sin hipoglucemia. ~ iSGLT2 ~ Conarem 2024
+Liraglutida baja de peso. ~ Liraglutida: ↓ peso ~ Conarem 2018
+Hipoglucemia antes del almuerzo, y toma glimepirida: es ella. ~ Glimepirida: hipoglucemia ~ Conarem 2021
+== A quién le toca qué | ["steps",["Obeso recién diagnosticado: metformina","Corazón o riñón enfermo: + SGLT2","Obesidad: + GLP-1","Clearance 27 y HbA1c 8,4: insulina basal"]]
+Obeso, con dieta que no alcanzó: metformina. ~ Metformina ~ Conarem 2025
+Con el riñón en veintisiete, insulina basal. ~ TFG 27: insulina basal ~ Conarem 2021
+Hipertenso con diabetes: enalapril. ~ HTA + DM: enalapril ~ Conarem 2021
+== Lo que daña | ["cards",[["👁️","Retina: fondo de ojo anual"],["🫘","Riñón: albúmina en orina"],["🦶","Nervio: guante y calcetín"],["🫀","Corazón: lo que mata"]]]
+El nervio se daña desde la punta de los pies, parejo. ~ Polineuropatía distal simétrica ~ FCM-UNA 2026 y Conarem Sub 2025
+Dolor fuerte en cadera y muslo de un lado, con debilidad: radiculoplexopatía. ~ Radiculoplexopatía ~ Conarem 2020
+== Caso | ["caso",["😮‍💨","Mujer de 55 años con empagliflozina, operada hace 2 días y casi no come. Vómitos, respira hondo. Glucemia 190.","¿Descartás cetoacidosis por la glucemia?"]]
+No. Con S G L T dos puede haber cetoacidosis con azúcar casi normal. ~ Cetoacidosis euglucémica ~ Conarem Sub 2026
+Gases y cetonas en sangre. ~ Gases + cetonemia
+Suspender, insulina con glucosa, y se avisa: se corta tres días antes de operar. ~ Suspender 3 días antes de cirugía
+
+# 🚑 | Urgencias del azúcar
+== Cetoacidosis | ["steps",["Salino: 2–3 litros las primeras horas","Potasio: ¿más de 3,3?","Insulina 0,1 U/kg/h","Glucosa al llegar a 200–250","No cortar hasta cerrar la brecha"]]
+Lo primero es líquido. ~ Salino primero ~ Conarem 2021
+Si el potasio es menor a tres coma tres, no pongas insulina todavía. ~ K <3,3: reponer antes de la insulina
+Respira hondo y huele a manzana. ~ Kussmaul, aliento frutal
+== Hiperosmolar | ["scale",[["bad","Cetoacidosis","pH bajo, cetonas; joven; horas"],["bad","Hiperosmolar",">600, sin cetonas; anciano; días"]]]
+Azúcar de novecientos, sin cetonas y muy seco. ~ EHH: glucosa >600, osmolaridad >320
+Lo dispara una infección o dejar la insulina. ~ Desencadena: abandono, infección ~ FCM-UNA 2025
+Le faltan nueve litros. ~ Déficit ≈9 L
+== Hipoglucemia | ["steps",["Baja la insulina","Sube el glucagón","Sube la adrenalina: tiembla, palpita","Cortisol y GH","Menos de 50: confusión"]]
+Lo primero que hace el cuerpo es frenar la insulina. ~ 1.ª defensa: ↓ insulina ~ Conarem Sub 2023
+Después suben glucagón, adrenalina, cortisol y hormona de crecimiento. ~ ↑ cortisol y GH ~ Conarem 2023
+Palpitaciones es neurógeno. Confusión es del cerebro. ~ Neurógeno: palpitaciones ~ Conarem Sub 2025
+== Caso | ["caso",["💤","Hombre con glibenclamida e insuficiencia renal. Encontrado inconsciente, glucemia 28. Con glucosa despierta.","¿Se va a casa?"]]
+No. La glibenclamida dura un día entero, y más con el riñón malo. ~ Sulfonilurea + ERC: dura >24 h
+Se interna con glucosa continua. ~ Internar + glucosa continua
+Octreótido frena la insulina si repite. ~ Recurrente: octreótido
+Y no vuelve a tomarla. ~ Suspender definitivamente
+
+# ⚖️ | Peso, grasas y síndrome metabólico
+== Obesidad | ["bars",[["Sobrepeso",60,"25–29,9"],["I",70,"30–34,9"],["II",85,"35–39,9"],["III",100,"≥40"]]]
+Estadio uno: treinta a treinta y cuatro coma nueve. ~ Obesidad I: 30–34,9 ~ Conarem 2021
+Dieta más ejercicio, juntos. ~ Dieta + ejercicio
+Cirugía con cuarenta, o treinta y cinco con enfermedades. ~ Bariátrica: ≥40 o ≥35 + comorbilidad
+== Síndrome metabólico | ["cards",[["📏","Cintura"],["📈","Presión ≥130/85"],["🍬","Ayunas ≥100"],["🧈","TG ≥150"],["⬇️","HDL bajo"]]]
+Tres de cinco. ~ 3 de 5
+El L D L no es criterio. ~ LDL: no es criterio ~ FCM-UNA 2023
+== Colesterol | ["scale",[["ok","Estatina","todo el que tuvo un infarto; dosis alta"],["warn","TG >500","fibrato: evita pancreatitis"],["warn","No alcanza","ezetimiba, anti-PCSK9"]]]
+Alto riesgo es L D L alto y H D L bajo. La opción que se marcó en dos mil dieciocho lo pone al revés. ~ 📝 Nota: riesgo = ↑LDL y ↓HDL
+Las estatinas suben un poco el riesgo de diabetes, y aun así conviene. ~ Estatinas: ↑ DM2 leve ~ Conarem 2020
+Triglicéridos de más de quinientos: el peligro es el páncreas. ~ TG >500: riesgo de pancreatitis
+== Caso | ["caso",["🧈","Hombre de 38 años con infarto. LDL 260, el papá murió a los 42. Bultitos duros en el tendón de Aquiles.","¿Qué tiene?"]]
+L D L altísimo, familia y xantomas en el tendón: hipercolesterolemia familiar. ~ Hipercolesterolemia familiar
+Estatina en dosis alta con ezetimiba, y si no llega, anti P C S K nueve. ~ Meta LDL <55 mg/dl
+Estudiar a los hijos y hermanos. ~ Tamizaje en cascada
+
+# 🦴 | Calcio y hueso
+== Paratiroides | ["scale",[["warn","Primario","calcio alto, PTH alta: adenoma 80 %"],["warn","Secundario","calcio bajo, PTH alta: riñón, vitamina D"],["bad","Cáncer","calcio alto, PTH BAJA"]]]
+La mayoría no siente nada: calcio alto en un análisis. ~ Hiperparatiroidismo: asintomático 80 %
+Adenoma único: se saca. ~ Adenoma único: cirugía
+Piedras, huesos, panza y cabeza. ~ Cálculos, hueso, dolor abdominal, psiquis
+Calcio alto con P T H baja: buscá un cáncer. ~ PTH baja: malignidad, vitamina D
+== Calcio peligroso | ["steps",["Salino 200–300 ml/h","Calcitonina: rápido","Zoledronato: a los 2 días","Diálisis si no hay riñón"]]
+Más de catorce, o confuso: urgencia. ~ >14 mg/dl: salino + calcitonina + zoledronato
+== Osteoporosis | ["bars",[["Normal",95,"≥−1"],["Osteopenia",70,"−1 a −2,5"],["Osteoporosis",45,"≤−2,5"]]]
+Densitometría a las mujeres desde sesenta y cinco, o fractura después de los cincuenta. ~ Densitometría: fractura ≥50 años ~ Conarem Sub 2025
+Alendronato apaga a los osteoclastos. En ayunas y media hora sin acostarse. ~ Bifosfonatos: ↓ osteoclastos ~ Conarem 2021
+La calcitonina ya no se usa para esto. ~ Calcitonina: no recomendada ~ Conarem 2019 y 2020
+== Hierro y cobre | ["scale",[["bad","Hemocromatosis","hígado, diabetes, piel bronce: sangrías"],["bad","Wilson","joven, temblor, anillo en el ojo: quelantes"]]]
+El hígado es el primero en la hemocromatosis. Se trata con sangrías. ~ Hemocromatosis: hígado; flebotomía
+Wilson: sacar cobre con quelantes. ~ Wilson: quelantes ~ Conarem 2024
+== Caso | ["caso",["🖐️","Operada de tiroides ayer. Hormigueo en la boca, calambres. Al tomarle la presión se le contrae la mano.","¿Qué le falta?"]]
+Se lastimaron las paratiroides: falta calcio. ~ Hipocalcemia posquirúrgica
+La mano es Trousseau. El toquecito en la cara, Chvostek. ~ Trousseau, Chvostek
+Gluconato de calcio en vena, despacio y con monitor. ~ Gluconato de calcio IV en 10 min
+Después calcio con calcitriol, porque sin P T H no activa la vitamina D. ~ Calcio + calcitriol
+Con esto cerramos la semana veintiuno. ¡Sos un crack, doc!
