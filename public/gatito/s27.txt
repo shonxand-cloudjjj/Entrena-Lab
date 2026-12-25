@@ -18,14 +18,15 @@ El estrógeno más potente es el estradiol. ~ 17β-estradiol ~ Conarem 2020
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🌿 | La vulva
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Pica", "Bultos", "Vulvodinia", "Un caso para pensar"]]
-La vulva es la parte externa de los genitales de la mujer. Las consultas son tres: que pica, que apareció un bulto, o que duele sin que se vea nada. ~ Vulva: pica, tiene un bulto o duele
-Lo más importante es la que pica hace mucho en una mujer mayor, porque algunas de esas enfermedades pueden transformarse en cáncer y hay que biopsiar.
-== Entenderlo a fondo | ["steps", ["Piel inflamada", "Pica", "Se rasca", "La piel se engrosa", "Pica más"]]
-El rascado mantiene la enfermedad. Por eso, tratar la picazón, sobre todo de noche, es parte de la cura. ~ Círculo picazón-rascado
-El liquen escleroso afina la piel y borra los labios menores. El corticoide potente no es peligroso ahí: es lo que evita la cicatriz y baja el riesgo de cáncer. ~ Clobetasol: previene cicatriz y cáncer
-Se sigue usando una o dos veces por semana, para siempre, aunque ya no pique. ~ Mantenimiento de por vida
-En la vulvodinia no se ve nada, y eso no quiere decir que sea psicológico. Los nervios están más sensibles, y hay tratamiento. ~ Vulvodinia: dolor real, examen normal
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Pica", "Bultos", "Vulvodinia", "Una pregunta de examen"]]
+Empezamos la semana con este tema: La vulva. Primero te cuento de qué se trata, y después vamos paso a paso. ~ Ginecología y Obstetricia, semana 27
+== Entenderlo a fondo | ["steps", ["Liquen escleroso", "Liquen plano", "Quiste y absceso en el conducto de la glándula de Bartholin"]]
+Liquen escleroso: se presenta clásicamente en las posmenopáusicas y prepúberes, se desconoce la causa.
+El liquen escleroso puede no ocasionar síntomas, sin embargo muchas personas se quejan de síntomas anogenitales que empeoran en la noche. ~ Lo tomaron en el examen ~ Conarem Sub 2025
+Liquen plano: trastorno poco frecuente que afecta las superficies cutáneas y mucosas, ataca por igual a los dos géneros, entre los 30 y los 60 años.
+El liquen erosivo es la forma vulvovaginal más frecuente y la variante más difícil de tratar. ~ Lo tomaron en el examen ~ Conarem 2019
+Surgen estrías blanquecinas "en entramado" en el vestíbulo de la boca.
+Quiste y absceso en el conducto de la glándula de Bartholin: la obstrucción del conducto glandular es frecuente y puede surgir después de infección, traumatismo, cambios en el moco o angostamiento congénito del conducto.
 == Pica | ["scale",[["warn","Liquen escleroso","blanca, fina, borra los labios"],["warn","Liquen plano erosivo","roja, duele, también boca y vagina"],["ok","Liquen simple","gruesa de tanto rascar"],["ok","Psoriasis","placa roja neta"]]]
 Escleroso: papel de cigarrillo, pica más de noche. ~ Liquen escleroso: nocturno ~ Conarem Sub 2025
 Una de cada cuatro tiene otra enfermedad autoinmune. ~ 20–30 % autoinmune ~ Conarem Sub 2023
@@ -40,22 +41,20 @@ El siringoma es un tumor benigno de las glándulas del sudor. ~ Siringoma ~ Cona
 == Vulvodinia | ["cards",[["🔥","Ardor >3 meses"],["👀","Se ve normal"],["🧩","Muchas causas"],["💊","Amitriptilina"]]]
 Le arde y no se ve nada. ~ Vulvodinia: multifactorial ~ Conarem Sub 2024
 La prueba es tocar con un hisopo: a la paciente le duele con solo apoyarlo. ~ Prueba del hisopo
-Sacar jabones, amitriptilina y kinesiología de piso pélvico. ~ Amitriptilina + kinesiología
-== Caso | ["caso",["👵","Mujer de 70 años con liquen escleroso hace años, dejó el clobetasol. Úlcera de 2 cm en el labio mayor que no cierra hace 2 meses.","¿Más crema?"]]
-Úlcera que no cierra sobre un liquen: cáncer hasta demostrar lo contrario. ~ Descartar carcinoma escamoso
-Hay que tomar una biopsia del borde de la lesión. ~ Biopsia incisional del borde
-Si entra más de un milímetro, hay que mirar los ganglios. ~ Invasión >1 mm: ganglios inguinales
-Y si los sacás, la pierna se puede hinchar. ~ Linfadenectomía: linfedema ~ Conarem 2020
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "La variante más manifiesta del liquen plano y la más difícil de tratar en la vulva, corresponde a:"]]
+La respuesta es: Liquen plano erosivo. ~ Liquen plano erosivo ~ Cursillo de Apo
+El cursillo lo explica así. El liquen plano erosivo de la vulva se trata con pomadas de corticosteroides tópicos ultrapotentes como el propionato de clobetasol a 0.05%.
 
 # 🩸 | Sangrado anormal
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "PALM-COEIN", "Según la edad", "Tratar", "Un caso para pensar"]]
-El sangrado uterino anormal es el que cambia en cantidad, en duración o en momento con respecto a una menstruación normal. Es de las consultas más frecuentes. ~ Sangrado anormal: distinto a su regla
-Las causas se ordenan con una palabra, PALM COEIN: las primeras se ven en una imagen, y las otras no. La causa más probable depende de la edad.
-== Entenderlo a fondo | ["steps", ["¿Está embarazada?", "¿Está estable?", "¿Qué edad tiene?", "¿Se ve algo en la ecografía?", "¿Hay que biopsiar?"]]
-La primera pregunta, siempre, es si está embarazada. La segunda, si está estable. Recién después se piensa en la causa. ~ 1.º embarazo, 2.º estabilidad
-En la adolescente, lo más común es que todavía no ovule. Sin ovulación no hay progesterona, el endometrio crece sin orden, y se cae a pedazos. ~ Adolescente: anovulación
-Si sangra mucho desde la primera regla, buscá un problema de coagulación, como el von Willebrand. ~ Desde la menarca: von Willebrand
-Después de los cuarenta y cinco, o antes si es obesa o no ovula hace años, hay que biopsiar el endometrio. ~ ≥45 años o riesgo: biopsia
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "PALM-COEIN", "Según la edad", "Tratar", "Una pregunta de examen"]]
+Dejamos atrás «La vulva» y empezamos Sangrado anormal. ~ Ginecología y Obstetricia, semana 27
+Para ubicarnos, esto dice el cursillo. Disfunción endometrial primaria: Carece de características diagnósticas claras y es un diagnóstico de exclusión.
+== Entenderlo a fondo | ["steps", ["Cuerpos extraños en la vagina", "Anomalías estructurales", "Disfunción endometrial primaria"]]
+Cuerpos extraños en la vagina: tres objetos notables incluyen un tampón retenido, una esponja anticonceptiva o un pesario vaginal.
+No está indicado el lavado para limpiar la vagina, y en realidad, puede agravar el riesgo de una infección ascendente.
+Anomalías estructurales: las anomalías estructurales son causas frecuentes de sangrado uterino anormal y los leiomiomas son con mucho las más comunes.
+Disfunción endometrial primaria: los mecanismos sugeridos son disregulación de la hemostasia endometrial local o deficiencias de reparación del endometrio.
+El ácido tranexámico es un fármaco antifibrinolítico que bloquea de manera reversible los sitios de unión a lisina sobre el plasminógeno. ~ Lo tomaron en el examen ~ Conarem 2019
 == PALM-COEIN | ["scale",[["warn","Se ve","Pólipo, Adenomiosis, Leiomioma, Maligno"],["warn","No se ve","Coagulación, Ovulación, Endometrio, Iatrogenia"]]]
 Lo que se ve en la imagen, y lo que no. ~ PALM: estructural · COEIN: no
 El sangrado que aparece entre una regla y otra se llama metrorragia. ~ Intermenstrual: metrorragia ~ FCM-UNA 2021
@@ -68,21 +67,19 @@ Baja la progesterona de golpe, y sangra: privación. ~ Privación ~ Conarem 2020
 == Tratar | ["scale",[["ok","Tranexámico","solo los días de regla"],["ok","DIU hormonal","el mejor médico"],["ok","Ablación","no si quiere hijos o hiperplasia"]]]
 Tranexámico tapa los sitios de lisina del plasminógeno. ~ Tranexámico ~ Conarem 2019
 La ablación del endometrio no se hace si hay hiperplasia, porque podría esconder un cáncer. ~ Ablación: no en hiperplasia ~ Conarem 2021
-== Caso | ["caso",["🧓","Mujer de 61 años, menopausia a los 51. Manchó un día. Endometrio de 9 mm.","¿Fue una sola vez, la mandás a casa?"]]
-Una sola gota después de la menopausia ya se estudia. ~ Sangrado posmenopáusico: siempre estudiar
-Su endometrio mide más de cuatro milímetros, así que necesita una biopsia. ~ Endometrio >4 mm: biopsia
-Hiperplasia atípica: uno de cada tres ya tiene cáncer. Histerectomía. ~ Atípica: histerectomía
-Si no puede operarse, progestágeno y biopsia cada tres meses. ~ Progestina + biopsia c/3 meses ~ Conarem 2022
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "El fármaco antifibrinolítico que bloquea de manera reversible los sitios de unión de lisina en el plasminógeno, empleado en la hemorragia uterina anormal por disfunción endometrial, es conocida como:"]]
+La respuesta es: Ac. Tranexámico. ~ Ac. Tranexámico ~ Cursillo de Apo
+El cursillo lo explica así. El ácido tranexámico es un fármaco antifibrinolítico que bloquea de manera reversible los sitios de unión a lisina sobre el plasminógeno.
 
 # 🥎 | Miomas y endometrio
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "FIGO", "Quién y qué hacer", "Endometrio maligno", "Un caso para pensar"]]
-El mioma es una bola de músculo que crece en la pared del útero. Es benigno y muy común, y la mayoría no da síntomas. ~ Mioma: tumor benigno del músculo del útero
-Que sangre, duela o impida un embarazo depende de dónde está. Vemos esa clasificación, a quién se trata, y al final qué te hace pensar en un cáncer de endometrio.
-== Entenderlo a fondo | ["steps", ["Una célula del músculo se multiplica", "Hormonas la alimentan", "Crece", "Adentro: sangra", "Afuera: aprieta"]]
-El tamaño importa menos que el lugar. Uno de dos centímetros dentro de la cavidad sangra más que uno de diez hacia afuera. ~ Importa el lugar, no el tamaño
-Crece con los estrógenos y la progesterona. Por eso se achica solo después de la menopausia. Si en ese momento crece, hay que sospechar. ~ Crece tras la menopausia: sospechar sarcoma
-Se elige el tratamiento según lo que ella quiere. Si busca un embarazo, se saca solo el mioma. Si ya no, se puede sacar el útero. ~ Miomectomía o histerectomía según su deseo
-En el cáncer de endometrio, el sangrado es temprano. Por eso, un poquito de sangre después de la menopausia se estudia siempre. ~ Sangrado posmenopáusico: estudiar
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "FIGO", "Quién y qué hacer", "Endometrio maligno"]]
+En la clase anterior vimos «Sangrado anormal». Ahora pasamos a otro tema: Miomas y endometrio. ~ Ginecología y Obstetricia, semana 27
+== Entenderlo a fondo | ["steps", ["Leiomiomas (miomas)", "Pólipo endometrial", "Disfunción endometrial primaria"]]
+Leiomiomas (miomas): son neoplasias benignas de músculo liso que generalmente se originan a partir del miometrio.
+Cada leiomioma se deriva de un solo miocito progenitor; después de su génesis, son tumores sensibles a estrógeno y progesterona. ~ Lo tomaron en el examen ~ Conarem 2023
+Pólipo endometrial: neoplasias intrauterinas blandas compuestas por glándulas endometriales, estroma fibroso y epitelio de superficie.
+Entre los factores de riesgo están la edad creciente, obesidad y uso de tamoxifeno.
+Disfunción endometrial primaria: las mujeres pueden tener sangrado abundante que requiera intervención aguda.
 == FIGO | ["mioma",{}]
 Cero, uno y dos: adentro de la cavidad. Son los que sangran. ~ 0–2: submucosos, sangran
 Tres toca el endometrio, pero es todo intramural. ~ 3: contacto con el endometrio ~ Conarem 2026
@@ -96,20 +93,17 @@ Análogos de GnRH antes de operar, para achicar. ~ GnRH preoperatorio: 3 meses
 La grasa del cuerpo fabrica estrógeno, y por eso la obesidad aumenta el riesgo. ~ Obesidad: factor de riesgo ~ Conarem 2020
 El tipo dos aparece después de la menopausia, y no depende del estrógeno. ~ Tipo II ~ Conarem 2021
 Lo malo es que entre al músculo y a los vasos linfáticos. ~ Mal pronóstico: invasión linfovascular ~ Conarem 2023
-== Caso | ["caso",["🌡️","Embarazada de 22 semanas con un mioma de 8 cm. Dolor muy fuerte y localizado, febrícula. Bebé bien.","¿Lo sacás?"]]
-Creció más rápido que su sangre, y se infartó. ~ Degeneración roja
-Se maneja con analgésicos, líquido y reposo. ~ Analgesia + hidratación
-Miomectomía en el embarazo, casi nunca: sangra muchísimo. ~ No miomectomía en el embarazo
 
 # 🌋 | Endometriosis y adenomiosis
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cómo llega", "Las pistas", "Estudiar", "Adenomiosis", "Un caso para pensar"]]
-El endometrio es la capa que recubre el útero por dentro y que se desprende con la regla. En la endometriosis, ese tejido crece afuera, en los ovarios o en la pelvis, y sangra ahí todos los meses. ~ Endometrio fuera de su lugar
-Eso inflama, duele y puede dificultar el embarazo. En la adenomiosis, el mismo tejido se mete en el músculo del útero.
-== Entenderlo a fondo | ["steps", ["La sangre de la regla vuelve por la trompa", "Lleva células vivas", "Se pegan afuera", "Sangran cada mes", "Inflaman y pegan"]]
-A casi todas las mujeres les pasa que un poco de sangre va hacia atrás. En la mayoría, las defensas limpian esas células. En estas, no. ~ Menstruación retrógrada + falla inmune
-El dolor no depende de cuánta enfermedad hay. Puede tener poquita y no poder levantarse, o mucha y no sentir nada. ~ Dolor y extensión no se corresponden
-Tarda años en diagnosticarse, porque le dicen que es normal que duela. Una regla que no la deja ir a trabajar no es normal. ~ Demora diagnóstica: 7–10 años
-El tratamiento apunta a que no menstrúe. Si no hay regla, esas células no sangran y no inflaman. ~ Suprimir la menstruación
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cómo llega", "Las pistas", "Estudiar", "Adenomiosis"]]
+Ya vimos «Miomas y endometrio». El tema que sigue es Endometriosis y adenomiosis. ~ Ginecología y Obstetricia, semana 27
+== Entenderlo a fondo | ["steps", ["Pólipo endometrial", "Dispositivos intrauterinos (DIU)", "Disfunción endometrial primaria"]]
+Pólipo endometrial: cuando son sintomáticos, los pólipos frecuentemente se asocian con sangrado menstrual abundante, sangrado prolongado o sangrado intermenstrual.
+La ecografía con infusión salina y la histeroscopia son exactas en la identificación de pólipos endometriales.
+Dispositivos intrauterinos (DIU): en caso de expulsión de sangre por la presencia de un DIU de cobre, en primer lugar se descartarán embarazo concurrente, infección o dispositivo mal colocado.
+Con el sistema intrauterino liberador de levonorgestrel (LNG-IUS), durante los primeros meses se espera manchado no programado o sangrado leve que disminuye con el uso continuo.
+Con el tiempo, el endometrio se atrofia y lleva a amenorrea inducida por progestina.
+Disfunción endometrial primaria: las opciones médicas crónicas son el SIU-LNG, ACO, progestinas sostenidas, ácido tranexámico, AINES, andrógenos y agonistas de GnRH. Los anticonceptivos orales de combinación, cuando se usan a largo plazo, reducen de 40% a 70% la pérdida de sangre menstrual.
 == Cómo llega | ["steps",["La regla va también para atrás","Las células se pegan","Las defensas no limpian","Se fabrican su estrógeno","Inflaman y duelen"]]
 Le pasa a casi todas, pero solo algunas no lo limpian. ~ Menstruación retrógrada + falla inmune ~ Conarem 2020
 No le hace caso a la progesterona: tiene mucho receptor beta y poco alfa. ~ ↑ER-β, ↓ER-α: resistencia a progesterona ~ Conarem 2021, 2022 y 2023
@@ -125,20 +119,18 @@ Hoy se puede empezar a tratar sin operar. ~ Tratamiento empírico: válido
 Útero grande y blando, que duele y sangra. ~ Útero globoso, doloroso
 Pared de adelante o de atrás más gruesa. ~ Asimetría de paredes ~ Conarem Sub 2026
 D I U hormonal, y la cura es la histerectomía. ~ DIU-LNG; definitivo: histerectomía
-== Caso | ["caso",["🤰","Mujer de 33 años, quiere embarazo hace 2 años. Endometrioma de 5 cm, trompas libres, AMH baja.","¿La operás?"]]
-Cuidado: cada cirugía de ovario le saca óvulos. ~ Cirugía: ↓ reserva ovárica
-Con reserva baja, primero fertilización, y guardar óvulos. ~ AMH baja: priorizar FIV
-Los anticonceptivos no la ayudan a embarazarse. ~ Hormonas: no mejoran la fertilidad
 
 # ⚡ | Dolor pélvico
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "De golpe", "Crónico", "Otros", "Un caso para pensar"]]
-Cuando a una mujer le duele el abdomen bajo, lo primero es saber si empezó de golpe o si lleva meses. ~ Dolor pélvico: ¿de golpe o de meses?
-De golpe puede ser una urgencia, como un embarazo ectópico o un ovario que se torció. Si es crónico, dura más de seis meses, y muchas veces la causa no es ginecológica.
-== Entenderlo a fondo | ["steps", ["Test de embarazo", "¿De golpe?: torsión, ectópico, quiste roto", "¿Con fiebre?: EPI, apéndice", "¿Meses?: buscar más allá"]]
-En la torsión, el ovario gira y se queda sin sangre. El dolor es súbito, de un lado, con náuseas, y muchas veces ya tenía un quiste. ~ Torsión: dolor súbito + quiste + náuseas
-Aunque el ovario se vea negro en la cirugía, casi siempre se recupera si se lo destuerce. No hay que sacarlo por el color. ~ Destorcer y conservar
-En el dolor crónico suele haber más de una causa. El intestino, la vejiga y los músculos del piso de la pelvis también duelen ahí. ~ Crónico: intestino, vejiga, músculo
-Y conviene preguntar con cuidado por violencia, porque se asocia con el dolor crónico, y muchas no lo cuentan si no se les pregunta. ~ Preguntar por violencia
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "De golpe", "Crónico", "Otros", "Una pregunta de examen"]]
+Dejamos atrás «Endometriosis y adenomiosis» y empezamos Dolor pélvico. ~ Ginecología y Obstetricia, semana 27
+Para ubicarnos, esto dice el cursillo. Síndrome de remanente ovárico y de retención ovárica: después de la ooforectomía, los remanentes de un ovario extirpado pueden generar síntomas conocidos como síndrome de remanente ovárico.
+== Entenderlo a fondo | ["steps", ["Síndrome de remanente ovárico y de retención ovárica", "Dolor pélvico", "Dispareunia"]]
+Síndrome de remanente ovárico y de retención ovárica: el síndrome de retención ovárica, incluye síntomas derivados de un ovario dejado de manera intencional al momento de una operación ginecológica anterior.
+Aunque se distinguen por la cantidad de tejido ovárico implicado, ambos síndromes tienen síntomas casi idénticos, y se diagnostican y tratan de manera similar. ~ Lo tomaron en el examen ~ Conarem 2021
+Dolor pélvico: arqueada dilatada en el miometrio que se comunica con las varicosidades pélvicas.
+Los tratamientos frecuentes para el síndrome de congestión pélvica son la supresión hormonal, embolización de la vena ovárica e histerectomía con salpingooforectomía bilateral.
+Dispareunia: se subclasifica como insercional, es decir, dolor con la entrada a la vagina, o profunda, que se vincula con la penetración profunda.
+De los casos de dispareunia por inserción, la mayoría se debe a vulvodinia, vulvitis, mala lubricación o síntomas genitourinarios de menopausia. ~ Lo tomaron en el examen ~ Conarem Sub 2023
 == De golpe | ["scale",[["bad","Ectópico","test positivo, atraso"],["bad","Torsión","masa, vómitos, va y viene"],["warn","Quiste roto","después de relaciones"],["warn","Inflamatoria","fiebre, flujo"],["bad","Apéndice",""]]]
 En toda mujer en edad fértil, lo primero es un test de embarazo. ~ 1.º β-hCG
 Si sospechás una torsión de ovario, un Doppler normal no la descarta. ~ Torsión: Doppler normal no descarta
@@ -153,25 +145,22 @@ Dismenorrea primaria: después de descartar lo demás. ~ Primaria: descartar sec
 Si le duele al comienzo de la penetración, la causa suele ser una vulvitis. ~ Dispareunia de inserción: vulvitis ~ Conarem Sub 2023
 Vejiga que duele al llenarse y mejora al orinar: mastocitos y pared permeable. ~ Cistitis intersticial ~ Conarem 2019
 Remanente o retención: cambia si el pedacito quedó sin querer o a propósito. ~ Retención vs remanente: cantidad de tejido ~ Conarem 2021
-== Caso | ["caso",["🌀","Chica de 17 años. Dolor derecho que viene y va hace un día, vómitos. Ovario de 9 cm con Doppler presente.","¿Descartás torsión?"]]
-No. El ovario tiene dos arterias, y una puede seguir andando. ~ Doble irrigación: flujo no descarta
-Ovario grande, dolor intermitente y vómitos: laparoscopia hoy. ~ Laparoscopia urgente
-Hay que destorcer el ovario, y sacar el quiste. ~ Detorsión + quistectomía
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2021.", "El síndrome de retención ovárica se diferencia del síndrome de remanente ovárico por:"]]
+La respuesta es: La cantidad de tejido ovárico. ~ La cantidad de tejido ovárico ~ Conarem 2021
+El cursillo lo explica así. Aunque se distinguen por la cantidad de tejido ovárico implicado, ambos síndromes tienen síntomas casi idénticos, y se diagnostican y tratan de manera similar.
 
 # 🎢 | El ciclo
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Quién manda", "Los pulsos", "Quién hace qué", "Endometrio", "Un caso para pensar"]]
-El ciclo menstrual es una conversación entre tres órganos: el cerebro, que da órdenes; el ovario, que madura un óvulo y fabrica hormonas; y el útero, que se prepara para un embarazo. ~ Ciclo: cerebro, ovario y útero coordinados
-Si entendés quién le habla a quién, vas a entender los anticonceptivos, la falta de regla y la infertilidad.
-== Entenderlo a fondo | ["steps", ["FSH: crece el folículo", "Sube el estradiol", "Pico de LH: ovula", "Cuerpo lúteo: progesterona", "Cae: menstrúa"]]
-El estradiol normalmente frena al cerebro. Pero si está alto por dos días, hace lo contrario, y dispara el pico de L H. Es el único momento del ciclo en que pasa eso. ~ Retroalimentación positiva: pico de LH
-La ovulación ocurre un día y medio después de que empieza a subir la L H. Eso es lo que detectan los tests de ovulación. ~ Ovula 34–36 h después del inicio del pico
-La segunda mitad del ciclo dura siempre unos catorce días, porque es lo que vive el cuerpo lúteo. Lo que varía es la primera. ~ Fase lútea fija: ≈14 días
-Por eso, para saber si ovuló, la progesterona se mide siete días antes de la próxima regla, y no siempre el día veintiuno. ~ Progesterona: 7 días antes de la regla
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Quién manda", "Los pulsos", "Quién hace qué", "Endometrio"]]
+En la clase anterior vimos «Dolor pélvico». Ahora pasamos a otro tema: El ciclo. ~ Ginecología y Obstetricia, semana 27
+Para ubicarnos, esto dice el cursillo. Ciclo menstrual: el ciclo menstrual típico es de 28 días ±7 días, con flujo menstrual que dura 4 ± 2 días y pérdida de sangre de 20 a 60 mL. Desde la perspectiva de la función ovárica, el ciclo menstrual puede definirse como una fase folicular preovulatoria y una fase lútea postovulatoria.
+== Entenderlo a fondo | ["steps", ["Ciclo menstrual", "Endometrio"]]
+Ciclo menstrual: las fases correspondientes en el endometrio se conocen como fase proliferativa y fase secretora.
+La fase lútea del ciclo menstrual es estable, por lo que las variaciones en la longitud del ciclo normal son, por lo general, resultado de la duración variable de la fase folicular.
+Endometrio: el endometrio consiste de dos capas, la basal y la funcional.
+La capa basal, que no cambia significativamente a lo largo del ciclo menstrual, actúa como reserva para la regeneración del endometrio después del desprendimiento menstrual.
 == Quién manda | ["ciclo",{}]
 Primero la F S H elige un folículo. Después el estradiol dispara la L H. ~ FSH → folículo → estradiol → pico de LH
 Estradiol alto dos días cambia de freno a acelerador. ~ >200 pg/ml por 48 h: retroalimentación +
-Ovula a las treinta y seis horas de que empieza a subir la L H. ~ Ovulación: 34–36 h del inicio
-La segunda mitad dura siempre lo mismo: catorce días. ~ Fase lútea: ≈14 días, constante
 == Los pulsos | ["scale",[["ok","Folicular","rápidos y chicos"],["ok","Lútea","lentos y grandes"]]]
 GnRH folicular: más frecuentes y más bajos. ~ Folicular: ↑ frecuencia, ↓ amplitud ~ Conarem 2019
 Si le das GnRH continua, se apaga todo. ~ Continua: frena la hipófisis
@@ -183,21 +172,17 @@ El estriol es el estrógeno propio del embarazo. ~ Estriol: embarazo ~ Conarem S
 == Endometrio | ["steps",["Estrógeno: crece","Progesterona: madura","Día 6 tras ovular: máximo","Sin embarazo: cae todo","Factor tisular: frena la sangre"]]
 Secreción máxima a los seis días de ovular. ~ Máximo: día 6 posovulación ~ Conarem Sub 2023
 El factor hístico del endometrio pone en marcha la coagulación, y ayuda a cortar la regla. ~ Factor hístico: coagulación ~ Conarem 2024
-== Caso | ["caso",["🍼","Mujer de 27 años sin regla hace 5 meses, con leche. No está embarazada. Toma risperidona. Prolactina 85.","¿Resonancia ya?"]]
-Antes de pensar en un tumor, revisá qué remedios toma. ~ Fármacos: 1.ª causa a descartar
-Risperidona bloquea la dopamina, que era el freno. ~ Antidopaminérgicos: ↑ prolactina
-T S H y función renal, y hablar con su psiquiatra para cambiarla. ~ TSH; cambiar a aripiprazol con su psiquiatra
-No se la saques por tu cuenta. ~ No suspender sin psiquiatría
 
 # 🍇 | Hormonas que se miden
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Embarazo", "Progestágenos", "Fase lútea corta", "Un caso para pensar"]]
-Seguimos con las hormonas del ciclo, pero ahora mirando los análisis y los remedios. Una hormona medida en el día equivocado no sirve. ~ Qué dice cada hormona en un análisis
-Vemos qué pasa cuando hay embarazo, qué efectos tiene cada tipo de progestágeno, y qué significa que la segunda mitad del ciclo sea corta.
-== Entenderlo a fondo | ["steps", ["Día 3: FSH y estradiol", "Mitad: LH", "Una semana después: progesterona", "Prolactina: en reposo"]]
-El mismo número puede ser normal un día y anormal otro. Siempre anotá en qué día del ciclo se tomó la muestra. ~ Interpretar según el día del ciclo
-La prolactina sube con el estrés, el sueño, tocarse el pecho y muchos remedios. Antes de pedir una resonancia, se repite tranquila y en ayunas. ~ Prolactina: repetir antes de estudiar
-La h C G puede quedar positiva semanas después de un aborto o de un parto. Lo que importa es cómo cambia, más que un número aislado. ~ hCG: importa la curva
-Y ojo con los suplementos de biotina, que se venden para el pelo: alteran muchos análisis de hormonas. ~ Biotina: resultados falsos
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Embarazo", "Progestágenos", "Fase lútea corta"]]
+Ya vimos «El ciclo». El tema que sigue es Hormonas que se miden. ~ Ginecología y Obstetricia, semana 27
+== Entenderlo a fondo | ["steps", ["Ciclo menstrual", "Progestágenos"]]
+Ciclo menstrual: la media de longitud de la fase folicular es de 16.9 días y 12.4 días para la fase lútea. ~ La media de longitud de la fase folicular es de 16.9 días y 12.4 días para la fase lútea
+Progestágenos: incluyen progesterona natural y progestágenos sintéticos, conocidos como progestinas.
+Sólo la progesterona puede mantener el embarazo en el ser humano.
+Los progestágenos pueden clasificarse como derivados ya sea de la 19-norprogesterona o 19-nortestosterona.
+El progestágeno de cuarta generación drospirenona es singular en el sentido de que se deriva de la espironolactona. ~ Lo tomaron en el examen ~ FCM-UNA 2023
+Aunque no tiene actividad andrógena, la afinidad de la drospirenona por el receptor de mineralocorticoides es aproximadamente cinco veces la de aldosterona, lo que explica su acción diurética.
 == Embarazo | ["bars",[["3–4 sem",15,"positiva"],["8–10 sem",100,"pico"],["20 sem",25,"meseta"]]]
 La h C G se parece a la L H, y mantiene el cuerpo lúteo. ~ hCG: sostiene el cuerpo lúteo
 Más alta de lo esperado: gemelos, mola o Down. ~ Alta: gemelar, mola, Down
@@ -206,8 +191,5 @@ La drospirenona es un progestágeno de cuarta generación. ~ Drospirenona: 4.ª 
 Se parece a la espironolactona: cuidado con el potasio. ~ Antimineralocorticoide: ↑ K
 == Fase lútea corta | ["steps",["Poca LH","Cuerpo lúteo flojo","Poca progesterona","Regla antes"]]
 Una fase lútea corta se debe a que hubo poca L H. ~ Fase lútea corta: ↓ LH ~ Conarem Sub 2023
-== Caso | ["caso",["🏃","Corredora de 21 años sin regla hace 8 meses. IMC 17,5. FSH, LH y estradiol bajos. Fractura por estrés.","¿Anticonceptivos y listo?"]]
-El hipotálamo se apagó: no hay energía para un embarazo. ~ Amenorrea hipotalámica funcional
-La pastilla trae la regla, pero no arregla el hueso. ~ ACO: no recupera el hueso
-Lo que cura es recuperar energía, con equipo: médico, nutrición y salud mental. ~ Manejo en equipo; restablecer energía
 Con esto cerramos la semana veintisiete. ¡Bien ahí, doc!
+

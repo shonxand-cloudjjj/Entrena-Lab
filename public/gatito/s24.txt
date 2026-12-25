@@ -19,14 +19,15 @@ En el divertículo de Meckel, el tejido que está fuera de lugar suele ser del e
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🔥 | Reflujo y Barrett
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por qué sube el ácido", "Estudiar", "Barrett", "Operar", "Un caso para pensar"]]
-En el reflujo, el ácido del estómago sube al esófago, que no está preparado para soportarlo. El paciente siente ardor en el pecho y gusto ácido en la boca. ~ Reflujo: el ácido sube al esófago
-Con los años, ese ácido puede cambiar el revestimiento del esófago, y ese cambio, llamado Barrett, puede volverse cáncer. Vemos cómo se estudia y a quién se opera.
-== Entenderlo a fondo | ["steps", ["El esfínter se relaja", "Sube ácido", "Irrita", "La mucosa cambia", "Barrett"]]
-El esfínter no es un anillo que cierra solo. Lo ayudan el diafragma y el ángulo con que el esófago entra al estómago. Una hernia del hiato arruina esas dos cosas. ~ Barrera: esfínter + diafragma + ángulo
-El ácido no solo quema. Puede subir de noche hasta la garganta, y dar tos, ronquera o asma, sin ardor. ~ Atípicos: tos, ronquera, asma
-Antes de operar se hacen dos estudios: la p H metría, para demostrar que hay reflujo, y la manometría, para saber si el esófago empuja. ~ Preoperatorio: pH-metría + manometría
-La cirugía envuelve el esófago con el estómago, como una bufanda. Si está muy apretada, no puede tragar ni eructar. ~ Nissen: disfagia, no eructa
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por qué sube el ácido", "Estudiar", "Barrett", "Operar"]]
+Empezamos la semana con este tema: Reflujo y Barrett. Primero te cuento de qué se trata, y después vamos paso a paso. ~ Cirugía, semana 24
+Para ubicarnos, esto dice el cursillo. Esófago y hernia diafragmática: la enfermedad por reflujo gastroesofágico (ERGE) es el trastorno más común del tubo digestivo por el que los pacientes buscan tratamiento médico.
+== Entenderlo a fondo | ["steps", ["Clasificación de esofagitis por endoscopia", "Enfermedad por reflujo gastroesofágico", "Trastornos de la motilidad de la faringe y el esófago", "Secreción de ácido"]]
+Esófago y hernia diafragmática. Clasificación de esofagitis por endoscopia: El sistema más común actualmente en uso es el sistema de calificación de Los Ángeles (LA). ~ Lo tomaron en el examen ~ Conarem 2020 y FCM-UNA 2021
+Enfermedad por reflujo gastroesofágico: los síntomas considerados como indicadores de ERGE son pirosis o regurgitación ácida. ~ Lo tomaron en el examen ~ FCM-UNA 2021
+Un EEI con anomalía permanente se define por una o más de las siguientes: EEI con una presión media en reposo <6 mmHg, longitud total del esfínter <2 cm y longitud intraabdominal del esfínter <1 cm.
+Trastornos de la motilidad de la faringe y el esófago: la disfagia es el síntoma principal de las alteraciones motoras del esófago.
+Secreción de ácido: se describen 4 tipos de úlcera gástrica.
 == Por qué sube el ácido | ["esto","hiato"]
 El esfínter está flojo, o hay una hernia. ~ Falla el EEI ± hernia hiatal
 El síntoma más común del reflujo es la acidez. ~ Pirosis: el síntoma principal ~ FCM-UNA 2021
@@ -42,24 +43,20 @@ Es el que tiene el esfínter más dañado. ~ Barrett: mayor defecto del EEI ~ Co
 Multiplica por cuarenta el riesgo de adenocarcinoma. ~ Adenocarcinoma: × 40
 Sin displasia, control. Con displasia alta, ablación. ~ Displasia alta: ablación o resección endoscópica
 == Operar | ["esto","nissen"]
-Nissen: el fondo del estómago abraza todo el esófago. ~ Nissen: 360°
 La válvula mide al menos tres centímetros. ~ Funduplicatura ≥3 cm ~ Conarem Sub 2023
 La presión queda al doble de la gástrica. ~ Presión: 2 × la gástrica ~ Conarem Sub 2026
-Si mueve mal, una parcial, para que pueda tragar. ~ Mala motilidad: Toupet o Dor
-== Caso | ["caso",["🤢","Operado de Nissen hace 5 días. Vomita, dolor en el pecho, no puede eructar.","¿Es normal?"]]
-No eructar puede ser normal al principio. Dolor y vómitos, no. ~ Gas-bloat: esperable; dolor + vómitos: alarma
-Puede haberse subido la funduplicatura al tórax. ~ Herniación aguda del envoltorio
-Esofagograma ya, y si se confirma, reoperar temprano. ~ Esofagograma → reoperar
 
 # 🎭 | Acalasia, hernias y otros
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Acalasia", "Hernias del hiato", "Otros que confunden", "Un caso para pensar"]]
-En la acalasia, el esófago perdió los nervios que lo hacen moverse, y el esfínter de abajo no se abre. La comida queda detenida. En nuestra región, una causa importante es el Chagas. ~ El esófago no empuja, o el estómago se sube
-Después vemos las hernias del hiato, donde el estómago se mete en el tórax, y otros trastornos que se confunden con un infarto.
-== Entenderlo a fondo | ["steps", ["Se pierden las neuronas", "El esfínter no se abre", "La comida se junta", "El esófago se dilata", "Riesgo de aspirar"]]
-El paciente aprende trucos: come despacio, toma mucha agua, se estira hacia atrás. Preguntalo, porque no siempre lo cuenta. ~ Maniobras para tragar
-En la radiografía con contraste, el final del esófago parece el pico de un pájaro. Pero antes de tratar hay que mirar por dentro, porque un tumor puede imitarlo. ~ Pico de pájaro; endoscopia: descartar tumor
-El tratamiento corta el músculo del esfínter. Como después queda abierto, se agrega una válvula parcial, para evitar el reflujo. ~ Heller + funduplicatura parcial
-En la hernia paraesofágica, el estómago sube al lado del esófago y puede girar. Dolor de pecho, arcadas sin vómito, y una sonda que no pasa: es un vólvulo, y es una urgencia. ~ Tríada de Borchardt: vólvulo gástrico
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Acalasia", "Hernias del hiato", "Otros que confunden", "Una pregunta de examen"]]
+Dejamos atrás «Reflujo y Barrett» y empezamos Acalasia, hernias y otros. ~ Cirugía, semana 24
+Para ubicarnos, esto dice el cursillo. Esofagitis eosinofílica (EE): sus similitudes inmunitarias con el asma sugieren que es una forma de esofagitis alérgica.
+== Entenderlo a fondo | ["steps", ["Hernia mixta o combinada deslizante por rodamiento, tipo III", "Esofagitis eosinofílica (EE)", "Espasmo esofágico difuso y segmentario"]]
+Hernia mixta o combinada deslizante por rodamiento, tipo III: se caracteriza por la dislocación cefálica del cardias y el fondo gástrico.
+En algunas clasificaciones se declara una hernia hiatal tipo IV cuando se hernia un órgano adicional, por lo general el colon.
+Esofagitis eosinofílica (EE): no responde a los IBP. En la imagen con trago de bario existe un dato característico, a menudo llamado “esófago anillado” o “esófago felino”. ~ Lo tomaron en el examen ~ Conarem 2023
+Para el diagnóstico, en la biopsia se debe observar un mínimo de 15 eosinófilos por campo de alto poder.
+Espasmo esofágico difuso y segmentario: se manifiesta por dolor torácico retroesternal, disfagia o ambos, difiere de la acalasia clásica en que es una alteración del cuerpo del esófago.
+Las anomalías manométricas podrían afectar toda la extensión del cuerpo esofágico, pero por lo general se limitan a los dos tercios distales.
 == Acalasia | ["eso","aca"]
 Le cuesta tragar sólidos y líquidos, desde el principio. ~ Disfagia a sólidos y líquidos
 En la acalasia se murieron las neuronas que hacen que el esfínter se relaje. ~ Pérdida de neuronas de Auerbach
@@ -74,20 +71,20 @@ Dolor, arcadas sin vómito, y la sonda no pasa: vólvulo gástrico. ~ Borchardt:
 Si en la endoscopia el esófago tiene anillos, pensá en una esofagitis eosinofílica. ~ Eosinofílica ~ Conarem 2023
 Dolor de pecho y sacacorchos: espasmo, se confirma con manometría. ~ Espasmo difuso: manometría ~ Conarem Sub 2024
 Esclerodermia: el tercio de arriba, que es estriado, funciona. ~ Peristalsis proximal normal ~ Conarem Sub 2023
-== Caso | ["caso",["⚖️","Hombre de 68 años. Le cuesta tragar hace 3 meses, bajó 14 kilos. La manometría parece acalasia.","¿Heller?"]]
-Mayor, rápido y con tanta pérdida de peso: cuidado. ~ >60 años, <6 meses, pérdida de peso
-Un cáncer del cardias puede imitarla: seudoacalasia. ~ Seudoacalasia: cáncer del cardias
-Endoscopía con biopsia, y tomografía o ecoendoscopía, antes de cortar nada. ~ Endoscopía + ecoendoscopía primero
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2021.", "Un paciente portador de cáncer de esófago, y que es capaz de deglutir sólo líquidos, presenta una disfagia grado:"]]
+La respuesta es: IV. ~ IV ~ Conarem 2021
+El cursillo lo explica así. Grado IV: capaz de deglutir sólo líquidos (el mayor porcentaje de pacientes con cáncer de esófago se encuentran en este estadio al diagnóstico).
 
 # 💥 | Perforación y cáusticos
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Desgarros", "Perforación", "Cáusticos", "Un caso para pensar"]]
-El esófago no tiene una capa externa fuerte, así que puede romperse. Si se rompe, la comida y las bacterias pasan al tórax, y es una de las urgencias más graves. ~ Esófago roto o quemado
-Vemos cómo se separa un desgarro superficial de una perforación completa. Después, qué se hace, y qué no se hace, con alguien que tomó soda cáustica.
-== Entenderlo a fondo | ["steps", ["Vómito con fuerza", "Sube la presión", "Se desgarra la mucosa: sangra", "O se rompe todo: al mediastino"]]
-En el Mallory se rompe solo la capa de adentro. Primero vomita comida, y después sangre. Casi siempre para solo. ~ Mallory: vómito y después sangre
-En el Boerhaave se rompe toda la pared. Vómito, dolor de pecho terrible, y aire debajo de la piel del cuello. ~ Boerhaave: vómito + dolor + enfisema
-El tiempo decide. Tratado en el primer día, la mayoría vive. Después de dos días, muere más de la mitad. ~ <24 h: mejor pronóstico
-Con la soda cáustica no hay que hacerlo vomitar, porque quema dos veces, ni darle vinagre, porque la reacción da calor. ~ Cáusticos: no vomitar, no neutralizar
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Desgarros", "Perforación", "Cáusticos", "Una pregunta de examen"]]
+En la clase anterior vimos «Acalasia, hernias y otros». Ahora pasamos a otro tema: Perforación y cáusticos. ~ Cirugía, semana 24
+== Entenderlo a fondo | ["steps", ["Perforación esofágica", "Síndrome de Mallory-Weiss", "Lesiones cáusticas", "Grado de quemaduras esofágicas y gástricas por corrosión por"]]
+Perforación esofágica: la perforación espontánea (síndrome de Boerhaave) es causa del 15%, los cuerpos extraños causan 14% y los traumatismos, 10%.
+Hasta en dos terceras partes de los casos la perforación aparece hacia el lado izquierdo. ~ Lo tomaron en el examen ~ Conarem 2018
+Síndrome de Mallory-Weiss: este síndrome se caracteriza por sangrado agudo del tubo digestivo superior tras el vómito repetido y se considera la causa de hasta 15% de todas las hemorragias gastrointestinales graves.
+Lesiones cáusticas: las lesiones accidentales casi siempre se presentan en niños y, en general, se degluten cantidades pequeñas de la sustancia.
+Los álcalis disuelven el tejido y por ello penetran con mayor profundidad, en tanto los ácidos causan necrosis coagulativa que limita su penetración.
+Grado de quemaduras esofágicas y gástricas por corrosión por endoscopia: segundo grado: hemorragia limitada, ulceración con exudado y formación de seudomembranas.
 == Desgarros | ["scale",[["ok","Mallory-Weiss","mucosa; sangra; para solo"],["bad","Boerhaave","todo el grosor; aire y pus"]]]
 El Mallory es un desgarro superficial que sangra. El Boerhaave es una rotura completa. ~ Mallory: sangra · Boerhaave: perfora
 El sangrado del Mallory es de una arteria, y a veces es muy abundante. ~ Sangrado arterial ~ Conarem 2025
@@ -101,21 +98,20 @@ La soda cáustica sigue entrando. El ácido hace costra. ~ Álcali: licuefacció
 La endoscopia se hace dentro de las primeras veinticuatro horas. ~ Endoscopía <24 h
 Grado dos: úlceras con exudado y membranas. ~ Grado 2 ~ Conarem 2019
 Si la quemadura es de grado tres, se hace una laparotomía para explorar. ~ Grado 3: laparotomía ~ Conarem Sub 2024
-== Caso | ["caso",["🧴","Mujer que tomó soda cáustica hace 2 horas. Babea, ronca, estridor. Presión normal.","¿Endoscopía ya?"]]
-Primero la vía aérea: ronca y con estridor se está cerrando. ~ Estridor: intubar temprano
-Nada de vómito, ni leche, ni vinagre. ~ No emesis, no neutralizar
-Se piden una tomografía y una endoscopia ese mismo día. ~ TC + endoscopía 12–24 h
-Y cuando está estable, preguntar por qué la tomó, y no dejarla sola. ~ Evaluación de salud mental
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "Según la Clasificación de las lesiones esofágicas cáusticas, el GRADO 2 corresponde a:"]]
+La respuesta es: Hemorragia limitada, úlceras con exudado, pseudomembranas. ~ Hemorragia limitada, úlceras con exudado, pseudomembranas ~ Cursillo de Apo
+El cursillo lo explica así. Segundo grado: hemorragia limitada, ulceración con exudado y formación de seudomembranas.
 
 # 🎗️ | Cáncer de esófago
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Dos cánceres", "Lo que cuenta", "Estadificar y tratar", "Un caso para pensar"]]
-El cáncer de esófago avisa tarde. Cuando al paciente le cuesta tragar, primero lo sólido y después lo blando, el tumor ya ocupa buena parte del tubo. ~ Cáncer de esófago: da síntomas tarde
-Hay dos tipos: uno por tabaco y alcohol, y otro por el reflujo. Vemos cómo se separan, cómo se mide hasta dónde llegó, y cómo se trata.
-== Entenderlo a fondo | ["steps", ["Humo, alcohol o reflujo", "La mucosa cambia", "Crece hacia adentro", "El esófago se estira y disimula", "Traga mal: ya es grande"]]
-El esófago se estira tanto que la dificultad para tragar aparece recién cuando se cerró más de la mitad. ~ Disfagia: >50 % de la luz
-No tiene serosa, y sus vasos linfáticos corren a lo largo. Por eso llega rápido a los ganglios y a los órganos vecinos. ~ Sin serosa: se extiende pronto
-El epidermoide es de la parte media, por tabaco y alcohol. El adenocarcinoma es de abajo, por reflujo y obesidad. ~ Epidermoide: medio · Adenocarcinoma: distal
-Si ya no se puede curar, un stent le permite volver a comer. Mejorar los días que quedan también es tratar. ~ Paliación: stent
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Dos cánceres", "Lo que cuenta", "Estadificar y tratar", "Una pregunta de examen"]]
+Ya vimos «Perforación y cáusticos». El tema que sigue es Cáncer de esófago. ~ Cirugía, semana 24
+Para ubicarnos, esto dice el cursillo. Esófago y hernia diafragmática: el esófago de Barrett es la transformación del epitelio esofágico distal de epidermoide a epitelio cilíndrico especializado con capacidad de progresión neoplásica adicional.
+== Entenderlo a fondo | ["steps", ["Grados de disfagia según la función", "Fístula adquirida"]]
+Grados de disfagia según la función: Grado I: alimentación normal. ~ Lo tomaron en el examen ~ Conarem 2021
+Grado III: capaz de deglutir semisólidos pero no alimentos sólidos.
+Grado IV: capaz de deglutir sólo líquidos (el mayor porcentaje de pacientes con cáncer de esófago se encuentran en este estadio al diagnóstico).
+Fístula adquirida: la mayoría de las fístulas esofágicas adquiridas corresponde al árbol traqueobronquial y son secundarias a neoplasias malignas esofágicas o pulmonares. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+Las fístulas traumáticas y las asociadas con divertículos esofágicos representan el resto.
 == Dos cánceres | ["scale",[["bad","Epidermoide","tercio medio; tabaco, alcohol, mate caliente"],["bad","Adenocarcinoma","abajo; Barrett, obesidad"]]]
 En el mundo, el epidermoide es el más común. ~ Epidermoide ~ Conarem 2018
 Los lugares más frecuentes son el tercio medio, para uno, y el cardias, para el otro. ~ Tercio medio y cardias ~ Conarem Sub 2026
@@ -128,20 +124,20 @@ Si además está ronco, el tumor suele haber tomado el nervio recurrente izquier
 La profundidad en la pared se mide con una ecoendoscopia. ~ T: ecoendoscopía ~ Conarem 2020 y Sub 2023
 Si está en el tercio medio, se opera por tres campos, o por la vía transhiatal. ~ Medio: McKeown o transhiatal ~ Conarem 2018
 Si vuelve después de quimio y radio: esofagectomía de salvamento. ~ De salvamento ~ Conarem 2024
-== Caso | ["caso",["🌡️","Día 7 de una esofagectomía con unión en el cuello. Fiebre, la herida roja, sale saliva.","¿Reoperás?"]]
-Se abrió la unión entre el esófago y el estómago: es una fuga de la anastomosis. ~ Fuga anastomótica
-En el cuello es más común pero menos grave: se abre la herida y se cura. ~ Cervical: abrir la herida y curaciones
-En el tórax es sepsis: drenar, stent o cirugía. ~ Torácica: mediastinitis, drenaje urgente
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "Un paciente portador de cáncer de esófago y que es capaz de deglutir solo líquidos, presenta una disfagia grado:"]]
+La respuesta es: IV. ~ IV ~ Cursillo de Apo
+El cursillo lo explica así. Grado IV: capaz de deglutir sólo líquidos (el mayor porcentaje de pacientes con cáncer de esófago se encuentran en este estadio al diagnóstico).
 
 # 🕳️ | Úlcera
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "De dónde sale", "Johnson", "Helicobacter", "Se complica", "Un caso para pensar"]]
-La úlcera péptica es una herida en el estómago o en el duodeno, por la acción del ácido. Hoy se cura con remedios, porque se conoce la causa. ~ Úlcera: hoy se opera la que se complica
-Al cirujano le llega la que se complicó: la que sangra, la que se perfora o la que tapa la salida. Vemos cómo se clasifican por su lugar, y qué se hace en cada complicación.
-== Entenderlo a fondo | ["steps", ["Ácido y Helicobacter", "Úlcera", "Atrás: sangra", "Adelante: se perfora", "Cicatriza: se cierra"]]
-El lugar explica la complicación. Detrás del duodeno pasa una arteria, y por eso una úlcera en la cara posterior sangra. ~ Posterior: arteria gastroduodenal
-En la cara de adelante no hay nada que la contenga, y por eso se perfora hacia el abdomen. ~ Anterior: perforación
-En la endoscopia, el aspecto te dice el riesgo de que vuelva a sangrar. Un chorro o un vaso visible se tratan. Un fondo limpio se va a su casa. ~ Forrest: Ia–IIa tratar · III alta
-Toda úlcera del estómago se biopsia, y se controla que cierre. La del duodeno casi nunca es un cáncer. ~ Gástrica: biopsia y control
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "De dónde sale", "Johnson", "Helicobacter", "Se complica"]]
+Dejamos atrás «Cáncer de esófago» y empezamos Úlcera. ~ Cirugía, semana 24
+== Entenderlo a fondo | ["steps", ["Infección por H. pylori", "Manifestaciones clínicas y diagnóstico", "Tratamiento quirúrgico"]]
+Infección por H. pylori: casi 50% de la población mundial está infectada por H. pylori, una causa importante de gastritis crónica.
+La curación de la infección por H. pylori modifica la evolución de la úlcera péptica y disminuye la frecuencia de recurrencia ulcerosa en >75% en pacientes tratados sólo con fármacos supresores de ácido.
+Estómago. Manifestaciones clínicas y diagnóstico: >90% de los pacientes con enfermedad ulcerosa péptica refiere dolor abdominal.
+Todos los pacientes >45 años que presenten síntomas se deben someter a endoscopia de tubo digestivo alto, al igual que los que presenten síntomas de alarma, sin que importe la edad.
+Todas las úlceras gástricas se deben someter a biopsia, al igual que la gastritis de cualquier distribución.
+Estómago. Tratamiento quirúrgico: en los casos de úlcera gástrica o de obstrucción pilórica siempre se debe considerar la presencia de cáncer gástrico.
 == De dónde sale | ["esto","ulcera"]
 Helicobacter o antiinflamatorios. Casi no hay más. ~ H. pylori y AINE
 Duodenal: duele con hambre y de noche. Gástrica: duele al comer. ~ Duodenal: 2–3 h después · Gástrica: al comer
@@ -156,21 +152,18 @@ Si la úlcera sangra, la endoscopia se hace dentro de las veinticuatro horas. ~ 
 Forrest uno y dos A: se tratan por endoscopía. ~ Forrest Ia, Ib, IIa: terapia endoscópica
 Si se perforó una úlcera del duodeno, se la tapa con un parche de epiplón. ~ Duodenal perforada: Graham
 Gástrica perforada y estable: gastrectomía distal, porque puede ser cáncer. ~ Gástrica estable: gastrectomía distal ~ Conarem 2024
-== Caso | ["caso",["🤮","Hombre de 60 años, úlcera de años. Vomita comida del día anterior, sin bilis. pH 7,55, potasio 2,6, cloro 80.","¿Qué suero?"]]
-Se tapó la salida, y perdió ácido. ~ Estenosis pilórica
-De tanto vomitar perdió ácido: tiene alcalosis, con el cloro y el potasio bajos. ~ Alcalosis hipoclorémica hipopotasémica
-Salino con potasio, sonda, y recién después endoscopía. ~ Salino 0,9 % + KCl
-Y hay que tomar una biopsia, porque la mitad de estos casos son un cáncer. ~ Descartar cáncer
 
 # 🎯 | Cáncer gástrico y otros tumores
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Riesgo", "Temprano y avanzado", "Operar", "Los otros", "Un caso para pensar"]]
-El cáncer de estómago no aparece de un día para otro. La mucosa pasa años inflamada, después se atrofia, cambia de tipo, y al final se vuelve maligna. El Helicobacter inicia ese camino. ~ Cáncer gástrico: años de inflamación
-Vemos los factores de riesgo, qué significa que sea temprano, cuánto hay que sacar, y los otros tumores del estómago.
-== Entenderlo a fondo | ["steps", ["Gastritis crónica", "Atrofia", "Metaplasia", "Displasia", "Cáncer"]]
-Ese camino se llama cascada de Correa, y tarda décadas. Eliminar el Helicobacter temprano lo corta. ~ Correa: tratar H. pylori temprano
-El tipo intestinal hace masas y úlceras. El difuso crece por dentro de la pared, la endurece, y la mucosa puede verse casi normal. ~ Intestinal · Difuso: linitis plástica
-Hay lugares que avisan que ya está extendido: un ganglio sobre la clavícula izquierda, otro en el ombligo, o los ovarios. ~ Virchow, hermana María José, Krukenberg
-El GIST no es un cáncer común. Nace de las células que marcan el ritmo del intestino, tiene un gen alterado, y responde al imatinib. ~ GIST: c-KIT, imatinib
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Riesgo", "Temprano y avanzado", "Operar", "Los otros", "Una pregunta de examen"]]
+En la clase anterior vimos «Úlcera». Ahora pasamos a otro tema: Cáncer gástrico y otros tumores. ~ Cirugía, semana 24
+Para ubicarnos, esto dice el cursillo. Linfoma gástrico: el estómago es la ubicación más común del linfoma gastrointestinal primario y >95% es de tipo no Hodgkin.
+== Entenderlo a fondo | ["steps", ["Linfoma gástrico", "Tumor del estroma gastrointestinal (GIST)", "Tumores carcinoides"]]
+Linfoma gástrico: más de la mitad de pacientes con linfoma no Hodgkin tiene afectado el tubo digestivo.
+En cuanto se erradica H. pylori y disminuye la gastritis, con frecuencia desaparece el linfoma MALT, de esta forma, este tipo de linfoma no requiere extirpación quirúrgica.
+Tumor del estroma gastrointestinal (GIST): surgen de las células intersticiales de Cajal y son una forma distintiva de leiomioma y leiomiosarcoma que se originan a partir de músculo liso.
+La mayor parte de los GIST gástricos se producen en el cuerpo del estómago.
+Tumores carcinoides: se originan de células similares a las enterocromafines gástricas y algunas tienen potencial maligno.
+Los carcinoides gástricos tipo III son tumores esporádicos, casi siempre son solitarios y son más frecuentes en varones, no se relacionan con hipergastrinemia. ~ Lo tomaron en el examen ~ Conarem Sub 2026
 == Riesgo | ["steps",["H. pylori","Gastritis atrófica","Metaplasia","Displasia","Cáncer"]]
 El cáncer aparece después de años, pasando por varias etapas, como una escalera. ~ Cascada de Correa
 Sal, humo y tabaco suben. La aspirina parece bajar. ~ AAS: ↓ riesgo ~ Conarem Sub 2024
@@ -179,7 +172,6 @@ Si le sacaron parte del estómago con Billroth dos, tiene más riesgo. ~ Muñón
 == Temprano y avanzado | ["layers",["T1: mucosa y submucosa = temprano","T2: músculo","T3: subserosa","T4: sale a la serosa"]]
 Si el tumor llega hasta la subserosa, es un T tres. ~ T3: subserosa ~ Conarem Sub 2025
 El cáncer temprano que crece hacia adentro, como un pólipo, es el tipo uno. ~ Temprano tipo I: polipoide ~ Conarem 2021
-Ganglio en la clavícula izquierda: Virchow. En el ombligo: hermana María José. ~ Virchow, María José, Krukenberg
 == Operar | ["scale",[["ok","Mucosa chico","endoscopía"],["warn","Distal","gastrectomía subtotal"],["bad","Alto o difuso","gastrectomía total + D2"]]]
 Ganglios sospechosos en la curvatura menor alta: total con D dos. ~ Total + D2 ~ Conarem 2019
 Quimio antes y después, en los avanzados. ~ Quimioterapia perioperatoria
@@ -187,71 +179,59 @@ Quimio antes y después, en los avanzados. ~ Quimioterapia perioperatoria
 El linfoma del estómago está causado, casi siempre, por el Helicobacter. ~ MALT: H. pylori ~ Conarem 2019
 G I S T nace en la célula de Cajal. ~ GIST: célula de Cajal ~ Conarem Sub 2026
 Carcinoide uno: anemia perniciosa. El tres no tiene gastrina alta. ~ Tipo I: anemia perniciosa ~ Conarem 2020
-== Caso | ["caso",["🩸","Hombre de 55 años. Vomitó sangre. Endoscopía: bulto liso de 6 cm, mucosa sana con una úlcera en la punta. Biopsia normal.","¿Descartás tumor?"]]
-Está debajo de la mucosa, por eso la pinza no lo agarra. ~ Subepitelial: biopsia superficial negativa
-Ecoendoscopía con aguja: C D ciento diecisiete positivo. GIST. ~ CD117 (c-KIT) +
-Se saca con borde, sin ganglios y sin romperlo. ~ Resección en cuña, sin linfadenectomía
-Imatinib después, si el riesgo es alto. ~ Alto riesgo: imatinib 3 años
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2020.", "El tumor carcinoide gástrico de tipo I está relacionado con:"]]
+La respuesta es: Anemia perniciosa. ~ Anemia perniciosa ~ Conarem 2020
+El cursillo lo explica así. Se clasifican en tres tipos: el tipo I es el más frecuente, ocurren en personas con hipergastrinemia crónica secundaria a anemia perniciosa o gastritis atrófica crónica.
 
 # ⚡ | Después de operar el estómago
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Dumping", "Otros", "Vasos y pliegues", "Un caso para pensar"]]
-El estómago guarda la comida y la va soltando de a poco. Cuando se saca una parte, o se cortan sus nervios, ese control se pierde, y aparecen problemas nuevos. ~ Sin estómago entero: consecuencias
-El más preguntado es el dumping, que es la comida que cae de golpe al intestino. Vemos también las faltas de vitaminas, y dos causas raras de sangrado.
-== Entenderlo a fondo | ["steps", ["Se pierde el píloro", "La comida cae de golpe", "Atrae líquido", "Baja la presión", "Sube la insulina y baja el azúcar"]]
-El dumping temprano aparece a los veinte minutos, y es por el líquido que pasa al intestino: cólicos, palpitaciones, mareo. ~ Temprano: 15–30 min, por líquido
-El tardío aparece de una a tres horas después, y es porque el azúcar bajó: temblor, sudor, confusión. ~ Tardío: 1–3 h, hipoglucemia
-La mayoría mejora con la dieta, y con el tiempo. Se separan los líquidos de los sólidos, y se evita el azúcar. ~ Dieta: resuelve la mayoría
-Sin estómago no hay factor intrínseco, así que la vitamina B doce se da inyectada de por vida. ~ Gastrectomía total: B12 de por vida
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Dumping", "Vasos y pliegues", "Una pregunta de examen"]]
+Ya vimos «Cáncer gástrico y otros tumores». El tema que sigue es Después de operar el estómago. ~ Cirugía, semana 24
+Para ubicarnos, esto dice el cursillo. Síndrome de vaciamiento gástrico rápido (dumping): es un fenómeno que se origina por la destrucción del esfínter pilórico.
+== Entenderlo a fondo | ["steps", ["Lesión de Dieulafoy", "Síndrome de vaciamiento gástrico rápido (dumping)"]]
+Lesión de Dieulafoy: es una malformación arteriovenosa congénita que se caracteriza por la presencia de una arteria submucosa inusualmente tortuosa y de gran volumen. ~ Lo tomaron en el examen ~ Conarem 2022
+Es característico que ocurra en adultos o varones ancianos y es más común en pacientes con enfermedades hepáticas.
+Síndrome de vaciamiento gástrico rápido (dumping): se cree que los síntomas son consecuencia del paso súbito de una carga hiperosmolar al intestino delgado por la ablación del píloro o por la disminución de la distensibilidad gástrica.
+El tratamiento médico del síndrome de vaciamiento gástrico rápido consiste en tratamiento dietético y, si falla la manipulación dietética, la administración de un análogo de la somatostatina (octreótido). ~ Lo tomaron en el examen ~ Conarem 2020; Conarem 2022
 == Dumping | ["scale",[["warn","Temprano","15–30 min: mareo, diarrea, calor"],["warn","Tardío","2–3 h: hipoglucemia"]]]
 Temprano: la comida cae de golpe y arrastra agua. Mejora acostado. ~ Temprano: mejora acostado ~ Conarem 2021
 Tardío: se pasó de insulina, y mejora con azúcar. ~ Tardío: hipoglucemia 2–3 h ~ Conarem 2023
 Lo primero es comer porciones chicas, sin tomar líquido con la comida y con poco azúcar. ~ 1.º: dieta ~ Conarem 2020
 Si con la dieta no alcanza, se usa octreótido. ~ Octreótido ~ Conarem 2022
-== Otros | ["scale",[["warn","Gastritis por bilis","dolor que NO mejora al vomitar"],["warn","Asa aferente","dolor que SÍ mejora al vomitar"],["warn","Diarrea","vagotomía troncal"]]]
-¿Se le pasa al vomitar? Sí: asa aferente. No: bilis. ~ Alivia al vomitar: asa aferente
-Al faltar el estómago, se absorben mal la vitamina B doce, el hierro y el calcio. ~ Déficit: B12, hierro, calcio
 == Vasos y pliegues | ["scale",[["bad","Dieulafoy","arteria gorda que sangra sin úlcera"],["warn","Ménétrier","pliegues gigantes, pierde proteína"]]]
 Arteria grande y torcida bajo la mucosa: Dieulafoy. ~ Dieulafoy ~ Conarem 2022
-== Caso | ["caso",["😵","Mujer operada de bypass hace 2 meses. Vomitó 3 semanas. Hoy confusa, ve doble, camina mal. Le ponen suero glucosado y empeora.","¿Qué le faltaba?"]]
-Tiene confusión, mueve mal los ojos y camina mal: es una encefalopatía de Wernicke. ~ Wernicke: confusión, oftalmoplejía, ataxia
-Le faltaba tiamina, y la glucosa terminó de gastarla. ~ Glucosa sin tiamina: la precipita
-Tiamina quinientos en vena, tres veces por día, antes del azúcar. ~ Tiamina 500 mg IV c/8 h
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2022.", "El tratamiento conservador del síndrome de vaciamiento gástrico rápido (dumping) incluye modificaciones en la dieta y el uso de:"]]
+La respuesta es: Octreótido. ~ Octreótido ~ Conarem 2022
+El cursillo lo explica así. El tratamiento médico del síndrome de vaciamiento gástrico rápido consiste en tratamiento dietético y, si falla la manipulación dietética, la administración de un análogo de la somatostatina (octreótido).
 
 # ⚖️ | Cirugía de la obesidad
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Quién", "Qué", "Lo que se complica", "Un caso para pensar"]]
-La cirugía de la obesidad es el tratamiento más eficaz cuando el peso ya está enfermando al paciente y no alcanzó con lo demás. Mejora también la diabetes y la presión. ~ Cirugía bariátrica: para bajar de peso
-Vemos quién cumple los requisitos, en qué consiste cada operación, y sus complicaciones, tanto de los primeros días como de años después.
-== Entenderlo a fondo | ["steps", ["Estómago chico: come menos", "Cambian las hormonas del hambre", "Mejora la insulina", "Baja de peso", "Vitaminas de por vida"]]
-La diabetes mejora en días, antes de bajar de peso. Eso demuestra que la operación cambia las hormonas del intestino, y no solo la cantidad que come. ~ Efecto hormonal: GLP-1
-Después de la operación, un pulso de más de ciento veinte es una fuga hasta que se demuestre lo contrario. A veces es el único signo. ~ Taquicardia >120: fuga
-Meses o años después, un dolor de panza en cólico puede ser una hernia interna. La tomografía puede ser normal, y aun así hay que mirar por dentro. ~ Hernia interna: laparoscopia ante la duda
-Una mujer operada debe esperar un año o más para embarazarse, porque mientras baja de peso le faltan nutrientes. ~ Embarazo: esperar 12–18 meses
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Quién", "Qué", "Lo que se complica"]]
+Dejamos atrás «Después de operar el estómago» y empezamos Cirugía de la obesidad. ~ Cirugía, semana 24
+== Entenderlo a fondo | ["steps", ["La enfermedad de la obesidad", "Tipo de operaciones bariátricas : Malabsortivo"]]
+La enfermedad de la obesidad: la obesidad es la segunda causa de muerte susceptible de prevención, superada sólo por el tabaquismo.
+Los componentes de la enfermedad probablemente incluyan una combinación de factores ambientales y genéticos.
+Tipo de operaciones bariátricas : Malabsortivo: Malabsortivo: Bypass yeyunoileal. ~ Lo tomaron en el examen ~ Conarem 2022
+Restrictivo: gastroplastia horizontal, gastroplastia con bandas verticales, banda gástrica ajustable, gastrectomía en manga.
+Combinado: bypass gástrico, derivación biliopancreática, bypass gástrico en Y de Roux, BPD con cruce duodenal Métodos combinados: derivación gástrica en Y de Roux.
 == Quién | ["bars",[["IMC ≥40",100,"siempre"],["35–40",80,"con enfermedad"],["30–35",55,"diabetes difícil"]]]
 Treinta y cinco con diabetes, presión o apnea. ~ ≥35 + comorbilidad ~ Conarem 2024 y 2025
 Las guías nuevas ya bajan el corte a treinta y cinco para todos. ~ 📝 Nota: ASMBS 2022, ≥35 sin importar comorbilidad
 == Qué | ["esto","roux"]
 La banda gástrica solamente aprieta el estómago, no cambia la absorción. ~ Banda: restrictiva ~ Conarem 2022
-Manga: saca el fondo, donde se fabrica el hambre. ~ Manga: ↓ grelina; más reflujo
 Y de Roux: bolsita chica y desvío. ~ Y de Roux: restricción + malabsorción ~ Conarem 2022
 Con reflujo fuerte, Roux y no manga. ~ ERGE: preferir Roux
 == Lo que se complica | ["time",[["Días","fuga: el pulso sube"],["Semanas","trombosis, estenosis"],["Meses","hernia interna, cálculos"],["Años","vitaminas"]]]
-Pulso mayor a ciento veinte después de operar: fuga, hasta demostrar lo contrario. ~ FC >120: sospechar fuga
 Lo que más mata es la embolia. ~ Mortalidad: TEP y fuga
 Hierro, B doce, calcio y vitamina D para siempre. ~ Suplementos de por vida
-== Caso | ["caso",["🌀","Mujer con bypass hace 14 meses, bajó 50 kilos. Cólicos después de comer, hoy dolor fuerte continuo. Tomografía: vasos en remolino.","¿Gastritis?"]]
-Remolino en los vasos: el intestino se metió por un agujero. ~ Signo del remolino: hernia interna
-Es urgencia, aunque la panza esté blanda. ~ Riesgo de isquemia
-Va a laparoscopia hoy, y hay que cerrar los huecos por donde se metió el intestino. ~ Exploración inmediata
 
 # 🪢 | Intestino delgado
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Obstrucción", "Crohn", "Meckel", "Tumores y fístulas", "Un caso para pensar"]]
-El problema quirúrgico más frecuente del intestino delgado es la obstrucción. La comida y el gas no pasan, y el paciente vomita, se hincha y tiene cólicos. ~ Intestino delgado: lo más común es que se tape
-Vemos por qué se tapa, y cómo saber si el intestino está sufriendo y hay que operar ya. Después el Crohn, el divertículo de Meckel y las fístulas.
-== Entenderlo a fondo | ["steps", ["Se tapa", "Se junta gas y líquido", "Vomita y se hincha", "Se aplastan las venas", "Se necrosa"]]
-Si nunca lo operaron, buscá una hernia. Si ya lo operaron, lo más probable es una adherencia. ~ Operado: adherencias · No operado: hernia
-Cuanto más arriba está la obstrucción, más temprano vomita y menos se hincha. Cuanto más abajo, al revés. ~ Alta: vómito precoz · Baja: distensión
-Si solo está tapado, muchas veces se resuelve con sonda, suero y paciencia. Si hay fiebre, dolor continuo, pulso alto o el abdomen duro, se está estrangulando, y se opera. ~ Dolor continuo + taquicardia: estrangulación
-En las fístulas, el orden es controlar la infección, reponer lo que pierde, alimentarlo, y recién meses después, operar. ~ Fístula: sepsis, líquidos, nutrición, y después cirugía
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Obstrucción", "Crohn", "Meckel", "Tumores y fístulas", "Una pregunta de examen"]]
+En la clase anterior vimos «Cirugía de la obesidad». Ahora pasamos a otro tema: Intestino delgado. ~ Cirugía, semana 24
+Para ubicarnos, esto dice el cursillo. Divertículo de Meckel: es la anomalía congénita más frecuente del tubo digestivo.
+== Entenderlo a fondo | ["steps", ["Neoplasias del intestino delgado", "Divertículo de Meckel"]]
+Neoplasias del intestino delgado: los adenocarcinomas y adenomas por lo general se encuentran en el duodeno, excepto en pacientes con enfermedad de Crohn, en quienes la mayor parte se sitúa en el íleon.
+Es posible observar a los tumores que se ubican en el duodeno y tomarles una biopsia mediante una EGD. Si es posible, se realiza resección quirúrgica o extirpación endoscópica de las neoplasias benignas que causan síntomas.
+Divertículo de Meckel: los divertículos de Meckel se denominan divertículos verdaderos porque sus paredes contienen todas las capas que se encuentran en el intestino delgado normal.
+Casi 60% de los divertículos de Meckel tienen mucosa heterotópica, >60% consiste en mucosa gástrica. ~ Lo tomaron en el examen ~ Conarem 2025
 == Obstrucción | ["scale",[["warn","Bridas","ya lo operaron: 75 %"],["warn","Hernia","nunca lo operaron"],["bad","Estrangulada","fiebre, dolor fijo, lactato"]]]
 ¿Lo operaron antes? Bridas. ¿No? Revisá las ingles. ~ Operado: bridas · Virgen: hernia
 Dolor que no cede, fiebre, pulso rápido y acidosis: estrangulada. ~ Estrangulación ~ Conarem 2022
@@ -271,8 +251,8 @@ Adenoma, el benigno. G I S T, el que sangra. ~ Adenoma · GIST: hemorragia ~ Con
 Rubor y diarrea: carcinoide con metástasis en el hígado. ~ Síndrome carcinoide: 5-HIAA en orina
 No cierra si hay cuerpo extraño, radiación, infección, tumor u obstrucción. ~ FRIEND: no cierra la fístula
 Masa que se mueve en un solo sentido: quiste del mesenterio. ~ Signo de Tillaux ~ Conarem 2023
-== Caso | ["caso",["🪨","Mujer de 78 años, nunca operada, sin hernias. Obstrucción. Radiografía: aire en la vía biliar y una piedra en la fosa derecha.","¿Bridas?"]]
-Aire en la vía biliar, obstrucción y piedra: íleo biliar. ~ Tríada de Rigler
-La piedra pasó por una fístula y se trabó antes de la válvula. ~ Fístula colecistoduodenal
-Abrir el intestino y sacarla. La vesícula, otro día, si está delicada. ~ Enterolitotomía
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2025.", "Los tumores del estroma gastrointestinal (GIST) de intestino delgado, a diferencia de las otras neoplasias malignas, tiene mayor predisposición a acompañarse de:"]]
+La respuesta es: Hemorragia. ~ Hemorragia ~ Conarem 2025
+El cursillo lo explica así. Los GIST tienen mayor predisposición a acompañarse de una hemorragia manifiesta que las otras neoplasias malignas del intestino delgado.
 Con esto cerramos la semana veinticuatro. ¡Qué estómago, doc!
+

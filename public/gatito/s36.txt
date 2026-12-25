@@ -16,14 +16,16 @@ Folicular: el que menos va a los ganglios. ~ Folicular ~ Conarem 2021 y FCM-UNA 
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🧱 | La pared y lo de atrás
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Eventración", "Otras hernias", "Bultos y evisceración", "Un caso para pensar"]]
-Una hernia es la salida de un órgano o de grasa por un punto débil de la pared del abdomen. Ese punto puede ser natural, como el ombligo, o quedar después de una operación, y entonces se llama eventración. ~ Hernia: algo sale por un punto débil
-Vemos por qué aparece, cuáles son las hernias con nombre propio, y qué se hace si una herida se abre y salen las tripas.
-== Entenderlo a fondo | ["steps", ["Punto débil", "Presión que empuja", "Sale un saco", "Entra intestino", "Se atrapa"]]
-En una hernia hay dos culpables: una pared que cede, y algo que empuja, como la tos, la obesidad, el embarazo o el estreñimiento. ~ Pared débil + presión
-Si no se corrige lo que empuja, vuelve. Por eso, antes de operar una eventración conviene bajar de peso y dejar de fumar. ~ Corregir obesidad y tabaco antes
-El tamaño del agujero engaña. Uno chico es más peligroso, porque el intestino entra y no puede salir. ~ Anillo chico: más estrangulación
-En una evisceración, los días previos suele salir un líquido rosado por la herida. Es el aviso de que la fascia se abrió. ~ Líquido serohemático día 4–5: dehiscencia
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Eventración", "Otras hernias", "Bultos y evisceración"]]
+Empezamos la semana con este tema: La pared y lo de atrás. Primero te cuento de qué se trata, y después vamos paso a paso. ~ Cirugía, semana 36
+Para ubicarnos, esto dice el cursillo. Mesenterio: la mesenteritis esclerosante es un trastorno caracterizado por fibrosis idiopática, poco común, afecta vísceras huecas y vasos mesentéricos.
+== Entenderlo a fondo | ["steps", ["Pared abdominal, epiplón, mesenterio y retroperitoneo", "Mesenterio", "Retroperitoneo"]]
+Pared abdominal, epiplón, mesenterio y retroperitoneo: casi siempre son pequeñas y pueden ser múltiples, contienen epiplón o una porción del ligamento falciforme.
+El tratamiento quirúrgico consiste en la reparación primaria con sutura o colocación de malla protésica para los defectos más grandes (> 2 cm), ya sea por métodos abiertos o laparoscópicos.
+Mesenterio: se desconoce la causa de este proceso, pero su característica cardinal es el aumento en la densidad hística dentro del mesenterio.
+La exploración física revela una tumoración que sólo se mueve lateralmente (signo de Tillaux) en hasta 60% de los pacientes, a diferencia de los quistes del epiplón, que se mueven con libertad en todas direcciones. ~ Lo tomaron en el examen ~ Conarem 2023
+Retroperitoneo: las infecciones retroperitoneales suelen originarse en un órgano que está dentro o colindando con él.
+La fibrosis retroperitoneal es un trastorno que se caracteriza por la hiperproliferación de tejido fibroso en el retroperitoneo.
 == Eventración | ["scale",[["bad","Infección de la herida","la principal"],["warn","Obesidad, tabaco, tos",""],["ok","Cierre","puntos chicos, 4 a 1"]]]
 Lo que más favorece una eventración es que se haya infectado la herida. ~ Infección de sitio quirúrgico ~ Conarem 2023
 Muchas veces no se encuentra una causa única. ~ Causa: difícil de precisar ~ Conarem 2024
@@ -32,27 +34,23 @@ Bajar de peso y dejar de fumar antes de arreglarla. ~ Optimizar antes
 == Otras hernias | ["scale",[["ok","Umbilical del niño","se cierra sola hasta los 4–5 años"],["bad","Umbilical del cirrótico","controlar la ascitis; no esperar que se rompa"],["bad","Richter","solo un borde: sin obstrucción"],["warn","Spiegel","al costado del recto: engaña"]]]
 La hernia umbilical puede estar desde el nacimiento. ~ Umbilical ~ Conarem 2024
 Richter: se gangrena sin tapar el intestino. ~ Richter: estrangula sin obstruir
-== Bultos y evisceración | ["scale",[["warn","Desmoide","después del embarazo; vuelve; Gardner"],["bad","Se abre la herida","día 5–8, líquido rosado"],["ok","Hematoma del recto","anticoagulada que tose"]]]
+== Bultos y evisceración | ["scale", [["warn", "Desmoide", "después del embarazo; vuelve; Gardner"], ["ok", "Hematoma del recto", "anticoagulada que tose"]]]
 Desmoide: nace en la aponeurosis de adelante. ~ Desmoide ~ Conarem 2022
-Líquido rosado en la herida, y después se abre: paños húmedos y quirófano. ~ Evisceración: compresa húmeda → quirófano
 Grado dos: el asa sale a la piel, pero no toda. ~ Grado II ~ Conarem 2018
 Quiste del mesenterio: se mueve hacia los lados. ~ Tillaux ~ Conarem 2023
 Riñones tapados por una fibrosis atrás: corticoide y stent. ~ Fibrosis retroperitoneal: IgG4
-== Caso | ["caso",["😷","Mujer de 74 años con warfarina, bronquitis. Dolor súbito y masa abajo a la izquierda. Le duele MÁS al tensar la panza. Hb bajó 3.","¿Diverticulitis?"]]
-Duele más al tensar: está en la pared, no adentro. ~ Carnett +: pared
-Tiene un hematoma dentro del músculo recto del abdomen. ~ Hematoma de la vaina de los rectos
-Se le hace una tomografía, se revierte la warfarina, y se le calma el dolor. ~ TC + revertir anticoagulación
-Si sigue sangrando, se tapa la arteria epigástrica por cateterismo. ~ Persiste: embolización
 
 # 🩲 | Hernia inguinal: el mapa
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Dónde salen", "Nyhus", "¿Y si no entra?", "Un caso para pensar"]]
-La hernia de la ingle es la más frecuente. Para entenderla hay que imaginar un canal que atraviesa la pared, por donde en el varón pasa el cordón del testículo. ~ Ingle: directa, indirecta y femoral
-Según por dónde sale respecto de unos vasos, los epigástricos, es directa o indirecta. Vemos ese mapa, y qué hacer cuando la hernia ya no vuelve adentro.
-== Entenderlo a fondo | ["steps", ["Anillo profundo: indirecta", "Triángulo de Hesselbach: directa", "Debajo del ligamento: femoral", "Los epigástricos son la frontera"]]
-La indirecta sigue el camino que hizo el testículo al bajar. Por eso aparece en niños y jóvenes, y puede llegar al escroto. ~ Indirecta: congénita, llega al escroto
-La directa empuja la pared que se debilitó con los años. Tiene un cuello ancho, y casi nunca se estrangula. ~ Directa: adquirida, cuello ancho
-La femoral es más común en la mujer, pero en ella la más frecuente sigue siendo la inguinal indirecta. Es una trampa del examen. ~ Más común en AMBOS sexos: indirecta
-La femoral tiene un cuello rígido y estrecho. Cerca de la mitad se estrangula, y por eso se opera siempre. ~ Femoral: operar siempre
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Dónde salen", "Nyhus", "¿Y si no entra?"]]
+Dejamos atrás «La pared y lo de atrás» y empezamos Hernia inguinal: el mapa. ~ Cirugía, semana 36
+Para ubicarnos, esto dice el cursillo. Tipo IIIB: hernia indirecta que ha crecido lo suficiente para alcanzar la pared inguinal posterior.
+== Entenderlo a fondo | ["steps", ["Sistema de clasificación de hernias inguinales de Nyhus : Ti", "Tipo IIIB", "Estudios de imagen", "Hernias inguinales"]]
+Sistema de clasificación de hernias inguinales de Nyhus : Tipo I: anillo abdominal interno normal, común en lactantes, niños y adultos jóvenes.
+Tipo IIIB: las hernias indirectas por deslizamiento o escrotales suelen clasificarse en esta categoría, también incluye las hernias en pantalón.
+Hernias inguinales. Estudios de imagen: pueden utilizarse los estudios radiográficos como auxiliares en el caso de diagnóstico dudoso.
+El desplazamiento de este contenido a través del conducto es esencial para establecer el diagnóstico por ecografía y la falta de este movimiento puede ocasionar un resultado negativo falso.
+Hernias inguinales: los signos clínicos que indican estrangulamiento incluyen fiebre, leucocitosis e inestabilidad hemodinámica.
+El saco herniario suele encontrarse caliente y doloroso y la piel suprayacente puede mostrar edema o cambios de coloración.
 == Dónde salen | ["hern","ing"]
 Triángulo de Hesselbach: recto, epigástricos y ligamento inguinal. ~ Hesselbach: recto, epigástricos, ligamento inguinal
 Directa: por adentro. Es de pared floja. ~ Directa: medial ~ Conarem 2021
@@ -65,27 +63,22 @@ Si se ve y se toca, no pidas estudios. ~ Evidente: sin imágenes ~ Conarem 2024
 == ¿Y si no entra? | ["scale",[["ok","Reducible","programar"],["warn","Encarcelada","no entra, sin sufrir"],["bad","Estrangulada","roja, duele, fiebre: quirófano"]]]
 Roja, con fiebre o lactato: no la empujes. ~ Estrangulada: no reducir
 Hombre con pocas molestias: puede esperar. La femoral, nunca. ~ Femoral: siempre operar
-== Caso | ["caso",["👵","Mujer de 80 años, delgada. Vómitos y panza hinchada hace 2 días. Nadie le miró la ingle: bultito de 2 cm debajo del ligamento.","¿Es un ganglio?"]]
-Obstrucción más bultito en la ingle: hernia femoral. ~ Femoral encarcelada
-Por eso toda obstrucción se examina con las ingles al aire. ~ Obstrucción: examinar ingles
-Hay que operarla hoy, y revisar si el intestino está vivo. ~ Cirugía urgente ± resección
-Sin malla si hay que cortar: McVay. ~ Contaminada: McVay ~ Conarem 2023
 
 # 🔧 | Hernia inguinal: el arreglo
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Con o sin malla", "Por laparoscopia", "Problemas", "Riesgo antes de operar", "Un caso para pensar"]]
-Ya sabemos por dónde sale la hernia. Ahora vemos cómo se repara. La idea es reforzar la pared, y hoy casi siempre se usa una malla, porque la hernia vuelve menos. ~ Reparar: cerrar el agujero, casi siempre con malla
-Vemos las técnicas que preguntan, abiertas y por laparoscopia, y las complicaciones, sobre todo el dolor que queda por un nervio atrapado.
-== Entenderlo a fondo | ["steps", ["Volver a meter el contenido", "Reforzar la pared", "Malla sin tensión", "El tejido crece adentro", "Queda firme"]]
-Antes se cosía músculo con músculo, y quedaba tirante. La tensión rompía los puntos, y la hernia volvía. La malla solucionó eso. ~ Malla: reparación sin tensión
-Por laparoscopia duele menos, y conviene si la hernia es de los dos lados o si volvió. ~ Laparoscopia: bilateral o recidivada
-Al fijarla hay zonas donde no se ponen grapas. En una pasan los vasos, y en la otra los nervios. Se las llama triángulos de la muerte y del dolor. ~ Triángulos de la muerte y del dolor
-Un hombre con una hernia que no molesta puede esperar, si sabe reconocer cuándo se estrangula. ~ Hernia poco sintomática: observar es válido
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Con o sin malla", "Por laparoscopia", "Problemas", "Riesgo antes de operar"]]
+En la clase anterior vimos «Hernia inguinal: el mapa». Ahora pasamos a otro tema: Hernia inguinal: el arreglo. ~ Cirugía, semana 36
+Para ubicarnos, esto dice el cursillo. Reparaciones con tejidos: están indicadas cuando existen contraindicaciones para el uso de material protésico (contaminación, cirugía de emergencia y estrangulamiento). ~ Lo tomaron en el examen ~ Conarem 2022 y Conarem 2025
+== Entenderlo a fondo | ["steps", ["Reparaciones con tejidos", "Hernias inguinales"]]
+Reparaciones con tejidos: la reparación de Bassini a la fecha se encuentra limitada, ya que las técnicas modernas se acompañan de reducción de la recurrencia.
+El músculo oblicuo interno, transverso del abdomen y fascia transversalis se fijan al borde prominente del ligamento inguinal y el periostio del pubis con puntos de sutura separados. ~ Lo tomaron en el examen ~ Conarem 2019
+Hernias inguinales: la lesión al conducto deferente en el cordón puede ocasionar infertilidad.
+La complicación más común de la reparación laparoscópica de hernia inguinal es la retención urinaria. ~ Lo tomaron en el examen ~ Conarem 2019
 == Con o sin malla | ["scale",[["ok","Lichtenstein","malla, sin tensión: la de siempre"],["ok","Shouldice","sin malla, 4 capas: la mejor sin malla"],["warn","Bassini","músculos al ligamento"],["warn","McVay","al ligamento de Cooper: femoral"]]]
 La técnica de Shouldice se hace por cirugía abierta. ~ Shouldice: abierta ~ FCM-UNA 2025
 Bassini cose oblicuo interno, transverso y fascia. ~ Bassini ~ Conarem 2019
 Los une al ligamento inguinal. El de Cooper es el McVay. ~ 📝 Nota: Conarem 2021 marca Cooper; Bassini va al ligamento inguinal
 Malla no, con pus o intestino muerto. ~ Contaminación: sin malla ~ Conarem 2022
-== Por laparoscopia | ["scale",[["ok","TEP","sin entrar al abdomen"],["warn","TAPP","entra: puede lastimar adentro"],["ok","Mejor en","los dos lados, o si volvió"]]]
+== Por laparoscopia | ["scale", [["ok", "TEP", "sin entrar al abdomen"], ["ok", "Mejor en", "los dos lados, o si volvió"]]]
 La que entra tiene más riesgo adentro. ~ TAPP: lesión intraabdominal ~ Conarem 2020
 Triángulo del peligro: entre el deferente y los vasos. Ahí están los ilíacos. ~ Peligro: deferente – vasos espermáticos ~ Conarem 2026
 Triángulo del dolor, al lado: nervios. Sin grapas. ~ Dolor: lateral; no grapar
@@ -95,21 +88,17 @@ Dolor que quema en la ingle: nervio ilioinguinal. ~ Inguinodinia: ilioinguinal
 == Riesgo antes de operar | ["bars",[["ASA 1",20,"sano"],["ASA 2",40,"leve"],["ASA 3",65,"grave, limita"],["ASA 4",85,"amenaza la vida"],["ASA 5",100,"moribundo"]]]
 Un paciente con una enfermedad seria que lo limita es un ASA tres. ~ ASA 3 ~ Conarem 2021 y 2025
 Relajante de más de una hora: pancuronio. ~ Pancuronio: larga duración ~ Conarem 2025
-== Caso | ["caso",["🥚","Hombre de 30 años, día 3 de Lichtenstein. Testículo hinchado, duro y muy doloroso. Doppler con flujo bajo.","¿Es la hinchazón normal?"]]
-El edema de la bolsa es común, pero el testículo duro no. ~ Orquitis isquémica
-Se le trombosaron las venas chiquitas que rodean al cordón. ~ Trombosis del plexo pampiniforme
-Analgésico, hielo y elevar. Puede achicarse con los meses. ~ Conservador; riesgo de atrofia
-Si no hay nada de flujo, volver a mirar. ~ Sin flujo: explorar
 
 # 🦋 | Tiroides: lo que ve el cirujano
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Origen", "Nervios y paratiroides", "Graves y bocio", "Un caso para pensar"]]
-La tiroides está en el cuello, delante de la tráquea, y tiene muy cerca dos cosas que no se pueden lastimar: los nervios que mueven las cuerdas vocales, y las paratiroides, que controlan el calcio. ~ Tiroides: anatomía que evita desastres
-Vemos de dónde viene la glándula, por dónde pasan esos nervios, y cuándo se opera un Graves o un bocio.
-== Entenderlo a fondo | ["steps", ["Nace en la base de la lengua", "Baja por el medio", "Queda delante de la tráquea", "Pasan nervios y paratiroides al lado"]]
-El quiste tirogloso queda en ese camino, y por eso sube cuando el paciente saca la lengua. Se saca junto con un pedazo del hueso hioides, porque si no, vuelve. ~ Quiste tirogloso: operación de Sistrunk
-El nervio recurrente mueve las cuerdas vocales. Si se lesiona uno, queda ronco. Si se lesionan los dos, no puede respirar. ~ Un recurrente: ronquera · Los dos: asfixia
-El laríngeo superior da los tonos agudos. Es lo primero que nota una cantante o una maestra. ~ Laríngeo superior: pierde los agudos
-Las paratiroides reciben la sangre de la arteria tiroidea inferior. Si se liga lejos de la glándula, se mueren, y el calcio cae a las veinticuatro horas. ~ Ligar cerca de la cápsula; calcio bajo a las 24–72 h
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Origen", "Nervios y paratiroides", "Graves y bocio"]]
+Ya vimos «Hernia inguinal: el arreglo». El tema que sigue es Tiroides: lo que ve el cirujano. ~ Cirugía, semana 36
+Para ubicarnos, esto dice el cursillo. Tiroides: el tratamiento es la operación de Sistrunk, que consiste en la cistectomía en bloque y escisión de la parte central del hueso hioides.
+== Entenderlo a fondo | ["steps", ["Tiroides"]]
+Tiroides: generalidades: la tiroides es el sitio de almacenamiento de más del 90% del yodo del cuerpo.
+La tiroidectomía total es el tratamiento quirúrgico de elección para la mayoría de los cánceres tiroideos, ya que los índices de complicación son bajos. 2. ~ Lo tomaron en el examen ~ Conarem 2023
+Tiroides: la presencia de una tiroides lingual representa la falta de descenso normal del primordio mediano tiroideo, es necesario intervenir cuando hay síntomas obstructivos.
+Tiroides: el tratamiento con yodo radiactivo representa la base del tratamiento de la enfermedad.
+Se recomienda tiroidectomía total o subtotal como procedimiento preferido.
 == Origen | ["cards",[["👅","Nace en la lengua"],["⬇️","Baja por el medio"],["🔵","Quiste tirogloso: sube al sacar la lengua"],["✂️","Sistrunk"]]]
 El quiste tirogloso está en la línea media del cuello. ~ Tirogloso: línea media ~ FCM-UNA 2021
 Se saca con el centro del hioides. ~ Sistrunk: con hioides
@@ -123,21 +112,18 @@ Si el hipertiroidismo vuelve después de operar, se usa yodo radiactivo. ~ Recid
 Crece aunque tome hormona: punción, y tiroidectomía. ~ PAAF + tiroidectomía ~ Conarem 2022
 En la tiroiditis subaguda, la gammagrafía muestra que la glándula capta muy poco yodo. ~ Subaguda: ↓ captación ~ Conarem 2020
 En ese caso solo se tratan los síntomas, porque se cura sola. ~ Sintomático ~ FCM-UNA 2021
-== Caso | ["caso",["🎈","Seis horas después de una tiroidectomía. El cuello se hincha, voz ronca, no puede respirar acostada, estridor.","¿Llamás al ecografista?"]]
-Está sangrando adentro, y le aprieta la vía aérea. ~ Hematoma cervical asfíctico
-Abrí los puntos ahí mismo, en la cama. Todos los planos. ~ Abrir la herida en la cama
-Después hay que intubarla, y llevarla al quirófano. ~ Intubar → quirófano
-Cada minuto sin abrir hace más difícil intubar. ~ No demorar por estudios
 
 # 🎗️ | Cáncer de tiroides: operar
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "La aguja", "Cuánto sacar", "Los malos", "Un caso para pensar"]]
-Cuando un nódulo de la tiroides resulta sospechoso, se lo punza con una aguja fina. El resultado dice qué probabilidad hay de que sea cáncer, y qué paso sigue. ~ Cáncer de tiroides: cuánto sacar
-La mayoría son cánceres con muy buen pronóstico, y la discusión es si sacar la mitad o toda la glándula. Al final vemos los que sí son agresivos.
-== Entenderlo a fondo | ["steps", ["Punción", "Bethesda", "¿Tamaño?", "¿Ganglios?", "Mitad o toda", "Yodo si hace falta"]]
-La aguja ve células, pero no ve la cápsula. En el folicular, la diferencia entre bueno y malo está en si la atraviesa. Por eso hay que sacar ese lóbulo para saberlo. ~ Folicular: el diagnóstico es la cápsula
-Sacar la mitad alcanza en los chicos, y evita tomar hormona a muchos pacientes. Sacar toda permite dar yodo y controlar con tiroglobulina. ~ Lobectomía <4 cm sin riesgo · Total: permite yodo
-En el papilar de un joven, tener ganglios casi no cambia el pronóstico. La edad pesa más que los ganglios. ~ Edad <55: máximo estadio II
-El medular se opera con vaciamiento del centro del cuello, y se controla con calcitonina. ~ Medular: tiroidectomía total + ganglios centrales
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "La aguja", "Cuánto sacar", "Los malos"]]
+Dejamos atrás «Tiroides: lo que ve el cirujano» y empezamos Cáncer de tiroides: operar. ~ Cirugía, semana 36
+Para ubicarnos, esto dice el cursillo. Carcinoma medular: representan cerca de 5% de los tumores tiroideos malignos.
+== Entenderlo a fondo | ["steps", ["Tiroides", "Carcinoma medular"]]
+Tiroides: se recomienda la tiroidectomía total en pacientes mayores con lesiones foliculares >4 cm por el riesgo elevado de cáncer en estas situaciones (50%) y debe realizarse en pacientes con atipia en la PAAF, antecedente familiar de cáncer tiroideo o antecedente de exposición a radiación. ~ Lo tomaron en el examen ~ Conarem 2020
+La disección ganglionar profiláctica no está indicada porque no es frecuente el compromiso ganglionar.
+Tiroides: una concentración de Tg >2 ng/ml después de estimulación con rTSH es muy sensible para la identificación de pacientes con tumor recurrente.
+Se recomienda la ecografía cervical para valorar el lecho tiroideo y los compartimientos ganglionares cervicales central y lateral seis y 12 meses después de la tiroidectomía, y luego cada año durante al menos tres a cinco años, según el riesgo individual de recurrencia y del estado de Tg. ~ Lo tomaron en el examen ~ Conarem 2025
+Carcinoma medular: se originan en las células parafoliculares o células C de la tiroides. ~ Se originan en las células parafoliculares o células C de la tiroides
+Casi todos los carcinomas medulares de la tiroides son neoplasias esporádicas, sin embargo, cerca de 25% se desarrolla como parte de varios síndromes hereditarios, como el cáncer tiroideo medular familiar, el MEN2A y MEN2B. ~ Lo tomaron en el examen ~ Conarem 2018
 == La aguja | ["scale",[["ok","Bethesda II","control"],["warn","III–IV","genes o lobectomía"],["bad","V–VI","operar"]]]
 Folicular en la aguja: no distingue bueno de malo. ~ Bethesda IV: folicular
 En el examen le dan hasta cincuenta por ciento de malignidad, y cirugía. ~ Folicular: valorar cirugía ~ Conarem 2020
@@ -151,21 +137,10 @@ Si ya no tiene tiroides, se la controla midiendo la tiroglobulina. ~ Seguimiento
 El cáncer medular se asocia al síndrome M E N dos. ~ Medular: MEN 2 ~ Conarem 2018
 Por eso, antes de operar hay que medir metanefrinas, para descartar un feocromocitoma. ~ Descartar feocromocitoma
 Anaplásico: B R A F y p cincuenta y tres. ~ Anaplásico: BRAF, p53 ~ FCM-UNA 2022
-== Caso | ["caso",["🪨","Mujer de 76 años con bocio viejo. En 4 semanas creció como piedra, ronca, no traga, estridor.","¿Tiroidectomía?"]]
-Creció en semanas, es duro como piedra y está ronca: es un cáncer anaplásico. ~ Anaplásico
-Biopsia con aguja gruesa: puede ser un linfoma, y ése se cura con quimio. ~ Descartar linfoma: aguja gruesa
-Asegurar la vía aérea, y buscar B R A F. ~ BRAF V600E: dabrafenib + trametinib
-Y hablar temprano con ella de qué quiere. ~ Paliativos desde el inicio
 
 # 🏁 | Cierre: antes del examen
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Lo que se repite siempre", "Cómo repasar", "Un caso para pensar"]]
-Llegamos a la última clase del cursillo. No hay una enfermedad nueva: juntamos las ideas que aparecen una y otra vez en las preguntas de todas las materias. ~ Repaso final: patrones que se repiten
-Si reconocés esos patrones, vas a poder contestar aunque no te acuerdes del dato exacto. Después vemos cómo organizar el repaso de los últimos días.
-== Entenderlo a fondo | ["steps", ["¿Está estable?", "¿Qué lo mata primero?", "¿Qué dato no encaja?", "Descartar opciones", "Elegir y seguir"]]
-Leé primero la pregunta final, y después el caso. Así sabés qué dato estás buscando. ~ Leer la pregunta antes que el caso
-Cuando dudes entre dos, buscá la palabra que las separa: agudo o crónico, con dolor o sin dolor, estable o inestable. ~ Buscar la palabra que decide
-Las opciones con «siempre» o «nunca» suelen ser falsas. Las que son más prudentes suelen ser verdaderas. ~ Cuidado con los absolutos
-Repasar preguntándote y no releyendo es lo que más fija. Y lo que fallaste, repasalo al otro día, a la semana y al mes. ~ Recuperación activa y repaso espaciado
+== De qué hablamos | ["steps", ["Lo que se repite siempre", "Cómo repasar"]]
+En la clase anterior vimos «Cáncer de tiroides: operar». Ahora pasamos a otro tema: Cierre: antes del examen. ~ Cirugía, semana 36
 == Lo que se repite siempre | ["cards",[["🩸","Inestable: primero estabilizar"],["🤰","Mujer fértil: test de embarazo"],["🍬","Confuso: glucemia"],["🩹","Obstruido: mirar ingles"]]]
 Si está inestable, la respuesta casi nunca es «pedir una tomografía». ~ Inestable: tratar antes de estudiar
 Mirá bien si pregunta el primer paso, el mejor estudio o el tratamiento definitivo. ~ Leer qué pide: inicial, mejor o definitivo
@@ -173,9 +148,5 @@ Cuando leas la pregunta, subrayá la palabra «excepto», porque cambia todo. ~ 
 == Cómo repasar | ["steps",["Un resumen","Preguntas de esa semana","Mirar las falladas","Volver a los 3 días","Volver a la semana"]]
 Fallar y mirar por qué enseña más que releer. ~ Recuperar > releer
 Poquito todos los días gana a mucho un solo día. ~ Repaso espaciado
-Y dormí: lo que estudiás se guarda mientras dormís. ~ Dormir consolida la memoria
-== Caso | ["caso",["😮‍💨","Doc que estudió 36 semanas. Faltan días para el examen, está cansado y siente que no sabe nada.","¿Qué le indicás?"]]
-Es normal: cuanto más sabés, más ves lo que falta. ~ Sentirlo no es no saber
-Repasar lo que ya viste, no empezar temas nuevos. ~ Última semana: solo repaso
-Y no te olvides de comer, dormir y descansar un rato. ~ Descanso: parte del plan
 Con esto cerramos la semana treinta y seis, y todo el cursillo. ¡Lo hiciste, doc! Estoy orgulloso de vos.
+

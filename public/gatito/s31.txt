@@ -16,14 +16,14 @@ Cabestrillo: debajo del medio de la uretra. ~ Uretra media ~ Conarem 2023
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 📅 | Amenorrea
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Primaria o secundaria", "¿Tiene mamas? ¿Tiene útero?", "El camino", "Insuficiencia ovárica", "Un caso para pensar"]]
-Amenorrea quiere decir que no hay menstruación. Si nunca la tuvo, es primaria. Si la tenía y se cortó, es secundaria, y la primera causa es el embarazo. ~ Amenorrea: falta de menstruación
-Para que haya regla tienen que funcionar el cerebro, el ovario y el útero, y la salida tiene que estar abierta. El estudio consiste en ver cuál de esos falla.
-== Entenderlo a fondo | ["steps", ["¿Embarazo?", "TSH y prolactina", "Prueba de progesterona", "Si sangra: no ovula", "Si no: falta estrógeno o hay tapón"]]
-La prueba de progesterona es muy ingeniosa. Si sangra al terminarla, quiere decir que hay estrógeno, hay endometrio, y la salida está abierta. Lo único que falta es ovular. ~ Sangra: hay estrógeno, falta ovular
-Si no sangra, se le da estrógeno y progesterona. Si ahora sangra, el problema es que no fabrica. Si tampoco sangra, el problema es el útero. ~ Con estrógeno: útero u ovario
-Después se mira la F S H. Alta quiere decir que falla el ovario. Baja o normal, que falla el cerebro. ~ FSH alta: ovario · Baja: central
-En una deportista o en alguien que come muy poco, el cerebro apaga el ciclo para ahorrar energía. Se le debilitan los huesos, aunque sea joven. ~ Amenorrea hipotalámica: pérdida ósea
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Primaria o secundaria", "¿Tiene mamas? ¿Tiene útero?", "El camino", "Insuficiencia ovárica"]]
+Empezamos la semana con este tema: Amenorrea. Primero te cuento de qué se trata, y después vamos paso a paso. ~ Ginecología y Obstetricia, semana 31
+== Entenderlo a fondo | ["steps", ["Amenorrea", "Anomalías de la diferenciación sexual con cariotipo 46,XY"]]
+Amenorrea: la amenorrea se ha definido clásicamente como primaria (sin menstruación previa) o secundaria (interrupción de la menstruación).
+Anomalías de la diferenciación sexual con cariotipo 46,XY: la exposición deficiente a los andrógenos de un feto destinado a ser varón provoca el trastorno de la diferenciación sexual 46,XY, antiguamente llamado hermafroditismo masculino.
+El cariotipo es 46,XY y a menudo existen testículos.
+Casi siempre son estériles por una espermatogénesis anormal y tienen un pene pequeño que carece de función sexual.
+La disgenesia gonadal pura (síndrome de Swyer) es resultado de una mutación en SRY u otro gen que define los testículos, tiene como resultado un fenotipo femenino prepúber con sistema mülleriano normal, por la ausencia de hormona antimülleriana.
 == Primaria o secundaria | ["scale",[["warn","Primaria","15 años sin regla, o 13 sin mamas"],["warn","Secundaria","3 meses si era regular"]]]
 Lo primero, siempre, es un test de embarazo. ~ 1.º β-hCG
 Asherman no puede ser primaria: es una cicatriz. ~ Asherman: secundaria ~ FCM-UNA 2022
@@ -39,21 +39,16 @@ El hipo empieza arriba, en el hipotálamo. ~ Hipo: hipotálamo ~ Conarem Sub 202
 El síntoma más común son los sofocos. ~ IOP: sofocos ~ Conarem Sub 2025
 Dos F S H de más de treinta o cuarenta, con un mes. ~ FSH >30–40, dos veces ~ Conarem Sub 2026
 Se le dan hormonas hasta los cincuenta, para cuidar hueso y corazón. ~ Reemplazo hasta la edad de menopausia
-== Caso | ["caso",["📏","Chica de 16 años sin regla ni mamas. 1,42 m, cuello ancho, FSH 78.","¿Qué más mirás?"]]
-Baja, cuello ancho y F S H alta: Turner. ~ Turner: 45,X
-Cariotipo. Si tiene Y, hay que sacar las gónadas. ~ Con Y: gonadectomía
-Hay que estudiarle el corazón, porque puede tener aorta bicúspide o una coartación. ~ Ecocardiograma + RM de aorta
-Estrógeno de a poco, y después progesterona. ~ Estrógeno gradual → progestágeno
 
 # 🥚 | Ovario poliquístico
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Dos de tres", "Por qué", "Tratar", "Lo que no es", "Un caso para pensar"]]
-El síndrome de ovario poliquístico es el problema hormonal más común de la mujer joven. Los ovarios fabrican andrógenos de más y no llegan a ovular, y eso empeora con la resistencia a la insulina. ~ SOP: ovulan poco y tienen andrógenos altos
-Por eso tiene reglas muy separadas, vello, acné y dificultad para embarazarse. Vemos los criterios, y cómo se trata según lo que ella busca.
-== Entenderlo a fondo | ["steps", ["Resistencia a la insulina", "El ovario fabrica más andrógeno", "El folículo no madura", "No ovula", "El endometrio crece sin freno"]]
-La insulina alta le pide al ovario que fabrique andrógenos, y al hígado que baje la proteína que los transporta. Queda más andrógeno libre. ~ Insulina: ↑ andrógenos libres
-Los quistes no son quistes: son folículos que se quedaron a mitad de camino. Y no hace falta verlos para hacer el diagnóstico. ~ «Quistes»: folículos detenidos
-Bajar un cinco por ciento del peso puede devolverle la ovulación. Es el tratamiento más eficaz cuando hay sobrepeso. ~ Bajar 5–10 %: vuelve a ovular
-Si pasa meses sin menstruar hay que protegerle el endometrio, con anticonceptivos o progesterona, porque sin ella puede aparecer un cáncer. ~ Proteger el endometrio
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Dos de tres", "Por qué", "Tratar", "Lo que no es"]]
+Dejamos atrás «Amenorrea» y empezamos Ovario poliquístico. ~ Ginecología y Obstetricia, semana 31
+== Entenderlo a fondo | ["steps", ["Amenorrea eugonadotrópica", "Diagnóstico", "Criterios de Rotterdam (2 de 3 de los siguientes)"]]
+Amenorrea eugonadotrópica: el síndrome de ovarios poliquísticos es sin duda, la causa más frecuente de anovulación crónica con presencia de estrógenos.
+Se debe a una mutación en el gen CYP21A2, que codifica la enzima 21-hidroxilasa.
+Síndrome de ovarios poliquísticos e hiperandrogenismo. Diagnóstico: se utiliza la ecografía pélvica para valorar los ovarios en mujeres con sospecha.
+Los criterios ecográficos anteriores para morfología ovárica poliquística incluían > 12 quistes pequeños (de 2-9 mm de diámetro) o un aumento del volumen ovárico (> 10 mL) o ambos.
+Criterios de Rotterdam (2 de 3 de los siguientes): clínicos o bioquímicos o ambos de hiperandrogenismo, oligoovulación o anovulación, morfología ovárica poliquística.
 == Dos de tres | ["cards",[["📅","No ovula o poco"],["🧔","Vello, acné, testosterona"],["🔍","Muchos folículos en la eco"]]]
 Rotterdam: dos de tres, y descartar lo demás. ~ Rotterdam: 2 de 3 ~ Conarem Sub 2025
 En la adolescente la ecografía no vale. ~ Adolescente: sin criterio ecográfico
@@ -62,27 +57,22 @@ L H más que F S H. ~ ↑ LH/FSH ~ Conarem 2021
 Como no ovula, le falta progesterona. ~ Progesterona baja ~ Conarem 2022
 Se cae el pelo por la cinco alfa reductasa. ~ Alopecia: 5α-reductasa ~ Conarem 2023
 == Tratar | ["scale",[["ok","Primero","bajar 5–10 % del peso"],["ok","Regla y vello","anticonceptivo; + espironolactona"],["ok","Quiere embarazo","letrozol"],["ok","Azúcar","metformina"]]]
-Si quiere embarazarse, el remedio de elección es el letrozol. ~ Ovulación: letrozol
 Hay que hacer que sangre al menos cada tres meses, para cuidar el endometrio. ~ Riesgo: cáncer de endometrio
 En el embarazo: más hipertensión y diabetes. ~ Embarazo: HTA ~ Conarem Sub 2025
 == Lo que no es | ["scale",[["bad","Voz grave, clítoris grande, rápido","tumor"],["warn","17-OHP alta","hiperplasia suprarrenal"],["warn","Cushing",""]]]
 Si se le puso la voz grave y le creció el clítoris, hay que buscar un tumor. ~ Virilización: tumor ~ Conarem Sub 2026
 Diecisiete hidroxiprogesterona para la hiperplasia no clásica. ~ 17-OHP ~ Conarem 2022
-== Caso | ["caso",["🎚️","Mujer de 29 años. En 4 meses: voz grave, calvicie, clítoris de 2 cm. Testosterona 280, DHEA-S normal.","¿Anticonceptivos?"]]
-Cuatro meses es demasiado rápido para un ovario poliquístico. ~ Rápida evolución: tumor
-Testosterona de más de doscientos con DHEA S normal: ovario. ~ T >200 + DHEA-S normal: ovario
-Si la DHEA S fuera mayor a setecientos, suprarrenal. ~ DHEA-S >700: suprarrenal
-La ecografía muestra una masa: es un tumor de Sertoli Leydig, y se opera. ~ Sertoli-Leydig: cirugía
 
 # 👫 | No se embarazan
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cuándo estudiar", "Tres preguntas", "Reserva", "Y 2 temas más", "Un caso para pensar"]]
-Se habla de infertilidad cuando una pareja busca un embarazo durante un año y no lo logra. La causa puede estar en ella, en él, o en los dos, así que siempre se estudia a los dos. ~ Infertilidad: 1 año sin embarazo
-Hay que contestar tres preguntas: si hay óvulo, si las trompas están abiertas, y si hay buenos espermatozoides.
-== Entenderlo a fondo | ["steps", ["Óvulo", "Trompa abierta", "Espermatozoides", "Útero que lo reciba", "Tiempo"]]
-Una pareja sana tiene cerca de un veinte por ciento de probabilidad cada mes. Por eso se espera un año, o seis meses si ella pasó los treinta y cinco. ~ 12 meses; ≥35 años: 6 meses
-El espermograma es barato y no duele, y en casi la mitad de las parejas hay un factor masculino. Se pide al principio, no al final. ~ Factor masculino: 40–50 %
-Los óvulos no se fabrican: se nace con todos, y se van gastando. Después de los treinta y cinco bajan la cantidad y la calidad. ~ Reserva ovárica: baja desde los 35
-En una de cada cinco parejas no se encuentra ninguna causa. Eso no quiere decir que no tenga tratamiento. ~ Sin causa aparente: 15–25 %
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cuándo estudiar", "Tres preguntas", "Reserva", "Y 2 temas más", "Una pregunta de examen"]]
+En la clase anterior vimos «Ovario poliquístico». Ahora pasamos a otro tema: No se embarazan. ~ Ginecología y Obstetricia, semana 31
+== Entenderlo a fondo | ["steps", ["Útero bicorne", "Útero tabicado", "Valoración para detectar anovulación"]]
+Útero bicorne: se produce por la fusión incompleta de los conductos de Müller.
+Se caracteriza por dos cavidades endometriales separadas, pero comunicantes, y un solo cuello uterino.
+La metroplastia de Strassman es una de las técnicas para reparar el útero bicorne. ~ Lo tomaron en el examen ~ Conarem 2022
+Útero tabicado: después de la fusión de conductos de Müller, el hecho de que sus segmentos mediales no muestren regresión creará un tabique permanente dentro de la cavidad uterina.
+La pérdida precoz del embarazo es mucho más frecuente con el útero tabicado que con el bicorne.
+Valoración de la pareja estéril. Valoración para detectar anovulación: la ovulación se altera por anomalías del hipotálamo, de la hipófisis anterior o de los ovarios.
 == Cuándo estudiar | ["time",[["<35","un año"],["35–40","seis meses"],[">40","ya"]]]
 Se estudia a los dos, desde la primera consulta. ~ Estudiar a la pareja ~ FCM-UNA 2026
 La caída fuerte empieza a los treinta y dos. ~ Declina: 32 años ~ FCM-UNA 2026
@@ -101,22 +91,21 @@ Si sale alterado, se repite a los tres meses, que es lo que tardan en formarse. 
 Anticoagulante lúpico, anticardiolipina y anti beta dos. ~ Antifosfolípidos ~ Conarem 2020
 Tabicado pierde más que bicorne. Se corta por histeroscopia. ~ Tabicado: histeroscopia
 El útero bicorne, en casos elegidos, se repara con la operación de Strassman. ~ Strassman ~ Conarem 2022
-== Caso | ["caso",["🫃","Mujer en tratamiento para embarazo, le inyectaron hCG hace 7 días. Panza hinchada, vómitos, orina poco, hematocrito 52.","¿Embarazo?"]]
-Los ovarios soltaron una sustancia que hace gotear los vasos. ~ Hiperestimulación ovárica: VEGF
-El hematocrito alto significa que la sangre está espesa, y puede formar coágulos. ~ Riesgo: trombosis, falla renal
-Internar, cristaloide, albúmina, heparina, y drenar si no respira. ~ Líquidos + albúmina + heparina
-Se evita con letrozol, dosis bajas y congelando embriones. ~ Prevención: disparar con agonista GnRH
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2024.", "En la valoración clínica de la ovulación, otro factor que sugiere ovulación normal es el Mittelschmerz, que se describe como:"]]
+La respuesta es: Dolor pélvico a mitad del ciclo. ~ Dolor pélvico a mitad del ciclo ~ Conarem 2024
+El cursillo lo explica así. Otros factores que sugieren ovulación normal son el mittelschmerz, que es el dolor pélvico a la mitad del ciclo que acompaña a la ovulación, o ciertos síntomas como hipersensibilidad mamaria, acné, antojos y cambios del estado del ánimo.
 
 # 🔥 | Menopausia
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "El camino", "Sofocos", "Hormonas", "Hueso", "Un caso para pensar"]]
-La menopausia es la última regla, y se confirma cuando pasó un año entero sin menstruar. Llega porque al ovario se le terminan los folículos, y deja de fabricar estrógeno. ~ Menopausia: 1 año sin regla
-Esa falta de estrógeno causa los sofocos, la sequedad, y la pérdida de hueso. Vemos cómo empieza, cómo se trata, y quién no puede usar hormonas.
-== Entenderlo a fondo | ["steps", ["Quedan pocos folículos", "Baja la inhibina", "Sube la FSH", "Ciclos irregulares", "Se termina el estrógeno"]]
-Los sofocos son un error del termostato del cerebro. Sin estrógeno, cree que hace calor con un cambio mínimo, y manda a transpirar. ~ Sofoco: termostato hipotalámico
-En una mujer de más de cuarenta y cinco con síntomas típicos no hace falta ningún análisis. ~ >45 años: diagnóstico clínico
-La terapia hormonal funciona mejor si se empieza antes de los sesenta, o en los primeros diez años. Más tarde, aumenta el riesgo del corazón. ~ Ventana: <60 años o <10 años
-Si tiene útero, el estrógeno siempre va con progesterona. Si no lo tiene, va solo. Es una pregunta fija. ~ Con útero: agregar progestágeno
-== El camino | ["time",[["Transición","ciclos que varían"],["Última regla","51 años"],["12 meses después","recién se dice menopausia"]]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El camino", "Sofocos", "Hormonas", "Hueso"]]
+Ya vimos «No se embarazan». El tema que sigue es Menopausia. ~ Ginecología y Obstetricia, semana 31
+Para ubicarnos, esto dice el cursillo. Menopausia y la mujer madura: la menopausia se refiere al año siguiente al cese completo de la menstruación y posmenopausia.
+== Entenderlo a fondo | ["steps", ["Menopausia y la mujer madura", "Reserva ovárica"]]
+Menopausia y la mujer madura: la edad promedio a la cual las mujeres experimentan su último período menstrual es 51,5 años.
+Reserva ovárica: durante la transición menopáusica, el conjunto de folículos atrésicos se refleja en los bajos niveles de inhibina B y hormona antimullerianal.
+Los niveles de AMH disminuyen de forma marcada y progresiva en la transición a la menopausia.
+Eje hipotálamo-hipófisis-ovario: En la transición menopáusica temprana (etapa -2), que por lo general comienza a fines de la 5° década de vida, los niveles de FSH aumentan un poco para mejorar la respuesta folicular ovárica, lo que eleva los niveles de estrógeno.
+En general, los niveles de estradiol no disminuyen mucho hasta el final de la transición menopáusica.
+== El camino | ["time", [["Transición", "ciclos que varían"], ["12 meses después", "recién se dice menopausia"]]]
 Al inicio los ciclos cambian, y todavía ovula. ~ Transición temprana: intervalos variables ~ Conarem Sub 2025
 F S H alta, irregular y sin ovular. ~ Transición: ↑ FSH ~ Conarem 2023
 Si llega antes de los cuarenta años, es precoz. ~ Precoz: <40 años ~ Conarem 2018
@@ -127,25 +116,22 @@ El sobrepeso y el tabaco empeoran los sofocos. ~ IMC alto, tabaco ~ Conarem 2025
 == Hormonas | ["scale",[["ok","Con útero","estrógeno + progesterona"],["ok","Sin útero","solo estrógeno"],["ok","Ventana","<60 años o <10 de menopausia"],["bad","No","cáncer de mama, trombosis, sangrado sin estudiar, infarto"]]]
 Estrógeno solo, con útero, da cáncer de endometrio. ~ Con útero: agregar progestágeno
 Las hormonas que se dan por la piel causan menos trombosis que las pastillas. ~ Transdérmico: menos TEV
-Si no puede: venlafaxina, gabapentina o fezolinetant. ~ No hormonal: venlafaxina, fezolinetant
 Relaciones con dolor: ospemifeno, o estrógeno local. ~ Ospemifeno ~ Conarem Sub 2024
 Con calcio muy bajo, cautela con el estrógeno. ~ Hipocalcemia pronunciada ~ Conarem Sub 2026
 == Hueso | ["cards",[["💊","Corticoide >3 meses"],["👵","Edad, fractura"],["🚬","Tabaco"],["📉","T ≤ −2,5"]]]
 Corticoide más de tres meses: riesgo mayor. ~ Corticoide >3 meses ~ Conarem 2021
-== Caso | ["caso",["🥵","Mujer de 53 años, sofocos que no la dejan dormir. Con útero. Tuvo cáncer de mama hace 3 años, toma tamoxifeno.","¿Parche?"]]
-Si tuvo cáncer de mama, no puede usar hormonas. ~ Cáncer de mama: THM contraindicada
-Paroxetina tampoco: le quita efecto al tamoxifeno. ~ Paroxetina: inhibe CYP2D6
-Se le puede ofrecer venlafaxina o gabapentina. ~ Venlafaxina o gabapentina
 
 # 💦 | Incontinencia
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Tose o corre", "Estudiar", "Remedios culpables", "Tratar", "Un caso para pensar"]]
-La incontinencia urinaria es la pérdida de orina sin querer. Es muy frecuente, y muchas mujeres no la cuentan por vergüenza, así que hay que preguntar. ~ Incontinencia: se le escapa la orina
-Hay dos tipos principales. En una se escapa al toser o hacer fuerza. En la otra, hay ganas súbitas y no llega al baño. Se tratan de manera muy distinta.
-== Entenderlo a fondo | ["steps", ["La vejiga se llena", "El músculo está relajado", "El esfínter apretado", "Al orinar se invierte", "Falla uno: se escapa"]]
-En la de esfuerzo, el problema es la puerta: no aguanta la presión al toser. Se escapa un chorrito, y no tiene ganas antes. ~ Esfuerzo: falla el sostén de la uretra
-En la de urgencia, el problema es el motor: el músculo se contrae cuando no debe. Tiene ganas súbitas, y pierde mucho. ~ Urgencia: detrusor hiperactivo
-A las dos se las empieza a tratar sin remedios: ejercicios del piso pélvico, bajar de peso, menos café, y orinar con horario. ~ 1.ª línea: ejercicios y conducta
-Antes de todo hay que descartar una infección de orina, y revisar los remedios. Muchas veces la solución es sacar uno. ~ Descartar ITU y fármacos
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Tose o corre", "Estudiar", "Remedios culpables", "Tratar", "Una pregunta de examen"]]
+Dejamos atrás «Menopausia» y empezamos Incontinencia. ~ Ginecología y Obstetricia, semana 31
+Para ubicarnos, esto dice el cursillo. Incontinencia urinaria: la incontinencia urinaria se define como la salida involuntaria de orina.
+== Entenderlo a fondo | ["steps", ["Factores de riesgo", "Teorías de la continencia: 3.1 Incontinencia de esfuerzo de", "Tratamiento de la incontinencia urinaria de esfuerzo"]]
+Incontinencia urinaria. Factores de riesgo: la incontinencia no se debe considerar una consecuencia normal del envejecimiento, sin embargo, diversos cambios fisiológicos vinculados con la edad predisponen a padecer incontinencia.
+La histerectomía no parece aumentar las tasas de incontinencia urinaria. ~ La histerectomía no parece aumentar las tasas de incontinencia urinaria
+Teorías de la continencia: 3.1 Incontinencia de esfuerzo de origen anatómico: el resultado es una reducción de las presiones de cierre uretral y la incapacidad para resistir el incremento de la elevación vesical, lo que a su vez provoca incontinencia. ~ Lo tomaron en el examen ~ Conarem 2023 y 2019
+Los defectos en cualquiera o varios de estos componentes pueden causar fuga de orina, por lo que se les han llamado defectos intrínsecos del esfínter.
+Incontinencia urinaria. Tratamiento de la incontinencia urinaria de esfuerzo: para las mujeres incontinencia urinaria cabe considerar una prueba con imipramina para ayudar a la contracción y cierre de la uretra.
+La técnica con la cinta transobturador está indicada en la incontinencia de esfuerzo primaria que causa la hipermovilidad uretral.
 == Tose o corre | ["scale",[["warn","Esfuerzo","tose, ríe: uretra floja"],["warn","Urgencia","de golpe, no llega"],["warn","Rebosa","gotea siempre, vejiga llena"]]]
 Cae la presión de cierre de la uretra. ~ ↓ presión de cierre ~ Conarem 2023
 Urgencia, muchas veces de día y de noche: vejiga hiperactiva. ~ Vejiga hiperreactiva ~ Conarem Sub 2023
@@ -162,21 +148,21 @@ Si la cinta sale por arriba del pubis, se llama retropúbica. ~ Retropúbico ~ C
 Burch fija al ligamento de Cooper, el iliopectíneo. ~ Burch: iliopectíneo ~ Conarem 2022 y Sub 2023
 Las inyecciones en la uretra se usan cuando lo que está débil es el esfínter. ~ Inyección: esfínter intrínseco ~ Conarem Sub 2025
 Anticolinérgico: boca seca, pulso rápido, y confunde al anciano. ~ Taquicardia ~ Conarem Sub 2023
-== Caso | ["caso",["💧","Mujer operada de histerectomía hace 10 días. Se moja todo el tiempo, de día y de noche, sin ganas ni tos.","¿Kegel?"]]
-Continuo, y después de una cirugía: hay un agujero. ~ Continua posquirúrgica: fístula
-Azul por sonda, y una gasa en la vagina. Si se tiñe, es vesicovaginal. ~ Azul de metileno +: vesicovaginal
-Si no se tiñe, uréter: urografía por tomografía. ~ −: ureterovaginal → uro-TC
-Chica: sonda por semanas. Si no, cirugía a los tres meses. ~ Sonda 4–6 sem → cirugía
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2022.", "En el tratamiento de la incontinencia urinaria de esfuerzo, la uretropexia retropúbica incluye:"]]
+La respuesta es: La colposuspensión de Burch y de Marshall-Marchetti-Krantz. ~ La colposuspensión de Burch y de Marshall-Marchetti-Krantz ~ Conarem 2022
+El cursillo lo explica así. La uretropexia retropúbica es un tratamiento efectivo para la incontinencia de esfuerzo, este grupo incluye los procedimientos de colposuspensión de Burch y de Marshall-Marchetti-Kranz.
 
 # ⬇️ | Prolapso
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por qué baja", "Medir", "Tratar", "Un caso para pensar"]]
-La vejiga, el útero y el recto están sostenidos por ligamentos y músculos. Cuando ese sostén se debilita, sobre todo por los partos, los órganos bajan, y la mujer siente un bulto en la vagina. ~ Prolapso: los órganos bajan por la vagina
-Vemos qué sostiene cada parte, cómo se mide cuánto bajó, y qué opciones hay, con y sin cirugía.
-== Entenderlo a fondo | ["steps", ["Músculo elevador: el piso", "Ligamentos: los tirantes", "El parto los lesiona", "Los años los aflojan", "Los órganos bajan"]]
-El piso muscular hace el trabajo de todos los días. Si se rompe en un parto, el peso queda colgado de los ligamentos, que con los años ceden. ~ Elevador del ano: sostén principal
-Molesta cuando pasa el himen. Antes de eso, la mayoría no siente nada, y no hay que tratarla. ~ Síntomas: cuando supera el himen
-Al corregir el prolapso puede aparecer una pérdida de orina que antes no tenía. La uretra estaba doblada, y al enderezarla queda abierta. Hay que avisarle. ~ Incontinencia oculta
-El pesario es un aro que sostiene desde adentro. Sirve de verdad, y no solo para la que no puede operarse. ~ Pesario: opción válida para cualquiera
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por qué baja", "Medir", "Tratar", "Una pregunta de examen"]]
+En la clase anterior vimos «Incontinencia». Ahora pasamos a otro tema: Prolapso. ~ Ginecología y Obstetricia, semana 31
+Para ubicarnos, esto dice el cursillo. Prolapso de órganos pélvicos. Tratamiento no quirúrgico: el prolapso de órgano pélvico es la indicación más frecuente para el pesario vaginal.
+== Entenderlo a fondo | ["steps", ["Niveles de soporte vaginal: Soporte de nivel I", "Valoración de la paciente", "Tratamiento no quirúrgico"]]
+Niveles de soporte vaginal: Soporte de nivel I: soporte de nivel II: consiste en las fijaciones paravaginales, que son contiguas al complejo cardinal/uterosacro en las espinas isquiáticas. ~ Lo tomaron en el examen ~ Conarem 2022
+El desprendimiento de este tejido conjuntivo produce prolapso lateral o paravaginal anterior de la pared vaginal.
+Prolapso de órganos pélvicos. Valoración de la paciente: el prolapso rara vez causa morbilidad grave o mortalidad, pero puede reducir la calidad de vida.
+Los síntomas de abultamiento se correlacionan con más fuerza con el prolapso de órganos pélvicos.
+Prolapso de órganos pélvicos. Tratamiento no quirúrgico: las úlceras o abrasiones del pesario se tratan con la sustitución del tipo o tamaño del pesario para aliviar los puntos de presión o mediante el retiro por completo del pesario hasta que los sitios sanen. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+El pesario de Gellhorn a menudo se usa para prolapso moderado a avanzado. ~ Lo tomaron en el examen ~ Conarem Sub 2024
 == Por qué baja | ["layers",["Nivel I: cuelga de uterosacros y cardinales","Nivel II: paredes a los costados","Nivel III: cuerpo perineal"]]
 Imaginate una hamaca sostenida por tres amarres, a distinta altura. ~ DeLancey: 3 niveles
 Nivel dos: los costados, hasta las espinas. ~ Nivel II: paravaginal ~ Conarem 2022
@@ -189,20 +175,19 @@ Lo que la trae es sentir un bulto. ~ Síntoma: abultamiento
 Si el prolapso es grande, se usa un pesario de Gellhorn. ~ Gellhorn ~ Conarem Sub 2024
 Si sangra con el pesario, se lastimó la vagina. ~ Sangrado: ulceración ~ Conarem Sub 2026
 Hay que sacarlo por un tiempo, y poner estrógeno local para que cure la lesión. ~ Retirar + estrógeno tópico
-== Caso | ["caso",["👵","Mujer de 78 años, prolapso total. Creatinina 3,4, los dos riñones dilatados.","¿Por qué el riñón?"]]
-El útero al bajar dobla los uréteres. ~ Prolapso IV: obstrucción ureteral
-Subirlo con un pesario, y el riñón mejora. ~ Reducir con pesario: desobstruye
-Después, cirugía. Si no tiene relaciones, se puede cerrar la vagina. ~ Colpocleisis
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2022.", "Respecto a los niveles de soporte vaginal DeLancey, el soporte del nivel II consiste en:"]]
+La respuesta es: Las inserciones paravaginales contiguas al complejo cardinal/uterosacro en las espinas ciáticas. ~ Las inserciones paravaginales contiguas al complejo cardinal/uterosacro en las espinas ciáticas ~ Conarem 2022
+El cursillo lo explica así. Soporte de nivel II: consiste en las fijaciones paravaginales, que son contiguas al complejo cardinal/uterosacro en las espinas isquiáticas.
 
 # 🧩 | Cómo se arma el útero
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Müller", "Himen y vagina", "Sexo y genes", "Un caso para pensar"]]
-Para entender por qué una mujer nace sin útero o con dos, hay que ver cómo se forma. El útero, las trompas y la parte alta de la vagina salen de dos tubos, los conductos de Müller. ~ Cómo se forma el aparato genital
-Vemos qué paso falla en cada malformación. Después, cómo los genes y las hormonas deciden que ese embrión se desarrolle como varón o como mujer.
-== Entenderlo a fondo | ["steps", ["Dos tubos", "Se juntan", "Se ahuecan", "Desaparece la pared", "Se une con la vagina"]]
-El ovario no viene de esos tubos. Por eso, una mujer sin útero puede tener ovarios normales, mamas y vello. ~ Ovarios: otro origen, normales
-El riñón se forma al lado y al mismo tiempo. Si encontrás una malformación del útero, hacé una ecografía de los riñones. ~ Asociada a malformación renal
-Una vagina obstruida junta sangre en cada ciclo. Duele todos los meses, y nunca se vio la regla. ~ Dolor cíclico sin menstruación
-En la insensibilidad a los andrógenos los cromosomas son X Y, pero el cuerpo no escucha a la testosterona, y se ve como mujer. Es una noticia que se da con mucho cuidado y con apoyo. ~ Insensibilidad: 46,XY, aspecto femenino
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Müller", "Himen y vagina", "Sexo y genes"]]
+Ya vimos «Prolapso». El tema que sigue es Cómo se arma el útero. ~ Ginecología y Obstetricia, semana 31
+== Entenderlo a fondo | ["steps", ["Anomalías del desarrollo sexual secundarias a irregularidade", "Útero tabicado"]]
+Anomalías del desarrollo sexual secundarias a irregularidades de los cromosomas: son resultado del número anormal de cromosomas sexuales.
+El síndrome de Turner es causado por la supresión o defecto estructural grave de un cromosoma X en el individuo con fenotipo femenino, es la disgenesia gonadal más frecuente que provoca insuficiencia ovárica primaria.
+Otra anomalía de diferenciación es el síndrome de Klinefelter, tienden a ser altos e hipovirilizados con ginecomastia y testículos pequeños y duros.
+Útero tabicado: el útero tabicado se acompaña de un incremento extraordinario en las cifras de aborto espontáneo.
+La extirpación del tabique por histeroscopia es una alternativa eficaz e inocua para tratar mujeres con útero tabicado.
 == Müller | ["uterus","pair"]
 Dos tubos se juntan, y el medio se borra. ~ Fusión + reabsorción
 No se juntan: didelfo o bicorne. No se borra: tabicado. ~ Falla fusión: bicorne · Falla reabsorción: tabicado
@@ -210,12 +195,7 @@ Mirá siempre los riñones: se forman juntos. ~ Buscar anomalía renal
 == Himen y vagina | ["scale",[["ok","Himen imperforado","membrana azul, dolor cada mes"],["warn","Tabique transverso","más arriba, no azul"]]]
 Dolor cada mes, sin regla, y una bolsa azul: se abre. ~ Himen imperforado: himenotomía
 No hay que punzarlo con una aguja, porque se infecta. ~ No puncionar: infección
-== Sexo y genes | ["scale",[["warn","Turner","45,X"],["warn","Klinefelter","47,XXY: alto, testículo chico"],["warn","Swyer","46,XY con útero"],["bad","HSC","46,XX virilizada; pierde sal"]]]
+== Sexo y genes | ["scale", [["warn", "Turner", "45,X"], ["warn", "Klinefelter", "47,XXY: alto, testículo chico"], ["warn", "Swyer", "46,XY con útero"]]]
 Los dos más comunes son el síndrome de Turner y el de Klinefelter. ~ Los más frecuentes
-Niña con genitales ambiguos y vómitos a las dos semanas: hidrocortisona. ~ HSC 21-hidroxilasa: crisis salina
-== Caso | ["caso",["😖","Chica de 14 años. Regla desde los 13, normal, pero cada mes el dolor empeora del lado derecho. Masa vaginal lateral. Sin riñón derecho.","¿Dismenorrea común?"]]
-Regla normal de un lado, y el otro tapado. ~ Hemivagina obstruida
-Le falta el riñón de ese lado, y con la vagina obstruida forma el síndrome OHVIRA. ~ OHVIRA: didelfo + hemivagina + agenesia renal
-Se confirma con una resonancia, y se corta el tabique para que salga la sangre. ~ RM → resección del tabique
-Si se demora el diagnóstico, la sangre retenida termina causando endometriosis. ~ Demora: endometriosis
 Con esto cerramos la semana treinta y uno. ¡Enorme, doc!
+

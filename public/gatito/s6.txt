@@ -22,13 +22,14 @@ Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🌙 | Muerte súbita del lactante
 == De qué hablamos | ["steps", ["Entenderlo a fondo", "Qué es", "Riesgo y protección", "Por qué pasa", "Qué decirle a la familia"]]
-El síndrome de muerte súbita es la muerte de un bebé menor de un año, que parecía sano, mientras duerme. Se llega a ese diagnóstico recién cuando la autopsia y la investigación no encuentran una causa. ~ SMSL: muerte de un bebé dormido, sin explicación
-No se puede predecir, pero sí se puede bajar mucho el riesgo. Lo más importante es cómo y dónde duerme el bebé.
-== Entenderlo a fondo | ["steps", ["Bebé vulnerable", "Edad crítica: 2 a 4 meses", "Factor externo: boca abajo", "No se despierta"]]
-Se piensa que hacen falta tres cosas al mismo tiempo: un bebé vulnerable, una edad crítica, y algo del ambiente. ~ Modelo del triple riesgo
-Boca abajo, el bebé respira otra vez el aire que él mismo soltó, que tiene poco oxígeno y mucho dióxido de carbono. ~ Boca abajo: reinhala su aire
-Un bebé sano se despertaría y movería la cabeza. El vulnerable no se despierta, porque la zona de su cerebro que da esa alarma todavía no funciona bien. ~ Falla el despertar
-No podemos cambiar la edad ni saber cuál es vulnerable. Lo único que podemos cambiar es el ambiente. Por eso el consejo de dormir boca arriba salvó tantas vidas. ~ Lo modificable: cómo duerme
+Empezamos la semana con este tema: Muerte súbita del lactante. Primero te cuento de qué se trata, y después vamos paso a paso. ~ Pediatría, semana 6
+Para ubicarnos, esto dice el cursillo. Síndrome de muerte súbita del lactante (SMSL): se define como la muerte súbita e inesperada de un lactante que queda sin explicación tras un estudio post mortem, el cual debe incluir autopsia completa, investigación del lugar de la muerte y revisión de la historia médica.
+== Entenderlo a fondo | ["steps", ["Síndrome de muerte súbita del lactante (SMSL)", "Factores de riesgo"]]
+Síndrome de muerte súbita del lactante (SMSL): el mayor riesgo se produce a los 1-4 meses de edad, la mayor parte de los pacientes mueren antes de los 6 meses.
+Síndrome de muerte súbita del lactante (SMSL). Factores de riesgo: el nivel socioeconómico bajo se ha relacionado de forma constante con mayor riesgo.
+Los lactantes varones tienen mayor probabilidad de ser afectados.
+Los lactantes suelen ser hijos de familia numerosa, proceden de gestaciones con intervalos más cortos entre embarazos sucesivos, las madres suelen recibir menos asistencia prenatal y la inician en fases tardías de la gestación.
+Los hermanos nacidos después de un lactante fallecido por síndrome de muerte súbita del lactante (SMSL) tienen un riesgo significativamente mayor de morir por la misma causa.
 == Qué es | ["time",[["1–4 meses","mayor riesgo"],["6 meses","la mayoría ocurre antes"]]]
 Es la muerte de un lactante que queda sin explicación, incluso después de la autopsia. ~ Sin explicación tras autopsia completa
 Es la causa más frecuente de muerte después del primer mes. El pico es entre uno y cuatro meses. ~ Pico: 1–4 meses
@@ -45,14 +46,15 @@ Una frase para cada mamá: boca arriba, solo, en su cuna. ~ Boca arriba · solo 
 Si toma el pecho y usa chupete, mejor todavía. ~ Pecho y chupete protegen
 
 # 😮‍💨 | Apnea del prematuro
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "¿Pausa o apnea?", "Tipos", "Tratamiento", "Un caso para pensar", "Buscá otra causa"]]
-El bebé prematuro tiene el cerebro inmaduro, y a veces se olvida de respirar. Cuando esa pausa es larga, o le baja el pulso o el oxígeno, se llama apnea. ~ Apnea: deja de respirar ≥20 segundos
-Vemos cómo se distingue de una pausa normal, cómo se trata, y por qué una apnea nueva te obliga a buscar otra causa, como una infección.
-== Entenderlo a fondo | ["steps", ["Cerebro inmaduro", "Sube el dióxido de carbono", "No responde respirando más", "Deja de respirar", "Baja el pulso"]]
-En nosotros, si sube el dióxido de carbono, el cerebro ordena respirar más. En el prematuro esa respuesta es débil, y la falta de oxígeno, en vez de estimularlo, lo deprime. ~ Respuesta inmadura al CO₂ y a la hipoxia
-A eso se le suma que su garganta es blanda y se cierra. Por eso la mayoría de las apneas son mixtas: falla la orden y también se cierra el paso. ~ Mixta: central + obstructiva
-La cafeína estimula ese centro del cerebro y mejora la fuerza del diafragma. Por eso es el tratamiento de elección. ~ Cafeína: estimula el centro respiratorio
-Se le va pasando al madurar, más o menos cuando llega a la fecha en que tenía que nacer. Si aparece en un bebé de término, nunca se la atribuye a inmadurez. ~ A término: siempre buscar causa
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "¿Pausa o apnea?", "Tipos", "Tratamiento", "Buscá otra causa"]]
+Dejamos atrás «Muerte súbita del lactante» y empezamos Apnea del prematuro. ~ Pediatría, semana 6
+== Entenderlo a fondo | ["steps", ["Patrones de respiración neonatal", "Apnea", "Apnea de la prematuridad", "Tratamiento"]]
+Patrones de respiración neonatal: Durante el sueño en los primeros meses, los recién nacidos sanos (y con más frecuencia los prematuros) pueden presentar episodios en que la respiración regular esté entrecortada por pausas cortas.
+Las interrupciones respiratorias breves no se asocian a un cambio de coloración ni de la frecuencia cardiaca y es una característica normal de la respiración neonatal y no tiene importancia pronóstica.
+Apnea: interrupción de la respiración durante un periodo ≥20s, o un periodo <20s que se asocia a un cambio del tono, palidez, cianosis o bradicardia (<80-100 lpm). ~ Lo tomaron en el examen ~ FCM-UNA 2023
+Aunque la apnea suele observarse en neonatos prematuros debido a una inmadurez del control respiratorio o a una enfermedad asociada, la apnea en los lactantes a término es infrecuente y a menudo se asocia con patología grave y requiere una evaluación diagnóstica precoz.
+Apnea de la prematuridad: se debe a una inmadurez del control respiratorio, se produce en la mayoría de los casos en neonatos con <34 semanas de edad gestacional y aparece en ausencia de enfermedades predisponentes identificables.
+Enfermedades del aparato respiratorio. Tratamiento: en los episodios leves e intermitentes a veces basta con una estimulación táctil suave o con la administración de flujo y/o de oxígeno suplementario por una cánula nasal.
 == ¿Pausa o apnea? | ["scale",[["ok","Respiración periódica","pausas de 5–10 s, sin cambios: normal"],["bad","Apnea","20 s o más, o menos con cianosis o bradicardia"]]]
 Las pausas cortitas, sin cambio de color, son normales. ~ Respiración periódica: normal
 Apnea es veinte segundos o más, o menos si se pone azul o baja el pulso. ~ Apnea: ≥20 s, o menos con cianosis o bradicardia ~ FCM-UNA 2023
@@ -62,22 +64,20 @@ En un bebé de término, la apnea siempre se estudia. ~ En término: siempre est
 == Tratamiento | ["steps",["Leve: estímulo táctil","Repetida: cafeína","Se resuelve cerca de las 37 semanas"]]
 Si se repite, cafeína: dura más y tiene menos efectos que la teofilina. ~ Cafeína: metilxantina de elección
 Si aparece después de la segunda semana en un prematuro que estaba bien, buscá infección u otra causa. ~ Nueva tras 2 semanas: buscar causa grave
-== Caso | ["caso",["🐣","Prematuro de 29 semanas, 5 días de vida. Pausas de 25 segundos con bradicardia, varias por día. El resto normal.","¿Qué hacés?"]]
-Más de veinte segundos y baja el pulso: es apnea de verdad.
-A esa edad, y con el resto normal, es del prematuro: cafeína y monitor. ~ Apnea del prematuro: cafeína
-Si fuera de término, o apareciera de golpe en la tercera semana, sería sepsis hasta demostrar lo contrario. ~ Término o tardía: descartar sepsis
 == Buscá otra causa | ["cards",[["🦠","Sepsis, meningitis"],["🧠","Hemorragia, convulsión"],["🍬","Hipoglucemia"],["🩸","Anemia"],["🌡️","Temperatura"]]]
 La apnea es un síntoma. Antes de culpar a la prematurez, repasá esta lista. ~ Descartar infección, SNC, metabólico, anemia
 
 # 🫁 | Dificultad respiratoria
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Membrana hialina", "Prevenir y tratar", "Taquipnea transitoria", "Y 2 temas más", "Un caso para pensar"]]
-Un recién nacido con dificultad para respirar es una de las consultas más urgentes. Respira rápido, se queja y hunde las costillas. ~ Tres causas: inmaduro, mojado o con meconio
-Hay tres causas que hay que saber separar: el pulmón inmaduro del prematuro, el pulmón que quedó con líquido, y el que aspiró meconio. La edad gestacional y el parto te orientan.
-== Entenderlo a fondo | ["steps", ["Falta surfactante", "Los alvéolos se pegan", "Cada respiración cuesta", "Se queja para mantenerlos abiertos", "Se cansa"]]
-El surfactante es como un jabón que evita que las paredes mojadas del alvéolo se peguen. El pulmón lo fabrica en cantidad recién cerca de las treinta y cinco semanas. ~ Surfactante: suficiente ≈35 semanas
-Sin él, cada respiración es como inflar un globo nuevo desde cero. El quejido del bebé es útil: cierra la garganta al soltar el aire, para que no se le vacíe el pulmón. ~ Quejido: mantiene presión en el alvéolo
-El corticoide que se le da a la madre acelera esa maduración, y por eso se da antes del parto prematuro. ~ Corticoide prenatal: madura el pulmón
-En la taquipnea transitoria el pulmón está maduro, pero quedó líquido sin absorber. Pasa más en la cesárea sin trabajo de parto, porque son las hormonas del parto las que secan el pulmón. ~ Taquipnea transitoria: líquido retenido, cesárea electiva
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Membrana hialina", "Prevenir y tratar", "Taquipnea transitoria", "Y 2 temas más", "Una pregunta de examen"]]
+En la clase anterior vimos «Apnea del prematuro». Ahora pasamos a otro tema: Dificultad respiratoria. ~ Pediatría, semana 6
+Para ubicarnos, esto dice el cursillo. Síndrome de aspiración meconial (SALAM): en el 10-15% de los nacimientos puede encontrarse líquido amniótico teñido de meconio en RN a término o postérmino.
+== Entenderlo a fondo | ["steps", ["Síndrome de dificultad respiratoria (enfermedad de membrana", "Diagnóstico", "Síndrome de aspiración meconial (SALAM)"]]
+Síndrome de dificultad respiratoria (enfermedad de membrana hialina): afecta sobre todo a los prematuros, su incidencia está inversamente relacionada con la edad gestacional y el peso al nacer. ~ Lo tomaron en el examen ~ FCM-UNA 2023; Conarem Sub 2024
+El riesgo aumenta con la diabetes materna, los embarazos múltiples, partos por cesárea, partos muy rápidos, asfixia, estrés por frío y cuando existen antecedentes de hermanos previamente afectados. ~ Lo tomaron en el examen ~ FCM-UNA 2021
+Enfermedades del aparato respiratorio. Diagnóstico: se establece por la clínica, hallazgos radiográficos y los valores de la gasometría.
+La sepsis precoz puede ser indistinguible del SDR en el diagnóstico diferencial.
+Síndrome de aspiración meconial (SALAM): la radiografía de tórax típica muestra infiltrados parcheados, gruesas bandas en ambos campos pulmonares, aumento del diámetro anteroposterior y aplanamiento del diafragma (patrón en panal de abejas). ~ Lo tomaron en el examen ~ Conarem Sub 2024
+El SAM se trata con medidas generales y con el tratamiento habitual de la dificultad respiratoria.
 == Membrana hialina | ["cards",[["🧴","Falta surfactante"],["📷","Vidrio esmerilado"],["🌳","Broncograma aéreo"],["⬇️","Volumen bajo"]]]
 Al pulmón inmaduro le falta surfactante, y los alvéolos se pegan. ~ Déficit de surfactante; menos edad, más riesgo ~ Conarem Sub 2024
 Más riesgo si la madre es diabética, si es cesárea o si son gemelos. ~ Más riesgo: diabetes materna, cesárea ~ FCM-UNA 2021 y 2023
@@ -95,20 +95,20 @@ Puede dar neumotórax e hipertensión pulmonar persistente. ~ Riesgo: neumotóra
 == Compará | ["scale",[["bad","Membrana hialina","prematuro, pulmón chico, vidrio esmerilado"],["ok","Taquipnea transitoria","cesárea, líquido en cisuras, mejora en 72 h"],["bad","Meconio","postérmino, pulmón inflado, parches"],["bad","Neumonía","bolsa rota, fiebre; se parece a la hialina"]]]
 Mirá la edad gestacional y el volumen del pulmón. Con eso ya acertás casi siempre. ~ Edad gestacional + volumen pulmonar
 En la membrana hialina, el pulmón se ve chico. En la aspiración de meconio, se ve inflado. ~ Hialina: chico · Meconio: inflado
-== Caso | ["caso",["👶","Recién nacido de 32 semanas con quejido y tiraje a los 10 minutos. Placa en vidrio esmerilado, con CPAP necesita cada vez más oxígeno.","¿Qué sigue?"]]
-Treinta y dos semanas y vidrio esmerilado: membrana hialina.
-Ya tiene C P A P y no alcanza: surfactante por la tráquea. ~ CPAP insuficiente: surfactante ~ Conarem 2024
-Y como la neumonía por estreptococo se ve igual, se cubre con antibiótico hasta tener cultivos. ~ Cubrir con antibiótico hasta descartar
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "El síndrome de dificultad respiratoria (SDR):"]]
+La respuesta es: Su incidencia está inversamente relacionada con la edad gestacional y el peso al nacer. ~ Su incidencia está inversamente relacionada con la edad gestacional y el peso al nacer ~ Cursillo de Apo
+El cursillo lo explica así. Síndrome de dificultad respiratoria (enfermedad de membrana hialina): afecta sobre todo a los prematuros, su incidencia está inversamente relacionada con la edad gestacional y el peso al nacer.
 
 # 🧠 | Falta de oxígeno al nacer
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los estadios", "Mal pronóstico", "Enfriar", "Por qué hay que apurarse", "Un caso para pensar"]]
-A veces, alrededor del parto, al bebé le llega poco oxígeno y poca sangre. El órgano que más sufre es el cerebro, y a ese daño se lo llama encefalopatía hipóxico isquémica. ~ Asfixia: faltó oxígeno alrededor del parto
-Vemos cómo se clasifica en leve, moderada y grave, y el único tratamiento que cambia el pronóstico, que es enfriar al bebé en las primeras horas.
-== Entenderlo a fondo | ["steps", ["Falta oxígeno", "Las neuronas se quedan sin energía", "Recuperan un rato", "6 a 24 horas después: mueren muchas más"]]
-El daño ocurre en dos tiempos. En el primero faltan oxígeno y energía. Después, con la reanimación, el cerebro se recupera por unas horas. ~ Daño en dos fases
-Esa pausa se llama fase latente, y dura unas seis horas. Es una ventana de oportunidad, porque después viene una segunda ola de muerte de neuronas, más grande que la primera. ~ Fase latente: ≈6 horas
-Enfriar al bebé hace que las neuronas gasten menos y frena esa segunda ola. Por eso tiene que empezar antes de las seis horas. Más tarde, el daño ya está hecho. ~ Hipotermia: antes de las 6 horas
-Y la sangre se reparte entre lo más importante: el cerebro, el corazón y la suprarrenal. Por eso también sufren el riñón, el intestino y el hígado, y hay que vigilarlos. ~ Vigilar riñón, hígado, intestino
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los estadios", "Mal pronóstico", "Enfriar", "Por qué hay que apurarse", "Una pregunta de examen"]]
+Ya vimos «Dificultad respiratoria». El tema que sigue es Falta de oxígeno al nacer. ~ Pediatría, semana 6
+== Entenderlo a fondo | ["steps", ["Encefalopatía hipóxico-isquémica (EHI)", "Diagnóstico", "Tratamiento"]]
+Encefalopatía hipóxico-isquémica (EHI): es una causa principal de lesión encefálica y de morbimortalidad neonatal.
+El 20-30% de los neonatos con EHI muere en el periodo neonatal, 33-50% de los que sobreviven presentan anomalías permanentes del desarrollo neurológico.
+El mayor riesgo de pronóstico adverso se observa en neonatos con acidosis fetal grave pH <6,7 (90% de muerte/deterioro) y un déficit de base >25 mmol/l (72% de mortalidad). ~ Lo tomaron en el examen ~ Conarem 2021
+Encefalopatía hipóxico-isquémica (EHI). Diagnóstico: la TC ayuda a identificar lesiones hemorrágicas focales o ictus isquémicos arteriales.
+La electroencefalografía puede ayudar a determinar el riesgo de secuelas.
+Encefalopatía hipóxico-isquémica (EHI). Tratamiento: la hipotermia sistémica o cerebral selectiva disminuye la mortalidad y el deterioro grave del desarrollo neurológico a los 18 meses de vida.
 == Los estadios | ["scale",[["ok","1","hiperalerta, tono normal: evoluciona bien"],["warn","2","letárgico, hipotónico, en flexión: variable"],["bad","3","coma, flácido, descerebrado: grave"]]]
 El dos es el que toman: letárgico, hipotónico y en flexión. ~ Estadio 2: letárgico, hipotónico, flexión ~ Conarem 2020
 == Mal pronóstico | ["cards",[["pH <6,7","90 % muere o queda dañado"],[">25","déficit de base"],["0–3","Apgar a los 5 minutos"]]]
@@ -120,20 +120,19 @@ Si el bebé tiene convulsiones, el primer remedio es el fenobarbital. ~ Convulsi
 == Por qué hay que apurarse | ["time",[["Primeros minutos","falta energía, se hinchan las células"],["1–6 horas","ventana: parece mejorar"],["6–72 horas","segunda ola de muerte neuronal"]]]
 El daño viene en dos olas. La segunda empieza después de unas horas. ~ Falla energética primaria y secundaria
 El frío frena esa segunda ola. Por eso hay solo seis horas para empezar. ~ Ventana terapéutica: 6 h
-== Caso | ["caso",["🥶","Término, desprendimiento de placenta, Apgar 2 y 4, pH 6,95. A las 2 horas: letárgico, flácido, en flexión, pupilas chicas.","¿Estadio y conducta?"]]
-Letárgico, hipotónico y con flexión: estadio dos. ~ Estadio 2
-Tiene dos horas de vida, así que está a tiempo: hipotermia. ~ <6 h: hipotermia 33–34 °C, 72 h
-Si llega a convulsionar, se le da fenobarbital. ~ Convulsiones: fenobarbital
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2020.", "En el estadio 2 de la encefalopatía hipóxico-isquémica en los neonatos a término se observa:"]]
+La respuesta es: Nivel de conciencia letárgico, tono muscular hipotónico y postura en flexión. ~ Nivel de conciencia letárgico, tono muscular hipotónico y postura en flexión ~ Conarem 2020
+El cursillo lo explica así. Estadios de la EHI en neonatos a término: Signos Estadio 1 Estadio 2 Estadio 3 Nivel de consciencia Hiperalerta Letárgico Estuporoso, coma Tono muscular Normal Hipotónico Flácido Postura Normal Flexión Descerebración Evolución Buena Variable Muerte, déficits.
 
 # 🐣 | Prematuridad
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las categorías", "Los riesgos", "Chico para la edad", "Y 2 temas más", "Qué controlar"]]
-Un bebé es prematuro cuando nace antes de las treinta y siete semanas. Cuanto antes nace, más inmaduros están sus órganos, y más complicaciones puede tener. ~ Prematuro: nace antes de las 37 semanas
-Vemos cómo se clasifica, qué problemas aparecen en cada órgano, la diferencia entre ser prematuro y ser chico para la edad, y qué controles necesita después.
-== Entenderlo a fondo | ["steps", ["Nace antes de tiempo", "Pulmón sin surfactante", "Cerebro con vasos frágiles", "Intestino inmaduro", "Retina a medio hacer"]]
-Cada complicación del prematuro se explica por un órgano que no terminó de formarse. ~ Cada complicación = un órgano inmaduro
-En el cerebro hay una zona llena de vasos muy frágiles, la matriz germinal, que desaparece al final del embarazo. Si nace antes, un cambio de presión los rompe y sangra. ~ Matriz germinal: hemorragia intraventricular
-En el ojo, los vasos de la retina todavía están creciendo. El exceso de oxígeno los frena, y después crecen de forma desordenada. Por eso el oxígeno se da con medida. ~ Retinopatía: exceso de O₂
-Y como tiene poca grasa y la piel fina, pierde calor y azúcar muy rápido. El contacto piel con piel con la mamá ayuda a todo eso junto. ~ Método canguro: calor, lactancia, menos infección
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las categorías", "Los riesgos", "Chico para la edad", "Y 2 temas más", "Una pregunta de examen"]]
+Dejamos atrás «Falta de oxígeno al nacer» y empezamos Prematuridad. ~ Pediatría, semana 6
+Para ubicarnos, esto dice el cursillo. Prematuridad: se define como prematuros a los neonatos nacidos antes de la semana 37 a partir del primer día del último periodo menstrual.
+== Entenderlo a fondo | ["steps", ["Prematuridad", "Problemas de los lactantes PEG o con CIR", "Seguimiento al alta"]]
+Prematuridad: los nacidos antes de las 28 semanas son extremadamente prematuros, los nacidos entre las 28 y 31-6/7 son muy prematuros, los nacidos entre las 32 y las 33-6/7 semanas son prematuros moderados y los nacidos entre las 34 y las 36-6/7 semanas son prematuros tardíos.
+Problemas de los lactantes PEG o con CIR: muerte fetal intrauterina, asfixia perinatal, hipoglucemia, policitemia-hiperviscosidad, disminución del consumo de oxígeno/hipotermia, dismorfología. ~ Lo tomaron en el examen ~ Conarem 2020
+Seguimiento al alta: se debería administrar palivizumab a los lactantes elegibles durante la temporada de VSR. Se debería utilizar la edad corregida del niño prematuro a la hora de determinar si existe un retraso del desarrollo.
+Prematuros entre 32 y 36 semanas, generalmente se corrige hasta los 12 meses (1 año) de edad cronológica. ~ Lo tomaron en el examen ~ Conarem Sub 2025
 == Las categorías | ["time",[["34–36 semanas","tardío o leve"],["30–33","moderado"],["26–29","extremo"],["22–25","muy extremo"]]]
 Esta es la clasificación del Ministerio de Salud, que es la que tomaron. ~ Extremo: 26–29 semanas ~ Conarem Sub 2025
 Prematuro es menos de treinta y siete semanas. ~ Prematuro: <37 semanas
@@ -145,23 +144,23 @@ El que creció poco tiene la sangre más espesa: hiperviscosidad. ~ PEG o CIR: h
 == Seguimiento | ["steps",["Fondo de ojo: <1.500 g o <30 semanas","Audición antes del alta","Edad corregida: hasta 24 meses si <32 semanas","Hasta 12 meses si 32–36"]]
 Para evaluar el desarrollo usá la edad corregida. ~ Corregir: 24 meses si <32 semanas; 12 si 32–36 ~ Conarem Sub 2025
 La leche materna baja la enterocolitis y la retinopatía. ~ Leche materna: protege
-== Caso | ["caso",["👀","Prematuro de 28 semanas, ahora con 6 meses de vida. No se sienta y la mamá está preocupada.","¿Está retrasado?"]]
-Hacé la cuenta: nació doce semanas antes, o sea tres meses.
-Su edad corregida es tres meses. Que no se siente es normal. ~ Edad corregida = edad − semanas que faltaron
-Se corrige hasta los dos años en los de menos de treinta y dos semanas. ~ <32 semanas: corregir hasta 24 meses
 == Qué controlar | ["cards",[["👁️","Retina"],["👂","Audición"],["🧠","Ecografía cerebral"],["🩸","Anemia: hierro"],["🫁","Palivizumab: VSR"]]]
 La retinopatía viene por vasos que crecen mal con el oxígeno. Por eso se dosifica. ~ Retinopatía: oxígeno en exceso
 Hierro, vitaminas y prevención del virus sincitial. ~ Hierro, vitaminas, palivizumab
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2020.", "Los niños pequeños para la edad gestacional o con crecimiento intrauterino retrasado tienen riesgo de presentar:"]]
+La respuesta es: Hiperviscosidad. ~ Hiperviscosidad ~ Conarem 2020
 
 # 🦠 | Infecciones del recién nacido
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Sepsis", "Con factores de riesgo", "Antibióticos", "TORCH y sífilis", "Y 3 temas más"]]
-El recién nacido casi no tiene defensas, así que una infección se le puede ir a la sangre en pocas horas. Lo difícil es que no da signos claros: muchas veces ni siquiera tiene fiebre. ~ En el recién nacido, la infección no avisa
-Vemos cómo sospechar una sepsis, qué antibióticos se usan, las infecciones que vienen de la madre, y la enterocolitis del prematuro.
-== Entenderlo a fondo | ["steps", ["Pocas defensas", "Bacterias del canal del parto", "Pasan a la sangre", "Signos vagos", "Shock en horas"]]
-Los anticuerpos de la madre pasan sobre todo en el último trimestre. Por eso el prematuro nace casi sin defensas, y se infecta más. ~ IgG materna: pasa al final del embarazo
-Cuando la infección aparece en los primeros días, las bacterias vienen del canal del parto: estreptococo B y Escherichia coli. Si aparece después, suelen ser del hospital o de la casa. ~ Precoz: canal del parto · Tardía: ambiente
-De ahí salen los antibióticos. La ampicilina cubre el estreptococo y la Listeria, y la gentamicina cubre la Escherichia coli. ~ Ampicilina + gentamicina
-El bebé no puede contarte lo que siente, y su respuesta es pobre. Por eso, una mamá que dice «lo noto raro, no quiere comer» es un signo de sepsis hasta que demuestres otra cosa. ~ «No quiere comer»: tomarlo en serio
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Sepsis", "Con factores de riesgo", "Antibióticos", "TORCH y sífilis", "Y 2 temas más"]]
+En la clase anterior vimos «Prematuridad». Ahora pasamos a otro tema: Infecciones del recién nacido. ~ Pediatría, semana 6
+Para ubicarnos, esto dice el cursillo. Enterocolitis necrotizante: es la urgencia vital digestiva más frecuente en el periodo neonatal.
+== Entenderlo a fondo | ["steps", ["Etiología", "Pruebas de laboratorio", "Enterocolitis necrotizante"]]
+Infecciones del recién nacido. Etiología: las infecciones transplacentarias intrauterinas de importancia para el feto o RN son la sífilis, la rubéola, la infección por citomegalovirus, la toxoplasmosis, el parvovirus B19 y la varicela.
+Las bacterias más frecuentes son los estreptococos del grupo B (EGB), Escherichia coli y Klebsiella.
+Infecciones del recién nacido. Pruebas de laboratorio: los cultivos y recuentos celulares se obtienen de la sangre y la orina.
+Se debe remitir LCR para tinción de Gram, cultivo, recuento celular con fórmula leucocitaria y determinación de la concentración de proteínas/glucosa.
+Enterocolitis necrotizante: el tratamiento consiste en medidas de soporte, interrupción de la alimentación, descompresión nasogástrica, administración de líquidos intravenosos, antibioterapia sistémica.
+La estrategia preventiva más eficaz para la ECN es la lactancia materna.
 == Sepsis | ["scale",[["bad","Temprana","antes de las 72 h: del parto"],["warn","Tardía","después de las 72 h: del ambiente"]]]
 Los signos son vagos: no come, está dormido, temperatura inestable. ~ Rechazo, letargo, temperatura inestable
 Bacterias: estreptococo del grupo B, E. coli y Listeria. ~ EGB, E. coli, Listeria
@@ -181,23 +180,21 @@ El tratamiento es penicilina G cristalina intravenosa, diez días. ~ Penicilina 
 Prematuro con panza hinchada y sangre en las heces. ~ Distensión + sangre en heces
 Aire en la pared del intestino, neumatosis, confirma. ~ Neumatosis intestinal: diagnóstica
 Si hay aire libre, se perforó: cirugía. ~ Neumoperitoneo: única indicación absoluta de cirugía
-== Caso | ["caso",["🌡️","Recién nacido de término, 20 horas. Bolsa rota 24 horas, madre con fiebre. No quiere comer y está hipotónico.","¿Esperás el hemograma?"]]
-Tiene síntomas. Con síntomas no se espera. ~ Sintomático: tratar ya
-Hemocultivo, punción lumbar si está estable, y ampicilina con gentamicina. ~ Hemocultivo ± PL → ampicilina + gentamicina
-Si pasa las setenta y dos horas y está internado, pensá en estafilococo: vancomicina. ~ Tardía: cubrir estafilococo
 == Por qué esos dos | ["scale",[["ok","Ampicilina","Listeria y estreptococo B"],["ok","Gentamicina","E. coli; hace sinergia"],["warn","Cefotaxima","pasa bien a la meninge"]]]
 Cada uno cubre algo. La cefalosporina no cubre Listeria, por eso la ampicilina siempre queda. ~ Listeria: solo ampicilina
 La ceftriaxona se evita: desplaza la bilirrubina. ~ Ceftriaxona: evitar en el recién nacido
 
 # 🟡 | Ictericia
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "¿Desde cuándo?", "Kramer", "Las dos del pecho", "Las que no son inocentes", "Y 3 temas más"]]
-La ictericia es el color amarillo de la piel por exceso de bilirrubina, que sale de los glóbulos rojos viejos. La mayoría de los recién nacidos se ponen un poco amarillos, y es normal. ~ Ictericia: piel amarilla por bilirrubina
-El desafío es reconocer a los que no son normales, porque la bilirrubina muy alta puede dañar el cerebro. La primera pregunta siempre es desde cuándo está amarillo.
-== Entenderlo a fondo | ["steps", ["Se rompen glóbulos rojos", "Sale bilirrubina", "El hígado la une al azúcar", "Se va por la materia fecal", "Si algo falla: amarillo"]]
-El recién nacido tiene muchos glóbulos rojos y viven menos, así que produce mucha bilirrubina. ~ Más producción
-Y su hígado todavía no tiene suficiente enzima para procesarla. Además, en el intestino, parte de la bilirrubina se vuelve a absorber si come poco. ~ Menos enzima + reabsorción intestinal
-La que daña es la indirecta, porque se disuelve en grasa y entra al cerebro. La directa no entra, pero avisa que la bilis no está saliendo, y eso siempre es enfermedad. ~ Indirecta: tóxica · Directa alta: siempre patológica
-La luz de la fototerapia cambia la forma de la bilirrubina en la piel, y así puede salir por la orina y la bilis sin pasar por el hígado. ~ Fototerapia: la hace eliminable
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "¿Desde cuándo?", "Kramer", "Las dos del pecho", "Las que no son inocentes", "Y 2 temas más"]]
+Ya vimos «Infecciones del recién nacido». El tema que sigue es Ictericia. ~ Pediatría, semana 6
+Para ubicarnos, esto dice el cursillo. Ictericia por leche materna: se caracteriza por aumentos significativos de los niveles de bilirrubina no conjugada después del séptimo día de vida, alcanzando concentraciones máximas durante la segunda o tercera semana de vida. ~ Lo tomaron en el examen ~ Conarem Sub 2024
+== Entenderlo a fondo | ["steps", ["Manifestaciones clínicas", "Ictericia fisiológica", "Atresia de vías biliares", "Tratamiento"]]
+Ictericia e hiperbilirrubinemia del RN. Manifestaciones clínicas: los neonatos con hiperbilirrubinemia grave pueden presentar letargia y mala alimentación, sin tratamiento pueden evolucionar a una encefalopatía bilirrubínica aguda.
+Ictericia fisiológica: la ictericia por bilirrubina indirecta empieza a verse al segundo o tercer día, con un pico de de 5-6 mg/dl entre el segundo y cuarto día, para disminuir entre el quinto y séptimo día. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+Se debe al aumento de la producción de bilirrubina por destrucción de hematíes fetales y a la limitación de su conjugación en el hígado neonatal inmaduro.
+Atresia de vías biliares: la ictericia que persiste >2 semanas o se asocia a heces acólicas y orina oscura sugiere atresia biliar. ~ Lo tomaron en el examen ~ Conarem 2021
+Ictericia e hiperbilirrubinemia del RN. Tratamiento: la fototerapia o la exanguinotransfusión siguen siendo las modalidades terapéuticas fundamentales de tratamiento.
+La fototerapia produce una reacción de fotoisomerización que convierte la bilirrubina no conjugada y tóxica en productos que se excretan por la bilis y el riñón sin conjugar.
 == ¿Desde cuándo? | ["time",[["Primeras 24 h","nunca fisiológica: hemólisis, sepsis"],["Día 2–7","fisiológica"],["Después del día 7","leche materna, hipotiroidismo"],["Más de 2 semanas","atresia biliar"]]]
 La fecha te da el diagnóstico. En las primeras veinticuatro horas, siempre es patológica. ~ <24 h: bilirrubina, grupo, Coombs, hemograma ~ Conarem 2023
 La fisiológica empieza al segundo o tercer día, con la directa menor a uno coma cinco. ~ Fisiológica: directa <1,5 mg/dl ~ Conarem Sub 2023
@@ -214,25 +211,21 @@ Ictericia larga, hernia umbilical, lengua grande y estreñimiento: hipotiroidism
 La indirecta entra al cerebro, casi siempre cuando pasa de veinte. ~ Indirecta >20 mg/dl: ganglios basales
 Se trata con fototerapia. Si falla, o hay signos neurológicos, exanguinotransfusión. ~ Fototerapia; si falla, exanguinotransfusión
 La fototerapia está prohibida en la porfiria. ~ Fototerapia: contraindicada en porfiria
-== Caso | ["caso",["🟡","Cinco horas de vida, amarillo hasta el ombligo. Mamá O positivo, primer embarazo.","¿Qué pedís?"]]
-Tiene cinco horas de vida y ya está amarillo: eso es siempre patológico.
-Bilirrubina total y directa, hemograma, grupo y Coombs. ~ Bilirrubinas, hemograma, grupo, Coombs ~ Conarem 2023
-Madre O y primer hijo: lo más probable es A B O. ~ Madre O, primer hijo: ABO
-Mientras esperás los resultados, ya empezás la fototerapia. ~ Fototerapia precoz
 == Por qué se ponen amarillos | ["steps",["Más glóbulos rojos y viven menos","Hígado con poca enzima","Intestino que la reabsorbe","Sube la indirecta"]]
 El recién nacido rompe muchos glóbulos rojos, y su hígado todavía es lento. ~ Más producción, menos conjugación
 Si come poco, no hace caca, y la bilirrubina vuelve a la sangre. ~ Poca ingesta: circulación enterohepática
-La fototerapia la cambia de forma, para que salga sin pasar por el hígado. ~ Luz azul: isómeros solubles
 
 # 🩸 | Hemólisis y policitemia
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Rh", "ABO", "Policitemia", "Un caso para pensar", "Rh y ABO"]]
-A veces la madre tiene anticuerpos contra los glóbulos rojos de su bebé. Esos anticuerpos cruzan la placenta y los rompen: es la enfermedad hemolítica, por Rh o por grupo. ~ Hemólisis: la sangre de la madre ataca la del bebé
-El bebé nace anémico y se pone amarillo enseguida. Después vemos el problema contrario, la policitemia, que es tener demasiados glóbulos rojos.
-== Entenderlo a fondo | ["steps", ["Madre Rh negativo", "Recibe sangre Rh positivo", "Fabrica anticuerpos", "Siguiente embarazo", "Cruzan y rompen glóbulos"]]
-En el primer embarazo con un bebé Rh positivo casi no pasa nada, porque las sangres se mezclan recién en el parto. La madre se sensibiliza ahí. ~ Primer hijo: sensibiliza
-En el siguiente ya tiene anticuerpos de memoria, que son I g G y cruzan la placenta. Rompen los glóbulos del bebé, y si es muy grave, el corazón le falla y se hincha: es la hidropesía. ~ Segundo hijo: hemólisis, hidropesía
-La inmunoglobulina anti D tapa los glóbulos del bebé que pasaron a la madre, antes de que sus defensas los vean. Por eso solo sirve para prevenir, y no si ya está sensibilizada. ~ Anti-D: solo previene
-En el grupo A B O es distinto. La madre O ya tiene esos anticuerpos desde siempre, así que puede afectar al primer hijo, pero suele ser más leve. ~ ABO: puede ser el primer hijo; más leve
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Rh", "ABO", "Policitemia", "Rh y ABO", "Una pregunta de examen"]]
+Dejamos atrás «Ictericia» y empezamos Hemólisis y policitemia. ~ Pediatría, semana 6
+Para ubicarnos, esto dice el cursillo. Enfermedad hemolítica del RN por incompatibilidad ABO: es la causa más frecuente de enfermedad hemolítica del RN, esta forma suele ser mucho más leve que la enfermedad por Rh.
+== Entenderlo a fondo | ["steps", ["Patogenia", "Datos de laboratorio", "Enfermedad hemolítica del RN por incompatibilidad ABO"]]
+Enfermedad hemolítica del recién nacido. Patogenia: una vez que la sensibilización se produce, dosis menores del antígeno pueden provocar un incremento del título de anticuerpos IgG, que atraviesan la placenta y provocan las manifestaciones hemolíticas.
+No suele presentarse en la primera gestación, porque el paso de sangre fetal Rh (+) a la madre Rh (-) suele tener lugar cerca del momento del parto y es demasiado tarde para que ocurra la sensibilización y transmisión de anticuerpos al feto. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+Datos de laboratorio: la prueba de Coombs directa es positiva y hay anemia. ~ La prueba de Coombs directa es positiva
+El contenido de bilirrubina indirecta aumenta con rapidez a niveles elevados en las primeras 6-12 h de vida.
+Enfermedad hemolítica del RN por incompatibilidad ABO: la mayoría de los casos de incompatibilidad ABO son leves y la ictericia es la única manifestación clínica.
+La fototerapia puede reducir de forma eficaz la concentración de bilirrubina sérica.
 == Rh | ["steps",["Madre Rh negativo, bebé Rh positivo","Se sensibiliza en el parto","El siguiente bebé sufre la hemólisis","Se previene con anti-D"]]
 El primer bebé casi siempre se salva, porque la madre recién se sensibiliza en el parto. ~ No suele afectar al primer embarazo ~ Conarem Sub 2026
 La anti D va antes de las setenta y dos horas: parto, aborto, ectópico o amniocentesis. ~ Anti-D: dentro de las 72 h
@@ -243,23 +236,24 @@ La más frecuente es la A B O: madre O, bebé A o B. Es más suave. ~ ABO: más 
 Demasiados glóbulos rojos: hematocrito de sesenta y cinco o más. ~ Hto ≥65 % o Hb ≥22
 La sangre se espesa, y da hipoglucemia, ictericia y plaquetas bajas. ~ Hiperviscosidad, hipoglucemia, trombocitopenia
 Con síntomas y más de setenta, exanguinotransfusión parcial. ~ Hto ≥70–75 % con síntomas: exanguino parcial
-== Caso | ["caso",["🤰","Mujer O negativo, 28 semanas, Coombs indirecto negativo. Marido positivo.","¿Qué hacés?"]]
-Todavía no está sensibilizada, y eso hay que cuidar.
-Anti D a las veintiocho semanas, y otra después del parto si el bebé es positivo. ~ Anti-D: 28 semanas y <72 h del parto
-Si el Coombs ya fuera positivo, la anti D no sirve: se controla la anemia del bebé con Doppler. ~ Coombs +: ya sensibilizada; Doppler cerebral media
 == Rh y ABO | ["scale",[["bad","Rh","desde el segundo hijo, puede dar hidrops"],["ok","ABO","desde el primero, leve, casi solo ictericia"]]]
 En A B O la madre ya tiene los anticuerpos de antes. Por eso puede tocar al primero. ~ ABO: puede afectar al primer hijo
 En Rh los fabrica recién después del primer contacto. ~ Rh: necesita sensibilización previa
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2026.", "La enfermedad hemolítica del RN por incompatibilidad Rh:"]]
+La respuesta es: No suele presentarse en la primera gestación. ~ No suele presentarse en la primera gestación ~ Conarem 2026
+El cursillo lo explica así. No suele presentarse en la primera gestación, porque el paso de sangre fetal Rh (+) a la madre Rh (-) suele tener lugar cerca del momento del parto y es demasiado tarde para que ocurra la sensibilización y transmisión de anticuerpos al feto.
 
 # 🚨 | Reanimación
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "El minuto de oro", "Ventilar", "MR SOPA", "Menos de 60", "Y 3 temas más"]]
-Uno de cada diez recién nacidos necesita ayuda para empezar a respirar, y muy pocos necesitan algo más que eso. A diferencia del adulto, el problema casi nunca es el corazón: es que no entra aire. ~ Lo que salva al recién nacido es VENTILAR
-Por eso toda la reanimación gira alrededor de ventilar bien. Vemos los pasos en orden, con los tiempos.
-== Entenderlo a fondo | ["steps", ["Líquido en los pulmones", "La primera respiración los llena de aire", "Se abren sus vasos", "El corazón mejora solo"]]
-Dentro de la panza, los pulmones están llenos de líquido, y la sangre casi no pasa por ellos. ~ Feto: pulmón sin circulación
-Con las primeras respiraciones entra aire, se abren los vasos del pulmón, y todo el circuito cambia. Si no respira, ese cambio no ocurre. ~ El aire abre los vasos del pulmón
-El corazón del bebé está lento porque le falta oxígeno, no porque esté enfermo. Si lo ventilás bien, el pulso sube solo. Es el mejor signo de que lo estás haciendo bien. ~ Mejor signo: sube la frecuencia cardíaca
-Por eso, antes de pasar a los masajes, hay que asegurarse de que el pecho se mueve con cada ventilación. Si no se mueve, se corrige la técnica primero. ~ Sin ventilación eficaz no sirve el masaje
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El minuto de oro", "Ventilar", "MR SOPA", "Y 3 temas más", "Una pregunta de examen"]]
+En la clase anterior vimos «Hemólisis y policitemia». Ahora pasamos a otro tema: Reanimación. ~ Pediatría, semana 6
+Para ubicarnos, esto dice el cursillo. Reanimación neonatal: después del nacimiento hay que secar, calentar y estimular a todos los neonatos a término.
+== Entenderlo a fondo | ["steps", ["Reanimación neonatal", "Meconio", "Dificultad respiratoria"]]
+Reanimación neonatal: si la frecuencia cardiaca sigue siendo menor de 60 lpm después de 60 s de VPP con medidas correctivas, se debe intubar al neonato.
+Una vez que el niño está intubado, si la frecuencia cardiaca se mantiene por debajo de 60 lpm, se deberían iniciar compresiones torácicas con ventilación continuada y FiO2 al 100%.
+Meconio: anteriormente la presencia de líquido amniótico teñido de meconio en un neonato no vigoroso requería intubación traqueal para intentar aspirar el meconio, las recomendaciones actuales ya no respaldan esta práctica.
+Si un neonato nace a través de un líquido amniótico teñido de meconio, no importa si está vigoroso o no, se le deberían aplicar las mismas medidas de reanimación básica que a cualquier otro neonato. ~ Lo tomaron en el examen ~ Conarem 2021
+Dificultad respiratoria: un neonato con hernia diafragmática conocida debería ser intubado de inmediato y se debería colocar una sonda nasogástrica para evitar la distensión intestinal.
+Está indicado realizar la evacuación urgente de un neumotórax o de un derrame pleural sin confirmación radiológica en un neonato que no responda a las medidas de reanimación y que tenga ruidos respiratorios asimétricos, bradicardia y cianosis.
 == El minuto de oro | ["steps",["Calor, secar, estimular, posición de olfateo","Aspirar solo si hay secreciones","Evaluar respiración y frecuencia","Ventilar antes de los 60 segundos"]]
 Tenés sesenta segundos para los pasos iniciales y para empezar a ventilar. ~ Minuto de oro: 60 s ~ Conarem Sub 2026
 Para estimular: golpecitos en las plantas, o frotar la espalda. Nunca sacudir. ~ Plantas de los pies o espalda ~ Conarem 2023 y Sub 2024
@@ -274,24 +268,23 @@ Si no responde, adrenalina por la vena umbilical. ~ Adrenalina: vena umbilical, 
 == Casos especiales | ["cards",[["💩","Meconio: igual que a todos"],["🫁","Hernia diafragmática: intubar ya"],["🎗️","Gastrosquisis: sin membrana"],["🎈","Onfalocele: con membrana"]]]
 Con meconio, ya no se intuba para aspirar. Se hace lo mismo que con todos. ~ Meconio: pasos iniciales iguales ~ Conarem 2021
 En la hernia diafragmática no uses máscara: intubá de una vez. ~ Hernia diafragmática: intubar y sonda gástrica
-== Caso | ["caso",["🚨","Recién nacido de término, con meconio. No llora, flácido, FC 80.","¿Aspirás la tráquea?"]]
-No. Eso ya no se hace de rutina.
-Calor, posición, secar y estimular. Si sigue así, presión positiva antes del minuto. ~ Pasos iniciales → VPP antes de 60 s
-Lo que sube el pulso es que entre aire. El corazón está bien, le falta oxígeno. ~ Lo clave es ventilar
-Mirás el tórax: si no se mueve, corregís con MR SOPA. ~ Si el tórax no se mueve: MR SOPA
 == Los números | ["cards",[["40–60","ventilaciones por minuto"],["3:1","compresión y ventilación"],["90 + 30","por minuto"],["0,01–0,03","mg/kg adrenalina IV"]]]
 Tres compresiones, una ventilación. En total, ciento veinte eventos por minuto. ~ 90 compresiones + 30 ventilaciones
 Adrenalina, solo después de ventilar y comprimir bien. ~ Adrenalina: después de 60 s de compresiones
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2012.", "En el proceso de reanimación neonatal indique cuando iniciará ventilación con presión positiva mediante ambú y mascarilla:"]]
+La respuesta es: Cuando no respira y la frecuencia cardíaca es < a 100/min. ~ Cuando no respira y la frecuencia cardíaca es < a 100/min ~ Conarem 2012
+El cursillo lo explica así. Si el niño no respira o su frecuencia cardiaca es <100 lpm se instaurará una ventilación con presión positiva (VPP) mediante un dispositivo de bolsa-mascarilla bien adaptada.
 
 # 🍬 | Azúcar, calcio y magnesio
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Hipoglucemia", "Qué hacer", "Calcio y magnesio", "Un caso para pensar", "Qué más mirar"]]
-Dentro de la panza, el bebé recibe azúcar y calcio todo el tiempo por la placenta. Al cortar el cordón, eso se termina de golpe, y tiene que mantenerlos solo. ~ Al cortar el cordón se corta el azúcar
-Algunos no lo logran: el prematuro, el chico, y sobre todo el hijo de madre diabética. Vemos cómo se detecta y qué se hace.
-== Entenderlo a fondo | ["steps", ["La madre tiene azúcar alta", "Pasa al bebé", "El bebé fabrica mucha insulina", "Se corta el cordón", "Cae el azúcar"]]
-El cerebro del recién nacido vive de glucosa, y es muy grande en relación con el cuerpo. Por eso gasta mucho, y tiene poca reserva. ~ Alto consumo, poca reserva
-En las primeras horas es normal que baje un poco. El cuerpo responde sacando azúcar del hígado y usando grasa. ~ Baja fisiológica: primeras horas
-El hijo de madre diabética no puede hacer eso, porque su insulina alta lo bloquea. El prematuro y el chico para la edad tampoco, porque no guardaron reservas. ~ Hijo de diabética: hiperinsulinismo · Chico: sin reservas
-Con el calcio pasa parecido. La placenta se lo daba, y sus paratiroides tardan un par de días en ponerse a trabajar. ~ Calcio: paratiroides lentas
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Hipoglucemia", "Qué hacer", "Calcio y magnesio", "Qué más mirar", "Una pregunta de examen"]]
+Ya vimos «Reanimación». El tema que sigue es Azúcar, calcio y magnesio. ~ Pediatría, semana 6
+== Entenderlo a fondo | ["steps", ["Tratamiento", ")", "Tratamiento de hipoglucemia en RN de madre diabética"]]
+Trastornos metabólicos. Tratamiento: Si un RN presenta síntomas que posiblemente se deban a hipoglucemia, según lo determinado mediante tira reactiva, se debe enviar una muestra de sangre al laboratorio, solicitando dosaje de glucosa plasmática e iniciar inmediatamente el tratamiento.
+): NO se recomienda el uso de suero glucosado por vía oral ni por SOG, porque puede producir intolerancia digestiva y aumento de liberación de insulina, pudiendo presentar el RN hipoglicemia de rebote al cabo de 1 a 2 horas.
+Los lactantes con hipoglucemia sintomática poseen un peor pronóstico para lograr un desarrollo intelectual normal que los lactantes asintomáticos.
+Trastornos metabólicos. Tratamiento de hipoglucemia en RN de madre diabética: el tratamiento estaría indicado si la glucosa plasmática fuese <47 mg/dl.
+La alimentación es la medida terapéutica inicial para la hipoglucemia asintomática.
+Si presentan cifras de glucemia por debajo de dichos límites, se les debe administrar un pequeño bolo de 200 mg/kg o 2 ml/kg de glucosa al 10%. ~ Lo tomaron en el examen ~ Conarem 2022
 == Hipoglucemia | ["cards",[["🤰","Hijo de madre diabética"],["🤲","Temblor, apatía, cianosis"],["⚡","Convulsiones"]]]
 El hijo de madre diabética viene con mucha insulina, y al cortar el cordón se queda sin azúcar. ~ Hiperinsulinismo transitorio
 Bebé grande, con temblor o convulsión: glucemia ya. ~ Grande + convulsión: glucemia ~ Conarem 2023
@@ -303,11 +296,10 @@ Después va la infusión. Ojo: el cursillo escribe seis a ocho miligramos por ki
 == Calcio y magnesio | ["ecg","loca"]
 El calcio bajo da irritabilidad y convulsiones, con el Q T largo. ~ Hipocalcemia: QT largo, convulsiones
 El magnesio bajo es del hijo de madre diabética, y suele venir con el calcio bajo. ~ Hipomagnesemia: madre diabética
-== Caso | ["caso",["🍬","Hijo de madre diabética, 4.300 gramos, 1 hora de vida. Tiembla y tuvo una convulsión. Glucemia 22.","¿Pecho o vena?"]]
-Como está convulsionando, no se le da nada por boca: la glucosa va por la vena.
-Dos mililitros por kilo de glucosa al diez. Son unos ocho o nueve mililitros. ~ 4,3 kg × 2 ml = 8,6 ml de D10
-Y enseguida la infusión, porque si no, rebota. ~ Bolo + infusión continua
-Si estuviera asintomático, pecho y control en treinta minutos. ~ Sin síntomas: pecho y control
 == Qué más mirar | ["cards",[["🫀","Corazón grueso"],["🩸","Policitemia"],["🟡","Ictericia"],["🦴","Calcio y magnesio"],["🫁","Membrana hialina"]]]
 El hijo de madre diabética tiene más de un problema. Si tiembla con glucosa normal, pedí calcio y magnesio. ~ Tiembla con glucosa normal: Ca y Mg
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2013.", "Luego de una convulsión por hipoglucemia, son factores de peor pronóstico para un desarrollo neurológico normal:"]]
+La respuesta es: Hijo de madre diabética. ~ Hijo de madre diabética ~ Conarem 2013
+El cursillo lo explica así. Tratamiento de hipoglucemia en RN de madre diabética: el tratamiento estaría indicado si la glucosa plasmática fuese <47 mg/dl.
 Con esto cerramos la semana seis. ¡Muy bien, doc!
+

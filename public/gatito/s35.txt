@@ -18,14 +18,15 @@ Se saca todo lo que se pueda, para que la quimio funcione. ~ Citorreducción ~ C
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🔬 | Lesiones antes del cáncer
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "El virus", "Los grados", "La colposcopía", "Y 2 temas más", "Un caso para pensar"]]
-El cáncer de cuello del útero lo causa el virus del papiloma, y tarda muchos años en aparecer. Antes pasa por lesiones que todavía no son cáncer y que se curan. ~ El cáncer de cuello avisa años antes
-Por eso es uno de los pocos cánceres que se puede evitar. Vemos cómo el virus daña la célula, cómo se clasifican esas lesiones, y qué se hace con cada resultado.
-== Entenderlo a fondo | ["steps", ["Virus en la zona de transformación", "Apaga los frenos de la célula", "Lesión leve: se va", "Lesión alta: persiste", "Años: cáncer"]]
-En el cuello hay una zona donde la mucosa de adentro se transforma en la de afuera. Ahí las células se dividen mucho, y es donde entra el virus. ~ Zona de transformación
-El virus fabrica dos proteínas que apagan los frenos de la célula, el P cincuenta y tres y el R B. ~ E6: p53 · E7: Rb
-El Papanicolaou es un colador: dice quién necesita más estudio. La colposcopia mira, y la biopsia confirma. Nunca se trata un cáncer por un Papanicolaou solo. ~ Tamizar → mirar → confirmar
-El cigarrillo ayuda a que el virus se quede. Dejar de fumar forma parte del tratamiento. ~ Tabaco: persistencia del VPH
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El virus", "Los grados", "La colposcopía", "Tratar", "Vulva"]]
+Empezamos la semana con este tema: Lesiones antes del cáncer. Primero te cuento de qué se trata, y después vamos paso a paso. ~ Ginecología y Obstetricia, semana 35
+Para ubicarnos, esto dice el cursillo. Lesiones preinvasivas del tracto anogenital inferior: el término neoplasia intraepitelial se refiere a lesiones epiteliales epidermoides que son precursoras potenciales del cáncer invasivo.
+== Entenderlo a fondo | ["steps", ["Lesiones preinvasivas del tracto anogenital inferior", "Virus del papiloma humano", "CIN 3"]]
+Lesiones preinvasivas del tracto anogenital inferior: con la neoplasia intraepitelial cervical (CIN), las células anormales se limitan sólo al tercio inferior del epitelio escamoso y se denominan displasia leve o CIN 1.
+Las que se extienden hasta el tercio medio configuran la displasia moderada o CIN 2; en el tercio superior, displasia grave o CIN 3, y la afectación de espesor completo, carcinoma in situ (CIS).
+Virus del papiloma humano: el VPH causa casi todos los cánceres cervicales y alrededor de 90% de los cánceres anales, 70% de los vaginales y 40% de los cánceres de la vulva.
+El VPH infecta sobre todo células epiteliales escamosas o metaplásicas humanas.
+CIN 3: regresión 32%, persistencia <56%, progresión a invasión >12%.
 == El virus | ["steps",["Se contagia por contacto","90 % se va en 2 años","16 o 18 que se queda","CIN 2–3","10–15 años: cáncer"]]
 El virus se contagia por el contacto directo, piel con piel. ~ Contacto directo ~ Conarem Sub 2023
 La mayoría de las mujeres lo elimina sola. ~ 90 % aclara en 2 años
@@ -43,21 +44,17 @@ El cono profundo puede acortar el cuello, y dar partos prematuros. ~ Cono: riesg
 Después del tratamiento, los controles siguen durante veinticinco años. ~ Seguimiento: 25 años
 == Vulva | ["scale",[["warn","Tipo usual","joven, virus, varias"],["bad","Diferenciado","mayor, liquen, una: peor"]]]
 La lesión de tipo usual se ve como verrugas, y aparece en mujeres jóvenes. ~ VIN usual: jóvenes ~ Conarem 2020
-== Caso | ["caso",["🤰","Embarazada de 14 semanas. Papanicolaou de alto grado. Colposcopía: blanca densa, sin vasos atípicos. Biopsia: CIN 3.","¿Cono?"]]
-Como no hay invasión, se puede esperar a que termine el embarazo. ~ CIN 3 en embarazo: diferir
-No se le hace raspado del canal del cuello, porque está embarazada. ~ Legrado endocervical: contraindicado
-Colposcopía cada trimestre, y otra a las seis semanas del parto. ~ Control c/12 sem + 6 sem posparto
-Solo se hace cono si se sospecha que invade. ~ Cono: solo si sospecha invasión
 
 # 🌷 | Cáncer de cuello
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cómo se ve", "FIGO", "Tratar", "Un caso para pensar"]]
-Cuando la lesión atraviesa la membrana y se mete en el tejido, ya es un cáncer. El síntoma típico es el sangrado después de las relaciones. ~ Cáncer de cuello: la etapa decide
-Todo el tratamiento depende de hasta dónde llegó. Si está en el cuello, se puede operar. Si salió de ahí, se trata con radioterapia y quimioterapia. Vemos dónde está ese límite.
-== Entenderlo a fondo | ["steps", ["Rompe la membrana", "Crece en el cuello", "Va al parametrio", "Tapa el uréter", "Ganglios"]]
-El cuello tiene los uréteres al lado. Cuando el tumor avanza hacia los costados los tapa, y la mujer puede llegar con el riñón fallando sin saber por qué. ~ Parametrio: uréteres
-Si está solo en el cuello, operar o dar radio curan igual. En la joven se prefiere operar, para conservar los ovarios. ~ Temprano: cirugía = radioterapia
-No se hacen las dos si se puede evitar, porque se suman los daños. Por eso se estadifica bien antes. ~ Evitar cirugía + radio
-En una lesión muy chica, a una mujer que quiere hijos se le puede sacar solo el cuello, y conservar el útero. ~ Conización o traquelectomía
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cómo se ve", "FIGO", "Tratar", "Una pregunta de examen"]]
+Dejamos atrás «Lesiones antes del cáncer» y empezamos Cáncer de cuello. ~ Ginecología y Obstetricia, semana 35
+Para ubicarnos, esto dice el cursillo. Cáncer cervicouterino: es la enfermedad ginecológica neoplásica más común en todo el mundo.
+== Entenderlo a fondo | ["steps", ["Cáncer cervicouterino", "Histerectomía tipo 1, histerectomía extrafascial o histerect"]]
+Cáncer cervicouterino: en la mayor parte de los casos es provocada por infecciones por el VPH. La mayor parte de los cánceres en etapa inicial son asintomáticos. ~ En la mayor parte de los casos es provocada por infecciones por el VPH
+La enfermedad en etapa temprana se erradica de manera efectiva a través de cirugía.
+Histerectomía tipo 1, histerectomía extrafascial o histerectomía simple: se retiran el útero y el cuello uterino, pero no requiere escisión del parametrio o del paracolpos.
+Los vasos uterinos se ligan a nivel istmo uterino. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+Es apropiada en casos de patologías ginecológicas benignas, enfermedad preinvasiva del cuello uterino y cáncer cervicouterino en etapa IA1.
 == Cómo se ve | ["cards",[["🩸","Sangra después de relaciones"],["💧","Flujo feo"],["🦵","Pierna hinchada, espalda, riñón: avanzado"]]]
 Sangrado con las relaciones: mirá el cuello. ~ Sangrado poscoital
 Epidermoide, el más común. Es de mujeres más jóvenes. ~ Edad más joven ~ FCM-UNA 2023
@@ -75,21 +72,20 @@ Si ya llegó al parametrio, no se opera: se trata con radioterapia y quimioterap
 Radical: los vasos se ligan en su origen. Simple: en el istmo. ~ Tipo III: origen · Simple: istmo ~ Conarem 2025 y Sub 2026
 Quiere hijos y es chico: se saca solo el cuello. ~ Traquelectomía radical
 Dos B: cuarenta y cuatro por ciento a cinco años, en el examen. ~ IIB: 44 % ~ Conarem 2025
-== Caso | ["caso",["🫘","Mujer de 45 años. Sangrado, tumor hasta la pared. Creatinina 7, los dos riñones dilatados, potasio 6,4.","¿Radioterapia mañana?"]]
-El tumor le está tapando los uréteres, y eso ya lo hace un estadio tres B. ~ Hidronefrosis: IIIB
-Primero el potasio, y destapar el riñón. ~ Corregir K + nefrostomía
-Con el riñón dañado no puede recibir cisplatino. ~ Cisplatino: requiere función renal
-Si sangra mucho: taponar, y radio de urgencia. ~ Sangrado: taponamiento + radioterapia hemostática
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "En la histerectomía simple, los vasos uterinos se ligan en:"]]
+La respuesta es: El istmo uterino. ~ El istmo uterino ~ Cursillo de Apo
+El cursillo lo explica así. Los vasos uterinos se ligan a nivel istmo uterino.
 
 # 🌿 | Vulva y vagina
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Vulva", "Tratar", "Paget y otros", "Vagina", "Un caso para pensar"]]
-El cáncer de vulva es poco frecuente, y le da sobre todo a mujeres mayores que se rascan hace años. Se puede ver y tocar, y aun así se diagnostica tarde porque nadie la examina. ~ Vulva y vagina: raros, pero se ven a simple vista
-Vemos cómo se trata, otras lesiones de la vulva, y el cáncer de vagina, que la mayoría de las veces viene de otro lado.
-== Entenderlo a fondo | ["steps", ["Años de picazón", "Piel dañada", "Lesión precursora", "Úlcera o bulto", "Ganglios de la ingle"]]
-Hay dos caminos. En las jóvenes, por el virus del papiloma. En las mayores, por un liquen escleroso de muchos años. ~ VPH en jóvenes · Liquen en mayores
-El promedio de demora es de más de un año, entre que ella consulta y alguien toma la biopsia. Mucho tiempo con cremas, y sin mirar. ~ Lesión que no cura: biopsia
-El estado de los ganglios es lo que más pesa en el pronóstico. Por eso se busca el ganglio centinela, y se evita vaciar toda la ingle. ~ Ganglio centinela
-En una mujer que tuvo cáncer de cuello, un tumor en la vagina suele ser el mismo que volvió. ~ Vagina: la mayoría es metástasis
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Vulva", "Tratar", "Paget y otros", "Vagina", "Una pregunta de examen"]]
+En la clase anterior vimos «Cáncer de cuello». Ahora pasamos a otro tema: Vulva y vagina. ~ Ginecología y Obstetricia, semana 35
+== Entenderlo a fondo | ["steps", ["Cáncer vulvar", "Sarcoma vulvar", "Enfermedad de Paget de la vulva"]]
+Cáncer vulvar: muchas de las neoplasias en la vulva se diagnostican en etapa temprana.
+Las pacientes con infección por HIV explican la mayor parte de la incidencia aumentada de VIN de alto grado y carcinoma vulvar invasivo que se nota en mujeres más jóvenes.
+Sarcoma vulvar: es raro, el tipo histológico más frecuente es el leiomiosarcoma.
+Por lo general aparecen como masas aisladas en los labios mayores, el clítoris o la glándula de Bartholin.
+Las metástasis hematógenas son la ruta más frecuente de diseminación del tumor.
+Enfermedad de Paget de la vulva: aparece como un área eccematoide, roja y con rezumamiento.
 == Vulva | ["scale",[["warn","Joven","papiloma"],["warn","Mayor","liquen escleroso"],["bad","Pica años","y nadie miró"]]]
 Mayor que se rasca hace años: mirala y biopsiá. ~ Prurito crónico: biopsia
 Suele nacer en la línea de Hart, donde la piel se junta con la mucosa. ~ Línea de Hart ~ Conarem 2023
@@ -107,20 +103,20 @@ Lo más común es que venga de otro lado, del cuello. ~ Vaginal: más común sec
 El cáncer que nace en la propia vagina suele ser epidermoide. ~ Epidermoide ~ Conarem Sub 2023
 Si llega a la pared de la pelvis, es un estadio tres. ~ III: pared pélvica ~ Conarem Sub 2025
 En la niña, rabdomiosarcoma. En la adulta, leiomiosarcoma. ~ 📝 Nota: Conarem 2020 marcó ambos en dos versiones; depende de la edad
-== Caso | ["caso",["🍇","Nena de 3 años. Sangra, y asoman por la vagina unas bolitas como uvas.","¿Cuerpo extraño?"]]
-Es lo que hay que descartar primero, pero esto se ve. ~ Niña con sangrado: examinar bajo anestesia
-Parece un racimo de uvas y es una nena: es un sarcoma botrioide. ~ Rabdomiosarcoma botrioide
-Se hace la biopsia, se empieza con quimio, y después una cirugía que conserve lo más posible. ~ Quimioterapia → cirugía conservadora
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "La enfermedad de Paget de la vulva se caracteriza por:"]]
+La respuesta es: Se acompaña de adenocarcinoma de vulva en 10 a 20%. ~ Se acompaña de adenocarcinoma de vulva en 10 a 20% ~ Cursillo de Apo
+El cursillo lo explica así. Se acompaña de enfermedad de Paget invasora o adenocarcinoma de vulva en 10-20% de los casos.
 
 # 🧱 | Endometrio
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "El riesgo", "Los dos tipos", "Diagnóstico y etapa", "Un caso para pensar"]]
-El endometrio es la capa interna del útero. El estrógeno lo hace crecer, y la progesterona lo frena. Si hay estrógeno solo, durante años, crece de más y puede volverse cáncer. ~ Endometrio: sangrado después de la menopausia
-La ventaja es que avisa temprano: una mujer que sangra después de la menopausia tiene que estudiarse siempre.
-== Entenderlo a fondo | ["steps", ["Estrógeno solo", "El endometrio crece", "Hiperplasia", "Con atipia", "Cáncer"]]
-La progesterona es la que ordena al endometrio y lo hace descamar. Sin ovulación no hay progesterona, y crece sin parar. ~ Progesterona: el freno
-Por eso el riesgo aumenta con la obesidad, el ovario poliquístico, y el estrógeno sin progesterona. Y baja con los anticonceptivos. ~ Obesidad, SOP, estrógeno solo
-Ocho de cada diez se encuentran cuando todavía está en el útero, porque sangra pronto. Es de los de mejor pronóstico. ~ 80 %: estadio I
-Si en la ecografía el endometrio mide cuatro milímetros o menos, un cáncer es muy poco probable. Pero si vuelve a sangrar, se biopsia igual. ~ ≤4 mm: baja probabilidad; si repite, biopsia
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El riesgo", "Los dos tipos", "Diagnóstico y etapa", "Una pregunta de examen"]]
+Ya vimos «Vulva y vagina». El tema que sigue es Endometrio. ~ Ginecología y Obstetricia, semana 35
+Para ubicarnos, esto dice el cursillo. Cáncer endometrial: el cáncer endometrial es la neoplasia ginecológica más frecuente (en EEUU) y entre los factores de riesgo se encuentran la obesidad y la edad avanzada. ~ Lo tomaron en el examen ~ Conarem 2020
+== Entenderlo a fondo | ["steps", ["Cáncer endometrial", "Hiperplasia endometrial", "Carcinoma endometrial tipo II"]]
+Cáncer endometrial: la obesidad es la causa más frecuente de sobreproducción endógena de estrógenos, el tratamiento estrogénico oposición es el siguiente factor causal potencial en importancia.
+Las mujeres con SOP carecen de ovulación, por lo que tienen mayor riesgo de padecer cáncer endometrial.
+Hiperplasia endometrial: el tratamiento hormonal es otra opción y consiste en progestinas orales o inyectables, o el dispositivo intrauterino con progestina.
+La histerectomía es el tratamiento preferible para mujeres con hiperplasia endometrial atípica porque el riesgo de progresión al cáncer se aproxima a 29%. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+Carcinoma endometrial tipo II: estrógeno a largo plazo ausente, posmenopáusico, hiperplasia ausente, raza negra, grado/malignidad alto, invasión miometrial profunda, subtipos específicos son el seroso y el de células claras, comportamiento agresivo. ~ Lo tomaron en el examen ~ Conarem 2021; Conarem Sub 2026
 == El riesgo | ["steps",["Grasa fabrica estrógeno","No ovula: sin progesterona","Crece sin freno","Hiperplasia","Atipia: 29 %"]]
 El riesgo principal es recibir estrógeno durante años sin progesterona que lo frene. ~ Estrógeno sin oposición
 La obesidad aumenta el riesgo, porque la grasa fabrica estrógeno. ~ Obesidad ~ Conarem 2020
@@ -137,21 +133,19 @@ C A ciento veinticinco, el único marcador útil. ~ CA-125 ~ Conarem Sub 2024
 Cuanto más entra en el músculo, más viaja. ~ Invasión miometrial profunda
 Se opera casi siempre: útero, trompas y ovarios. ~ Histerectomía + anexectomía bilateral
 Si vuelve, lo que importa es dónde. ~ Recaída: el sitio ~ Conarem Sub 2024
-== Caso | ["caso",["👩‍🍼","Mujer de 31 años, poliquística, IMC 38, quiere hijos. Biopsia: endometrioide grado 1. Resonancia sin invasión.","¿Hay que sacarle el útero?"]]
-Hay una opción para cuidadas elegidas: progestágeno. ~ Conservador: G1, sin invasión
-D I U hormonal o megestrol, bajar de peso, y biopsia cada tres meses. ~ DIU-LNG + biopsia c/3 meses
-Como es joven, hay que buscar un síndrome de Lynch. ~ Tamizar Lynch
-Cuando ya tenga sus hijos, conviene sacarle el útero. ~ Completada paridad: histerectomía
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "El uso de anticonceptivo oral combinado durante un periodo mínimo de un año, confiere una reducción del riesgo de cáncer de endometrio debido a:"]]
+La respuesta es: El efecto quimiopreventivo del progestágeno sobre el endometrio. ~ El efecto quimiopreventivo del progestágeno sobre el endometrio ~ Cursillo de Apo
+El cursillo lo explica así. Lo más probable es que se deba a un efecto quimiopreventivo del componente progestágeno en el endometrio.
 
 # 🥚 | Ovario epitelial
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por qué no se detecta", "Riesgo", "Tratar", "Un caso para pensar"]]
-El cáncer de ovario es el que más muertes causa entre los ginecológicos. El ovario está suelto en el abdomen, y el tumor crece sin molestar hasta que ya se extendió. ~ Ovario: el que más mata, porque se detecta tarde
-Los síntomas son vagos, como hinchazón o llenarse rápido al comer. Vemos por qué no sirve buscarlo en todas, quién tiene más riesgo, y cómo se opera.
-== Entenderlo a fondo | ["steps", ["Nace en la trompa o el ovario", "Se sueltan células", "Flotan en el abdomen", "Se pegan al epiplón", "Líquido y panza grande"]]
-El ovario está suelto en la cavidad. El tumor no necesita vasos para viajar: las células caen y se siembran. Por eso se extiende tan rápido. ~ Diseminación peritoneal
-Los síntomas son vagos: hinchazón, se llena rápido, orina seguido. Si son nuevos y casi diarios en una mujer mayor, hay que hacerle una ecografía. ~ Síntomas nuevos >12 días al mes: ecografía
-El objetivo de la cirugía es no dejar ni un nódulo visible. Eso cambia la supervivencia más que cualquier quimio. ~ Citorreducción completa
-A toda paciente con este cáncer se le estudia el BRCA, porque cambia su tratamiento y puede salvar a sus hermanas y a sus hijas. ~ BRCA a todas
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por qué no se detecta", "Riesgo", "Tratar", "Una pregunta de examen"]]
+Dejamos atrás «Endometrio» y empezamos Ovario epitelial. ~ Ginecología y Obstetricia, semana 35
+== Entenderlo a fondo | ["steps", ["Cáncer ovárico epitelial", "Cáncer mamario y ovárico hereditario", "Pronóstico"]]
+Cáncer ovárico epitelial: en Estados Unidos el cáncer ovárico causa más muertes que otra enfermedad maligna ginecológica.
+Los carcinomas ováricos epiteliales representan 90% de los casos, incluidos los tumores más indolentes con potencial maligno más indolente (limítrofes).
+Cáncer mamario y ovárico hereditario: alrededor de 75% de los cánceres de ovario hereditarios se producen por mutaciones de la línea germinal en los genes BRCA1, BRCA2 u otros genes de deficiencia de recombinación homóloga.
+Las mutaciones de los genes BRCA1 y BRCA2 conducen a una disfunción de las proteínas BRCA1 y BRCA2, lo que da por resultado inestabilidad genética y además sujeta a las células a un riesgo más alto de transformación maligna.
+Cáncer ovárico epitelial. Pronóstico: las portadoras de mutaciones de BRCA tienen mejor pronóstico; sin embargo, incluso con factores pronósticos favorables, la mayoría de las pacientes finalmente presentará recaída.
 == Por qué no se detecta | ["cards",[["🤰","Panza hinchada"],["🍽️","Se llena rápido"],["🚽","Orina seguido"],["📅","Todos los días, hace poco"]]]
 Hinchazón nueva todos los días en una mayor de cincuenta: ecografía. ~ Distensión nueva persistente: ecografía
 Tres de cada cuatro mujeres se diagnostican cuando ya está avanzado. ~ 75 %: estadio III–IV
@@ -165,54 +159,44 @@ Con B R C A uno, sacar ovarios entre treinta y cinco y cuarenta. ~ BRCA1: salpin
 Que no quede nada que se vea. ~ Citorreducción completa ~ Conarem 2025
 Sin líquido en la panza es mejor pronóstico. ~ Sin ascitis: favorable ~ Conarem Sub 2026
 El tumor de tipo hipercalcémico aparece en jóvenes, y es muy agresivo. ~ Microcítico hipercalcémico: letal ~ Conarem Sub 2023
-== Caso | ["caso",["💧","Mujer de 63 años. Ascitis, ovario sólido, CA-125 de 1.200, nódulos en todo el epiplón. Albúmina 2,3, casi no camina.","¿Cirugía grande ya?"]]
-Está débil, y no se va a poder sacar todo. ~ Mal estado + irresecable
-Biopsia del epiplón, y tres ciclos de quimio primero. ~ Neoadyuvancia × 3 ciclos
-Después se opera, y se completan tres ciclos más de quimio. ~ Cirugía de intervalo + 3 ciclos
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "La ausencia de ascitis en cáncer ovárico constituye:"]]
+La respuesta es: Factor pronóstico favorable. ~ Factor pronóstico favorable ~ Cursillo de Apo
+El cursillo lo explica así. Las portadoras de mutaciones de BRCA tienen mejor pronóstico; sin embargo, incluso con factores pronósticos favorables, la mayoría de las pacientes finalmente presentará recaída.
 
 # 🌀 | Ovario: jóvenes y hormonas
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Germinales", "De los cordones", "Los que vinieron de otro lado", "Un caso para pensar"]]
-No todos los tumores del ovario son iguales. El más común nace de la superficie, y es de mujeres mayores. Los de esta clase nacen de otras células. ~ Tumores de ovario poco comunes
-Unos nacen de los óvulos, y aparecen en chicas jóvenes. Otros fabrican hormonas, y por eso dan síntomas llamativos. Lo que los separa es la edad y los marcadores en sangre.
-== Entenderlo a fondo | ["steps", ["Célula del óvulo: germinal, joven", "Célula que fabrica hormonas: cordones", "Célula de otro órgano: metástasis"]]
-Los germinales fabrican sustancias que se miden en sangre, y así sabés cuál es antes de operar. ~ LDH, hCG, AFP
-Aunque sean malignos, se curan con quimio, y se conserva el otro ovario y el útero. La mayoría puede tener hijos después. ~ Germinales: conservar fertilidad
-El de la granulosa fabrica estrógeno. En la niña adelanta la pubertad, y en la mayor hace sangrar. ~ Granulosa: pubertad precoz o sangrado
-Si están tomados los dos ovarios y son sólidos, pensá que vinieron de otro lado, sobre todo del estómago. ~ Bilateral sólido: buscar tumor digestivo
-== Germinales | ["scale",[["ok","Teratoma maduro","pelo, dientes; se tuerce"],["bad","Disgerminoma","LDH; se cura"],["bad","Seno endodérmico","alfafetoproteína"],["bad","Coriocarcinoma","hCG"],["bad","Teratoma inmaduro","tejido nervioso"]]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Germinales", "De los cordones"]]
+En la clase anterior vimos «Ovario epitelial». Ahora pasamos a otro tema: Ovario: jóvenes y hormonas. ~ Ginecología y Obstetricia, semana 35
+== Entenderlo a fondo | ["steps", ["Cáncer endometrial", "Diagnóstico"]]
+Cáncer endometrial: los adenocarcinomas endometrioides tipo I constituyen la mayoría de los casos; son dependientes de estrógenos, de bajo grado y derivados de la hiperplasia endometrial atípica.
+Una excepción para la detección es la mujer con síndrome de Lynch, en quienes se recomienda efectuar la biopsia endometrial cada 1 o 2 años a partir de los 30-35 años.
+Se recomienda la histerectomía profiláctica una vez que las pacientes afectadas alcanzan entre 40 y 45 años de edad y hayan completado la maternidad.
+Generalidades: los tumores ováricos de células germinales y del estroma de los cordones sexuales constituyen de 5%-10% de los cánceres ováricos.
+Los tumores de células germinales se originan en los elementos primordiales de las gónadas femeninas y comprenden un tercio de todas las neoplasias ováricas.
+Diagnóstico: los signos y síntomas se deben al crecimiento tumoral y a las hormonas que la neoplasia produce.
+== Germinales | ["scale", [["ok", "Teratoma maduro", "pelo, dientes; se tuerce"], ["bad", "Seno endodérmico", "alfafetoproteína"], ["bad", "Coriocarcinoma", "hCG"], ["bad", "Teratoma inmaduro", "tejido nervioso"]]]
 Joven con masa que crece rápido: marcadores. ~ LDH, AFP, hCG
 El teratoma es inmaduro cuando tiene tejido nervioso embrionario. ~ Inmaduro: neuroectodermo ~ Conarem Sub 2026
 Se saca un solo ovario, y puede tener hijos. ~ Cirugía conservadora + BEP
 == De los cordones | ["scale",[["warn","Granulosa","estrógeno: regla en la nena, sangrado en la abuela; inhibina"],["warn","Sertoli-Leydig","andrógeno: voz grave"],["ok","Fibroma","líquido en panza y pulmón: Meigs"]]]
 El tumor de la granulosa fabrica inhibina y estrógeno, así que hay que estudiar también el endometrio. ~ Granulosa: inhibina B; biopsia endometrial
 Fibroma con ascitis y derrame: Meigs. Se va al sacarlo. ~ Meigs: benigno
-== Los que vinieron de otro lado | ["cards",[["💍","Krukenberg: estómago"],["↔️","Los dos ovarios"],["🔎","Endoscopía"]]]
-Los dos ovarios, con células en anillo: estómago. ~ Krukenberg: anillo de sello
-== Caso | ["caso",["🧠","Mujer de 22 años con un teratoma de 6 cm. Hace 2 semanas ve cosas, no duerme, mueve la boca, convulsiona. Resonancia normal.","¿Esquizofrenia?"]]
-Psicosis, movimientos y convulsión, con un teratoma. ~ Encefalitis anti-NMDA
-El teratoma tiene tejido nervioso, y el cuerpo fabrica anticuerpos. ~ Anticuerpos en LCR
-Hay que sacar el teratoma, y darle corticoides e inmunoglobulina. ~ Resecar + metilprednisolona + IgIV
-La mayoría se recupera, aunque tarda meses. ~ Buena recuperación en ≈75–80 %
 
 # 🎯 | Sarcomas del útero
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los tres", "Sospechar", "Un caso para pensar"]]
-El sarcoma uterino es un cáncer que nace del músculo o del tejido de sostén del útero, no de su capa interna. Es raro, pero muy agresivo. ~ Sarcoma: maligno del músculo del útero
-El problema es que se parece a un mioma, que es benigno y muy común. Vemos sus tipos, y qué datos te tienen que hacer sospechar.
-== Entenderlo a fondo | ["steps", ["Célula del músculo se vuelve maligna", "Crece rápido", "Parece un mioma", "Va por la sangre", "Pulmón"]]
-No es un mioma que se transformó. Nace maligno desde el inicio, y eso tranquiliza a la mujer que tiene miomas de siempre. ~ No proviene del mioma
-Ningún estudio lo separa con seguridad antes de operar. Lo que guía es la sospecha: crece después de la menopausia, sangra, o duele. ~ Sin prueba segura preoperatoria
-Por eso no se pica un mioma dentro del abdomen en una mujer con riesgo. Si era un sarcoma, se siembra por todas partes. ~ No morcelar
-No suele ir a los ganglios. Lo que hay que mirar es el tórax. ~ TC de tórax
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los tres", "Sospechar"]]
+Ya vimos «Ovario: jóvenes y hormonas». El tema que sigue es Sarcomas del útero. ~ Ginecología y Obstetricia, semana 35
+Para ubicarnos, esto dice el cursillo. Sarcomas del estroma endometrial: son los tumores más frecuentes del estroma.
+== Entenderlo a fondo | ["steps", ["Leiomiosarcomas", "Sarcomas del estroma endometrial"]]
+Leiomiosarcomas: las metástasis pulmonares son especialmente frecuentes y más del 50% de los pacientes exhibe diseminación a distancia cuando se diagnostica. ~ Las metástasis pulmonares son especialmente frecuentes
+Sarcomas del estroma endometrial: de manera típica invaden de manera extensa el miometrio y se extienden hasta la serosa en el 50% de casos.
+Las células del sarcoma simulan células del estroma endometrial en fase proliferativa.
+Hasta en una tercera parte de los casos se acompaña de extensión extrauterina, que con frecuencia adquiere la forma de tapones “similares a gusanos" del tumor dentro de los vasos del ligamento ancho y los anexos.
+Durante la cirugía, este fenómeno simula una leiomiomatosis intravenosa o un leiomioma del ligamento ancho. ~ Lo tomaron en el examen ~ Conarem 2021
 == Los tres | ["scale",[["bad","Leiomiosarcoma","sangre: pulmón"],["warn","Del estroma","gusanos en las venas"],["bad","Carcinosarcoma","mixto; se trata como endometrio"]]]
 El leiomiosarcoma viaja por la sangre, y llega al pulmón. ~ Hematógena ~ Conarem 2022
 Estroma: parece un mioma en las venas. ~ Simula leiomiomatosis intravenosa ~ Conarem 2021
 El adenosarcoma es mixto: tiene una parte benigna y otra maligna. ~ Adenosarcoma: mixto ~ Conarem Sub 2026
 == Sospechar | ["steps",["Mioma que crece después de la menopausia","Radioterapia vieja","Tamoxifeno","Sangra, duele"]]
 Después de la menopausia los miomas se achican. Si crece, cuidado. ~ Crece posmenopausia: sospechar
-No morcelar: lo desparramás por toda la panza. ~ No morcelar
 Histerectomía entera. Los ganglios no hacen falta. ~ Histerectomía en bloque
-== Caso | ["caso",["📈","Mujer de 58 años. «Mioma» de 5 a 11 cm en un año, sangra. Le proponen sacarlo en pedacitos por laparoscopia.","¿Aceptás?"]]
-Creció después de la menopausia: puede ser un sarcoma. ~ Sospecha de leiomiosarcoma
-En pedacitos no: empeora la vida que le queda. ~ Morcelación: diseminación peritoneal
-Se saca el útero entero, por cirugía abierta, y se pide una tomografía de tórax. ~ Histerectomía abierta + TC de tórax
 Con esto cerramos la semana treinta y cinco. ¡Ya casi, doc!
+

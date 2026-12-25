@@ -20,14 +20,15 @@ Si está atrasado, no se empieza de nuevo: se sigue desde donde quedó. ~ No rei
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 👀 | Mirar en treinta segundos
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "El triángulo", "Después", "Oxígeno", "Un caso para pensar"]]
-Cuando entra un niño grave a la guardia, no se empieza por el estetoscopio. En unos segundos, mirándolo desde la puerta, podés saber si está grave y qué sistema está fallando. ~ Evaluar a un niño grave antes de tocarlo
-Eso se llama triángulo de evaluación pediátrica. Después se sigue con el orden de letras A, B, C, D y E, y se elige cómo darle oxígeno.
-== Entenderlo a fondo | ["steps", ["Aspecto: cerebro", "Respiración: pulmón", "Color: circulación", "Uno mal: actuar", "Los tres: paro inminente"]]
-Cada lado del triángulo habla de un órgano. Aspecto alterado con respiración y color normales orienta a un problema del cerebro o del metabolismo. ~ Solo aspecto: neurológico o metabólico
-Si respira con esfuerzo pero te mira y tiene buen color, es una dificultad respiratoria. Si además está apagado, ya es una falla. ~ Dificultad → falla: cambia el aspecto
-Un niño que estaba agitado y se queda tranquilo no siempre mejoró. Mirá si te sigue con los ojos. ~ Se calma de golpe: agotamiento
-Dejalo en brazos de la mamá mientras lo evaluás. Si llora, gasta más oxígeno, y vos ves peor. ~ Evaluar en brazos
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El triángulo", "Después", "Oxígeno", "Una pregunta de examen"]]
+Empezamos la semana con este tema: Mirar en treinta segundos. Primero te cuento de qué se trata, y después vamos paso a paso. ~ Pediatría, semana 34
+== Entenderlo a fondo | ["steps", ["Valoración primaria", "Valoración secundaria"]]
+Emergencias y reanimación pediátrica. Valoración primaria: una vez activado el sistema de respuesta de urgencias y determinado que el niño no precisa RCP, el reanimador puede proceder con la valoración primaria, la cual consiste en una valoración breve de la función y de la estabilidad cardiopulmonar y neurológica.
+Incluye una exploración física breve, la evaluación de las constantes vitales y la medición del valor de pulsioximetría.
+Se propone un formato estructurado para la vía aérea, la respiración, la circulación, la discapacidad y la exposición (ABCDE).
+La frecuencia cardíaca normal en prematuros es de 120-170 lpm, de 0-3 meses es de 100-150 lpm, de 3-6 meses es de 90-120 lpm y de 6-12 meses es de 80-120 lpm. ~ Lo tomaron en el examen ~ FCM-UNA 2022
+La bradipnea y los patrones respiratorios irregulares merecen una atención urgente, ya que suelen ser signos de una insuficiencia respiratoria inminente, de apnea o de ambas.
+Emergencias y reanimación pediátrica. Valoración secundaria: los componentes consisten en una anamnesis y una exploración física dirigidas.
 == El triángulo | ["scale",[["warn","Aspecto mal, lo demás bien","cerebro, azúcar, tóxico"],["warn","Solo respiración","dificultad"],["bad","Aspecto + respiración","falla respiratoria"],["bad","Solo piel","shock compensado"],["bad","Todo","por parar"]]]
 En este paso no lo tocás: solamente mirás y escuchás. ~ Sin tocar al niño
 Aspecto: tono, reacción, consuelo, mirada y llanto. ~ TICLS: aspecto
@@ -40,20 +41,20 @@ Un lactante: cien a ciento cincuenta latidos. ~ 2 meses: 100–150 lpm ~ FCM-UNA
 Seis respiraciones por minuto: no alcanza con oxígeno, ventilá. ~ Bradipnea: ventilar con bolsa ~ Conarem 2025
 Si no sabés intubar, la bolsa es más segura. ~ Bolsa-máscara: más segura ~ Conarem Sub 2024
 La máscara Venturi se usa con un flujo de cinco a diez litros. ~ Venturi: 5–10 L ~ Conarem Sub 2023
-== Caso | ["caso",["😴","Niña de 14 meses con bronquiolitis. Hace 1 hora respiraba a 68 con tiraje. Ahora 22, sin tiraje, tranquila, pálida, no mira a la mamá.","¿Mejoró?"]]
-Lo que más preocupa es su aspecto: no te mira ni te sigue. ~ Aspecto alterado
-Se cansó de respirar, y está por hacer un paro. ~ Fatiga: paro inminente
-Ventilar con bolsa ya, y preparar el tubo. ~ Ventilación + intubación
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "En relación a la Ventilación con presión positiva mediante mascarilla-válvula-bolsa reservorio, podemos afirmar que:"]]
+La respuesta es: Es más segura cuando el reanimador carece de suficiente experiencia en intubación. ~ Es más segura cuando el reanimador carece de suficiente experiencia en intubación ~ Cursillo de Apo
+El cursillo lo explica así. La ventilación con un dispositivo de mascarilla-válvula-bolsa reservorio puede ser tan eficaz como la intubación endotraqueal y más segura cuando el reanimador carece de suficiente experiencia en la técnica de intubación.
 
 # 🫀 | Reanimación
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por qué paran", "De calidad", "Ritmos", "Con pulso", "Un caso para pensar"]]
-El adulto suele tener un paro porque el corazón falla de golpe. El niño, en cambio, llega al paro porque dejó de respirar o porque estaba en shock. ~ RCP pediátrica: ventilar importa tanto como comprimir
-Por eso en el niño ventilar es fundamental. Vemos cómo se hacen bien las compresiones, qué ritmos se descargan, y qué se hace si todavía tiene pulso.
-== Entenderlo a fondo | ["steps", ["Falta oxígeno", "Pulso lento", "Se detiene", "Comprimir fuerte y rápido", "Ventilar"]]
-El corazón del niño suele estar sano. Se detiene porque le faltó oxígeno durante minutos. Si solo comprimís, movés sangre sin oxígeno. ~ Paro por hipoxia: ventilar
-Si el pulso está por debajo de sesenta y se lo ve mal, se empieza a comprimir aunque tenga pulso. ~ FC <60 con mala perfusión: comprimir
-Hay que dejar que el pecho vuelva a su lugar después de cada compresión, porque ahí es cuando el corazón se llena. ~ Permitir la reexpansión
-La adrenalina se da cada tres a cinco minutos. En un ritmo que no se descarga, cuanto antes. ~ Adrenalina 0,01 mg/kg cada 3–5 min
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por qué paran", "De calidad", "Ritmos", "Con pulso", "Una pregunta de examen"]]
+Dejamos atrás «Mirar en treinta segundos» y empezamos Reanimación. ~ Pediatría, semana 34
+Para ubicarnos, esto dice el cursillo. RCP de alta calidad: comprimir fuerte, más de ⅓ del diámetro anteroposterior del tórax y rápido, al menos 100 por minuto, y permitir que el tórax se reexpanda. ~ Lo tomaron en el examen ~ Conarem 2021
+== Entenderlo a fondo | ["steps", ["Interpretación: Nivel I, rojo", "Emergencias y reanimación pediátrica", "RCP de alta calidad"]]
+Interpretación: Nivel I, rojo: si ningún lado está alterado se aplicarán determinantes para definir el nivel IV, verde, con reevaluación cada 60 minutos, o nivel V, azul, con reevaluación cada 120 minutos.
+Emergencias y reanimación pediátrica: los traumatismos son la principal causa de muerte en los niños y los adultos jóvenes y son responsables de un mayor número de muertes infantiles que la suma del resto de causas.
+RCP de alta calidad: minimizar las interrupciones entre las compresiones. ~ Lo tomaron en el examen ~ Conarem 2024
+Rotar a la persona que realiza las compresiones cada 2 minutos.
+Si hay control avanzado de la vía aérea: 8 a 10 ventilaciones por minuto con compresiones torácicas continuas.
 == Por qué paran | ["steps",["Se ahoga o shock","Bradicardia","Asistolia","Rara vez es el corazón solo"]]
 Al niño lo mata el oxígeno, no el infarto. ~ Paro: asfíctico
 Por eso, menos de sesenta con mala perfusión: comprimir. ~ FC <60 + mala perfusión: RCP
@@ -63,7 +64,6 @@ Lo más importante es no interrumpir las compresiones. ~ Minimizar interrupcione
 Con tubo: una ventilación cada dos o tres segundos. ~ Con tubo: 20–30/min
 == Ritmos | ["scale",[["bad","Se descargan","fibrilación y taquicardia sin pulso"],["warn","No","asistolia, actividad sin pulso: adrenalina"]]]
 Dos, cuatro, y después cuatro o más. ~ 2 → 4 → ≥4 J/kg ~ Conarem 2018 y Sub 2026
-Adrenalina cada tres a cinco minutos. En los que no se descargan, cuanto antes. ~ Adrenalina 0,01 mg/kg c/3–5 min
 Si la arritmia no cede con las descargas, se usa amiodarona o lidocaína. ~ Lidocaína ~ Conarem Sub 2026
 Después de la adrenalina, buscá la causa. ~ H y T ~ Conarem Sub 2023
 == Con pulso | ["scale",[["warn","Lento","oxígeno, ventilar; comprimir; adrenalina"],["ok","Bloqueo o vagal","atropina"],["warn","Rapidísimo sin P","soplar una pajita; adenosina"]]]
@@ -71,50 +71,42 @@ Si el pulso está lento, primero se le da oxígeno y se lo vuelve a evaluar. ~ B
 La atropina se reserva para cuando hay un bloqueo del corazón. ~ Atropina: bloqueo ~ Conarem Sub 2024
 Sin onda P, fijo y rápido: que sople una pajita. ~ TSV estable: maniobra vagal ~ Conarem 2019
 Satura mal y de un lado no entra aire: el tubo se fue a la derecha. ~ Verificar el tubo ~ Conarem 2025
-== Caso | ["caso",["🥽","Niño de 4 años sacado de la pileta. No respira, no tiene pulso. Estás solo.","¿Empezás comprimiendo?"]]
-Ahogado: le falta oxígeno. Primero, cinco ventilaciones. ~ Ahogado: ventilar primero
-Después se comprime durante dos minutos, y recién ahí se va a pedir ayuda. ~ RCP 2 min → pedir ayuda
-No pierdas tiempo tratando de sacarle agua. ~ No intentar drenar agua
-Aunque se recupere del todo, igual se lo interna para observarlo. ~ Recuperado: internar ≥8 h
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2024.", "La reanimación cardiopulmonar de calidad se refiere a:"]]
+La respuesta es: Minimizar las interrupciones entre las compresiones. ~ Minimizar las interrupciones entre las compresiones ~ Conarem 2024
+El cursillo lo explica así. Minimizar las interrupciones entre las compresiones.
 
 # ☠️ | Intoxicaciones
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los cuatro cuadros", "Sacar o no sacar", "Antídotos", "Un caso para pensar"]]
-Los niños chicos se llevan todo a la boca, y muchas veces nadie sabe qué tomaron. Pero los tóxicos se agrupan en unos pocos cuadros, y mirando las pupilas, la piel y el pulso podés adivinar el grupo. ~ Intoxicación: ¿qué tomó?
-Vemos esos cuadros, cuándo sirve el carbón activado y cuándo es peligroso, y qué antídoto tiene cada tóxico.
-== Entenderlo a fondo | ["steps", ["¿Pupilas?", "¿Piel seca o mojada?", "¿Pulso?", "¿Respira?", "Ahí está el grupo"]]
-Pupilas chiquitas, respira poco y está dormido: opioides, y el antídoto es la naloxona. ~ Miosis + bradipnea: opioides
-Pupilas chiquitas, pero babea, llora, transpira y silba: insecticida. Se da atropina hasta que se sequen los pulmones, no hasta que suba el pulso. ~ Organofosforado: atropina hasta secar secreciones
-Pupilas grandes, piel seca y roja, y no orina: anticolinérgico. ~ Midriasis + piel seca: anticolinérgico
-Hay remedios que con una sola pastilla pueden matar a un niño chico: antidiabéticos, calcioantagonistas, opioides. Se lo observa aunque se vea bien. ~ Una pastilla mata: observar 24 h
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los cuatro cuadros", "Sacar o no sacar", "Antídotos"]]
+En la clase anterior vimos «Reanimación». Ahora pasamos a otro tema: Intoxicaciones. ~ Pediatría, semana 34
+Para ubicarnos, esto dice el cursillo. Principios del tratamiento: el tratamiento del paciente intoxicado se basa en la descontaminación, la terapia dirigida (antídotos) y en aumentar la eliminación.
+== Entenderlo a fondo | ["steps", ["Intoxicaciones", "Principios del tratamiento"]]
+Intoxicaciones: el abordaje inicial del paciente con una intoxicación presenciada o sospechada no debe ser diferente del de cualquier otro niño enfermo, empezando con la estabilización y la evaluación rápida de las vías respiratorias, la respiración, la circulación y el estado mental, incluyendo la puntuación de la escala de coma de Glasgow y los reflejos laríngeos.
+Principios del tratamiento: en primer lugar se debe prestar atención al protocolo ABC de la vía respiratoria, respiración y circulación.
+Se debería tener un umbral bajo para el tratamiento agresivo de la vía respiratoria de un paciente intoxicado porque tiene tendencia a entrar con rapidez en coma.
+La mayoría de las intoxicaciones en los niños se deben a una ingestión, aunque el contacto también puede ocurrir por vía inhalatoria, dérmica y ocular.
+El lavado nunca se debería realizar en un paciente con signos de obstrucción o íleo o con compromiso de las vías respiratorias.
 == Los cuatro cuadros | ["scale",[["bad","Colinérgico","moja todo, pupila chica: organofosforado"],["warn","Anticolinérgico","seco, rojo, loco, pupila grande"],["bad","Opiáceo","no respira, pupila chica"],["warn","Simpático","sudado, pupila grande"]]]
 Si está con la piel seca, es un cuadro anticolinérgico. Si está sudado, es simpático. ~ Seco: anticolinérgico · Sudado: adrenérgico
 Si estuvo con insecticidas y transpira mucho, el antídoto es la atropina. ~ Organofosforado: atropina ~ Conarem 2023
-Se da hasta que se secan los bronquios, no hasta la pupila. ~ Meta: secar bronquios
 == Sacar o no sacar | ["scale",[["ok","Carbón","primera hora, 1 g/kg"],["bad","No","cáusticos, hidrocarburos, hierro, dormido"],["bad","Nunca","hacer vomitar"]]]
 El carbón activado sirve sobre todo en la primera hora. ~ Carbón activado: <1 h
 El examen: con el intestino quieto y más de unas horas, no corresponde. ~ Hipoperistaltismo ~ Conarem 2024
 == Antídotos | ["cards",[["Paracetamol","N-acetilcisteína"],["Opiáceo","naloxona"],["Hierro","deferoxamina"],["Betabloqueante","glucagón"]]]
 En la intoxicación por paracetamol, el nivel en sangre se mide a las cuatro horas. ~ Paracetamol: nivel a las 4 h
 Las primeras veinticuatro horas puede verse bien. ~ 1.er día: engaña
-== Caso | ["caso",["🔋","Niño de 2 años. Babea, no quiere comer hace 3 horas. Placa: moneda en el esófago, con doble borde.","¿Esperás que pase?"]]
-Doble borde no es una moneda: es una pila. ~ Doble halo: pila de botón
-Una pila en el esófago puede perforarlo en dos horas. ~ Quema en 2 h
-Miel en el camino, si es mayor de un año, y endoscopía ya. ~ Miel + endoscopía <2 h
-Si perfora la aorta, sangra días después. ~ Riesgo: fístula aortoesofágica
 
 # 🤕 | Trauma y maltrato
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Trauma", "Cabeza", "Maltrato", "Un caso para pensar"]]
-El trauma es la primera causa de muerte en los niños mayores de un año. Se lo atiende con el mismo orden que al adulto, pero su cuerpo es distinto: la cabeza pesa más, y los huesos se doblan antes de romperse. ~ Trauma: ¿la historia coincide con la lesión?
-Y siempre hay que preguntarse si lo que cuentan explica la lesión. Vemos qué señales obligan a pensar en maltrato.
-== Entenderlo a fondo | ["steps", ["Cabeza grande: golpea primero", "Costillas blandas", "Órganos sin protección", "Se enfría rápido"]]
-Sus costillas se doblan sin quebrarse. Puede tener un golpe grave del pulmón sin ninguna fractura. Y si hay una costilla rota, el golpe fue enorme. ~ Contusión pulmonar sin fracturas
-En la cabeza, no a todos se les hace una tomografía. Se observa al que está bien, y se estudia al que perdió la conciencia, vomita mucho, o tiene un hundimiento. ~ PECARN: evitar TC innecesaria
-Para el maltrato, buscá lo que no encaja: una historia que cambia, una demora en consultar, o una lesión que el niño no puede hacerse a esa edad. ~ Historia que no encaja
-Un moretón en un bebé que todavía no se mueve solo no es un accidente hasta que se demuestre. Tu obligación es notificar la sospecha, no probarla. ~ «Si no camina, no se golpea»: notificar
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Trauma", "Cabeza", "Maltrato", "Una pregunta de examen"]]
+Ya vimos «Intoxicaciones». El tema que sigue es Trauma y maltrato. ~ Pediatría, semana 34
+Para ubicarnos, esto dice el cursillo. Tratamiento agudo del niño politraumatizado: el maltrato se define como actos de comisión y el abandono como actos de omisión.
+== Entenderlo a fondo | ["steps", ["Valoración secundaria", "Tratamiento agudo del niño politraumatizado"]]
+Tratamiento agudo del niño politraumatizado. Valoración secundaria: la TC craneal sin contraste se ha convertido en la prueba estándar para determinar el tipo de TCE. La monitorización de la PIC debe recomendarse en niños con lesiones cerebrales graves.
+La contusión pulmonar se produce con frecuencia en niños pequeños con traumatismo torácico cerrado.
+Tratamiento agudo del niño politraumatizado: el maltrato físico incluye los golpes, zarandeos, quemaduras y mordeduras.
+El abandono consiste en la omisión de cuidados, que provoca un daño real o potencial.
 == Trauma | ["scale",[["ok","La mayoría","cerrado; cabeza"],["bad","Shock","taquicardia; la presión cae al final"],["ok","Sin vena","tibia: 1–2 cm debajo de la tuberosidad"]]]
 Si no hay vena, se pone una aguja en la tibia, que es la vía intraósea. ~ Intraósea ~ Conarem Sub 2023
 Se le dan veinte mililitros por kilo de suero, y si sigue mal, sangre. ~ 20 ml/kg → sangre 10 ml/kg
-Tomografía normal no descarta la médula: en el niño puede lastimarse sin fractura. ~ SCIWORA: RM
 == Cabeza | ["bars",[["Leve",95,"14–15"],["Moderado",70,"9–13"],["Grave",40,"≤8"]]]
 Con un Glasgow de ocho o menos, el trauma es grave y hay que intubarlo. ~ Glasgow ≤8: severo ~ Conarem 2024
 Dolor abre dos, sonidos dos, retira cuatro: ocho. ~ 2 + 2 + 4 = 8 ~ Conarem Sub 2023
@@ -126,21 +118,21 @@ El que no se para no se golpea. ~ <4–6 meses con hematoma: estudiar
 La forma de maltrato más común es el abandono. ~ Más frecuente: negligencia
 Uno de cada cuatro niños lo sufre. ~ OMS: 23 % maltrato físico ~ Conarem Sub 2026
 Es obligación avisar, con la sospecha alcanza. ~ Notificación obligatoria ante sospecha
-== Caso | ["caso",["👶","Bebé de 3 meses. «Se cayó del sofá». Vómitos, somnoliento, moretón en la oreja, fontanela tensa.","¿Alcanza con una placa?"]]
-Moretón en la oreja, y una historia que no cierra. ~ Regla TEN-4: torso, oreja, cuello
-Tomografía, fondo de ojo y radiografías de todo el esqueleto. ~ TC + fondo de ojo + serie ósea
-Se lo interna, para protegerlo y para tratarle las lesiones. ~ Internar + notificar
-Y también hay que revisar a los hermanos. ~ Evaluar hermanos
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2017.", "¿Cual es la definición de abandono, dentro del maltrato infantil?"]]
+La respuesta es: Incluye golpes, zarandeos, quemaduras. ~ Incluye golpes, zarandeos, quemaduras ~ Conarem 2017
+El cursillo lo explica así. El maltrato físico incluye los golpes, zarandeos, quemaduras y mordeduras.
 
 # 🔥 | Quemaduras y apéndice
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cuánto", "Líquido", "Sospechá maltrato", "Apéndice", "Un caso para pensar"]]
-Primero vemos las quemaduras. En el niño la cabeza es más grande en proporción, así que la superficie no se calcula igual que en el adulto. El líquido también tiene su propia cuenta. ~ Dos temas de cirugía en el niño
-Después vemos la apendicitis, que en los más chiquitos es difícil de reconocer, y por eso muchas veces se la encuentra ya perforada.
-== Entenderlo a fondo | ["steps", ["Más piel por kilo", "Pierde más calor y líquido", "Cuenta según superficie", "Más el mantenimiento", "Mirar la orina"]]
-El niño tiene más superficie por cada kilo. Por eso, a la cuenta de la quemadura se le suma el mantenimiento con glucosa, porque se queda sin azúcar rápido. ~ Parkland + mantenimiento con dextrosa
-La quemadura en guante o en media, con el borde recto, aparece cuando lo sumergieron. Un accidente deja salpicaduras. ~ Guante o media: inmersión
-En la apendicitis del menor de cinco años, el epiplón todavía es corto y no puede tapar la perforación. La infección se extiende rápido. ~ Epiplón corto: peritonitis generalizada
-El dato que más sirve en un niño es que no quiera saltar ni caminar derecho, porque le duele al moverse. ~ Dolor al saltar: irritación peritoneal
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cuánto", "Líquido", "Sospechá maltrato", "Apéndice", "Una pregunta de examen"]]
+Dejamos atrás «Trauma y maltrato» y empezamos Quemaduras y apéndice. ~ Pediatría, semana 34
+Para ubicarnos, esto dice el cursillo. Quemaduras: la causa más importante son las escaldaduras y una de sus causas es el uso del microondas para calentar líquidos.
+== Entenderlo a fondo | ["steps", ["Cálculo del área de superficie corporal de una quemadura", "Tratamiento", "Diagnóstico y tratamiento"]]
+Cálculo del área de superficie corporal de una quemadura: se deben utilizar las gráficas de quemaduras adecuadas correspondientes a los distintos grupos de edad de los niños.
+La regla de los nueves usada en adultos puede utilizarse solo en niños mayores de 14 años o como cálculo aproximado para iniciar el tratamiento antes de trasladar al paciente a un centro de quemados. ~ Lo tomaron en el examen ~ Conarem 2023
+Quemaduras. Tratamiento: la vía intraósea debe sustituirse a tiempo por una vía central, ya que las agujas intraóseas pueden ser incapaces de mantener el gran volumen de líquido necesario para la reanimación de quemados graves. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+La alimentación se debe iniciar tan pronto como sea posible, ya sea por vía enteral o parenteral.
+Quemaduras. Diagnóstico y tratamiento: se debería determinar el recuento de leucocitos con fórmula leucocitaria, también se suele realizar un análisis de orina y una prueba de embarazo en las pacientes adecuadamente seleccionadas.
+Algunos prefieren añadir metronidazol en la apendicitis perforada para aumentar la cobertura contra anaerobios.
 == Cuánto | ["body","nueves"]
 Esta regla es de adultos. En el niño, desde los catorce años. ~ Regla de los nueve: ≥14 años ~ Conarem 2023
 El niño tiene la cabeza más grande y las piernas más cortas. ~ Lund-Browder: niños
@@ -156,22 +148,21 @@ Si la quemadura tiene los bordes netos y no hay salpicaduras, sospechá maltrato
 == Apéndice | ["cards",[["⏰","48–72 h: se rompe"],["🔍","Ecografía"],["👶","<5 años: llegan rotas"]]]
 Se perfora entre las cuarenta y ocho y setenta y dos horas. ~ Perforación: 48–72 h ~ Conarem Sub 2023
 El estudio de elección es la ecografía, si la hace alguien con experiencia. ~ Ecografía ~ Conarem 2022
-== Caso | ["caso",["🚒","Niña de 6 años, 20 kg, incendio en casa. Quemada 25 %, voz ronca, hollín en la nariz. Satura 99 %.","¿Tranquilo con la saturación?"]]
-No: el oxímetro confunde el monóxido con oxígeno. ~ CO: SatO₂ falsamente normal
-Oxígeno al cien por ciento, y pedí carboxihemoglobina. ~ O₂ 100 % + COHb
-Ronca y con hollín: intubar antes de que se cierre. ~ Lesión inhalatoria: intubar temprano
-Dos litros: mil en ocho horas, más el mantenimiento. ~ 4 × 20 × 25 = 2.000 ml
-Lactato muy alto: pensá en cianuro. Hidroxocobalamina. ~ Lactato >8–10: hidroxocobalamina
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2023.", "Con relación a las quemaduras, la Regla de los Nueve usada en adultos puede utilizarse solo en niños a partir de:"]]
+La respuesta es: 14 años. ~ 14 años ~ Conarem 2023
+El cursillo lo explica así. La regla de los nueves usada en adultos puede utilizarse solo en niños mayores de 14 años o como cálculo aproximado para iniciar el tratamiento antes de trasladar al paciente a un centro de quemados.
 
 # 🧩 | Desarrollo
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los hitos", "Banderas rojas", "Autismo", "Déficit de atención", "Un caso para pensar"]]
-El desarrollo es lo que el niño va aprendiendo a hacer. Hay edades esperadas para cada cosa, con un margen, y pasado ese margen hay que estudiarlo. ~ Desarrollo: qué hace a cada edad y qué alarma
-Vemos los hitos que más preguntan, las señales de alarma, y dos diagnósticos frecuentes: el autismo y el déficit de atención.
-== Entenderlo a fondo | ["steps", ["Mirar qué hace", "Comparar con su edad", "¿Un área o todas?", "¿Perdió algo?", "Estudiar temprano"]]
-Mirá si el atraso es en una sola cosa o en todas. Si es solo el habla, primero el oído. Si es en todo, hay que buscar una causa del cerebro. ~ Una área o global
-La regla más importante es que perder lo que ya sabía nunca es normal, a ninguna edad. ~ Regresión: siempre estudiar
-En el autismo, lo que falta es compartir. El niño puede señalar para pedir, pero no para mostrarte algo que le gustó. ~ No comparte intereses
-En el déficit de atención, los síntomas tienen que estar en dos lugares, y desde antes de los doce años. Si solo pasa en la escuela, buscá un problema en la escuela. ~ Dos ambientes, antes de los 12 años
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los hitos", "Banderas rojas", "Autismo", "Déficit de atención", "Una pregunta de examen"]]
+En la clase anterior vimos «Quemaduras y apéndice». Ahora pasamos a otro tema: Desarrollo. ~ Pediatría, semana 34
+Para ubicarnos, esto dice el cursillo. Trastorno por déficit de atención con hiperactividad (TDAH): es el trastorno neuroconductual más frecuente en la infancia.
+== Entenderlo a fondo | ["steps", ["Trastornos del desarrollo del lenguaje y de la comunicación", "Desarrollo del lenguaje receptivo", "Vacuna contra la varicela"]]
+Trastornos del desarrollo del lenguaje y de la comunicación: la mayoría de los niños aprenden a comunicarse en su lengua materna sin una instrucción o una intervención específicas más que la exposición a un ambiente que utilice asiduamente el lenguaje.
+Las habilidades del lenguaje suelen dividirse en receptivas (audición y comprensión) y expresivas (habla).
+Desarrollo del lenguaje receptivo: el sistema auditivo periférico está maduro hacia la 26º semana de gestación.
+Por lo general, los niños de 5 años tienen un vocabulario receptivo superior a 2.000 palabras y pueden obedecer órdenes de tres y cuatro pasos.
+Vacuna contra la varicela: se deben administrar dos dosis de la vacuna de la varicela, la primera a los 12-15 meses de edad y la segunda a los 4-6 años de edad.
+La segunda dosis se puede administrar antes de los 4 años siempre que hayan transcurrido al menos 3 meses desde la primera dosis.
 == Los hitos | ["time",[["2 meses","sonríe"],["4","sostiene la cabeza"],["6–7","se sienta, gira"],["9","pinza, gatea, extraña"],["12","camina, papá mamá"],["24","2–3 palabras, corre"]]]
 A los siete meses, el bebé se da vuelta solo. ~ 7 meses: gira ~ Conarem 2025
 Miedo a extraños: seis a ocho meses. ~ Extraños: 6–8 meses ~ Conarem 2026
@@ -191,20 +182,20 @@ La melatonina puede ayudarlo a dormirse antes. ~ Melatonina: ↓ latencia ~ Cona
 Se distrae, olvida y no para, en casa y en la escuela. ~ TDAH ~ Conarem Sub 2025
 El remedio más usado para el déficit de atención es el metilfenidato. ~ Metilfenidato ~ Conarem Sub 2023
 Mientras lo toma, hay que controlarle el peso, la talla y la presión. ~ Vigilar peso, talla, PA
-== Caso | ["caso",["🧸","Niño de 20 meses. No señala, no responde a su nombre, alinea autos. A los 14 meses decía 6 palabras, ahora ninguna.","¿Esperás a los 3 años?"]]
-Perdió palabras que ya decía, y no comparte lo que le interesa. Eso es una alarma. ~ Regresión + falta de atención conjunta
-Se le pide una audiometría, y se lo deriva ahora, sin esperar. ~ Audiometría + derivar
-La estimulación empieza sin esperar el diagnóstico. ~ Intervención temprana inmediata
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2024.", "¿A qué edad los niños pueden obedecer a una orden de una sola acción sin que medien los gestos?"]]
+La respuesta es: 12 meses. ~ 12 meses ~ Conarem 2024
+El cursillo lo explica así. La comprensión de las palabras a menudo se hace aparente a los 9 meses, cuando el lactante responde selectivamente a su nombre y parece entender la palabra “no”. A los 12 meses muchos niños pueden obedecer a una orden de una sola acción sin que medien los gestos.
 
 # 💛 | Salud mental
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Ansiedad", "El adolescente en riesgo", "Un caso para pensar"]]
-Los problemas de ánimo también son enfermedades de la infancia, y muchas veces no se dicen con palabras: aparecen como dolor de panza, malas notas o enojo. ~ Salud mental del niño y del adolescente
-Vemos la ansiedad, que es lo más frecuente, y cómo acompañar a un adolescente en riesgo. Es una clase corta, y muy importante para la práctica.
-== Entenderlo a fondo | ["steps", ["Algo cambia", "Duerme mal, come distinto", "Se aísla", "Baja en la escuela", "Preguntar a solas"]]
-Un poco de ansiedad es normal y útil. Es un trastorno cuando le impide hacer su vida: ir a la escuela, dormir solo o tener amigos. ~ Trastorno: interfiere con la vida
-El tratamiento con más evidencia es la terapia cognitivo conductual. Le enseña a acercarse de a poco a lo que teme, en vez de evitarlo. ~ TCC: primera línea
-Evitar lo que da miedo alivia ese día, y lo agranda para el siguiente. Por eso los papás también necesitan orientación. ~ La evitación lo mantiene
-Al adolescente que preocupa se le habla a solas, con calma, sin juzgarlo, y no se lo deja solo hasta que lo vea un especialista. ~ Escuchar, acompañar, derivar
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Ansiedad", "El adolescente en riesgo"]]
+Ya vimos «Desarrollo». El tema que sigue es Salud mental. ~ Pediatría, semana 34
+== Entenderlo a fondo | ["steps", ["Trastornos de ansiedad", "Trastorno de pánico"]]
+Trastornos de ansiedad: los trastornos de ansiedad son los procesos psiquiátricos más habituales de la infancia. ~ Los trastornos de ansiedad son los procesos psiquiátricos más habituales de la infancia
+Trastorno de pánico: es un síndrome de episodios separados, recurrentes, de miedo o malestar acusado, en los que los pacientes experimentan un inicio súbito de síntomas físicos y psicológicos, denominados crisis de pánico.
+Los síntomas físicos pueden incluir palpitaciones, sudoración, temblor, disnea, mareo, dolor torácico y náuseas.
+Los niños pueden presentar un síndrome de dificultad respiratoria aguda sin fiebre, sibilancias o estridor, lo que descarta una causa orgánica.
+Los síntomas psicológicos asociados incluyen el temor a la muerte, a una desgracia inminente, la pérdida del control, una preocupación persistente acerca de experimentar crisis futuras y la evitación de los ámbitos donde han acontecido las crisis (agorafobia).
+La ansiedad crónica y el trastorno de pánico se asocian con mayor riesgo en mujeres, mientras que en varones destacan los trastornos de conducta y el consumo de sustancias. ~ Lo tomaron en el examen ~ Conarem Sub 2026
 == Ansiedad | ["scale",[["ok","Separación","chico; no quiere ir a la escuela"],["warn","Pánico","adolescente: miedo a morir"],["ok","Terapia","cognitivo-conductual; sertralina"]]]
 Es lo más común en salud mental infantil. ~ Ansiedad: la más frecuente
 Dolor de panza los lunes, y nada los sábados. ~ Somatización: dolor en días de escuela
@@ -212,21 +203,17 @@ Dolor de panza los lunes, y nada los sábados. ~ Somatización: dolor en días d
 Preguntar si pensó en matarse no le mete la idea. Lo alivia. ~ Preguntar no aumenta el riesgo
 En las chicas, el trastorno de pánico se asocia. ~ Pánico: factor asociado ~ Conarem Sub 2026
 Lo que cuida: familia, un adulto de confianza y tratamiento. ~ Protege: vínculo y tratamiento
-== Caso | ["caso",["🏫","Chica de 15 años, bajó las notas, no sale. A solas te dice que no quiere seguir viviendo, y te pide que no se lo cuentes a nadie.","¿Guardás el secreto?"]]
-No. La confidencialidad tiene un límite, y es su vida. ~ Límite de la confidencialidad: riesgo vital
-Decíselo con cariño: te creo, y no te voy a dejar sola con esto. ~ Validar y acompañar
-Avisar a la familia, evaluación psiquiátrica hoy, y casa segura. ~ Familia + psiquiatría hoy + plan de seguridad
-Si vos o alguien cercano pasa por esto, pedí ayuda. Acompañar también es medicina. ~ Pedir ayuda siempre
 
 # 💉 | Esquema de vacunas
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Del nacimiento al año", "Después", "Atrasado", "Un caso para pensar"]]
-El esquema de vacunación dice qué vacuna recibe cada niño y a qué edad. El de Paraguay tiene sus propias fechas, y el examen pregunta ese, no el de otros países. ~ Vacunas: qué toca y cuándo
-Vamos por edad, desde el nacimiento. Al final vemos qué hacer con un niño atrasado, que es una pregunta muy repetida.
-== Entenderlo a fondo | ["steps", ["Las defensas aprenden", "Cada dosis refuerza", "El calendario sigue el riesgo", "Atrasado: continuar"]]
-Cada vacuna está puesta un poco antes de la edad en que esa enfermedad es más peligrosa. ~ Fecha = antes del riesgo
-Las de virus vivos esperan hasta el año, porque los anticuerpos de la madre las anularían. ~ Vivas: desde los 12 meses
-El refuerzo funciona porque hay memoria. Por eso no importa si se atrasó meses: el cuerpo se acuerda, y se continúa. ~ Memoria: no reiniciar
-Se pueden poner varias el mismo día, en lugares distintos. Lo que no se puede es poner dos vivas inyectables con pocos días de diferencia: o juntas, o con cuatro semanas. ~ Vivas inyectables: juntas o ≥4 semanas
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Del nacimiento al año", "Después", "Atrasado"]]
+Dejamos atrás «Salud mental» y empezamos Esquema de vacunas. ~ Pediatría, semana 34
+Para ubicarnos, esto dice el cursillo. Vacunas: la inmunización es una de las medidas preventivas más beneficiosas y rentables de las que disponemos, es el proceso de inducir inmunidad contra una enfermedad específica.
+== Entenderlo a fondo | ["steps", ["Vacunas", "Virus del papiloma humano", "Esquema regular de vacunación, Paraguay : Recién nacido"]]
+Vacunas: la inmunidad puede lograrse de forma pasiva, mediante la administración de preparaciones con anticuerpos, o de forma activa con administración de una vacuna o toxoide para estimular la producción de una respuesta humoral y/o celular prolongada del sistema inmunitario.
+La inmunidad pasiva proporciona protección inmediata, pero transitoria, mientras que la inmunidad activa requiere tiempo para desarrollar una respuesta inmunitaria, pero puede generar memoria inmunológica y protección prolongada.
+Virus del papiloma humano: se recomienda la vacuna VPH9v a los 11-12 años, aunque se puede iniciar tan pronto como a los 9 años en niños/as.
+Se recomiendan 3 dosis para los que inician la serie a los 15 años de edad o más, los intervalos mínimos son 4 semanas entre la primera y la segunda dosis, 12 semanas entre la segunda y la tercera dosis, y 5 meses entre la primera y la tercera dosis. ~ Lo tomaron en el examen ~ Conarem 2020
+Esquema regular de vacunación, Paraguay : Recién nacido: en el caso de que un menor tenga un atraso en su esquema de vacunación, es importante continuar el esquema en el primer contacto, de manera que se disminuya la posibilidad de oportunidades perdidas, siempre y cuando no haya contraindicaciones evidentes. ~ Lo tomaron en el examen ~ Conarem 2023
 == Del nacimiento al año | ["time",[["Al nacer","BCG, hepatitis B"],["2 y 4 meses","rotavirus, hexavalente, neumococo 13"],["6 meses","hexavalente, influenza"],["12 meses","neumococo, SPR, fiebre amarilla, influenza"]]]
 Es el esquema regular de Paraguay, dos mil veintiséis. ~ PAI Paraguay 2026
 A los doce: triple viral, amarilla y neumococo. ~ 12 meses: SPR, AA, PCV13 ~ Conarem 2020
@@ -242,21 +229,18 @@ El esquema atrasado se continúa desde donde quedó, no se reinicia. ~ Continuar
 Tres años sin triple viral: dos dosis, con cuatro semanas. ~ SPR: 2 dosis, ≥4 semanas ~ Conarem Sub 2024
 Rotavirus tiene límite: nunca después de los ocho meses. ~ Rotavirus: hasta los 8 meses ~ Conarem 2018
 Y no antes de las seis semanas. ~ 1.ª dosis: ≥6 semanas ~ FCM-UNA 2023
-== Caso | ["caso",["🗓️","Niño de 13 meses. Solo tiene BCG, hepatitis B y las de los 2 meses. Hoy tiene mocos, sin fiebre.","¿Esperás a que se cure?"]]
-Un resfrío no es motivo para no vacunar. ~ Resfrío leve: no contraindica
-Hoy: hexavalente dos, neumococo, triple viral, amarilla e influenza. ~ Aplicar todo lo faltante
-Rotavirus ya no: se pasó la edad. ~ Rotavirus: ya no
-Y la próxima dosis va por lo menos cuatro semanas después. ~ Próxima: ≥4 semanas
 
 # 🛡️ | Vacunas: quién no y por qué
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Vivas o no", "Quién no recibe vivas", "Situaciones", "Herida y tétanos", "Un caso para pensar"]]
-Hay vacunas hechas con el germen vivo pero debilitado, y otras con el germen muerto o con un pedacito. Las vivas pueden causar la enfermedad en alguien sin defensas. ~ Contraindicaciones: verdaderas y falsas
-De ahí salen casi todas las contraindicaciones. Vemos cuáles son verdaderas, cuáles son mitos, y qué se hace con una herida y el tétanos.
-== Entenderlo a fondo | ["steps", ["Viva: germen debilitado", "Se multiplica un poco", "Sin defensas: puede enfermar", "Muerta: no puede", "Esas sí se dan"]]
-Las falsas contraindicaciones hacen perder muchas vacunas: un resfrío, tomar antibióticos, haber sido prematuro o estar en contacto con una embarazada. ~ Falsas: resfrío, antibiótico, prematuro
-Las verdaderas para cualquier vacuna son dos: una anafilaxia previa a esa vacuna, y una enfermedad aguda grave. ~ Verdaderas: anafilaxia previa, enfermedad grave
-La alergia al huevo no impide la vacuna triple viral, ni la de la gripe. ~ Alergia al huevo: puede recibir SPR e influenza
-Después de vacunar se lo observa quince a treinta minutos, con adrenalina a mano. Es muy raro, pero si pasa, es en ese rato. ~ Observar 15–30 min
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Vivas o no", "Quién no recibe vivas", "Situaciones", "Herida y tétanos"]]
+En la clase anterior vimos «Esquema de vacunas». Ahora pasamos a otro tema: Vacunas: quién no y por qué. ~ Pediatría, semana 34
+Para ubicarnos, esto dice el cursillo. Vacuna contra la fiebre amarilla: es una suspensión de virus vivos atenuados, la eficacia es superior al 95%.
+== Entenderlo a fondo | ["steps", ["Anticuerpos monoclonales (AcM)", "Sarampión, parotiditis y rubéola (SPR)", "Vacuna contra la fiebre amarilla"]]
+Anticuerpos monoclonales (AcM): son preparados de anticuerpos dirigidos contra un único antígeno, producidos mediante técnicas de laboratorio.
+Nirsevimab: Inmunización pasiva para prevenir la infección de las vías respiratorias inferiores asociada al VRS en lactantes y niños pequeños. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+Sarampión, parotiditis y rubéola (SPR): las vacunas vivas atenuadas no deberían administrarse a embarazadas ni a pacientes inmunodeficientes/suprimidos.
+Las personas infectadas por Mycobacterium tuberculosis deben recibir un tratamiento adecuado en el momento de administrar la vacuna del sarampión. ~ Lo tomaron en el examen ~ Conarem 2022
+Vacuna contra la fiebre amarilla: una dosis de vacuna contra la fiebre amarilla es suficiente para conferir inmunidad sostenida y protección de por vida contra la enfermedad, por lo tanto no se necesitan refuerzos.
+Está contraindicada en menores de 6 meses, personas mayores de 59 años, embarazo y madres lactando en los primeros seis meses, pacientes inmunocomprometidos, VIH sintomáticos, hipersensibilidad al huevo o proteínas de aves y estados febriles agudos. ~ Lo tomaron en el examen ~ Conarem 2023, FCM-UNA 2026
 == Vivas o no | ["scale",[["bad","Vivas","SPR, varicela, amarilla, rotavirus, BCG"],["ok","No vivas","hepatitis A y B, VPH, IPV, tétanos, gripe"]]]
 Las vacunas de sarampión, paperas, rubéola y varicela tienen virus vivos. ~ Vivas atenuadas ~ Conarem Sub 2026
 La vacuna del papiloma no tiene virus vivo. ~ VPH: no viva ~ Conarem 2025
@@ -275,9 +259,5 @@ El efecto capullo es vacunar a la familia contra la influenza, para proteger al 
 Nirsevimab no es vacuna: son anticuerpos hechos. ~ Pasiva artificial: nirsevimab ~ Conarem Sub 2026
 == Herida y tétanos | ["scale",[["ok","Limpia","vacuna si pasaron 10 años"],["bad","Sucia","vacuna si pasaron 5; inmunoglobulina si no completó 3"]]]
 Si la herida está sucia y no está bien vacunado, recibe la vacuna y también la inmunoglobulina. ~ Tdpa + inmunoglobulina ~ Conarem Sub 2025
-== Caso | ["caso",["😮","Cinco minutos después de vacunarlo, niño de 4 años con ronchas, tose, se marea, presión baja.","¿Antihistamínico?"]]
-Tiene ronchas, le cuesta respirar y le bajó la presión: es una anafilaxia. ~ Anafilaxia
-Adrenalina en el muslo, cero coma cero uno por kilo. ~ Adrenalina IM 0,01 mg/kg en el muslo
-Acostado, líquido y oxígeno. Repetir a los cinco minutos. ~ Repetir c/5–15 min
-Por eso se espera un rato en el vacunatorio. ~ Observar 15–30 min
 Con esto cerramos la semana treinta y cuatro. ¡Qué grande, doc!
+

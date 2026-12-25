@@ -18,14 +18,16 @@ Cambió la forma de ser antes que la memoria: frontotemporal. ~ Frontotemporal: 
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # ⚡ | Convulsiones
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Tipos", "¿Desmayo o convulsión?", "El fármaco según la persona", "El estado", "Un caso para pensar"]]
-Una convulsión es una descarga eléctrica anormal de un grupo de neuronas. Si empieza en una zona del cerebro se llama focal, y si toma los dos lados desde el inicio, generalizada. ~ Convulsión: descarga eléctrica desordenada
-Vemos cómo se diferencia de un desmayo, qué remedio conviene a cada persona, y qué se hace si la convulsión no para.
-== Entenderlo a fondo | ["steps", ["Neuronas que se disparan juntas", "Focal: una zona", "Se extiende: todo el cerebro", "Se agotan", "Queda confuso"]]
-Lo que siente al principio te dice dónde empezó. Un olor raro o un miedo súbito vienen del lóbulo temporal. Un temblor en una mano, de la zona motora. ~ El aura indica el origen
-Para separarlo de un desmayo, preguntá por el después. El desmayado se recupera en segundos. El que convulsionó queda confuso y cansado. ~ Confusión posterior: convulsión
-Una sola crisis no siempre se trata. Primero hay que buscar qué la provocó: alcohol, azúcar o sodio bajos, un remedio, una infección. ~ Primera crisis: buscar causa
-A la mujer en edad fértil se le evita el valproico, y se le da ácido fólico. ~ Mujer fértil: lamotrigina o levetiracetam
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Tipos", "¿Desmayo o convulsión?", "El fármaco según la persona", "El estado", "Una pregunta de examen"]]
+Empezamos la semana con este tema: Convulsiones. Primero te cuento de qué se trata, y después vamos paso a paso. ~ Medicina Interna, semana 25
+Para ubicarnos, esto dice el cursillo. Convulsiones y epilepsia: una convulsión es un episodio paroxístico producido por descargas anormales, excesivas o actividad neuronal sincrónica en el cerebro.
+== Entenderlo a fondo | ["steps", ["Convulsiones generalizadas", "Características clínicas de una convulsión tónico-clónica ge", "Tratamiento"]]
+Convulsiones generalizadas: la hiperventilación tiende a provocar descargas electrográficas e incluso las propias crisis.
+La contracción de los músculos mandibulares provoca la mordedura de la lengua.
+Características clínicas de una convulsión tónico-clónica generalizada en comparación con un síncope: el factor desencadenante inmediato en la convulsión generalmente es ninguno, en el síncope son estrés emocional, maniobra de Valsalva, hipotensión ortostática o causa cardíaca.
+La duración de los movimientos tónico-clónicos en la convulsión es de 30-60 segundos, en el síncope nunca es más de 15 segundos. ~ Lo tomaron en el examen ~ Conarem 2020
+Convulsiones y epilepsia. Tratamiento: la lamotrigina, el ácido valproico y el levetiracetam se consideran la mejor opción inicial para el tratamiento de las convulsiones tónico-clónicas generalizadas primarias.
+El ácido valproico es particularmente eficaz en crisis de ausencia, en convulsiones mioclónicas y atónicas, y es el fármaco indicado en individuos con síndromes de epilepsia generalizada que tienen combinaciones de las crisis.
 == Tipos | ["scale",[["warn","Focal","un lado; puede estar despierto o no"],["bad","Tónico-clónica","todo el cuerpo"],["ok","Ausencia","segundos, no se cae, sin confusión"]]]
 Focal puede ser con o sin conciencia, y puede extenderse. ~ Focal: ± conciencia, puede generalizar ~ FCM-UNA 2022
 Ausencia: se apaga unos segundos, y vuelve como si nada. ~ Ausencia: sin confusión posterior ~ Conarem 2018 y Sub 2025
@@ -34,7 +36,7 @@ En el mayor de sesenta y cinco, la causa es vascular. ~ >65 años: ACV ~ Conarem
 == ¿Desmayo o convulsión? | ["scale",[["ok","Desmayo","sacude <15 segundos, vuelve rápido"],["bad","Convulsión","minutos, lengua mordida, confuso"],["warn","Psicógena","ojos cerrados, prolactina normal"]]]
 En el desmayo puede sacudirse, pero menos de quince segundos. ~ Síncope: <15 s ~ Conarem 2020
 Prolactina a los treinta minutos: sube en la orgánica. ~ Prolactina a los 30 min ~ Conarem 2024
-== El fármaco según la persona | ["scale",[["ok","Varios remedios","levetiracetam"],["bad","Quiere embarazo","no valproico"],["warn","Cálculos renales","no topiramato"],["warn","Asiático","HLA-B*1502 y carbamazepina"]]]
+== El fármaco según la persona | ["scale", [["ok", "Varios remedios", "levetiracetam"], ["bad", "Quiere embarazo", "no valproico"], ["warn", "Cálculos renales", "no topiramato"]]]
 Si el paciente tuvo cálculos en el riñón, evitá el topiramato. ~ Topiramato: cálculos ~ FCM-UNA y Conarem Sub 2024
 En la mujer que quiere hijos, el examen marcó carbamazepina. ~ Deseo de embarazo: carbamazepina ~ Conarem Sub 2024
 Hoy se prefieren lamotrigina o levetiracetam, con ácido fólico. ~ 📝 Nota: preferir lamotrigina o levetiracetam
@@ -42,20 +44,20 @@ Dos fármacos bien usados que fallan: refractaria. Temporal, se opera. ~ Lobecto
 == El estado | ["steps",["5 minutos: ya es","Aire, glucosa, tiamina","Lorazepam o diazepam","Fenitoína, valproato o levetiracetam","Midazolam o propofol + EEG"]]
 El primer remedio para cortar la convulsión es una benzodiacepina. ~ Diazepam ~ Conarem 2025
 El cursillo dice quince a treinta minutos. Para tratar, son cinco. ~ 📝 Nota: hoy el límite para tratar es 5 min
-== Caso | ["caso",["🤰","Mujer de 36 semanas. Presión 170/110, cefalea, no ve, convulsiona. Resonancia: edema atrás, en los dos occipitales.","¿Qué es?"]]
-Ceguera, convulsión y edema de atrás: encefalopatía posterior reversible. ~ PRES
-En esta mujer, la causa es la eclampsia. ~ PRES: eclampsia ~ Conarem Sub 2025
-Magnesio, bajar la presión y nacimiento. Suele volver a ver. ~ Magnesio + antihipertensivo + parto
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2013.", "Es uno de los fármacos de primera elección en cuadros epilecticos tónicas-clonicas generalizados primarios:"]]
+La respuesta es: Lamotrigina. ~ Lamotrigina ~ Conarem 2013
+El cursillo lo explica así. La lamotrigina, el ácido valproico y el levetiracetam se consideran la mejor opción inicial para el tratamiento de las convulsiones tónico-clónicas generalizadas primarias.
 
 # 🧠 | Isquemia cerebral
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Qué arteria", "Los minutos", "La presión", "Después", "Un caso para pensar"]]
-En el A C V isquémico, un coágulo tapa una arteria del cerebro, y la zona que dependía de ella empieza a morirse. Cada minuto se pierden casi dos millones de neuronas. ~ ACV isquémico: se tapa una arteria del cerebro
-Según qué arteria se tapa, cambian los síntomas. Vemos cómo reconocerla, hasta qué hora se puede destapar, y cómo se maneja la presión.
-== Entenderlo a fondo | ["steps", ["Se tapa la arteria", "El centro muere en minutos", "Alrededor queda una zona que duerme", "Si se destapa, se salva"]]
-Esa zona dormida se llama penumbra. Todavía no murió, y es lo que intentamos salvar. Cada minuto se achica. ~ Penumbra: lo que se salva
-La pregunta más importante es a qué hora se lo vio bien por última vez. No a qué hora lo encontraron. ~ Última vez visto normal
-No hay que bajarle la presión enseguida. Está alta porque el cerebro la necesita para alimentar la penumbra. Solo se baja si pasa de ciento ochenta y cinco y se va a dar alteplase. ~ Tolerar hasta 220/120 si no hay trombólisis
-Y antes que nada, el azúcar. Una hipoglucemia puede dar la misma parálisis, y se arregla en un minuto. ~ Descartar hipoglucemia
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Qué arteria", "Los minutos", "Después", "Una pregunta de examen"]]
+Dejamos atrás «Convulsiones» y empezamos Isquemia cerebral. ~ Medicina Interna, semana 25
+Para ubicarnos, esto dice el cursillo. Enfermedades cerebrovasculares: la apoplejía se define como una deficiencia neurológica repentina atribuible a una causa vascular focal.
+== Entenderlo a fondo | ["steps", ["Enfermedades cerebrovasculares", "Causas"]]
+Enfermedades cerebrovasculares: las enfermedades cerebrovasculares representan la segunda causa de muerte en todo el mundo.
+Enfermedades cerebrovasculares. Causas: los émbolos provenientes del corazón causan 20% de las apoplejías isquémicas.
+La fibrilación auricular no reumática constituye la causa más frecuente de embolia cerebral.
+La embolia paradójica se observa cuando los trombos venosos se desplazan hasta la circulación arterial a través de un agujero oval persistente o una comunicación interauricular.
+La disección de la arteria carótida interna, de las arterias vertebrales o incluso de los vasos ubicados más allá del polígono de Willis, constituye una causa frecuente de accidente embólico en las personas jóvenes.
 == Qué arteria | ["cereb",{}]
 Media: cara y brazo. Anterior: pierna. Posterior: la vista. ~ Media: cara-brazo · Anterior: pierna · Posterior: visión
 Izquierda se lleva el habla. Derecha, ignora el lado izquierdo. ~ Izquierda: afasia · Derecha: negligencia
@@ -63,27 +65,24 @@ Cerebelo: vértigo, vómitos y no puede caminar. ~ Vertebrobasilar: vértigo, di
 == Los minutos | ["steps",["¿Cuándo lo vieron bien por última vez?","Glucemia","Tomografía sin contraste","<4,5 h: alteplase","Vaso grande <24 h: trombectomía"]]
 La tomografía es para ver que no haya sangre. En las primeras horas puede ser normal. ~ TC: descartar hemorragia
 La hora que cuenta es la última en que estuvo bien. ~ Hora: última vez normal
-Por cada minuto con la arteria tapada mueren casi dos millones de neuronas. ~ 1,9 millones de neuronas/min
-== La presión | ["scale",[["ok","Sin alteplase","dejar hasta 220/120"],["warn","Con alteplase","<185/110, luego <180/105"],["bad","Hemorragia","sistólica 140"]]]
-No la bajes de más: esa presión está alimentando la zona en peligro. ~ Penumbra: no bajar bruscamente
 == Después | ["scale",[["ok","Aspirina","24 h después del alteplase"],["ok","Fibrilación","anticoagular"],["ok","Carótida 70–99 %","operar en 2 semanas"],["ok","Todos","estatina"]]]
 Fibrilación es la primera causa de embolia. ~ Embolia: fibrilación auricular
 Duró minutos y se fue: transitorio. ABCD dos te dice si se interna. ~ AIT: ABCD2 ~ Conarem 2025
 Se define con menos de veinticuatro horas. ~ AIT: <24 h ~ Conarem 2019
-== Caso | ["caso",["⏰","Hombre de 68 años. Se despertó a las 7 sin hablar y sin mover el brazo derecho. Se acostó bien a las 23. Son las 8.","¿Le das alteplase?"]]
-No sabemos a qué hora empezó. La hora es las veintitrés: nueve horas. ~ ACV del despertar: contar desde que se acostó
-Pero hay una salida: resonancia o perfusión, para ver cuánto se puede salvar. ~ RM (DWI/FLAIR) o perfusión
-Y angiotomografía: si tapó la media, trombectomía hasta las veinticuatro horas. ~ Vaso grande: trombectomía 6–24 h
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2012.", "Los principales factores de riesgo para el Accidente Vascular Cerebral de vasos pequeños (30 a 300 um; 20% de todos los ACV) son:"]]
+La respuesta es: Hipertensión arterial y envejecimiento. ~ Hipertensión arterial y envejecimiento ~ Conarem 2012
+El cursillo lo explica así. Los principales factores de riesgo del infarto lacunar son la hipertensión y el envejecimiento.
 
 # 🩸 | Hemorragia en la cabeza
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Dos tipos", "Subaracnoidea", "Lo que viene después", "Un caso para pensar"]]
-En la hemorragia cerebral se rompe un vaso. Si la sangre queda dentro del cerebro, la causa más común es la presión alta. Si queda alrededor, suele ser un aneurisma que se rompió. ~ ACV hemorrágico: se rompe un vaso
-Por fuera puede parecerse a un A C V isquémico, pero el tratamiento es opuesto. Por eso, antes de tratar, siempre se hace una tomografía.
-== Entenderlo a fondo | ["steps", ["Se rompe el vaso", "La sangre ocupa lugar", "Sube la presión", "El hematoma crece en horas"]]
-El hematoma puede seguir creciendo durante las primeras horas. Por eso acá sí se baja la presión pronto, a unos ciento cuarenta. ~ Bajar la sistólica a ≈140
-Si toma anticoagulantes, revertirlos es lo primero. Cada minuto sangra más. ~ Revertir la anticoagulación
-En la subaracnoidea, el paciente dice que es el peor dolor de su vida y que empezó de golpe. Aunque la tomografía salga normal, si pasaron horas se hace una punción. ~ Trueno: TC, y si es normal, punción
-Entre el cuarto y el décimo día, las arterias se cierran por espasmo, y puede tener un infarto encima. Se previene con nimodipina. ~ Vasoespasmo: días 4–14, nimodipina
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Dos tipos", "Subaracnoidea", "Lo que viene después", "Una pregunta de examen"]]
+En la clase anterior vimos «Isquemia cerebral». Ahora pasamos a otro tema: Hemorragia en la cabeza. ~ Medicina Interna, semana 25
+Para ubicarnos, esto dice el cursillo. Hemorragia intracerebral: la hipertensión, coagulopatía, simpaticomiméticos (cocaína, metanfetamina) y angiopatía amiloide cerebral causan la mayor parte de las hemorragias.
+== Entenderlo a fondo | ["steps", ["Hemorragia intracraneal", "Hemorragia intracerebral"]]
+Hemorragia intracraneal: es una forma de apoplejía.
+Hemorragia intracerebral: la hemorragia parenquimatosa hipertensiva suele ser consecuencia de la rotura espontánea de una pequeña arteria penetrante en la profundidad del cerebro, las ubicaciones más frecuentes son los ganglios basales, tálamo, cerebelo y protuberancia.
+La mayor parte de estas hemorragias evolucionan a lo largo de 30 a 90 minutos, mientras que las secundarias a un tratamiento anticoagulante se prolongan hasta 24 a 48 h.
+Suelen comenzar en forma repentina, con un déficit neurológico focal, el déficit focal empeora en el término de 30-90 min y se acompaña de disminución del nivel de conciencia y signos de incremento de presión intracraneal, como cefalea y vómito.
+La angiopatía por amiloide cerebral constituye la causa más frecuente de hemorragia lobar en el anciano.
 == Dos tipos | ["scale",[["bad","En el cerebro","hipertensión: putamen"],["bad","Alrededor","aneurisma: trueno"]]]
 El lugar más común de la hipertensiva es el putamen. ~ HTA: putamen
 Si un joven tiene una hemorragia cerebral, preguntale por cocaína. ~ <45 años: cocaína, anfetaminas
@@ -91,119 +90,113 @@ En el anciano, repetida y cerca de la corteza: amiloide. ~ Lobar recurrente: ang
 == Subaracnoidea | ["steps",["La peor cefalea de su vida","Tomografía","Normal: punción lumbar","Sangre igual en los 4 tubos","Angiotomografía"]]
 Los tubos no se aclaran: no fue la aguja. ~ Sangre igual en tubo 1 y 4 ~ Conarem Sub 2026
 Tomografía en las primeras seis horas ve casi todas. ~ TC <6 h: sensibilidad ≈100 %
-Nimodipina veintiún días, y cerrar el aneurisma. ~ Nimodipina 60 mg c/4 h × 21 días
 == Lo que viene después | ["time",[["24–72 h","vuelve a sangrar"],["4–14 días","vasoespasmo"],["Días","hidrocefalia, sodio bajo"]]]
 Al séptimo día, si se pone confuso, es vasoespasmo. ~ Vasoespasmo: días 4–14
-== Caso | ["caso",["💊","Mujer de 72 años con warfarina, INR 4,2. Cefalea, vómitos, se duerme. Tomografía: sangre en el cerebelo de 4 cm.","¿Qué hacés?"]]
-Revertir ya: vitamina K y complejo protrombínico. ~ Vit K + concentrado de protrombina
-Cerebelo de más de tres centímetros se opera: aprieta el tronco. ~ Cerebelo >3 cm: evacuar
-Si el anticoagulante fuera dabigatrán, el antídoto sería el idarucizumab. ~ Dabigatrán: idarucizumab
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Tercer Turbo Conarem.", "Paciente con cefalea matutina progresiva, náuseas y papiledema. Resonancia magnética muestra hemorragia espontánea en ganglios basales. ¿Cuál es la etiología más probable?"]]
+La respuesta es: Hipertensión arterial crónica. ~ Hipertensión arterial crónica ~ Tercer Turbo Conarem
+El cursillo lo explica así. La hemorragia parenquimatosa hipertensiva suele ser consecuencia de la rotura espontánea de una pequeña arteria penetrante en la profundidad del cerebro, las ubicaciones más frecuentes son los ganglios basales, tálamo, cerebelo y protuberancia.
 
 # 🤕 | Cefaleas
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las tres primarias", "Cortar y prevenir", "Las raras", "Un caso para pensar"]]
-La mayoría de los dolores de cabeza no tienen una lesión detrás: el dolor es la enfermedad. Son tres los principales: la tensional, la migraña y la cefalea en racimos. ~ Cefalea primaria: el dolor ES la enfermedad
-Se separan por cómo es el dolor, cuánto dura y qué hace el paciente mientras le duele. Vemos cómo se corta cada uno, y cómo se previene.
-== Entenderlo a fondo | ["steps", ["Tensional: aprieta, sigue con su día", "Migraña: late, se acuesta", "Racimos: atroz, camina"]]
-Mirá qué hace el paciente. El de tensional sigue trabajando. El de migraña busca un cuarto oscuro. El de racimos no puede quedarse quieto. ~ La conducta orienta
-El triptán corta la migraña si se toma al principio. No se usa si tiene enfermedad del corazón, porque cierra las arterias. ~ Triptanes: no en cardiopatía isquémica
-Se previene si tiene más de cuatro días por mes. No es para cortar el dolor, sino para tener menos. ~ Prevención: ≥4 días al mes
-Hay señales que obligan a estudiar: dolor súbito, primera vez después de los cincuenta, fiebre, un déficit, o que empeore al acostarse. ~ Alarma: súbita, >50 años, fiebre, déficit
-== Las tres primarias | ["scale",[["ok","Tensional","banda, los dos lados: la más común"],["warn","Migraña","4–72 h, un lado, late, luz"],["bad","Racimos","ojo rojo, 15–180 min, camina"]]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las tres primarias", "Cortar y prevenir", "Las raras", "Una pregunta de examen"]]
+Ya vimos «Hemorragia en la cabeza». El tema que sigue es Cefaleas. ~ Medicina Interna, semana 25
+Para ubicarnos, esto dice el cursillo. Migraña: es la segunda causa más común de cefalea y la causa más frecuente relacionada con cefalea y etiología neurológica más importante de incapacidad en el mundo.
+== Entenderlo a fondo | ["steps", ["Cefalea tensional", "Hemicránea paroxística", "Cefalea primaria relacionada con la actividad sexual"]]
+Cefalea tensional: describe al síndrome de cefalea crónica caracterizado por molestia bilateral, similar a la presión producida por una banda.
+Puede ser episódica o crónica, si es que se presenta por más de 15 días por mes.
+Hemicránea paroxística: el dolor tiende a ser retroorbitario pero puede experimentarse en cualquier parte de la cabeza.
+La indometacina puede suprimir por completo las crisis y es el tratamiento preferido.
+Cefalea primaria relacionada con la actividad sexual: en casi el 50% de los pacientes, la cefalea relacionada con la actividad sexual cede en los siguientes 6 meses.
+Puede utilizarse propranolol para prevenir la cefalea que recurre de forma regular o con frecuencia. ~ Lo tomaron en el examen ~ Conarem 2022
+== Las tres primarias | ["scale", [["ok", "Tensional", "banda, los dos lados: la más común"], ["warn", "Migraña", "4–72 h, un lado, late, luz"]]]
 De las tres, la más común es la cefalea tensional. ~ Tensional ~ FCM-UNA 2025
 Migraña: cuatro a setenta y dos horas, de un lado, y empeora al moverse. ~ Migraña: 4–72 h ~ Conarem 2021
 Lo que más la acompaña son las náuseas. ~ Náuseas ~ Conarem Sub 2023
-Migraña se acuesta. Racimos no puede quedarse quieto. ~ Migraña: quieto · Racimos: agitado
 == Cortar y prevenir | ["scale",[["ok","Cortar","AINE, triptán; no con infarto"],["ok","Prevenir","propranolol, topiramato, amitriptilina, anti-CGRP"],["ok","Racimos","oxígeno 12 L, sumatriptán; verapamilo"]]]
 Más de diez días por mes de pastillas hace cefalea por la pastilla. ~ Abuso de analgésicos
 Con la actividad sexual y repetida: propranolol. ~ Cefalea sexual: propranolol ~ Conarem 2022
 == Las raras | ["scale",[["warn","SUNCT","segundos, ojo que llora: lidocaína"],["ok","Hemicránea paroxística","indometacina"],["bad","Trueno","sangre hasta demostrar lo contrario"]]]
 Segundos, muchas veces por día, con ojo rojo: lidocaína en vena. ~ SUNCT: lidocaína ~ Conarem 2021
 Si se cura con indometacina, es hemicránea. ~ Hemicránea: indometacina
-== Caso | ["caso",["😴","Mujer de 30 años que toma anticonceptivos. Cefalea hace 10 días, vómitos, papila hinchada, y hoy convulsionó.","¿Migraña?"]]
-Papila hinchada y pastilla: pensá en un trombo de las venas. ~ Trombosis venosa cerebral
-Hay que pedir una resonancia que muestre también las venas. ~ RM + venografía
-Heparina, aunque haya un poco de sangre. ~ Heparina, aun con hemorragia
-Y se suspende el anticonceptivo, porque favoreció el coágulo. ~ Suspender estrógenos
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2010.", "¿Cuál es la cefalea primaria más frecuente?"]]
+La respuesta es: Cefalea tensional. ~ Cefalea tensional ~ Conarem 2010
+El cursillo lo explica así. La migraña debe diferenciarse de la cefalea tensional, que es el síndrome de cefalea primario más común en la población.
 
 # 🗝️ | Demencias
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Quién es quién", "Lo que se puede arreglar", "Wernicke", "Un caso para pensar"]]
-La demencia es la pérdida de la memoria y de otras funciones del cerebro, al punto de que la persona ya no puede manejarse sola. La causa más común es el Alzheimer. ~ Demencia: pierde memoria y autonomía
-Hay otras que se distinguen por cómo empiezan. Y algunas se pueden curar, por eso siempre hay que buscarlas antes de resignarse.
-== Entenderlo a fondo | ["steps", ["Se juntan proteínas anormales", "Mueren neuronas", "Se pierde memoria reciente", "Después el resto", "Pierde autonomía"]]
-En el Alzheimer se pierde primero lo nuevo. Se acuerda de su infancia, pero no de lo que desayunó, porque la enfermedad empieza en el hipocampo. ~ Memoria reciente: hipocampo
-Otras empiezan distinto. Si primero cambió la personalidad, es la frontotemporal. Si ve cosas y fluctúa, cuerpos de Lewy. Si empeora en escalones, vascular. ~ Personalidad: FT · Visiones: Lewy · Escalones: vascular
-A todos se les piden T S H, vitamina B doce y una imagen, porque un hipotiroidismo, un hematoma o una hidrocefalia se pueden arreglar. ~ Reversibles: B12, TSH, hematoma, hidrocefalia
-Si se confundió en días, no es demencia: es un delirio. Buscá una infección, un remedio o retención de orina. ~ Agudo y fluctuante: delirium
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Quién es quién", "Lo que se puede arreglar", "Wernicke", "Una pregunta de examen"]]
+Dejamos atrás «Cefaleas» y empezamos Demencias. ~ Medicina Interna, semana 25
+Para ubicarnos, esto dice el cursillo. Demencia frontotemporal: se refiere a un grupo de síndromes clínicos vinculados por la degeneración lobular frontotemporal subyacente.
+== Entenderlo a fondo | ["steps", ["Demencia vascular", "Demencia frontotemporal", "Otras causas de demencia"]]
+Demencia vascular: el daño cognitivo vascular y la demencia vascular se refieren a los déficits cognitivos y al comportamiento en un espectro de gravedad que se relaciona con la enfermedad vascular cerebral. ~ Lo tomaron en el examen ~ Conarem 2020
+Los marcadores de enfermedad de pequeño vaso en las neuroimágenes, como zonas hiperintensas en la sustancia blanca de supuesto origen vascular, microhemorragias, microinfartos corticales y aumento de espacios de Virchow-Robin elevan el riesgo de demencia.
+Demencia frontotemporal: la variante conductual es el síndrome de demencia frontotemporal más frecuente, la disfunción social y emocional se manifiesta como apatía, desinhibición, compulsividad, pérdida de la empatía e ingestión excesiva de alimento, muchas veces acompañados de deficiencias en el control ejecutivo. ~ Lo tomaron en el examen ~ Conarem 2018; Conarem 2022 y 2023
+La marca distintiva patológica macroscópica es la atrofia focal de la corteza frontal, insular o temporal.
+Otras causas de demencia: la enfermedad de Creutzfeldt-Jakob es un trastorno de progresión rápida que se acompaña de demencia, signos corticales focales, rigidez y mioclono, lo que causa la muerte en menos de un año después de los primeros síntomas.
+La deficiencia de tiamina prolongada puede ocasionar el síndrome de Korsakoff, donde el paciente es incapaz de recordar nueva información a pesar de que la memoria inmediata, la capacidad de atención y el nivel de conciencia sean normales.
 == Quién es quién | ["scale",[["warn","Alzheimer","memoria reciente; hipocampo"],["warn","Vascular","escalones, infartos"],["warn","Lewy","ve cosas, parkinson, fluctúa"],["warn","Frontotemporal","apático, desinhibido, come de más"]]]
 Al principio, la imagen del Alzheimer puede ser normal. ~ Alzheimer precoz: imagen normal ~ Conarem 2021
 Si la causa son muchos infartos chiquitos, la demencia es vascular. ~ Vascular ~ Conarem 2020
 Apatía, desinhibición, comer de más y manías: frontotemporal. ~ Frontotemporal ~ Conarem 2022 y 2023
 El electroencefalograma no sirve para diagnosticar el Alzheimer. ~ EEG: no característico ~ Conarem Sub 2023
 == Lo que se puede arreglar | ["cards",[["🦋","TSH"],["💉","B12"],["💧","Hidrocefalia normotensiva"],["😔","Depresión"],["🧪","Sífilis, VIH"]]]
-Camina con pies pegados, se orina y se olvida: hidrocefalia normotensiva. ~ Marcha + incontinencia + demencia
 Una depresión en un anciano puede parecer una demencia, y se cura. ~ Seudodemencia depresiva
 == Wernicke | ["steps",["Alcohol, vómitos, desnutrición","Falta tiamina","Ojos, marcha, confusión","Tiamina antes que glucosa","Si no: Korsakoff, inventa recuerdos"]]
 Ojos que no se mueven, marcha torpe y confuso. ~ Wernicke: déficit de tiamina ~ Conarem 2024
 Aunque se trate, no siempre se recupera del todo. ~ Recuperación: no siempre total ~ Conarem Sub 2023
-== Caso | ["caso",["👻","Hombre de 74 años. Ve niños en la sala, a ratos está bien y a ratos no, camina rígido. Le dan haloperidol y queda duro como piedra.","¿Qué tiene?"]]
-Visiones, fluctúa y parkinson: cuerpos de Lewy. ~ Cuerpos de Lewy
-Estos pacientes son muy sensibles a los antipsicóticos, y pueden empeorar mucho. ~ Haloperidol: contraindicado
-Suspender, y rivastigmina. Quetiapina mínima, si no queda otra. ~ Rivastigmina; quetiapina en dosis baja
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2023.", "En la demencia frontotemporal, los trastornos neuropsiquiátricos característicos son:"]]
+La respuesta es: Apatía, comer en exceso, desinhibición, compulsividad. ~ Apatía, comer en exceso, desinhibición, compulsividad ~ Conarem 2023
+El cursillo lo explica así. La variante conductual es el síndrome de demencia frontotemporal más frecuente, la disfunción social y emocional se manifiesta como apatía, desinhibición, compulsividad, pérdida de la empatía e ingestión excesiva de alimento, muchas veces acompañados de deficiencias en el control ejecutivo.
 
 # 🫨 | Parkinson y movimientos
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Parkinson", "Otros", "Un caso para pensar"]]
-En la enfermedad de Parkinson se mueren las neuronas que fabrican dopamina, que es la que permite iniciar y suavizar los movimientos. Por eso el paciente se mueve lento, está rígido y tiembla en reposo. ~ Parkinson: falta dopamina
-Vemos cómo se diagnostica, cómo se trata, y otros problemas del movimiento que se le parecen.
-== Entenderlo a fondo | ["steps", ["Mueren neuronas de la sustancia negra", "Falta dopamina", "Cuesta empezar a moverse", "Rigidez y temblor"]]
-Cuando aparece el temblor, ya se perdió más de la mitad de esas neuronas. Años antes puede haber estreñimiento, pérdida del olfato y sueños agitados. ~ Antes: anosmia, estreñimiento, sueño REM
-El temblor es en reposo, y mejora al usar la mano. En el temblor esencial es al revés: aparece al servir agua. ~ Parkinson: reposo · Esencial: acción
-La dopamina no pasa al cerebro, por eso se da levodopa. La carbidopa evita que se transforme antes de llegar, y así da menos náuseas. ~ Levodopa + carbidopa
-Con los años el efecto dura menos, y aparecen movimientos de más. Por eso, en los jóvenes a veces se empieza con otros remedios. ~ Fluctuaciones y discinesias
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Parkinson", "Otros"]]
+En la clase anterior vimos «Demencias». Ahora pasamos a otro tema: Parkinson y movimientos. ~ Medicina Interna, semana 25
+Para ubicarnos, esto dice el cursillo. Enfermedad de Parkinson. Tratamiento: la levodopa ha sido la base del tratamiento de la enfermedad y sigue siendo el tratamiento sintomático más eficaz. ~ Lo tomaron en el examen ~ FCM-UNA 2025
+== Entenderlo a fondo | ["steps", ["Enfermedad de Parkinson", "Tratamiento"]]
+Enfermedad de Parkinson: la enfermedad de Parkinson ocupa el segundo lugar entre las enfermedades neurodegenerativas, sólo después de la enfermedad de Alzheimer.
+Enfermedad de Parkinson. Tratamiento: el hecho de no experimentar mejoría con levodopa después de un lapso de prueba adecuado debe hacer que se cuestione el diagnóstico.
+Las complicaciones motoras inducidas por la levodopa consisten en fluctuaciones de la respuesta motora y presencia de movimientos involuntarios conocidos como discinesias.
+Las discinesias tienden a presentarse en el momento del máximo beneficio clínico y de la concentración plasmática máxima del fármaco, tienen naturaleza coreiforme.
+Casi todas las técnicas quirúrgicas contra la enfermedad que se practican hoy en día utilizan estimulación cerebral profunda, que logra resultados impresionantes con respecto al temblor y las discinesias, pero no supera la mejoría ni controla las manifestaciones que no responden a la levodopa.
 == Parkinson | ["cards",[["🤏","Tiembla en reposo"],["🐢","Lento"],["⚙️","Rueda dentada"],["🚶","Se desequilibra"]]]
 Para diagnosticarlo tiene que haber lentitud, y además temblor o rigidez. ~ Bradicinesia + temblor o rigidez
 La inestabilidad es cardinal, pero llega tarde. ~ Inestabilidad postural ~ Conarem Sub 2025
 El remedio más eficaz es la levodopa, que se da junto con carbidopa. ~ Levodopa/carbidopa ~ FCM-UNA 2025
 La metoclopramida y los antipsicóticos pueden causar un cuadro igual al Parkinson. ~ Secundario: antidopaminérgicos
-== Otros | ["scale",[["ok","Temblor esencial","al usar la mano, familia, mejora con alcohol: propranolol"],["bad","Huntington","corea + psiquis, 40 años, papá"],["warn","Sydenham","niña tras estreptococo"],["warn","Piernas inquietas","hierro bajo"]]]
+== Otros | ["scale", [["ok", "Temblor esencial", "al usar la mano, familia, mejora con alcohol: propranolol"], ["warn", "Sydenham", "niña tras estreptococo"], ["warn", "Piernas inquietas", "hierro bajo"]]]
 Tiembla al tomar la sopa: esencial. En reposo: Parkinson. ~ Acción: esencial · Reposo: Parkinson
 El Huntington se debe a que una parte del gen, C A G, está repetida demasiadas veces. ~ Huntington: CAG, dominante
-== Caso | ["caso",["🔥","Paciente con Parkinson, internado, le suspendieron la levodopa por 3 días. Fiebre 40, rígido, confuso, CPK 9.000.","¿Meningitis?"]]
-Rígido, fiebre y C P K altísima, tras cortar la levodopa. ~ Síndrome tipo neuroléptico maligno
-Devolverle la levodopa, aunque sea por sonda, y enfriar. ~ Reiniciar levodopa + enfriar + líquidos
-Si es grave, se usan dantroleno o bromocriptina. ~ Dantroleno, bromocriptina
 
 # 🧤 | Nervios
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Guante y calcetín", "La cara", "Un caso para pensar"]]
-Las neuropatías son enfermedades de los nervios que van a los brazos, las piernas y la cara. Dan hormigueo, dolor, falta de sensibilidad o debilidad. ~ Neuropatía: se dañan los nervios de brazos y piernas
-Primero vemos las que empiezan en los pies y suben, donde la causa más común es la diabetes. Después la parálisis de la cara, y cómo saber si viene del nervio o del cerebro.
-== Entenderlo a fondo | ["steps", ["Los nervios más largos se dañan primero", "Empieza en los pies", "Sube como una media", "Llega a las manos"]]
-El nervio del pie mide un metro, y es el más difícil de alimentar. Por eso las enfermedades de todo el cuerpo empiezan por ahí, de los dos lados. ~ Depende de la longitud: pies primero
-Si toma un solo nervio, pensá en que está atrapado, como el mediano en la muñeca. ~ Un solo nervio: compresión
-En la cara, fijate en la frente. Si no puede arrugarla, el daño es del nervio, y es un Bell. Si puede, el daño es del cerebro, y es un A C V. ~ Frente paralizada: periférica · Conservada: central
-En el Bell, lo más importante es proteger el ojo que no se cierra, con gotas de día y un parche de noche. ~ Proteger la córnea
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Guante y calcetín", "La cara", "Una pregunta de examen"]]
+Ya vimos «Parkinson y movimientos». El tema que sigue es Nervios. ~ Medicina Interna, semana 25
+== Entenderlo a fondo | ["steps", ["Neuralgia del trigémino", "Parálisis de Bell"]]
+Neuralgia del trigémino: se caracteriza por paroxismos de dolor muy intenso de los labios, las encías, los carrillos y el mentón.
+Los paroxismos tienden a reaparecer a menudo noche y día, varias veces por semana.
+Otro signo característico es la presencia de zonas desencadenantes, típicamente en la cara, los labios o la lengua, como lavarse la cara, cepillarse los dientes o quedar expuestos a una corriente de aire, generan dolor muy intenso.
+Parálisis de Bell: en la parálisis aguda de Bell hay inflamación del nervio facial con células mononucleares, consistente con una causa infecciosa o inmunitaria.
+Un ciclo de glucocorticoides (prednisona) durante los cinco primeros días, disminuyendo luego la dosis durante los cinco días siguientes, acorta el periodo de recuperación y mejora de manera moderada el pronóstico funcional. ~ Lo tomaron en el examen ~ Conarem 2019
 == Guante y calcetín | ["cards",[["🍬","Diabetes: la más común"],["🍷","Alcohol"],["💊","Isoniazida, quimio"],["💉","B12"]]]
 La primera causa de esta neuropatía es la diabetes. ~ Polineuropatía: DM2 ~ FCM-UNA 2021
 Pregabalina, duloxetina o amitriptilina para el dolor. ~ Dolor neuropático: duloxetina, pregabalina
-== La cara | ["scale",[["warn","Bell","toda la media cara; no cierra el ojo"],["bad","Derrame","solo abajo; la frente se mueve"],["warn","Trigémino","descarga al lavarse los dientes"]]]
+== La cara | ["scale", [["warn", "Bell", "toda la media cara; no cierra el ojo"], ["warn", "Trigémino", "descarga al lavarse los dientes"]]]
 ¿Arruga la frente? Si puede, es del cerebro. ~ Frente conservada: central
 La parálisis de Bell se trata con prednisona, y hay que empezarla en los primeros días. ~ Bell: prednisona <5 días ~ Conarem 2019 y 2020
 Y cuidar el ojo, que no se cierra. ~ Proteger la córnea
 La neuralgia del trigémino se trata con carbamazepina. ~ Trigémino: carbamazepina
-== Caso | ["caso",["👂","Hombre con media cara caída. Dolor fuerte en el oído, vesículas en la oreja, vértigo.","¿Bell común?"]]
-Vesículas en la oreja: es el virus de la varicela. ~ Ramsay Hunt: herpes zóster
-Se le da aciclovir o valaciclovir, junto con prednisona. ~ Valaciclovir + prednisona
-Se recupera peor que Bell. Empezá antes de tres días. ~ Peor pronóstico; tratar <72 h
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2020.", "En caso de parálisis de Bell, acorta el periodo de recuperación y mejora de manera moderada el pronóstico funcional el uso en los primeros 5 días de:"]]
+La respuesta es: Glucocorticoides. ~ Glucocorticoides ~ Conarem 2020
+El cursillo lo explica así. Un ciclo de glucocorticoides (prednisona) durante los cinco primeros días, disminuyendo luego la dosis durante los cinco días siguientes, acorta el periodo de recuperación y mejora de manera moderada el pronóstico funcional.
 
 # 🎯 | Esclerosis múltiple
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Brotes", "Tratar", "Neuromielitis", "Un caso para pensar"]]
-Los nervios del cerebro están cubiertos por una capa llamada mielina, como el plástico de un cable. En la esclerosis múltiple, las defensas la atacan por zonas, y la señal se corta. ~ EM: las defensas atacan la mielina
-Le da sobre todo a mujeres jóvenes, y viene por brotes. Vemos cómo se diagnostica, cómo se trata, y una enfermedad parecida que hay que separar.
-== Entenderlo a fondo | ["steps", ["Las defensas entran al cerebro", "Atacan la mielina", "La señal se corta", "Se repara un poco", "Queda una cicatriz"]]
-Para diagnosticarla hay que demostrar dos cosas: lesiones en distintos lugares, y en distintos momentos. ~ Diseminación en espacio y tiempo
-Muchas veces empieza por el ojo: pierde la visión de un lado en días, y le duele al moverlo. ~ Neuritis óptica: inicio frecuente
-Los síntomas empeoran con el calor, después de un baño caliente o con fiebre. No es un brote nuevo, sino que la mielina dañada conduce peor. ~ Uhthoff: empeora con el calor
-El corticoide acorta el brote, pero no cambia el futuro. Lo que cambia el futuro son los remedios que se toman todos los días, y cuanto antes, mejor. ~ Corticoide: brote · Modificadores: pronóstico
-== Brotes | ["cards",[["👁️","Neuritis: duele y no ve"],["🖐️","Hormigueo"],["⚡","Lhermitte al bajar la cabeza"],["🔥","Empeora con calor"]]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Brotes", "Tratar", "Neuromielitis"]]
+Dejamos atrás «Nervios» y empezamos Esclerosis múltiple. ~ Medicina Interna, semana 25
+Para ubicarnos, esto dice el cursillo. Esclerosis múltiple (EM): es una enfermedad autoinmunitaria caracterizada por la tríada de inflamación, desmielinización, gliosis (tejido cicatricial) y pérdida neuronal.
+== Entenderlo a fondo | ["steps", ["Esclerosis múltiple (EM)", "Manifestaciones clínicas"]]
+Esclerosis múltiple (EM): las lesiones suelen ocurrir en diferentes instantes y en distintas localizaciones del SNC, es decir, están diseminadas en tiempo y espacio.
+La edad de inicio se encuentra entre 20 y 40 años.
+Los factores de riesgo bien establecidos incluyen deficiencia de vitamina D, exposición al VEB después de la infancia temprana y tabaquismo.
+La desmielinización es el sello distintivo de la enfermedad. ~ La desmielinización es el sello distintivo de la enfermedad
+Esclerosis múltiple (EM). Manifestaciones clínicas: son muy variadas y dependen del sitio del SNC en que se encuentren las lesiones.
+== Brotes | ["cards", [["👁️", "Neuritis: duele y no ve"], ["🖐️", "Hormigueo"], ["🔥", "Empeora con calor"]]]
 Lesiones en distintos lugares, y en distintos momentos. ~ Diseminación en espacio y tiempo
 Lo primero no suele ser la debilidad: es lo sensitivo o la vista. ~ Inicio: sensitivo u óptico ~ FCM-UNA 2024
 En la resonancia se ven manchas alrededor de los ventrículos del cerebro. ~ RM: placas periventriculares
@@ -213,20 +206,16 @@ El corticoide acorta el brote, pero no cambia el final. ~ Corticoide: acorta el 
 == Neuromielitis | ["scale",[["bad","NMO","los dos ojos + médula larga; AQP4"],["warn","EM","un ojo, placas chicas"]]]
 Acuaporina cuatro, en el setenta por ciento. ~ NMO: anti-AQP4 70 % ~ Conarem Sub 2025
 En la neuromielitis no se da interferón, porque la empeora. ~ Interferón: empeora la NMO
-== Caso | ["caso",["👁️","Mujer de 28 años. Dolor al mover el ojo y ve los colores apagados. Dos manchas en la resonancia. Le das prednisona 60 mg por boca.","¿Está bien?"]]
-En la neuritis óptica, esa dosis por boca sube las recaídas. ~ Prednisona oral estándar: ↑ recidivas
-Metilprednisolona en vena, un gramo, tres días. ~ Metilprednisolona 1 g IV × 3
-Y con esas manchas, seguimiento por esclerosis. ~ Placas en RM: alto riesgo de EM
 
 # 💪 | Guillain-Barré y miastenia
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Guillain-Barré", "Miastenia", "Botulismo y Lambert", "Un caso para pensar"]]
-En esta clase vemos enfermedades que quitan la fuerza. En el Guillain Barré se dañan los nervios, y la debilidad sube desde los pies en días. En la miastenia falla la unión entre el nervio y el músculo, y el paciente se cansa a medida que usa la fuerza. ~ Debilidad: ¿el nervio o la unión con el músculo?
-En las dos, el peligro es que se debiliten los músculos que respiran.
-== Entenderlo a fondo | ["steps", ["Guillain: se daña la mielina, sube", "Miastenia: faltan receptores, se cansa", "Los dos: cuidar la respiración"]]
-En el Guillain Barré, los reflejos desaparecen. Es el dato que más ayuda a reconocerlo. ~ Arreflexia ascendente
-La respiración puede fallar aunque la saturación esté normal. Hay que medir cuánto aire puede soplar, varias veces por día. ~ Capacidad vital <20 ml/kg: intubar
-En la miastenia, los párpados caen a la tarde y mejoran al descansar. Los reflejos y la sensibilidad son normales. ~ Fatiga: peor a la tarde; reflejos normales
-Muchos remedios comunes empeoran la miastenia: algunos antibióticos, betabloqueantes y el magnesio. Hay que revisar siempre antes de indicarle algo. ~ Evitar: aminoglucósidos, quinolonas, magnesio
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Guillain-Barré", "Miastenia", "Botulismo y Lambert", "Una pregunta de examen"]]
+En la clase anterior vimos «Esclerosis múltiple». Ahora pasamos a otro tema: Guillain-Barré y miastenia. ~ Medicina Interna, semana 25
+Para ubicarnos, esto dice el cursillo. Miastenia gravis: es un trastorno de las uniones neuromusculares caracterizado por debilidad y fatiga fácil de músculo estriado.
+== Entenderlo a fondo | ["steps", ["Tratamiento", "Miastenia gravis"]]
+Esclerosis múltiple (EM). Tratamiento: el tratamiento debe iniciarse lo antes posible después del diagnóstico.
+A menudo se elige la inmunoglobulina como tratamiento inicial por la facilidad de administración y por la seguridad ya confirmada. ~ Lo tomaron en el examen ~ Conarem 2019
+Miastenia gravis: distribución típica, sin arreflexia ni disminución de la sensibilidad o de otras funciones neurológicas.
+El diagnóstico debe confirmarse siempre antes de emprender el tratamiento definitivo.
 == Guillain-Barré | ["steps",["Diarrea o resfrío","1–3 semanas","Piernas flojas que sube","Sin reflejos","Puede dejar de respirar"]]
 En el líquido cefalorraquídeo hay muchas proteínas, pero casi no hay células. ~ Disociación albuminocitológica ~ Conarem 2021
 Sin fiebre al inicio. Si hay, dudá. ~ Fiebre al inicio: dudar
@@ -234,14 +223,11 @@ Se trata con inmunoglobulina o plasmaféresis. Los corticoides no sirven. ~ IgIV
 Capacidad vital menor a veinte por kilo: intubar. ~ CV <20 ml/kg: intubar
 == Miastenia | ["steps",["Anticuerpos tapan el receptor","Se cansa al repetir","Párpado, vista doble, masticar","Reflejos y sensibilidad normales"]]
 Empeora con el día, y mejora con hielo en el párpado. ~ Prueba del hielo +
-Anti receptor de acetilcolina. Tomografía por el timo. ~ Anti-AChR; TC: timoma
 Se trata con piridostigmina y corticoides, y muchas veces se saca el timo. ~ Piridostigmina + inmunosupresor + timectomía
 == Botulismo y Lambert | ["scale",[["bad","Botulismo","BAJA, pupilas grandes, conserva casera"],["warn","Lambert-Eaton","mejora al repetir; cáncer de pulmón"]]]
-En el Guillain Barré la debilidad sube desde los pies. En el botulismo baja desde la cara. ~ Guillain: asciende · Botulismo: desciende
 Lambert: mejora con el uso, y buscá un microcítico. ~ Lambert-Eaton: microcítico
-== Caso | ["caso",["😮‍💨","Mujer con miastenia. Le dan ciprofloxacina por una cistitis. A los 2 días no traga, voz nasal, no levanta la cabeza. Satura 97 %.","¿Tranquilo, satura bien?"]]
-No te confíes: la saturación cae al final. ~ SatO₂ normal: engaña
-Hay que medirle la capacidad vital, y llevarla a terapia intensiva. ~ Crisis miasténica: medir CV
-Quinolonas, aminoglucósidos, magnesio y betabloqueantes la descompensan. ~ Evitar: quinolonas, aminoglucósidos, Mg
-El tratamiento de la crisis es plasmaféresis o inmunoglobulina. ~ Plasmaféresis o IgIV
+== Pregunta de examen | ["caso", ["📝", "En el tratamiento del síndrome de Guillain-Barre,", "¿Cual es el tratamiento de elección?"]]
+La respuesta es: Inmunoglobulina intravenosa a altas dosis o plasmaféresis. ~ Inmunoglobulina intravenosa a altas dosis o plasmaféresis ~ Conarem 2006
+El cursillo lo explica así. Puede iniciarse inmunoglobulina IV en dosis altas o plasmaféresis.
 Con esto cerramos la semana veinticinco. ¡Qué cabeza, doc!
+

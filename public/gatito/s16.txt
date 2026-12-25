@@ -17,14 +17,14 @@ Hasta cuatro centímetros con pocos ganglios, cirugía conservadora. ~ ≤4 cm, 
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🔭 | Laparoscopia
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por qué se infla", "Lo que le hace al cuerpo", "Dos sustos", "Entrar sin lastimar", "Un caso para pensar"]]
-La laparoscopia es operar por agujeros pequeños, con una cámara. Para tener lugar donde trabajar, se infla el abdomen con dióxido de carbono. ~ Laparoscopia: operar por agujeros chicos
-Ese gas a presión cambia la circulación y la respiración del paciente. Entender eso explica casi todas sus complicaciones.
-== Entenderlo a fondo | ["steps", ["Se infla con CO₂", "Sube la presión del abdomen", "Se aplastan las venas", "El diafragma sube", "Vuelve menos sangre"]]
-Se usa dióxido de carbono porque no se prende fuego con el bisturí eléctrico, y porque se disuelve rápido en la sangre si entra a un vaso. ~ CO₂: no inflamable, muy soluble
-Ese gas se absorbe y vuelve ácida la sangre. El anestesista lo compensa haciendo respirar más al paciente. ~ Hipercapnia: ventilar más
-La presión se mantiene por debajo de quince. Si sube más, aplasta la vena cava, vuelve menos sangre, y cae el gasto del corazón. ~ Presión: 12–15 mmHg
-El dolor de hombro de después no es del hombro: es el gas que quedó irritando el diafragma. Se va en un par de días. ~ Dolor de hombro: irritación del frénico
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por qué se infla", "Lo que le hace al cuerpo", "Dos sustos", "Entrar sin lastimar", "Una pregunta de examen"]]
+Empezamos la semana con este tema: Laparoscopia. Primero te cuento de qué se trata, y después vamos paso a paso. ~ Cirugía, semana 16
+Para ubicarnos, esto dice el cursillo. Laparoscopia: La característica singular de la cirugía laparoscópica es la necesidad de levantar la pared abdominal de los órganos abdominales y hay dos métodos.
+== Entenderlo a fondo | ["steps", ["Laparoscopia", "Cáncer de mama durante el embarazo"]]
+Laparoscopia: la acidosis respiratoria más grave conduce a arritmias cardiacas, la hipercapnia también causa taquicardia y aumento de la resistencia vascular sistémica, que eleva la presión arterial y aumenta la demanda de oxígeno del miocardio.
+La distensión venosa y la disminución del retorno venoso promueven la trombosis venosa. ~ Lo tomaron en el examen ~ Conarem 2019
+Cáncer de mama durante el embarazo: Ocurre en una de cada 3000 embarazadas, las metástasis en los ganglios linfáticos axilares están presentes hasta en 75% de estas mujeres.
+No hay evidencia de teratogenicidad de agentes quimioterapéuticos en el segundo y tercer trimestres.
 == Por qué se infla | ["steps",["CO₂: se absorbe rápido y no se prende fuego","Presión de 12–15 mmHg","Ver y trabajar","Al final se saca el gas"]]
 Se usa dióxido de carbono porque se disuelve bien. Si una burbuja va a la sangre, es menos peligrosa. ~ CO₂: soluble y no inflamable
 El aire no sirve, porque el nitrógeno casi no se absorbe. ~ Aire: nitrógeno poco soluble
@@ -39,19 +39,21 @@ Embolia: de costado izquierdo, cabeza abajo, para atrapar la burbuja en el ventr
 == Entrar sin lastimar | ["cards",[["📍","Ombligo: el lugar más fino"],["✂️","Hasson: abierta"],["🤰","Embarazada: 2.º trimestre"]]]
 Si ya lo operaron, entrá con técnica abierta: Hasson. ~ Cirugías previas: Hasson
 En la embarazada también, y mejor en el segundo trimestre. ~ Embarazo: 2.º trimestre, Hasson
-== Caso | ["caso",["💓","Colecistectomía laparoscópica. Al inflar, la frecuencia cae de 80 a 32.","¿Qué hacés primero?"]]
-Lo primero que hay que hacer es sacar el gas del abdomen. ~ 1.º desinflar
-Atropina, y cuando se recupera, inflar despacio y con menos presión. ~ Atropina; reinflar lento a menor presión
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "¿Cuál es un efecto fisiológico del neumoperitoneo con CO2 en el transcurso de una cirugía laparoscópica?"]]
+La respuesta es: La distensión venosa y disminución del retorno venoso favorecen la trombosis venosa. ~ La distensión venosa y disminución del retorno venoso favorecen la trombosis venosa ~ Cursillo de Apo
+El cursillo lo explica así. La distensión venosa y la disminución del retorno venoso promueven la trombosis venosa.
 
 # 🧴 | Piel que se despega y piel que se infecta
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Stevens Johnson", "Tratarlo", "Infecciones, de afuera hacia adentro", "Mordeduras", "Un caso para pensar"]]
-Acá vemos dos grupos distintos. En el primero, la piel se despega en láminas como una quemadura, casi siempre por un remedio. En el segundo, la piel se infecta. ~ Piel: se despega por un remedio o se infecta
-En las infecciones lo importante es la profundidad: cuanto más abajo, más grave. Al final vemos las mordeduras.
-== Entenderlo a fondo | ["steps", ["Llega el remedio", "Los linfocitos atacan la piel", "Mueren sus células", "La capa de arriba se despega", "Pierde líquido e infecta"]]
-En el Stevens Johnson, las defensas matan a las células de la piel, y la capa superior se desprende como una hoja mojada. Aparece una a tres semanas después de empezar el remedio. ~ 1–3 semanas después del fármaco
-Los culpables más comunes son los antiepilépticos, las sulfas y el alopurinol. Lo que más mejora el pronóstico es suspenderlo rápido. ~ Anticonvulsivantes, sulfas, alopurinol
-Es una quemadura desde adentro. También toma la boca, los ojos y los genitales, y por eso tiene que verlo un oftalmólogo desde el principio. ~ Mucosas: oftalmólogo precoz
-En las infecciones, cuanto más superficial, mejor se ve el borde. La erisipela lo tiene marcado. La celulitis, que es más profunda, lo tiene borroso. ~ Erisipela: borde neto · Celulitis: difuso
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Stevens Johnson", "Tratarlo", "Infecciones, de afuera hacia adentro", "Mordeduras", "Una pregunta de examen"]]
+Dejamos atrás «Laparoscopia» y empezamos Piel que se despega y piel que se infecta. ~ Cirugía, semana 16
+Para ubicarnos, esto dice el cursillo. La piel y el tejido subcutáneo: La piel es un órgano complejo que abarca la superficie del cuerpo y se continúa con las membranas mucosas.
+== Entenderlo a fondo | ["steps", ["Necrólisis epidérmica", "Heridas por mordedura", "Infecciones cutáneas no complicadas"]]
+Necrólisis epidérmica: Es un trastorno mucocutáneo raro, caracterizado por destrucción cutánea en la unión dermoepidérmica.
+Las manifestaciones cutáneas generalmente progresan 7-10 días, mientras que la reepitelización por lo regular ocurre alrededor de las 3 semanas.
+Heridas por mordedura: las bacterias que colonizan las mordeduras humanas son aquellas presentes en la piel o en la boca.
+Éstas incluyen organismos aerobios grampositivos Staphylococcus aureus, Staphylococcus epidermidis, y especies del género Streptococcus, y anaerobios que incluyen especies de Peptococcus, especies de Peptostreptococcus, especies de Bacteroides y Eikenella corrodens (anaerobio facultativo). ~ Lo tomaron en el examen ~ Conarem 2025
+Infecciones cutáneas no complicadas: Involucran un área de superficie relativamente pequeña (<75 cm2) y la invasión bacteriana se limita a la piel y sus apéndices.
+El impetigo es una infeccion superficial, tipicamente de la cara, que ocurre con mas frecuencia en bebes o niños, y produce costras de color miel.
 == Stevens Johnson | ["bars",[["SJS",10,"<10 %"],["Intermedio",22,"10–30 %"],["NET",35,">30 %"]]]
 Es la misma enfermedad. Cambia cuánta piel se pierde. ~ <10 % SJS · >30 % NET
 Empieza hasta ocho semanas después de un fármaco nuevo. ~ Hasta 8 semanas del fármaco
@@ -69,20 +71,21 @@ Gas en los tejidos: fascitis necrosante. Quirófano ya. ~ Gas: patognomónico, d
 == Mordeduras | ["scale",[["warn","Perro y gato","Pasteurella; la del gato se infecta más"],["bad","Humana","Eikenella, estafilococo; mano: grave"]]]
 Las mordeduras se tratan con amoxicilina con ácido clavulánico. ~ Amoxicilina-clavulánico 3–7 días
 En la humana, Eikenella. Clostridium tetani no vive ahí. ~ Humana: Eikenella; C. tetani no ~ Conarem 2025
-== Caso | ["caso",["🦵","Diabético con la pierna roja hace un día. Dolor desproporcionado, piel violácea, crepita. Presión 88/50.","¿Resonancia?"]]
-Dolor que no coincide con lo que se ve, y crepita. ~ Dolor desproporcionado + crepitación
-No esperes la imagen. Se diagnostica abriendo. ~ Exploración quirúrgica inmediata
-Desbridar todo, y antibiótico amplio con clindamicina, que frena la toxina. ~ Clindamicina: inhibe toxinas
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "En cuál de los trastornos inflamatorios de la piel es característico que aparezca un signo de Nikolsky, en donde la presión lateral hace que la capa superficial se desprenda de la capa basal:"]]
+La respuesta es: Necrólisis epidérmica tóxica. ~ Necrólisis epidérmica tóxica ~ Cursillo de Apo
+El cursillo lo explica así. Se conoce comúnmente como síndrome de Stevens-Johnson (SJS) o necrólisis epidérmica tóxica (NET) dependiendo de la extensión de la piel involucrada.
 
 # 🦋 | Lesiones benignas de la piel
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Bultos comunes", "Las que avisan", "Úlceras raras", "Un caso para pensar"]]
-La mayoría de los bultos de la piel son benignos y no necesitan nada. Pero algunas lesiones son un aviso de que puede aparecer un cáncer, y otras indican una enfermedad interna. ~ Bultos y manchas: la mayoría son buenos
-Vemos cómo reconocer las comunes, y cuáles hay que biopsiar o sacar.
-== Entenderlo a fondo | ["steps", ["¿Es nuevo?", "¿Cambia?", "¿Se mueve?", "¿Sangra o no cierra?", "Biopsiar lo dudoso"]]
-Un bulto blando, que se mueve y no cambia hace años, casi siempre es un lipoma. Si tiene un puntito negro en el centro, es un quiste epidérmico. ~ Punto central: quiste epidérmico
-El quiste se saca entero, con su cápsula. Si la dejás, vuelve. Y si está infectado, primero se drena, y se saca más adelante. ~ Sacar con la cápsula; infectado: drenar
-La queratosis actínica es una mancha áspera en la piel que tomó mucho sol. Se siente mejor con el dedo de lo que se ve, y puede transformarse en un cáncer. ~ Queratosis actínica: premaligna
-Toda úlcera que no cierra en semanas, sobre todo encima de una cicatriz vieja, tiene que biopsiarse. Eso se llama úlcera de Marjolin. ~ Marjolin: carcinoma sobre cicatriz
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Bultos comunes", "Las que avisan", "Úlceras raras"]]
+En la clase anterior vimos «Piel que se despega y piel que se infecta». Ahora pasamos a otro tema: Lesiones benignas de la piel. ~ Cirugía, semana 16
+Para ubicarnos, esto dice el cursillo. La piel y el tejido subcutáneo: con aproximadamente 15% del peso corporal total, es el órgano más grande del cuerpo humano.
+== Entenderlo a fondo | ["steps", ["Glándulas sudoríparas", "Lesiones quísticas", "Queratosis"]]
+Glándulas sudoríparas: Las glándulas sudoríparas ecrinas constituyen la mayoría.
+Están presentes en mayor número en las palmas, las plantas de los pies, las axilas y la frente.
+Lesiones quísticas: Son lesiones benignas que se caracterizan por un crecimiento excesivo de la epidermis hacia el centro de la lesión, que resulta en acumulación de queratina.
+Los quistes epidermoides son los quistes cutáneos más comunes y se caracterizan por una epidermis madura completa con una capa granular. ~ Los quistes epidermoides son los quistes cutáneos más comunes
+Queratosis: Las queratosis actínicas son neoplasias de queratinocitos epidérmicos que representan un rango en un espectro de enfermedades que va desde el daño solar hasta el carcinoma espinocelular.
+Las queratosis seborreicas son lesiones benignas de la epidermis y no tiene potencial maligno.
 == Bultos comunes | ["scale",[["ok","Quiste epidermoide","puntito negro en el centro; el más común"],["ok","Lipoma","blando, se mueve; tumor subcutáneo más común"],["ok","Hemangioma","bebé: crece y se va solo"]]]
 Quiste: tiene un poro. Hay que sacarlo con la cápsula, o vuelve. ~ Quiste epidermoide: extirpar con cápsula
 Lipoma mayor de cinco centímetros, duro o que crece rápido: descartar sarcoma. ~ >5 cm o profundo: RM, descartar liposarcoma
@@ -94,19 +97,16 @@ Muchas seborreicas de golpe: buscá un cáncer digestivo. ~ Leser-Trélat: cánc
 Úlcera con borde violáceo que empeora si la limpiás: pioderma. Asociada a colitis. ~ Pioderma: asociado a EII ~ Conarem Sub 2023
 Se trata con corticoides, no con bisturí. ~ Corticoide; desbridar empeora
 Hidradenitis: axilas e ingles, fumadores y obesidad. ~ Hidradenitis: glándulas apocrinas
-== Caso | ["caso",["🦵","Mujer de 38 años con colitis ulcerosa. Úlcera en la pierna, borde violáceo, duele mucho. La limpiaron en quirófano y se duplicó.","¿Qué es?"]]
-Empeoró al operarla: eso se llama patergia. ~ Patergia: empeora con el trauma
-Pioderma gangrenoso: corticoides, y tratar la colitis. ~ Pioderma gangrenoso: inmunosupresión
 
 # ☀️ | Cáncer de piel
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los dos comunes", "Melanoma", "Lo que decide", "Un caso para pensar"]]
-El cáncer de piel es el más frecuente de todos, y el sol es el principal culpable. Hay tres tipos: dos son comunes y casi nunca matan, y el tercero, el melanoma, es raro pero muy agresivo. ~ Basocelular, espinocelular y melanoma
-Vemos cómo se ve cada uno, en qué parte de la cara aparece, y por qué en el melanoma todo depende de los milímetros de profundidad.
-== Entenderlo a fondo | ["steps", ["El sol daña el ADN", "Años después aparece", "Basocelular: crece en el lugar", "Espinocelular: a los ganglios", "Melanoma: a todo el cuerpo"]]
-El basocelular casi nunca da metástasis, pero si se lo deja destruye lo que tiene al lado, como la nariz o el párpado. ~ Basocelular: destruye localmente
-El espinocelular puede ir a los ganglios. Preocupan más los del labio, la oreja, y los de pacientes trasplantados. ~ Espinocelular: labio, oreja, trasplantados
-El melanoma nace de las células que dan color. Crece primero hacia los costados, y en esa etapa se cura sacándolo. Después crece hacia abajo, y ahí encuentra los vasos. ~ Fase horizontal: curable · Vertical: metastatiza
-Por eso, los milímetros de profundidad deciden todo, y por eso no se lo afeita: se saca completo, para poder medirlo. ~ Biopsia: extirpar entero, no rasurar
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los dos comunes", "Melanoma", "Lo que decide", "Una pregunta de examen"]]
+Ya vimos «Lesiones benignas de la piel». El tema que sigue es Cáncer de piel. ~ Cirugía, semana 16
+== Entenderlo a fondo | ["steps", ["La piel y el tejido subcutáneo", "Carcinoma espinocelular"]]
+La piel y el tejido subcutáneo: la capa más externa es la epidermis, caracterizada por una capa de células protectoras altamente queratinizadas, en regeneración continua.
+Carcinoma espinocelular: Es el segundo cáncer de la piel más común.
+El principal factor de riesgo para el desarrollo es la exposición a la luz UV, otros factores de riesgo son el tipo de piel de Fitzpatrick claro (I o II), factores ambientales como agentes quimicos, fisicos, psoralenos, infecciones por VPH 16 y 18, inmunosupresión, tabaquismo, heridas crónicas, cicatrices por quemaduras, y dermatosis crónicas.
+El carcinoma espinocelular invasivo de novo que surge en áreas de heridas crónicas o cicatrices de quemaduras se conoce como úlceras de Marjolin y tienen un potencial metastásico alto. ~ Lo tomaron en el examen ~ Conarem 2020
+La radioterapia generalmente se reserva como terapia primaria para aquellos que son candidatos quirúrgicos deficientes, y como terapia coadyuvante después de la resección quirúrgica para tumores grandes y de alto riesgo.
 == Los dos comunes | ["scale",[["warn","Basocelular","el más común; perla con vasitos; no viaja"],["bad","Espinocelular","costra que sangra; puede viajar"]]]
 Labio de arriba y párpado: basocelular. Labio de abajo: espinocelular. ~ Labio superior: basocelular · Inferior: espinocelular
 El más frecuente es el nodular: una bolita rosada y brillante, como una perla. ~ Nodular: pápula rosada perlada ~ Conarem 2024 y 2026
@@ -120,28 +120,26 @@ El más común es el de extensión superficial. ~ Extensión superficial: 50–7
 Lo que decide el pronóstico es el grosor en milímetros, que se llama índice de Breslow. ~ Pronóstico: espesor de Breslow
 Si ya hay ganglios, lo que vale es cuántos. ~ Con ganglios: número afectado
 Viaja a pulmón e hígado. El del ojo, solo al hígado. ~ Metástasis: pulmón, hígado · Ocular: hígado
-== Caso | ["caso",["🟤","Hombre de 45 años. Lunar en la espalda de 9 mm, tres colores, creció en 4 meses.","¿Lo raspás, le sacás un pedazo o todo?"]]
-Todo, con uno a tres milímetros de borde sano. ~ Biopsia escisional con 1–3 mm
-Raspar te hace perder el grosor, que es el dato más importante. ~ No afeitar: se pierde el Breslow
-Con el resultado se amplía el margen y se decide el centinela. ~ Después: ampliar + centinela
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2020.", "Las heridas crónicas que no cicatrizan predisponen a la aparición de:"]]
+La respuesta es: Carcinoma espinocelular. ~ Carcinoma espinocelular ~ Conarem 2020
+El cursillo lo explica así. El carcinoma espinocelular invasivo de novo que surge en áreas de heridas crónicas o cicatrices de quemaduras se conoce como úlceras de Marjolin y tienen un potencial metastásico alto.
 
 # 🌸 | Mama benigna
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por edad", "Lo que sale del pezón", "Infecciones", "Riesgo según la biopsia", "Un caso para pensar"]]
-La mayoría de las mujeres que consultan por un bulto en la mama no tienen cáncer. Aun así, hay que saber demostrarlo. ~ Bulto en la mama: casi siempre benigno
-La edad ya orienta mucho. Vemos qué es más probable en cada década, qué significa que salga líquido del pezón, y qué lesiones aumentan el riesgo a futuro.
-== Entenderlo a fondo | ["steps", ["Hormonas cada mes", "El tejido crece y se achica", "Quedan quistes y bultos", "Duele antes de la regla"]]
-La mama cambia con cada ciclo. Por eso conviene examinarla una semana después de la regla, cuando está más blanda y menos dolorida. ~ Examinar después de la menstruación
-Un dolor en las dos mamas, que aparece antes de la regla y se va después, es hormonal, y casi nunca es cáncer. ~ Dolor cíclico bilateral: benigno
-Del líquido por el pezón importan tres cosas: que salga solo, de un solo lado y de un solo conducto. Si tiene sangre, la causa más común es un papiloma, pero hay que estudiarlo. ~ Preocupa: espontáneo, unilateral, un conducto
-En una mujer joven se empieza con ecografía, porque la mama es densa y en la mamografía se ve todo blanco. ~ <30 años: ecografía
-== Por edad | ["time",[["15–25","fibroadenoma: se escapa entre los dedos"],["25–40","quistes, dolor con la regla"],["35–55","ectasia, papiloma"],["Más de 50","pensá en cáncer"]]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por edad", "Lo que sale del pezón", "Infecciones", "Riesgo según la biopsia", "Una pregunta de examen"]]
+Dejamos atrás «Cáncer de piel» y empezamos Mama benigna. ~ Cirugía, semana 16
+Para ubicarnos, esto dice el cursillo. Mama: El cáncer de mama es el cáncer más frecuente en las mujeres entre 20 y 59 años.
+== Entenderlo a fondo | ["steps", ["Infección bacteriana", "Patología de trastornos proliferativos sin atipia"]]
+Infección bacteriana: cuando estos abscesos están relacionados con la lactancia, generalmente ocurren dentro de las primeras semanas de la lactancia.
+Ahora el abordaje inicial son los antibióticos y la aspiración repetida del absceso, generalmente guiada por ecografía.
+Patología de trastornos proliferativos sin atipia: incluyen adenosis esclerosante, cicatrices radiales, lesiones esclerosantes complejas, hiperplasia epitelial ductal y papilomas intraductales. ~ Lo tomaron en el examen ~ Conarem 2020, 2025 y Sub 2024
+La hiperplasia ductal leve se caracteriza por la presencia de tres o cuatro capas celulares sobre la membrana basal.
+== Por edad | ["time", [["25–40", "quistes, dolor con la regla"], ["35–55", "ectasia, papiloma"], ["Más de 50", "pensá en cáncer"]]]
 La edad de la mujer ya te orienta sobre qué es lo más probable. ~ Edad: orienta el diagnóstico
 En una mujer joven, un bulto firme, que se mueve y no duele es un fibroadenoma. ~ Fibroadenoma: 15–25 años
 Más de tres centímetros es gigante, y se saca. ~ >3 cm o crece: extirpar
 Si crece muy rápido y es enorme, tumor filoides. ~ Crece rápido: filoides
 == Lo que sale del pezón | ["scale",[["ok","Leche, los dos lados","prolactina, fármacos"],["ok","Verde, varios conductos","ectasia"],["warn","Sangre, un conducto","papiloma"],["bad","Sangre + masa","cáncer"]]]
 Un solo conducto y con sangre: papiloma. ~ Telorrea sanguinolenta: papiloma ~ FCM-UNA 2026
-Leche en los dos lados, sin embarazo: prolactina y T S H. ~ Bilateral lechosa: prolactina, TSH
 == Infecciones | ["scale",[["warn","Mastitis","seguir amamantando + antibiótico"],["warn","Absceso","aspirar con ecografía + antibiótico"],["bad","No mejora","biopsia: cáncer inflamatorio"]]]
 Con mastitis se sigue dando el pecho. ~ Mastitis: no suspender la lactancia
 El absceso hoy se aspira. Cirugía si no se resuelve. ~ Absceso: aspiración repetida guiada
@@ -151,20 +149,19 @@ Un cordón tenso y doloroso es Mondor. Se va solo. ~ Mondor: AINE y calor ~ Cona
 Quistes y fibroadenoma: no suben el riesgo. ~ No proliferativas: sin riesgo
 Adenosis esclerosante, hiperplasia florida y papiloma: un poco. ~ Sin atipia: adenosis esclerosante ~ Conarem 2020, 2025 y Sub 2024
 La hiperplasia con atipia multiplica por cuatro el riesgo de cáncer. ~ Hiperplasia atípica: × 4 ~ Conarem Sub 2024
-== Caso | ["caso",["👧","Chica de 19 años. Bolita de 2 cm en la mama, lisa, se mueve, no duele, hace 6 meses igual.","¿Mamografía?"]]
-A su edad la mama es densa, y la mamografía no ve nada. Ecografía. ~ <30 años: ecografía
-Si es típico, se controla en seis meses. ~ Típico: control
-Si crece, duele o ella lo quiere, se saca. ~ Crece o preocupa: extirpar
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2025.", "Es un trastorno proliferativo de la mama:"]]
+La respuesta es: Adenosis esclerosante. ~ Adenosis esclerosante ~ Conarem 2025
+El cursillo lo explica así. Patología de trastornos proliferativos sin atipia: incluyen adenosis esclerosante, cicatrices radiales, lesiones esclerosantes complejas, hiperplasia epitelial ductal y papilomas intraductales.
 
 # 🎀 | Cáncer de mama: riesgo y diagnóstico
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Quién tiene más riesgo", "BRCA", "Triple prueba", "BI-RADS", "Un caso para pensar"]]
-El cáncer de mama es el más frecuente en la mujer. El riesgo sube con la edad, con los años de estrógeno y con ciertos genes heredados. ~ Riesgo y diagnóstico del cáncer de mama
-Vemos quién tiene más riesgo, y cómo se estudia un nódulo combinando tres cosas: el examen, la imagen y la biopsia.
-== Entenderlo a fondo | ["steps", ["Más años de estrógeno", "Más divisiones", "Más errores", "Aparece un tumor", "Mamografía antes que la mano"]]
-Todo lo que alarga la exposición al estrógeno aumenta el riesgo: empezar a menstruar temprano, terminar tarde, no tener hijos o tenerlos de grande. ~ Más años de estrógeno: más riesgo
-La mayoría de las mujeres con cáncer de mama no tienen ningún familiar enfermo. Que no haya antecedentes no la protege. ~ 85–90 %: sin herencia
-La triple prueba es comparar el examen, la imagen y la biopsia. Si las tres dicen lo mismo, estás seguro. Si una no coincide, hay que seguir buscando. ~ Si no coinciden: seguir estudiando
-Un nódulo que se palpa y no aparece en la mamografía igual se biopsia. Una mamografía normal no descarta un bulto que estás tocando. ~ Masa palpable + mamografía normal: biopsiar
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Quién tiene más riesgo", "BRCA", "Triple prueba", "BI-RADS", "Una pregunta de examen"]]
+En la clase anterior vimos «Mama benigna». Ahora pasamos a otro tema: Cáncer de mama: riesgo y diagnóstico. ~ Cirugía, semana 16
+Para ubicarnos, esto dice el cursillo. Mama. Factores de riesgo: El aumento de la exposición al estrógeno se asocia con un mayor riesgo de desarrollar cáncer de mama, mientras que la reducción de la exposición se considera protectora.
+== Entenderlo a fondo | ["steps", ["Factores de riesgo", "BRCA1"]]
+Mama. Factores de riesgo: la diferenciación terminal del epitelio mamario asociado con un embarazo a término completo también es protectora, por lo que la edad avanzada en el primer parto vivo se asocia con un mayor riesgo de cáncer de mama.
+En mujeres posmenopáusicas la obesidad se asocia con un aumento a largo plazo de la exposición al estrógeno.
+BRCA1: representa un factor genético predisponente hasta en 45% de los cánceres de mama hereditarios y al menos 80% de los cánceres de ovario hereditarios.
+Las portadoras de mutaciones femeninas tienen un riesgo de por vida de hasta 85% de desarrollar cáncer de mama y hasta 40% de desarrollar cáncer de ovario.
 == Quién tiene más riesgo | ["cards",[["👵","Edad"],["👨‍👩‍👧","Familia, BRCA"],["⏳","Regla temprana, menopausia tardía"],["🚫👶","Sin hijos o tarde"],["☢️","Radiación en el tórax"],["🍷","Alcohol, obesidad"]]]
 Cuantos más años con estrógeno, más riesgo. ~ Más exposición a estrógenos
 Lo que más pesa es ser mujer y la edad. ~ Mayor riesgo: sexo y edad
@@ -178,21 +175,20 @@ Lo malo: masa con espículas y microcalcificaciones agrupadas. ~ Espículas, mic
 == BI-RADS | ["bars",[["1–2",8,"normal, benigno"],["3",14,"control en 6 meses"],["4",55,"biopsia"],["5",96,"casi seguro cáncer"]]]
 Con un BI-RADS tres se controla a los seis meses. Con cuatro o cinco se hace una biopsia. ~ 3: control 6 meses · 4–5: biopsia
 Cero es que falta estudio. Seis, que ya está confirmado. ~ 0: incompleto · 6: confirmado
-== Caso | ["caso",["🪨","Mujer de 54 años. Masa dura de 2,5 cm, bordes mal definidos, no duele, la piel se hunde.","¿Qué es lo más probable?"]]
-Dura, sola, mal definida y sin dolor: ductal invasivo. ~ Ductal invasivo ~ Conarem 2023
-La piel se hunde porque el tumor tira de los ligamentos de Cooper. ~ Retracción: ligamentos de Cooper
-El cursillo escribe «márgenes más definidos». Tiene que ser mal definidos. ~ 📝 Nota: el PDF dice «más definidos»; son mal definidos
-Se piden una mamografía y una ecografía, y se hace la biopsia con aguja gruesa. ~ Mamografía + eco + aguja gruesa
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Primer Turbo Conarem.", "Corresponde a un factor protector contra el cáncer de mama:"]]
+La respuesta es: Periodo de lactancia largo. ~ Periodo de lactancia largo ~ Primer Turbo Conarem
+El cursillo lo explica así. Los niveles moderados de ejercicio y un periodo de lactancia más largo, factores que disminuyen el número total de ciclos menstruales, son protectores.
 
 # 🔬 | Los tipos de cáncer de mama
 == De qué hablamos | ["steps", ["Entenderlo a fondo", "In situ", "Invasores", "Los que engañan", "El apellido"]]
-Dentro de la mama, un cáncer puede nacer en los conductos o en los lobulillos. Mientras no atraviesa la pared se llama in situ. Cuando la atraviesa, es invasor y puede dar metástasis. ~ In situ: adentro del conducto · Invasor: salió
-Además de la forma, hoy importa su biología: si tiene receptores de hormonas o de HER dos. Eso decide el tratamiento.
-== Entenderlo a fondo | ["steps", ["Nace en el conducto", "Crece adentro: in situ", "Rompe la pared: invasor", "Va a la axila", "Hueso, pulmón, hígado"]]
-El ductal in situ todavía no puede dar metástasis, pero si se lo deja, puede volverse invasor. Por eso se saca. ~ DCIS: precursor, se trata
-El lobulillar in situ es distinto. No es tanto un cáncer que va a crecer ahí, sino un aviso de que las dos mamas tienen más riesgo. ~ LCIS: marcador de riesgo bilateral
-El inflamatorio engaña porque parece una mastitis: la mama está roja, caliente, y con la piel como cáscara de naranja. Si no mejora con antibióticos, hay que biopsiar la piel. ~ Inflamatorio: biopsia de piel
-Los receptores son cerraduras. Si el tumor las tiene, hay una llave para atacarlo. El triple negativo no tiene ninguna, y por eso es más difícil. ~ Triple negativo: solo quimio e inmunoterapia
+Ya vimos «Cáncer de mama: riesgo y diagnóstico». El tema que sigue es Los tipos de cáncer de mama. ~ Cirugía, semana 16
+Para ubicarnos, esto dice el cursillo. B) Carcinoma ductal in situ: la deposición de calcio se produce en las áreas de necrosis y es una característica común que se observa en la mamografía.
+== Entenderlo a fondo | ["steps", ["B) Carcinoma ductal in situ", "Estadificación y biomarcadores", "Telorrea bilateral"]]
+B) Carcinoma ductal in situ: el riesgo de cáncer de mama invasivo aumenta casi cinco veces en mujeres con carcinoma ductal in situ.
+Los cánceres invasivos se observan en la mama ipsolateral, generalmente en el mismo cuadrante que el carcinoma ductal in situ que se detectó originalmente, lo que sugiere que el carcinoma ductal in situ es un precursor anatómico del carcinoma ductal invasivo.
+Estadificación y biomarcadores: en las mujeres posmenopáusicas, el tratamiento de reemplazo hormonal de estrógeno más progesterona aumenta el riesgo de cáncer de mama en 26%.
+Se deben realizar pruebas de rutina de la muestra del tumor primario para la expresión de HER2/neu en todos los cánceres de mama invasivos.
+Telorrea bilateral: Sugiere una afección benigna si es bilateral y multiductal, ocurre en mujeres <39 años o es lechosa o azul verdosa.
 == In situ | ["scale",[["warn","Lobulillar","casualidad, en las dos mamas; marca riesgo"],["bad","Ductal","microcalcificaciones; es precursor"]]]
 El lobulillar avisa que hay riesgo, en cualquiera de las dos. ~ LCIS: marcador, bilateral
 Solo existe en la mujer, porque el varón no tiene lobulillos. ~ LCIS: solo en la mujer ~ Conarem 2022
@@ -200,7 +196,6 @@ El ductal es el que se transforma ahí mismo. Se ve como microcalcificaciones. ~
 La E cadherina los separa: el lobulillar la perdió. ~ E-cadherina negativa: lobulillar
 == Invasores | ["bars",[["Ductal",80,"80 %"],["Lobulillar",10,"10 %"],["Especiales",10,"tubular, mucinoso, medular"]]]
 Ocho de cada diez cánceres invasores de la mama son ductales. ~ Ductal: 80 %
-El lobulillar no hace bolita: se mete en fila india, y a veces es bilateral. ~ Lobulillar: fila india, mal visible, bilateral
 El tubular y el mucinoso son los que tienen mejor pronóstico. ~ Buen pronóstico: tubular, mucinoso
 == Los que engañan | ["scale",[["bad","Paget","eccema en UN pezón que no cura"],["bad","Inflamatorio","mama roja, caliente, piel de naranja"]]]
 Eccema de un solo pezón que no mejora con crema: biopsia. ~ Paget: eccema unilateral del pezón
@@ -211,14 +206,16 @@ Esos receptores son los que deciden qué tratamiento recibe la paciente. ~ Defin
 Lo que más pronostica son los ganglios de la axila. ~ Pronóstico: ganglios axilares
 
 # 🔪 | Tratar el cáncer de mama
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Conservar o sacar", "La axila", "Radical modificada", "Remedios", "Un caso para pensar"]]
-El tratamiento del cáncer de mama tiene tres partes: el tumor, los ganglios de la axila, y el resto del cuerpo, donde puede haber células que no se ven. ~ Mama: tratar el tumor, la axila y el cuerpo
-Vemos cuándo se puede conservar la mama, qué es el ganglio centinela, y qué remedio corresponde a cada tipo de tumor.
-== Entenderlo a fondo | ["steps", ["Sacar el tumor", "Mirar el primer ganglio", "Radio si queda mama", "Remedio según receptores", "Control por años"]]
-Sacar solo el tumor y dar radioterapia cura igual que sacar toda la mama. Está demostrado con décadas de seguimiento. ~ Conservar + radio = misma supervivencia
-El ganglio centinela es el primero al que llega la linfa de la mama. Si ese está limpio, los demás casi seguro también, y se evita vaciar la axila. ~ Centinela negativo: no vaciar la axila
-Eso importa, porque vaciar la axila puede dejar el brazo hinchado para toda la vida. ~ Vaciamiento: linfedema
-El tamoxifeno tapa el receptor de estrógeno, y sirve antes y después de la menopausia. Los inhibidores de la aromatasa solo sirven después, porque antes el ovario sigue fabricando. ~ Tamoxifeno: cualquier edad · Aromatasa: posmenopausia
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Conservar o sacar", "La axila", "Radical modificada", "Remedios"]]
+Dejamos atrás «Los tipos de cáncer de mama» y empezamos Tratar el cáncer de mama. ~ Cirugía, semana 16
+Para ubicarnos, esto dice el cursillo. Mastectomía radical modificada: Preserva el músculo pectoral mayor y se extirpan los ganglios linfáticos de niveles I, II y III. Permite la preservación del nervio pectoral medial (torácico anterior).
+== Entenderlo a fondo | ["steps", ["Conservación de la mama", "Mastectomía radical modificada", "Inhibidores de la aromatasa"]]
+Conservación de la mama: Implica la resección del tumor primario con un margen de tejido mamario de apariencia normal, la radioterapia complementaria y valoración del estado de los ganglios linfáticos regionales.
+Para muchas mujeres con cáncer en estadio I o II, el tratamiento de conservación de la mama es preferible a la mastectomía total, porque las tasas de supervivencia son equivalentes mientras se preserva la mama. ~ Lo tomaron en el examen ~ EU FCM-UNA 2021, 2022 y 2025
+Mastectomía radical modificada: los seromas debajo de los colgajos de la piel o en la axila representan la complicación más frecuente de la mastectomía y la disección de los ganglios linfáticos axilares, y se informa que ocurren en hasta 30% de los casos.
+La incidencia de linfedema funcionalmente significativo es de 20% después de una mastectomía radical modificada, pero puede llegar de 50 a 60% cuando se emplea radiación posoperatoria.
+Inhibidores de la aromatasa: En mujeres posmenopáusicas ahora se consideran tratamiento de primera línea adyuvante. ~ En mujeres posmenopáusicas ahora se consideran tratamiento de primera línea adyuvante
+Son menos propensos a causar cáncer de endometrio, pero producen cambios en la densidad mineral ósea que pueden provocar osteoporosis y aumento de fracturas en mujeres posmenopáusicas.
 == Conservar o sacar | ["scale",[["ok","Conservadora + radio","hasta 4 cm, N0 o N1: vive igual"],["warn","Mastectomía","multicéntrico, no puede irradiarse"]]]
 Sacar solo el tumor, más radioterapia, da la misma vida que sacar toda la mama. ~ Misma supervivencia
 Hasta cuatro centímetros y pocos ganglios: conservadora. ~ ≤4 cm, N0–N1 ~ FCM-UNA 2022 y 2025
@@ -226,8 +223,6 @@ Conservar la mama solo es válido si después se hace radioterapia. Sin ella, el
 No se puede: embarazada temprana, multicéntrico, irradiada antes. ~ Contraindica: 1.er trimestre, multicéntrico, radio previa
 == La axila | ["steps",["Ganglios que no se tocan","Centinela: azul y radiactivo","Negativo: no se toca más","Positivo: según cuántos"]]
 El centinela te ahorra vaciar la axila. ~ Centinela: axila clínicamente negativa ~ Conarem Sub 2025
-Vaciar da brazo hinchado, uno de cada cinco. ~ Linfedema: ≈20 %
-Si se lastima el torácico largo, el omóplato se levanta: escápula alada. ~ Torácico largo: escápula alada
 == Radical modificada | ["layers",["Saca la mama","Saca los ganglios de la axila","CONSERVA el pectoral mayor","Radical de Halsted: lo sacaba"]]
 La modificada conserva el pectoral mayor. Esa es la modificación. ~ Radical modificada: conserva el pectoral mayor
 En una pregunta de dos mil veinticinco figura como correcta que lo elimina. El texto del cursillo y el Schwartz dicen que se conserva. ~ 📝 Nota: la pregunta Sub 2025 marca «elimina»; el libro dice que lo preserva
@@ -235,21 +230,17 @@ Lo que más se complica es el seroma. ~ Complicación más frecuente: seroma
 == Remedios | ["scale",[["ok","Antes de la menopausia","tamoxifeno: trombosis, endometrio"],["ok","Después","inhibidor de aromatasa: hueso"],["warn","HER2","trastuzumab: corazón"],["warn","Neoadyuvante","achicar para conservar"]]]
 Tamoxifeno: ojo con la trombosis y con el sangrado del útero. ~ Tamoxifeno: TEV, cáncer de endometrio
 Los inhibidores de la aromatasa debilitan el hueso, así que hay que cuidarlo. ~ Aromatasa: osteoporosis
-El trastuzumab puede dañar el corazón, por eso se pide un ecocardiograma cada tres meses. ~ Trastuzumab: controlar FEVI
-== Caso | ["caso",["🎀","Mujer de 48 años. Ductal de 3 cm, axila libre, ER+, HER2+, FEVI 62 %. Mama grande.","¿Armás el plan?"]]
-Tres centímetros y axila libre: puede conservar. ~ Conservadora + centinela + radio
-H E R dos positivo y más de dos centímetros: quimio con trastuzumab antes de operar. ~ HER2+ >2 cm: neoadyuvancia
-Y después, hormonas cinco a diez años. ~ Endocrina: 5–10 años
 
 # 🤰 | Mama en situaciones especiales
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Embarazo y varón", "Ginecomastia", "Avanzado", "Un caso para pensar"]]
-Hay situaciones de la mama que se salen de lo habitual: el cáncer en una embarazada, el cáncer en un varón, el crecimiento de la mama en el hombre, y el tumor que llega muy avanzado. ~ Embarazada, varón y mama avanzada
-En cada una vemos qué cambia en el estudio y en el tratamiento.
-== Entenderlo a fondo | ["steps", ["¿Está embarazada?", "¿Es varón?", "¿Está muy avanzado?", "Cambia el orden del tratamiento"]]
-En el embarazo, el cáncer se descubre tarde, porque la mama está grande y todos le echan la culpa a eso. Un bulto que dura más de dos semanas se estudia igual. ~ Embarazada: no postergar el estudio
-Se puede operar en cualquier momento, y dar quimio después del primer trimestre. Lo que no se da es radioterapia, tamoxifeno ni trastuzumab. ~ Quimio desde el 2.º trimestre; radio no
-En el varón, un bulto duro y al costado del pezón es sospechoso. La ginecomastia, en cambio, está justo por debajo, y es blanda. ~ Varón: excéntrico y duro = biopsia
-En el tumor muy avanzado se empieza con quimio, para achicarlo y poder operarlo después. ~ Localmente avanzado: quimio primero
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Embarazo y varón", "Ginecomastia", "Avanzado"]]
+En la clase anterior vimos «Tratar el cáncer de mama». Ahora pasamos a otro tema: Mama en situaciones especiales. ~ Cirugía, semana 16
+Para ubicarnos, esto dice el cursillo. Metástasis en ganglios linfáticos axilares en el contexto de un cáncer primario desconocido: Una mujer que presenta una metástasis de los ganglios linfáticos axilares que es compatible con una metastasis de cancer de mama tiene 90% de probabilidades de albergar un cáncer de mama oculto.
+== Entenderlo a fondo | ["steps", ["Tamoxifeno", "Cáncer de mama durante el embarazo", "Cáncer de mama en varones"]]
+Tamoxifeno: Tienen una toxicidad definida, como dolor en los huesos, sofocos, náuseas, vómitos y retención de líquidos, eventos trombóticos ocurren en <3% de las mujeres tratadas.
+Cáncer de mama durante el embarazo: se puede realizar una mastectomía radical modificada durante el primer y segundo trimestres del embarazo.
+Durante el tercer trimestre, se puede considerar lumpectomía con disección de ganglios axilares si la radioterapia se aplaza hasta después del parto.
+Cáncer de mama en varones: Menos de 1% de todos los cánceres de mama ocurre en hombres.
+El carcinoma ductal in situ representa <15%, mientras que el carcinoma ductal infiltrante constituye >85%.
 == Embarazo y varón | ["scale",[["warn","Embarazada","biopsia sin esperar; quimio desde el 2.º trimestre"],["warn","Varón","masa dura detrás de la areola; BRCA2"]]]
 En la embarazada el problema es que se demora el diagnóstico. ~ Toda masa >2 semanas: estudiar
 Se puede operar, y dar quimio desde el segundo trimestre. Radio y hormonas, después del parto. ~ No: radio, tamoxifeno, trastuzumab
@@ -262,32 +253,25 @@ Si duele o sale de golpe, revisá fármacos, hígado y testículos. ~ Fármacos,
 Piel, pared o ganglios fijos: primero quimio. ~ Localmente avanzado: neoadyuvancia
 Va a hueso, pulmón, hígado y cerebro. ~ Metástasis: hueso, pulmón, hígado, SNC
 Axila con metástasis y mama normal: resonancia. ~ Primario oculto: RM de mama
-== Caso | ["caso",["🦴","Tuvo cáncer de mama hace 6 años. Dolor de espalda que la despierta, y hoy le cuesta caminar.","¿Esperás el turno?"]]
-Dolor nocturno y debilidad: la médula se está comprimiendo. ~ Compresión medular: urgencia
-Dexametasona ya, resonancia de toda la columna, y radio o cirugía. ~ Dexametasona → RM → radio o cirugía
-Que camine cuando empezás predice si va a volver a caminar. ~ Pronóstico: función al inicio
 
 # 🧪 | Tumores de partes blandas
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "¿Cuándo sospechar un sarcoma?", "No es de partes blandas", "Otros de piel", "Un caso para pensar"]]
-Los tejidos blandos son la grasa, el músculo, los vasos y los nervios. Casi todos sus bultos son lipomas inofensivos, pero algunos son sarcomas, que son cánceres poco frecuentes. ~ Sarcoma: cáncer de músculo, grasa y otros tejidos
-El error grave es sacar un sarcoma pensando que era un lipoma. Por eso vemos cuándo sospecharlo y cómo se biopsia.
-== Entenderlo a fondo | ["steps", ["Bulto profundo", "Mayor de 5 cm", "Crece", "Resonancia", "Biopsia planificada"]]
-El sarcoma crece empujando, y forma una falsa cápsula que lo hace parecer benigno. Si lo sacás pegado a esa cápsula, dejás tumor. ~ Pseudocápsula: engaña
-No duele, y por eso el paciente consulta tarde. Que no duela no tranquiliza. ~ Indoloro no es benigno
-Viaja por la sangre, y no por los ganglios. Por eso se pide una tomografía de tórax, y no se vacían los ganglios de rutina. ~ Metástasis: pulmón
-Antes se amputaba la pierna. Hoy, con un margen amplio y radioterapia, la mayoría la conserva. ~ Conservar el miembro + radioterapia
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "¿Cuándo sospechar un sarcoma?", "No es de partes blandas", "Otros de piel"]]
+Ya vimos «Mama en situaciones especiales». El tema que sigue es Tumores de partes blandas. ~ Cirugía, semana 16
+== Entenderlo a fondo | ["steps", ["Carcinoma de células de Merkel", "Sarcoma de Kaposi", "Angiosarcoma"]]
+Carcinoma de células de Merkel: Tumor neuroendocrino agresivo de la piel cuya incidencia ha aumentado rápidamente, es mucho más rara que el melanoma pero con pronóstico mucho peor, con una supervivencia a los 5 años de 46%.
+Sarcoma de Kaposi: Proliferación e inflamación de las lesiones de células fusiformes derivadas del endotelio.
+Todos son impulsados por el herpesvirus humano (HHV-8), se diagnostica después de la quinta década de vida y se encuentra predominantemente en la piel, pero puede aparecer en cualquier parte del cuerpo.
+Aparece como nódulos multifocales, gomosos rojiazules.
+Angiosarcoma: Es un cáncer poco frecuente y agresivo que surge de las células endoteliales vasculares.
+La escisión quirúrgica es el tratamiento de elección.
 == ¿Cuándo sospechar un sarcoma? | ["cards",[["📏","Más de 5 cm"],["⬇️","Profundo"],["📈","Crece"],["😖","Duele"]]]
 Un bulto profundo de más de cinco centímetros es sarcoma hasta demostrar lo contrario. ~ >5 cm, profundo o que crece
 Primero se hace una resonancia, y recién después la biopsia con aguja gruesa. ~ RM → biopsia con aguja gruesa
 Viaja por sangre al pulmón, casi nunca a ganglios. ~ Metástasis: pulmón
 == No es de partes blandas | ["scale",[["ok","Partes blandas","lipoma, angiosarcoma, leiomioma"],["warn","Fibroepitelial","fibroadenoma, filoides"]]]
 El fibroadenoma tiene epitelio, así que no es de partes blandas. ~ Fibroadenoma: no ~ FCM-UNA 2026
-Brazo hinchado hace años después de una mastectomía, con manchas violetas: angiosarcoma. ~ Stewart-Treves: angiosarcoma
 == Otros de piel | ["scale",[["bad","Merkel","bolita roja que crece rápido, anciano: muy agresivo"],["warn","Kaposi","violeta; HHV-8, VIH, trasplante"]]]
 Kaposi en V I H mejora con antirretrovirales. ~ Kaposi: HHV-8; antirretrovirales
 El carcinoma de Merkel se saca con margen amplio, se estudia el ganglio centinela, y se le da radioterapia. ~ Merkel: poliomavirus, muy agresivo
-== Caso | ["caso",["💪","Hombre de 50 años. Bulto en el muslo de 9 cm, firme, no se mueve, creció en 5 meses. No le duele.","¿Lo sacás con anestesia local?"]]
-¡No! Si lo sacás a ciegas dejás tumor y arruinás la cirugía buena. ~ No resecar sin estudiar
-Resonancia, y biopsia siguiendo la línea de la futura incisión. ~ RM + aguja gruesa planificada
-Después se saca el tumor con un margen amplio, y se suma radioterapia. ~ Resección amplia ± radioterapia
 Con esto cerramos la semana dieciséis. ¡Bravo, doc!
+

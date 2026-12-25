@@ -16,21 +16,20 @@ La mujer con enfermedad de Wilson no puede usar un dispositivo de cobre. ~ T de 
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 💊 | Hormonales combinados
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cómo funcionan", "Quién no puede", "Lo bueno", "Un caso para pensar"]]
-Los anticonceptivos combinados tienen dos hormonas, un estrógeno y un progestágeno. Vienen en pastillas, parches, anillos o inyecciones, y todos actúan igual: evitan que se ovule. ~ Combinados: estrógeno + progestágeno
-Son muy seguros, pero el estrógeno favorece los coágulos. Por eso lo más importante es saber quién no puede usarlos.
-== Entenderlo a fondo | ["steps", ["Hormonas todos los días", "El cerebro cree que ya hay suficiente", "No manda LH", "No ovula"]]
-El progestágeno es el que más protege: frena la ovulación y espesa el moco. El estrógeno sirve sobre todo para que no haya sangrados irregulares. ~ Progestágeno: anticoncepción · Estrógeno: control del sangrado
-El estrógeno hace que el hígado fabrique más factores de coagulación. De ahí salen todas las prohibiciones importantes. ~ Estrógeno: trombosis
-No puede usarlos si tiene migraña con aura, si fuma y pasó los treinta y cinco, si tuvo una trombosis o un cáncer de mama, o si acaba de parir. ~ Categoría 4: aura, >35 fumadora, TEV, cáncer de mama
-También protegen: bajan el cáncer de ovario y el de endometrio, y ese beneficio dura años después de dejarlos. ~ ↓ cáncer de ovario y endometrio
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cómo funcionan", "Quién no puede", "Lo bueno"]]
+Empezamos la semana con este tema: Hormonales combinados. Primero te cuento de qué se trata, y después vamos paso a paso. ~ Ginecología y Obstetricia, semana 23
+== Entenderlo a fondo | ["steps", ["Anticonceptivos hormonales combinados", "Parche transdérmico"]]
+Anticonceptivos hormonales combinados: el efecto más importante es la supresión de los factores liberadores de gonadotropina hipotalámicos para inhibir la ovulación.
+Parche transdérmico: contiene etinilestradiol y norelgestromina. ~ Lo tomaron en el examen ~ Conarem 2020
+Puede colocarse en las nalgas, parte superior externa del brazo, parte inferior del abdomen o en la parte superior del tronco, pero debe evitarse en las mamas.
+Las tasas de reacción cutánea en el sitio de aplicación son bajas.
+Producen cambios metabólicos, efectos secundarios y tienen tasas de eficacia comparables a los ACO. El parche se ha relacionado con un riesgo de TEV más alto. ~ El parche se ha relacionado con un riesgo de TEV más alto
 == Cómo funcionan | ["steps",["El progestágeno frena la LH","No hay pico: no ovula","El estrógeno frena la FSH","No crece el folículo","Moco espeso, endometrio fino"]]
 Lo principal es que no se ovula. ~ Inhiben la ovulación
 El estrógeno bloquea la F S H. ~ Estrógeno: bloquea FSH ~ Conarem 2018
 El parche combina dos hormonas: norelgestromina y etinilestradiol. ~ Parche: norelgestromina + EE ~ Conarem 2020
 Y tiene un poco más de riesgo de trombosis. ~ Parche: más TEV
 == Quién no puede | ["cards",[["🩸","Trombosis"],["🧠","ACV, infarto"],["🤕","Migraña con aura"],["🚬","Fuma y >35"],["🎗️","Cáncer de mama"],["🤱","Lactancia temprana"]]]
-Fumadora de más de treinta y cinco: no. ~ Categoría 4: ≥35 y ≥15 cigarrillos
 Migraña con aura: no, por el riesgo de accidente cerebral. ~ Migraña con aura: contraindicada
 Al amamantar se evita al inicio, porque baja la leche. ~ Lactancia: evitar combinados
 Una pregunta vieja decía lo contrario. Quedate con esto. ~ 📝 Nota: desde las 6 semanas–6 meses, según el caso
@@ -38,24 +37,18 @@ Una pregunta vieja decía lo contrario. Quedate con esto. ~ 📝 Nota: desde las
 Baja el riesgo de cáncer de ovario y de endometrio. ~ Protege: ovario y endometrio
 También regla con menos dolor y menos sangre. ~ ↓ dismenorrea, ↓ anemia
 Rifampicina y algunos anticonvulsivos le quitan efecto. ~ Rifampicina, carbamazepina: ↓ eficacia
-== Caso | ["caso",["🦵","Mujer de 24 años, pastilla hace 3 meses. Pantorrilla hinchada, dolor en el pecho al respirar, pulso 115.","¿Ansiedad?"]]
-Pastilla nueva, pierna hinchada y dolor al respirar: embolia pulmonar. ~ TEP por ACO
-El riesgo es mayor el primer año. ~ TEV: mayor en el primer año
-Se la anticoagula, se pide una angiotomografía, y se suspende el estrógeno. ~ Anticoagular + AngioTC
-Después solo puede usar métodos con progestágeno solo, o el dispositivo de cobre. ~ Futuro: progestágeno solo o DIU
 
 # 🌀 | DIU, implante y emergencia
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los más seguros", "Los dos DIU", "Solo progestágeno", "Emergencia y definitivo", "Un caso para pensar"]]
-Un método falla sobre todo porque la persona se olvida. Por eso los más eficaces son los que se colocan una vez y duran años, como el dispositivo intrauterino y el implante. ~ Los que no dependen de acordarse
-Vemos en qué se diferencian, qué opción tiene la que no puede usar estrógenos, la anticoncepción de emergencia, y los métodos definitivos.
-== Entenderlo a fondo | ["steps", ["Cobre: mata espermatozoides", "Hormonal: espesa el moco", "Implante: no ovula", "Años sin pensar en eso"]]
-El dispositivo no es abortivo. El de cobre actúa antes de la fecundación, porque es tóxico para los espermatozoides. ~ DIU: no es abortivo
-Se le puede poner a una adolescente o a una mujer sin hijos. No causa esterilidad. ~ Apto para nulíparas y adolescentes
-El de cobre puede aumentar el sangrado. El hormonal lo reduce, y por eso sirve también para tratar las reglas abundantes. ~ Cobre: más sangrado · Hormonal: menos
-Si queda embarazada con el dispositivo puesto, hay que descartar un ectópico. No porque lo cause, sino porque protege menos contra ese. ~ Embarazo con DIU: descartar ectópico
-== Los más seguros | ["bars",[["Implante",100,"0,05 %"],["DIU hormonal",98,"0,2 %"],["Cobre",96,"0,8 %"],["Pastilla",60,"9 %"],["Preservativo",45,"18 %"]]]
-Los que no dependen de acordarse son los que menos fallan. ~ Larga duración: los más eficaces
-Sirven también en adolescentes y en quien nunca tuvo hijos. ~ Aptos en adolescentes y nulíparas
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los dos DIU", "Solo progestágeno", "Emergencia y definitivo"]]
+Dejamos atrás «Hormonales combinados» y empezamos DIU, implante y emergencia. ~ Ginecología y Obstetricia, semana 23
+Para ubicarnos, esto dice el cursillo. Anticoncepción de urgencia: en general, el DIU es más efectivo y el acetato de ulipristal es el régimen oral más eficiente.
+== Entenderlo a fondo | ["steps", ["Efectos adversos", "Anticonceptivos hormonales combinados"]]
+Efectos adversos: con SIU-LNG, las manchas irregulares de hasta 6 meses después de la colocación a menudo causan la amenorrea progresiva.
+En las mujeres que se embarazan mientras utilizan un DIU se debe descartar embarazo ectópico.
+Efectos adversos: los efectos adversos específicos del dispositivo se derivan de la posición incorrecta.
+Los dispositivos no palpables no son infrecuentes y requieren imágenes radiológicas para localización.
+Anticonceptivos hormonales combinados: los progestágenos espesan el moco cervical para retrasar el paso de los espermatozoides y vuelven el endometrio desfavorable para la implantación.
+Los estrógenos estabilizan el endometrio, lo que previene el sangrado intermenstrual, lo que se conoce como control del ciclo. ~ Lo tomaron en el examen ~ Conarem 2018
 == Los dos DIU | ["scale",[["ok","Levonorgestrel","moco espeso; menos regla"],["warn","Cobre","mata al espermatozoide; más regla"]]]
 El dispositivo hormonal actúa espesando el moco, para que no pasen los espermatozoides. ~ DIU-LNG: espesa el moco ~ Conarem 2020
 El cobre: no en Wilson ni con reglas enormes. ~ Cobre: no en Wilson ~ Conarem Sub 2023
@@ -63,25 +56,20 @@ Si se embaraza con D I U, primero descartá que sea ectópico. ~ Embarazo con DI
 == Solo progestágeno | ["cards",[["🤱","Sirve en lactancia"],["🩸","Manchado irregular"],["🥚","Quistes funcionales"],["💉","Inyección: tarda en volver"]]]
 Lo que más molesta es el sangrado irregular. ~ Efecto principal: sangrado irregular
 Hacen más quistes en el ovario. Se van solos. ~ Quistes funcionales ~ Conarem 2023
-La inyección trimestral demora la vuelta de la fertilidad, y baja el hueso. ~ DMPA: ↓ densidad ósea, retorno tardío
-== Emergencia y definitivo | ["time",[["72 h","levonorgestrel 1,5 mg"],["5 días","ulipristal"],["5 días","DIU de cobre: el mejor"]]]
+== Emergencia y definitivo | ["time", [["5 días", "ulipristal"], ["5 días", "DIU de cobre: el mejor"]]]
 El más eficaz es el cobre, hasta cinco días. ~ Más eficaz: DIU de cobre
 Retrasa la ovulación. No interrumpe un embarazo. ~ Levonorgestrel: retrasa la ovulación
 La ligadura de trompas hay que pensarla como definitiva, porque es difícil revertirla. ~ Esterilización: no reversible fácil ~ FCM-UNA 2026
-== Caso | ["caso",["🌀","Mujer con DIU de cobre hace 2 años. Test positivo de 6 semanas, dentro del útero, hilos visibles. Quiere seguir.","¿Lo dejás?"]]
-Se saca, si se ven los hilos. ~ Hilos visibles: retirar
-Si lo dejás, sube el aborto séptico y el parto prematuro. ~ Dejarlo: ↑ aborto séptico, prematuro
-Hacerlo ahora baja el riesgo de perderlo a la mitad. ~ Retiro temprano: menos riesgo
 
 # 🩺 | Controles de la mujer
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cuándo cada cosa", "Ecografía", "Trompas", "Un caso para pensar"]]
-El control ginecológico sirve para encontrar enfermedades antes de que den síntomas. Cada estudio tiene su edad de inicio y su frecuencia, y eso es lo que pregunta el examen. ~ Qué control toca a cada edad
-Vemos el Papanicolaou, la mamografía y otros. Después, para qué sirve la ecografía, y cómo se estudian las trompas.
-== Entenderlo a fondo | ["steps", ["21 a 25: Papanicolaou", "30: más prueba de HPV", "40 a 50: mamografía", "45: colon", "65: hueso"]]
-Buscar demasiado temprano también hace daño. En una adolescente, el virus del papiloma casi siempre se va solo, y tratarla puede dañarle el cuello. ~ <21 años: no hacer Papanicolaou
-La vacuna no reemplaza al Papanicolaou, porque no cubre todos los tipos del virus. ~ Vacunada: igual se controla
-Se puede dejar de hacer después de los sesenta y cinco, si los anteriores fueron normales. ~ >65 con controles normales: suspender
-Buscar un cáncer de ovario en mujeres sin síntomas no sirve. Encuentra quistes inofensivos, y termina en cirugías innecesarias. ~ Ovario: sin tamizaje poblacional
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cuándo cada cosa", "Ecografía", "Trompas"]]
+En la clase anterior vimos «DIU, implante y emergencia». Ahora pasamos a otro tema: Controles de la mujer. ~ Ginecología y Obstetricia, semana 23
+Para ubicarnos, esto dice el cursillo. Intervalo de exploraciones: se recomienda una visita inicial de salud de la reproducción entre 13-15 años de edad.
+== Entenderlo a fondo | ["steps", ["Intervalo de exploraciones", "Hallazgos ecográficos normales"]]
+Intervalo de exploraciones: aunque no es obligatorio, puede necesitarse un examen de la pelvis si se describen síntomas ginecológicos.
+Para mujeres de más de 21 años de edad se recomiendan visitas anuales de mujer sana para examen, pruebas de detección, asesoramiento e inmunizaciones con base en la edad y los factores de riesgo.
+Hallazgos ecográficos normales: durante los años de reproducción el útero normal mide 7.5 x 5.0 x 2.5 cm, pero en mujeres prepúberes, posmenopáusicas o hipoestrogenizadas es más pequeño.
+En la menopausia, el endometrio se atrofia y cesa el desprendimiento cíclico de tejido.
 == Cuándo cada cosa | ["time",[["13–15 años","primera visita"],["9–14","vacuna HPV"],["21–25","Papanicolaou"],["40–50","mamografía"],["65","hueso"]]]
 La primera visita es para hablar, no para examinar. ~ 1.ª visita: 13–15 años
 Papanicolaou cada tres años. Con prueba de virus, cada cinco, desde los treinta. ~ Pap c/3 años; co-test c/5 desde los 30
@@ -95,21 +83,17 @@ Un tumor de ovario se estudia primero con una ecografía. ~ Ovario: ecografía ~
 == Trompas | ["scale",[["ok","Histerosalpingografía","infertilidad, sinequias"],["bad","No","embarazo, infección"]]]
 Para ver sinequias sí se puede hacer. ~ Sinequias: indicación, no contraindicación ~ FCM-UNA 2023
 Si las trompas se llenan y no sale, están tapadas. ~ No derrama: obstrucción
-== Caso | ["caso",["🥚","Mujer de 58 años. Quiste de ovario de 7 cm, tabiques gruesos, partes sólidas, líquido en la panza. CA-125 de 480.","¿Repetís en 3 meses?"]]
-Es posmenopáusica, y la masa tiene partes sólidas, tabiques y líquido: parece maligna. ~ Sólido + tabiques + ascitis: maligno
-No se la punza, porque se podrían derramar células del tumor en el abdomen. ~ No puncionar
-Hay que derivarla a un ginecólogo oncólogo, para que la opere bien desde el principio. ~ Cirugía de estadificación
-Quiste simple y chico en la joven, en cambio, se controla. ~ Simple <5 cm premenopáusica: control
 
 # 🐟 | Flujos
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "La flora sana", "Los tres", "Tratar", "Un caso para pensar"]]
-La vagina sana tiene bacterias buenas que fabrican ácido y la protegen. Cuando ese equilibrio se rompe, aparece un flujo distinto, con olor o con picazón. ~ Flujo vaginal: tres causas
-Las causas son tres: la vaginosis, la candidiasis y la tricomoniasis. Se separan por cómo es el flujo, por el p H y por lo que se ve en el microscopio.
-== Entenderlo a fondo | ["steps", ["Lactobacilos", "Fabrican ácido", "pH bajo: protege", "Antibiótico, semen o duchas lo cambian", "Crecen otros"]]
-El p H orienta mucho. En la candidiasis es normal, menor de cuatro coma cinco. En la vaginosis y en la tricomoniasis está alto. ~ Candida: pH normal · Vaginosis y tricomonas: alto
-La vaginosis no es una infección de transmisión sexual, y no se trata a la pareja de rutina. La tricomoniasis sí lo es, y se tratan los dos. ~ Tricomonas: tratar a la pareja
-En la vaginosis no hay inflamación. Por eso huele, pero no arde ni pica mucho. ~ Vaginosis: olor sin inflamación
-Las duchas vaginales empeoran todo, porque arrastran a las bacterias que protegen. ~ Duchas vaginales: evitar
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "La flora sana", "Los tres", "Tratar", "Una pregunta de examen"]]
+Ya vimos «Controles de la mujer». El tema que sigue es Flujos. ~ Ginecología y Obstetricia, semana 23
+== Entenderlo a fondo | ["steps", ["PH vaginal", "Vaginosis bacteriana", "Vaginitis infecciosa"]]
+PH vaginal: lo habitual es que el pH vaginal varíe de 4 a 4.5; esto se debe en parte a la producción de ácido láctico, ácidos grasos y otros ácidos orgánicos de la especie aeróbica grampositiva Lactobacillus. ~ Lo habitual es que el pH vaginal varíe de 4 a 4.5 ~ Conarem Sub 2023
+En circunstancias normales, el contenido de glucógeno dentro de las células epiteliales vaginales disminuye después de la menopausia y es bajo durante la niñez.
+Vaginosis bacteriana: ésta también se relaciona con una reducción importante de especies de Lactobacillus normales. ~ Lo tomaron en el examen ~ Conarem 2025
+La vaginosis bacteriana es la causa más frecuente de secreción vaginal en mujeres en etapa reproductiva.
+Vaginitis infecciosa: La secreción vaginal sintomática refleja más a menudo vaginosis bacteriana, candidosis o tricomonosis.
+Por lo general, la vaginosis bacteriana desencadena quejas de secreción con olor fétido, sin irritación.
 == La flora sana | ["steps",["Estrógeno","Glucógeno en la pared","Lactobacilos","Ácido láctico","pH 4–4,5"]]
 Los lactobacilos hacen ácido, y el ácido protege. ~ Lactobacillus: ácido láctico ~ Conarem Sub 2023
 Si faltan los que hacen peróxido, sube el p H. ~ ↓ lactobacilos: ↑ pH ~ Conarem 2025
@@ -122,20 +106,18 @@ La vaginosis se trata con metronidazol durante siete días. ~ Metronidazol 500 m
 Clindamicina en crema debilita el látex: sin preservativo cinco días. ~ Clindamicina crema: látex 5 días ~ Conarem Sub 2026
 Solo en tricomonas se trata a la pareja siempre. ~ Pareja: tricomonas
 En la embarazada con cándida, óvulos, no pastilla. ~ Embarazo: azol tópico 7 días
-== Caso | ["caso",["🔁","Mujer de 32 años, quinta candidiasis del año. Fluconazol la mejora una semana.","¿Otra dosis única?"]]
-Si tiene cuatro o más episodios por año, la candidiasis es recurrente. ~ ≥3–4 por año: recurrente
-Cultivo, porque puede ser glabrata, y pedir glucemia y V I H. ~ Cultivo: C. glabrata; glucemia, VIH
-Fluconazol tres dosis, y después una por semana, seis meses. ~ Inducción + semanal × 6 meses
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2009.", "Producen ácido málico que irrita el epitelio vaginal:"]]
+La respuesta es: Tricomonas vaginalis. ~ Tricomonas vaginalis ~ Conarem 2009
 
 # 🔴 | Úlceras genitales
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cuatro", "Herpes", "Sífilis", "Linfogranuloma", "Un caso para pensar"]]
-Una úlcera genital casi siempre es por una infección de transmisión sexual. Las más comunes son el herpes y la sífilis, pero hay otras dos que también se preguntan. ~ Úlcera genital: herida en la zona genital
-Para saber cuál es, se hacen tres preguntas: si duele, cuántas hay y cómo es el fondo. Además, tener una úlcera facilita el contagio del V I H.
-== Entenderlo a fondo | ["steps", ["¿Duele?", "¿Una o muchas?", "Varias y duelen: herpes", "Una y no duele: sífilis", "Pedir VIH a todos"]]
-El herpes empieza con ardor, después ampollitas, y se rompen en úlceras que duelen mucho. ~ Herpes: vesículas dolorosas
-El chancro de la sífilis no duele y se cura solo en semanas. Por eso muchos no consultan, y la infección sigue por dentro. ~ Chancro: se va solo, la sífilis no
-Al inicio de la sífilis, el V D R L puede ser todavía negativo. Si la úlcera es típica, se trata igual. ~ VDRL puede ser negativo al inicio
-Tener una úlcera genital aumenta varias veces el riesgo de contagiarse el V I H. Por eso se pide siempre el análisis, y se habla de la pareja. ~ Úlcera: pedir VIH y sífilis
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cuatro", "Herpes", "Sífilis", "Linfogranuloma", "Una pregunta de examen"]]
+Dejamos atrás «Flujos» y empezamos Úlceras genitales. ~ Ginecología y Obstetricia, semana 23
+Para ubicarnos, esto dice el cursillo. Infección por el virus del herpes simple: el herpes genital es la enfermedad ulcerosa en genitales más prevalente y es una infección viral crónica.
+== Entenderlo a fondo | ["steps", ["Infección por el virus del herpes simple", "Sífilis"]]
+Infección por el virus del herpes simple: el HSV-1 es la causa predominante de lesiones orales y a menudo se adquiere durante la niñez.
+La mayoría de las mujeres que han quedado infectadas por HSV-1 o HSV-2 carece de un diagnóstico formal debido a infecciones leves o no reconocidas.
+Sífilis: la sífilis es una enfermedad de transmisión sexual causada por la espiroqueta Treponema pallidum.
+Debido a que la sífilis es una infección sistémica, puede haber otras manifestaciones como fiebre o malestar general.
 == Cuatro | ["scale",[["ok","Herpes","varias, vesículas, duele: el más común"],["bad","Sífilis","una, firme, limpia, no duele"],["warn","Chancroide","sucia, blanda, duele, ganglio con pus"],["warn","Linfogranuloma","úlcera chica, ganglio con surco"]]]
 Frente a una úlcera hacé tres preguntas: si duele, cuántas hay, y si el fondo está limpio. ~ Dolor, número y fondo
 == Herpes | ["steps",["Entra por la piel","Sube por el nervio","Duerme en el ganglio","Baja y vuelve a salir"]]
@@ -150,20 +132,20 @@ Se cura con penicilina benzatínica, dos millones cuatrocientas mil unidades. ~ 
 == Linfogranuloma | ["cards",[["L1-L2-L3","Chlamydia"],["〰️","Signo del surco"],["💊","Doxiciclina 21 días"]]]
 Chlamydia, serotipos L uno a L tres. ~ L1, L2, L3 ~ Conarem Sub 2024
 Ganglios arriba y abajo del ligamento, con un surco. ~ Signo del surco ~ Conarem 2020 y 2023
-== Caso | ["caso",["💉","Embarazada con sífilis. Dice que de chica se hinchó toda con penicilina.","¿Azitromicina?"]]
-No. En el embarazo solo la penicilina cura al bebé. ~ Gestante: solo penicilina
-Se desensibiliza en el hospital y se le da. ~ Alérgica: desensibilizar
-En las primeras horas puede tener fiebre y contracciones. ~ Jarisch-Herxheimer: vigilar
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "Corresponde a la infección por virus del herpes simple:"]]
+La respuesta es: La tasa de afectación en la paciente expuesta se acerca al 70%. ~ La tasa de afectación en la paciente expuesta se acerca al 70% ~ Cursillo de Apo
+El cursillo lo explica así. Si la persona no tiene anticuerpos, la tasa de afectación en la paciente expuesta se acerca a 70%.
 
 # 🔥 | Cervicitis e inflamatoria pélvica
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cervicitis", "Inflamatoria pélvica", "Tratar", "Un caso para pensar"]]
-La clamidia y el gonococo infectan primero el cuello del útero, muchas veces sin síntomas. Si no se tratan, suben al útero y a las trompas, y eso es la enfermedad inflamatoria pélvica. ~ EPI: la infección sube del cuello a las trompas
-El problema es lo que deja: esterilidad, embarazo ectópico y dolor crónico. Por eso se trata ante la mínima sospecha, y también a la pareja.
-== Entenderlo a fondo | ["steps", ["Clamidia o gonococo en el cuello", "Sube al útero", "Llega a las trompas", "Cicatriz", "Esterilidad o ectópico"]]
-La mayoría de las mujeres con clamidia no siente nada. Por eso, a las jóvenes con vida sexual se les hace el análisis una vez por año. ~ Clamidia: asintomática; tamizar <25 años
-Con un solo episodio, una de cada diez queda con las trompas dañadas. Con tres, más de la mitad. ~ Cada episodio suma daño
-Alcanza con que le duela al mover el cuello, el útero o los anexos para empezar a tratar. Es preferible tratar de más que llegar tarde. ~ Dolor a la movilización: tratar
-Se interna si está embarazada, si vomita, si tiene un absceso, o si en tres días no mejora. ~ Internar: embarazo, absceso, sin mejoría
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cervicitis", "Inflamatoria pélvica", "Tratar"]]
+En la clase anterior vimos «Úlceras genitales». Ahora pasamos a otro tema: Cervicitis e inflamatoria pélvica. ~ Ginecología y Obstetricia, semana 23
+== Entenderlo a fondo | ["steps", ["Enfermedad inflamatoria pélvica", "Tratamiento de la EPI"]]
+Enfermedad inflamatoria pélvica: con esta infección del tracto reproductor femenino superior puede haber afección de todos los órganos del tracto reproductor.
+Infecciones ginecológicas. Tratamiento de la EPI: el daño o la oclusión de las trompas que son consecuencia de una infección pueden culminar en infecundidad.
+Las cifras después de un episodio se acercan a 10%; después de dos episodios a 20%, y de tres o más episodios, a 40%. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+El riesgo de embarazo ectópico aumenta 4%, 8% y 14% después de 1, 2 o 3 episodios, reactivamente.
+En las primeras tres semanas después de la colocación del dispositivo, la mujer tiene un mayor riesgo de enfermedad inflamatoria pélvica por dicho cuerpo extraño.
+De manera típica, las enfermedades graves justifican la extracción del dispositivo intrauterino.
 == Cervicitis | ["scale",[["bad","Gonococo","pus; ceftriaxona"],["warn","Chlamydia","silenciosa; doxiciclina"]]]
 Pus en el cuello, y sangra al tocarlo. ~ Cervicitis: pus + friabilidad
 Como la clamidia y el gonococo suelen venir juntos, se tratan los dos. ~ Tratar ambos
@@ -177,20 +159,16 @@ Dolor arriba a la derecha con hígado normal: Fitz Hugh Curtis. ~ Fitz-Hugh-Curt
 == Tratar | ["scale",[["ok","Casa","ceftriaxona + doxiciclina + metronidazol, 14 días"],["bad","Internar","embarazo, absceso, vómitos, no mejora"]]]
 El tratamiento se empieza sin esperar el resultado de los cultivos. ~ Tratamiento empírico
 Y a la pareja, de los últimos dos meses. ~ Pareja de los últimos 60 días
-== Caso | ["caso",["🫧","Mujer de 29 años tratada hace 3 días por inflamatoria pélvica. Sigue con 39 y una masa anexial de 8 cm.","¿Cambiás el antibiótico y a casa?"]]
-Además de la infección hay una masa y fiebre: es un absceso tuboovárico. ~ Absceso tuboovárico
-Internar, antibiótico en vena, y drenar con imagen si es grande. ~ ≥7–8 cm: drenaje guiado
-Si de golpe le baja la presión, se rompió: quirófano. ~ Rotura: sepsis, cirugía
 
 # 🌾 | Virus: papiloma, Zika y más
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Papiloma", "Zika", "Molusco y parásitos", "Un caso para pensar"]]
-El virus del papiloma es la infección de transmisión sexual más frecuente. Algunos tipos dan verrugas, y otros, distintos, pueden causar cáncer. ~ Virus que se transmiten por contacto sexual
-Vemos esa diferencia y la vacuna. Después el Zika, que importa por el daño al bebé, y otras infecciones de la piel de la zona genital.
-== Entenderlo a fondo | ["steps", ["El virus entra por piel dañada", "La mayoría lo elimina en 2 años", "Si persiste: lesiones", "Años: cáncer"]]
-Casi todas las personas que tuvieron relaciones tuvieron el virus del papiloma alguna vez. No habla de infidelidad: puede llevar años dormido. ~ Muy común; no indica infidelidad
-Los tipos seis y once dan verrugas, y no cáncer. Los tipos dieciséis y dieciocho dan cáncer, y no verrugas. ~ 6 y 11: verrugas · 16 y 18: cáncer
-La vacuna previene, pero no cura. Por eso conviene ponerla antes de empezar a tener relaciones, y en los varones también. ~ Vacuna: preventiva; varones también
-El Zika casi no enferma al adulto, pero destruye células del cerebro del bebé. También se transmite por relaciones, así que en el embarazo se usa preservativo. ~ Zika: sexual y vertical
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Papiloma", "Zika", "Molusco y parásitos", "Una pregunta de examen"]]
+Ya vimos «Cervicitis e inflamatoria pélvica». El tema que sigue es Virus: papiloma, Zika y más. ~ Ginecología y Obstetricia, semana 23
+Para ubicarnos, esto dice el cursillo. Molusco contagioso: esta infección de la piel se origina por el virus del molusco contagioso, que se transmite por contacto directo entre un ser humano y otro o por fómites infectados.
+== Entenderlo a fondo | ["steps", ["Molusco contagioso", "Virus Zika"]]
+Molusco contagioso: éstas se encuentran con mayor frecuencia en la vulva, los muslos o las nalgas.
+Por lo general, estas pápulas se diagnostican mediante inspección visual sola.
+Virus Zika: el virus del Zika se propaga principalmente a través de la picadura de un mosquito infectado.
+Las evidencias publicadas han mostrado que se ha detectado el virus de Zika en el semen hasta 6 meses después de la aparición de los síntomas. ~ Lo tomaron en el examen ~ Conarem 2021
 == Papiloma | ["scale",[["ok","6 y 11","verrugas: 90 %"],["bad","16 y 18","cáncer: 70 %"]]]
 Las verrugas no se vuelven cáncer. Son otros tipos. ~ Verrugas: 6 y 11 · Cáncer: 16 y 18
 Podofilina no en embarazo. Ácido tricloroacético sí. ~ Embarazo: tricloroacético o crioterapia
@@ -203,33 +181,29 @@ Embarazada con pareja expuesta: preservativo todo el embarazo. ~ Gestante: cond�
 == Molusco y parásitos | ["scale",[["ok","Molusco","perlitas con pocito"],["warn","Piojos del pubis","pica; permetrina 1 %"],["warn","Sarna","pica de noche; permetrina 5 %"]]]
 Bolitas con un hueco en el medio: molusco. ~ Molusco: pápula umbilicada
 Si es enorme y son muchas, pedí V I H. ~ Extenso: descartar VIH
-== Caso | ["caso",["🌾","Embarazada de 30 semanas con verrugas grandes en la vulva, que sangran. La salida está libre.","¿Cesárea?"]]
-No hace falta. Solo si obstruyen o van a sangrar mucho. ~ Cesárea: obstrucción o sangrado
-La cesárea no asegura que el bebé no se contagie. ~ No previene del todo la papilomatosis
-Se tratan con tricloroacético o frío, y muchas se achican después. ~ Regresan en el puerperio
+== Pregunta de examen | ["caso", ["📝", "El virus Zika es de transmisión sexual.", "¿Hasta cuántos meses puede permanecer el virus en el semen, luego de la aparición de los síntomas?"]]
+La respuesta es: 6 meses. ~ 6 meses ~ Conarem 2021
+El cursillo lo explica así. Las evidencias publicadas han mostrado que se ha detectado el virus de Zika en el semen hasta 6 meses después de la aparición de los síntomas.
 
 # 💧 | Orina y herida operatoria
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Orina", "Después de operar", "Shock tóxico", "Un caso para pensar"]]
-La mujer tiene la uretra corta y cerca del ano, así que las bacterias llegan con facilidad a la vejiga. Por eso la infección de orina es tan frecuente. ~ Infección de orina y después de operar
-Vemos cuándo se trata, y cuándo no aunque haya bacterias. Después las infecciones de una cirugía ginecológica, y el shock tóxico, que es raro pero muy grave.
-== Entenderlo a fondo | ["steps", ["Bacterias del intestino", "Uretra corta", "Suben a la vejiga", "Si suben más: riñón", "Fiebre y dolor lumbar"]]
-En una mujer joven con ardor y sin flujo no hace falta ni un cultivo: se la trata. Se pide si está embarazada, si se repite, o si tiene fiebre. ~ Cistitis simple: sin urocultivo
-Bacterias en la orina sin síntomas no se tratan, salvo en la embarazada y antes de una cirugía urológica. ~ Bacteriuria asintomática: solo embarazo y cirugía urológica
-Después de operar, la infección aparece entre el quinto y el décimo día. Si es en el primero y muy dolorosa, pensá en una necrosante. ~ Infección de herida: días 5–10
-El shock tóxico viene por una toxina del estafilococo, no por la bacteria en la sangre. Fiebre, piel roja como quemada por el sol, y presión baja. Hay que buscar un tampón o una gasa olvidada. ~ Choque tóxico: retirar el foco + clindamicina
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Orina", "Después de operar", "Shock tóxico"]]
+Dejamos atrás «Virus: papiloma, Zika y más» y empezamos Orina y herida operatoria. ~ Ginecología y Obstetricia, semana 23
+== Entenderlo a fondo | ["steps", ["Bacteriuria asintomática", "Celulitis pélvica"]]
+Bacteriuria asintomática: se define como la identificación de un número cuantitativo especificado de bacterias en una muestra de orina reunida de manera apropiada, proveniente de una persona sin signos ni síntomas atribuibles a una infección de vías urinarias.
+Se vincula con la actividad sexual y es más común en diabéticas.
+Se recomienda no someter a detección sistemática ni tratar la bacteriuria asintomática en ninguna premenopáusica no embarazada.En la mayoría de las mujeres, la bacteriuria es recurrente o resistente y, por lo tanto, muchas veces se descubre durante la atención prenatal.
+Cuando la bacteriuria asintomática no se trata, cerca de 25% de las pacientes padece infección sintomática durante el embarazo.
+Celulitis pélvica: es una infección frecuente después de histerectomía vaginal o abdominal.Este proceso se propaga en las regiones parametriales y ocasiona dolor en la mitad superior del vientre, hipersensibilidad regional y fiebre a finales del segundo o tercer día del postoperatorio.
+Conviene la hospitalización y el tratamiento con un régimen de antibióticos de amplio espectro por vía IV.
 == Orina | ["scale",[["ok","Cistitis","arde, seguido; nitrofurantoína 5 días"],["bad","Pielonefritis","fiebre, espalda; ceftriaxona"],["warn","Asintomática","solo si está embarazada"]]]
 Bacterias sin síntomas: solo se trata a la embarazada, o antes de operar la vía urinaria. ~ Asintomática: tratar en embarazo
 En ella, una de cada cuatro termina en pielonefritis. ~ Sin tratar: 25 % sintomática ~ FCM-UNA 2023
 La ciprofloxacina no se usa en el embarazo. ~ Ciprofloxacina: no ~ FCM-UNA 2024
 Recurrente: dos en seis meses, o tres en un año. ~ Recurrente: ≥2 en 6 m o ≥3 en 12 m
 == Después de operar | ["cards",[["🔪","Histerectomía: la que más se infecta"],["💉","Cefazolina 1 hora antes"],["🌡️","Fiebre 48 h: buscar foco"]]]
-Para prevenir la infección se da una sola dosis de antibiótico antes del corte. ~ Profilaxis: cefazolina en 60 min
 Cúpula vaginal con dolor y fiebre: celulitis o absceso. ~ Cúpula: celulitis, absceso
 == Shock tóxico | ["steps",["Tampón olvidado","Estafilococo con toxina","Fiebre 39 de golpe","Piel como quemada de sol","Presión baja","Se pela a las 2 semanas"]]
 Mancha difusa, presión baja y tres órganos. ~ Shock tóxico: S. aureus, TSST-1
 Sacar el tampón, líquidos, y clindamicina, que frena la toxina. ~ Retirar + clindamicina + vancomicina
-== Caso | ["caso",["🤰","Embarazada de 24 semanas. Fiebre 39, escalofríos, dolor lumbar derecho, vómitos.","¿Pastilla y a casa?"]]
-Pielonefritis en el embarazo se interna siempre. ~ Gestante: internar
-Es de las causas más comunes de shock séptico y de parto prematuro. ~ Riesgo: sepsis, SDRA, prematuro
-Ceftriaxona en vena, y después profilaxis hasta el parto. ~ Ceftriaxona → supresión hasta el parto
 Con esto cerramos la semana veintitrés. ¡Muy bien, doc!
+

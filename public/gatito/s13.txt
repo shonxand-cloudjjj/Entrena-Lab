@@ -20,14 +20,16 @@ Para diagnosticar una pancreatitis aguda, la mejor enzima es la lipasa. ~ Lipasa
 Ese fue el resumen. Elegí la clase que más te cueste y la vemos despacio.
 
 # 🧂 | Sodio y volumen
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "¿Le falta volumen?", "Sodio bajo", "Corregir", "Un caso para pensar", "Tres preguntas"]]
-Hay dos cosas que se confunden: cuánto líquido tiene el paciente, y qué tan concentrado está el sodio. Un paciente puede estar seco con el sodio alto, bajo o normal. ~ Na⁺: el agua · Volumen: la sal
-Por eso, primero se examina si le falta volumen, y después se mira el número. Vemos ese orden, y cómo se corrige.
-== Entenderlo a fondo | ["steps", ["Sodio bajo = agua de más", "¿Cuánto líquido tiene?", "Seco: reponer sal", "Normal: menos agua", "Hinchado: menos agua y sal"]]
-El sodio es una concentración. Que esté bajo no quiere decir que falte sal, sino que hay demasiada agua para esa sal. ~ Hiponatremia: exceso relativo de agua
-La hormona antidiurética hace que el riñón guarde agua. Sube cuando falta volumen, y también, sin motivo, por un tumor de pulmón, una neumonía o un remedio. ~ ADH: guarda agua
-Por eso se mira la orina. Si está concentrada cuando la sangre está diluida, la hormona está actuando cuando no debería. ~ Orina concentrada con sangre diluida: ADH
-En el que está seco, el suero salado corrige las dos cosas. En la secreción inadecuada, ese mismo suero puede empeorarlo, y lo que sirve es que tome menos agua. ~ SIADH: restricción de agua
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "¿Le falta volumen?", "Sodio bajo", "Corregir", "Tres preguntas", "Una pregunta de examen"]]
+Empezamos la semana con este tema: Sodio y volumen. Primero te cuento de qué se trata, y después vamos paso a paso. ~ Medicina Interna, semana 13
+Para ubicarnos, esto dice el cursillo. Hipovolemia: es un estado de pérdida combinada de sodio y agua que culmina en la contracción de volumen de líquido extracelular.
+== Entenderlo a fondo | ["steps", ["Hipovolemia", "Hiponatremia euvolémica", "Tratamiento"]]
+Hipovolemia: en el marco de disminución del ADH circulante (diabetes insípida central) o de la resistencia renal a ADH (diabetes insípida nefrógena) surge excreción renal excesiva de agua libre, lo que puede ocasionar hipovolemia.
+La pérdida insensible de agua (evaporación de agua de la piel y de las vías respiratorias) constituye el mecanismo principal de pérdida de agua sin solutos, aumenta en cuadros febriles o con la exposición prolongada al calor.
+Hiponatremia euvolémica: aparece en casos de hipotiroidismo moderado a grave y se corrige cuando se alcanza el estado eutiroideo.
+El síndrome de secreción inapropiada de ADH (SIADH) es la causa más común de hiponatremia euvolémica, entre sus causas más frecuentes están las neumopatías y enfermedades del SNC. También se observa con neoplasias malignas y a menudo con el carcinoma microcítico pulmonar. ~ Lo tomaron en el examen ~ Conarem 2019
+Trastornos hidroelectrolíticos. Tratamiento: la hiponatremia hipovolémica mejorará con hidratación intravenosa con solución salina isotónica normal.
+La hiponatremia hipervolémica suele responder al tratamiento de la enfermedad primaria.
 == ¿Le falta volumen? | ["cards",[["🧍","Taquicardia y presión baja al pararse"],["⬇️","Yugulares planas"],["<25","cloro en orina"]]]
 Al pararse se marea y se acelera: le falta volumen. ~ Hipovolemia: signos ortostáticos
 Si le falta volumen, se repone con solución salina isotónica. ~ Salino 0,9 %
@@ -37,25 +39,24 @@ Con volumen normal, la causa más común es el S I A D H. ~ Euvolémica: SIADH ~
 El S I A D H viene del pulmón, del cerebro, de un tumor de células pequeñas o de antidepresivos. ~ Pulmón, SNC, microcítico, ISRS
 == Corregir | ["scale",[["bad","Aguda con síntomas","salino al 3 %"],["warn","Crónica","despacio: riesgo de desmielinización"],["warn","Sodio alto","en 48 h: riesgo de edema cerebral"]]]
 Si convulsiona, salino al tres por ciento. Si es crónica, despacio. ~ Aguda: salino 3 % · Crónica: lento
-== Caso | ["caso",["🧠","Mujer de 70 años con sertralina e hidroclorotiazida. Confusa hace una semana. Sodio 114, no convulsiona.","¿Rápido o despacio?"]]
-Lleva una semana, el cerebro ya se adaptó. Despacio. ~ >48 h: crónica, corregir lento
-No más de ocho a diez por día. ~ Máximo 8–10 mEq/l en 24 h
-Y se suspenden los dos: la tiazida y el antidepresivo bajan el sodio. ~ Suspender tiazida e ISRS
-Si convulsionara, cien mililitros de salino al tres por ciento, aunque fuera crónica. ~ Convulsión: 100 ml de salino 3 %
 == Tres preguntas | ["steps",["¿Osmolaridad baja? Si es alta: glucosa","¿Orina diluida? <100: toma demasiada agua","¿Sodio en orina? <20: seco · >30: SIADH o diuréticos"]]
 Con esas tres preguntas resolvés casi cualquier caso de sodio bajo. ~ Osmolaridad → orina → Na urinario
-Con glucosa muy alta el sodio parece bajo: corregí uno coma seis por cada cien. ~ Glucosa: +1,6 a 2,4 por cada 100 mg/dl
 Y siempre pedí T S H y cortisol antes de decir S I A D H. ~ SIADH: descartar tiroides y suprarrenal
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "La causa más común de la hiponatremia euvolémica es:"]]
+La respuesta es: Síndrome de secreción inapropiada de hormona antidiurética. ~ Síndrome de secreción inapropiada de hormona antidiurética ~ Cursillo de Apo
+El cursillo lo explica así. El síndrome de secreción inapropiada de ADH (SIADH) es la causa más común de hiponatremia euvolémica, entre sus causas más frecuentes están las neumopatías y enfermedades del SNC. También se observa con neoplasias malignas y a menudo con el carcinoma microcítico pulmonar.
 
 # ⚡ | Potasio
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Alto", "Los tres pasos", "Bajo", "Y 2 temas más", "Bajo, según la presión"]]
-El potasio normal está entre tres coma cinco y cinco. Fuera de ese rango, el corazón puede hacer una arritmia mortal, y los músculos se debilitan. ~ K⁺: 3,5–5 mEq/L
-Vemos los cambios del electro, los tres pasos para tratar el alto, y cómo encontrar la causa del bajo usando la presión arterial.
-== Entenderlo a fondo | ["steps", ["98 % está adentro", "Un poco afuera manda", "Se escapa: arritmia", "El riñón lo elimina"]]
-Casi todo el potasio está dentro de las células. Por eso la sangre no te dice cuánto hay en el cuerpo. ~ En sangre: solo el 2 %
-Lo eliminan el riñón y la aldosterona. Si el potasio está alto de verdad, casi siempre falla uno de los dos, o hay un remedio que los frena, como el enalapril o la espironolactona. ~ Alto: riñón, aldosterona o fármacos
-Si está bajo, preguntate por dónde se pierde. Si la orina tiene mucho potasio, es el riñón. Si tiene poco, es el intestino. ~ Bajo: potasio en orina
-Y mirá la presión. Potasio bajo con presión alta hace pensar en exceso de aldosterona. Con presión normal, en diuréticos o vómitos. ~ Bajo + HTA: aldosterona
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Alto", "Los tres pasos", "Bajo", "Y 2 temas más", "Una pregunta de examen"]]
+Dejamos atrás «Sodio y volumen» y empezamos Potasio. ~ Medicina Interna, semana 13
+Para ubicarnos, esto dice el cursillo. Hipopotasemia: es la concentración de potasio plasmático <3.5 mM. La hipomagnesemia sistémica también origina una hipopotasemia resistente al tratamiento.
+== Entenderlo a fondo | ["steps", ["Hipopotasemia", "Manifestaciones clínicas", "A) Antagonismo de los efectos en el corazón", "C) Eliminación de potasio"]]
+Hipopotasemia: la insulina, la actividad β2 adrenérgica, la hormona tiroidea y la alcalosis estimulan la captación celular de potasio, lo que conduce a hipopotasemia.
+Los fármacos pueden incrementar la excreción renal de potasio, los diuréticos son una causa común.
+Trastornos hidroelectrolíticos. Manifestaciones clínicas: la hipopotasemia es el principal factor de riesgo para arritmias auriculares y ventriculares, además, predispone a la toxicidad por digoxina.
+Los efectos paralíticos en el músculo liso intestinal pueden ocasionar íleo.
+A) Antagonismo de los efectos en el corazón: el calcio aumenta el umbral de potencial de acción y aminora la excitabilidad, sin cambiar el potencial de la membrana en reposo.
+C) Eliminación de potasio: la hemodiálisis es el método más eficaz y fiable para reducir las concentraciones plasmáticas de potasio.
 == Alto | ["ecg","hik"]
 Primero la T picuda, después se pierde la P, se ensancha el Q R S, y al final onda sinusoidal. ~ T picuda → sin P → QRS ancho → sinusoidal
 Causa más frecuente: el riñón que no elimina. También I E C A y espironolactona. ~ Causa: menor excreción renal
@@ -67,27 +68,25 @@ Lo más eficaz para sacarlo es la hemodiálisis. ~ Más eficaz: hemodiálisis
 Diarrea o diuréticos. T plana, S T bajo y onda U. ~ T plana, ST bajo, onda U
 Si le das potasio y no sube, medí el magnesio, porque seguramente también falta. ~ No responde: corregir magnesio
 Y aumenta la toxicidad de la digoxina. ~ Predispone a toxicidad por digoxina
-== Caso | ["caso",["💓","Hombre con diálisis que faltó dos sesiones. Débil. Potasio 7,9, QRS ancho, sin onda P.","¿Orden?"]]
-El electro manda. Gluconato de calcio, ahora. ~ 1.º calcio: actúa en minutos
-Se mira el monitor. Si el Q R S no se angosta en cinco minutos, se repite. ~ Repetir a los 5 min
-Insulina diez unidades con glucosa, y salbutamol. Duran unas horas. ~ Insulina + glucosa: 4–6 h
-Y a diálisis, porque el potasio sigue adentro. ~ Hemodiálisis: elimina
 == Por qué el calcio | ["steps",["El potasio alto deja la célula casi disparada","El calcio sube el umbral","Vuelve la distancia normal","No baja el potasio"]]
 El calcio no saca potasio. Solo le pone un casco al corazón. ~ Estabiliza la membrana
 Si el paciente toma digoxina, se pasa más lento. ~ Con digoxina: infusión lenta
 == Bajo, según la presión | ["scale",[["bad","Presión alta","hiperaldosteronismo: aldosterona/renina"],["warn","Presión normal + alcalosis","vómito, diuréticos, Bartter, Gitelman"],["warn","Acidosis","diarrea, tubular renal"]]]
 Joven con hipertensión y potasio bajo: hiperaldosteronismo primario. ~ HTA + hipopotasemia: aldosterona/renina
 Cloro en orina bajo, vómitos. Alto, diuréticos. ~ Cl urinario bajo: vómitos · Alto: diuréticos
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2020.", "Para antagonizar de forma inmediata los efectos de la hiperpotasemia sobre el corazón se debe administrar:"]]
+La respuesta es: Calcio intravenoso. ~ Calcio intravenoso ~ Conarem 2020
 
 # 🦴 | Calcio
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Alto y bajo", "Calcio alto", "Calcio bajo", "Un caso para pensar", "PTH: la pregunta clave"]]
-El calcio de la sangre está controlado por la paratohormona, que lo sube, y por la vitamina D. Cuando está alterado, casi siempre el problema es de esas dos, o es un cáncer. ~ Ca²⁺: lo manda la paratohormona
-Vemos los síntomas del alto y del bajo, cómo se tratan, y por qué el primer análisis que se pide es la paratohormona.
-== Entenderlo a fondo | ["steps", ["Baja el calcio", "Sube la PTH", "Saca calcio del hueso", "El riñón lo guarda", "Activa la vitamina D"]]
-La paratohormona trabaja en tres lugares a la vez: saca calcio del hueso, hace que el riñón lo guarde y elimine el fósforo, y activa la vitamina D para absorberlo en el intestino. ~ PTH: hueso, riñón, intestino
-Con el calcio alto, la hormona tendría que estar apagada. Si está alta o normal, el culpable es la paratiroides. Si está baja, buscá un cáncer. ~ Calcio alto + PTH alta: paratiroides · PTH baja: cáncer
-El calcio alto hace orinar mucho. El paciente se deshidrata, y eso sube todavía más el calcio. Por eso lo primero es suero. ~ Calcio alto: poliuria, deshidratación
-La mitad del calcio viaja pegada a la albúmina. Si está baja, el calcio total baja pero el que funciona está normal. Por eso se corrige el número, o se mide el iónico. ~ Corregir por albúmina o medir el iónico
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Alto y bajo", "Calcio alto", "Calcio bajo", "PTH: la pregunta clave"]]
+En la clase anterior vimos «Potasio». Ahora pasamos a otro tema: Calcio. ~ Medicina Interna, semana 13
+Para ubicarnos, esto dice el cursillo. Hipocalcemia: la causa más común de hipocalcemia es la disminución de la producción de PTH y vitamina D. El hipoparatiroidismo en adultos es a menudo consecuencia del daño de las glándulas durante operaciones en tiroides o paratiroides.
+== Entenderlo a fondo | ["steps", ["Hipercalcemia", "Hipocalcemia", "Síndrome del intestino corto"]]
+Hipercalcemia: la hipercalcemia leve no genera síntomas.
+Hipocalcemia: si la disminución del calcio sérico es leve y crónica, los pacientes pueden estar asintomáticos.
+La hipocalcemia moderada o grave se acompaña de parestesias de dedos de manos y pies y zonas peribucales, con signos de Chvostek y Trousseau.
+La hipocalcemia grave puede inducir convulsiones, espasmo carpopedal, broncoespasmo, laringoespasmo y prolongación del intervalo QT. La supresión de PTH confirma el hipoparatiroidismo, sin embargo, si existe incremento en la concentración de PTH (hiperparatiroidismo secundario) orienta hacia el eje de vitamina D como causa de hipocalcemia.
+Síndrome del intestino corto: término descriptivo de los problemas clínicos diversos que aparecen después de la resección de una longitud variable de intestino delgado.
 == Alto y bajo | ["scale",[["bad","Alto","estreñimiento, poliuria, letargo; QT corto"],["bad","Bajo","hormigueo, espasmos; QT largo"]]]
 El Q T va al revés del calcio. ~ Calcio alto: QT corto · Bajo: QT largo
 == Calcio alto | ["ecg","hica"]
@@ -97,24 +96,20 @@ Nunca pienses en Q T largo con calcio alto: es corto. ~ Hipercalcemia: QT corto 
 Chvostek es golpear la cara. Trousseau es inflar el manguito. ~ Chvostek y Trousseau
 La causa típica es haber operado la tiroides. ~ Con PTH baja: poscirugía de tiroides
 Con P T H alta: falta de vitamina D, pancreatitis o rabdomiólisis. ~ Con PTH alta: rabdomiólisis ~ Conarem 2024
-== Caso | ["caso",["🦴","Mujer de 66 años con cáncer de mama. Confusa, constipada, orina mucho. Calcio 15,2.","¿Qué le das primero?"]]
-Primero agua: está sequísima, porque el calcio la hace orinar. ~ 1.º salino IV abundante
-Calcitonina, que actúa en horas. Ácido zoledrónico, que actúa en días. ~ Calcitonina: horas · Zoledrónico: 2–4 días
-Diuréticos no de entrada, solo si se sobrecarga. ~ Furosemida: solo con sobrecarga
 == PTH: la pregunta clave | ["scale",[["warn","Calcio alto + PTH alta","hiperparatiroidismo primario"],["bad","Calcio alto + PTH baja","cáncer, vitamina D, sarcoidosis"],["warn","Calcio bajo + PTH alta","vitamina D, riñón, pancreatitis"],["warn","Calcio bajo + PTH baja","operación de tiroides, magnesio bajo"]]]
 Con el calcio alterado, pedí siempre P T H. ~ Pedir PTH siempre
 Si el calcio está alto, la P T H debería dormir. Si está despierta, ella es la culpable. ~ PTH no suprimida: paratiroides
-Y corregí por la albúmina: cero coma ocho por cada gramo que falta. ~ Ca corregido: +0,8 por cada g de albúmina <4
 
 # ⚖️ | Ácido y base
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Metabólicas", "Respiratorias", "Un caso para pensar", "Gap alto: los tóxicos"]]
-Los trastornos ácido base se dividen en dos. Si cambió el bicarbonato, son metabólicos. Si cambió el dióxido de carbono, son respiratorios. ~ Ácido-base: metabólico o respiratorio
-En la acidosis metabólica hay un cálculo que ayuda mucho, el anión gap, porque te dice si hay un ácido de más en la sangre. Vemos las causas de cada una.
-== Entenderlo a fondo | ["steps", ["Sube un ácido", "El bicarbonato lo neutraliza y baja", "Respira más", "Baja el CO₂", "El pH se acerca a normal"]]
-El cuerpo siempre compensa con el otro órgano. Si el problema es metabólico, compensa el pulmón, en minutos. Si es respiratorio, compensa el riñón, y tarda días. ~ Pulmón: minutos · Riñón: días
-Por eso, en una retención de dióxido de carbono con el bicarbonato alto, sabés que lleva tiempo así. ~ CO₂ alto con bicarbonato alto: crónico
-El anión gap es una resta que detecta ácidos que no se miden, como el lactato o las cetonas. ~ Gap alto: ácido no medido
-La aspirina en exceso hace dos cosas: estimula la respiración y además es un ácido. Si encontrás esos dos trastornos juntos, pensá en ella. ~ Salicilatos: alcalosis respiratoria + acidosis metabólica
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Metabólicas", "Respiratorias", "Gap alto: los tóxicos", "Una pregunta de examen"]]
+Ya vimos «Calcio». El tema que sigue es Ácido y base. ~ Medicina Interna, semana 13
+== Entenderlo a fondo | ["steps", ["Acidosis con anion gap elevado", "Alcalosis metabólica", "Alcalosis respiratoria"]]
+Acidosis con anion gap elevado: una causa frecuente de acidosis láctica en pacientes geriátricos es la isquemia o el infarto intestinal no detectados.
+El etilenglicol, metanol y alcohol isopropílico son alcoholes que causan intoxicaciones letales y que ocasionan desequilibrio osmolar importante.
+Alcalosis metabólica: se manifiesta por pH arterial alto, aumento del bicarbonato sérico y aumento de la PaCO a causa de la hipoventilación compensadora.
+La administración de diuréticos por largo tiempo tiende a generar alcalosis. ~ Lo tomaron en el examen ~ Conarem 2025
+Alcalosis respiratoria: la hiperventilación alveolar disminuye la PaCO, lo que incrementa el pH. La disminución del flujo sanguíneo cerebral a causa del descenso rápido de la PaCO puede ocasionar inestabilidad, confusión mental y convulsiones.
+La alcalosis respiratoria crónica es el trastorno acidobásico más frecuente en los sujetos en estado crítico y, cuando es grave, conlleva mal pronóstico.
 == Metabólicas | ["scale",[["bad","Anión gap alto","lactato, cetonas, tóxicos, riñón"],["warn","Anión gap normal","diarrea, acidosis tubular"],["warn","Alcalosis","vómitos y diuréticos"]]]
 Con gap alto, cuatro causas: láctica, cetoacidosis, tóxicos e insuficiencia renal. ~ Gap alto: láctica, ceto, tóxicos, renal
 Gap normal: diarrea o acidosis tubular. Esa sí lleva bicarbonato. ~ Gap normal: tratar con álcalis ~ FCM-UNA 2024
@@ -122,26 +117,25 @@ Internado por insuficiencia cardíaca y con alcalosis: son los diuréticos. ~ Al
 == Respiratorias | ["scale",[["bad","Acidosis","respira poco: opiáceos, EPOC"],["warn","Alcalosis","respira mucho: ansiedad, salicilatos, sepsis"]]]
 En el paciente crítico, lo más frecuente es la alcalosis respiratoria. ~ Crítico: alcalosis respiratoria
 El remedio clásico que causa esta alteración son los salicilatos, como la aspirina. ~ Fármaco: salicilatos
-== Caso | ["caso",["🧪","Joven con vómitos. pH 7,18, HCO₃ 9, PaCO₂ 22, Na 132, Cl 92, glucosa 480.","¿Qué tiene?"]]
-Anión gap: ciento treinta y dos menos noventa y dos menos nueve. Treinta y uno. ~ Gap 31: alto
-Con esa glucosa tan alta, la causa es una cetoacidosis diabética. ~ Cetoacidosis diabética
-Winter: veintiuno y medio. Tiene veintidós: compensa bien. ~ Esperado 21,5: compensación correcta
-Salino, insulina, y potasio en cuanto baje de cinco. ~ Salino → insulina → potasio
-Antes de la insulina, mirá el potasio. Si es menor a tres coma tres, primero reponé. ~ K <3,3: reponer antes de la insulina
 == Gap alto: los tóxicos | ["cards",[["🍷","Metanol: ceguera"],["🧊","Etilenglicol: cristales, riñón"],["💊","Salicilatos: mixto"],["🫙","Fomepizol o etanol"]]]
 Acidosis con gap alto y ceguera: metanol. ~ Metanol: visión borrosa
 Con cristales de oxalato y falla renal: etilenglicol. ~ Etilenglicol: oxalato, IRA
 Los salicilatos hacen dos cosas a la vez: alcalosis respiratoria y acidosis metabólica. ~ Salicilatos: alcalosis resp. + acidosis metab.
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2025.", "Paciente conocido portador de insuficiencia cardíaca, se encuentra internado en tratamiento con diuréticos, IECA, betabloqueantes y dopamina; presenta en su control gasométrico alcalosis metabólica. La causa podría ser:"]]
+La respuesta es: Diuréticos. ~ Diuréticos ~ Conarem 2025
+El cursillo lo explica así. La presencia de hipertensión e hipopotasemia crónicas en un paciente alcalótico sugiere exceso de mineralocorticoides o hipertensión tratada con diuréticos.
 
 # 🍽️ | Esófago
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Disfagia", "Acalasia", "Reflujo y Barrett", "Y 2 temas más", "Reflujo: cuándo mirar"]]
-El esófago es un tubo de músculo que lleva la comida al estómago. Su síntoma principal es la disfagia, que es la dificultad para tragar. ~ Esófago: ¿no se mueve o está tapado?
-Puede ser porque el músculo no se mueve bien, o porque algo lo tapa. La forma de preguntar ya te da el diagnóstico. Después vemos el reflujo y su complicación, el Barrett.
-== Entenderlo a fondo | ["steps", ["Traga", "La onda empuja", "El esfínter se abre", "La comida pasa", "Se cierra para que no vuelva"]]
-Si le cuestan los sólidos y los líquidos desde el principio, el tubo está abierto, pero no se mueve: es un problema motor. ~ Sólidos y líquidos: motor
-Si primero le costó la carne, después el puré y al final el agua, el tubo se está cerrando. Si fue rápido y adelgazó, es cáncer hasta que demuestres lo contrario. ~ Sólidos y después líquidos: obstrucción
-En el reflujo, el problema es un esfínter que se abre cuando no debe. El omeprazol no evita que suba el contenido: hace que no queme. ~ IBP: quita el ácido, no el reflujo
-El Barrett es un cambio de piel. El esófago reemplaza su mucosa por una parecida a la del intestino, que tolera el ácido pero puede volverse maligna. ~ Barrett: metaplasia intestinal
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Disfagia", "Acalasia", "Reflujo y Barrett", "Y 2 temas más", "Una pregunta de examen"]]
+Dejamos atrás «Ácido y base» y empezamos Esófago. ~ Medicina Interna, semana 13
+Para ubicarnos, esto dice el cursillo. Anomalías congénitas: la anomalía esofágica congénita más común es la atresia esofágica y se vincula con fístula traqueoesofágica, de modo más frecuente con exclusión del segmento distal. ~ Lo tomaron en el examen ~ FCM-UNA 2024 - Conarem Sub 2024
+== Entenderlo a fondo | ["steps", ["Acalasia", "Enfermedad por reflujo gastroesofágico (ERGE)", "Esofagitis infecciosa"]]
+Acalasia: enfermedad generada por la pérdida de las células ganglionares del plexo mientérico esofágico, que produce una relajación anómala del esfínter esofágico inferior (EEI). ~ Lo tomaron en el examen ~ Conarem 2018
+La degeneración de las células ganglionares se debe a un proceso autoinmunitario atribuible a una infección latente por el VHS-1 y predisposición genética.
+Enfermedad por reflujo gastroesofágico (ERGE): comprende una familia de padecimientos que tienen en común su origen en el reflujo gastroesofágico.
+La funduplicatura de Nissen laparoscópica es una alternativa quirúrgica de tratamiento. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+Esofagitis infecciosa: en individuos sin trastornos inmunitarios, los microorganismos más frecuentes son el VHS y Candida albicans.
+Entre los pacientes con sida, la esofagitis infecciosa se torna frecuente cuando la cifra de CD4 es <100.
 == Disfagia | ["scale",[["warn","Sólidos y líquidos","motor: acalasia"],["bad","Solo sólidos, y progresa","tumor o estenosis"],["warn","Sólidos, a veces","anillo de Schatzki"]]]
 ¿Le cuestan los líquidos desde el principio? Es motor. ¿Solo sólidos? Algo tapa. ~ Líquidos y sólidos: motor · Sólidos: obstrucción
 Con anemia ferropénica en una mujer: Plummer Vinson. ~ Membrana + ferropenia: Plummer-Vinson
@@ -156,25 +150,25 @@ Con displasia de alto grado, tratamiento endoscópico: ablación o resección de
 El tumor benigno más frecuente del esófago es el leiomioma. ~ Benigno más frecuente: leiomioma ~ Conarem 2022
 La malformación de nacimiento más común del esófago es la atresia. ~ Congénita más común: atresia ~ FCM-UNA 2024 y Conarem Sub 2024
 Dolor al tragar con sida: Candida, herpes o C M V. ~ Odinofagia + CD4 <100: infecciosa
-== Caso | ["caso",["🍖","Hombre de 62 años, reflujo de años. Hace 3 meses no pasa la carne, ahora ni el puré. Bajó 9 kilos.","¿Primer estudio?"]]
-Progresiva, a sólidos, con pérdida de peso: cáncer hasta demostrar lo contrario. ~ Disfagia progresiva + baja de peso: endoscopia
-El primer paso es una endoscopia, y tomar una biopsia. ~ Endoscopia con biopsia
-Con reflujo, adenocarcinoma del tercio inferior. Con tabaco y alcohol, epidermoide del medio. ~ Reflujo: adenocarcinoma distal · Tabaco: epidermoide
-Una vez confirmado, la tomografía y la ecoendoscopia dicen hasta dónde llegó. ~ Estadificar: TC, PET, ecoendoscopia
 == Reflujo: cuándo mirar | ["scale",[["ok","Típico y joven","protector 8 semanas, sin endoscopia"],["bad","Alarma","disfagia, sangrado, anemia, baja de peso"],["warn","Varón >50, años de reflujo","buscar Barrett"]]]
 Si la acidez es típica y no hay alarmas, se trata directamente, sin estudios. ~ Prueba con IBP
 Si hay signos de alarma, primero se hace una endoscopia. ~ Alarma: endoscopia
 Mallory Weiss es un rasguño. Boerhaave es que se rompió todo: dolor y aire en el cuello. ~ Boerhaave: rotura completa, enfisema subcutáneo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "La anomalía esofágica congénita más común es:"]]
+La respuesta es: Atresia esofágica. ~ Atresia esofágica ~ Cursillo de Apo
+El cursillo lo explica así. Anomalías congénitas: la anomalía esofágica congénita más común es la atresia esofágica y se vincula con fístula traqueoesofágica, de modo más frecuente con exclusión del segmento distal.
 
 # 🔥 | Úlcera y Helicobacter
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Duodenal o gástrica", "Helicobacter", "Los protectores", "Úlceras raras", "Y 3 temas más"]]
-Una úlcera es una herida en la pared del estómago o del duodeno. Aparece cuando el ácido le gana a la capa que protege, casi siempre por una bacteria, el Helicobacter, o por antiinflamatorios. ~ Úlcera: el ácido le gana a la defensa
-Vemos cómo se diferencian, cómo se elimina la bacteria, y qué hacer cuando la úlcera sangra o se perfora.
-== Entenderlo a fondo | ["steps", ["Ácido contra moco", "El Helicobacter daña el moco", "Los AINE también", "Gana el ácido", "Úlcera"]]
-El estómago fabrica un ácido capaz de digerir carne, y no se digiere a sí mismo porque tiene una capa de moco y bicarbonato. ~ Barrera: moco y bicarbonato
-Las prostaglandinas mantienen esa capa. Los antiinflamatorios las bloquean, y por eso causan úlceras aunque se den en inyección. No es por el contacto con el estómago. ~ AINE: ↓ prostaglandinas, por cualquier vía
-El Helicobacter sobrevive porque fabrica amoníaco y neutraliza el ácido a su alrededor. El test del aliento detecta justamente eso. ~ Ureasa: base del test del aliento
-Antes de hacer ese test hay que suspender el omeprazol dos semanas y los antibióticos cuatro, porque esconden a la bacteria y sale falsamente negativo. ~ Suspender IBP 2 semanas, antibióticos 4
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Duodenal o gástrica", "Helicobacter", "Los protectores", "Y 3 temas más", "Una pregunta de examen"]]
+En la clase anterior vimos «Esófago». Ahora pasamos a otro tema: Úlcera y Helicobacter. ~ Medicina Interna, semana 13
+Para ubicarnos, esto dice el cursillo. Síndrome de Zollinger-Ellison: se define por diátesis grave de úlcera péptica secundaria a hipersecreción gástrica de ácido por liberación no regulada de gastrina a partir de gastrinomas. ~ Lo tomaron en el examen ~ Conarem Sub 2024
+== Entenderlo a fondo | ["steps", ["Úlcera péptica", "Tratamiento", "Síndrome de Zollinger-Ellison"]]
+Úlcera péptica: las úlceras duodenales malignas son muy raras, a diferencia de las úlceras gástricas que pueden ser malignas, por lo que deben biopsiarse.
+Se afirma que el tabaquismo contribuye a la patogenia de la úlcera péptica, ya que los fumadores tienen úlceras con más frecuencia.
+Úlcera péptica. Tratamiento: la erradicación de H. pylori se vincula con una disminución notable de la recurrencia de úlcera.
+La erradicación se debe documentar 4 semanas después de concluido el antibiótico.
+Síndrome de Zollinger-Ellison: los gastrinomas pueden ser esporádicos (80%) o estar en relación con MEN-1.
+Los IBP son el tratamiento preferido, la curación definitiva se consigue mediante una intervención quirúrgica.
 == Duodenal o gástrica | ["scale",[["ok","Duodenal","duele en ayunas y de noche, calma al comer"],["bad","Gástrica","duele al comer; biopsia siempre"]]]
 La duodenal te despierta de noche y mejora comiendo. ~ Duodenal: 90 min–3 h después de comer, nocturna
 La úlcera del estómago siempre se biopsia, porque puede ser un cáncer. ~ Gástrica: biopsiar
@@ -188,52 +182,48 @@ Usados mucho tiempo, más neumonía de la comunidad. ~ IBP prolongado: neumonía
 En el examen, el más potente fue dexlansoprazol. ~ Más potente: dexlansoprazol ~ Conarem 2021
 == Úlceras raras | ["scale",[["bad","Zollinger-Ellison","gastrinoma, MEN 1"],["warn","Gastritis A","autoinmune, cuerpo, anemia perniciosa"],["warn","Gastritis B","H. pylori, antro"]]]
 Si tiene muchas úlceras y no se curan, pensá en un gastrinoma, que es un tumor que produce gastrina. ~ Zollinger-Ellison: gastrinoma ~ Conarem Sub 2024
-== Caso | ["caso",["🩸","Hombre de 58 años con ibuprofeno diario. Vómito con sangre, presión 90/60, FC 115.","¿Qué va primero?"]]
-Primero, volumen y sangre. No la endoscopia. ~ 1.º estabilizar
-Protector en vena, y endoscopia en las primeras veinticuatro horas. ~ IBP IV + endoscopia <24 h
-Si sangra a chorro o se ve el vaso, se trata ahí: clip o calor con adrenalina. ~ Forrest Ia–IIa: tratamiento endoscópico
-Y biopsia para Helicobacter, porque si no lo tratás, vuelve. ~ Buscar y erradicar H. pylori
 == Erradicar | ["steps",["IBP + claritromicina + amoxicilina, 14 días","Con resistencia: cuádruple con bismuto","4 semanas después: aliento o heces","Suspender el IBP 2 semanas antes"]]
 Si no parás el protector dos semanas antes, la prueba sale falsamente negativa. ~ IBP: falso negativo
 La triple es con amoxicilina y claritromicina. Si es alérgico, metronidazol. ~ Alergia a penicilina: metronidazol
 == Complicaciones | ["scale",[["bad","Sangra","la más común"],["bad","Se perfora","dolor de golpe, abdomen en tabla, aire libre"],["warn","Se tapa","vómito de comida vieja, alcalosis"]]]
 Dolor de puñalada y abdomen en tabla: placa de pie. Aire bajo el diafragma, cirugía. ~ Neumoperitoneo: cirugía
+== Pregunta de examen | ["caso", ["📝", "Paciente con dolor epigástrico urente postprandial, aliviado con antiácidos. Endoscopía muestra una úlcera duodenal.", "¿Cuál es la causa más probable?"]]
+La respuesta es: Helicobacter pylori. ~ Helicobacter pylori ~ Cursillo de Apo
+El cursillo lo explica así. Los factores de riesgo más frecuentes incluyen Helicobacter pylori y AINES. Las úlceras gástricas son menos frecuentes que las duodenales.
 
 # 🌾 | Malabsorción
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Celíaca del adulto", "Las otras", "Dónde se absorbe", "Un caso para pensar"]]
-En la malabsorción, el paciente come pero el intestino no absorbe. Adelgaza, tiene diarrea con grasa, y le faltan vitaminas y hierro. ~ Malabsorción: come, pero no aprovecha
-La causa más conocida es la celíaca. Vemos cómo se confirma en el adulto, qué otras enfermedades lo hacen, y qué se absorbe en cada tramo del intestino.
-== Entenderlo a fondo | ["steps", ["Digerir: páncreas y bilis", "Absorber: vellosidades", "Transportar: linfa", "Falla uno: diarrea con grasa"]]
-Para aprovechar la comida hacen falta tres pasos. El páncreas y la bilis la deshacen, el intestino la absorbe, y los vasos linfáticos se la llevan. ~ Digerir, absorber, transportar
-La grasa es la más difícil, y por eso es lo primero que se pierde. La materia fecal flota, brilla y huele fuerte. ~ Esteatorrea
-Con la grasa se van las vitaminas que se disuelven en ella: A, D, E y K. Por eso puede haber huesos débiles, mala visión de noche o sangrados. ~ Déficit de A, D, E y K
-Cada tramo absorbe lo suyo. El duodeno, el hierro. El íleon terminal, la vitamina B doce y las sales biliares. Según lo que falta, sabés dónde está el daño. ~ Duodeno: hierro · Íleon: B12
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Celíaca del adulto", "Las otras", "Dónde se absorbe", "Una pregunta de examen"]]
+Ya vimos «Úlcera y Helicobacter». El tema que sigue es Malabsorción. ~ Medicina Interna, semana 13
+== Entenderlo a fondo | ["steps", ["Enfermedad celíaca (EC)", "Síndromes de proliferación bacteriana", "Enfermedad de Whipple"]]
+Enfermedad celíaca (EC): la característica distintiva de la EC es una biopsia anormal de intestino delgado y la respuesta del trastorno con la eliminación del gluten en la dieta.
+La causa más común de síntomas persistentes es el consumo continuo de gluten.
+La EC se relaciona con dermatitis herpetiforme, aunque todavía no ha sido posible explicar la causa de este nexo. ~ Lo tomaron en el examen ~ Conarem 2024
+Síndromes de proliferación bacteriana: se sospecha al observar un valor bajo de cobalamina con un valor sérico alto de folato.
+La prueba de hidrógeno en el aliento con la administración de lactulosa se ha utilizado para detectar la proliferación bacteriana excesiva.
+Enfermedad de Whipple: es un trastorno multisistémico crónico que se relaciona con diarrea, esteatorrea, pérdida de peso, artralgias migratorias, problemas del SNC y cardíacos producidas por la bacteria Tropheryma whipplei.
 == Celíaca del adulto | ["cards",[["🔬","Biopsia: necesaria"],["🧬","Sin DQ2 ni DQ8: descartada"],["🖐️","Dermatitis herpetiforme"],["🎗️","Riesgo: linfoma"]]]
 En el adulto se necesita la biopsia. ~ Biopsia de intestino delgado ~ Conarem 2018
 Se asocia a dermatitis herpetiforme, que responde a dapsona. ~ Dermatitis herpetiforme ~ Conarem 2024
 Si no responde a la dieta, puede ser esprúe colágeno. ~ Complicación: esprúe colágeno ~ Conarem 2019
-== Las otras | ["scale",[["warn","Sobrecrecimiento bacteriano","B12 baja, folato alto"],["bad","Whipple","macrófagos PAS +, artralgias, SNC"],["warn","Intestino corto","cálculos de oxalato"]]]
+== Las otras | ["scale", [["bad", "Whipple", "macrófagos PAS +, artralgias, SNC"], ["warn", "Intestino corto", "cálculos de oxalato"]]]
 Bacterias de más: diarrea, esteatorrea y anemia macrocítica. ~ Sobrecrecimiento: anemia macrocítica ~ Conarem 2020
 Whipple: diarrea, dolor articular y macrófagos P A S positivos. ~ Whipple: PAS positivos
 == Dónde se absorbe | ["scale",[["ok","Duodeno","hierro, calcio, folato"],["ok","Yeyuno","azúcares, proteínas, grasas"],["ok","Íleon terminal","B12 y sales biliares"]]]
 Según qué falta, sabés dónde está el problema. ~ Déficit → localización
 Falta B doce: íleon terminal, estómago o bacterias. ~ B12: íleon, gástrica atrófica, bacterias
 El hierro se absorbe en el duodeno. Si falta sin otra explicación, pensá en celíaca. ~ Hierro: duodeno, celíaca
-== Caso | ["caso",["🥖","Mujer de 34 años con anemia ferropénica que no mejora con hierro. Sin diarrea. Osteopenia y dos abortos.","¿Qué buscás?"]]
-Celíaca sin diarrea. En el adulto es de lo más común. ~ Adulto: a menudo sin diarrea
-Anti transglutaminasa, y biopsia del duodeno comiendo gluten. ~ Anti-tTG + biopsia sin dejar el gluten
-Si no fueran celíacas las serologías, HLA negativo la descarta. ~ HLA-DQ2/DQ8 negativo: excluye
-Si después de años bien vuelve a perder peso, pensá en linfoma. ~ Recae con dieta estricta: linfoma
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "El esprue colágeno es una complicación de:"]]
+La respuesta es: Enfermedad celíaca. ~ Enfermedad celíaca ~ Cursillo de Apo
 
 # 🌀 | Crohn, colitis ulcerosa e intestino irritable
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Colitis ulcerosa", "Crohn", "Fuera del intestino", "Cáncer", "Y 3 temas más"]]
-La enfermedad inflamatoria intestinal es una inflamación que dura toda la vida, con épocas malas y buenas. Tiene dos formas: la colitis ulcerosa y la enfermedad de Crohn. ~ EII: inflamación crónica del intestino
-Se parecen, pero se comportan distinto, y todo el examen gira en compararlas. Al final vemos el intestino irritable, que duele pero no tiene inflamación.
-== Entenderlo a fondo | ["steps", ["Bacterias del intestino", "Defensas que no se calman", "Inflamación por años", "Brotes", "Riesgo de cáncer"]]
-El intestino convive con millones de bacterias, y normalmente las tolera. En estas enfermedades, las defensas las atacan como si fueran enemigas. ~ Pérdida de tolerancia a la flora
-En la ulcerosa se inflama solo la capa de adentro, por eso sangra pero no hace fístulas. En el Crohn se inflama toda la pared, y por eso la perfora y la une con otros órganos. ~ Ulcerosa: mucosa · Crohn: toda la pared
-El tratamiento tiene dos momentos. El corticoide apaga el brote, pero no sirve para mantener. Para eso están la mesalazina, los inmunosupresores y los biológicos. ~ Corticoide: brote, no mantenimiento
-En el intestino irritable, los estudios son normales. El dolor es real, y se debe a un intestino más sensible. Si despierta de noche o sangra, no es irritable. ~ Irritable: sin alarma, estudios normales
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Colitis ulcerosa", "Crohn", "Fuera del intestino", "Y 3 temas más", "Una pregunta de examen"]]
+Dejamos atrás «Malabsorción» y empezamos Crohn, colitis ulcerosa e intestino irritable. ~ Medicina Interna, semana 13
+Para ubicarnos, esto dice el cursillo. Colitis ulcerosa (CU): es una enfermedad de la mucosa que abarca por lo regular el recto y se extiende en sentido proximal hasta afectar parte o la totalidad del colon.
+== Entenderlo a fondo | ["steps", ["Colitis ulcerosa (CU)", "Enfermedad de Crohn (EC)"]]
+Colitis ulcerosa (CU): los signos histológicos sugieren su carácter crónico y permiten diferenciarla de la colitis infecciosa o aguda que cede por sí sola.
+Los neutrófilos invaden el epitelio, por lo general en las criptas, lo que da lugar a criptitis y, al final, abscesos en las criptas.
+Enfermedad de Crohn (EC): puede afectar cualquier parte del tubo digestivo desde la boca hasta el ano.
+Dado que el sitio más frecuente de inflamación es el íleo, la presentación típica de ileocolitis es la de antecedentes crónicos de episodios recurrentes de dolor de tipo cólico en el cuadrante inferior derecho con diarrea.
 == Colitis ulcerosa | ["gut","cu"]
 Empieza en el recto y sube sin saltearse nada. Solo mucosa. ~ Continua desde el recto ~ Conarem 2025
 En la biopsia, neutrófilos, linfocitos y macrófagos. ~ Infiltrado mixto; abscesos de criptas ~ FCM-UNA 2021
@@ -249,25 +239,25 @@ Diez años de colitis y displasia grave: colectomía. ~ Colectomía electiva ~ C
 == Intestino irritable | ["scale",[["ok","Irritable","mejora al defecar, sin alarma"],["bad","Alarma","sangre, baja de peso, de noche"]]]
 Lo más constante es el cambio en el hábito intestinal. ~ Más constante: alteración del hábito ~ Conarem 2021
 La calprotectina lo separa de la enfermedad inflamatoria. ~ Calprotectina normal
-== Caso | ["caso",["🌡️","Mujer de 26 años con colitis ulcerosa. 12 deposiciones con sangre, fiebre, FC 125, abdomen distendido. Placa: colon transverso de 8 cm.","¿Qué es?"]]
-Más de seis centímetros y toxicidad: megacolon tóxico. ~ Colon >6 cm + toxicidad
-Ayuno, corticoide en vena, antibiótico, y al cirujano desde ya. ~ Corticoide IV + antibiótico + cirujano
-Están prohibidos los opiáceos, los antidiarreicos y la colonoscopia, porque pueden perforar el colon. ~ Prohibido: opiáceos, loperamida, colonoscopia
-Si en dos o tres días no mejora, colectomía. ~ Sin respuesta en 48–72 h: colectomía
 == El cigarrillo y otras diferencias | ["scale",[["warn","Colitis ulcerosa","fumar la protege; p-ANCA; se cura operando"],["warn","Crohn","fumar la empeora; ASCA; operar no cura"]]]
 La colitis se cura si sacás el colon. El Crohn vuelve en otra parte. ~ CU: colectomía cura · Crohn: recurre
 Por eso en el Crohn se corta lo mínimo. ~ Crohn: resección mínima
 Antes de un anti T N F: tuberculosis y hepatitis B. ~ Antes de anti-TNF: PPD/IGRA y HBsAg
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "En la histopatología de la colitis ulcerosa, un hallazgo común es:"]]
+La respuesta es: Infiltrado de neutrófilos, macrófagos y linfocitos. ~ Infiltrado de neutrófilos, macrófagos y linfocitos ~ Cursillo de Apo
+El cursillo lo explica así. Pueden aparecer signos como congestión vascular de la mucosa con edema y hemorragia focal e infiltrado de células inflamatorias, como neutrófilos, linfocitos, plasmocitos y macrófagos.
 
 # 🦠 | Hepatitis virales
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Quién es quién", "Leer la B", "B y C crónicas", "Y 2 temas más", "Me pinché"]]
-Hay cinco virus que inflaman el hígado, y se nombran con letras. Dos se contagian por la boca, con agua o comida, y no se hacen crónicos en la persona sana. Los otros van por la sangre y pueden quedarse años. ~ Hepatitis viral: 5 virus, 2 formas de contagio
-Lo más difícil es leer los análisis de la hepatitis B. Lo vemos paso a paso.
-== Entenderlo a fondo | ["steps", ["El virus entra al hígado", "No lo mata", "Las defensas atacan esas células", "Se inflama", "Se cura o se cronifica"]]
-El virus casi no lastima la célula. Lo que la destruye es la respuesta del propio cuerpo. Por eso, el que reacciona fuerte se pone amarillo pero suele curarse. ~ El daño lo hace la respuesta inmune
-El bebé casi no reacciona, y por eso, si se contagia al nacer, nueve de cada diez quedan crónicos. En el adulto pasa al revés. ~ Al nacer: 90 % crónico · Adulto: <5 %
-Para leer la B, pensá así: el antígeno de superficie es el virus presente, y el anticuerpo contra la superficie es la protección. No suelen estar juntos. ~ HBsAg: infectado · Anti-HBs: protegido
-El anticuerpo contra el core dice que tuvo contacto con el virus de verdad. La vacuna no lo genera, y así separás al vacunado del curado. ~ Anti-HBc: contacto real, no vacuna
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Quién es quién", "Leer la B", "B y C crónicas", "Y 2 temas más", "Una pregunta de examen"]]
+En la clase anterior vimos «Crohn, colitis ulcerosa e intestino irritable». Ahora pasamos a otro tema: Hepatitis virales. ~ Medicina Interna, semana 13
+Para ubicarnos, esto dice el cursillo. Hepatitis B: el VHB es un virus ADN. La proteína de la envoltura que se expresa en la superficie externa del virión se denomina antígeno de superficie (HBsAg).
+== Entenderlo a fondo | ["steps", ["Hepatitis B", "Marcadores séricos", "Diagnóstico"]]
+Hepatitis B: un suero HBsAg positivo que contenga HBeAg tiene muchas más probabilidades de ser muy infeccioso.
+Las embarazadas HBsAg que son HBeAg positivas transmiten la infección por el virus a sus hijos.
+Marcadores séricos: el primer marcador viral detectable en suero en las primeras 12 semanas es el HBsAg. ~ El primer marcador viral detectable en suero en las primeras 12 semanas es el HBsAg
+Los pacientes con hepatitis B actual o reciente tienen anti-HBc IgM en el suero.
+Hepatitis viral aguda. Diagnóstico: el diagnóstico de hepatitis tipo A se basa en la identificación del anti-VHA IgM durante la fase aguda.
+Se puede diagnosticar una infección por VHB si se detecta HBsAg en suero.
 == Quién es quién | ["scale",[["ok","A y E","por agua y alimentos; no se hacen crónicas"],["bad","B","sexo, sangre, parto; es ADN"],["bad","C","sangre; casi siempre crónica"],["warn","D","necesita a la B"]]]
 A y E entran por la boca. B, C y D, por sangre. ~ A y E: fecal-oral · B, C, D: sangre
 En la B, preguntá por la vida sexual. ~ Hepatitis aguda: actividad sexual ~ Conarem 2019
@@ -280,28 +270,27 @@ Si solo tiene el anticuerpo contra la superficie, es porque está vacunado. ~ Va
 La hepatitis B crónica se trata con tenofovir. ~ Hepatitis B crónica: tenofovir ~ Conarem Sub 2025
 En la C, lo que mejor indica la gravedad es la biopsia. ~ Hepatitis C: histología ~ Conarem 2022
 El cursillo dice interferón con ribavirina para la C. Hoy se usan antivirales directos, que curan más del noventa y cinco por ciento. ~ 📝 Nota: hoy, antivirales de acción directa; interferón ya no es la base
-== Caso | ["caso",["🧪","HBsAg positivo, anti-HBc total positivo, IgM negativo, HBeAg negativo, anti-HBe positivo, ADN bajo, transaminasas normales.","¿Qué le decís?"]]
-I g M negativo: no es de ahora, es crónica. ~ IgM anti-HBc −: crónica
-Sin antígeno e y con poco A D N: infección crónica de baja actividad. ~ Portador con baja replicación
-No necesita tratamiento hoy, pero sí control cada seis meses y ecografía según el riesgo. ~ Control cada 6 meses
-Vacunar a la familia y a la pareja. ~ Vacunar convivientes
 == La ventana | ["cards",[["HBsAg −","ya se fue"],["Anti-HBs −","todavía no llegó"],["IgM anti-HBc +","lo único que avisa"]]]
 Hay unas semanas en que parece todo negativo. Solo la I g M del core lo delata. ~ Período de ventana: IgM anti-HBc
 Por eso siempre se pide junto con el antígeno de superficie, para no perderse ese período. ~ Pedir HBsAg + IgM anti-HBc
 == Me pinché | ["steps",["Lavar con agua y jabón","¿La fuente tiene B, C o VIH?","B: vacuna ± inmunoglobulina en 24 h","VIH: profilaxis antes de 72 h","C: controlar, no hay profilaxis"]]
-Riesgo por pinchazo: B treinta por ciento, C tres, V I H cero coma tres. ~ B 30 % · C 3 % · VIH 0,3 %
 Si estás vacunado y con anticuerpos, la B no te preocupa. ~ Anti-HBs ≥10: protegido
 En la embarazada, la E es la más peligrosa. ~ Hepatitis E: grave en el embarazo
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2007.", "Paciente con cuadro clínico compatible con Hepatitis y en quien el estudio serológico muestra IgM-anti-VHA positivo, HBSAg positivo e IgM-anti-HBc negativo, el diagnóstico es:"]]
+La respuesta es: Hepatitis A. ~ Hepatitis A ~ Conarem 2007
+El cursillo lo explica así. Un paciente con hepatitis aguda debe someterse a cuatro pruebas serológicas: HBsAg, anti-VHA IgM, anti-HBc IgM y anti-VHC. En los pacientes con hepatitis crónica, los análisis iniciales deben ser HBsAg y anti-VHC. La presencia de anti-VHC apoya y la determinación del ARN del VHC confirma el diagnóstico de hepatitis C crónica.
 
 # ☠️ | Tóxicos, autoinmune y Gilbert
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Dos formas de dañar", "Paracetamol", "Autoinmune y Gilbert", "Y 2 temas más", "Wilson y hierro"]]
-No toda hepatitis es por un virus. El hígado también se daña por remedios, por las propias defensas, o por metales que se acumulan. ~ Hígado dañado sin virus
-El remedio más importante es el paracetamol, porque tiene antídoto. Al final vemos el síndrome de Gilbert, que pone amarillo al paciente pero no es una enfermedad.
-== Entenderlo a fondo | ["steps", ["El hígado procesa el remedio", "Sale un producto tóxico", "El glutatión lo neutraliza", "Se agota", "Mueren las células"]]
-El paracetamol es seguro en dosis normales, porque el glutatión limpia el poquito de tóxico que se forma. ~ Glutatión: neutraliza el tóxico
-En una sobredosis, el glutatión se termina, y el tóxico destruye la célula. La acetilcisteína repone ese glutatión, y por eso es el antídoto. ~ Acetilcisteína: repone glutatión
-El peligro es que el primer día el paciente se siente bien. Cuando aparecen los síntomas, el hígado ya está dañado. No esperes a que esté mal para tratarlo. ~ Primer día: engañosamente bien
-En el Gilbert, la enzima trabaja más lento. Con ayuno, fiebre o cansancio, sube la bilirrubina indirecta, y se pone un poco amarillo. No hay nada que tratar. ~ Gilbert: ↑ indirecta con ayuno; benigno
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Dos formas de dañar", "Paracetamol", "Autoinmune y Gilbert", "Y 2 temas más", "Una pregunta de examen"]]
+Ya vimos «Hepatitis virales». El tema que sigue es Tóxicos, autoinmune y Gilbert. ~ Medicina Interna, semana 13
+Para ubicarnos, esto dice el cursillo. Hepatitis por tóxicos y fármacos: entre los pacientes con insuficiencia hepática aguda, la causa más común es la lesión hepática inducida por fármacos.
+== Entenderlo a fondo | ["steps", ["Hepatitis por tóxicos y fármacos", "Paracetamol (toxicidad directa)", "Síndrome de Gilbert", "Por lesión vascular"]]
+Hepatitis por tóxicos y fármacos: las hepatotoxinas directas causan anomalías morfológicas que son características razonables y reproducibles para cada toxina, por ejemplo, el tetracloruro de carbono y el tricloroetileno característicamente producen necrosis zonal centrolobulillar. ~ Lo tomaron en el examen ~ Conarem 2023
+En los estudios clínicos farmacológicos un indicador más válido de hepatotoxicidad grave es la aparición de ictericia. ~ Lo tomaron en el examen ~ Conarem 2021
+Paracetamol (toxicidad directa): el paracetamol representa la causa más prevalente de insuficiencia hepática aguda. ~ El paracetamol representa la causa más prevalente de insuficiencia hepática aguda
+Síndrome de Gilbert: se caracteriza por hiperbilirrubinemia no conjugada leve, pruebas hepáticas habituales e histología hepática normales.
+La administración de fenobarbital normaliza tanto la concentración sérica de bilirrubina como la depuración hepática. ~ Lo tomaron en el examen ~ Conarem 2018
+Por lesión vascular: enfermedad venooclusiva, síndrome de Budd-Chiari (oclusión/trombosis de las venas suprahepáticas), hepatitis isquémica, congestión pasiva, trombosis de la vena porta, hiperplasia nodular regenerativa. ~ Lo tomaron en el examen ~ Conarem 2023
 == Dos formas de dañar | ["scale",[["bad","Directa","depende de la dosis: paracetamol, tetracloruro"],["warn","Idiosincrásica","impredecible: amoxicilina-clavulánico"]]]
 El ejemplo clásico de tóxico directo del hígado es el tetracloruro de carbono. ~ Directo: tetracloruro de carbono ~ Conarem 2023
 Si el paciente se pone amarillo, el daño del remedio es grave. ~ Ictericia: hepatotoxicidad grave ~ Conarem 2021
@@ -312,28 +301,27 @@ Es la primera causa de falla hepática aguda. Antídoto: acetilcisteína. ~ Ant�
 Autoinmune tipo uno: mujer con anticuerpos antinucleares. ~ Autoinmune tipo 1: mujeres ~ Conarem Sub 2024
 Gilbert: se pone amarillo en ayunas. El fenobarbital lo normaliza. ~ Gilbert: fenobarbital normaliza ~ Conarem 2018
 El síndrome de Budd Chiari no es una hepatitis: es la obstrucción de las venas del hígado. ~ Vascular: Budd-Chiari ~ Conarem 2023
-== Caso | ["caso",["💊","Chica de 19 años, tomó 40 comprimidos de paracetamol hace 6 horas. Está bien, solo náuseas.","¿La mandás a casa?"]]
-Nunca. El primer día parecen estar bien. El hígado se rompe al segundo o tercero. ~ Primeras 24 h: casi asintomática
-Medir el nivel a partir de las cuatro horas y mirar el nomograma. ~ Nivel ≥4 h: Rumack-Matthew
-Acetilcisteína ya. Antes de las ocho horas protege casi siempre. ~ N-acetilcisteína: ideal <8 h
-Y evaluación de salud mental antes del alta. ~ Evaluación psiquiátrica
 == Mirá el patrón | ["scale",[["bad","Hepatocelular","ALT muy alta: virus, paracetamol, isquemia"],["warn","Colestásico","FA y GGT altas: obstrucción, fármacos"],["ok","Solo bilirrubina indirecta","Gilbert o hemólisis"]]]
-Transaminasas en miles: virus, paracetamol o isquemia. ~ >1.000: virus, tóxico, isquemia
 Fosfatasa alta: ecografía, para ver si hay obstrucción. ~ FA alta: ecografía
 En el Gilbert todo lo demás es normal. No necesita tratamiento. ~ Gilbert: tranquilizar
 == Wilson y hierro | ["scale",[["warn","Wilson","joven, hígado + temblor, anillo, ceruloplasmina baja"],["warn","Hemocromatosis","varón, diabetes, piel bronce, ferritina alta"]]]
 Joven con hígado enfermo y movimientos raros: Wilson. ~ Wilson: Kayser-Fleischer, penicilamina
 Diabético bronceado con artritis: hemocromatosis. Se trata con sangrías. ~ Hemocromatosis: HFE, flebotomías
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2021.", "En la hepatitis inducida por tóxicos y fármacos, un indicador de hepatotoxicidad grave es:"]]
+La respuesta es: Ictericia. ~ Ictericia ~ Conarem 2021
+El cursillo lo explica así. En los estudios clínicos farmacológicos un indicador más válido de hepatotoxicidad grave es la aparición de ictericia.
 
 # 🍺 | Alcohol y cirrosis
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Alcohol", "Hipertensión portal", "Várices", "Ascitis infectada", "Y 5 temas más"]]
-La cirrosis es el final de cualquier daño crónico del hígado, y el alcohol es una de las causas principales. El hígado se llena de cicatrices, y la sangre ya no puede atravesarlo. ~ Cirrosis: el hígado se vuelve cicatriz
-Esa sangre trabada sube la presión en la vena porta, y de ahí salen todas las complicaciones: várices, líquido en el abdomen y confusión.
-== Entenderlo a fondo | ["steps", ["Daño repetido", "Cicatriz", "La sangre no atraviesa el hígado", "Sube la presión portal", "Busca otros caminos"]]
-Toda la sangre del intestino pasa por el hígado. Si está duro, busca un desvío por las venas del esófago, que son finas y no están hechas para eso. ~ Várices: circulación colateral
-Esa presión empuja líquido al abdomen. Y como los vasos del intestino se abren, el riñón cree que falta sangre, y guarda más sal. ~ Ascitis: presión portal + retención de sodio
-El amonio que fabrica el intestino ya no se limpia, llega al cerebro y lo confunde. Suele haber un disparador: una infección, un sangrado, el estreñimiento o un sedante. ~ Encefalopatía: buscar el desencadenante
-Por eso, a todo cirrótico internado que se descompensa se le punza la ascitis. Una infección ahí puede no dar fiebre ni dolor. ~ Ascitis + descompensación: paracentesis
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Alcohol", "Hipertensión portal", "Várices", "Y 5 temas más", "Una pregunta de examen"]]
+Dejamos atrás «Tóxicos, autoinmune y Gilbert» y empezamos Alcohol y cirrosis. ~ Medicina Interna, semana 13
+Para ubicarnos, esto dice el cursillo. Peritonitis bacteriana espontánea (PBE): es una complicación frecuente y grave de la ascitis que se caracteriza por infección espontánea del líquido ascítico sin un origen intraabdominal. ~ Lo tomaron en el examen ~ Conarem 2025
+== Entenderlo a fondo | ["steps", ["Tratamiento", "Cirrosis biliar primaria", "Peritonitis bacteriana espontánea (PBE)"]]
+Hepatopatía alcohólica (FCM-UNA 2024). Tratamiento: la abstinencia completa al alcohol es la piedra angular del tratamiento.
+Para los pacientes que no pueden tomar fármacos orales, se utiliza metilprednisolona, 32 mg/día IV. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+Cirrosis biliar primaria: los anticuerpos antimitocondriales se presentan en cerca del 90% de los pacientes.
+Habrá de considerarse en pacientes con anomalías crónicas en las enzimas hepáticas colestáticas.
+Peritonitis bacteriana espontánea (PBE): el diagnóstico de PBE se establece con un recuento absoluto de neutrófilos >250 células/μL en el líquido. ~ Lo tomaron en el examen ~ Conarem 2019
+En los pacientes con hemorragia por várices aumenta la frecuencia de PBE y se recomienda profilaxis cuando ocurre la hemorragia.
 == Alcohol | ["steps",["Hígado graso: >90 %","Hepatitis alcohólica","Cirrosis"]]
 La A S T es más alta que la A L T, y no pasa de cuatrocientos. ~ AST/ALT >1, <400
 Grave: prednisolona, cuarenta miligramos por día, cuatro semanas. ~ Hepatitis grave: 40 mg/día, 4 semanas ~ Conarem Sub 2023
@@ -353,30 +341,25 @@ Se trata con lactulosa, que elimina el amonio, y se le suma rifaximina. ~ Lactul
 El antibiótico con menos efectos es la rifaximina. ~ Rifaximina ~ Conarem Sub 2024
 == Las biliares | ["scale",[["warn","Biliar primaria","mujer, prurito, antimitocondriales: ursodesoxicólico"],["warn","Esclerosante primaria","con colitis ulcerosa: trasplante"]]]
 Mujer con picazón y antimitocondriales: biliar primaria. ~ AMA 90 %: biliar primaria
-== Caso | ["caso",["🩸","Cirrótico que vomita sangre fresca. Presión 85/50, confuso, ascitis.","Ordená las medidas"]]
-Vía aérea primero: está confuso y vomita sangre. ~ 1.º proteger vía aérea
-Sangre, pero sin pasarse: hemoglobina entre siete y ocho. Si la subís mucho, sangra más. ~ Transfusión restrictiva: Hb 7–8
-Terlipresina u octreótido y ceftriaxona, antes de la endoscopia. ~ Vasoconstrictor + ceftriaxona → endoscopia
-Ligadura en menos de doce horas. Si falla, balón y T I P S. ~ Ligadura <12 h; falla: TIPS
 == Estudiar la ascitis | ["cards",[["≥1,1","gradiente: hipertensión portal"],["<1,1","cáncer, tuberculosis, páncreas"],["250","neutrófilos: PBE"],["ADA","tuberculosis"]]]
-Restá: albúmina de sangre menos la del líquido. Uno coma uno o más, es portal. ~ GASA ≥1,1: hipertensión portal
-Si sacás más de cinco litros, reponé albúmina: ocho gramos por litro. ~ >5 L: albúmina 6–8 g por litro
 Con peritonitis espontánea, también albúmina: protege el riñón. ~ PBE: cefotaxima + albúmina
-Tratamiento de la ascitis: menos sal, espironolactona y furosemida. ~ Espironolactona 100 : furosemida 40
 == Child, para acordarse | ["cards",[["🟡","Bilirrubina"],["🥚","Albúmina"],["🩸","INR"],["💧","Ascitis"],["🧠","Encefalopatía"]]]
 Cinco datos, de uno a tres puntos. ~ A: 5–6 · B: 7–9 · C: 10–15
 El Child B va de siete a nueve puntos. ~ Child B: 7–9 ~ Conarem Sub 2023
 Qué dispara la encefalopatía: sangrado, infección, constipación, sedantes o potasio bajo. ~ Buscar siempre el desencadenante
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "En un paciente con ascitis por hipertensión portal, el diagnóstico de peritonitis bacteriana espontánea establece cuando el recuento de neutrófilos en líquido es:"]]
+La respuesta es: >250 células/ul. ~ >250 células/ul ~ Cursillo de Apo
+El cursillo lo explica así. El diagnóstico de PBE se establece con un recuento absoluto de neutrófilos >250 células/μL en el líquido.
 
 # 🔥 | Pancreatitis
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Aguda", "Crónica", "Un caso para pensar", "Los primeros dos días", "Gravedad y colecciones"]]
-El páncreas fabrica enzimas para digerir la comida. En la pancreatitis, esas enzimas se activan antes de tiempo y lo digieren a él. Las dos causas principales son las piedras de la vesícula y el alcohol. ~ Pancreatitis: el páncreas se digiere a sí mismo
-Vemos cómo se diagnostica, qué se hace en las primeras horas, y en qué se diferencia de la forma crónica.
-== Entenderlo a fondo | ["steps", ["Se activan las enzimas", "Digieren el páncreas", "Se inflama todo el cuerpo", "Pierde líquido a los tejidos"]]
-La piedra tapa la salida, o el alcohol daña las células, y las enzimas se activan adentro en vez de activarse en el intestino. ~ Activación prematura de la tripsina
-La inflamación abre los vasos, y el paciente pierde litros hacia los tejidos. Por eso lo más importante del primer día es el líquido, con control, sin exagerar. ~ Primer día: reposición con Ringer lactato, controlada
-El número de la lipasa sirve para diagnosticar, no para saber la gravedad. Una muy alta puede ser una pancreatitis leve. ~ Lipasa: no mide gravedad
-La gravedad la marcan los órganos: si fallan el pulmón, el riñón o la presión por más de dos días, es grave. ~ Grave: falla orgánica >48 h
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Aguda", "Crónica", "Los primeros dos días", "Gravedad y colecciones", "Una pregunta de examen"]]
+En la clase anterior vimos «Alcohol y cirrosis». Ahora pasamos a otro tema: Pancreatitis. ~ Medicina Interna, semana 13
+Para ubicarnos, esto dice el cursillo. Pancreatitis crónica: es un proceso patológico caracterizado por el daño irreversible del páncreas.
+== Entenderlo a fondo | ["steps", ["Pancreatitis aguda", "Pancreatitis crónica"]]
+Pancreatitis aguda: los cálculos vesiculares siguen siendo la causa principal, el alcohol es la segunda causa más común.
+Las concentraciones de amilasa y lipasa que aumentan tres veces o más indican el diagnóstico.
+Pancreatitis crónica: el alcoholismo es la causa más común de pancreatitis crónica en adultos, en niños es la fibrosis quística.
+El reemplazo de enzimas pancreáticas ha sido el elemento terapéutico básico, ya que controla la diarrea y restaura la absorción de grasas, influyendo en el incremento ponderal.
 == Aguda | ["scale",[["warn","Causas","1.º cálculos, 2.º alcohol"],["ok","Diagnóstico","dolor + lipasa ×3"],["bad","Grave","falla de órgano >48 h"]]]
 Dolor en cinturón, con lipasa más del triple. ~ Lipasa >3 veces: la más específica ~ Conarem 2026
 Grave es si la falla de órgano dura más de cuarenta y ocho horas. ~ Grave: falla persistente >48 h
@@ -385,17 +368,15 @@ Sin antibiótico preventivo. Nutrición por boca o sonda, temprano. ~ Enteral pr
 Dolor, grasa en las heces, baja de peso y diabetes. ~ Dolor, esteatorrea, diabetes
 La prueba más sensible y específica es la estimulación con secretina. ~ Estimulación con secretina ~ Conarem 2021
 En la forma crónica, se le dan las enzimas que el páncreas ya no fabrica. ~ Enzimas pancreáticas
-== Caso | ["caso",["🔥","Mujer de 45 años con cálculos. Dolor en cinturón, lipasa 2.400, fiebre de 39, bilirrubina 6, colédoco dilatado.","¿CPRE?"]]
-Sí. Pancreatitis con colangitis: hay que destapar en menos de veinticuatro horas. ~ Colangitis: CPRE <24 h
-Si no hay colangitis ni obstrucción, la C P R E no va de entrada. ~ Sin colangitis: no CPRE urgente
-Y la vesícula se saca en la misma internación, para que no se repita. ~ Leve biliar: colecistectomía en la misma internación
 == Los primeros dos días | ["steps",["Ringer lactato, según respuesta","Analgesia, opiáceos si hace falta","Comer apenas tolere","TC recién a las 72 h si no mejora"]]
 El líquido temprano es lo que más ayuda. Pero sin ahogarlo. ~ Hidratación temprana y moderada
 Empezar a comer pronto protege al intestino y baja el riesgo de infección. ~ Alimentación precoz
-La tomografía del primer día todavía no muestra la necrosis. ~ Necrosis: visible después de 72 h
 Buscá cálculos con ecografía, y mirá triglicéridos y calcio. ~ Eco + triglicéridos + calcio
 == Gravedad y colecciones | ["scale",[["warn","Antes de 4 semanas","líquido o necrosis sin pared"],["warn","Después de 4 semanas","pseudoquiste o necrosis encapsulada"],["bad","Gas adentro","necrosis infectada: antibiótico y drenar"]]]
 El pseudoquiste aparece después de las cuatro semanas. ~ Pseudoquiste: >4 semanas
 Se drena solo si duele, obstruye o se infecta. ~ Drenar si da síntomas
-Hematocrito que sube y urea que sube: mala señal. ~ Hto >44 % o BUN en ascenso: gravedad
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2021.", "El método diagnóstico con la mayor sensibilidad y especificidad para el diagnóstico de la pancreatitis crónica es:"]]
+La respuesta es: Estimulación hormonal con secretina. ~ Estimulación hormonal con secretina ~ Conarem 2021
+El cursillo lo explica así. El método diagnóstico con mayor sensibilidad y especificidad es la estimulación hormonal con secretina.
 Con esto cerramos la semana trece. ¡Tremendo trabajo, doc!
+

@@ -19,17 +19,18 @@ Después se controla la beta h C G todos los meses, seis meses. ~ β-hCG mensual
 Ese fue el resumen. Elegí una clase y la vemos tranqui.
 
 # 💦 | Líquido amniótico
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "De dónde sale", "Mucho", "Poco", "Un caso para pensar", "Por qué el pulmón necesita líquido"]]
-El bebé flota en el líquido amniótico, que lo protege, lo deja moverse y hace que sus pulmones se desarrollen. El bebé lo fabrica al orinar y lo elimina al tragarlo. ~ Líquido: ni mucho ni poco
-Por eso, si hay mucho, pensamos que no traga. Y si hay poco, que no orina o que la bolsa está rota.
-== Entenderlo a fondo | ["steps", ["El bebé orina", "El líquido se junta", "El bebé lo traga", "Se mantiene igual", "Si falla uno: mucho o poco"]]
-En la segunda mitad del embarazo, el líquido es casi todo orina del bebé. Traga más o menos lo mismo que orina. ~ Líquido = orina fetal que se recicla
-Si no puede tragar, por una atresia del esófago o un problema del cerebro, se junta de más. También si orina mucho, como cuando la madre tiene azúcar alta. ~ Mucho: no traga u orina de más
-Si no tiene riñones, no hay orina ni líquido. Sin líquido, el pulmón no se estira y no crece, y por eso el bebé no sobrevive aunque nazca a término. ~ Sin riñones: hipoplasia pulmonar
-La falta de líquido tardía, en cambio, suele avisar que la placenta no da abasto. El bebé manda la sangre al cerebro, le llega menos al riñón, y orina menos. ~ Poco líquido tardío: insuficiencia placentaria
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "De dónde sale", "Mucho", "Poco", "Por qué el pulmón necesita líquido", "Una pregunta de examen"]]
+Empezamos la semana con este tema: Líquido amniótico. Primero te cuento de qué se trata, y después vamos paso a paso. ~ Ginecología y Obstetricia, semana 11
+Para ubicarnos, esto dice el cursillo. Oligohidramnios: se diagnostica oligohidramnios si el índice de líquido amniótico es <5 cm o si el saco individual más profundo es <2 cm.
+== Entenderlo a fondo | ["steps", ["Resultados", "Oligohidramnios"]]
+Resultados: el polihidramnios puede relacionarse con parto prematuro, desprendimiento placentario, disfunción uterina durante el parto y hemorragia posparto.
+Cuando se identifica una causa subyacente, la gravedad del polihidramnios tiene una correlación positiva con el riesgo de parto prematuro, recién nacido pequeño para la edad gestacional y mortalidad perinatal.
+Oligohidramnios: cuando se toman en el segundo o tercer trimestre, los inhibidores de la enzima convertidora de angiotensina y los bloqueadores del receptor para angiotensina pueden causar hipotensión fetal, hipoperfusión renal e isquemia renal, lo que conduce a la insuficiencia renal anúrica.
+Si un hematoma placentario o un desprendimiento crónico son lo bastante graves para causar oligohidramnios, a menudo causa también restricción del crecimiento.
+Resultados: un índice de líquido amniótico menor a 5 cm identificado entre las 24 y 34 semanas de gestación se relaciona con mayores riesgos de morbilidad y mortalidad perinatales.
+El oligohidramnios confiere un riesgo dos veces mayor de cesárea debida a un estado fetal no tranquilizador y un incremento de cinco veces en el riesgo de una clasificación Apgar menor a 7 a los 5 minutos, en comparación con los embarazos con índice de líquido amniótico normal.
 == De dónde sale | ["amnio","normal"]
 En la segunda mitad, el líquido es sobre todo la orina del bebé. Y se va porque el bebé lo traga. ~ Entra: orina fetal · Sale: deglución
-Índice normal: entre cinco y veinticuatro centímetros. Bolsillo único: entre dos y ocho. ~ ILA 5–24 cm; bolsillo 2–8 cm
 == Mucho | ["amnio","poli"]
 Si no lo traga, sobra. Atresia de esófago o problema del sistema nervioso. ~ Atresia esofágica ~ Conarem 2026
 También por diabetes, porque el bebé orina de más. Pero hasta siete de cada diez son sin causa. ~ Diabetes 15–20 %; idiopático hasta 70 %
@@ -40,24 +41,23 @@ Fármacos: I E C A, A R A dos y antiinflamatorios. ~ IECA, ARA-II y AINE ~ Conar
 El cursillo pone a los antiinflamatorios como bloqueadores del sistema renina. No lo son, pero igual bajan el líquido, y es la respuesta que tomaron. ~ 📝 Nota: los AINE no bloquean el SRA; reducen el líquido por otra vía
 Antes de las veintidós semanas, lo que preocupa es el pulmón. ~ <20–22 semanas: hipoplasia pulmonar
 La placenta insuficiente también lo baja, con el bebé que no crece. ~ Restricción del crecimiento ~ FCM-UNA 2022
-== Caso | ["caso",["🤰","32 semanas. Altura uterina de 38 centímetros, le cuesta respirar. ILA 34.","¿Qué estudiás?"]]
-Un índice de treinta y cuatro es un exceso de líquido moderado. ~ 30–34,9: moderado
-Glucosa, ecografía detallada buscando estómago y cuello, y anticuerpos. ~ Glucosa + eco detallada + Coombs indirecto
-Si no se ve el estómago del bebé, pensá en atresia de esófago. ~ Sin burbuja gástrica: atresia esofágica
-Si no puede respirar, se saca líquido con una aguja. ~ Síntomas graves: amniorreducción
 == Por qué el pulmón necesita líquido | ["steps",["El bebé respira líquido","Eso estira el pulmón","Sin líquido no crece","Nace con hipoplasia"]]
 Sin líquido el pulmón no se estira, y no crece. ~ Oligohidramnios temprano: hipoplasia pulmonar
-Además la cara se aplasta y los pies se tuercen: secuencia de Potter. ~ Potter: agenesia renal bilateral
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2022.", "El oligohidramnios se ha relacionado con la exposición a fármacos que bloquean el sistema renina-angiotensina y son:"]]
+La respuesta es: Antiinflamatorios no esteroideos. ~ Antiinflamatorios no esteroideos ~ Conarem 2022
+El cursillo lo explica así. El oligohidramnios también se relaciona con exposición a fármacos que bloquean el sistema renina-angiotensina; incluyen inhibidores de la enzima convertidora de angiotensina, bloqueadores del receptor para angiotensina y fármacos antiinflamatorios no esteroideos.
 
 # 📈 | Bienestar fetal
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Prueba sin esfuerzo", "Perfil biofísico", "¿Qué hago con el puntaje?", "Doppler", "Y 3 temas más"]]
-Al bebé dentro de la panza no lo podemos examinar, así que usamos pruebas indirectas para saber si le llega oxígeno: cómo late su corazón, cómo se mueve, y cómo circula la sangre por el cordón. ~ ¿El bebé recibe suficiente oxígeno?
-Vemos cómo se lee cada prueba, y qué se hace cuando sale mal.
-== Entenderlo a fondo | ["steps", ["Falta oxígeno", "El corazón deja de reaccionar", "Deja de respirar", "Deja de moverse", "Pierde el tono"]]
-El bebé apaga las funciones en orden, de la más exigente a la más básica. La primera que se pierde es la reactividad del corazón, y la última, el tono. ~ Primero la reactividad, último el tono
-Eso explica el puntaje: si no tiene tono, el problema es viejo y grave. ~ Sin tono: hipoxia avanzada
-El líquido es distinto. No habla de este momento, sino de las últimas semanas. Es como la memoria del bebé. ~ Líquido: marcador crónico
-El Doppler del cordón mide cuánta resistencia pone la placenta. Si está muy dañada, en la diástole la sangre se detiene, y si empeora, retrocede. ~ Diástole ausente o invertida: placenta dañada
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Prueba sin esfuerzo", "Perfil biofísico", "¿Qué hago con el puntaje?", "Y 3 temas más", "Una pregunta de examen"]]
+Dejamos atrás «Líquido amniótico» y empezamos Bienestar fetal. ~ Ginecología y Obstetricia, semana 11
+Para ubicarnos, esto dice el cursillo. Evaluación fetal. Pruebas sin esfuerzo reactivas (normales): una prueba sin esfuerzo reactiva (normal) se denomina reactiva y requiere dos o más aceleraciones en los siguientes 20 minutos después de iniciar la prueba.
+== Entenderlo a fondo | ["steps", ["Pruebas sin esfuerzo reactivas (normales)", "Perfil biofísico", "Velocimetría Doppler"]]
+Evaluación fetal. Pruebas sin esfuerzo reactivas (normales): antes de concluir que una prueba no es reactiva, se debe realizar un seguimiento de 40 min o más.
+Se han utilizado sonidos externos fuertes para estimular al feto y provocar así la aceleración de la frecuencia cardiaca.
+Perfil biofísico: la valoración de cinco variables biofísicas fetales específicas predice con mayor precisión la salud fetal.
+Los narcóticos y sedantes pueden reducir significativamente la puntuación.
+Velocimetría Doppler: La velocidad del flujo sanguíneo medida por ecografía Doppler refleja la impedancia distal.
+La velocimetría Doppler de la arteria uterina puede ser más útil para valorar los embarazos con alto riesgo de insuficiencia uteroplacentaria. ~ Lo tomaron en el examen ~ Conarem 2019 y 2020
 == Prueba sin esfuerzo | ["cards",[["2 o más","aceleraciones en 20 min"],["😴","No reactiva: puede dormir"],["90 min","sin reactividad: malo"]]]
 Reactiva es la normal: dos o más aceleraciones en veinte minutos. ~ Reactiva: ≥2 aceleraciones en 20 min
 Si no reacciona, puede estar dormido. Esperá cuarenta minutos. ~ No reactiva: esperar ≥40 min
@@ -73,25 +73,23 @@ Ocho puntos pero con poco líquido no es tranquilizador. ~ 8 con líquido bajo: 
 La uterina, en la primera mitad, avisa el riesgo de insuficiencia placentaria. ~ Uterina: riesgo uteroplacentario ~ Conarem 2019 y 2020
 La cerebral media es para la anemia. ~ Cerebral media: anemia fetal
 == El orden en que se apaga | ["steps",["Primero: reactividad cardíaca","Después: respiración","Después: movimientos","Último: tono"]]
-Cuando falta oxígeno, el bebé apaga primero lo más nuevo. Lo último es el tono. ~ Hipoxia: se pierde primero la reactividad
 Por eso un bebé sin tono está muy mal. ~ Sin tono: hipoxia avanzada
 El líquido es otra cosa: habla de semanas, no de minutos. ~ Líquido: marcador crónico
-== Caso | ["caso",["📉","35 semanas con hipertensión. No reactiva, sin respiración, se mueve, buen tono, bolsillo de 1,5 cm.","¿Puntaje y conducta?"]]
-Movimiento dos, tono dos, y lo demás cero: cuatro. ~ Movimiento 2 + tono 2 = 4
-Tiene más de treinta y dos semanas: se termina el embarazo. ~ 4/10 y ≥32 semanas: finalizar
 == Doppler umbilical | ["scale",[["ok","Diástole presente","placenta que alcanza"],["warn","Diástole ausente","placenta muy enferma"],["bad","Diástole invertida","el bebé está por morir"]]]
 En la arteria umbilical miramos si hay flujo en la diástole. ~ Umbilical: resistencia placentaria
-Si el flujo desaparece en la diástole, es grave. Si va para atrás, es todavía peor. ~ Ausente → invertido: gravedad creciente
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2020.", "El Doppler de la arteria uterina en la primera mitad del embarazo:"]]
+La respuesta es: Es útil para valorar el riesgo de insuficiencia úteroplacentaria. ~ Es útil para valorar el riesgo de insuficiencia úteroplacentaria ~ Conarem 2020
+El cursillo lo explica así. La velocimetría Doppler de la arteria uterina puede ser más útil para valorar los embarazos con alto riesgo de insuficiencia uteroplacentaria.
 
 # 🧬 | Diagnóstico prenatal
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Primer trimestre", "Medir la nuca", "Alfafetoproteína", "Y 2 temas más", "El patrón"]]
-Durante el embarazo se puede saber si el bebé tiene riesgo de un problema en los cromosomas o de un defecto del tubo neural. ~ Tamizaje: riesgo · Diagnóstico: certeza
-Hay que separar dos cosas. El tamizaje es un análisis que solo dice qué tan probable es. El diagnóstico estudia las células del bebé, y es el que da la certeza.
-== Entenderlo a fondo | ["steps", ["Tamizaje a todas", "Da un riesgo", "Alto: ofrecer diagnóstico", "Muestra de placenta o líquido", "Cariotipo"]]
-Una prueba de tamizaje no dice sí o no. Dice, por ejemplo, uno en cien. Que salga alta no significa que el bebé tenga el síndrome. ~ Tamizaje: probabilidad, no diagnóstico
-La nuca se mide porque en estos bebés se junta líquido ahí, por problemas del corazón o de los vasos linfáticos. Pasadas las catorce semanas ese líquido desaparece y ya no sirve. ~ Translucencia nucal: semanas 11 a 13+6
-El A D N fetal en la sangre de la madre es el tamizaje más exacto que hay. Pero sigue siendo tamizaje: si da positivo, se confirma con una amniocentesis. ~ ADN fetal: el mejor tamizaje; confirmar
-La alfafetoproteína sube si hay una abertura, como en la espina bífida. Pero la causa más común de un valor raro es que las semanas estén mal calculadas. ~ AFP alterada: primero revisar la edad gestacional
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Primer trimestre", "Medir la nuca", "Alfafetoproteína", "Y 2 temas más", "Una pregunta de examen"]]
+En la clase anterior vimos «Bienestar fetal». Ahora pasamos a otro tema: Diagnóstico prenatal. ~ Ginecología y Obstetricia, semana 11
+== Entenderlo a fondo | ["steps", ["Valoración de la edad gestacional", "Translucidez nucal"]]
+Imágenes obstétricas. Valoración de la edad gestacional: la medición ecográfica de la longitud corona-rabadilla es el método más adecuado para establecer o confirmar la edad gestacional.
+La longitud corona-rabadilla se mide en el plano medio sagital con el embrión o feto en posición neutral, no flexionada.
+Antes de las 14 semanas de gestación la longitud corona-rabadilla tiene una exactitud de cinco a siete días.
+Translucidez nucal: esto representa el grosor máximo de la región traslúcida subcutánea entre la piel y el tejido blando que cubre la espina fetal en la parte posterior del cuello.
+Cuando la medida de la translucidez nucal está aumentada, el riesgo de aneuploidía fetal y varias anomalías estructurales, en particular defectos cardiacos, aumenta en forma significativa; es un componente de la detección de aneuploidía en el primer trimestre.
 == Primer trimestre | ["time",[["11–14 semanas","translucidez nucal + hCG + PAPP-A"],["15–20 semanas","prueba cuádruple"],["Desde las 10","ADN fetal: el mejor tamizaje"]]]
 Entre las once y catorce semanas: translucencia nucal, h C G y proteína A. ~ 11–14 semanas
 En el Down, la h C G está alta y la proteína A baja. ~ Trisomía 21: hCG alta, PAPP-A baja
@@ -104,25 +102,24 @@ Alta: algo abierto por donde se escapa. ~ Alta: tubo neural, pared abdominal
 Baja: síndrome de Down, y también obesidad materna. ~ Baja: obesidad ~ Conarem 2024
 == La edad | ["cards",[["📏","Corona-rabadilla"],["5–7 días","de margen antes de 14 semanas"],["7–10 días","hasta las 22"]]]
 Para fechar, la longitud corona rabadilla es lo mejor. ~ Corona-rabadilla: la más exacta
-== Caso | ["caso",["🧬","Mujer de 38 años, 12 semanas. Nuca de 3,8 mm, hCG alta, PAPP-A baja.","¿Ya es Down?"]]
-No. Esto es tamizaje: dice que el riesgo es alto, no que lo tenga. ~ Tamizaje ≠ diagnóstico
-Para confirmar: vellosidades coriales, entre las diez y trece semanas. ~ Biopsia de vellosidades: 10–13 semanas
-La otra opción es la amniocentesis, que se puede hacer desde las quince semanas. ~ Amniocentesis: ≥15 semanas
-Antes de las diez, las vellosidades pueden dañar los miembros. ~ Vellosidades <10 semanas: defectos de miembros
 == El patrón | ["scale",[["warn","Trisomía 21","AFP ↓, hCG ↑, estriol ↓, inhibina ↑"],["bad","Trisomía 18","todo ↓"],["bad","Tubo neural","AFP ↑"]]]
 Truco: en el Down suben las que empiezan con hache e i: h C G e inhibina. ~ Down: suben hCG e inhibina
 En cambio, en la trisomía dieciocho todos los valores bajan. ~ Edwards: todo bajo
 El hipertelorismo, en el examen, fue trisomía dieciocho. ~ Hipertelorismo: trisomía 18 ~ Conarem 2026
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "Durante las pruebas de detección de las aneuploidía fetal se realiza una medición de la translucencia nucal por ecografía, indique a las cuántas semanas se debe realizar:"]]
+La respuesta es: 11 a 14 semanas. ~ 11 a 14 semanas ~ Cursillo de Apo
 
 # 🩸 | Aborto: los tipos
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "La definición", "Mirá el cuello", "Confirmar que no hay vida", "Un caso para pensar", "Todas las veces"]]
-Un aborto es la pérdida del embarazo antes de las veinte semanas. Es muy frecuente, y la mitad de las veces se debe a un error en los cromosomas del embrión. ~ Aborto: <20 semanas o <500 g
-Los tipos se separan con dos preguntas: si el cuello del útero está abierto o cerrado, y si ya salió el contenido.
-== Entenderlo a fondo | ["steps", ["Sangra", "¿Cuello cerrado o abierto?", "¿Hay latido?", "¿Salió tejido?", "Ahí tenés el nombre"]]
-El cuello es el que decide. Si está cerrado, el embarazo todavía puede seguir. Si está abierto, ya no se puede detener. ~ Cerrado: amenaza · Abierto: inevitable
-La causa más común es un error de los cromosomas al azar. Es importante decírselo a la mujer: no fue por hacer fuerza, por una pelea, ni por tener relaciones. ~ Causa: cromosómica; no es culpa de ella
-El reposo no evita la pérdida. Está demostrado, y prometerlo solo agrega culpa después. ~ El reposo no lo previene
-Y en todo sangrado temprano hay que asegurarse de dos cosas: que no sea un ectópico, y el grupo de sangre, porque si es Rh negativo necesita la inmunoglobulina. ~ Descartar ectópico + Rh
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "La definición", "Mirá el cuello", "Confirmar que no hay vida", "Todas las veces", "Una pregunta de examen"]]
+Ya vimos «Diagnóstico prenatal». El tema que sigue es Aborto: los tipos. ~ Ginecología y Obstetricia, semana 11
+Para ubicarnos, esto dice el cursillo. Aborto retenido: se refiere a los productos de la concepcion de un producto no viable que se han retenido durante dias o semanas en un utero con orificio cercicouterino cerrado. ~ Lo tomaron en el examen ~ Conarem 2021
+== Entenderlo a fondo | ["steps", ["Factores", "Amenaza de aborto", "Aborto retenido"]]
+Pérdida del embarazo en el primer y segundo trimestre. Factores: la triploidía diandrica de origen paterno se forma por lo general a partir de la fecundación de un óvulo haploide normal por dos espermatozoides haploides y conduce a un embarazo molar parcial. ~ Lo tomaron en el examen ~ Conarem 2019
+En las mujeres sometidas a tratamiento oncologico, la radiacion terapeutica directa puede provocar un aborto espontaneo.
+Amenaza de aborto: se define como el sangrado a travez de un orificio cervical cerrado en las primeras 20 semanas de embarazo y con un embrion o feto vivo. ~ Lo tomaron en el examen ~ FCM-UNA 2023
+De los sintomas, el sangrado es, con mucho, el factor pronostico mas importante para el aborto ulterior.
+Aborto retenido: el diagnóstico es imprescindible antes de la intervención y evita la interrupción de un embarazo intrauterino potencialmente viable.
+Las herramientas principales son la ecografía transvaginal y las concentraciones de β-hCG. La ausencia de embrión en un saco con un diámetro medio del saco >25 mm significa embrión no viable. ~ Lo tomaron en el examen ~ Conarem 2022
 == La definición | ["cards",[["<20","semanas"],["<500 g","de peso"],["80 %","antes de las 12 semanas"]]]
 Antes de las veinte semanas, o menos de quinientos gramos. ~ <20 semanas o <500 g
 La mitad tiene un problema cromosómico. Lo más frecuente, trisomía. ~ Cromosómico: trisomía ~ Conarem Sub 2023
@@ -135,23 +132,23 @@ Retenido o diferido: no hay vida, y el cuerpo no se enteró. ~ Retenido: cuello 
 Embrión de siete milímetros o más sin latido, o saco de veinticinco sin embrión. ~ ≥7 mm sin latido o saco ≥25 mm vacío
 En el examen de dos mil veintidós, la opción más cercana era diez milímetros. ~ En el examen marcaron 10 mm ~ Conarem 2022
 Si hay dudas, dos ecografías con siete días de diferencia. ~ Sin latido en 2 ecos, 7 días ~ FCM-UNA 2026
-== Caso | ["caso",["🩸","9 semanas. Sangrado y cólicos. Cuello abierto dos centímetros, con tejido. FC 84, presión 110/70.","¿Qué tipo es?"]]
-El cuello está abierto y ya está saliendo tejido: es un aborto incompleto. ~ Cuello abierto + tejido: incompleto
-Está estable: puede elegir esperar, misoprostol o aspiración. ~ Estable: expectante, misoprostol o AMEU
-Si el cuello estuviera abierto y nada salió todavía, sería inevitable. ~ Abierto sin expulsión: inevitable
 == Todas las veces | ["steps",["¿Está estable?","¿Cuello abierto o cerrado?","Ecografía: ¿hay latido, restos?","Grupo sanguíneo: anti-D","Descartar ectópico"]]
 Sangrado en el primer trimestre es ectópico hasta que veas el embarazo en el útero. ~ Primero descartar ectópico
 Y si es Rh negativo, anti D. ~ Rh negativo: anti-D
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "La degeneración hidrópica molar a menudo se debe a:"]]
+La respuesta es: Triploidia. ~ Triploidia ~ Cursillo de Apo
 
 # 🏥 | Aborto: qué se hace
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Vaciar", "Séptico", "Se repite", "Cuello que se abre solo", "Y 3 temas más"]]
-Ya sabemos reconocer cada tipo de aborto. Ahora vemos qué se hace: cuándo hay que vaciar el útero, con qué método, y cómo reconocer uno infectado, que es una urgencia. ~ Qué hacer según el tipo de aborto
-También vemos a la mujer que pierde varios embarazos seguidos, porque ahí hay que buscar una causa.
-== Entenderlo a fondo | ["steps", ["¿Está estable?", "¿Hay infección?", "Esperar, remedios o aspirar", "Rh negativo: anti-D", "Control y contención"]]
-Si está estable y sin infección, hay tres caminos válidos: esperar a que salga solo, dar misoprostol, o aspirar. La mujer puede elegir. ~ Expectante, misoprostol o aspiración
-La aspiración es mejor que el raspado, porque lastima menos el endometrio. El raspado enérgico puede dejar adherencias, y después no menstrúa: es el síndrome de Asherman. ~ Raspado: riesgo de Asherman
-En el aborto séptico, el tejido que quedó es el foco. El antibiótico solo no alcanza: hay que vaciar el útero apenas empieza el tratamiento. ~ Séptico: antibiótico + evacuar
-La insuficiencia del cuello es otra cosa: se abre sin dolor en el segundo trimestre. Por eso se resuelve con una costura, el cerclaje. ~ Dilatación sin dolor: cerclaje
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Vaciar", "Séptico", "Se repite", "Y 3 temas más", "Una pregunta de examen"]]
+Dejamos atrás «Aborto: los tipos» y empezamos Aborto: qué se hace. ~ Ginecología y Obstetricia, semana 11
+Para ubicarnos, esto dice el cursillo. Aborto espontáneo recurrente: se define como tres o más abortos consecutivos <20 semanas de gestación o con un peso fetal <500 g.
+== Entenderlo a fondo | ["steps", ["Aborto espontáneo recurrente", "Insuficiencia cervical", "Aspiración Manual Endouterina (AMEU)", "Aborto diferido"]]
+Aborto espontáneo recurrente: de éstas, el útero tabicado se relaciona de modo más estrecho con el aborto espontáneo.
+Es conocida la acción abortiva de la diabetes mellitus no controlada y los efectos del hipotiroidismo manifiesto y la deficiencia grave de yodo también aumentan las tasas de abortos espontáneos.
+Insuficiencia cervical: conocida con anterioridad como cuello uterino incompetente, se caracteriza por dilatación cervical indolora en el segundo trimestre.
+La cirugía entre las 12 y 14 semanas de gestación permite esta intervención temprana.
+Aspiración Manual Endouterina (AMEU): en embarazos menores a 13 semanas.
+Aborto diferido: puede ser necesaria la maduración cervical con misoprostol 800 µg por vía vaginal cada 3 horas (hasta 2 dosis), o 600 µg sublingual cada tres horas (hasta 2 dosis) previo a AMEU. ~ Lo tomaron en el examen ~ Conarem 2026
 == Vaciar | ["scale",[["ok","Menos de 13 semanas","aspiración manual, AMEU"],["warn","13 a 22 semanas","legrado, después de la expulsión"]]]
 Hasta las trece semanas, aspiración manual. Después, legrado. ~ <13 semanas: AMEU · 13–22: legrado
 En el diferido, antes se prepara el cuello con misoprostol. En el examen: ochocientos microgramos vaginal cada tres horas, dos dosis. ~ Diferido: misoprostol 800 µg vaginal c/3 h, 2 dosis ~ Conarem 2026
@@ -164,10 +161,6 @@ En toda mujer con pérdidas repetidas hay que buscar el síndrome antifosfolípi
 == Cuello que se abre solo | ["cards",[["🤫","Dilatación sin dolor"],["2.º","trimestre"],["🪡","Cerclaje: 12–14 semanas"],["37","semanas: se retira"]]]
 Se dilata sin dolor en el segundo trimestre: insuficiencia cervical. ~ Dilatación indolora, 2.º trimestre
 Cerclaje entre las doce y catorce, y se retira a las treinta y siete. ~ Cerclaje 12–14; retirar a las 37
-== Caso | ["caso",["🌡️","Aborto hace 4 días en un lugar inseguro. Fiebre de 39, útero doloroso, flujo con mal olor, presión 85/50.","¿Primero antibiótico o primero evacuar?"]]
-Las dos cosas, sin demora: es un shock séptico. ~ Aborto séptico + choque
-Cultivos, líquidos, clindamicina con gentamicina y ampicilina, y evacuar en cuanto esté cubierta. ~ Clindamicina + gentamicina ± ampicilina
-Si el útero está perforado, o tiene gas, histerectomía. ~ Perforación o Clostridium: histerectomía
 == Antifosfolípido | ["steps",["3 pérdidas tempranas o 1 después de las 10 semanas","Anticuerpos dos veces, 12 semanas aparte","Aspirina + heparina en el embarazo"]]
 Un solo análisis positivo no alcanza. Se repite a las doce semanas. ~ Confirmar a las 12 semanas
 En el embarazo, aspirina en dosis baja más heparina. ~ AAS + heparina
@@ -175,16 +168,21 @@ La warfarina no se usa en el embarazo, porque causa malformaciones. ~ Warfarina:
 == Cuidados después | ["cards",[["🩸","Anti-D"],["💊","Anticoncepción desde el mismo día"],["🫂","Contención"],["⚠️","Volver si hay fiebre o sangrado"]]]
 Puede volver a embarazarse en dos semanas. Hablá de anticoncepción antes del alta. ~ Ovula a las 2 semanas
 Y escuchala. Muchas lo viven como un duelo. ~ Ofrecer apoyo emocional
+== Pregunta de examen | ["caso", ["📝", "Para una paciente con un aborto diferido de 12 semanas, sin signos de infección,", "¿cuál es el régimen de misoprostol recomendado por la FIGO 2017 previo a la Aspiración Manual Endouterina (AMEU)?"]]
+La respuesta es: 800 µg vía vaginal cada 3 horas (hasta 2 dosis). ~ 800 µg vía vaginal cada 3 horas (hasta 2 dosis) ~ Conarem 2026
+El cursillo lo explica así. Aborto diferido: puede ser necesaria la maduración cervical con misoprostol 800 µg por vía vaginal cada 3 horas (hasta 2 dosis), o 600 µg sublingual cada tres horas (hasta 2 dosis) previo a AMEU.
 
 # 📍 | Embarazo ectópico
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Dónde", "Sospecha", "Los números", "Tratamiento", "Y 4 temas más"]]
-En un embarazo ectópico, el embrión se implanta fuera del útero, casi siempre en la trompa. La trompa no puede estirarse, así que en algún momento se rompe y sangra. ~ Ectópico: embarazo fuera del útero
-Es la primera causa de muerte materna al comienzo del embarazo. Toda mujer con atraso, dolor y sangrado lo tiene hasta que se demuestre lo contrario.
-== Entenderlo a fondo | ["steps", ["Trompa dañada", "El embrión se queda ahí", "Crece y la estira", "Dolor y sangrado", "Se rompe"]]
-En un embarazo normal, la h C G casi se duplica cada dos días. En el ectópico sube lento, porque el lugar no le da lo que necesita. ~ hCG que sube poco
-Con cierto nivel de h C G ya se tiene que ver el saco dentro del útero. Si está alta y el útero está vacío, hay que buscarlo afuera. ~ Zona discriminatoria + útero vacío
-El sangrado vaginal es poco, porque la sangre va al abdomen. Si le duele el hombro, es que esa sangre está irritando el diafragma. ~ Dolor de hombro: sangre en el abdomen
-El metotrexato frena las células que se dividen rápido. Sirve si está estable, el embarazo es chico, y puede volver a controlarse. Si está inestable, es cirugía. ~ Metotrexato: estable, chico, seguimiento posible
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Dónde", "Sospecha", "Los números", "Y 4 temas más", "Una pregunta de examen"]]
+En la clase anterior vimos «Aborto: qué se hace». Ahora pasamos a otro tema: Embarazo ectópico. ~ Ginecología y Obstetricia, semana 11
+Para ubicarnos, esto dice el cursillo. Embarazo ectópico. Tratamiento quirúrgico: la laparoscopia es el tratamiento quirúrgico de elección, a menos que haya inestabilidad hemodinámica. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+== Entenderlo a fondo | ["steps", ["Embarazo tubárico", "Manifestaciones clínicas", "Diagnóstico", "Tratamiento quirúrgico"]]
+Embarazo tubárico: con cualquier forma de anticoncepción, el número absoluto de embarazos ectópicos disminuye porque previenen el embarazo de manera efectiva.
+Embarazo ectópico. Manifestaciones clínicas: antes de la rotura, los síntomas y signos suelen ser sutiles o ausentes.
+Con la rotura de las trompas, el dolor abdominal inferior y pélvico es intenso, la palpación abdominal causa sensibilidad.
+Embarazo ectópico. Diagnóstico: existe consenso en considerar que los valores seriados de β-hCG no permiten diferenciar entre un embarazo ectópico y una gestación intrauterina anormal no evolutiva. ~ Lo tomaron en el examen ~ EU FCM-UNA 2025
+La determinación de la progesterona solo nos informa sobre las posibilidades evolutivas de la gestación, pero no permite distinguir entre un embarazo ectópico y una gestación intrauterina.
+Embarazo ectópico. Tratamiento quirúrgico: la salpingostomía generalmente se usa para eliminar un pequeño embarazo sin rotura.
 == Dónde | ["ecto",{}]
 Noventa y cinco por ciento en la trompa, y de esos, la ampolla. ~ Ampolla 70 %, istmo 12 %, fimbria 11 % ~ Conarem 2018 y FCM-UNA 2023
 El mayor riesgo es haber tenido una cirugía de trompas. ~ Riesgo: cirugía tubaria ~ Conarem 2019
@@ -200,27 +198,25 @@ La beta se controla los días cuatro y siete. Tiene que bajar más de quince por
 La salpingostomía es para conservar la fertilidad. ~ Salpingostomía: desea fertilidad ~ Conarem Sub 2023
 == Los raros | ["scale",[["bad","Intersticial","rompe tarde: 8–16 semanas, sangra mucho"],["warn","Ovárico","criterios de Spiegelberg"],["warn","Cervical","metotrexato"],["warn","Cicatriz de cesárea","cada vez más común"]]]
 El embarazo en el ovario se confirma con los criterios de Spiegelberg. ~ Ovárico: Spiegelberg ~ Conarem 2026
-== Caso | ["caso",["💥","7 semanas de atraso. Dolor de golpe, se desmaya. Presión 80/40, abdomen duro, prueba positiva.","¿Pedís beta cuantitativa?"]]
-No. Está inestable: es un ectópico roto hasta demostrar lo contrario. ~ Inestable: quirófano, sin esperar β
-Dos vías, sangre y laparotomía. Si hay ecografía al lado, líquido libre lo confirma. ~ Vías + sangre + laparotomía
-Como la trompa ya está rota, se la saca. Eso se llama salpingectomía. ~ Rota: salpingectomía
-== La zona discriminatoria | ["steps",["β-hCG >1.500–3.500","Transvaginal: se tiene que ver el saco","Útero vacío: sospechar ectópico","Menos de eso: repetir en 48 h"]]
-Con la beta alta, el saco tiene que verse. Si no está, buscalo afuera. ~ Zona discriminatoria: 1.500–3.500 mUI/ml
+== La zona discriminatoria | ["steps", ["Transvaginal: se tiene que ver el saco", "Útero vacío: sospechar ectópico", "Menos de eso: repetir en 48 h"]]
 Si la beta es baja, no te apures: repetí en cuarenta y ocho horas. ~ β baja: repetir a las 48 h
 == Quién no recibe metotrexato | ["cards",[["💥","Rota o inestable"],["💓","Con latido"],["🫀","Hígado o riñón enfermo"],["🤱","Da el pecho"],["🩸","Plaquetas o blancos bajos"]]]
 Antes de dar metotrexato hay que pedir un hemograma y ver cómo están el hígado y el riñón. ~ Previo: hemograma, función hepática y renal
-Y durante: nada de ácido fólico, alcohol ni antiinflamatorios. ~ Evitar folato, alcohol, AINE y sexo
 El dolor leve a los pocos días es esperable. Un dolor fuerte, hay que descartar rotura. ~ Dolor intenso: descartar rotura
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "El procedimiento quirúrgico preferido para el tratamiento del embarazo ectópico tubárico en una mujer hemodinámicamente estable es:"]]
+La respuesta es: Laparoscopia. ~ Laparoscopia ~ Cursillo de Apo
+El cursillo lo explica así. Tratamiento quirúrgico: la laparoscopia es el tratamiento quirúrgico de elección, a menos que haya inestabilidad hemodinámica.
 
 # 🍇 | Mola
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Completa o parcial", "Cómo se ve", "Tratar y seguir", "Cómo se forma", "Un caso para pensar"]]
-La mola es un embarazo en el que la fecundación salió mal. En vez de formarse un bebé, la placenta crece de forma desordenada, como racimos de uvas llenos de líquido. ~ Mola: placenta que crece sin control
-Produce muchísima h C G, y eso explica casi todos sus síntomas. Después de vaciarla hay que seguirla de cerca, porque puede volverse un tumor.
-== Entenderlo a fondo | ["steps", ["Óvulo vacío", "Entra un espermatozoide y se duplica", "Todo el ADN es del padre", "Crece solo la placenta"]]
-Los genes del padre se ocupan más de la placenta, y los de la madre, del bebé. Si todo es del padre, crece una placenta sin bebé. ~ Completa: 46 cromosomas, todos paternos
-Esa placenta fabrica muchísima h C G. De ahí salen los vómitos intensos, el útero grande, los quistes en los ovarios, y hasta un hipertiroidismo. ~ hCG altísima: explica los síntomas
-Si aparece preeclampsia antes de las veinte semanas, pensá en una mola. Es casi la única causa. ~ Preeclampsia <20 semanas: mola
-Después de vaciarla no puede embarazarse por unos meses. No es por el riesgo al bebé: es que un embarazo subiría la h C G, y no podrías saber si el tumor volvió. ~ Anticoncepción durante el seguimiento
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Completa o parcial", "Cómo se ve", "Tratar y seguir", "Cómo se forma", "Una pregunta de examen"]]
+Ya vimos «Embarazo ectópico». El tema que sigue es Mola. ~ Ginecología y Obstetricia, semana 11
+== Entenderlo a fondo | ["steps", ["Enfermedad trofoblástica gestacional", "Mola hidatiforme", "Tratamiento"]]
+Enfermedad trofoblástica gestacional: abarca un grupo de tumores caracterizados por una proliferación anormal del trofoblasto.
+El trofoblasto produce gonadotropina coriónica humana, por lo que la medición de esta hormona peptídica en el suero es esencial para el diagnóstico, el tratamiento y la vigilancia.
+Mola hidatiforme: con menor frecuencia, el patrón cromosómico es 46,XY o 46,XX y se debe a la fecundación por dos espermatozoides, es decir, a una fecundación dispérmica o dispermia.
+El embarazo molar sin tratamiento casi siempre provoca sangrado uterino; las náuseas y vómitos pueden ser importantes.
+Enfermedad trofoblástica gestacional. Tratamiento: la evaluación preoperatoria intenta identificar posibles complicaciones como la preeclampsia, el hipertiroidismo, la anemia, la enfermedad metastásica y los desequilibrios hidroelectrolíticos por hiperemesis y.
+Una vez que la β-hCG es indetectable, su desaparición se confirma al medir la concentración cada mes durante 6 meses más. ~ Lo tomaron en el examen ~ Conarem 2024
 == Completa o parcial | ["scale",[["bad","Completa","46,XX, todo paterno, sin embrión, hCG altísima"],["warn","Parcial","69,XXX o XXY, con algo de tejido fetal"]]]
 Completa: diploide, todo del padre, sin bebé. ~ Completa: 46,XX, sin embrión ~ Conarem 2020, 2025 y 2026
 La mola parcial es triploide: tiene sesenta y nueve cromosomas en vez de cuarenta y seis. ~ Parcial: triploide, 69 ~ Conarem 2025
@@ -236,21 +232,19 @@ Ya negativa, una vez por mes, seis meses, y sin embarazarse. ~ Cada 30 días por
 La completa es toda del papá, porque el óvulo vino vacío. ~ Completa: androgénesis
 La parcial tiene un juego de la mamá y dos del papá. ~ Parcial: 1 materno + 2 paternos
 La completa se hace maligna más seguido: quince a veinte por ciento. La parcial, menos de cinco. ~ Riesgo de NTG: completa 15–20 % · Parcial 1–5 %
-== Caso | ["caso",["🍇","Mujer de 17 años, 12 semanas. Vómitos, sangrado, útero de 18 semanas, presión 150/100, hCG 280.000.","¿Qué es y qué la complica?"]]
-Preeclampsia antes de las veinte semanas: pensá en mola. ~ Preeclampsia <20 semanas: mola
-La h C G se parece a la T S H: puede estar hipertiroidea. Mirá la tiroides antes de la anestesia. ~ hCG alta: hipertiroidismo
-Los ovarios pueden tener quistes tecaluteínicos. Se van solos. ~ Quistes tecaluteínicos: regresan
-Después de evacuar, anticoncepción segura. Si se embaraza, ya no podés leer la beta. ~ Anticoncepción durante el control
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2008.", "El coriocarcinoma se caracteriza por proliferación de:"]]
+La respuesta es: Ambos. ~ Ambos ~ Conarem 2008
 
 # 🎗️ | Neoplasia trofoblástica
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cuándo sospechar", "Los cuatro", "Tratamiento", "Cuándo la beta avisa", "Un caso para pensar"]]
-La neoplasia trofoblástica es un tumor que nace de los restos de la placenta. Suele venir después de una mola, pero también puede aparecer después de un aborto o de un parto normal. ~ Neoplasia trofoblástica: el tumor de la placenta
-Es especial, porque se diagnostica con la h C G, sin biopsia, y porque se cura con quimioterapia aun con metástasis.
-== Entenderlo a fondo | ["steps", ["Quedan células de placenta", "Siguen creciendo", "La hCG no baja", "Invaden los vasos", "Llegan al pulmón"]]
-El trofoblasto normal sabe meterse en los vasos de la madre, porque así alimenta al bebé. El tumor usa esa misma habilidad para dar metástasis por la sangre. ~ Metástasis por sangre: pulmón, vagina
-Por eso, la primera estación es el pulmón, y puede dar tos con sangre en una mujer joven que tuvo un parto hace poco. ~ Pulmón: el sitio más común
-No se biopsian esas lesiones, porque sangran muchísimo. El diagnóstico lo da la h C G que no baja o que vuelve a subir. ~ No biopsiar: diagnóstico por hCG
-Son células que se dividen rápido, y por eso la quimio las destruye tan bien. La mayoría se cura, y muchas mujeres pueden tener hijos después. ~ Muy sensible a quimioterapia
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cuándo sospechar", "Los cuatro", "Tratamiento", "Una pregunta de examen"]]
+Dejamos atrás «Mola» y empezamos Neoplasia trofoblástica. ~ Ginecología y Obstetricia, semana 11
+Para ubicarnos, esto dice el cursillo. Coriocarcinoma gestacional: es la variedad más común de neoplasia trofoblástica después de un embarazo de término o un aborto y solo una tercera parte ocurre tras un embarazo molar. ~ Lo tomaron en el examen ~ Conarem 2023
+== Entenderlo a fondo | ["steps", ["Coriocarcinoma gestacional", "Tumor trofoblástico del sitio placentario", "Tratamiento"]]
+Coriocarcinoma gestacional: invade al miometrio y vasos sanguíneos para producir hemorragia y necrosis.
+Casi siempre emite metástasis desde las primeras etapas y se disemina por vía hematógena, más frecuentemente a pulmones y vagina.
+Tumor trofoblástico del sitio placentario: es un raro tumor que surge de trofoblastos intermedios en el sitio placentario.
+Enfermedad trofoblástica gestacional. Tratamiento: la histerectomía puede ser un tratamiento primario o adyuvante en casos específicos.
+Los regímenes se repiten hasta que los niveles séricos de β-hCG sean indetectables.
 == Cuándo sospechar | ["cards",[["🩸","Sangra después del parto o aborto"],["📈","β-hCG que no baja"],["🫁","Pulmón: la metástasis más común"]]]
 La beta que no baja o vuelve a subir hace el diagnóstico, sin biopsia. ~ β-hCG persistente: diagnóstico
 == Los cuatro | ["scale",[["warn","Mola invasora","sale de una mola, invade cerca"],["bad","Coriocarcinoma","tras parto o aborto; pulmón y vagina"],["warn","Del sitio placentario","hCG baja: histerectomía"],["warn","Epitelioide","hCG baja: histerectomía"]]]
@@ -260,11 +254,8 @@ Los dos raros no responden a quimio: histerectomía. ~ Sitio placentario y epite
 == Tratamiento | ["scale",[["ok","Bajo riesgo","un solo fármaco: metotrexato"],["bad","Alto riesgo","poliquimioterapia: 90 % se cura"]]]
 Es de los cánceres que mejor se curan con quimio. ~ Curación cercana al 90 %
 Después, un año de controles y de anticoncepción. ~ 1 año de β-hCG y anticoncepción
-== Cuándo la beta avisa | ["cards",[["➡️","Meseta: 4 valores en 3 semanas"],["📈","Sube 10 % en 3 valores, 2 semanas"],["🔬","Histología de coriocarcinoma"],["6 meses","sigue positiva"]]]
-Se queda plana, sube, o no se va: es neoplasia. ~ Meseta o ascenso: neoplasia
-== Caso | ["caso",["🫁","Mujer de 28 años, parto normal hace 4 meses. Sangrado que no para, tos con sangre, nódulos en el pulmón.","¿Qué análisis te lo resuelve?"]]
-Mujer joven con nódulos en el pulmón: pedí una beta h C G. ~ Metástasis + edad fértil: pedir β-hCG
-La h C G está altísima y hay metástasis: es un coriocarcinoma. ~ Coriocarcinoma
-No biopsies la vagina ni el pulmón: sangran muchísimo. ~ No biopsiar: hemorragia
-Aun con metástasis, se cura con quimio. ~ Alto riesgo: poliquimioterapia, ≈90 %
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2023.", "Constituye la variedad más común de neoplasia trofoblástica después de un embarazo de término o un aborto:"]]
+La respuesta es: Coriocarcinoma gestacional. ~ Coriocarcinoma gestacional ~ Conarem 2023
+El cursillo lo explica así. Coriocarcinoma gestacional: es la variedad más común de neoplasia trofoblástica después de un embarazo de término o un aborto y solo una tercera parte ocurre tras un embarazo molar.
 Con esto cerramos la semana once. ¡Muy bien, doc!
+

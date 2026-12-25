@@ -19,14 +19,15 @@ Tres de cada cuatro son de oxalato de calcio. ~ Más común: oxalato de calcio ~
 Ese fue el resumen. Elegí la clase que más te cueste y la vemos despacio.
 
 # 🚱 | Lesión aguda: prerrenal
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las tres causas", "Prerrenal", "Por qué guarda sodio", "Un caso para pensar"]]
-La lesión renal aguda es cuando el riñón deja de funcionar en horas o días. Se la ve porque sube la creatinina, o porque el paciente orina poco. ~ LRA: el riñón falla en horas o días
-El problema puede estar en tres lugares: antes del riñón, porque no le llega sangre; en el propio riñón; o después, porque algo tapa la salida. Empezamos por el primero, que es el más común.
-== Entenderlo a fondo | ["steps", ["Llega menos sangre al riñón", "El riñón cree que falta agua", "Guarda sodio y agua", "Orina poca y concentrada"]]
-El riñón sano que recibe poca sangre hace lo correcto: guarda toda la sal y el agua que puede. Por eso la orina es escasa, oscura y con poco sodio. ~ Prerrenal: túbulo sano, guarda sodio
-La urea se reabsorbe junto con el agua, y la creatinina no. Por eso la urea sube mucho más que la creatinina. ~ Relación urea/creatinina alta
-No siempre falta líquido en el cuerpo. En la insuficiencia cardíaca y en la cirrosis sobra, pero está en el lugar equivocado, y el riñón igual siente que no le llega. ~ También en IC y cirrosis
-Si se corrige a tiempo se recupera por completo. Si dura, las células del túbulo se mueren, y pasa a ser una necrosis tubular. ~ Si dura: necrosis tubular
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las tres causas", "Prerrenal", "Por qué guarda sodio", "Una pregunta de examen"]]
+Empezamos la semana con este tema: Lesión aguda: prerrenal. Primero te cuento de qué se trata, y después vamos paso a paso. ~ Medicina Interna, semana 9
+Para ubicarnos, esto dice el cursillo. Lesión aguda renal: la lesión o injuria renal aguda (IRA) se caracteriza por el fallo en la filtración y excreción renal en días o semanas, lo cual produce retención de productos nitrogenados y de desechos que normalmente son eliminados por los riñones.
+== Entenderlo a fondo | ["steps", ["Lesión aguda renal", "Causas de IRA", "Azoemia prerrenal"]]
+Lesión aguda renal: son un grupo heterogéneo de cuadros que comparten manifestaciones diagnósticas, como incremento de la concentración de creatinina sérica, acompañada generalmente de menor volumen urinario.
+Las causas frecuentes de IRA extrahospitalaria son hipovolemia, insuficiencia cardíaca, efectos adversos de fármacos y obstrucción de vías urinarias. ~ Lo tomaron en el examen ~ Conarem 2019
+Lesión aguda renal. Causas de IRA: se dividen en tres categorías que son (1) hiperazoemia prerrenal, (2) enfermedad intrínseca del parénquima renal y (3) obstrucción posrenal.
+Azoemia prerrenal: constituye la forma más común de IRA. Se refiere al incremento de la concentración de creatinina sérica o nitrógeno ureico sanguíneo, por el flujo plasmático renal y la presión hidrostática intraglomerular insuficientes para apoyar la filtración glomerular normal.
+La combinación de AINEs CON IECA o ARA-II tiene un riesgo muy alto de azoemia prerrenal.
 == Las tres causas | ["kidney","ira"]
 Antes del riñón, en el riñón o después del riñón. Ese es todo el esquema. ~ Prerrenal, intrínseca, posrenal
 En la calle, las causas más comunes son falta de volumen, insuficiencia cardíaca, fármacos y obstrucción. ~ Extrahospitalaria: hipovolemia, IC, fármacos, obstrucción ~ Conarem 2019
@@ -38,23 +39,20 @@ Sodio en orina de cuatro y osmolaridad de quinientos: prerrenal. ~ Na urinario 4
 El combo peligroso es antiinflamatorio más I E C A. ~ AINE + IECA o ARA-II: alto riesgo
 == Por qué guarda sodio | ["steps",["Llega poca sangre","El riñón cree que falta agua","Aldosterona y ADH al máximo","Retiene sodio y agua","Orina poca y concentrada"]]
 El riñón prerrenal funciona perfecto. Hace justo lo que tiene que hacer: guardar. ~ Túbulo sano: reabsorbe al máximo
-La urea se reabsorbe junto con el agua. Por eso sube más que la creatinina. ~ Urea sube más: BUN/Cr >20
-La trampa: si toma diuréticos, el sodio no sirve. Se usa la fracción de urea. ~ Con diuréticos: FeUrea <35 %
-== Caso | ["caso",["👵","Mujer de 78 años, gastroenteritis de 3 días. Toma enalapril e ibuprofeno. Creatinina 2,4, antes 0,9. FeNa 0,4 %.","¿Qué es y qué hacés?"]]
-Perdió líquido, y encima toma dos fármacos que le quitan la defensa al riñón.
-El antiinflamatorio cierra la arteriola de entrada. El enalapril abre la de salida. Se cae la presión del filtro. ~ AINE: cierra aferente · IECA: abre eferente
-Suspender los dos y dar salino. En dos o tres días tiene que bajar. ~ Suspender ambos + salino isotónico
-Si no baja, ya pasó a necrosis tubular. ~ No mejora en 72 h: necrosis tubular
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2013.", "Toxinas endógenas (pacientes con rabdomiolisis o hemolisis) pueden causar insuficiencia renal aguda por:"]]
+La respuesta es: Necrosis tubular aguda. ~ Necrosis tubular aguda ~ Conarem 2013
+El cursillo lo explica así. Sin embargo, los lapsos prolongados de la azoemia pueden infligir daño isquémico, denominado a menudo necrosis tubular aguda.
 
 # 🧫 | Lesión aguda: renal y posrenal
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Necrosis tubular", "Contraste", "Lisis tumoral", "Posrenal y anuria", "Y 4 temas más"]]
-Seguimos con la lesión renal aguda. Ahora el problema no es la falta de sangre, sino que el riñón ya está dañado, o que la orina no puede salir. ~ El daño está en el riñón o en la salida
-Vemos la causa más frecuente, que es la necrosis tubular, cómo distinguirla de la forma anterior, y cuándo el paciente necesita diálisis de urgencia.
-== Entenderlo a fondo | ["steps", ["Se mueren células del túbulo", "Se desprenden y lo tapan", "Ya no puede guardar sodio", "Orina con mucho sodio y cilindros"]]
-El túbulo trabaja mucho y consume mucho oxígeno. Por eso es lo primero que se muere si falta sangre, o si llega un tóxico. ~ Túbulo: lo más sensible
-Al estar dañado ya no puede recuperar el sodio, y se le escapa. Esa es la diferencia con la forma prerrenal: el mismo análisis te dice si el túbulo está vivo o no. ~ Sodio urinario alto: túbulo dañado
-Estas células se regeneran en una a tres semanas. No hay un remedio que lo acelere: hay que sostener al paciente y no seguir dañándolo. ~ Se recupera en 1–3 semanas
-Si no orina nada de golpe, pensá en una obstrucción antes que en otra cosa. Una sonda y una ecografía lo resuelven en minutos. ~ Anuria: descartar obstrucción
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Necrosis tubular", "Contraste", "Lisis tumoral", "Posrenal y anuria", "Y 3 temas más"]]
+Dejamos atrás «Lesión aguda: prerrenal» y empezamos Lesión aguda: renal y posrenal. ~ Medicina Interna, semana 9
+== Entenderlo a fondo | ["steps", ["IRA posrenal", "Trastornos por depósitos de cristales y tubulopatías obstruc", "Nefrolitiasis"]]
+IRA posrenal: aparece cuando hay bloqueo agudo, parcial o total de la corriente de orina.
+La obstrucción del cuello vesical es una causa frecuente de IRA posrenal y puede ser causada por trastornos prostáticos, vejiga neurógena o administración de anticolinérgicos.
+Trastornos por depósitos de cristales y tubulopatías obstructivas: puede producirse IRA cuando se depositan cristales en las células tubulares y el intersticio o cuando obstruyen los túbulos.
+La obstrucción tubular aguda es causa de insuficiencia renal oligúrica en pacientes con nefropatía aguda por urato.
+Nefrolitiasis: los cálculos pueden formarse por la cristalización de factores litogénicos en las vías urinarias superiores para luego desplazarse a través del uréter y causar cólico renal.
+Los cálculos infecciosos, si no se tratan de manera apropiada, llegan a tener consecuencias devastadoras y ocasionar nefropatía en etapa terminal.
 == Necrosis tubular | ["cards",[["🦠","Sepsis"],["🩸","Isquemia"],["💊","Aminoglucósidos, anfotericina B"],["🟤","Cilindros pardos terrosos"]]]
 Si la falta de sangre dura mucho, el túbulo se muere. ~ Necrosis tubular aguda
 En el sedimento aparecen cilindros granulosos, pardos. ~ Cilindros granulosos pardos ~ Conarem Sub 2025
@@ -74,23 +72,18 @@ Cuando lo médico no alcanza: potasio, acidosis, volumen o uremia. ~ Refractario
 == Prerrenal o necrosis | ["scale",[["ok","Prerrenal","FeNa <1 %, orina concentrada, cilindros hialinos"],["bad","Necrosis tubular","FeNa >2 %, orina ≈300, cilindros pardos"]]]
 El túbulo muerto no sabe concentrar: la orina sale igual que el plasma. ~ NTA: isostenuria, FeNa >2 %
 Hay excepciones: contraste y rabdomiólisis pueden tener sodio bajo. ~ Contraste y pigmentos: FeNa puede ser <1 %
-== Caso | ["caso",["💪","Joven encontrado en el piso tras 20 horas. Orina color coca cola; la tira marca sangre pero no hay glóbulos rojos.","¿Qué es?"]]
-Tira positiva sin glóbulos rojos: es mioglobina.
-Rabdomiólisis. Pedí C P K y potasio. ~ Rabdomiólisis: CPK, potasio, calcio
-Mucho salino, temprano, para lavar los túbulos. ~ Hidratación precoz y abundante
 == Si está tapado | ["steps",["Ecografía: hidronefrosis","Sonda vesical","Si no: nefrostomía o catéter","Vigilar la poliuria de después"]]
 En todo varón mayor que no orina, primero tocá la vejiga y poné una sonda. ~ Globo vesical: sonda
-Cuando se destapa, orina litros. Hay que reponer para que no se seque. ~ Poliuria posobstructiva: reponer
 
 # 📉 | Enfermedad renal crónica
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los estadios", "El hueso", "Sangre y nervio", "Y 2 temas más", "El hueso en dos formas"]]
-La enfermedad renal crónica es la pérdida lenta de la función del riñón, durante más de tres meses, y ya no se recupera. Las dos causas principales son la diabetes y la hipertensión. ~ ERC: >3 meses de daño, no vuelve atrás
-El riñón hace mucho más que orina: activa la vitamina D, ayuda a fabricar sangre y regula la presión. Por eso, cuando falla, se enferma todo el cuerpo.
-== Entenderlo a fondo | ["steps", ["Se pierden nefronas", "Las que quedan trabajan de más", "Se dañan por el esfuerzo", "Se pierden más"]]
-Un riñón con la mitad de sus nefronas parece normal, porque las que quedan compensan. Por eso el paciente no siente nada hasta que perdió mucho. ~ Compensan: sin síntomas al inicio
-Pero trabajan con más presión, y eso las va gastando. Es la razón por la que la enfermedad avanza aunque la causa original ya no esté. ~ Hiperfiltración: progresa sola
-El fósforo no se elimina y la vitamina D no se activa. Baja el calcio, y las paratiroides se agrandan para sacarlo del hueso. ~ ↑P, ↓vitamina D, ↑PTH: daño óseo
-También falta eritropoyetina, y por eso hay anemia. Pero de lo que más muere este paciente no es del riñón: es del corazón. ~ Primera causa de muerte: cardiovascular
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los estadios", "El hueso", "Sangre y nervio", "Corazón y piel", "El hueso en dos formas"]]
+En la clase anterior vimos «Lesión aguda: renal y posrenal». Ahora pasamos a otro tema: Enfermedad renal crónica. ~ Medicina Interna, semana 9
+== Entenderlo a fondo | ["steps", ["Lesión aguda renal", "Factores de riesgo y estadificación"]]
+Lesión aguda renal: la IRA se vincula con un riesgo mucho mayor de muerte en pacientes hospitalizados, particularmente aquellos internados en la UTI, además, eleva el riesgo de aparición o agravación de nefropatía crónica.
+Nefropatía crónica. Factores de riesgo y estadificación: los factores de riesgo para ERC incluyen producto pequeño para la edad gestacional, obesidad en la infancia, hipertensión, diabetes mellitus, enfermedades autoinmunes, senectud, antecedentes familiares de nefropatía, episodio previo de IRA, proteinuria, anomalías del sedimento urinario o anomalías estructurales de las vías urinarias.
+Para estadificar la ERC es necesario calcular la TFG. La filtración media normal es menor en mujeres que en varones.
+Las etapas 1 y 2 de la ERC no se acompañan de síntomas, su identificación se produce como consecuencia de estudios de laboratorio.
+Si evoluciona hasta la etapa 5, se acumulan toxinas y la persona altera de forma notable sus actividades de la vida diaria, estado nutricional y hemostasia de agua y electrólitos, lo que al final causa síndrome urémico.
 == Los estadios | ["bars",[["1",100,"≥90"],["2",75,"60–89"],["3",45,"30–59"],["4",22,"15–29"],["5",10,"<15"]]]
 Se clasifica por el filtrado glomerular. En el uno y el dos no hay síntomas. ~ Estadio 2: 60–89 ml/min ~ Conarem 2011
 La causa más frecuente es la diabetes. ~ Primera causa: nefropatía diabética
@@ -106,23 +99,20 @@ Se mueren del corazón, no del riñón. ~ Muerte: enfermedad cardiovascular
 Pericarditis urémica: diálisis ya. No es aspirina. ~ Pericarditis urémica: diálisis ~ Conarem 2022 y 2024
 Lo que suele persistir con la diálisis es la picazón. ~ Persiste: prurito ~ Conarem 2018
 Ojo: el cursillo marca gastroenteritis en esa pregunta, pero su propio texto y el Harrison dicen prurito. ~ 📝 Nota: el banco marca «gastroenteritis»; el texto dice prurito
-== Caso | ["caso",["🧓","Diabético hace 15 años. TFG 38, potasio 5,4, hemoglobina 9,8, fósforo alto, PTH alta.","¿Estadio y qué explica todo?"]]
-Treinta y ocho es estadio tres, la mitad baja: tres B. ~ TFG 30–44: 3b
-Cada dato tiene su hormona. La anemia, eritropoyetina. El hueso, vitamina D y P T H. ~ EPO baja → anemia · Calcitriol bajo → PTH alta
-Antes de dar eritropoyetina, revisá el hierro. La meta es once y medio, no más. ~ Primero hierro; meta de Hb 10–11,5
 == El hueso en dos formas | ["scale",[["bad","Recambio alto","PTH muy alta: osteítis fibrosa, tumores pardos"],["warn","Recambio bajo","PTH baja: adinámica, fracturas, vasos duros"],["bad","Calcifilaxis","piel negra y dolorosa; warfarina"]]]
 Si frenás demasiado la P T H, el hueso se queda dormido. ~ Exceso de vitamina D y calcio: adinámica
 Placas negras y muy dolorosas en un dializado: calcifilaxis. ~ Dializado + necrosis de piel: calcifilaxis
 
 # 💉 | Tratar y dializar
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Frenar el daño", "Ecografía y biopsia", "Diálisis", "Un caso para pensar", "Cuál diálisis"]]
-A un riñón con daño crónico no lo podemos curar, pero sí podemos frenar la caída. Y cuando ya no alcanza, hay que reemplazarlo con diálisis o con un trasplante. ~ Frenar la caída y reemplazar al riñón
-Vemos qué remedios lo protegen, qué estudios se piden, cuándo se empieza la diálisis y qué tipos hay.
-== Entenderlo a fondo | ["steps", ["Bajar la presión dentro del filtro", "Menos proteína en la orina", "Menos daño", "Llega más tarde a diálisis"]]
-El enalapril y el losartán abren la salida del filtro, y así baja la presión adentro. Al principio la creatinina sube un poco, y eso se acepta hasta un treinta por ciento. ~ IECA o ARA II: tolerar ↑ creatinina hasta 30 %
-Los inhibidores S G L T dos hacen algo parecido por la entrada, y por eso se suman. ~ iSGLT2: también protegen el riñón
-La diálisis no se empieza por un número. Se empieza cuando hay síntomas o algo que no se puede controlar: potasio, ácido, líquido en el pulmón, o pericarditis. ~ Diálisis: por síntomas, no por un número
-Y si el paciente es candidato, el trasplante es mejor que la diálisis, tanto para vivir más como para vivir mejor. ~ Trasplante: mejor supervivencia
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Frenar el daño", "Ecografía y biopsia", "Diálisis", "Cuál diálisis", "Una pregunta de examen"]]
+Ya vimos «Enfermedad renal crónica». El tema que sigue es Tratar y dializar. ~ Medicina Interna, semana 9
+== Entenderlo a fondo | ["steps", ["Valoración diagnóstica", "Hemodiálisis", "Diálisis peritoneal"]]
+Nefropatía crónica. Valoración diagnóstica: el paciente no muestra signos ni síntomas manifiestos de nefropatía hasta que aparece la insuficiencia renal.
+La detección de riñones pequeños refuerza el diagnóstico de ERC crónica, con excepción de la nefropatía diabética que aumenta el tamaño de los riñones (también la amiloidosis y la nefropatía por VIH).
+Si ambos riñones son pequeños, no conviene obtener material de biopsia.
+Hemodiálisis: con frecuencia se conoce como acceso a la fístula, injerto o catéter a través del cual se obtiene sangre para hemodiálisis.
+La fístula creada por la anastomosis de una arteria y una vena produce la arterialización de la vena, lo que facilita su empleo para la colocación de grandes agujas para tener acceso a la circulación.
+Diálisis peritoneal: los microorganismos causales más comunes son cocos grampositivos como Staphylococcus, lo cual indica que provienen de la piel.
 == Frenar el daño | ["scale",[["ok","Ayudan","IECA o ARA-II, glifozinas, presión 130/80"],["bad","Evitar","AINE, metformina, meperidina, gadolinio si TFG <30"]]]
 Los I E C A bajan la presión dentro del glomérulo y frenan la caída. ~ IECA/ARA-II: menos proteinuria
 Hay que evitar los antiinflamatorios, porque le quitan sangre al riñón. ~ Sin AINE
@@ -134,24 +124,24 @@ La excepción es la diabetes, que los agranda. ~ Diabetes, amiloide y VIH: tama�
 Se empieza con síntomas urémicos o filtrado menor a diez. ~ TFG <10, uremia o refractarios ~ Conarem Sub 2026
 En la hemodiálisis, la complicación aguda más frecuente es la hipotensión, sobre todo en diabéticos. ~ Aguda más frecuente: hipotensión ~ Conarem Sub 2023 y 2025
 En la peritoneal, más de cien leucocitos, la mitad polimorfonucleares: peritonitis. ~ Peritonitis: >100 células, 50 % PMN
-== Caso | ["caso",["💊","Diabético con albuminuria. Le das enalapril y a las 2 semanas la creatinina pasa de 1,2 a 1,45. Potasio 4,9.","¿Lo suspendés?"]]
-Subió veinte por ciento. Hasta treinta se espera y se tolera. ~ Suba <30 %: continuar
-Significa que bajó la presión en el glomérulo, que es lo que buscabas.
-Si sube más, o el potasio pasa de cinco y medio, pensá en estenosis de las arterias renales. ~ >30 %: estenosis bilateral
 == Cuál diálisis | ["scale",[["ok","Hemodiálisis","rápida, 3 veces por semana; baja la presión"],["ok","Peritoneal","en casa, todos los días; pierde proteína"],["ok","Trasplante","la mejor opción"]]]
 La fístula se hace meses antes, porque tarda en madurar. ~ Fístula: meses antes; cuidar el brazo
 Si en la sesión baja la presión: parar la extracción, piernas arriba y salino. ~ Hipotensión: frenar ultrafiltración, salino
 En la peritoneal, líquido turbio es peritonitis. Antibiótico por el mismo catéter. ~ Líquido turbio: antibiótico intraperitoneal
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2025.", "La complicación aguda más frecuente de la hemodiálisis, en particular en diabéticos, es:"]]
+La respuesta es: Hipotensión. ~ Hipotensión ~ Conarem 2025
+El cursillo lo explica así. La complicación aguda más frecuente es la hipotensión, en particular en diabéticos. Los calambres musculares durante la diálisis también constituyen una complicación.
 
 # 🔬 | Leer la orina
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "El nefrón", "Los dos síndromes", "Albúmina", "Los cilindros hablan", "Por qué se hincha"]]
-Un examen de orina es barato, y te dice qué parte del riñón está enferma. Para leerlo, hay que recordar cómo funciona el nefrón, que es la unidad del riñón. ~ Orina: dice qué parte del riñón se rompió
-El glomérulo es el colador que filtra la sangre, y el túbulo recupera lo que sirve. Si aparecen sangre o proteínas, el colador está roto.
-== Entenderlo a fondo | ["steps", ["El glomérulo filtra 180 litros por día", "El túbulo recupera casi todo", "Sale litro y medio", "Lo que aparece de más avisa"]]
-El filtro tiene una malla que no deja pasar glóbulos rojos, y una carga eléctrica que rechaza a la albúmina. ~ Barrera de tamaño y de carga
-Si la malla se rompe, pasan glóbulos rojos y salen deformados, porque se aprietan al cruzar. Si se pierde la carga, pasa la albúmina. ~ Hematíes deformes: origen glomerular
-Los cilindros son moldes del túbulo. Lo que quedó atrapado en el molde te cuenta qué estaba pasando ahí adentro. ~ Cilindro = molde del túbulo
-La tira reactiva detecta la albúmina, pero no otras proteínas. Si la tira sale casi negativa y el laboratorio encuentra mucha proteína, pensá en un mieloma. ~ Tira negativa + proteinuria: mieloma
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El nefrón", "Los dos síndromes", "Albúmina", "Y 2 temas más", "Una pregunta de examen"]]
+Dejamos atrás «Tratar y dializar» y empezamos Leer la orina. ~ Medicina Interna, semana 9
+== Entenderlo a fondo | ["steps", ["Síndromes clínicos", "Síndrome de Churg-Strauss"]]
+Síndromes clínicos: se conoce como síndrome nefrítico agudo al que genera proteinuria de 1-2 g/24 h, hematuria con cilindros eritrocíticos, piuria, hipertensión, retención de líquidos e incremento en la concentración de creatinina sérica, acompañado de disminución de la filtración glomerular. ~ Lo tomaron en el examen ~ FCM-UNA 2025
+Si la inflamación de los glomérulos evoluciona lentamente, la concentración de la creatinina sérica aumentará en el curso de muchas semanas, pero si lo hace de forma rápida, la nefritis aguda se denomina glomerulonefritis rápidamente progresiva (glomerulonefritis semilunar es el equivalente patológico).
+Si la persona muestra en un inicio hemorragia pulmonar, se diagnostica síndrome pulmonar-renal.
+El síndrome nefrótico comprende el comienzo de proteinuria importante (>3 g/24 h), hipertensión, hipercolesterolemia, hipoalbuminemia, edema/anasarca y hematuria microscópica. ~ Lo tomaron en el examen ~ FCM-UNA 2022
+Excepto la endocarditis bacteriana subaguda, el paludismo y la esquistosomiasis son las causas más frecuentes de glomerulonefritis asociada a infecciones a nivel mundial, y le siguen por frecuencia VIH y hepatitis B y C crónicas.
+Síndrome de Churg-Strauss: si la vasculitis de vasos pequeños se acompaña de eosinofilia periférica, púrpura cutánea, mononeuritis, asma y rinitis alérgica, se piensa en el síndrome de Churg-Strauss.
 == El nefrón | ["kidney","neph"]
 El glomérulo filtra y el túbulo recupera. Según qué se rompa, cambia la orina. ~ Glomérulo: filtra · Túbulo: reabsorbe
 Cilindros eritrocíticos o glóbulos rojos deformados: glomérulo inflamado. ~ Cilindros eritrocíticos: glomerulonefritis
@@ -166,18 +156,21 @@ Un cilindro es un molde del túbulo. Lo que tiene adentro te dice qué se rompi�
 Cilindros de glóbulos rojos indican daño del glomérulo. Los de blancos, del intersticio. Y los pardos, del túbulo. ~ Rojo: glomérulo · Blanco: intersticio · Pardo: túbulo
 == Por qué se hincha | ["steps",["Pierde albúmina","El líquido se va al tejido","El hígado fabrica de más","Suben los lípidos y los coagulantes"]]
 El hígado quiere compensar la albúmina y fabrica todo de más, también colesterol. ~ Hígado: ↑ lipoproteínas
-Además pierde antitrombina por la orina. Por eso hace trombos. ~ Pierde antitrombina III: trombosis
 También pierde anticuerpos por la orina, y por eso tiene infecciones por neumococo. ~ Pierde IgG: infecciones
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "En el síndrome nefrítico, ¿qué hallazgos se espera encontrar en el sedimento urinario?"]]
+La respuesta es: Cilindros eritrocitarios. ~ Cilindros eritrocitarios ~ Cursillo de Apo
+El cursillo lo explica así. Síndromes clínicos: se conoce como síndrome nefrítico agudo al que genera proteinuria de 1-2 g/24 h, hematuria con cilindros eritrocíticos, piuria, hipertensión, retención de líquidos e incremento en la concentración de creatinina sérica, acompañado de disminución de la filtración glomerular.
 
 # 🔴 | Síndromes nefríticos
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Postestreptocócica", "IgA", "Lupus", "Y 2 temas más", "El complemento"]]
-En el síndrome nefrítico, el colador del riñón está inflamado. Por eso pasa sangre a la orina, el paciente orina menos, retiene líquido y le sube la presión. ~ Nefrítico: el glomérulo se inflama y sangra
-Hay varias enfermedades que lo causan. Para separarlas sirven tres datos: la edad, si hubo una infección antes, y el complemento en la sangre.
-== Entenderlo a fondo | ["steps", ["Se depositan anticuerpos en el filtro", "Llegan las defensas", "Se inflama y se tapa", "Filtra menos", "Presión alta y sangre en la orina"]]
-El filtro inflamado hace dos cosas a la vez: deja escapar glóbulos rojos, y filtra menos agua. Por eso orina poco y oscuro, y le sube la presión. ~ Hematuria + oliguria + HTA
-El complemento es una de las armas de las defensas. Si la enfermedad lo gasta, sale bajo en la sangre. Por eso sirve para separar las causas. ~ Complemento bajo: se consumió
-Mirá también el tiempo. Si la orina se pone roja al mismo tiempo que el resfrío, es I g A. Si pasaron dos o tres semanas, es postestreptocócica. ~ Mismo momento: IgA · 2–3 semanas: postestreptocócica
-Si la creatinina sube en días, es rápidamente progresiva. Es una urgencia: se dan pulsos de corticoide sin esperar la biopsia. ~ Rápidamente progresiva: tratar ya
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Postestreptocócica", "IgA", "Lupus", "Y 2 temas más", "Una pregunta de examen"]]
+En la clase anterior vimos «Leer la orina». Ahora pasamos a otro tema: Síndromes nefríticos. ~ Medicina Interna, semana 9
+== Entenderlo a fondo | ["steps", ["Glomerulonefritis postestreptocócica", "Endocarditis bacteriana subaguda", "Nefropatía por IgA"]]
+Glomerulonefritis postestreptocócica: se observa por lo general en niños de 2 a 14 años de edad, atacando con mayor frecuencia a varones.
+El tratamiento comprende medidas generales, como regulación de la hipertensión, el edema y diálisis según sea necesaria.
+Endocarditis bacteriana subaguda: la glomerulonefritis es una complicación de la endocarditis bacteriana subaguda.
+El tratamiento primario incluye erradicar la infección con antibióticos durante 4 a 6 semanas y, si se logra este objetivo, el pronóstico de la función renal es satisfactorio.
+Nefropatía por IgA: en su forma clásica se caracteriza por hematuria episódica vinculada al depósito de IgA en mesangio.
+Es una de las formas más comunes de glomerulonefritis a nivel mundial.
 == Postestreptocócica | ["time",[["1–3 semanas","después de la faringitis"],["2–6 semanas","después de la piel"],["3–6 semanas","se resuelve en niños"]]]
 Niño con orina color coca cola, semanas después de una faringitis o de un impétigo. ~ 2–14 años; faringitis 1–3, piel 2–6 semanas
 En el laboratorio, el complemento C tres está bajo, y el C cuatro es normal. ~ C3 bajo, C4 normal
@@ -191,25 +184,24 @@ Se necesita biopsia para saber cuál es. ~ Biopsia: guía el tratamiento
 Tose sangre y orina sangre: Goodpasture o ANCA. ~ Síndrome pulmonar-renal
 En la biopsia del Goodpasture, necrosis focal o segmentaria. ~ Goodpasture: necrosis focal o segmentaria ~ Conarem 2021
 Pérdida rápida de función con ANCA: rápidamente progresiva. Corticoide más ciclofosfamida o rituximab. ~ ANCA: rápidamente progresiva ~ Conarem 2019
-== Caso | ["caso",["👦","Niño de 7 años, orina oscura y cara hinchada. Hace 3 semanas tuvo impétigo. PA 140/90, C3 bajo.","¿Antibiótico, corticoide o esperar?"]]
-Tres semanas después de una infección de piel, con C tres bajo: postestreptocócica. ~ C3 bajo + latencia: postestreptocócica
-Se maneja con sal baja, furosemida y control de la presión. Sin corticoide. ~ Sostén: restricción de sal, furosemida
-Lo peligroso es la hipertensión, que puede dar convulsiones. ~ Riesgo: encefalopatía hipertensiva
-Si a las ocho semanas el C tres sigue bajo, no era esto: biopsia. ~ C3 bajo >8 semanas: biopsia
 == El complemento | ["scale",[["bad","Bajo","postestreptococo, lupus, membranoproliferativa, endocarditis"],["ok","Normal","IgA, anti-membrana basal, ANCA"]]]
 El complemento te parte la lista en dos. ~ C3 divide el diagnóstico
 En el lupus bajan los dos, C tres y C cuatro. ~ Lupus: C3 y C4 bajos
 En las crioglobulinas baja sobre todo el C cuatro. ~ Crioglobulinas: C4 bajo
+== Pregunta de examen | ["caso", ["📝", "Un paciente de 45 años presenta hematuria microscópica persistente sin proteinuria.", "¿Cuál es la causa más probable?"]]
+La respuesta es: Nefropatía por IgA. ~ Nefropatía por IgA ~ Conarem 2025
+El cursillo lo explica así. Los dos síntomas más comunes de la nefropatía por IgA son episodios recurrentes de hematuria macroscópica durante o inmediatamente después de una infección de vías aéreas superiores, a menudo acompañados de proteinuria o hematuria microscópica asintomática persistente.
 
 # 💧 | Síndrome nefrótico
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "En el niño", "En el adulto", "Diabetes", "Un caso para pensar", "Tratar el nefrótico"]]
-En el síndrome nefrótico, el colador no está inflamado, pero quedó flojo y deja pasar muchísima proteína. Al perder albúmina, el líquido se sale de los vasos, y el paciente se hincha. ~ Nefrótico: el glomérulo deja escapar proteínas
-La causa depende de la edad: en el niño es casi siempre una, y en el adulto hay que biopsiar.
-== Entenderlo a fondo | ["steps", ["Se dañan los podocitos", "Pasa la albúmina", "Baja en la sangre", "El líquido va a los tejidos", "El hígado fabrica más grasa"]]
-Los podocitos son las células que cierran el filtro, con unos pies entrelazados. Si esos pies se aplastan, la albúmina se escapa. ~ Podocitos: se borran los pies
-La albúmina retiene el agua dentro de los vasos, como una esponja. Si falta, el agua se va a los párpados, las piernas y el abdomen. ~ Albúmina baja: edema
-Junto con la albúmina se pierden proteínas que evitan los coágulos. Por eso hay trombosis, sobre todo de la vena renal y en la forma membranosa. ~ Pierde antitrombina: trombosis
-Y el hígado, tratando de compensar, fabrica de todo, también colesterol. No es un problema aparte: mejora cuando mejora el riñón. ~ Hiperlipidemia: por compensación
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "En el niño", "En el adulto", "Diabetes", "Tratar el nefrótico"]]
+Ya vimos «Síndromes nefríticos». El tema que sigue es Síndrome nefrótico. ~ Medicina Interna, semana 9
+== Entenderlo a fondo | ["steps", ["Enfermedad de cambios mínimos", "Glomerulosclerosis focal y segmentaria", "Glomerulonefritis membranosa"]]
+Enfermedad de cambios mínimos: en los niños, la orina contiene predominantemente albúmina, por ello se le denomina proteinuria selectiva.
+Los pacientes que dependen de corticosteroides recaen al disminuir la dosis del fármaco.
+Glomerulosclerosis focal y segmentaria: se caracteriza por cicatrices glomerulares segmentarias que abarcan algunos glomérulos.
+Los signos clínicos se manifiestan predominantemente en forma de proteinuria.
+De modo típico, el tratamiento de la glomeruloesclerosis focal y segmentaria secundaria comprende tratar la causa básica y controlar la proteinuria.
+Glomerulonefritis membranosa: su incidencia máxima se alcanza entre los 30 y 50 años.
 == En el niño | ["cards",[["👶","70–90 % del nefrótico infantil"],["🔬","Óptica normal"],["🦶","Podocitos sin pies"],["💊","Prednisona"]]]
 Un niño hinchado con mucha proteína en la orina tiene, casi siempre, enfermedad de cambios mínimos. ~ Cambios mínimos: 70–90 % en niños
 Con el microscopio común no se ve nada. Con el electrónico, los pies de los podocitos borrados. ~ Electrónica: borramiento de podocitos
@@ -221,24 +213,21 @@ En el V I H, focal y segmentaria. ~ VIH: focal y segmentaria colapsante
 == Diabetes | ["time",[["Tipo 1","buscar albúmina desde los 5 años"],["Tipo 2","buscar al diagnóstico"],["Después","todos los años"]]]
 En la tipo dos se busca desde el primer día, porque nadie sabe cuándo empezó. ~ DM2: al diagnóstico · DM1: a los 5 años
 Tipo uno con proteinuria y sin retinopatía: buscá otra causa. ~ DM1 sin retinopatía: otra causa
-== Caso | ["caso",["🦵","Hombre de 55 años, nefrótico. De golpe dolor en el flanco y orina con sangre. Creatinina sube.","¿Qué pasó?"]]
-Nefrótico, dolor en flanco y sangre: trombosis de la vena renal. ~ Trombosis de la vena renal
-La más típica para esto es la membranosa. ~ Membranosa: la más trombogénica
-Anticoagular. Y con albúmina muy baja, a veces se previene. ~ Anticoagular; profilaxis si albúmina muy baja
-A esa edad, también buscá un cáncer. ~ Membranosa en mayores: buscar neoplasia
 == Tratar el nefrótico | ["steps",["IECA: baja la proteína","Diurético y poca sal","Estatina","Corticoide según la causa","Biopsia en el adulto"]]
 En el niño se da prednisona sin biopsia. En el adulto se biopsia primero. ~ Niño: prednisona · Adulto: biopsia
 En el niño se biopsia si no responde, o si tiene menos de un año. ~ Biopsia en niño: corticorresistente, <1 año
 
 # 🧬 | Alport, membrana fina y SHU
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Membrana basal", "Microangiopatías", "Infecciones", "Un caso para pensar", "SHU o PTT"]]
-En esta clase juntamos dos grupos. El primero son enfermedades de herencia, en las que la membrana del filtro está mal fabricada. El segundo son enfermedades donde los vasos chiquitos del riñón se llenan de coágulos. ~ Defecto del filtro o coágulos en los vasos chicos
-En el segundo grupo bajan las plaquetas y se rompen los glóbulos rojos. Es una emergencia, y hay que saber separar las dos principales.
-== Entenderlo a fondo | ["steps", ["Se daña el endotelio", "Se pegan las plaquetas", "Se forman coágulos chiquitos", "Los glóbulos rojos se rompen al pasar"]]
-En la microangiopatía, los vasos chicos tienen redes de coágulo. Los glóbulos rojos chocan con ellas y se cortan: son los esquistocitos. ~ Esquistocitos: glóbulos cortados
-Las plaquetas bajan porque se gastaron formando esos coágulos, no porque la médula no las fabrique. ~ Plaquetas bajas por consumo
-Si se afecta sobre todo el riñón, es el síndrome urémico hemolítico. Si se afecta sobre todo el cerebro y falta la enzima ADAMTS trece, es la púrpura trombótica. ~ SHU: riñón · PTT: cerebro, ADAMTS13
-El Alport es otra cosa. Está mal hecho el colágeno cuatro, que además del riñón está en el oído y en el ojo. Por eso esos tres órganos fallan juntos. ~ Alport: colágeno IV en riñón, oído y ojo
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Membrana basal", "Microangiopatías", "Infecciones", "SHU o PTT", "Una pregunta de examen"]]
+Dejamos atrás «Síndrome nefrótico» y empezamos Alport, membrana fina y SHU. ~ Medicina Interna, semana 9
+Para ubicarnos, esto dice el cursillo. Enfermedad por adelgazamiento de la membrana basal: se caracteriza por hematuria persistente o recurrente y no suele acompañarse de proteinuria, hipertensión, hipofunción renal ni enfermedad extrarrenal. ~ Lo tomaron en el examen ~ Conarem 2022
+== Entenderlo a fondo | ["steps", ["Síndrome de Alport", "Enfermedad por adelgazamiento de la membrana basal", "Microangiopatías trombóticas", "Sífilis"]]
+Síndrome de Alport: las personas con este síndrome suelen mostrar hematuria, adelgazamiento y dehiscencia de la membrana basal glomerular, proteinuria leve <1-2 g/24 h y glomerulosclerosis crónica que culmina en insuficiencia renal acompañada de sordera neurosensorial.
+Un 85% de las personas con este síndrome tiene una herencia ligada a X de las mutaciones de la cadena de colágeno alfa 5.
+Enfermedad por adelgazamiento de la membrana basal: no todos los casos son familiares pero por lo general se manifiesta durante la infancia en varios miembros de la familia y también se le conoce como hematuria familiar benigna.
+Microangiopatías trombóticas: la púrpura trombocitopénica trombótica (PTT) y el síndrome hemolítico-urémico (SUH) forman parte de una gama de microangiopatías trombóticas.
+Las dos enfermedades comparten los signos generales de la púrpura trombocitopénica idiopática como anemia hemolítica, fiebre, insuficiencia renal y alteraciones del sistema nervioso.
+Sífilis: la sífilis secundaria puede manifestar un síndrome nefrótico por glomerulonefritis membranosa como primer síntoma.
 == Membrana basal | ["scale",[["bad","Alport","hematuria + sordera + ojo; ligado a X"],["ok","Membrana delgada","solo hematuria, familiar y benigna"]]]
 Si hay sangre en la orina y además sordera, pensá en el síndrome de Alport. ~ Alport: sordera, lenticono, colágeno IV
 Hematuria sola, sin proteinuria ni hipertensión, en varios de la familia: membrana delgada. ~ Membrana fina: sin proteinuria ni hipertensión ~ Conarem 2022
@@ -247,24 +236,24 @@ Niño con diarrea con sangre que deja de orinar: síndrome hemolítico urémico.
 Adulto con síntomas neurológicos: púrpura trombótica. Se trata con plasmaféresis. ~ PTT: déficit de ADAMTS13; plasmaféresis
 == Infecciones | ["cards",[["Hepatitis B","membranosa"],["Hepatitis C","crioglobulinémica"],["Sífilis","membranosa"],["VIH","focal colapsante"]]]
 Cada infección suele dar un tipo de lesión distinto en el riñón, y eso lo preguntan. ~ Hep. B y sífilis: membranosa · Hep. C: crioglobulinas
-== Caso | ["caso",["👧","Niña de 4 años. Diarrea con sangre hace una semana; ahora pálida, con petequias y no orina. Esquistocitos.","¿Le das antibiótico?"]]
-Anemia, plaquetas bajas y riñón: la tríada del síndrome urémico hemolítico. ~ Anemia microangiopática + plaquetas bajas + IRA
-Antibiótico no, y antidiarreico tampoco: aumentan la toxina. ~ Sin antibióticos ni loperamida
-Líquidos con cuidado y diálisis si hace falta. La mayoría se recupera. ~ Sostén y diálisis
-== SHU o PTT | ["cards",[["🫘","SHU: manda el riñón"],["🧠","PTT: manda el cerebro"],["🧪","ADAMTS13 <10 %: PTT"],["⏱️","PTT: plasmaféresis ya"]]]
+== SHU o PTT | ["cards", [["🧪", "ADAMTS13 <10 %: PTT"], ["⏱️", "PTT: plasmaféresis ya"]]]
 En la púrpura trombótica cada hora cuenta. No esperes el resultado. ~ PTT: plasmaféresis sin esperar ADAMTS13
 Y no transfundas plaquetas, salvo sangrado grave. ~ Evitar plaquetas
 La coagulación está normal. Eso la separa de la coagulación intravascular. ~ TP y TTPA normales: no es CID
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2022.", "La enfermedad por adelgazamiento de la membrana basal se caracteriza por hematuria persistente o recurrente y no suele acompañarse por:"]]
+La respuesta es: Proteinuria, hipertensión arterial, hipoperfusión renal. ~ Proteinuria, hipertensión arterial, hipoperfusión renal ~ Conarem 2022
+El cursillo lo explica así. Enfermedad por adelgazamiento de la membrana basal: se caracteriza por hematuria persistente o recurrente y no suele acompañarse de proteinuria, hipertensión, hipofunción renal ni enfermedad extrarrenal.
 
 # 💊 | Nefritis intersticial
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por fármacos", "Corticoides sí o sí", "Crónicas", "Un caso para pensar", "Glomérulo o túbulo"]]
-Hasta ahora vimos enfermedades del colador. Acá el daño está en los túbulos y en el tejido que los rodea, que se llama intersticio. La mayoría de las veces la culpa es de un remedio. ~ El daño está entre los túbulos, no en el filtro
-Es importante reconocerla, porque si se suspende ese remedio a tiempo, el riñón se recupera.
-== Entenderlo a fondo | ["steps", ["Llega un remedio", "Las defensas lo confunden con un enemigo", "Inflaman el tejido entre los túbulos", "Sube la creatinina"]]
-No es una intoxicación, es una alergia dentro del riñón. Por eso no depende de la dosis, y puede aparecer semanas después de empezar el remedio. ~ Reacción inmune: no depende de la dosis
-La tríada clásica es fiebre, manchas en la piel y eosinófilos altos. Pero aparece completa en pocos pacientes, así que no la esperes. ~ Tríada completa: en la minoría
-La pista es la orina: hay leucocitos, pero el cultivo es negativo. ~ Leucocitos con cultivo negativo
-Si se suspende el remedio, la mayoría mejora. Si en unos días no mejora, el corticoide ayuda, y cuanto antes, mejor, porque la inflamación deja cicatriz. ~ Suspender; corticoide temprano si no mejora
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por fármacos", "Corticoides sí o sí", "Crónicas", "Glomérulo o túbulo"]]
+En la clase anterior vimos «Alport, membrana fina y SHU». Ahora pasamos a otro tema: Nefritis intersticial. ~ Medicina Interna, semana 9
+== Entenderlo a fondo | ["steps", ["Enfermedades tubulointersticiales del riñón", "Nefritis intersticial alérgica", "Nefropatía por litio"]]
+Enfermedades tubulointersticiales del riñón: el sedimento urinario muestra actividad, con leucocitos y cilindros celulares.
+La característica patológica predominante es la fibrosis intersticial.
+Nefritis intersticial alérgica: el cuadro típico se compone de fiebre, exantema, eosinofilia periférica e insuficiencia renal oligúrica después de 7-10 días de tratamiento con meticilina u otro betalactámico.
+El dato de insuficiencia renal aguda inexplicable por otra causa, con o sin oliguria, así como la exposición a un fármaco potencialmente nocivo casi siempre apunta al diagnóstico.
+Nefropatía por litio: la secuela renal más frecuente del uso de litio es la diabetes insípida nefrógena.
+Las personas con nefropatía por litio casi siempre permanecen asintomáticas, con proteinuria leve, pocos leucocitos urinarios y presión arterial normal.
 == Por fármacos | ["steps",["Betalactámico, 7–10 días antes","Fiebre, exantema, eosinofilia","Piuria estéril y cilindros leucocitarios","Suspender el fármaco"]]
 Tomó un antibiótico, y a la semana tiene fiebre, manchas y la creatinina alta. ~ Aguda: reacción alérgica a un fármaco ~ FCM-UNA 2024
 En la orina hay leucocitos, cilindros leucocitarios y sangre. ~ Piuria, cilindros de leucocitos, hematuria ~ Conarem Sub 2023
@@ -275,23 +264,21 @@ Hay seis situaciones en las que los corticoides se dan desde el principio. ~ Ind
 == Crónicas | ["scale",[["warn","Litio","diabetes insípida nefrógena: amilorida"],["warn","Analgésicos","riesgo de cáncer urotelial"],["warn","Reflujo","infecciones en la infancia, hipertensión"],["warn","Mieloma","cilindros de cadenas ligeras"]]]
 Toma litio y orina muchísimo: diabetes insípida nefrógena. ~ Litio: diabetes insípida nefrógena
 Anciano con falla renal sin explicación: pensá en mieloma. ~ Anciano sin causa clara: mieloma
-== Caso | ["caso",["💊","Mujer de 60 años con omeprazol hace 2 meses. Cansada, creatinina 2,8, leucocitos en orina y urocultivo negativo. Sin fiebre.","¿Puede ser el omeprazol?"]]
-Sí: hay leucocitos en la orina pero no hay bacterias. Eso se llama piuria estéril. ~ Piuria estéril: nefritis intersticial
-Los protectores gástricos son una causa muy común hoy, y casi nunca dan fiebre ni manchas. ~ IBP: causa frecuente, sin la tríada clásica
-Se suspende. Si en una semana no mejora, corticoide. ~ Suspender; sin mejoría en 1 semana: corticoide
 == Glomérulo o túbulo | ["scale",[["bad","Glomérulo","mucha proteína, sangre, presión alta"],["warn","Túbulo e intersticio","poca proteína, orina mucho, acidosis"]]]
 Si el túbulo falla, no concentra: orina mucho y de noche. ~ Tubular: poliuria, nicturia
 Pierde glucosa, fosfato y aminoácidos: síndrome de Fanconi. ~ Fanconi: glucosuria con glucemia normal
 
 # 🪨 | Cálculos renales
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "De qué son", "Estruvita", "Qué hacer", "Y 2 temas más", "Prevenir según la piedra"]]
-Un cálculo renal se forma cuando la orina está muy concentrada y sus sales se juntan en una piedra. Mientras está quieta no duele. Duele cuando baja por el uréter y lo tapa. ~ Cálculo: sales de la orina que hacen una piedra
-Vemos los tipos de piedra, qué hacer con el dolor, cuándo es una urgencia, y cómo evitar que vuelva.
-== Entenderlo a fondo | ["steps", ["Orina concentrada", "Las sales forman cristales", "Crecen y hacen una piedra", "Baja y tapa el uréter", "Dolor en oleadas"]]
-La sal y el azúcar se disuelven en el agua hasta cierto punto. Si hay poca agua, precipitan. Con la orina pasa lo mismo. Por eso, tomar agua es el mejor tratamiento para prevenir. ~ Prevención: >2 L de orina por día
-El dolor no viene de la piedra que raspa, sino del uréter que se estira cuando la orina se acumula detrás. Por eso viene en oleadas. ~ Cólico: distensión del uréter
-Los antiinflamatorios funcionan tan bien porque, además de calmar, bajan la producción de orina en ese riñón. ~ AINE: 1.ª elección en el cólico
-La combinación de fiebre y obstrucción es una emergencia. El pus queda a presión y pasa a la sangre. Hay que destapar primero, y sacar la piedra después. ~ Fiebre + obstrucción: drenar ya
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "De qué son", "Estruvita", "Qué hacer", "Y 2 temas más", "Una pregunta de examen"]]
+Ya vimos «Nefritis intersticial». El tema que sigue es Cálculos renales. ~ Medicina Interna, semana 9
+Para ubicarnos, esto dice el cursillo. Cálculos de estruvita: también conocidos como cálculos por infección o cálculos de triple fosfato, se forman sólo cuando ocurre infección de las vías urinarias altas con bacterias productoras de ureasa, como Proteus mirabilis, Klebsiella pneumoniae o bacterias del género Providencia. ~ Lo tomaron en el examen ~ Conarem sub 2025
+== Entenderlo a fondo | ["steps", ["Nefrolitiasis", "Diagnóstico y tratamiento", "Cálculos de estruvita"]]
+Nefrolitiasis: los más comunes son los cálculos de oxalato de calcio (75%), fosfato de calcio (15%), ácido úrico (8%), estruvita (1 %) y cisteína (<1 %). ~ Lo tomaron en el examen ~ Conarem 2022 y 2023
+En el caso específico del ácido úrico, los principales factores de riesgo son un pH urinario persistentemente bajo (≤5.5), que reduce la solubilidad de los cristales, y una excreción elevada de ácido úrico en la orina. ~ Lo tomaron en el examen ~ Conarem sub 2023
+Nefrolitiasis. Diagnóstico y tratamiento: se confirma con estudios de imagen, de preferencia TC, que tiene elevada sensibilidad, permite la visualización de cálculos de ácido úrico (radiolúcidos) y no requiere el uso de medio de contraste.
+La mayor parte de los cálculos ureterales no son detectables por ecografía.
+Cálculos de estruvita: la ureasa producida por estas bacterias causa hidrólisis de la urea y elevación del pH urinario a cifras suprafisiológicas (>8.0).
+Éstos cálculos pueden crecer con rapidez y ocupar la pelvis renal (cálculos coraliformes).
 == De qué son | ["bars",[["Oxalato de calcio",75,"75 %"],["Fosfato de calcio",15,"15 %"],["Ácido úrico",8,"8 %"],["Estruvita",2,"1 %"],["Cistina",1,"<1 %"]]]
 Hombre joven, cólico y elimina piedritas: oxalato de calcio. ~ Oxalato de calcio: 75 % ~ Conarem 2022 y 2023
 El de ácido úrico se forma con orina ácida: pH de cinco coma cinco o menos. ~ Ácido úrico: pH ≤5,5 ~ Conarem Sub 2023
@@ -299,17 +286,15 @@ El de ácido úrico se forma con orina ácida: pH de cinco coma cinco o menos. ~
 La estruvita es la piedra de la infección. ~ Bacterias con ureasa: Proteus, Klebsiella ~ Conarem Sub 2025
 == Qué hacer | ["kidney","stone"]
 El diagnóstico se confirma con una tomografía sin contraste, que muestra casi todas las piedras. ~ TC sin contraste
-Si mide menos de seis milímetros, suele salir solo. ~ >6 mm: difícil que pase solo
 Obstrucción más infección es urgencia: hay que drenar ya. ~ Obstrucción + infección: drenaje inmediato
 Y para que no vuelva, orinar dos litros por día. ~ Prevención: ≥2 L de orina al día
 == Por dónde duele | ["steps",["Riñón y uréter alto: flanco","Uréter medio: abdomen","Uréter bajo: ingle y testículo o labio","Unión con la vejiga: urgencia y ardor"]]
 El dolor baja junto con la piedra. ~ El dolor migra con el cálculo
-Y el paciente no se queda quieto. En la peritonitis, en cambio, ni se mueve. ~ Cólico: inquieto · Peritonitis: inmóvil
-== Caso | ["caso",["🌡️","Cólico renal con fiebre de 39 y presión 90/60. TC: cálculo de 8 mm en el uréter.","¿Analgesia y a casa?"]]
-De ninguna manera. Fiebre más obstrucción es pus a presión. ~ Obstrucción + fiebre: urgencia
-Antibiótico y drenar con catéter o nefrostomía. La piedra se saca después. ~ Drenar primero, cálculo después
-Si estuviera sin fiebre y midiera cuatro milímetros: antiinflamatorio, tamsulosina y esperar. ~ <6 mm sin infección: AINE ± tamsulosina
 == Prevenir según la piedra | ["scale",[["ok","Todas","2 litros de orina, menos sal y carne"],["warn","Oxalato","calcio normal en la dieta, tiazida"],["warn","Ácido úrico","citrato de potasio, alopurinol"],["warn","Estruvita","sacarla toda + antibiótico"]]]
 No hay que sacar el calcio de la comida: el calcio atrapa el oxalato en el intestino. ~ No restringir el calcio de la dieta
 El ácido úrico se disuelve si alcalinizás la orina. ~ Ácido úrico: alcalinizar, se disuelve
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "En la nefrolitiasis, al hablar de tipos específicos de cálculos, el formado solo cuando ocurre infección de las vías urinarias altas con bacterias productoras de ureasa, es de:"]]
+La respuesta es: Estruvita. ~ Estruvita ~ Cursillo de Apo
+El cursillo lo explica así. Cálculos de estruvita: también conocidos como cálculos por infección o cálculos de triple fosfato, se forman sólo cuando ocurre infección de las vías urinarias altas con bacterias productoras de ureasa, como Proteus mirabilis, Klebsiella pneumoniae o bacterias del género Providencia.
 Con esto cerramos la semana nueve. ¡Tomate un vaso de agua, doc!
+

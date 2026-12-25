@@ -20,14 +20,16 @@ En los prematuros, el problema más común es que el ductus no se cierre. ~ Prem
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🌬️ | Asma en el niño
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Qué sibila y qué es asma", "Cuánto tiene", "Tratar", "La crisis", "Un caso para pensar"]]
-El asma es la enfermedad crónica más común de la infancia. Los bronquios están inflamados y se cierran con facilidad, por un resfrío, el ejercicio o el polvo. ~ Asma en el niño: silba una y otra vez
-Lo difícil es que muchos niños chicos silban con los virus y no son asmáticos. Vemos cómo separarlos, cómo se trata todos los días, y qué hacer en la crisis.
-== Entenderlo a fondo | ["steps", ["Virus o alérgeno", "Se inflama el bronquio", "Se aprieta el músculo", "El aire queda atrapado", "Silba y se cansa"]]
-Los bronquios de un niño son muy finitos. Un milímetro de hinchazón, que en un adulto no se nota, en él reduce el paso a la mitad. ~ Vía aérea chica: se obstruye fácil
-Hace pensar en asma que silbe también sin estar resfriado, que tenga eccema, o que la mamá o el papá sean asmáticos. ~ Pistas: silba sin virus, atopia, padres asmáticos
-La aerocámara no es un accesorio. Sin ella, la mayor parte del remedio queda en la garganta y no llega al pulmón. ~ Sin aerocámara: queda en la garganta
-En la crisis, el silencio asusta más que el silbido. Si no se escucha nada, es que no está entrando aire. ~ Tórax silente: gravedad extrema
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Qué sibila y qué es asma", "Cuánto tiene", "Tratar", "La crisis", "Una pregunta de examen"]]
+Empezamos la semana con este tema: Asma en el niño. Primero te cuento de qué se trata, y después vamos paso a paso. ~ Pediatría, semana 18
+Para ubicarnos, esto dice el cursillo. Asma: es una enfermedad inflamatoria crónica de las vías respiratorias que da lugar a una obstrucción episódica del flujo de aire.
+== Entenderlo a fondo | ["steps", ["Manifestaciones clínicas", "Clasificación de la gravedad del asma : Asma intermitente", "Tratamiento", "Exacerbaciones"]]
+Asma. Manifestaciones clínicas: la tos seca y las sibilancias espiratorias intermitentes son los síntomas crónicos más comunes. ~ Lo tomaron en el examen ~ FCM-UNA 2021, Conarem Sub 2026
+Los síntomas diurnos, ligados a actividades físicas o al juego, lo refieren con mayor frecuencia los niños.
+Asma. Clasificación de la gravedad del asma : Asma intermitente: asma persistente moderada: síntomas diurnos diarios, β2-Agonista de acción corta para los síntomas diarios, alguna limitación en la actividad normal, FEV1 60-80% del predicho.
+Asma. Tratamiento: el primer escalón de tratamiento del asma intermitente consiste simplemente en el uso de un β-Agonista de acción corta (SABA) cuando es necesario para los síntomas y el pretratamiento del broncoespasmo inducido por el ejercicio.
+El tratamiento con corticoides mejora la función pulmonar, disminuye los síntomas del asma, la hiperreactividad bronquial, y el uso de medicamentos de rescate reduce las visitas a urgencia y el uso de prednisona para las exacerbaciones.
+Exacerbaciones: las complicaciones que pueden aparecer durante una exacerbación grave son las atelectasias y fugas de aire en el tórax.
 == Qué sibila y qué es asma | ["scale",[["warn","Con cada resfrío y nada más","sibilante transitorio"],["bad","También sin resfrío, eccema, mamá asmática","asma"]]]
 No todo niño que silba es asmático. ~ Sibilancias ≠ asma
 Los predictores: padre asmático, eccema, sensibilización, y silbar sin resfrío. ~ Predice asma: padres, atopia, sibilancias sin resfrío
@@ -38,26 +40,26 @@ Contá los días por semana con síntomas. ~ Clasificar por días con síntomas
 Si tiene síntomas a diario y algo de limitación, es persistente moderada. ~ Diario: persistente moderada ~ Conarem 2018
 == Tratar | ["steps",["Rescate: salbutamol","Persistente: corticoide inhalado","No alcanza: subir o sumar LABA","Grave y alérgico: omalizumab","Siempre con aerocámara"]]
 Toda asma persistente lleva un corticoide inhalado todos los días. ~ Persistente: CI, el más eficaz
-Antes de subir, revisá la técnica, si lo usa y si alguien fuma en casa. ~ Técnica, adherencia, humo
 El corticoide inhalado quita como un centímetro de talla. El asma mal controlada quita más. ~ CI: ≈1 cm de talla final
-== La crisis | ["scale",[["warn","Moderada","habla en frases, SpO₂ 90–95"],["bad","Grave","palabras, usa músculos, <90"],["bad","Tórax silencioso","casi no entra aire: por parar"]]]
+== La crisis | ["scale", [["bad", "Grave", "palabras, usa músculos, <90"], ["bad", "Tórax silencioso", "casi no entra aire: por parar"]]]
 Salbutamol cada veinte minutos en la primera hora, oxígeno y corticoide. ~ Salbutamol c/20 min + O₂ + prednisolona
 Si no silba más pero está peor, no mejoró: no entra aire. ~ Tórax silente: paro inminente
 Sulfato de magnesio en la que no cede. ~ Refractaria: magnesio IV
-== Caso | ["caso",["🫁","Niño de 7 años en crisis hace 6 horas. Estaba en 60 respiraciones, ahora 24. Somnoliento, PaCO₂ 48.","¿Está mejorando?"]]
-Es al revés: en una crisis, un dióxido de carbono normal quiere decir que se está cansando. ~ Agotamiento respiratorio
-En una crisis, el dióxido de carbono tiene que estar bajo. Normal o alto es alarma. ~ PaCO₂ normal o alta en crisis: grave
-Terapia intensiva: magnesio, adrenalina o salbutamol en vena, y preparar el tubo. ~ UTI + magnesio + ventilación
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "Paciente de 8 años con síntomas diurnos diarios, requerimiento de B2 agonista de acción corta diario, con limitación en su actividad normal y que precisa corticoides sistémicos por exacerbaciones severas más de 2 veces por año. Clasifique el asma:"]]
+La respuesta es: Persistente moderado. ~ Persistente moderado ~ Cursillo de Apo
+El cursillo lo explica así. Asma persistente moderada: síntomas diurnos diarios, β2-Agonista de acción corta para los síntomas diarios, alguna limitación en la actividad normal, FEV1 60-80% del predicho.
 
 # 🤕 | Cefalea
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Migraña o tensional", "Las alarmas", "Cushing", "Un caso para pensar"]]
-El dolor de cabeza es muy común en los niños, y casi siempre es migraña o tensión. Pero unas pocas veces es un tumor o una infección, y no se puede pasar por alto. ~ Dolor de cabeza: ¿benigno o alarma?
-Vemos cómo es cada dolor benigno en el niño, que es distinto al del adulto, y qué señales obligan a pedir una imagen.
-== Entenderlo a fondo | ["steps", ["Dolor de cabeza", "¿Cómo es entre los ataques?", "Sano: migraña", "Empeora cada semana: imagen", "Examen normal: tranquilizar"]]
-En el niño, la migraña dura menos que en el adulto, y suele doler de los dos lados. Se va a un cuarto oscuro, vomita, duerme, y se despierta bien. ~ Migraña infantil: bilateral, más corta
-El dolor que despierta de noche o aparece al levantarse, con vómitos, es distinto. Acostado, sube la presión dentro del cráneo. ~ Al despertar + vómitos: hipertensión intracraneal
-El dato más útil es el examen neurológico con el fondo de ojo. Si es normal, un tumor es muy poco probable. ~ Examen neurológico + fondo de ojo
-Tomar calmantes más de dos o tres veces por semana causa, por sí mismo, dolor de cabeza todos los días. ~ Abuso de analgésicos: cefalea de rebote
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Migraña o tensional", "Las alarmas", "Cushing", "Una pregunta de examen"]]
+Dejamos atrás «Asma en el niño» y empezamos Cefalea. ~ Pediatría, semana 18
+Para ubicarnos, esto dice el cursillo. Cefaleas: La cefalea es un síntoma frecuente en niños y adolescentes.
+== Entenderlo a fondo | ["steps", ["Cefaleas", "Migraña", "Tratamiento"]]
+Cefaleas: puede presentarse como una entidad primaria o ser la manifestación de una enfermedad subyacente (cefalea secundaria).
+Las cefaleas primarias se caracterizan por episodios recurrentes, intermitentes y sin una causa estructural identificable; las más comunes en la infancia son la migraña y la cefalea tensional. ~ Las más comunes en la infancia son la migraña y la cefalea tensional
+Migraña: es el tipo más frecuente de cefalea recurrente que preocupa a los progenitores y a los médicos.
+Cuando la cefalea está presente los vómitos plantean la preocupación de una cefalea secundaria, particularmente en relación con el aumento de presión intracraneal.
+Cefaleas. Tratamiento: la mayoría de las migrañas en los niños responderá a la dosis apropiada de AINEs cuando se administra al inicio del ataque de cefalea.
+Cuando la cefalea es frecuente (más de un episodio por semana) o si hay más de una cefalea incapacitante al mes, puede estar justificado el tratamiento preventivo o profiláctico.
 == Migraña o tensional | ["scale",[["warn","Migraña","late, los dos lados en el niño, náusea, 2 h; familia"],["ok","Tensional","aprieta, no impide jugar"]]]
 En el niño la migraña es más corta y bilateral, en la frente. ~ Migraña infantil: breve y bifrontal
 Se calma durmiendo, y casi siempre la mamá la tiene. ~ Mejora con el sueño; 90 % antecedente familiar
@@ -69,22 +71,20 @@ Si lo despierta o vomita a la mañana, también. ~ Despierta, vómito matinal: R
 El estudio es la resonancia. En urgencia, tomografía. ~ Elección: RM
 == Cushing | ["cards",[["⬆️","Presión"],["⬇️","Pulso"],["🌬️","Respira raro"]]]
 Presión alta, pulso lento y respiración irregular: el cerebro no tiene lugar. ~ Tríada de Cushing: hipertensión endocraneana ~ Conarem 2026
-Cabecera a treinta grados, manitol o salino hipertónico, y neurocirugía. ~ 30°, manitol o salino 3 %, tomografía
-== Caso | ["caso",["👀","Chica de 15 años con sobrepeso, toma isotretinoína. Cefalea diaria, ve borroso, papilas hinchadas. Resonancia normal.","¿Qué es?"]]
-Papila hinchada con resonancia normal: hipertensión intracraneal idiopática. ~ Pseudotumor cerebri
-Los factores que la disparan son la obesidad, la vitamina A y las tetraciclinas. ~ Obesidad, vitamina A, tetraciclinas
-Punción: presión alta, líquido normal. Acetazolamida, y bajar de peso. ~ PL >25–28 cmH₂O; acetazolamida
-El riesgo es que se quede sin visión. ~ Riesgo: ceguera
+== Pregunta de examen | ["caso", ["📝", "En un niño de 12 años que consulta por cefaleas frecuentes,", "¿cuál es el dato clave que justificaría estudios adicionales?"]]
+La respuesta es: Examen neurológico anormal. ~ Examen neurológico anormal ~ Conarem 2020
+El cursillo lo explica así. La presencia de hallazgos anormales en el examen neurológico o de otros signos de alarma obliga a descartar una cefalea secundaria.
 
 # 🔥 | Convulsión febril
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Simple o compleja", "Qué se hace", "Qué le decís a la mamá", "Un caso para pensar"]]
-Una convulsión febril es la que le da a un niño chico y sano cuando tiene fiebre, sin que haya infección en el cerebro. Asusta mucho a los padres, pero casi siempre es benigna. ~ Convulsión febril: por la fiebre, no por el cerebro
-Vemos cuándo es simple y cuándo es compleja, a quién se le hace una punción lumbar, y qué se le explica a la familia.
-== Entenderlo a fondo | ["steps", ["Fiebre que sube rápido", "Cerebro inmaduro", "Descarga", "Minutos y termina", "Queda bien"]]
-No depende de cuánta fiebre tiene, sino de qué tan sensible es el cerebro a esa edad. Por eso pasa entre los seis meses y los cinco años, y en familias. ~ 6 meses a 5 años; antecedente familiar
-Bajar la fiebre lo hace sentir mejor, pero no evita la convulsión. Hay que decírselo a los padres, para que no se culpen. ~ Antitérmicos: no la previenen
-Lo único que hay que descartar es una meningitis. Si el niño se recupera, juega y no tiene rigidez de nuca, no hace falta una punción. ~ Recupera bien: sin punción de rutina
-Uno de cada tres va a tener otra. Aun así, el riesgo de epilepsia es apenas mayor que el de cualquier niño. ~ Recurrencia: ≈30 %; epilepsia: 1–2 %
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Simple o compleja", "Qué se hace", "Qué le decís a la mamá", "Una pregunta de examen"]]
+En la clase anterior vimos «Cefalea». Ahora pasamos a otro tema: Convulsión febril. ~ Pediatría, semana 18
+Para ubicarnos, esto dice el cursillo. Crisis febriles: una crisis febril simple es un episodio primario generalizado, tónico-clónico, asociado a fiebre, con una duración máxima de 15 minutos y que no recidiva en un periodo de 24 h. ~ Lo tomaron en el examen ~ Conarem 2024
+== Entenderlo a fondo | ["steps", ["Cefaleas", "Crisis febriles"]]
+Cefaleas: la presencia de hallazgos anormales en el examen neurológico o de otros signos de alarma obliga a descartar una cefalea secundaria.
+Crisis febriles: son aquellas que se producen entre los 6 y 60 meses de edad, con una temperatura de 38ºC o más, que no se deben a infección del SNC o a ningún desequilibrio metabólico, sin antecedentes de crisis afebriles previas. ~ Lo tomaron en el examen ~ Conarem 2018
+Una crisis febril compleja dura más de 15 minutos y/o es focal y/o se repite en un periodo de 24 h.
+El síndrome de Dravet es el cuadro más grave del espectro de las epilepsias asociadas a crisis febriles, suelen estar inducidas por la fiebre, pero son más prolongadas, frecuentes y focales.
+Se debe asesorar a los progenitores sobre los riesgos relativos de la recidiva de las crisis febriles y de la epilepsia, así como informarlos de cómo controlar una crisis aguda y ofrecerles apoyo emocional. ~ Lo tomaron en el examen ~ Conarem 2025
 == Simple o compleja | ["scale",[["ok","Simple","menos de 15 min, todo el cuerpo, una en 24 h"],["warn","Compleja","más de 15, un lado, o se repite"]]]
 Entre seis meses y cinco años. Fuera de esa edad, no es febril. ~ 6–60 meses ~ Conarem 2018
 Simple: menos de quince minutos, generalizada y única. ~ Simple: <15 min ~ Conarem 2024
@@ -96,46 +96,41 @@ Los antitérmicos dan confort, pero no previenen otra crisis. ~ Antitérmicos: n
 == Qué le decís a la mamá | ["cards",[["1 de 3","repite"],["1–2 %","tendrá epilepsia"],["🛏️","De costado, nada en la boca"],["⏱️","Más de 5 min: ambulancia"]]]
 Una de cada tres se repite. No daña el cerebro. ~ Recurre ≈30 %; no deja secuelas
 De costado, sin meterle nada en la boca, y mirar el reloj. ~ Lateral, no introducir objetos
-== Caso | ["caso",["🌡️","Bebé de 4 meses con fiebre de 39 y una convulsión de 3 minutos. Ahora parece bien.","¿Febril simple?"]]
-Tiene cuatro meses: está fuera de la edad. ~ <6 meses: no es febril simple
-A esa edad la meningitis no avisa con rigidez. Punción lumbar. ~ <6 meses: punción lumbar siempre
-Y se le da antibiótico hasta tener el resultado de los cultivos. ~ Antibiótico empírico
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Tercer Turbo Conarem.", "Es un episodio generalizado, por lo general tónicoclónico, asociado a fiebre, con una duración máxima de 15 minutos y que no recidiva en un periodo de 24 horas:"]]
+La respuesta es: Crisis febril simple. ~ Crisis febril simple ~ Tercer Turbo Conarem
+El cursillo lo explica así. Una crisis febril simple es un episodio primario generalizado, tónico-clónico, asociado a fiebre, con una duración máxima de 15 minutos y que no recidiva en un periodo de 24 h.
 
 # ⚡ | Epilepsia y estado epiléptico
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los síndromes", "El reloj del estado", "Un caso para pensar"]]
-La epilepsia es la tendencia del cerebro a tener convulsiones sin que nada las provoque, como la fiebre. En los niños hay síndromes con edad, tipo de crisis y tratamiento propios. ~ Epilepsia: convulsiones que se repiten sin causa
-Vemos los que más toman, y después el estado epiléptico, que es una convulsión que no para, y donde los minutos cuentan.
-== Entenderlo a fondo | ["steps", ["Neuronas que se disparan juntas", "Se contagian entre sí", "Crisis", "Si no para: se agotan", "Daño"]]
-Un remedio para la epilepsia funciona como un freno para las neuronas. Se elige según el tipo de crisis, porque uno equivocado puede empeorarla. ~ El fármaco depende del tipo de crisis
-En la ausencia, el niño se queda en blanco unos segundos, muchas veces por día. Parece distraído, y le va mal en la escuela. Haciéndolo respirar hondo y rápido se la podés provocar. ~ Ausencia: se provoca con hiperventilación
-Los espasmos del bebé son una urgencia, aunque parezcan sustos. Cuanto antes se los trata, menos daño queda. ~ Espasmos infantiles: tratar ya
-Después de cinco minutos, una convulsión difícilmente pare sola. Por eso, a los cinco minutos ya se da el remedio. ~ ≥5 min: tratar como estado
-== Los síndromes | ["scale",[["ok","Ausencias","5–8 años, segundos, mirada fija; etosuximida"],["bad","West","bebé, espasmos; ACTH o vigabatrina"],["bad","Lennox","varias crisis, retraso"],["warn","Janz","adolescente, sacudidas a la mañana; valproato"]]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los síndromes", "El reloj del estado"]]
+Ya vimos «Convulsión febril». El tema que sigue es Epilepsia y estado epiléptico. ~ Pediatría, semana 18
+Para ubicarnos, esto dice el cursillo. Epilepsias generalizadas benignas: la epilepsia mioclónica benigna de la lactancia consiste en la aparición de crisis mioclónicas y de otro tipo durante el primer año de la vida, con descargas generalizadas de punta y onda lenta de 3 Hz.
+== Entenderlo a fondo | ["steps", ["Epilepsias generalizadas benignas", "Estado epiléptico (EE)", "Tratamiento"]]
+Epilepsias generalizadas benignas: la epilepsia con crisis de ausencia (petit-mal) suele comenzar en la fase media de la infancia y la mayoría de los pacientes la supera antes de la edad adulta.
+El rango de edad de aparición es de 3 meses a 3 años y la edad de remisión es de 3 a 5 años. ~ Lo tomaron en el examen ~ Conarem 2022
+Estado epiléptico (EE): es una urgencia médica que requiere tratamiento precoz. ~ Lo tomaron en el examen ~ FCM-UNA 2026
+La ILAE define dos tiempos: T1, momento en que debe iniciarse el tratamiento, y T2, cuando aumenta el riesgo de daño neuronal y secuelas permanentes.
+Convulsiones. Tratamiento: los fármacos de primera elección para las crisis y epilepsias focales son la oxcarbazepina y el levetiracetam, para las crisis de ausencia es la etosuximida, para la epilepsia mioclónica juvenil es el valproato.
+== Los síndromes | ["scale", [["ok", "Ausencias", "5–8 años, segundos, mirada fija; etosuximida"], ["bad", "Lennox", "varias crisis, retraso"], ["warn", "Janz", "adolescente, sacudidas a la mañana; valproato"]]]
 Se queda colgado unos segundos, muchas veces por día: ausencias. ~ Ausencias: 3 Hz, etosuximida
 Si lo hacés soplar fuerte, aparece en el consultorio. ~ Se provoca con hiperventilación
 Mioclónica benigna del lactante: puede irse entre los tres y cinco años. ~ Remite a los 3–5 años ~ Conarem 2022
-Bebé que se dobla en salvas al despertar: West. Es urgente. ~ West: espasmos + hipsarritmia
 == El reloj del estado | ["time",[["0–5 min","aire, costado, glucemia"],["5 min","midazolam o diazepam"],["10 min","repetir la dosis"],["20 min","fenitoína, levetiracetam o valproato"],["40 min","anestesia"]]]
 Más de cinco minutos ya no va a parar sola. ~ Estado: >5 min ~ FCM-UNA 2026
 Benzodiacepina. Si no hay vena, midazolam en la nariz o el músculo. ~ Sin vía: midazolam IN o IM
 En todo niño que convulsiona hay que medir la glucosa. ~ Medir glucosa
 Cuarenta y cinco minutos sin despertar entre crisis: estado convulsivo. ~ Estado convulsivo ~ Conarem 2022
 Lo primero siempre es la evaluación rápida y ordenada: aire, respiración, circulación. ~ ABC sistemático ~ Conarem 2025
-== Caso | ["caso",["🧒","Niño de 6 años. La maestra dice que se distrae: se queda fijo 10 segundos, parpadea, y sigue. 20 veces por día.","¿Déficit de atención?"]]
-El distraído vuelve si lo tocás. Éste no. ~ No responde al estímulo: ausencia
-Lo hacés soplar tres minutos, y aparece. ~ Hiperventilación: la reproduce
-Electro con punta onda de tres por segundo, y etosuximida. ~ Punta-onda 3 Hz → etosuximida
-La carbamazepina no se usa, porque empeora las crisis de ausencia. ~ Carbamazepina: empeora ausencias
 
 # 🐢 | Hipotiroidismo
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Congénito", "Adquirido", "Un caso para pensar"]]
-La hormona de la tiroides es indispensable para que se forme el cerebro del bebé. Si falta al nacer y no se la da enseguida, queda un retraso que ya no se recupera. ~ Hormona tiroidea: necesaria para el cerebro
-Por eso se busca en todos los recién nacidos con el test del piecito. Después vemos la forma que aparece en el niño más grande.
-== Entenderlo a fondo | ["steps", ["Falta hormona tiroidea", "El cerebro no madura", "El niño parece normal al nacer", "Semanas después se nota", "Ya hay daño"]]
-El recién nacido parece sano porque la hormona de la madre lo protegió dentro de la panza. Por eso no se puede esperar a verlo enfermo. ~ Al nacer parece normal
-Los signos aparecen tarde: ictericia que no se va, estreñimiento, lengua grande, hernia en el ombligo, mucho sueño. ~ Signos tardíos
-Si se empieza la levotiroxina en las primeras dos semanas, el desarrollo es normal. Cada mes de demora le cuesta inteligencia. ~ Tratar antes de los 14 días
-La pastilla se machaca y se da con un poco de leche materna o agua. No se mezcla con soja, hierro ni calcio, porque no se absorbe. ~ No con soja, hierro ni calcio
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Congénito", "Adquirido"]]
+Dejamos atrás «Epilepsia y estado epiléptico» y empezamos Hipotiroidismo. ~ Pediatría, semana 18
+Para ubicarnos, esto dice el cursillo. Hipotiroidismo: es la consecuencia de una producción deficiente de la hormona tiroidea, ya sea por un defecto propio de la glándula (primario) o como resultado de una deficiente estimulación por parte de la TSH (central o secundario).
+== Entenderlo a fondo | ["steps", ["Hipotiroidismo congénito", "Manifestaciones clínicas"]]
+Hipotiroidismo congénito: la mayoría de los casos se deben a la formación anómala de la glándula tiroidea (disgenesia tiroidea) y una minoría se deben a errores innatos de la síntesis de hormona tiroidea (dishormonogénesis). ~ Lo tomaron en el examen ~ Conarem 2019
+La mayoría de los niños con hipotiroidismo se detecta en programas de cribado neonatal.
+Varios defectos de la biosíntesis de la hormona tiroidea pueden producir hipotiroidismo congénito y casi siempre existe bocio.
+El hipotiroidismo causado por disgenesia tiroidea es más frecuente en niñas que en niños.
+Hipotiroidismo. Manifestaciones clínicas: la mayoría de los lactantes con hipotiroidismo congénito están asintomáticos al nacer, incluso cuando existe una agenesia completa de la glándula.
 == Congénito | ["cards",[["🟡","Amarillo que no se va"],["👅","Lengua grande"],["🎈","Hernia umbilical"],["💤","Dormilón, estreñido"],["🔘","Fontanela posterior abierta"]]]
 Nace casi normal, porque la hormona de la mamá lo cubre. ~ Asintomático al nacer
 Por eso se busca en todos con la prueba del talón. ~ Tamizaje neonatal
@@ -146,76 +141,60 @@ A los dos años el cerebro ya tiene el ochenta por ciento del tamaño adulto. ~ 
 Lo primero es que deja de crecer. ~ 1.er signo: frena el crecimiento
 La causa más común es Hashimoto, que tiene anticuerpos anti peroxidasa. ~ Anti-TPO +
 Down, Turner y diabetes tipo uno: controlar la tiroides cada año. ~ Tamizar: Down, Turner, DM1
-== Caso | ["caso",["👶","Resultado del talón a los 8 días: TSH 92. El bebé come y se ve bien.","¿Repetís y esperás?"]]
-No esperes. Sacás sangre de vena para confirmar, y empezás el mismo día. ~ TSH muy alta: tratar sin esperar
-Levotiroxina, diez a quince microgramos por kilo. ~ 10–15 µg/kg/día
-Triturada con un poquito de agua, lejos de la soja y del hierro. ~ No mezclar con soja, hierro ni calcio
-Cada semana que pasa se pierde inteligencia. ~ Retraso: pérdida de CI
 
 # 🍬 | Diabetes
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Tipo 1 y tipo 2", "Cetoacidosis", "Lo temido", "Todos los días", "Un caso para pensar"]]
-La insulina es la llave que deja entrar el azúcar a las células. En la diabetes tipo uno, el cuerpo dejó de fabricarla. En la tipo dos la fabrica, pero no le hace efecto. ~ Tipo 1: falta insulina · Tipo 2: no funciona
-En el niño predomina la tipo uno, y muchas veces se descubre por una cetoacidosis. Vemos cómo se trata esa urgencia, y la complicación que más se teme.
-== Entenderlo a fondo | ["steps", ["Falta insulina", "El azúcar no entra", "Orina mucho", "Quema grasa", "Se junta ácido"]]
-La célula tiene hambre en medio de la abundancia. Hay azúcar en la sangre, pero no puede entrar, y el cuerpo empieza a quemar grasa. ~ Sin insulina: quema grasa, cetonas
-Esas cetonas son ácidas. El niño respira hondo y rápido para compensar, y muchas veces lo tratan como si fuera una neumonía o un dolor de panza. ~ Se confunde con neumonía o abdomen agudo
-Primero se le da líquido durante una hora, y recién después la insulina. Si la das al principio, baja todo de golpe, y aumenta el riesgo de edema cerebral. ~ Insulina: después de la primera hora de líquidos
-Si durante el tratamiento le duele la cabeza, se pone irritable o le baja el pulso, se le está hinchando el cerebro. Manitol en ese momento. ~ Cefalea o bradicardia: manitol o salina 3 %
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Tipo 1 y tipo 2", "Cetoacidosis", "Lo temido", "Todos los días", "Una pregunta de examen"]]
+En la clase anterior vimos «Hipotiroidismo». Ahora pasamos a otro tema: Diabetes. ~ Pediatría, semana 18
+Para ubicarnos, esto dice el cursillo. Diabetes mellitus (DM): es una enfermedad metabólica frecuente y crónica cuya característica esencial es la hiperglucemia.
+== Entenderlo a fondo | ["steps", ["Diagnóstico", "Tratamiento de la CAD", "Tratamiento de la diabetes"]]
+Diabetes mellitus (DM). Diagnóstico: una glucemia posprandial >200 mg/dl con síntomas típicos es diagnóstica, con o sin cetonuria.
+Una HbA1c basal permite confirmar el diagnóstico y estimar la duración de la hiperglucemia.
+Diabetes mellitus (DM). Tratamiento de la CAD: las manifestaciones bioquímicas cardinales son elevación de las cetonas en sangre y orina, aumento de la brecha aniónica, disminución del bicarbonato sérico y del pH y aumento de la osmolalidad sérica efectiva.
+El tratamiento con bicarbonato puede aumentar el riesgo de hipopotasemia y de edema cerebral, por lo que sólo debe considerarse en situaciones de acidosis grave que no responda al tratamiento habitual de la CAD.
+Diabetes mellitus (DM). Tratamiento de la diabetes: el fenómeno del alba se da cuando existe aumento de la glucemia en las primeras horas de la mañana, antes del desayuno, y se debe principalmente a la secreción nocturna de hormona de crecimiento y aumento del aclaramiento de insulina, suele ser recurrente.
+En ocasiones, la elevación de la glucosa por la mañana se debe al fenómeno de Somogyi, que es un teórico rebote por hipoglucemia a última hora de la noche o primera hora de la mañana, atribuida a una respuesta contrarreguladora exagerada.
 == Tipo 1 y tipo 2 | ["scale",[["bad","Tipo 1","autoinmune, flaco, cetosis, insulina"],["warn","Tipo 2","obeso, cuello oscuro, familia, metformina"]]]
 En la uno falta insulina. La resistencia es de la dos. ~ Resistencia: DM2, no DM1 ~ Conarem 2020
 Más de doscientos con síntomas ya es diagnóstico. ~ >200 mg/dl + síntomas
-El nene que vuelve a mojar la cama: pedile glucemia. ~ Enuresis nueva: glucemia
-== Cetoacidosis | ["steps",["Líquidos: 10–20 ml/kg","Una hora después: insulina 0,1 U/kg/h, sin bolo","Potasio cuando orina","Glucosa al suero al bajar de 250–300","Bicarbonato: casi nunca"]]
+== Cetoacidosis | ["steps", ["Líquidos: 10–20 ml/kg", "Una hora después: insulina 0,1 U/kg/h, sin bolo", "Potasio cuando orina", "Bicarbonato: casi nunca"]]
 Dolor de panza, vómitos, seco, y sigue orinando: cetoacidosis. ~ Seco pero con poliuria: CAD ~ Conarem 2021
-Primero agua. La insulina, una hora después, y sin bolo. ~ Insulina: 0,05–0,1 U/kg/h, sin bolo
 Potasio casi desde el principio, porque se desploma. ~ Reponer potasio
 == Lo temido | ["cards",[["🤕","Cefalea"],["🐌","Pulso lento"],["😴","Se duerme"],["💧","Se orina"],["🧂","Manitol o salino 3 %"]]]
 Venía mejorando y a las horas le duele la cabeza y se duerme: edema cerebral. ~ 4–12 h: edema cerebral ~ Conarem 2025
-Es edema cerebral. Se da manitol enseguida, sin esperar la tomografía. ~ Manitol 0,5–1 g/kg inmediato
 == Todos los días | ["scale",[["ok","Basal + bolo","una lenta y una rápida por comida"],["warn","Alba","sube a la madrugada por hormonas"],["warn","Somogyi","rebote de una hipoglucemia"]]]
 Amanece alto. ¿Alba o Somogyi? Medí a las tres de la mañana. ~ Glucemia a las 3 a. m.: baja en Somogyi
-Hipoglucemia: quince gramos de azúcar, esperar quince minutos. Si está inconsciente, glucagón. ~ 15 g y 15 min; inconsciente: glucagón
-== Caso | ["caso",["🥤","Niña de 9 años: 3 semanas de sed, bajó 5 kilos. Vómitos, respira profundo. Glucemia 510, pH 7,08, K 4,2.","¿Bicarbonato?"]]
-No. Aumenta el riesgo de edema cerebral. ~ Bicarbonato: ↑ edema cerebral
-P H menor a siete diez: cetoacidosis grave. Terapia intensiva. ~ pH <7,1: grave
-El potasio parece normal, pero le falta. Hay que ponerlo en el suero. ~ K normal = déficit corporal
-El azúcar baja en horas. Lo que tarda es la acidosis: no cortes la insulina. ~ No suspender insulina hasta cerrar el gap
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2025.", "Usted recibe a Paula de 13 años, trasladada desde un centro asistencial en cetoacidosis diabética, con mal manejo de la patología. La complicación más temida es:"]]
+La respuesta es: Edema cerebral. ~ Edema cerebral ~ Conarem 2025
 
 # 👂 | Soplos y pistas
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Inocente o no", "Cómo se ve la falla", "¿Está azul de verdad?", "Un caso para pensar"]]
-Escuchar un soplo en un niño es muy frecuente, y la mayoría son inocentes, solo el ruido de la sangre al pasar rápido. Lo importante es reconocer al que sí tiene una cardiopatía. ~ Soplo: ¿inocente o cardiopatía?
-Vemos cómo es el soplo inocente, cómo se ve un bebé con el corazón que falla, y cómo saber si un niño está azul por el corazón o por el pulmón.
-== Entenderlo a fondo | ["steps", ["Sangre que pasa rápido", "Hace ruido", "¿Suave y cambia al moverse?: inocente", "¿Fuerte o con síntomas?: eco"]]
-El soplo inocente se escucha más con fiebre o anemia, porque la sangre circula más rápido. Es suave, y cambia cuando el niño se sienta. ~ Inocente: cambia con la posición
-Un bebé con el corazón que falla no se queja de falta de aire. Transpira cuando toma la mamadera, se cansa, y no aumenta de peso. Para él, comer es su ejercicio. ~ Lactante: suda y se cansa al comer
-El hígado grande es el equivalente de las piernas hinchadas del adulto. ~ Hepatomegalia: signo de falla
-Para saber si está azul por el corazón o por el pulmón, se le da oxígeno puro. Si mejora mucho, es el pulmón. Si casi no cambia, es el corazón. ~ Prueba de hiperoxia
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Inocente o no", "Cómo se ve la falla", "¿Está azul de verdad?"]]
+Ya vimos «Diabetes». El tema que sigue es Soplos y pistas. ~ Pediatría, semana 18
+Para ubicarnos, esto dice el cursillo. Evaluación del sistema cardiovascular: se pueden auscultar soplos inocentes o funcionales hasta en el 30% de los pacientes en algún momento de la infancia.
+== Entenderlo a fondo | ["steps", ["Evaluación del sistema cardiovascular"]]
+Evaluación del sistema cardiovascular: los zumbidos venosos son otro ejemplo de soplos inocentes frecuentes que se auscultan con frecuencia en los niños, se deben a la turbulencia de la sangre en el sistema venoso yugular, no tienen ningún significado patológico.
+La cianosis se aprecia mejor en lechos ungueales, labios, lengua y membranas mucosas. ~ La cianosis se aprecia mejor en lechos ungueales, labios, lengua y membranas mucosas
 == Inocente o no | ["scale",[["ok","Inocente","suave, sistólico, cambia al moverse, R2 normal"],["bad","Patológico","fuerte, diastólico, con frémito, R2 raro"]]]
 Uno de cada tres niños tiene un soplo inocente. ~ Inocente: hasta 30 %
 Diastólico nunca es inocente, salvo el zumbido venoso, que se va al acostarse. ~ Diastólico: siempre estudiar
 Que no haya soplo no descarta una cardiopatía. ~ Sin soplo ≠ corazón sano
 == Cómo se ve la falla | ["cards",[["🍼","Se cansa al mamar"],["💦","Suda al comer"],["⚖️","No sube de peso"],["🫁","Respira rápido"],["🫀","Hígado grande"]]]
-Para un bebé, comer es hacer ejercicio. ~ IC del lactante: suda y se cansa al mamar
 En el mayor, no aguanta el recreo, o le duele la panza. ~ Escolar: fatiga, dolor abdominal
 Furosemida, I E C A y más calorías. ~ Furosemida, IECA, dieta hipercalórica
 == ¿Está azul de verdad? | ["scale",[["ok","Manos y pies","acrocianosis: normal"],["bad","Lengua y labios","central: corazón o pulmón"],["bad","Solo las piernas","ductus al revés"]]]
 Para saber si está azul de verdad, mirale la lengua. ~ Cianosis central: lengua
 Prueba de oxígeno al cien por ciento: si no sube, es corazón. ~ Hiperoxia: no sube → cardiopatía
-Saturación en mano derecha y pie, a todos, antes del alta. ~ Tamizaje: oximetría pre y posductal
-== Caso | ["caso",["👣","Recién nacido de 24 horas. Mano derecha 98 %, pie 89 %.","¿Qué te dice?"]]
-Hay nueve puntos de diferencia: la sangre azul va a las piernas por el ductus. ~ Diferencia >3 %: anormal
-Las tres posibilidades son coartación, arco aórtico interrumpido o hipertensión pulmonar. ~ Coartación, arco interrumpido, HPPRN
-Ecocardiograma hoy, y prostaglandina si se descompensa. ~ Ecocardiograma + PGE1
 
 # 🩷 | Cardiopatías rosadas
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los agujeros", "CIA", "Ductus", "Y 2 temas más", "Un caso para pensar"]]
-En estas cardiopatías hay un agujero o un conducto que comunica los dos lados del corazón. La sangre con oxígeno vuelve al pulmón de más, así que el niño no está azul, pero el pulmón se inunda. ~ Rosadas: la sangre pasa de izquierda a derecha
-Vemos los agujeros más comunes, después las que tienen una obstrucción, y qué pasa cuando no se las corrige a tiempo.
-== Entenderlo a fondo | ["steps", ["Agujero entre los dos lados", "La sangre pasa al lado derecho", "Va de más al pulmón", "El pulmón se inunda", "Años: se endurece"]]
-La sangre va de donde hay más presión a donde hay menos. Como el lado izquierdo tiene más, pasa hacia el derecho, y vuelve otra vez al pulmón. ~ Izquierda → derecha: hiperflujo pulmonar
-Al nacer no se nota, porque la presión del pulmón todavía es alta. Al mes o dos baja, pasa mucha sangre, y ahí aparecen el soplo y los síntomas. ~ CIV: síntomas a las 4–8 semanas
-Un agujero chico hace más ruido que uno grande, porque la sangre pasa a presión. Un soplo fuerte no significa algo más grave. ~ CIV chica: soplo más fuerte
-Si no se corrige, los vasos del pulmón se endurecen y la presión se da vuelta. La sangre pasa al revés, y el niño se pone azul. Eso es Eisenmenger, y ya no se puede cerrar. ~ Eisenmenger: ya no operable
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los agujeros", "CIA", "Ductus", "Los tapones", "Una pregunta de examen"]]
+Dejamos atrás «Soplos y pistas» y empezamos Cardiopatías rosadas. ~ Pediatría, semana 18
+Para ubicarnos, esto dice el cursillo. Comunicaciones interventriculares: son las malformaciones cardiacas más frecuentes.
+== Entenderlo a fondo | ["steps", ["Comunicaciones interventriculares", "Conducto arterioso persistente", "Coartación de aorta"]]
+Comunicaciones interventriculares: en las CIV grandes, no restrictivas (>10 mm), las presiones del VD y VI se igualan.
+La gran mayoría de las CIV que se cierran lo hacen antes de los 4 años.
+Conducto arterioso persistente: el cierre funcional del ductus suele ocurrir tiempo después del nacimiento, pero si permanece permeable la sangre aórtica se desvía de izquierda a derecha hacia la arteria pulmonar.
+Los CAP pequeños no suelen causar ningún síntoma, los grandes producen IC similar a la que se aprecia en niños con CIV grandes.
+Coartación de aorta: las coartaciones que son descubiertas después de la lactancia generalmente no se manifiestan con síntomas llamativos.
+En los neonatos con coartación grave de aorta se debe perfundir prostaglandina E1 para abrir el conducto arterioso y restablecer un flujo sanguíneo adecuado a extremidades inferiores.
 == Los agujeros | ["cong","civ"]
 La sangre pasa de la izquierda, que tiene más presión, a la derecha. ~ Izquierda → derecha
 La más común de todas es la comunicación interventricular. ~ CIV: la más frecuente
@@ -234,22 +213,19 @@ En el prematuro se cierra con ibuprofeno, indometacina o paracetamol. En el de t
 A todos los bebés hay que palparles los pulsos femorales, para no perderse una coartación. ~ Coartación: femorales débiles
 Coartación grave en el recién nacido: prostaglandina. ~ Neonato: PGE1
 Estenosis pulmonar grave: falla derecha y cianosis. ~ EP crítica: falla derecha + cianosis ~ Conarem 2018
-== Eisenmenger | ["steps",["Años de mucho flujo","Las arterias del pulmón se endurecen","La presión se da vuelta","Se pone azul","Ya no se puede cerrar"]]
-Por eso las grandes se cierran temprano. ~ Eisenmenger: inversión, inoperable
-== Caso | ["caso",["🏃","Varón de 11 años, dolor de piernas al correr. Presión del brazo 148/85, de la pierna 95/60. Muescas en las costillas.","¿Qué tiene?"]]
-La presión está alta en los brazos y baja en las piernas: es una coartación de aorta. ~ Coartación de aorta
-Las muescas son arterias que se agrandaron para rodear el tapón. ~ Muescas costales: colaterales
-Todo niño hipertenso: presión en brazo y pierna. ~ HTA infantil: medir 4 miembros
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2022.", "La cardiopatía congénita más frecuentemente asociada a prematuros es:"]]
+La respuesta es: Persistencia del ductus arterioso. ~ Persistencia del ductus arterioso ~ Conarem 2022
+El cursillo lo explica así. Conducto arterioso persistente: el cierre funcional del ductus suele ocurrir tiempo después del nacimiento, pero si permanece permeable la sangre aórtica se desvía de izquierda a derecha hacia la arteria pulmonar.
 
 # 💙 | Cardiopatías azules
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las dos familias", "Fallot", "La crisis azul", "Transposición", "Un caso para pensar"]]
-En las cardiopatías cianóticas, la sangre sin oxígeno pasa directamente al cuerpo, y el niño se ve azul. Darle oxígeno casi no lo mejora, porque esa sangre nunca pasa por el pulmón. ~ Azules: la sangre sin oxígeno llega al cuerpo
-Se dividen según le llegue poca o mucha sangre al pulmón, y eso se ve en la radiografía. La más preguntada es la tetralogía de Fallot.
-== Entenderlo a fondo | ["steps", ["La sangre azul no llega al pulmón", "Pasa directo al cuerpo", "Se ve azul", "El ductus ayuda", "Si se cierra: colapsa"]]
-En el Fallot, la salida hacia el pulmón está estrecha. La sangre encuentra más fácil pasar por el agujero hacia la aorta. ~ Fallot: manda la estenosis pulmonar
-En la crisis, esa salida se cierra por un espasmo. Al ponerlo en cuclillas, o con las rodillas contra el pecho, se aprietan las arterias de las piernas, y la sangre se ve obligada a ir al pulmón. ~ Rodillas al pecho: ↑ resistencia sistémica
-En la transposición hay dos circuitos separados, que no se mezclan. El bebé vive solo mientras haya una comunicación. Por eso se da prostaglandina, y se agranda el agujero con un balón. ~ TGA: prostaglandina + Rashkind
-Un recién nacido que se pone gris o azul en la primera semana recibe prostaglandina antes de tener el diagnóstico. Esperar el eco puede matarlo. ~ Prostaglandina ante la sospecha
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las dos familias", "Fallot", "La crisis azul", "Transposición"]]
+En la clase anterior vimos «Cardiopatías rosadas». Ahora pasamos a otro tema: Cardiopatías azules. ~ Pediatría, semana 18
+Para ubicarnos, esto dice el cursillo. Tetralogía de Fallot: el defecto principal de la tetralogía de Fallot es una desviación anterior del tabique infundibular. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+== Entenderlo a fondo | ["steps", ["Comunicación interauricular", "Tetralogía de Fallot"]]
+Comunicación interauricular: pueden producirse en cualquier parte del tabique interauricular (ostium secundum, ostium primum o seno venoso).
+En lactantes, la presencia de un foramen oval permeable (FOP) aislado con incompetencia de su mecanismo valvular es un hallazgo ecocardiográfico frecuente.
+Tetralogía de Fallot: en los lactantes con obstrucciones graves del tracto de salida del ventrículo derecho la cianosis puede verse de forma inmediata.
+Los lactantes con tetralogías graves requieren tratamiento médico y deben ser intervenidos quirúrgicamente en el periodo neonatal.
 == Las dos familias | ["scale",[["bad","Poco flujo al pulmón","Fallot, atresia tricuspídea o pulmonar, Ebstein"],["bad","Mucho flujo","transposición, tronco, retorno anómalo"]]]
 Mirá la placa: ¿pulmones negros o blancos? ~ Rx: flujo bajo o alto
 La comunicación interauricular no pone azul al niño. ~ CIA seno venoso: no cianótica ~ Conarem 2025
@@ -265,22 +241,17 @@ Por eso los más grandes se ponen en cuclillas. ~ Cuclillas: mecanismo compensad
 Dos circuitos que no se tocan. Vive mientras haya un agujero que mezcle. ~ Circuitos en paralelo
 Muy azul en las primeras horas, y de madre diabética. ~ Cianosis precoz; madre diabética, varón
 En la transposición, el corazón de la radiografía tiene forma de huevo. ~ Rx: huevo
-Prostaglandina, abrir el tabique con balón, y operar en las primeras semanas. ~ PGE1 → Rashkind → Jatene
-== Caso | ["caso",["💙","Recién nacido de 10 horas. Azul, satura 68 %, no sube con oxígeno al 100 %. Sin soplo, pulmones limpios. No hay ecógrafo.","¿Esperás el traslado?"]]
-Le diste oxígeno y no mejoró: el problema es del corazón, no del pulmón. ~ Hiperoxia negativa: cardiopatía
-Prostaglandina E ya, sin esperar la ecografía. ~ PGE1 sin demora ~ Conarem Sub 2023
-Puede dejar de respirar: tené listo para intubar. ~ PGE1: riesgo de apnea
-Y hay que trasladarlo con esa infusión funcionando. ~ Traslado con infusión
 
 # 🚨 | Shock en el niño
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los tipos", "Lo que avisa", "Tratar", "Un caso para pensar"]]
-El shock es la falta de oxígeno en los tejidos porque la sangre no llega bien. En el niño tiene una trampa: mantiene la presión normal hasta que ya está muy grave. ~ En el niño, la presión baja al FINAL
-Por eso no se puede esperar a que baje. Vemos qué signos avisan antes, los tipos, y cómo se trata.
-== Entenderlo a fondo | ["steps", ["Pierde volumen", "Sube el pulso", "Cierra los vasos de la piel", "La presión aguanta", "Cae de golpe"]]
-El corazón del niño casi no puede latir con más fuerza. Lo único que puede hacer es latir más rápido. Por eso la taquicardia es el primer aviso. ~ Gasto: depende de la frecuencia
-Sus vasos se cierran muy bien, y mantienen la presión hasta que perdió casi un tercio de la sangre. Cuando cae, el paro está cerca. ~ Hipotensión: tardía, preparo
-Contá los segundos que tarda en volver el color al apretarle el dedo. Más de dos es anormal. ~ Llenado capilar >2 s
-Después de cada bolo hay que volver a mirarlo. Si le crece el hígado o aparecen ruidos en el pulmón, el líquido le está haciendo mal, y hay que pensar en el corazón. ~ Reevaluar tras cada bolo
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los tipos", "Lo que avisa", "Tratar", "Una pregunta de examen"]]
+Ya vimos «Cardiopatías azules». El tema que sigue es Shock en el niño. ~ Pediatría, semana 18
+Para ubicarnos, esto dice el cursillo. Shock: el shock es un proceso agudo caracterizado por la incapacidad del organismo para aportar el oxígeno adecuado para satisfacer las demandas metabólicas de órganos y tejidos vitales.
+== Entenderlo a fondo | ["steps", ["Shock", "Tipos de shock"]]
+Shock: el síndrome de disfunción multiorgánica se define como cualquier alteración de la función orgánica que obligue a la instauración de medidas de soporte, su presencia en los pacientes con shock aumenta la probabilidad de muerte.
+Shock. Tipos de shock: los sistemas de clasificación del shock definen por lo general cinco tipos principales que son hipovolémico, cardiogénico, distributivo, obstructivo y séptico.
+El shock hipovolémico es la causa más frecuente de shock, en la mayoría de los casos se debe a diarrea, vómitos o hemorragias, se caracteriza por pérdida de líquido y disminución de la precarga. ~ Lo tomaron en el examen ~ Conarem 2018
+El shock cardiogénico se produce por una alteración grave de la función miocárdica (disfunción sistólica, diastólica o ambas).
+El shock distributivo se debe a un tono vasomotor inadecuado que conduce a fugas capilares y a trastornos de la distribución del líquido en el intersticio.
 == Los tipos | ["scale",[["bad","Hipovolémico","diarrea, sangre: el más común"],["bad","Distributivo","séptico, anafilaxia, medular"],["bad","Cardiogénico","miocarditis, arritmia"],["bad","Obstructivo","tensión, taponamiento, embolia, ductus que se cierra"]]]
 Falta líquido, se abren los caños, falla la bomba, o algo tapa. ~ Volumen, tono, bomba, obstrucción
 Pierde el tono de los vasos: distributivo. ~ Distributivo: tono vasomotor ~ Conarem 2025
@@ -289,14 +260,12 @@ Se cierra un ductus del que dependía: obstructivo. ~ Cierre del ductus: obstruc
 El niño mantiene la presión hasta el final. Si bajó, casi paró. ~ Hipotensión: signo tardío
 Presión mínima: setenta más el doble de la edad. ~ PAS mínima: 70 + 2 × edad
 == Tratar | ["scale",[["ok","Hipovolémico o séptico","20 ml/kg y reevaluar"],["bad","Cardiogénico","5–10 ml/kg despacio + inotrópico"],["warn","Séptico","antibiótico en 1 hora; adrenalina o noradrenalina"]]]
-Después de cada bolo tocá el hígado y escuchá el pulmón. ~ Reevaluar: hepatomegalia, crepitantes
 Si aparece hígado grande, pará: el corazón no puede. ~ Hígado que crece: frenar líquidos
 Con corazón enfermo, cinco a diez por kilo. ~ Cardiogénico: 5–10 ml/kg ~ Conarem 2020
 Si en pocos minutos no conseguís una vena, ponés una aguja intraósea. ~ Intraósea
 La hipovolemia no es causa de cardiogénico. ~ Cardiogénico: no hipovolemia ~ Conarem Sub 2024
-== Caso | ["caso",["👶","Bebé de 9 días. Dejó de comer, gris, FC 195, hígado a 5 cm, pulsos femorales que no se palpan. Le pasaron 40 ml/kg y está peor.","¿Sepsis?"]]
-Puede ser. Pero empeoró con líquidos, tiene hígado grande y no hay femorales. ~ Empeora con volumen: cardíaco
-Nueve días es justo cuando se cierra el ductus: coartación crítica. ~ 1.ª–2.ª semana: ductus-dependiente
-Se le da prostaglandina, un remedio que fortalezca el corazón, y también antibiótico por las dudas. ~ PGE1 + inotrópico + antibiótico
-En todo recién nacido en shock, pensá en las tres: sepsis, corazón y suprarrenal. ~ Neonato en shock: sepsis, ductus, suprarrenal
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2024.", "El cierre del conducto arterioso en un niño con un flujo sanguíneo sistémico dependiente del conducto puede ser causa de shock de tipo:"]]
+La respuesta es: Obstructivo. ~ Obstructivo ~ Conarem 2024
+El cursillo lo explica así. El shock obstructivo deriva de cualquier lesión que genere una barrera mecánica que impida un gasto cardíaco adecuado, algunos ejemplos son: taponamiento pericárdico, neumotórax a tensión, tromboembolismo pulmonar, cardiopatías congénitas dependientes del conducto arterioso.
 Con esto cerramos la semana dieciocho. ¡Llegaste lejísimos, doc!
+

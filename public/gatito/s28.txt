@@ -19,14 +19,16 @@ El quiste más común del bazo es por un parásito, el de la hidatidosis. ~ Quis
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # ✂️ | Colon: operar y estomas
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Qué se saca", "Estomas", "Después de operar", "Un caso para pensar"]]
-Cuando se opera el colon, no se saca solo el pedazo enfermo: se saca toda la zona que riega una arteria, junto con sus ganglios. ~ Colon: qué se saca y qué se deja
-Vemos qué arterias se cortan en cada operación, qué es un estoma, que es sacar el intestino a la piel, y qué complicaciones hay que vigilar.
-== Entenderlo a fondo | ["steps", ["Se liga la arteria", "Se saca ese tramo con sus ganglios", "Se unen los extremos", "O se saca a la piel"]]
-Los ganglios corren junto a las arterias. Por eso se saca toda la zona que riega esa arteria, aunque el tumor sea chico. ~ Los ganglios siguen a la arteria
-Para que una unión cicatrice necesita tres cosas: buena sangre, nada de tensión, y un paciente en buen estado. Si falta una, conviene un estoma. ~ Anastomosis: irrigación, sin tensión
-La fuga aparece entre el quinto y el séptimo día. Los primeros signos son el pulso rápido y que no arranca el intestino, antes que la fiebre. ~ Fuga: días 5–7, taquicardia
-Un estoma sano es rojo y húmedo. Si se pone negro, le falta sangre, y hay que ver hasta dónde. ~ Estoma negro: isquemia
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Qué se saca", "Estomas", "Después de operar", "Una pregunta de examen"]]
+Empezamos la semana con este tema: Colon: operar y estomas. Primero te cuento de qué se trata, y después vamos paso a paso. ~ Cirugía, semana 28
+Para ubicarnos, esto dice el cursillo. Consideraciones quirúrgicas: La resección de emergencia puede ser necesaria debido a una obstrucción, perforación o hemorragia.
+== Entenderlo a fondo | ["steps", ["Referencias anatómicas anorrectales", "Consideraciones quirúrgicas", "Ostomías y planificación prequirúrgica del estoma"]]
+Referencias anatómicas anorrectales: tres pliegues submucosos distintos, las válvulas de Houston, que se extienden hacia el lumen rectal.
+En la pared anterior, la fascia de Denonvilliers separa el recto de la próstata y las vesículas seminales en los hombres y de la vagina en las mujeres. ~ Lo tomaron en el examen ~ Conarem Sub 2023 y Conarem 2025
+Consideraciones quirúrgicas: los vasos ileocólicos, los vasos cólicos derechos y las ramas derechas de los vasos cólicos medios se ligan y se cortan. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+Resección anterior baja: se usa para extirpar lesiones en el recto superior y medio. ~ Lo tomaron en el examen ~ Conarem 2020
+Ostomías y planificación prequirúrgica del estoma: El estoma logra ser temporal o permanente.
+La planificación prequirúrgica incluye asesoramiento, educación y localización del estoma.
 == Qué se saca | ["colon","ap"]
 Derecha: ileocólica, cólica derecha y rama derecha de la media. ~ Derecha: ileocólica + CD + rama derecha CM ~ Conarem Sub 2026
 Arriba y medio del recto: resección anterior baja. ~ RAB: recto superior y medio ~ Conarem 2020
@@ -40,21 +42,20 @@ Color normal: rojo húmedo. Negro: no le llega sangre. ~ Negro: isquemia
 == Después de operar | ["time",[["Días 1–3","íleo"],["Días 5–7","se abre la unión"],["Semana 1–2","absceso"]]]
 Fiebre, pulso y dolor al quinto día: fuga. ~ Día 5–7: dehiscencia
 Absceso en la pelvis: drenaje con imagen. ~ Drenaje percutáneo ~ Conarem 2022
-== Caso | ["caso",["💧","Hombre con ileostomía hace 2 semanas. Saca 2,5 litros por día, mareado, creatinina 2,8, sodio 124.","¿Que tome más agua?"]]
-No. El agua sola le arrastra más sal. ~ Agua libre: empeora
-Suero salino en vena, y por boca, suero con sal y azúcar. ~ Salino IV + suero oral glucosalino
-Se le da loperamida antes de comer, para que el intestino vaya más lento. ~ Loperamida
-Más de litro y medio por día es alto débito. ~ Alto débito: >1,5 L/día
+== Pregunta de examen | ["caso", ["📝", "Es la fascia que separa el recto de la próstata y las vesículas seminales en varones y de la vagina en mujeres.", "¿A cuál nos referimos?"]]
+La respuesta es: De Denonvilliers. ~ De Denonvilliers ~ Conarem 2025
+El cursillo lo explica así. En la pared anterior, la fascia de Denonvilliers separa el recto de la próstata y las vesículas seminales en los hombres y de la vagina en las mujeres.
 
 # 🔥 | Colitis ulcerosa y Crohn
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Diferencias", "Cuándo se opera", "Megacolon tóxico", "Un caso para pensar"]]
-La colitis ulcerosa y el Crohn son inflamaciones crónicas del intestino. Se tratan con remedios, y el cirujano entra cuando los remedios no alcanzan o aparece una complicación. ~ EII: lo que le toca al cirujano
-En la ulcerosa, sacar todo el colon la cura. En el Crohn, operar no cura, así que se saca lo menos posible. Esa diferencia ordena la clase.
-== Entenderlo a fondo | ["steps", ["Inflamación crónica", "Los remedios la frenan", "Si no alcanzan: cirugía", "Ulcerosa: sacar todo cura", "Crohn: sacar poco"]]
-En la ulcerosa, la enfermedad está solo en el colon. Si lo sacás entero, se terminó. Se fabrica un depósito con el intestino delgado, para que no necesite una bolsa. ~ Proctocolectomía con reservorio en J
-En el Crohn puede aparecer en cualquier parte, y vuelve cerca de donde se operó. Si cortás de más cada vez, el paciente termina sin intestino. ~ Crohn: conservar intestino
-Por eso, una estrechez en el Crohn muchas veces se ensancha en vez de cortarse. ~ Estricturoplastia
-Después de ocho años de colitis hay que hacer colonoscopias periódicas, porque el cáncer aparece en zonas planas y no como un pólipo. ~ Vigilancia: desde los 8 años
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Diferencias", "Cuándo se opera", "Megacolon tóxico"]]
+Dejamos atrás «Colon: operar y estomas» y empezamos Colitis ulcerosa y Crohn. ~ Cirugía, semana 28
+== Entenderlo a fondo | ["steps", ["Enfermedad inflamatoria intestinal (EII)", "Colitis ulcerativa", "Enfermedad de Crohn"]]
+Enfermedad inflamatoria intestinal (EII): Se caracteriza principalmente por la inflamación intestinal y la ocurrencia de exacerbaciones y remisiones, incluye colitis ulcerosa, enfermedad de Crohn y colitis indeterminada.
+La incidencia de colitis ulcerativa alcanza su punto máximo durante la tercera década de vida y nuevamente en la séptima década de vida.
+La enfermedad de Crohn tiene una incidencia bimodal similar, con la mayoría de los casos entre los 15 y 30 y los 60 y 70 años.
+Colitis ulcerativa: Es un proceso en el que la mucosa y la submucosa colónica se infiltran con células inflamatorias, la mucosa puede ser atrófica y los abscesos de la cripta son comunes.
+No afecta el intestino delgado, pero el íleon terminal puede mostrar cambios inflamatorios.
+Enfermedad de Crohn: Es un proceso inflamatorio intestinal que logra afectar cualquier parte del tracto gastrointestinal desde la boca hasta el ano.
 == Diferencias | ["scale",[["warn","Colitis ulcerosa","recto y sube, seguido, mucosa, sangre"],["bad","Crohn","boca a ano, saltea, toda la pared, fístulas"]]]
 La colitis ulcerosa siempre toma el recto, y sube sin dejar partes sanas. ~ CU: recto, continua, mucosa
 La colangitis esclerosante se asocia sobre todo a la colitis ulcerosa. ~ Colangitis esclerosante primaria ~ Conarem Sub 2023
@@ -66,20 +67,16 @@ Con ocho años de enfermedad, colonoscopia todos los años o cada dos. ~ Vigilan
 == Megacolon tóxico | ["steps",["Colon transverso >6 cm","Fiebre, pulso rápido","Sin opiáceos ni loperamida","Corticoide 48–72 h","No mejora: colectomía"]]
 Es un megacolon tóxico cuando el colon mide más de seis centímetros y el paciente está muy enfermo. ~ Megacolon: >6 cm + toxicidad
 No se hace colonoscopia ni se da loperamida, porque el colon puede perforarse. ~ No colonoscopia, no antidiarreicos
-== Caso | ["caso",["🌡️","Mujer con colitis ulcerosa, 5 días con corticoide en vena. Sigue con 10 deposiciones con sangre, PCR 90.","¿Más corticoide?"]]
-Tercer día sin respuesta: hay que cambiar. ~ Falla al 3.er día
-Antes hay que descartar una infección por citomegalovirus y por Clostridioides. ~ Descartar CMV y C. difficile
-Se intenta con infliximab o ciclosporina, y si no mejora, se opera. ~ Infliximab o ciclosporina → colectomía
 
 # 🎈 | Divertículos
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por qué salen", "Se inflama", "Se fistuliza o sangra", "Un caso para pensar"]]
-Un divertículo es una bolsita que se forma cuando la mucosa del colon sale hacia afuera por un punto débil. Son muy comunes en los mayores, y casi nunca molestan. ~ Divertículo: bolsita en la pared del colon
-Los problemas empiezan si uno se inflama, se perfora o sangra. Vemos cómo se mide la gravedad de la inflamación, y qué se hace en cada etapa.
-== Entenderlo a fondo | ["steps", ["Poca fibra", "El colon hace más fuerza", "La mucosa sale por un punto débil", "Se tapa", "Se inflama o sangra"]]
-El punto débil es por donde entran las arterias. Por eso, un divertículo puede sangrar mucho: tiene un vaso al lado. ~ Punto débil: entrada de los vasos
-El que sangra no suele estar inflamado, y el que está inflamado no suele sangrar. Son dos problemas distintos. ~ Inflamación o sangrado, rara vez juntos
-En la fase aguda se hace una tomografía, y no una colonoscopia, porque se puede perforar. La colonoscopia va a las seis semanas, para descartar un cáncer. ~ Agudo: TC · Colonoscopia a las 6–8 semanas
-Muchas diverticulitis leves se curan hasta sin antibiótico. Y comer semillas no las provoca: es un mito. ~ Leve: puede no necesitar antibiótico
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por qué salen", "Se inflama", "Se fistuliza o sangra", "Una pregunta de examen"]]
+En la clase anterior vimos «Colitis ulcerosa y Crohn». Ahora pasamos a otro tema: Divertículos. ~ Cirugía, semana 28
+== Entenderlo a fondo | ["steps", ["Enfermedad diverticular", "Fístula anal"]]
+Enfermedad diverticular: La mayoría de los divertículos colónicos son divertículos falsos en los que la mucosa y la muscular de la mucosa se han herniado a través de la pared colónica, se producen entre las tenias, en puntos donde los vasos arteriales penetran en la pared del colon. Se cree que son divertículos de pulsión resultantes de una presión intraluminal elevada. ~ Lo tomaron en el examen ~ Conarem Sub 2023 y Conarem 2025
+La hemorragia diverticular puede ser masiva, pero en general es autolimitada.
+El colon sigmoide es el sitio más común de diverticulosis. ~ El colon sigmoide es el sitio más común de diverticulosis
+La diverticulitis no complicada se caracteriza por dolor y sensibilidad en el cuadrante inferior izquierdo.
+Fístula anal: Se origina en la cripta infectada (abertura interna) y se dirige hacia la abertura externa.
 == Por qué salen | ["colon","div"]
 La presión empuja la mucosa donde entran los vasos. ~ Pulsión ~ Conarem 2025 y Sub 2023
 Son falsos: solo mucosa. Más en el sigmoide. ~ Falsos; sigmoide
@@ -93,21 +90,21 @@ El cursillo recomienda operar tras el segundo episodio. Hoy se decide caso por c
 Orina con burbujas: fístula a la vejiga. ~ Colovesical: neumaturia ~ Conarem 2023
 Cuando un divertículo sangra, en ocho de cada diez casos para solo. ~ 80 % autolimitado ~ Conarem Sub 2024
 Si no para, se hace una angiografía, que muestra el vaso y permite taparlo. ~ Angiografía: embolización ~ FCM-UNA 2026
-== Caso | ["caso",["🩸","Hombre de 74 años. Tres evacuaciones de sangre roja abundante, sin dolor. Presión 84/50, pulso 124.","¿Colonoscopia?"]]
-Lo primero es reponerle la sangre que perdió. ~ Reanimar primero
-Muy inestable con sangre roja: puede venir de arriba. Mirá el estómago. ~ Descartar hemorragia alta
-Angiotomografía, y si se ve dónde, embolizar. ~ AngioTC → embolización
-La colonoscopia se hace cuando ya está estable. ~ Estable: colonoscopia <24 h
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cuarto Turbo Conarem.", "La diverticulitis se refiere a la inflamación e infección asociadas con un divertículo y se estima que ocurre en:"]]
+La respuesta es: 10-25% de las personas con diverticulosis. ~ 10-25% de las personas con diverticulosis ~ Cuarto Turbo Conarem
+El cursillo lo explica así. La diverticulitis ocurre en 10 a 25% de las personas con diverticulosis.
 
 # 🧬 | Pólipos y familias
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los pólipos", "Familias", "Buscar", "Un caso para pensar"]]
-Un pólipo es un bulto que crece en la pared del colon. Es importante porque la mayoría de los cánceres de colon empiezan como un pólipo, y tardan años en cambiar. ~ Pólipo: el paso anterior al cáncer
-Si se lo saca a tiempo, el cáncer se evita. Vemos cuáles son peligrosos, qué familias tienen cientos, y desde qué edad hay que buscarlos.
-== Entenderlo a fondo | ["steps", ["Una célula pierde el gen APC", "Crece un pólipo", "Suma más errores", "Displasia", "Cáncer en unos 10 años"]]
-Esos diez años son una oportunidad enorme. Si sacás el pólipo, cortás el camino. ~ Pólipo → cáncer: ≈10 años
-El riesgo depende de tres cosas: el tamaño, que sea velloso, y el grado de displasia. ~ Riesgo: >1 cm, velloso, displasia alta
-En la poliposis familiar hay cientos, y el cáncer es seguro a los cuarenta. Se saca el colon en la juventud. ~ PAF: colectomía profiláctica
-En el Lynch hay pocos pólipos, pero avanzan mucho más rápido, en dos o tres años. Por eso la colonoscopia es cada uno o dos años. ~ Lynch: progresión rápida, colonoscopia cada 1–2 años
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los pólipos", "Familias", "Buscar", "Una pregunta de examen"]]
+Ya vimos «Divertículos». El tema que sigue es Pólipos y familias. ~ Cirugía, semana 28
+Para ubicarnos, esto dice el cursillo. Síndrome de Lynch (cáncer de colon hereditario no polipósico, HNPCC): Es más frecuente que la FAP. Es extremadamente raro (1 a 3%).
+== Entenderlo a fondo | ["steps", ["Poliposis adenomatosa familiar", "Poliposis adenomatosa familiar atenuada", "Síndrome de Lynch (cáncer de colon hereditario no polipósico"]]
+Poliposis adenomatosa familiar: Condición autosómica dominante que representa sólo alrededor de 1% de todos los adenocarcinomas colorrectales.
+Están en riesgo de desarrollar adenomas en cualquier parte del tracto gastrointestinal, particularmente en el duodeno, por lo que la endoscopia superior se recomienda para la vigilancia cada 1 a 3 años a partir de los 25 a 30 años.
+Poliposis adenomatosa familiar atenuada: Los pacientes se presentan más tarde en la vida con menos pólipos (generalmente de 10 a 100) localizados predominantemente en el colon derecho.
+Suelen ser candidatos a colectomía abdominal total con anastomosis ileorrectal debido a la poliposis limitada en el recto.
+Síndrome de Lynch (cáncer de colon hereditario no polipósico, HNPCC): los defectos genéticos asociados con el síndrome de Lynch surgen de errores en la reparación de errores de emparejamiento, y su resultado fenotípico es la MSI. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+El riesgo de carcinoma colorrectal sincrónico o metacrónico es de 40%.
 == Los pólipos | ["bars",[["Hiperplásico",5,"casi nada"],["Tubular",20,"5 %"],["Tubulovelloso",45,"22 %"],["Velloso",80,"40 %"]]]
 De los pólipos, el velloso es el que más riesgo tiene de volverse cáncer. ~ Velloso ~ Conarem 2022
 Tarda unos diez años en volverse cáncer. ~ Adenoma → carcinoma: ≈10 años
@@ -119,21 +116,19 @@ Tres familiares, dos generaciones, uno antes de los cincuenta. ~ Ámsterdam 3-2-
 Lynch también da endometrio, ovario y estómago. ~ Lynch II: otros carcinomas ~ Conarem 2018
 == Buscar | ["scale",[["ok","Colonoscopia","desde los 45, cada 10 años"],["warn","Sangre oculta","se le escapa la mitad"],["ok","Familiar","10 años antes que él, o a los 40"]]]
 El test de sangre oculta es sencillo, pero se le escapan muchos casos. ~ Sangre oculta ~ Conarem 2023
-== Caso | ["caso",["👩‍👧","Mujer de 38 años. Cáncer de colon derecho. La mamá, endometrio a los 45. El abuelo, colon a los 48.","¿Solo la operás?"]]
-Es un síndrome de Lynch hasta que se demuestre lo contrario. ~ Sospechar Lynch
-Buscar inestabilidad en el tumor, y el gen. ~ MSI / inmunohistoquímica → gen
-Colectomía más amplia, y sacar útero y ovarios cuando termine de tener hijos. ~ Colectomía subtotal; histerectomía profiláctica
-Hijos y hermanos: colonoscopia desde los veinte o veinticinco. ~ Familiares: colonoscopia desde los 20–25
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cuarto Turbo Conarem.", "La colonoscopia de detección para pacientes con factores de riesgo para el cáncer de colon hereditario no polipósico se recomienda comenzar:"]]
+La respuesta es: Entre los 20 y 25 años anualmente. ~ Entre los 20 y 25 años anualmente ~ Cuarto Turbo Conarem
+El cursillo lo explica así. La colonoscopia de detección se recomienda anualmente para pacientes en riesgo comenzando entre los 20 y 25 años o 10 años menos que la edad más joven en el momento del diagnóstico en la familia, cualquiera que ocurra primero.
 
 # 🎗️ | Cáncer colorrectal
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Derecho o izquierdo", "Estadio", "Tratar", "Un caso para pensar"]]
-El cáncer de colon y recto es de los más frecuentes, y se puede curar si se encuentra temprano. Sus síntomas dependen de dónde está. ~ Cáncer colorrectal: síntomas según el lado
-A la derecha, el colon es ancho, y el tumor sangra sin que nadie lo note. A la izquierda es angosto, y lo tapa. Vemos cómo se estadifica, y por qué el recto se trata distinto.
-== Entenderlo a fondo | ["steps", ["Tumor en la mucosa", "Atraviesa la pared", "Ganglios", "Hígado por la porta", "Pulmón"]]
-A la derecha, la materia fecal es líquida, y el tumor puede crecer mucho sin tapar. La pista es la anemia. ~ Derecho: anemia
-A la izquierda es sólida, y el paciente nota que va distinto al baño, más finito, o con sangre. ~ Izquierdo: cambio del hábito, sangre
-El recto está encerrado en la pelvis, sin espacio para sacar mucho margen. Por eso se achica antes, con radio y quimio. ~ Recto: neoadyuvancia
-Unas pocas metástasis en el hígado se pueden sacar, y algunos pacientes se curan. Que haya viajado no siempre es el final. ~ Metástasis hepáticas: resecables en casos elegidos
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Derecho o izquierdo", "Estadio", "Tratar"]]
+Dejamos atrás «Pólipos y familias» y empezamos Cáncer colorrectal. ~ Cirugía, semana 28
+== Entenderlo a fondo | ["steps", ["Síndrome de Lynch (cáncer de colon hereditario no polipósico", "Cáncer colorrectal familiar"]]
+Síndrome de Lynch (cáncer de colon hereditario no polipósico, HNPCC): se hereda en patrón autosómico dominante y se caracteriza por el desarrollo de carcinoma colorrectal a una edad temprana (edad promedio 40-45 años). 70% de los individuos afectados desarrolla cáncer colorrectal, aparecen en el colon proximal con más frecuencia y tienen un mejor pronóstico independientemente de la etapa. ~ 70% de los individuos afectados desarrolla cáncer colorrectal
+Puede asociarse con enfermedades malignas extracolónicas, incluido el carcinoma de endometrio, que es más frecuente en las mujeres, y en los carcinomas de ovario, páncreas, estómago, intestino delgado, biliar y tracto urinario.
+El diagnóstico se realiza en base a los antecedentes familiares.
+La colonoscopia de detección se recomienda anualmente para pacientes en riesgo comenzando entre los 20 y 25 años o 10 años menos que la edad más joven en el momento del diagnóstico en la familia, cualquiera que ocurra primero.
+Cáncer colorrectal familiar: Representa de 10 a 15% de los pacientes con cáncer colorrectal.
 == Derecho o izquierdo | ["colon","cancer"]
 Derecho: ancho y líquido. Sangra de a poco: anemia. ~ Derecho: anemia
 A la izquierda el colon es más angosto y la materia fecal es sólida, así que el tumor lo tapa. ~ Izquierdo: obstrucción ~ FCM-UNA 2026
@@ -147,20 +142,16 @@ Las metástasis del colon van primero al hígado, por la vena porta. ~ Metástas
 En el cáncer de recto avanzado se da quimioterapia con radioterapia antes de operar. ~ Recto T3: neoadyuvancia ~ Conarem 2020
 En la cirugía hay que sacar al menos doce ganglios, para estadificar bien. ~ ≥12 ganglios
 C E A no diagnostica. Sirve para seguir. ~ CEA: seguimiento
-== Caso | ["caso",["🚧","Hombre de 70 años. Sin gases hace 4 días, panza enorme. Tomografía: tumor de sigmoide, ciego de 13 cm.","¿Cuánto podés esperar?"]]
-Ciego de más de doce: está por romperse. ~ Ciego >12 cm: riesgo de perforación
-La válvula no deja volver: asa cerrada. ~ Válvula competente: asa cerrada
-Las opciones son una operación de Hartmann, o poner un stent y operar más adelante. ~ Hartmann, o stent como puente
 
 # 🌀 | Colon que no camina
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Vólvulo", "Ogilvie", "Isquémica", "Clostridioides", "Un caso para pensar"]]
-Un colon muy dilatado es una urgencia, porque puede perforarse. Pero la causa cambia todo: puede estar retorcido sobre sí mismo, paralizado sin que nada lo tape, o con poca sangre. ~ El colon se dilata: se retuerce, se paraliza o se queda sin sangre
-Vemos cómo se reconoce cada una, y al final la infección que aparece después de tomar antibióticos.
-== Entenderlo a fondo | ["steps", ["Se dilata", "La pared se estira", "Se queda sin sangre", "El ciego es el primero", "Se perfora"]]
-El ciego es la parte más ancha, así que soporta más tensión. Si pasa de doce centímetros, está por romperse. ~ Ciego >12 cm: riesgo de perforación
-El vólvulo del sigmoides se puede destorcer con un endoscopio, pero vuelve en la mayoría. Por eso se opera en la misma internación. ~ Sigmoides: devolvular y operar después
-El del ciego no se destuerce por endoscopia: se opera directamente. ~ Ciego: cirugía
-El Clostridioides aparece porque el antibiótico mató a las bacterias buenas. Se trata con vancomicina por boca, porque por la vena no llega al intestino. ~ C. difficile: vancomicina ORAL
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Vólvulo", "Ogilvie", "Isquémica", "Clostridioides", "Una pregunta de examen"]]
+En la clase anterior vimos «Cáncer colorrectal». Ahora pasamos a otro tema: Colon que no camina. ~ Cirugía, semana 28
+Para ubicarnos, esto dice el cursillo. Seudoobstrucción colónica (síndrome de Ogilvie): Es un trastorno funcional en el que el colon se dilata masivamente en ausencia de obstrucción mecánica. ~ Lo tomaron en el examen ~ Conarem 2024
+== Entenderlo a fondo | ["steps", ["Seudoobstrucción colónica (síndrome de Ogilvie)", "Colitis isquémica"]]
+Seudoobstrucción colónica (síndrome de Ogilvie): el tratamiento inicial consiste en el cese de la administración de medicamentos que puedan contribuir a la ocurrencia de íleo.
+La neostigmina intravenosa, en dosis única de 2 mg, también es extremadamente efectiva. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+Colitis isquémica: La mayor parte de la isquemia colónica se debe a un flujo bajo y/u oclusión de los vasos capilares. ~ Lo tomaron en el examen ~ Conarem 2019
+Las películas simples pueden revelar la “impresión del pulgar”, que resulta del edema mucoso y la hemorragia submucosa.
 == Vólvulo | ["scale",[["warn","Sigmoide","90 %; grano de café; destorcer con endoscopio"],["bad","Ciego","joven; se opera"]]]
 Anciano estreñido, panza enorme de golpe: grano de café. ~ Sigmoide: grano de café
 Se destuerce con el endoscopio, y se opera en la misma internación, porque vuelve. ~ Devolvulación → sigmoidectomía programada
@@ -174,51 +165,48 @@ Después de una cirugía de aorta: diarrea con sangre. ~ Colitis isquémica ~ Co
 Ocho de cada diez pacientes con colitis isquémica se curan sin operarse. ~ Mayoría: tratamiento médico
 == Clostridioides | ["cards",[["💊","Tomó antibiótico"],["💩","Diarrea con olor"],["🧼","Agua y jabón, no alcohol"],["💉","Vancomicina ORAL"]]]
 Vancomicina por boca, o fidaxomicina. En vena no llega. ~ Vancomicina oral o fidaxomicina
-== Caso | ["caso",["☕","Hombre de 82 años. Panza como tambor hace un día. Grano de café. Tenso, con defensa, lactato 5.","¿Endoscopio?"]]
-Tiene el abdomen duro y el lactato alto: esa parte del intestino ya está muerta. ~ Defensa + lactato: gangrena
-Si está muerto no se lo destuerce, porque soltaría toxinas y podría perforarse. ~ No devolvular
-Se saca ese tramo con una operación de Hartmann. ~ Hartmann
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2024.", "En la seudoobstrucción del colon (síndrome de Ogilvie):"]]
+La respuesta es: No hay una obstrucción mecánica. ~ No hay una obstrucción mecánica ~ Conarem 2024
+El cursillo lo explica así. Seudoobstrucción colónica (síndrome de Ogilvie): Es un trastorno funcional en el que el colon se dilata masivamente en ausencia de obstrucción mecánica.
 
 # 🚽 | El ano
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Hemorroides", "Fisura", "Absceso y fístula", "Un caso para pensar"]]
-Las enfermedades del ano son muy comunes, y el paciente suele decir siempre que son hemorroides, aunque no lo sean. Hay que preguntar bien. ~ Ano: ¿sangra, duele o supura?
-Si sangra y no duele, suelen ser hemorroides. Si duele al evacuar, una fisura. Y si hay un bulto con fiebre, un absceso. Vemos cómo se trata cada una.
-== Entenderlo a fondo | ["steps", ["Arriba de la línea dentada: no duele", "Abajo: duele mucho", "Vena: hemorroide", "Tajo: fisura", "Glándula: absceso"]]
-La línea dentada separa dos mundos. Arriba no hay nervios del dolor, y abajo está lleno. Por eso la hemorroide interna sangra sin doler. ~ Línea dentada: límite del dolor
-En la fisura, el dolor hace que el músculo se apriete. Apretado, llega menos sangre, y no cicatriza. Los remedios relajan ese músculo. ~ Fisura: espasmo e isquemia
-Un absceso se drena, no se trata con antibiótico. Si se espera, avanza y puede llegar a una infección muy grave. ~ Absceso: drenar
-En un mayor de cuarenta y cinco que sangra, no te conformes con ver hemorroides. Puede tener las dos cosas, así que se le hace una colonoscopia. ~ >45 años con sangrado: colonoscopia
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Hemorroides", "Fisura", "Absceso y fístula", "Una pregunta de examen"]]
+Ya vimos «Colon que no camina». El tema que sigue es El ano. ~ Cirugía, semana 28
+Para ubicarnos, esto dice el cursillo. Fisura anal: Es un desgarro del anodermo en la parte distal a la línea dentada.
+== Entenderlo a fondo | ["steps", ["Hemorroides", "Fisura anal", "Fístula anal"]]
+Hemorroides: el esfuerzo excesivo, el aumento de la presión abdominal y las heces duras aumentan la congestión venosa del plexo hemorroidal y causan el prolapso del tejido hemorroidal.
+El sangrado de las hemorroides de primer y segundo grados suele mejorar con la adición de fibra dietética, ablandadores de heces, aumento de la ingesta de líquidos y evitando la tensión.
+Fisura anal: la gran mayoría de las fisuras anales se produce en la línea media posterior. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+Los síntomas característicos incluyen dolor desgarrante con la defecación y hematoquecia.
+Fístula anal: la fístula extraesfintérica se origina en la pared rectal y sigue alrededor de ambos esfínteres para salir lateralmente, por lo general en la fosa isquiorrectal; éstas fístulas son raras y el tratamiento depende tanto de la anatomía de la fístula como de su etiología. ~ Lo tomaron en el examen ~ EU FCM-UNA 2026
+El objetivo del tratamiento es la erradicación de la sepsis sin sacrificar la continencia.
 == Hemorroides | ["scale",[["ok","I","sangra, no sale"],["ok","II","sale y entra sola"],["warn","III","la empuja"],["bad","IV","no entra"]]]
 La hemorroide interna está cubierta de mucosa, y por eso sangra pero no duele. ~ Interna: mucosa, indolora ~ Conarem 2024
-Externa: piel, y duele cuando se trombosa. ~ Externa trombosada: extirpar <72 h
 Fibra, banda en dos y tres, cirugía en cuatro. ~ I–II: fibra, banda · IV: cirugía
 Sangrado en mayor de cuarenta y cinco: no le eches la culpa a la hemorroide sin mirar el colon. ~ ≥45 años: colonoscopia
 == Fisura | ["steps",["Heces duras","Se raja atrás","Duele horrible al evacuar","El esfínter se cierra","No cicatriza"]]
 La fisura típica está atrás, en la línea media. ~ Posterior media ~ Conarem Sub 2023
 Al costado: pensá en Crohn, tuberculosis, V I H o cáncer. ~ Lateral: buscar otra causa
-Baños tibios, fibra y diltiazem en crema. ~ Diltiazem o nitroglicerina tópica
 Si no cura con tratamiento, se corta parte del esfínter interno. ~ Esfinterotomía lateral interna
 == Absceso y fístula | ["scale",[["ok","Interesfinteriana","la más común"],["warn","Transesfinteriana","viene del isquiorrectal"],["bad","Extraesfinteriana","la más rara"]]]
 Absceso se abre hoy. Antibiótico solo no sirve. ~ Absceso: drenar
 El absceso isquiorrectal suele dejar una fístula que atraviesa el esfínter. ~ Transesfinteriana ~ Conarem Sub 2023
 La fístula extraesfinteriana es la menos frecuente. ~ Extraesfinteriana ~ FCM-UNA 2026
-Goodsall: si se abre atrás, va curva al medio. ~ Regla de Goodsall
 Si el prolapso del recto es chico, se repara con la técnica de Delorme. ~ Delorme ~ Conarem Sub 2023
 Presión de reposo: cuarenta a ochenta, del interno. ~ Reposo: 40–80 mmHg ~ Conarem Sub 2024
-== Caso | ["caso",["⚫","Diabético con absceso perianal drenado ayer. Hoy fiebre 39,5, piel negra en el escroto, crepita, presión 80/50.","¿Cambiás el antibiótico?"]]
-Tiene la piel negra, gas en los tejidos y está en shock: es una gangrena de Fournier. ~ Gangrena de Fournier
-Cada hora que pasa, sube la mortalidad. ~ Urgencia quirúrgica
-Desbridar todo, antibiótico amplio con clindamicina, y volver a mirar en un día. ~ Desbridar + carbapenem + vancomicina + clindamicina
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "Un absceso isquiorrectal puede dar en consecuencia una fístula:"]]
+La respuesta es: Transesfinteriana. ~ Transesfinteriana ~ Cursillo de Apo
+El cursillo lo explica así. La fístula transesfintérica resulta de un absceso isquiorrectal y se extiende a través de los esfínteres internos y externos; el tratamiento depende de su ubicación en el complejo del esfínter, las fístulas que incluyen menos de 30% de los músculos del esfínter a menudo se pueden tratar con esfinterotomía.
 
 # 📍 | Apéndice
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "El cuento", "Quiénes engañan", "Operar", "Tumores", "Un caso para pensar"]]
-El apéndice es un tubito cerrado que sale del ciego. Si se tapa, se llena de moco, se hincha, se infecta, y al final se perfora. Es la urgencia quirúrgica más común. ~ Apendicitis: el apéndice se tapa y se infecta
-El dolor empieza alrededor del ombligo y después baja a la derecha. Vemos ese relato, en quiénes engaña, y qué hacer si aparece un tumor.
-== Entenderlo a fondo | ["steps", ["Se tapa", "Se llena de moco", "Duele el ombligo", "Se inflama por fuera", "Duele a la derecha"]]
-El primer dolor es vago, porque los nervios de adentro no localizan bien. Cuando la inflamación toca el peritoneo, el dolor se vuelve preciso y baja a la derecha. ~ Visceral → somático
-Por eso el orden vale tanto: dolor, después falta de apetito y vómito, y al final la fiebre. Si vomitó primero, dudá. ~ Orden: dolor, vómito, fiebre
-Engaña en los extremos: el niño chico, el anciano y la embarazada. En ellos se perfora más, porque se tarda en pensarlo. ~ Atípica: niños, ancianos, embarazadas
-Darle un calmante no esconde el diagnóstico. El examen sigue siendo útil, y el paciente sufre menos. ~ Analgesia: no enmascara
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El cuento", "Quiénes engañan", "Operar", "Tumores", "Una pregunta de examen"]]
+Dejamos atrás «El ano» y empezamos Apéndice. ~ Cirugía, semana 28
+Para ubicarnos, esto dice el cursillo. Adenocarcinoma: el modo de presentación más común para el carcinoma apendicular es la apendicitis aguda. ~ Lo tomaron en el examen ~ Conarem 2020
+== Entenderlo a fondo | ["steps", ["Apendicitis en el embarazo", "Adenocarcinoma"]]
+Apendicitis en el embarazo: Ocurre principalmente en el primer y segundo trimestres.
+El riesgo de pérdida fetal es de hasta 36% si se produce una perforación apendicular.
+Adenocarcinoma: la supervivencia general a 5 años es de 55% y varía según la etapa y el grado.
+Tienen un riesgo significativo de neoplasias sincrónicas y metacrónicas.
 == El cuento | ["steps",["Dolor en el ombligo","No quiere comer","Náuseas","Baja a la derecha","Fiebre"]]
 Primero duele, y después vomita. Si vomita primero, dudá. ~ Dolor ANTES que vómito
 Se corre porque al principio duele la víscera, y después el peritoneo. ~ Visceral → parietal
@@ -228,28 +216,28 @@ Si además tiene diarrea, puede estar ya perforada. ~ Diarrea: perforación ~ Co
 V I H: los blancos no suben. ~ VIH: sin leucocitosis absoluta ~ Conarem 2025
 Embarazo: más apéndices sanos en el segundo trimestre. ~ Negativas: 2.º trimestre ~ Conarem 2021
 Ecografía primero en niños y embarazadas, y después resonancia. ~ Eco → RM
-En el embarazo, no esperes: si se rompe se pierde uno de cada tres bebés. ~ Perforada: pérdida fetal ≈35 %
-== Operar | ["scale",[["ok","Simple","laparoscopia; una dosis de antibiótico"],["warn","Absceso","drenar + antibiótico"],["warn","Estaba sano","inflamatoria pélvica, ganglios"],["bad","Mucocele","abrir, sin romper"]]]
+== Operar | ["scale", [["ok", "Simple", "laparoscopia; una dosis de antibiótico"], ["warn", "Absceso", "drenar + antibiótico"], ["warn", "Estaba sano", "inflamatoria pélvica, ganglios"]]]
 Apéndice sano: lo más común, inflamatoria pélvica. ~ Apéndice normal: EIP ~ Conarem 2019
 Mucocele: pasar a cirugía abierta, para no derramarlo. ~ Mucocele: convertir ~ Conarem 2025 y Sub 2023
 Si sangra la arteria, ampliá la herida hacia adentro. ~ Extender medialmente ~ Conarem Sub 2026
 == Tumores | ["scale",[["ok","Carcinoide <1 cm, punta","con sacar el apéndice alcanza"],["bad",">2 cm o base","hemicolectomía derecha"],["bad","Adenocarcinoma","se presenta como apendicitis"]]]
 El adenocarcinoma del apéndice se presenta como si fuera una apendicitis. ~ Adenocarcinoma: apendicitis aguda ~ Conarem 2020
 Con metástasis en el hígado y rubor: sacar las dos cosas. ~ Carcinoide + metástasis: resecar ambas ~ FCM-UNA 2023
-== Caso | ["caso",["🗓️","Hombre de 40 años. Dolor derecho hace 8 días, masa que se toca, 37,9. Tomografía: flemón sin absceso.","¿Lo operás hoy?"]]
-Ocho días y masa: todo pegado. Si operás, terminás sacando medio colon. ~ Plastrón: no operar de entrada
-Se trata con antibiótico, y se lo controla de cerca. ~ Antibiótico
-A las seis semanas, colonoscopia, porque a los cuarenta puede ser un cáncer. ~ ≥40 años: colonoscopia a las 6–8 semanas
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2020.", "¿Cuál es la forma de presentación más frecuente de un adenocarcinoma de apéndice?"]]
+La respuesta es: Apendicitis aguda. ~ Apendicitis aguda ~ Conarem 2020
+El cursillo lo explica así. El modo de presentación más común para el carcinoma apendicular es la apendicitis aguda.
 
 # 🫐 | Bazo
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cuándo sacarlo", "Sin bazo", "Quistes y arteria", "Un caso para pensar"]]
-El bazo filtra la sangre, elimina los glóbulos viejos y defiende contra ciertas bacterias. Se puede vivir sin él, pero con más riesgo de una infección grave. ~ Bazo: filtra la sangre y defiende
-Vemos en qué enfermedades conviene sacarlo, qué vacunas necesita ese paciente, y otros problemas del bazo.
-== Entenderlo a fondo | ["steps", ["Filtra glóbulos viejos", "Atrapa bacterias con cápsula", "Si se agranda: retiene células", "Sin bazo: riesgo de por vida"]]
-En la esferocitosis, el glóbulo está mal hecho, pero el que lo destruye es el bazo. Al sacarlo, el defecto sigue, y la anemia se corrige. ~ Esferocitosis: mejora sin bazo
-Sin bazo, una fiebre puede terminar en muerte en menos de un día. El paciente tiene que tener antibiótico en su casa y consultar ante la primera fiebre. ~ Fiebre sin bazo: emergencia
-Las vacunas van dos semanas antes si la cirugía es programada. Si fue de urgencia, dos semanas después. ~ Vacunas: 2 semanas antes o después
-Son tres: neumococo, meningococo y Haemophilus. Más la de la gripe todos los años. ~ Neumococo, meningococo, Hib, influenza
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cuándo sacarlo", "Sin bazo", "Quistes y arteria", "Una pregunta de examen"]]
+En la clase anterior vimos «Apéndice». Ahora pasamos a otro tema: Bazo. ~ Cirugía, semana 28
+Para ubicarnos, esto dice el cursillo. Quistes: La infección parasitaria es la causa más frecuente de quistes esplénicos en todo el mundo y la mayoría se debe a las especies de Echinococcus. ~ Lo tomaron en el examen ~ Conarem 2023
+== Entenderlo a fondo | ["steps", ["Esferocitosis hereditaria", "Quistes", "Aneurisma de la arteria esplénica", "Vacunación"]]
+Esferocitosis hereditaria: Es el tipo más frecuente de anemia hemolítica para la que se indica la esplenectomía y es el tercer tipo más frecuente de anemia hemolítica congénita en general. ~ Es el tipo más frecuente de anemia hemolítica para la que se indica la esplenectomía
+Quistes: los quistes parasitarios sintomáticos se tratan mejor con esplenectomía.
+Los quistes no parasitarios son los quistes dermoides, epidermoides y epiteliales, el tratamiento depende de si producen síntomas o no, si son asintomáticos se pueden observar.
+Aneurisma de la arteria esplénica: Aunque el aneurisma de la arteria esplénica es poco frecuente, es el aneurisma de la arteria visceral más común. ~ Es el aneurisma de la arteria visceral más común
+El aneurisma surge en la porción media a distal de la arteria esplénica.
+Vacunación: si la esplenectomía se realiza de manera urgente, las vacunas se pueden administrar después de la operación y se debe considerar el retraso de la administración durante 2 semanas para evitar la inmunodepresión transitoria asociada con la cirugía.
 == Cuándo sacarlo | ["scale",[["bad","Trauma inestable",""],["warn","Esferocitosis con síntomas","desde los 6 años"],["warn","Púrpura inmune","si fallan corticoide e Ig"]]]
 En la púrpura inmune se saca el bazo cuando fallan los corticoides y la inmunoglobulina. ~ PTI refractaria ~ Conarem 2025
 En la esferocitosis se saca si la anemia da síntomas. ~ Esferocitosis sintomática ~ Conarem 2022
@@ -262,8 +250,8 @@ Después de sacar el bazo, suben las plaquetas. ~ Trombocitosis posesplenectomí
 == Quistes y arteria | ["scale",[["warn","Hidatídico","no pinchar a ciegas"],["bad","Aneurisma esplénico","embarazo: se rompe"]]]
 El quiste más común del bazo es el parasitario. ~ Quiste: Echinococcus ~ Conarem 2023
 Aneurisma de la esplénica: tratar si mide dos centímetros o quiere embarazo. ~ ≥2 cm o embarazo: tratar
-== Caso | ["caso",["🚨","Hombre sin bazo hace 6 años, sin vacunas. Fiebre hace 5 horas, manchas violetas, presión 70/40.","¿Esperás el cultivo?"]]
-Sepsis fulminante postesplenectomía. Mata a la mitad. ~ OPSI: mortalidad 50 %
-En una persona sin bazo, el germen casi siempre es el neumococo. ~ S. pneumoniae
-Se le dan ceftriaxona y vancomicina en minutos, sin esperar los estudios. ~ Ceftriaxona + vancomicina inmediatas
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2023.", "¿Cuál es la causa más frecuente de los quistes esplénicos?"]]
+La respuesta es: Infección parasitaria. ~ Infección parasitaria ~ Conarem 2023
+El cursillo lo explica así. Quistes: La infección parasitaria es la causa más frecuente de quistes esplénicos en todo el mundo y la mayoría se debe a las especies de Echinococcus.
 Con esto cerramos la semana veintiocho. ¡Bien, doc!
+

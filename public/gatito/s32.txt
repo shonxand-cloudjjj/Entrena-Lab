@@ -18,14 +18,16 @@ La tríada de Whipple es la del insulinoma: síntomas de azúcar baja, azúcar b
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🟤 | Hígado: falla y cirrosis
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Child-Pugh", "Presión portal", "Falla aguda", "Un caso para pensar"]]
-El hígado fabrica proteínas, limpia la sangre y elimina tóxicos. Cuando se llena de cicatrices, es una cirrosis, y va perdiendo esas funciones de a poco. ~ El hígado deja de funcionar
-Antes de operar a un cirrótico hay que saber cuánta reserva le queda. Vemos cómo se mide, qué pasa cuando sube la presión de la vena porta, y la falla que aparece de golpe.
-== Entenderlo a fondo | ["steps", ["Hígado con cicatriz", "No fabrica albúmina ni factores", "No limpia tóxicos", "Sube la presión portal", "Riesgo al operar"]]
-El Child usa dos análisis de fábrica, albúmina y coagulación, uno de limpieza, la bilirrubina, y dos signos, la ascitis y la confusión. ~ Child: 3 análisis + 2 signos
-Operar a un Child C mata a más de la mitad. Muchas veces, lo mejor es no operar, o mejorar al paciente antes. ~ Mortalidad: A 10 % · B 30 % · C >70 %
-El TIPS es un puente que une dos venas dentro del hígado. Baja la presión y para el sangrado, pero la sangre ya no se filtra, y puede dar confusión. ~ TIPS: riesgo de encefalopatía
-En la falla aguda, el hígado estaba sano y se murió en días. Lo que mata es el edema del cerebro, y puede necesitar un trasplante urgente. ~ Falla aguda: edema cerebral
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Child-Pugh", "Presión portal", "Falla aguda", "Una pregunta de examen"]]
+Empezamos la semana con este tema: Hígado: falla y cirrosis. Primero te cuento de qué se trata, y después vamos paso a paso. ~ Cirugía, semana 32
+Para ubicarnos, esto dice el cursillo. Insuficiencia hepática aguda: se define por la aparición de encefalopatía de origen hepático en término de 26 semanas de acaecer una lesión grave del hígado en un sujeto sin el antecedente de hepatopatía ni hipertensión portal.
+== Entenderlo a fondo | ["steps", ["Insuficiencia hepática aguda", "Sistema de calificación de Child-Turcotte-Pugh", "Síndrome de Budd-Chiari"]]
+Insuficiencia hepática aguda: la causa más común de muerte es la hipertensión intracraneal por edema cerebral, seguida de septicemia y falla de múltiples órganos y sistemas. ~ Lo tomaron en el examen ~ Conarem 2022
+En países occidentales, el 65% de los casos de insuficiencia hepática aguda son consecuencia de fármacos y toxinas, de las cuales el paracetamol es la causa más común.
+Sistema de calificación de Child-Turcotte-Pugh: este sistema demostró su utilidad para predecir los factores de riesgo de operaciones intraabdominales realizadas en pacientes cirróticos.
+Numerosos estudios han demostrado tasas de mortalidad quirúrgica general de 10% para pacientes con cirrosis clase A, 30% con cirrosis de clase B y 75 a 80% para la clase C. ~ Lo tomaron en el examen ~ Conarem 2019
+Síndrome de Budd-Chiari: es una hepatopatía congestiva poco común que se caracteriza por la obstrucción del flujo venoso hepático.
+Los trastornos mieloproliferativos primarios, como la policitemia rubra o la trombocitopenia esencial, son la causa de 35 a 50% de los casos primarios del síndrome.
 == Child-Pugh | ["cards",[["🟡","Bilirrubina"],["🥚","Albúmina"],["🩸","INR"],["💧","Ascitis"],["🧠","Encefalopatía"]]]
 Cinco cosas, de uno a tres puntos cada una. ~ 5 variables, 1–3 puntos
 A: cinco a seis. B: siete a nueve. C: diez a quince. ~ A 5–6 · B 7–9 · C 10–15 ~ Conarem 2020
@@ -34,55 +36,50 @@ Operar a un C: ocho de cada diez mueren. ~ C: mortalidad 80 % ~ Conarem 2019
 Budd Chiari: tapa las venas de salida. ~ Budd-Chiari: postsinusoidal ~ Conarem Sub 2026
 Dolor, ascitis e hígado grande de golpe. ~ Dolor + ascitis + hepatomegalia
 Lo que mata es que sangren las várices. ~ Muerte: várices
-Si no para con bandas: T I P S. ~ TIPS precoz <72 h en Child B–C
 == Falla aguda | ["steps",["Paracetamol","INR alto + confuso","Cerebro se hincha","N-acetilcisteína","Trasplante"]]
 Lo que los mata es la hinchazón del cerebro, que sube la presión dentro del cráneo. ~ Muerte: hipertensión intracraneal ~ Conarem 2022
 Paracetamol es la primera causa en occidente. N acetilcisteína siempre. ~ Paracetamol: N-acetilcisteína
-== Caso | ["caso",["🧮","Hombre con cirrosis: bilirrubina 2,5, albúmina 3, INR 1,9, sin encefalopatía, ascitis controlada. Quieren sacarle la vesícula sin urgencia.","¿Clase?"]]
-Dos, dos, dos, uno y dos: nueve puntos. B alta. ~ 2 + 2 + 2 + 1 + 2 = 9: Child B
-B con hipertensión portal: riesgo alto. Mejorar primero, y si se opera, laparoscopia en un centro experto. ~ Optimizar; laparoscopia en centro experto
-Si no tiene síntomas, no la toques. ~ Asintomático: no operar
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "¿A qué clasificación de Child-Turcotte-Pugh corresponde un varón de 50 años con cirrosis hepática, bilirrubina de 4 mg/dl, albúmina 2 g/dl, INR 2,5, sin encefalopatía ni ascitis?"]]
+La respuesta es: Clase C. ~ Clase C ~ Cursillo de Apo
 
 # 🫧 | Quistes, abscesos y tumores benignos
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Abscesos", "Quistes", "Tumores buenos", "Un caso para pensar"]]
-Con la ecografía es muy común encontrar algo en el hígado que nadie esperaba. Muchas veces es un quiste o un tumor benigno, y no hay que hacer nada. ~ Manchas en el hígado que no son cáncer
-Vemos primero las infecciones, que son los abscesos, después los quistes, incluido el del parásito, y por último los tumores benignos: cuál se deja y cuál se opera.
-== Entenderlo a fondo | ["steps", ["Mancha en el hígado", "¿Fiebre?: absceso", "¿Agua?: quiste", "¿Contraste?: hemangioma o adenoma", "¿Cirrosis?: cáncer"]]
-El absceso por bacterias suele venir de la vía biliar o del intestino. Se drena, y se busca de dónde vino. ~ Piógeno: drenar + buscar el origen
-El de la ameba es de alguien joven, de zona endémica. Casi siempre se cura con metronidazol, sin drenarlo. ~ Amebiano: metronidazol, sin drenaje
-El quiste hidatídico no se punza sin preparación. Si se derrama puede causar una anafilaxia y sembrar el abdomen. ~ Hidatídico: albendazol antes
-El hemangioma no se biopsia, porque sangra, y no se opera porque no se transforma. El adenoma sí preocupa, porque puede romperse o volverse maligno. ~ Hemangioma: dejar · Adenoma >5 cm: operar
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Abscesos", "Quistes", "Tumores buenos", "Una pregunta de examen"]]
+Dejamos atrás «Hígado: falla y cirrosis» y empezamos Quistes, abscesos y tumores benignos. ~ Cirugía, semana 32
+Para ubicarnos, esto dice el cursillo. Lesiones hepáticas benignas: los quistes hepáticos son las lesiones hepáticas encontradas más a menudo.
+== Entenderlo a fondo | ["steps", ["Hígado", "Absceso hepático amebiano", "Lesiones hepáticas benignas"]]
+Hígado: el hígado es el órgano más grande del cuerpo con un peso aproximado de 1.500 g.
+El lóbulo derecho constituye 60 a 70% de la masa hepática, el lóbulo izquierdo y el lóbulo caudado constituyen el resto.
+Absceso hepático amebiano: Entamoeba histolytica es un parásito endémico, el absceso amebiano es el tipo más común de absceso hepático en todo el mundo. ~ El absceso amebiano es el tipo más común de absceso hepático en todo el mundo
+En casi todos los pacientes es positiva la prueba de anticuerpos fluorescentes contra E. histolytica, que tiene gran sensibilidad, por ello es poco posible que exista amebiasis si los resultados son negativos.
+Lesiones hepáticas benignas: la mayor parte se descubren en forma incidental, las lesiones grandes originan síntomas como consecuencia de la compresión de órganos vecinos o de trombosis intermitente.
+Conllevan un riesgo significativo de rotura espontánea con hemorragia intraperitoneal y también tienen riesgo de transformación maligna, por lo tanto, se recomienda la resección quirúrgica si son grandes (> 4-5 cm). ~ Lo tomaron en el examen ~ Conarem 2019
 == Abscesos | ["scale",[["bad","Piógeno","varios gérmenes, derecho: drenar"],["warn","Amebiano","joven, pasta de anchoa: metronidazol, sin drenar"]]]
 Los dos van más al lado derecho. ~ Lóbulo derecho ~ Conarem 2023
 En Estados Unidos, el piógeno. En el mundo, el amebiano. ~ EE. UU.: piógeno · Mundo: amebiano ~ Conarem 2025
 == Quistes | ["scale",[["ok","Simple","el más común; nada"],["bad","Hidatídico","ovejas, perro; membranas adentro"]]]
 Hidatídico: ecografía y tomografía lo ven bien. ~ Hidatidosis: eco y TC ~ Conarem Sub 2024
-Albendazol antes, y sacar sin derramar. Si se derrama, anafilaxia. ~ Albendazol + cirugía o PAIR
 En dos mil veinticinco marcaron parásito como causa más frecuente de quiste. Los libros dicen simple. ~ 📝 Nota: Conarem 2025, parasitaria; en general, simple
 == Tumores buenos | ["scale",[["ok","Hemangioma","se llena desde el borde; no biopsiar"],["bad","Adenoma","anticonceptivos; sangra; operar"],["ok","Hiperplasia focal","cicatriz en el centro; nada"]]]
 Hemangioma: la tomografía se llena de afuera hacia adentro. ~ Hemangioma: realce centrípeto
 El adenoma del hígado se relaciona con los anticonceptivos. ~ Adenoma: ACO ~ Conarem 2021
 Es el benigno que se opera aunque no moleste. ~ Adenoma: resecar ~ Conarem 2019
-== Caso | ["caso",["💥","Mujer de 32 años con anticonceptivos hace 10 años. Dolor derecho súbito, presión 80/50, líquido en el abdomen. Hígado con masa de 8 cm.","¿Ectópico?"]]
-Hay que descartarlo, pero la masa cuenta otra historia. ~ β-hCG + eco
-Es un adenoma del hígado que se rompió y está sangrando. ~ Adenoma hepático roto
-Reanimar y embolizar. Se saca después, en frío. ~ Embolización → resección diferida
-Y no puede volver a tomar estrógenos. ~ Suspender ACO
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2021.", "La tumoración sólida benigna más común en el hígado es:"]]
+La respuesta es: Hemangioma. ~ Hemangioma ~ Conarem 2021
+El cursillo lo explica así. Los hemangiomas son las masas sólidas benignas más comunes en el hígado.
 
 # 🎗️ | Cáncer de hígado y vía biliar
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Hepatocarcinoma", "Metástasis", "Colangiocarcinoma", "Un caso para pensar"]]
-El tumor maligno más común en el hígado es una metástasis, sobre todo del colon. El que nace en el propio hígado es el hepatocarcinoma, y casi siempre aparece sobre una cirrosis. ~ Tumores malignos del hígado y de la vía biliar
-Vemos cómo se reconoce por la forma en que toma el contraste, y qué se le ofrece. Después, el cáncer de los conductos de la bilis.
-== Entenderlo a fondo | ["steps", ["Cirrosis", "Nódulos que se regeneran", "Uno se vuelve maligno", "Se alimenta de arteria", "Brilla y se lava"]]
-El hígado sano recibe la mayor parte de su sangre de la vena porta. El tumor la recibe de la arteria. Por eso brilla primero y se apaga antes. ~ Realce arterial + lavado: diagnóstico
-A todo cirrótico se le hace una ecografía cada seis meses. Encontrarlo chico es la diferencia entre curarlo y no. ~ Ecografía cada 6 meses
-El trasplante cura dos enfermedades a la vez, el tumor y la cirrosis. Se hace si es uno de hasta cinco, o hasta tres de tres centímetros. ~ Criterios de Milán
-El colangiocarcinoma tapa la bilis. Amarillo, picazón y sin dolor. Aparece más en el que tiene colangitis esclerosante. ~ Colangiocarcinoma: ictericia indolora
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Hepatocarcinoma", "Colangiocarcinoma", "Una pregunta de examen"]]
+En la clase anterior vimos «Quistes, abscesos y tumores benignos». Ahora pasamos a otro tema: Cáncer de hígado y vía biliar. ~ Cirugía, semana 32
+Para ubicarnos, esto dice el cursillo. Maniobra de Pringle: consiste en la sujeción de la tríada del portal que se realizó al comienzo para controlar la hemorragia debida a una lesión hepática traumática pero ya de uso general durante las resecciones hepáticas electivas.
+== Entenderlo a fondo | ["steps", ["Tumores hepáticos malignos", "Cáncer colorrectal metastásico"]]
+Tumores hepáticos malignos: pueden clasificarse como primarios o metastásicos.
+El tumor más común que se observa en el hígado es el cáncer colorrectal metastásico. ~ El tumor más común que se observa en el hígado es el cáncer colorrectal metastásico
+Cáncer colorrectal metastásico: >50 a 60% de los individuos diagnosticados con cáncer colorrectal desarrollan metástasis hepáticas a lo largo de su vida.
+La extirpación de metástasis en el hígado ha sido parte sistemática del tratamiento del cáncer colorrectal.
 == Hepatocarcinoma | ["cards",[["🫀","Cirrosis"],["🦠","Hepatitis B sin cirrosis"],["🩻","Brilla y se lava"],["🔎","Eco cada 6 meses"]]]
 Se llena rápido y se vacía rápido: no hace falta biopsia en el cirrótico. ~ Realce arterial + lavado: diagnóstico
 Si se puede, el mejor tratamiento es sacarlo. ~ Resección ~ Conarem 2020
 Con cirrosis: trasplante si es uno de cinco, o tres de tres. ~ Milán: 1 ≤5 cm o 3 ≤3 cm
-== Metástasis | ["scale",[["bad","Lo más común","del colon"],["ok","¿Se puede sacar?","si queda hígado: 20–30 %"]]]
 Lo que importa es cuánto hígado queda. ~ Hígado residual ~ Conarem 2019
 Es lo más común que se ve en el hígado. ~ Tumor más común: metástasis colorrectal
 Couinaud: dos y tres es el lateral izquierdo. Seis y siete, el posterior derecho. ~ II–III: lateral izq · VI–VII: posterior der ~ Conarem 2018 y Sub 2023
@@ -90,20 +87,21 @@ La maniobra de Pringle consiste en apretar la tríada portal, para cortar el san
 == Colangiocarcinoma | ["scale",[["bad","Klatskin","donde se juntan los conductos"],["warn","Bismuth IIIb","llega al izquierdo"],["bad","Bismuth IV","los dos lados"]]]
 El tumor de Klatskin está arriba, donde se juntan los dos conductos del hígado. ~ Klatskin: tercio superior ~ Conarem 2018
 Tres B: izquierdo secundario. Cuatro: los dos. ~ IIIb: izquierdo · IV: ambos ~ Conarem 2025 y Sub 2023
-== Caso | ["caso",["🟡","Hombre de 66 años, amarillo sin dolor hace 3 semanas, se rasca, bajó 7 kilos. Vesícula grande que se palpa y no duele.","¿Piedra?"]]
-Vesícula grande, amarillo y sin dolor: Courvoisier. Tumor, no piedra. ~ Courvoisier: neoplasia
-Con piedras la vesícula está arrugada, y no se estira. ~ Litiasis: vesícula escleroatrófica
-Se le pide una tomografía, y si hace falta, una ecoendoscopia. ~ TC pancreática ± ecoendoscopía
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "En el transcurso de una cirugía programada de hepatectomía derecha por un hepatocarcinoma, se realiza pinzamiento de la trìada portal para control de la hemorragia. ¿Cómo se llama esta maniobra?"]]
+La respuesta es: Pringle. ~ Pringle ~ Cursillo de Apo
+El cursillo lo explica así. Maniobra de Pringle: consiste en la sujeción de la tríada del portal que se realizó al comienzo para controlar la hemorragia debida a una lesión hepática traumática pero ya de uso general durante las resecciones hepáticas electivas.
 
 # 🟢 | Vesícula
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Piedras", "Se inflama", "Se parece", "Bouveret", "Un caso para pensar"]]
-La vesícula guarda la bilis, y ahí pueden formarse piedras. La mayoría de la gente que las tiene no siente nada, y no se opera. ~ Vesícula: piedras que tapan
-El cólico aparece cuando una piedra tapa la salida por un rato. Si queda trabada, la vesícula se inflama, y eso es la colecistitis. Vemos esa diferencia y las formas raras.
-== Entenderlo a fondo | ["steps", ["Bilis con mucho colesterol", "Se hacen cristales", "Piedra", "Tapa el cístico: cólico", "Se queda: colecistitis"]]
-El cólico dura menos de seis horas, y después desaparece por completo. Si sigue doliendo, tiene fiebre, o el examen duele, ya es una colecistitis. ~ Cólico <6 h · Colecistitis: persiste
-El signo de Murphy es que deja de respirar cuando le apretás bajo las costillas a la derecha. La vesícula inflamada baja y choca con tu mano. ~ Murphy: detiene la inspiración
-Operar en los primeros días es mejor que esperar semanas. Está menos pegada, y el paciente no vuelve con otro ataque. ~ Colecistectomía temprana
-El paso más peligroso es confundir el colédoco con el cístico. Por eso hay que ver bien los dos tubos que entran a la vesícula antes de cortar. ~ Visión crítica de seguridad
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Piedras", "Se inflama", "Se parece", "Bouveret", "Una pregunta de examen"]]
+Ya vimos «Cáncer de hígado y vía biliar». El tema que sigue es Vesícula. ~ Cirugía, semana 32
+Para ubicarnos, esto dice el cursillo. Colecistitis aguda: en menos de 1% de las colecistitis agudas, la causa es un tumor que ocluye el conducto cístico.
+== Entenderlo a fondo | ["steps", ["Vesícula biliar y sistema biliar extrahepático", "Colecistitis aguda", "Íleo por cálculo biliar"]]
+Vesícula biliar y sistema biliar extrahepático: la vesícula tiene forma de pera y mide de 7 a 10 cm, con una capacidad de 30 a 50 ml.
+El moco secretado dentro la vesícula se produce por las glándulas tubuloalveolares que se encuentran en la mucosa del infundíbulo y del cuello.
+Colecistitis aguda: en 90-95% de los pacientes la colecistitis aguda es secundaria a cálculos biliares. ~ Lo tomaron en el examen ~ FCM-UNA 2022 y 2021
+La colecistitis aguda se inicia como un ataque de cólico biliar, pero el dolor no disminuye, no desaparece y puede persistir varios días.
+Íleo por cálculo biliar: puede ocurrir cuando una cálculo grande pasa de la vesícula biliar directamente al intestino a través de una fístula coledocoentérica.
+El manejo consiste en aliviar la obstrucción y remover el cálculo, los proximales pueden ser extraídos por endoscopia y los más distales por enterolitotomía ya sea por vía abierta o laparoscópica.
 == Piedras | ["bili","lit"]
 Más de la mitad colesterol: piedra de colesterol. ~ Colesterol: >50 % ~ FCM-UNA 2025
 Las piedras que no dan síntomas no se operan. ~ Asintomática: observar
@@ -121,22 +119,18 @@ Joven con dolor derecho y flujo: Fitz Hugh Curtis. ~ Fitz-Hugh-Curtis ~ Conarem 
 Sin piedras: cinco a diez por ciento, en pacientes críticos. ~ Alitiásica: 5–10 % ~ FCM-UNA 2021
 == Bouveret | ["steps",["Piedra grande","Agujero al duodeno","Se traba en el píloro: Bouveret","O en el íleon: íleo biliar"]]
 Si la piedra pasa al duodeno y tapa la salida del estómago, es el síndrome de Bouveret. ~ Bouveret ~ Conarem 2026
-== Caso | ["caso",["✂️","Día 3 de una colecistectomía. Dolor, fiebre, panza hinchada. Ecografía: líquido. Bilirrubina 2,4.","¿Qué pasó?"]]
-Está saliendo bilis dentro del abdomen: es una fuga biliar. ~ Fuga biliar
-Casi siempre sale del muñón del conducto cístico, donde se puso el clip. ~ Muñón cístico, conducto de Luschka
-Drenar, y C P R E con stent. ~ Drenaje percutáneo + CPRE con stent
-Las lesiones de la vía biliar son casi todas nuestras. ~ Lesión: iatrogénica ~ Conarem 2024
-Por eso, la visión crítica antes de cortar. ~ Visión crítica de seguridad
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Primer Turbo FCM-UNA.", "La colecistitis aguda, o infección de la vesícula biliar, se asocia con cálculos biliares en 90 a 95% de los casos. En raras ocasiones, puede producirse una colecistitis calcárea o acalculosa, sobre todo en pacientes:"]]
+La respuesta es: Con enfermedades agudas. ~ Con enfermedades agudas ~ Primer Turbo FCM-UNA
 
 # 🚰 | Colédoco, colangitis y quistes
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Piedra en el colédoco", "Colangitis", "Quistes del colédoco", "Y 2 temas más", "Un caso para pensar"]]
-Cuando la piedra sale de la vesícula y se traba en el colédoco, que es el conducto principal, la bilis no pasa. El paciente se pone amarillo, con orina oscura. ~ La piedra en el conducto principal
-Si esa bilis detenida se infecta, es una colangitis, y es una urgencia. Vemos cómo se destapa. Después, los quistes, la colangitis esclerosante y el cáncer de vesícula.
-== Entenderlo a fondo | ["steps", ["Piedra en el colédoco", "La bilis no pasa", "Amarillo y orina oscura", "Suben bacterias", "Pasan a la sangre"]]
-La bilis detenida es un caldo de cultivo a presión. Las bacterias pasan directo a la sangre, y el paciente entra en shock en horas. ~ Colangitis: sepsis rápida
-Por eso, el antibiótico solo no alcanza. Lo que salva es destapar, y se hace por endoscopia, la CPRE. ~ Antibiótico + drenaje por CPRE
-La CPRE puede causar una pancreatitis, así que hoy no se usa para diagnosticar. Para eso está la resonancia. ~ Diagnóstico: colangiorresonancia
-Una vesícula dura y con calcio en la pared, o un pólipo de más de un centímetro, se sacan por el riesgo de cáncer. ~ Pólipo >10 mm: colecistectomía
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Piedra en el colédoco", "Colangitis", "Quistes del colédoco", "Y 2 temas más", "Una pregunta de examen"]]
+Dejamos atrás «Vesícula» y empezamos Colédoco, colangitis y quistes. ~ Cirugía, semana 32
+Para ubicarnos, esto dice el cursillo. Colangitis esclerosante primaria: es una enfermedad rara que se caracteriza por estenosis inflamatorias del árbol biliar intra- y extrahepático.
+== Entenderlo a fondo | ["steps", ["Clasificación de los quistes biliares : Tipo I", "Colangitis esclerosante primaria"]]
+Clasificación de los quistes biliares : Tipo I: tipo II: divertículo sacular de un conducto biliar extrahepático, es raro.
+Tipo III: dilatación del colédoco dentro de la pared del duodeno (coledococeles).
+Colangitis esclerosante primaria: la primaria se asocia en casi dos tercios de los individuos a colitis ulcerosa, también a tiroiditis de Riedel o fibrosis retroperitoneal. ~ Lo tomaron en el examen ~ Conarem 2021; Conarem 2026
+No se conoce un tratamiento curativo y el tratamiento médico es de apoyo.
 == Piedra en el colédoco | ["scale",[["ok","Primero","ecografía"],["ok","Duda","resonancia o ecoendoscopía"],["ok","Segura","CPRE para sacarla"]]]
 El primer estudio es la ecografía. ~ 1.º ecografía ~ Conarem 2021
 La piedra del colédoco se saca aunque no dé síntomas, a diferencia de la de la vesícula. ~ Asintomática: CPRE programada ~ Conarem 2018
@@ -156,21 +150,19 @@ También se asocia a la tiroiditis de Riedel. ~ Riedel ~ Conarem 2026
 Nueve de cada diez pacientes con cáncer de vesícula tienen piedras. ~ >90 % con colelitiasis ~ Conarem Sub 2025
 Alto en Chile, México y pueblos nativos. ~ Epidemiología ~ Conarem 2024
 T dos o T tres por casualidad: volver a operar. ~ T2–T3: ampliar ~ Conarem 2019
-== Caso | ["caso",["🌡️","Mujer de 72 años. Amarilla, 39,8, presión 78/45, no sabe dónde está. Colédoco de 14 mm con piedra.","¿Qué hace la diferencia?"]]
-Además de fiebre, ictericia y dolor, está confuso y en shock: es la pentada de Reynolds. ~ Reynolds
-Líquido, noradrenalina y antibiótico, pero lo que la salva es destapar. ~ Drenaje biliar: lo que salva
-C P R E en horas. Si no se puede, drenaje por la piel. ~ CPRE <12–24 h; alternativa: percutáneo
-La piedra puede esperar: alcanza con un stent. ~ Inestable: solo stent
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2026.", "¿Cuál es una característica de la Colangitis Esclerosante Primaria?"]]
+La respuesta es: Se asocia frecuentemente con enfermedades autoinmunes como la tiroiditis de Riedel. ~ Se asocia frecuentemente con enfermedades autoinmunes como la tiroiditis de Riedel ~ Conarem 2026
 
 # 🔥 | Pancreatitis aguda
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Diagnóstico", "Qué tan grave", "Las colecciones", "Tratar", "Un caso para pensar"]]
-En la pancreatitis aguda, las enzimas del páncreas se activan antes de tiempo y lo inflaman. La mayoría se cura en unos días, pero una parte se complica, y puede morir. ~ Pancreatitis aguda: por piedras o alcohol
-Vemos cómo se confirma, cómo se sabe qué tan grave es, qué colecciones de líquido se forman, y por qué casi nunca se opera al principio.
-== Entenderlo a fondo | ["steps", ["Primera semana: inflamación", "Pierde líquido", "Fallan órganos", "Semanas después: necrosis", "Puede infectarse"]]
-Hay dos momentos en los que se muere. Al principio, por la falla de órganos. Más tarde, por la infección de lo que se necrosó. ~ Muerte: temprana por SIRS, tardía por infección
-La tomografía en el primer día no sirve, porque la necrosis todavía no se ve. Se pide a los tres o cuatro días si no mejora. ~ TC: a las 72–96 h
-No se da antibiótico para prevenir. Se da si hay infección demostrada. ~ Sin antibiótico profiláctico
-Y si fue por piedras, se saca la vesícula en la misma internación. Si se va sin operar, uno de cada tres vuelve. ~ Biliar leve: colecistectomía en la misma internación
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Diagnóstico", "Qué tan grave", "Las colecciones", "Tratar", "Una pregunta de examen"]]
+En la clase anterior vimos «Colédoco, colangitis y quistes». Ahora pasamos a otro tema: Pancreatitis aguda. ~ Cirugía, semana 32
+Para ubicarnos, esto dice el cursillo. Páncreas: el páncreas es un órgano retroperitoneal situado en una posición oblicua hacia arriba, desde la arcada duodenal hasta el hilio esplénico.
+== Entenderlo a fondo | ["steps", ["Complicaciones locales de la pancreatitis aguda : Agudas", "Categorías de gravedad de la pancreatitis aguda : Pancreatit"]]
+Páncreas. Complicaciones locales de la pancreatitis aguda : Agudas: Agudas (<4 semanas, sin pared definida): acumulación líquida aguda pancreática (APFC), APFC infectada, acumulación necrótica aguda (ANC), ANC infectada. ~ Lo tomaron en el examen ~ Conarem Sub 2024 y FCM-UNA 2025
+Crónicas (>4 semanas, con pared definida): seudoquiste, seudoquiste infectado, necrosis de la pared (WON), WON infectada.
+Categorías de gravedad de la pancreatitis aguda : Pancreatitis leve: Pancreatitis leve: sin disfunción orgánica y sin complicaciones locales o sistémicas. ~ Lo tomaron en el examen ~ Conarem 2019, 2024 y Sub 2023
+Pancreatitis moderada: disfunción orgánica transitoria y/o complicación local estéril.
+Pancreatitis grave: disfunción orgánica persistente o complicaciones locales infectadas.
 == Diagnóstico | ["bili","panc"]
 Dos de tres: dolor, enzimas tres veces, o imagen. ~ 2 de 3: dolor, amilasa/lipasa ×3, TC
 Con triglicéridos altísimos la amilasa puede dar normal. ~ Hiperlipidemia: amilasa normal ~ Conarem 2023
@@ -189,21 +181,19 @@ Si adentro hay también partes sólidas, se llama necrosis encapsulada. ~ WON ~ 
 Conviene que coma temprano, en vez de un ayuno largo. ~ Nutrición enteral precoz
 Escalonado: drenaje, y recién después sacar lo muerto. ~ Step-up ~ Conarem 2026
 C P R E solo si hay colangitis o sigue tapado. ~ CPRE urgente: solo con colangitis
-== Caso | ["caso",["🫧","Semana 3 de una pancreatitis necrotizante. Fiebre nueva, blancos 22.000, tomografía con burbujas en la necrosis.","¿A quirófano?"]]
-Si aparecen burbujas de gas en la tomografía, la necrosis se infectó. ~ Gas: necrosis infectada
-Operar temprano empeora el pronóstico, así que se espera. ~ Necrosectomía precoz: ↑ mortalidad
-Meropenem, drenaje, y tratar de llegar a la cuarta semana. ~ Carbapenem + drenaje; diferir ≥4 semanas
-Uno de cada tres no necesita nada más. ~ 35 % cura solo con drenaje
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Quinto Turbo Conarem.", "En cuanto a las complicaciones locales de la pancreatitis aguda, si tenemos una complicación de más de 4 semanas de evolución no infectada de consistencia líquida, hablamos de:"]]
+La respuesta es: Seudoquiste. ~ Seudoquiste ~ Quinto Turbo Conarem
+El cursillo lo explica así. Crónicas (>4 semanas, con pared definida): seudoquiste, seudoquiste infectado, necrosis de la pared (WON), WON infectada.
 
 # 🧂 | Pancreatitis crónica
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Qué queda", "Operar", "Un caso para pensar"]]
-En la pancreatitis crónica, la inflamación se repite durante años, casi siempre por el alcohol, y el páncreas se llena de cicatrices y calcio. Eso ya no vuelve atrás. ~ Pancreatitis crónica: el páncreas se seca
-Queda dolor, no digiere las grasas, y aparece diabetes. Vemos cómo se reemplaza lo que falta, y cuándo se opera por el dolor.
-== Entenderlo a fondo | ["steps", ["Inflamación que se repite", "Fibrosis", "Se tapan los conductos", "Se pierden las enzimas", "Se pierde la insulina"]]
-El páncreas tiene mucha reserva. La grasa aparece en la materia fecal recién cuando se perdió el noventa por ciento. ~ Esteatorrea: >90 % perdido
-La diabetes de estos pacientes es difícil, porque también les falta el glucagón. Se les baja el azúcar con facilidad. ~ Diabetes frágil: falta glucagón
-Las amilasas y lipasas pueden estar normales, porque ya no queda páncreas que las fabrique. ~ Enzimas normales: no la descartan
-El dolor se debe a la presión en los conductos y al daño de los nervios. Si el conducto está dilatado, se lo abre y se lo conecta al intestino. ~ Conducto >7 mm: derivación (Puestow)
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Qué queda", "Operar", "Una pregunta de examen"]]
+Ya vimos «Pancreatitis aguda». El tema que sigue es Pancreatitis crónica. ~ Cirugía, semana 32
+== Entenderlo a fondo | ["steps", ["Carcinoma hepatocelular", "Clasificación de la pancreatitis crónica : Crónica calcifica"]]
+Carcinoma hepatocelular: es la quinta neoplasia maligna más frecuente y la tercera causa de muerte más común por cáncer.
+Para pacientes sin cirrosis, el tratamiento preferido es la resección.
+Si ésta no es posible por la función hepática deficiente, y si se satisfacen los criterios de trasplante, el tratamiento preferido consiste en el trasplante hepático.
+Páncreas. Clasificación de la pancreatitis crónica : Crónica calcificante (litógena): fibrosis pancreática asintomática: pacientes ancianos, poblaciones tropicales o consumidores de alcohol asintomáticos.
+En TAC y ecografía: Tamaño normal de la glándula, forma; parénquima homogéneo.
 == Qué queda | ["cards",[["😖","Dolor"],["🧈","Heces con grasa"],["🍬","Diabetes"],["🪨","Calcio en la imagen"]]]
 Las dos causas principales son el alcohol y el tabaco. ~ Alcohol + tabaco
 Cuando pierde el noventa por ciento, aparece la grasa. ~ Esteatorrea: >90 % perdido
@@ -214,20 +204,20 @@ En la clasificación de Cambridge, es moderada cuando ya está alterado el condu
 == Operar | ["scale",[["ok","Conducto ancho >7 mm","Puestow: derivar"],["warn","Masa en la cabeza","Whipple, Frey o Beger"]]]
 Ancho, se deriva. Angosto con masa, se saca. ~ Dilatado: pancreatoyeyunostomía
 Whipple también se usa en la crónica. ~ Duodenopancreatectomía ~ Conarem Sub 2026
-== Caso | ["caso",["🩸","Alcohólico con pseudoquiste. Baja la hemoglobina, sangra por el ampolla, dolor. Várices solo en el fondo del estómago. Hígado normal.","¿Cirrosis?"]]
-Hígado normal y várices solo del fondo: se trombosó la vena esplénica. ~ Trombosis esplénica: várices gástricas aisladas
-Como el problema es la vena del bazo tapada, se cura sacando el bazo. ~ Esplenectomía
-Sangre por la ampolla: seudoaneurisma que sangra al conducto. ~ Hemosuccus pancreaticus: angiografía
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "Según la nueva clasificación de la pancreatitis crónica basado en las características histopatológicas y en la etiología, el páncreas dividido se relaciona con:"]]
+La respuesta es: Pancreatitis obstructiva crónica. ~ Pancreatitis obstructiva crónica ~ Cursillo de Apo
+El cursillo lo explica así. Obstructiva crónica: tumores, cálculos biliares, cicatriz postraumática o calibre inadecuado del conducto (como en el páncreas dividido).
 
 # 🎯 | Cáncer y tumores del páncreas
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Adenocarcinoma", "Neuroendocrinos", "Quistes", "Un caso para pensar"]]
-El cáncer de páncreas es de los más agresivos, porque da síntomas tarde. Si está en la cabeza del páncreas, tapa la bilis, y el paciente se pone amarillo. ~ Cáncer de páncreas y otros tumores
-Hay otros tumores que fabrican hormonas, y dan cuadros muy llamativos. Y también hay quistes, donde lo difícil es decidir cuál puede volverse cáncer.
-== Entenderlo a fondo | ["steps", ["Tumor en la cabeza", "Tapa la bilis", "Amarillo sin dolor", "Vesícula grande que se palpa", "Pérdida de peso"]]
-Una vesícula que se toca y no duele, en un paciente amarillo, es el signo de Courvoisier. Habla de un tumor y no de piedras, porque una vesícula con piedras está dura y no se estira. ~ Courvoisier: tumor
-Una diabetes nueva en un mayor delgado, o una trombosis sin causa, pueden ser el primer aviso. ~ Diabetes nueva + adelgaza: TC
-Se opera si no toma las arterias grandes. La cirugía es el Whipple, y su complicación más temida es la fuga del páncreas. ~ Resecable: Whipple
-El insulinoma da azúcar baja en ayunas. La forma de demostrarlo es un ayuno de setenta y dos horas en el hospital. ~ Insulinoma: ayuno de 72 h
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Adenocarcinoma", "Neuroendocrinos", "Quistes", "Una pregunta de examen"]]
+Dejamos atrás «Pancreatitis crónica» y empezamos Cáncer y tumores del páncreas. ~ Cirugía, semana 32
+Para ubicarnos, esto dice el cursillo. Neoplasias del páncreas endocrino: las neoplasias endocrinas funcionales del páncreas más comunes son los insulinomas.
+== Entenderlo a fondo | ["steps", ["Neoplasias del páncreas endocrino", "Hallazgos que contraindican la resección"]]
+Neoplasias del páncreas endocrino: éstos se presentan con un síndrome clínico típico conocido como tríada de Whipple que consiste en hipoglucemia en ayuno sintomática, concentración sérica comprobada de glucosa <50 mg/100 ml y alivio de los síntomas con la administración de glucosa. ~ Lo tomaron en el examen ~ Conarem 2020
+La concentración sérica de insulina se eleva, las concentraciones de péptido C también deben estar elevadas.
+Los insulinomas se localizan mediante estudios de TC y ecografía endoscópica.
+Los tumores que secretan polipéptido intestinal vasoactivo (VIPomas) presentan un síndrome clínico habitual conocido como WDHA que consiste en diarrea acuosa, hipopotasemia y aclorhidria. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+Hallazgos que contraindican la resección: metástasis hepáticas de cualquier tamaño, afectación de ganglios linfáticos celíacos, implantes peritoneales, afectación de ganglios linfáticos del hilio hepático. ~ Lo tomaron en el examen ~ Conarem 2024 y Sub 2026
 == Adenocarcinoma | ["bili","tum"]
 Los dos síntomas principales son el dolor y el color amarillo. ~ Dolor + ictericia ~ Conarem Sub 2024
 Diabetes nueva en un flaco mayor: buscalo. ~ Diabetes de reciente inicio
@@ -243,8 +233,8 @@ Diarrea de agua y potasio bajo: vipoma. ~ Vipoma ~ Conarem Sub 2023
 Si tiene cálculos, diabetes y grasa en la materia fecal, pensá en un somatostatinoma. ~ Somatostatinoma ~ Conarem 2026
 == Quistes | ["scale",[["ok","Seroso","benigno, panal"],["bad","Mucinoso","mujer, cola: sacar"],["bad","IPMN principal","conducto ancho: sacar"]]]
 Conducto principal ancho con moco: se opera. ~ IPMN de conducto principal: resecar ~ Conarem 2019
-== Caso | ["caso",["🧃","Día 7 de un Whipple. El drenaje saca 300 ml con amilasa altísima. Hoy, sangre roja por el drenaje, y para solo.","¿Tranquilo porque paró?"]]
-Amilasa alta: la unión del páncreas pierde. ~ Fístula pancreática
-Ese sangrado chico es el aviso de uno grande: hay una arteria a punto de romperse. ~ Sangrado centinela: seudoaneurisma
-Angiotomografía ya, y embolizar. En horas puede sangrar de verdad. ~ AngioTC → embolización
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2024.", "Los hallazgos quirúrgicos que contraindican una resección de un cáncer de páncreas son:"]]
+La respuesta es: Metástasis hepáticas e implantes peritoneales. ~ Metástasis hepáticas e implantes peritoneales ~ Conarem 2024
+El cursillo lo explica así. Hallazgos que contraindican la resección: metástasis hepáticas de cualquier tamaño, afectación de ganglios linfáticos celíacos, implantes peritoneales, afectación de ganglios linfáticos del hilio hepático.
 Con esto cerramos la semana treinta y dos. ¡Tremendo, doc!
+

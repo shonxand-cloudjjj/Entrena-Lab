@@ -20,14 +20,16 @@ Si es un neumococo sensible, alcanza con ampicilina. ~ Neumococo: ampicilina ~ C
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🤧 | Resfrío, oído y senos
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Resfrío", "Otitis", "Sinusitis", "Un caso para pensar"]]
-El resfrío común es un virus que inflama la nariz. Un niño puede tener entre seis y ocho por año, y se cura solo. ~ Resfrío y las dos cosas en que se complica
-A veces el moco tapa el oído o los senos de la cara, y ahí crecen bacterias: aparecen la otitis y la sinusitis. Vemos cuándo hace falta un antibiótico, y cuándo no.
-== Entenderlo a fondo | ["steps", ["Virus en la nariz", "Se hincha", "Se tapa la trompa de Eustaquio", "Se junta moco en el oído", "Crecen bacterias"]]
-En el niño chico, la trompa que ventila el oído es corta y horizontal. Por eso el moco entra fácil, y tiene tantas otitis. ~ Trompa corta y horizontal
-Que el moco se ponga amarillo o verde no significa que haya bacterias. Es normal al tercer o cuarto día de un resfrío. ~ Moco verde: no es bacteria
-La sinusitis se sospecha si sigue igual a los diez días, si empeora después de haber mejorado, o si empieza con fiebre alta y pus. ~ >10 días, doble empeoramiento o inicio grave
-Si el ojo se hincha y duele al moverlo, la infección pasó a la órbita. Es una urgencia. ~ Dolor al mover el ojo: celulitis orbitaria
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Resfrío", "Otitis", "Sinusitis"]]
+Empezamos la semana con este tema: Resfrío, oído y senos. Primero te cuento de qué se trata, y después vamos paso a paso. ~ Pediatría, semana 26
+Para ubicarnos, esto dice el cursillo. Resfriado común: es una infección vírica aguda del tracto respiratorio superior que cursa con rinorrea y obstrucción nasal como síntomas principales.
+== Entenderlo a fondo | ["steps", ["Complicaciones", "Sinusitis", "Manifestaciones clínicas"]]
+Resfriado común. Complicaciones: la otitis media aguda es la complicación más frecuente y debe sospecharse ante la aparición de fiebre o dolor de oído después de los primeros días del resfriado.
+La sinusitis bacteriana debe considerarse cuando la rinorrea o la tos diurna persisten durante 10–14 días sin mejoría, cuando los síntomas empeoran o cuando aparecen fiebre, dolor o tumefacción facial.
+Sinusitis: aproximadamente 6–7% de las infecciones de vías respiratorias superiores en niños y adolescentes se complican con sinusitis bacteriana aguda.
+La sinusitis aguda se define por una duración de <30 días, la subaguda por una duración de 1-3 meses, y la crónica por una duración >3 meses.
+Otitis media (OM). Manifestaciones clínicas: los signos de otalgia se suelen manifestar por irritabilidad y cambios en hábitos de sueño o alimentación.
+La aparición simultánea de conjuntivitis purulenta y eritematosa con una OM ipsilateral es una presentación bien conocida que se debe en la mayoría de los casos a H. influenzae no tipificable.
 == Resfrío | ["cards",[["🦠","Rinovirus"],["📅","7–10 días"],["🍯","Miel: >1 año"],["🚫","Sin jarabes"]]]
 Un niño con mocos, sin fiebre y que come bien tiene un resfrío, casi siempre por rinovirus. ~ Rinovirus ~ Conarem Sub 2025
 Los jarabes con dextrometorfano no sirven, y pueden intoxicar. ~ Dextrometorfano: ineficaz y tóxico ~ Conarem 2020
@@ -42,20 +44,16 @@ Si no mejora en dos días: amoxicilina con clavulánico. ~ Falla: amoxicilina-cl
 Es lo que dura, no el color del moco. ~ >10 días, recaída, o grave
 Mal aliento y ojos hinchados son poco comunes en el niño. ~ Halitosis, edema: infrecuentes ~ Conarem 2020
 El cursillo dice que la aguda dura tres meses. Aguda es menos de treinta días. ~ 📝 Nota: aguda <30 días; crónica >90
-== Caso | ["caso",["👁️","Niño de 7 años con sinusitis. Ojo hinchado, le duele al moverlo, está salido para afuera y ve doble.","¿Preseptal u orbitaria?"]]
-Duele al mover, sale y ve doble: ya está adentro de la órbita. ~ Celulitis orbitaria
-Preseptal: hinchado, pero el ojo se mueve bien. ~ Preseptal: motilidad normal
-Necesita una tomografía, antibiótico en la vena, y que lo vea un oftalmólogo. ~ TC + ceftriaxona + vancomicina
 
 # 🐶 | Garganta y laringe
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Garganta", "Crup", "Epiglotitis", "Traqueítis", "Un caso para pensar"]]
-Primero vemos el dolor de garganta, donde la pregunta es si es un virus o un estreptococo, que sí necesita antibiótico. ~ Garganta: ¿virus o bacteria? Laringe: ¿se cierra?
-Después bajamos a la laringe. Ahí el problema es que la vía aérea del niño es muy angosta, y si se hincha, no pasa el aire. Hay tres cuadros que separar: el crup, la epiglotitis y la traqueítis.
-== Entenderlo a fondo | ["steps", ["Garganta: virus o estreptococo", "Laringe: se hincha", "El paso se achica", "Ruido al entrar el aire"]]
-El estreptococo se trata sobre todo para evitar la fiebre reumática. Hay tiempo: el antibiótico previene aunque empiece al noveno día. ~ Previene la fiebre reumática hasta el día 9
-El crup es de noche, con tos de perro y voz ronca. El corticoide desinflama a todos, y la adrenalina nebulizada se deja para el que hace ruido en reposo. ~ Dexametasona a todos; adrenalina si hay estridor en reposo
-Después de la adrenalina hay que observarlo unas horas, porque el efecto se va y puede volver a cerrarse. ~ Observar 2–4 h
-En la epiglotitis babea, está sentado hacia adelante, y no tose. No le mires la garganta ni lo acuestes: se le puede cerrar. ~ Epiglotitis: no explorar, asegurar la vía aérea
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Garganta", "Crup", "Epiglotitis", "Traqueítis"]]
+Dejamos atrás «Resfrío, oído y senos» y empezamos Garganta y laringe. ~ Pediatría, semana 26
+== Entenderlo a fondo | ["steps", ["Amigdalectomía + adenoidectomía", "Amígdalas y adenoides", "Epiglotitis", "Traqueítis bacteriana"]]
+Amigdalectomía + adenoidectomía: se indican conjuntamente cuando existen los criterios de infecciones recurrentes o, principalmente, ante hipertrofia adenoamigdalar con obstrucción de la vía aérea superior y trastornos respiratorios durante el sueño.
+Amígdalas y adenoides: por estreptococo β-hemolítico del grupo A (EBHGA) no tratada son: glomerulonefritis postestreptocócica y la fiebre reumática aguda.
+Epiglotitis: la introducción generalizada de la vacuna contra este microorganismo ha permitido reducir las formas invasivas.
+Una vez estabilizada, se deben tomar cultivos, iniciar tratamiento antibiótico parenteral, habitualmente ceftriaxona + vancomicina.
+Traqueítis bacteriana: es una infección bacteriana aguda de las vías respiratorias superiores que es potencialmente mortal.
 == Garganta | ["scale",[["ok","Virus","tos, mocos, ronco"],["bad","Estreptococo","5–15 años, pus, ganglio, sin tos"]]]
 Con tos y mocos no pidas el test. ~ Centor: sin tos, fiebre, exudado, ganglio
 Penicilina o amoxicilina diez días, para cuidar el corazón. ~ Amoxicilina 10 días: evita fiebre reumática
@@ -65,25 +63,21 @@ También si ronca y deja de respirar. ~ Apnea del sueño: amigdalectomía
 Una dosis de dexametasona, aunque sea leve. ~ Dexametasona 0,6 mg/kg
 Estridor en reposo: adrenalina nebulizada, y mirarlo tres horas. ~ Adrenalina nebulizada + observar 3–4 h
 == Epiglotitis | ["cards",[["🤤","Babea"],["🧍","Sentado, cuello adelante"],["🌡️","Tóxico, sin tos"],["🚫","No le mires la garganta"]]]
-Babea, no traga, sentado como un trípode. ~ Trípode + sialorrea
 No lo acuestes ni le metas un bajalenguas. Al quirófano, a intubar. ~ Vía aérea en quirófano
 En la placa de perfil, la epiglotis hinchada se ve como un pulgar. ~ Signo del pulgar
 == Traqueítis | ["scale",[["bad","Parecía crup","pero fiebre alta y no mejora con adrenalina"],["bad","S. aureus","pus que tapa: intubar"]]]
 La traqueítis aparece entre los cinco y siete años, y el niño se ve muy enfermo. ~ Traqueítis: 5–7 años ~ Conarem 2019
-== Caso | ["caso",["🗣️","Niño de 4 años con fiebre. No quiere mover el cuello, babea, voz de papa caliente. No hay rigidez meníngea clásica.","¿Dónde buscás?"]]
-No mueve el cuello por dolor, y babea: absceso atrás de la garganta. ~ Absceso retrofaríngeo
-Placa de perfil: espacio delante de las vértebras muy ancho. ~ Rx: espacio prevertebral ancho
-Tomografía, antibiótico en vena, y drenar si no cede. ~ TC + clindamicina o ampicilina-sulbactam
 
 # 🎐 | Bronquiolitis
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Qué es", "Score de Tal", "Tratar", "Un caso para pensar"]]
-La bronquiolitis es una infección por virus de los bronquios más chiquitos, en menores de dos años. Se hinchan y se llenan de moco, y al bebé le cuesta sacar el aire. ~ Bronquiolitis: virus en los bronquios más chicos
-Es la causa más común de internación del bebé en invierno. Vemos cómo se mide la gravedad, y por qué casi ningún remedio sirve.
-== Entenderlo a fondo | ["steps", ["Virus sincicial", "Mueren las células del bronquio", "Se tapa con moco y restos", "El aire entra y no sale", "Se cansa"]]
-El problema no es que el músculo se cierre, sino que está lleno de moco. Por eso el salbutamol y el corticoide no funcionan, a diferencia del asma. ~ No es broncoespasmo: salbutamol no
-El bebé respira por la nariz. A veces, limpiarla lo mejora más que cualquier remedio. ~ Aspirar la nariz
-Lo que se hace es sostenerlo: oxígeno si le falta, líquidos si no puede tomar, y paciencia. ~ Sostén: oxígeno e hidratación
-Los de menos de dos meses, los prematuros y los que tienen una cardiopatía pueden hacer apneas. Esos se internan aunque parezcan leves. ~ Riesgo: <2–3 meses, prematuro, cardiópata
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Qué es", "Score de Tal", "Tratar"]]
+En la clase anterior vimos «Garganta y laringe». Ahora pasamos a otro tema: Bronquiolitis. ~ Pediatría, semana 26
+Para ubicarnos, esto dice el cursillo. Nirsevimab: anticuerpo monoclonal de acción prolongada indicado para la prevención de la infección grave por VRS.
+== Entenderlo a fondo | ["steps", ["Bronquiolitis", "Diagnóstico", "Tratamiento"]]
+Bronquiolitis: cuadro clínico producido por diferentes infecciones víricas del tracto respiratorio inferior en lactantes y niños muy pequeños, caracterizado por taquipnea, sibilancias, crepitantes y roncus.
+Algunos médicos restringen el término a niños menores de 1 año y otros lo extienden hasta 2 años de edad o más.
+Bronquiolitis. Diagnóstico: es clínico, particularmente en un lactante previamente sano que consulta con un primer episodio de sibilancias después de un período de síntomas respiratorios altos. ~ Lo tomaron en el examen ~ Conarem 2021
+La radiografía de tórax y los estudios de laboratorio no están indicados de manera sistemática.
+Bronquiolitis. Tratamiento: los que presenten dificultad respiratoria deben ser hospitalizados.
 == Qué es | ["steps",["Virus sincitial","Moco y células muertas","Tapa bronquios de 1 mm","Aire que entra y no sale","Silba, se cansa"]]
 Es de mirar y escuchar. No hace falta placa. ~ Diagnóstico clínico ~ Conarem 2021
 El peor momento suele ser alrededor del tercer día. ~ Máximo riesgo: primeras 72 h
@@ -94,20 +88,17 @@ Con cuatro puntos en el score de Tal, la bronquiolitis es leve. ~ Tal 4: leve ~ 
 Nada de rutina funciona. Aire, agua y paciencia. ~ Soporte: O₂, aspiración, hidratación
 Se puede prevenir con nirsevimab, que es un anticuerpo que se le da al bebé. ~ Prevención: nirsevimab, vacuna materna
 Internar: menor de tres meses, prematuro, apnea o no come. ~ Internar: <3 meses, apnea, no come
-== Caso | ["caso",["💤","Bebé de 5 semanas, prematuro de 33. Mocos hace un día. La mamá dice que dejó de respirar y se puso azul 20 segundos.","¿Está bien porque no silba?"]]
-En el muy chico, la apnea puede ser lo único. ~ Apnea: primer signo en <2 meses
-Hay que internarlo, con un monitor que controle el oxígeno. ~ Internar monitorizado
-Cafeína y alto flujo ayudan. A veces necesita respirador. ~ CNAF; intubar si se repite
 
 # 🫁 | Neumonía y derrame
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Qué germen", "Tratar", "Derrame", "Lobar congénito", "Un caso para pensar"]]
-En la neumonía, la infección llega a los alvéolos, que se llenan de pus, y por eso el niño respira rápido. Es de las primeras causas de muerte en menores de cinco años en el mundo. ~ Neumonía: el alvéolo se llena de pus
-El germen cambia con la edad, y de eso depende el antibiótico. También vemos qué hacer cuando se junta líquido alrededor del pulmón.
-== Entenderlo a fondo | ["steps", ["Germen en el alvéolo", "Se llena de pus", "Pasa menos oxígeno", "Respira más rápido", "Hunde las costillas"]]
-Contar la respiración durante un minuto entero, con el niño tranquilo, es el examen más útil. Vale más que el estetoscopio. ~ Contar 1 minuto completo
-El límite cambia con la edad: sesenta en el menor de dos meses, cincuenta hasta el año, y cuarenta hasta los cinco. ~ ≥60 · ≥50 · ≥40
-Si no mejora en dos o tres días, no siempre es que el antibiótico esté mal. Puede haberse juntado pus alrededor del pulmón. Se pide una ecografía. ~ Sin mejoría 48–72 h: buscar derrame
-En el escolar que tose hace semanas y no se ve tan mal, pensá en Mycoplasma, y usá un macrólido. ~ Escolar: Mycoplasma, azitromicina
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Qué germen", "Tratar", "Derrame", "Lobar congénito", "Una pregunta de examen"]]
+Ya vimos «Bronquiolitis». El tema que sigue es Neumonía y derrame. ~ Pediatría, semana 26
+== Entenderlo a fondo | ["steps", ["Neumonía adquirida en la comunidad", "Enfisema lobular congénito"]]
+Neumonía adquirida en la comunidad: se define como la inflamación del parénquima pulmonar, es la principal causa de muerte en todo el mundo en niños <5 años.
+Enfisema lobular congénito: puede producir dificultad respiratoria grave al comienzo de la lactancia y se puede deber a obstrucción localizada.
+En el 50% de los casos se puede identificar una causa, se ha descrito obstrucción bronquial secundaria a deficiencia congénita del cartílago bronquial, compresión externa por vasos aberrantes, estenosis bronquial, colgajos de mucosa bronquial redundantes o torsión del bronquio por herniación hacia el mediastino.
+Los signos clínicos van desde taquipnea leve y sibilancias hasta disnea intensa con cianosis.
+Puede afectar a uno o más lóbulos, su localización más frecuente es el lóbulo superior izquierdo. ~ Lo tomaron en el examen ~ Conarem 2020
+El lóbulo afectado prácticamente no es funcional por la hiperdistensión.
 == Qué germen | ["time",[["0–3 sem","estreptococo B, E. coli"],["3 sem–4 años","virus, neumococo"],["≥5 años","mycoplasma, neumococo"]]]
 Respira rápido: es el signo que más vale. ~ Taquipnea: el más sensible
 En el examen, para el escolar marcaron neumococo, estreptococo B y estafilococo. ~ Escolar ~ Conarem 2024
@@ -120,23 +111,21 @@ Pus, p H bajo o glucosa baja: tubo. ~ Empiema: tubo ± fibrinolítico
 Si aparecen bolsas de aire dentro del pulmón, el germen suele ser el estafilococo. ~ Neumatocele ~ Conarem 2022
 == Lobar congénito | ["cards",[["🎈","Un lóbulo se infla"],["⬅️","Superior izquierdo"],["🚫","No poner tubo"],["🔪","Lobectomía"]]]
 El más tomado es el superior izquierdo. ~ Enfisema lobar: LSI ~ Conarem 2020
-== Caso | ["caso",["😷","Niña de 9 años. Fiebre baja y tos seca hace 2 semanas, juega. Placa mucho peor que la nena. Hb bajó a 8, Coombs positivo.","¿Qué germen?"]]
-La placa está peor que la paciente: atípica. ~ «Neumonía caminante»: Mycoplasma
-Tiene anemia y la prueba de Coombs es positiva: el Mycoplasma le provocó aglutininas frías. ~ Crioaglutininas: hemólisis
-Se le da azitromicina, y hay que mantenerla abrigada, porque el frío rompe los glóbulos. ~ Azitromicina + evitar frío
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2020.", "La localización más frecuente del enfisema lobar congénito es:"]]
+La respuesta es: Lóbulo superior izquierdo. ~ Lóbulo superior izquierdo ~ Conarem 2020
+El cursillo lo explica así. Puede afectar a uno o más lóbulos, su localización más frecuente es el lóbulo superior izquierdo.
 
 # 🦠 | Tuberculosis y VIH
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "TB en el niño", "VIH", "Un caso para pensar"]]
-El niño se contagia la tuberculosis de un adulto que vive con él, así que siempre hay que buscar quién fue. Es más difícil de confirmar que en el adulto, y puede ir rápido a las meninges. ~ Tuberculosis y VIH en la infancia
-Después vemos el V I H, que en el niño casi siempre viene de la madre, y que se puede prevenir si ella recibe tratamiento.
-== Entenderlo a fondo | ["steps", ["Adulto que tose", "El niño respira el bacilo", "Las defensas lo encierran", "En el chico se escapa", "Pulmón o meninges"]]
-El niño casi nunca contagia, porque tiene pocos bacilos y tose sin fuerza. La pregunta es quién lo contagió a él. ~ Buscar al adulto contagiante
-Cuanto más chico, más rápido pasa de infectado a enfermo, y más riesgo de meningitis. Por eso, a los menores de cinco años que convivieron con un enfermo se les da tratamiento preventivo. ~ <5 años contacto: profilaxis
-La vacuna B C G no evita que se contagie, pero protege de las formas graves. ~ BCG: evita meningitis y miliar
-Con el V I H, el análisis de anticuerpos no sirve antes del año y medio, porque puede tener los de la madre. Se busca el virus. ~ <18 meses: PCR, no anticuerpos
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "TB en el niño", "VIH"]]
+Dejamos atrás «Neumonía y derrame» y empezamos Tuberculosis y VIH. ~ Pediatría, semana 26
+Para ubicarnos, esto dice el cursillo. VIH y SIDA: la infección por el VIH progresa con más rapidez en los pacientes pediátricos que en los adultos, y hasta la mitad de los niños sin tratamiento fallece en los primeros 2 años de vida.
+== Entenderlo a fondo | ["steps", ["Tuberculosis (TBC)", "VIH y SIDA"]]
+Tuberculosis (TBC): Mycobacterium tuberculosis es la causa más importante de enfermedad tuberculosa en seres humanos.
+VIH y SIDA: la transmisión del VIH-1 se produce por contacto sexual, exposición parenteral a la sangre o transmisión vertical de madre a hijo, por exposición a las secreciones vaginales durante el parto o durante la lactancia.
+El porcentaje más alto de niños infectados por el VIH adquiere el virus durante el parto. ~ El porcentaje más alto de niños infectados por el VIH adquiere el virus durante el parto
+Varios factores de riesgo influyen en la frecuencia de transmisión vertical: la carga viral materna en el momento del parto, el parto prematuro y un recuento de CD4+ prenatal materno bajo.
+La variable más decisiva es el grado de viremia materna.
 == TB en el niño | ["steps",["Un adulto en casa tose","Pocos bacilos","Ganglio en el hilio","No gana peso","Meningitis: la que mata"]]
-No escupe, y tiene pocos bacilos: cuesta confirmarla. ~ Paucibacilar; aspirado gástrico
-Tuberculina de diez, o cinco si tiene riesgo. ~ PPD ≥10 mm; ≥5 en contacto o VIH
 Seis meses: cuatro remedios dos meses, y dos los otros cuatro. ~ 2 HRZE + 4 HR
 Contacto menor de cinco años sano: igual se protege. ~ Contacto <5 años: profilaxis
 Meningitis: base del cerebro, y un año de tratamiento. ~ Meníngea: 12 meses + corticoide
@@ -146,20 +135,18 @@ Antes de los dieciocho meses, carga viral, no anticuerpos. ~ <18 meses: PCR
 En nuestro medio, la madre con V I H no debe dar el pecho. ~ Lactancia: no
 Pneumocystis en el menor de un año con C D cuatro bajo. ~ P. jirovecii ~ Conarem Sub 2025
 Al bebé expuesto se le da trimetoprima sulfa desde las seis semanas, más o menos. ~ TMP-SMX desde las 4–6 semanas
-== Caso | ["caso",["😮‍💨","Bebé de 4 meses. Respira a 80, satura 78, sin fiebre alta, placa en vidrio esmerilado. No sube de peso, candidiasis que vuelve.","¿Qué pedís?"]]
-Hipoxia enorme y cándida: Pneumocystis, y detrás, V I H. ~ P. jirovecii → VIH
-Se empieza trimetoprima sulfa con corticoide, sin esperar la confirmación. ~ TMP-SMX + prednisona
-P C R de V I H al bebé, y prueba a la mamá. ~ PCR VIH al bebé + madre
 
 # 🟡 | Hepatitis
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las letras", "Marcadores de B", "Lo que avisa que falla", "Un caso para pensar"]]
-La hepatitis es la inflamación del hígado, y en el niño la causa más común son los virus. La A es la más frecuente, y muchas veces pasa sin que nadie se dé cuenta. ~ Hepatitis viral en el niño
-La B importa porque, si el bebé se contagia al nacer, casi siempre se vuelve crónica. Vemos cómo leer sus análisis, y qué avisa que el hígado está fallando.
-== Entenderlo a fondo | ["steps", ["Virus al hígado", "Las defensas lo atacan", "Suben las transaminasas", "Amarillo", "Se cura o se cronifica"]]
-La hepatitis A en un niño chico parece un resfrío o una diarrea, sin ponerse amarillo. En el adulto es mucho más fuerte. ~ A: leve en el niño pequeño
-El bebé de una madre con hepatitis B recibe dos cosas en las primeras doce horas: la vacuna, y la inmunoglobulina. Con eso se evita más del noventa por ciento. ~ Vacuna + Ig en <12 h
-Las transaminasas muy altas asustan, pero no miden la función. Los que avisan que el hígado falla son el tiempo de protrombina, el azúcar y la conciencia. ~ Falla: TP largo, glucosa baja, confusión
-Si las transaminasas bajan de golpe pero el paciente empeora, no está mejorando: ya no le quedan células. ~ Transaminasas que caen + empeora: necrosis masiva
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las letras", "Marcadores de B", "Lo que avisa que falla", "Una pregunta de examen"]]
+En la clase anterior vimos «Tuberculosis y VIH». Ahora pasamos a otro tema: Hepatitis. ~ Pediatría, semana 26
+Para ubicarnos, esto dice el cursillo. Hepatitis A: es la forma más prevalente, es responsable de la mayoría de las formas de hepatitis agudas y benignas.
+== Entenderlo a fondo | ["steps", ["Hepatitis A", "Diagnóstico", "Prevención"]]
+Hepatitis A: los pacientes infectados son contagiosos desde 2 semanas antes y hasta 7 días después del comienzo de la ictericia. ~ Lo tomaron en el examen ~ Conarem 2026
+El tratamiento con corticoides durante la enfermedad aguda no aporta ningún beneficio.
+Hepatitis vírica. Diagnóstico: para la detección rutinaria de la infección por VHB son necesarios múltiples marcadores serológicos (HBsAg, anti-HBc, anti-HBs).
+Durante la recuperación de la infección aguda, el anticuerpo IgM anti-HBc podría ser el único marcador.
+Hepatitis vírica. Prevención: las estrategias de prevención más eficaces consisten en la detección selectiva de las mujeres embarazadas y el uso de inmunoglobulina y vacuna frente al VHB en lactantes (en el esquema regular de vacunación de Paraguay se aplica la vacuna contra VHB a todos los RN).
+La inmunoprofilaxis con inmunoglobulina frente a la hepatitis B y la vacunación frente al VHB administradas en las 12 horas siguientes al parto es una medida eficaz de prevenir la infección y protege a más del 95% de los recién nacidos de madres con HBsAg.
 == Las letras | ["scale",[["ok","A y E","por la boca, no quedan"],["bad","B","parto; el recién nacido queda crónico 90 %"],["bad","C","la que más se cronifica"]]]
 La hepatitis A se contagia por la boca, y nunca se vuelve crónica. ~ VHA: solo aguda
 Contagia hasta siete días después de ponerse amarillo. ~ VHA: hasta 7 días de ictericia ~ Conarem 2026
@@ -171,20 +158,20 @@ El que está vacunado tiene un solo marcador positivo: el anticuerpo contra la s
 Mamá positiva: vacuna más inmunoglobulina en doce horas. ~ RN: vacuna + HBIG <12 h
 == Lo que avisa que falla | ["cards",[["🩸","TP largo"],["🧠","Confuso"],["🍬","Azúcar baja"],["⬇️","Transaminasas que caen de golpe"]]]
 Lo que mide el hígado es el tiempo de protrombina, no las transaminasas. ~ Función: TP/INR
-== Caso | ["caso",["⬇️","Niño con hepatitis A. TGP bajó de 3.000 a 400 en dos días. Duerme de día, INR 3,2, glucemia 45.","¿Mejora?"]]
-No. Bajaron porque ya no quedan células. ~ Caen enzimas + ↑ INR + encefalopatía: falla
-Está confuso y no coagula: es una falla hepática aguda. ~ Insuficiencia hepática aguda
-Glucosa, y a un centro con trasplante hoy. ~ Glucosa + traslado a centro de trasplante
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "El periodo de incubación de la Hepatitis A es:"]]
+La respuesta es: 15 a 19 días. ~ 15 a 19 días ~ Cursillo de Apo
+El cursillo lo explica así. El periodo de incubación es de 15 a 19 días.
 
 # 🦟 | Dengue
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las tres fases", "Alarma", "Grupos", "Chikungunya", "Un caso para pensar"]]
-El dengue es un virus que transmite el mosquito Aedes aegypti. Pasa por tres fases: unos días de fiebre, una fase crítica en la que el líquido se escapa de los vasos, y la recuperación. ~ Dengue: fiebre, fase crítica, recuperación
-Lo que mata no es la fiebre, sino esa pérdida de líquido. Vemos las señales de alarma, y cómo se decide quién va a su casa y quién se interna.
-== Entenderlo a fondo | ["steps", ["Días 1 a 3: fiebre", "Días 4 a 6: baja la fiebre, se escapa el plasma", "Días 7 a 10: vuelve el líquido"]]
-La fase más peligrosa empieza cuando baja la fiebre. La familia cree que ya pasó, y ahí es cuando hay que controlarlo. ~ Peligro: al bajar la fiebre
-Lo que mata no es el sangrado, sino que el plasma se escapa de los vasos. El hematocrito sube porque la sangre se espesa. ~ Hematocrito sube + plaquetas bajan
-El segundo dengue puede ser más grave que el primero, porque los anticuerpos del anterior ayudan al virus nuevo a entrar en las células. ~ Segunda infección: más riesgo
-Solo paracetamol. La aspirina y el ibuprofeno aumentan el sangrado. Y en la recuperación se corta el suero, porque el líquido vuelve y lo puede ahogar. ~ Paracetamol sí; AAS e ibuprofeno no
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las tres fases", "Alarma", "Grupos", "Chikungunya"]]
+Ya vimos «Hepatitis». El tema que sigue es Dengue. ~ Pediatría, semana 26
+Para ubicarnos, esto dice el cursillo. Fase de recuperación: los pacientes con signos de alarma o dengue grave que sobreviven tras las 24-48 h de la fase crítica van a reabsorber en forma gradual el líquido escurrido al compartimiento extravascular.
+== Entenderlo a fondo | ["steps", ["Dengue", "Fase de recuperación"]]
+Dengue: es causado por un arbovirus con cuatro serotipos, cada uno de los serotipos puede causar infección en una misma persona.
+La infección por un serotipo deja inmunidad de por vida contra ese serotipo, pero solo por algunos meses contra los demás serotipos.
+Fase de recuperación: algunos pacientes desarrollan un exantema característico descrito como de “islas blancas en un mar rojo”. La bradicardia y cambios del ECG son frecuentes. ~ La bradicardia y cambios del ECG son frecuentes
+Los leucocitos se elevan de nuevo y preceden al aumento de las plaquetas.
+Si se ha administrado cantidades excesivas de fluidos en la fase crítica, puede ocurrir distrés respiratorio, edema pulmonar, o falla cardíaca congestiva.
 == Las tres fases | ["time",[["Días 1–3","fiebre: NS1"],["Días 3–7","baja la fiebre: PELIGRO"],["Días 7–10","recupera: cuidado con el líquido"]]]
 Lo malo empieza cuando la fiebre baja. ~ Fase crítica: defervescencia
 N S uno, los primeros tres a cinco días. Al séptimo ya no sirve. ~ NS1: primeros días, no al 7.º ~ Conarem 2022
@@ -193,26 +180,16 @@ La segunda infección es más grave, y con I g G alta. ~ Secundario: IgG ~ FCM-U
 Panza, vómitos, sangrado, sueño e hígado grande. ~ Alarma: dolor abdominal, vómitos, letargia ~ Conarem 2024
 En el chiquito, también convulsiona con la fiebre. ~ Lactante: convulsión febril ~ Conarem 2021
 == Grupos | ["scale",[["ok","A","casa: suero oral, paracetamol"],["warn","B1","con riesgo: observar"],["warn","B2","alarma: cristaloide 10 ml/kg/h"],["bad","C","choque: 20 ml/kg en 15 min"]]]
-Paracetamol, y nada más. Ibuprofeno, aspirina y corticoides, prohibidos. ~ No AINE, no corticoides
 El hematocrito te dice si le falta líquido. ~ Guiar por hematocrito
 Plaquetas bajas sin sangrado no se transfunden. ~ No transfundir plaquetas profilácticas
 == Chikungunya | ["scale",[["warn","Chikungunya","articulaciones terribles; 3–7 días"],["warn","Dengue","huesos, sangrado"],["warn","Zika","ojos rojos, leve"]]]
 Entre tres y siete días después de la picadura. ~ Chikungunya: 3–7 días ~ Conarem 2020
-== Caso | ["caso",["🕕","Niña de 8 años, día 5 de dengue. Hoy sin fiebre. Dolor de panza, manos frías, presión 90/75. Hematocrito de 36 a 46.","¿Le das el alta porque no tiene fiebre?"]]
-Sin fiebre, pero fría, y la presión se juntó: noventa sobre setenta y cinco. ~ Presión diferencial ≤20: choque
-Hematocrito que sube: el plasma se está escapando. ~ ↑ Hto ≥20 %: fuga
-Veinte por kilo en quince minutos, y reevaluar. ~ Grupo C: 20 ml/kg en 15 min
-Si el hematocrito baja y sigue mal, está sangrando: sangre. ~ ↓ Hto + choque: transfundir
 
 # 😷 | Covid en el niño
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Lo común", "Lo que viene después", "Un caso para pensar"]]
-En los niños, el covid casi siempre es leve, o ni siquiera da síntomas. Por eso no nos detenemos mucho en la fase aguda. ~ Covid: en el niño suele ser leve
-Lo que hay que conocer es lo que puede venir semanas después: un síndrome inflamatorio que toma varios órganos y se parece a la enfermedad de Kawasaki.
-== Entenderlo a fondo | ["steps", ["Infección leve", "Se cura", "2 a 6 semanas después", "Las defensas se descontrolan", "Fiebre, panza y corazón"]]
-El niño tiene menos receptores para el virus y una primera defensa más rápida. Por eso suele pasarla bien. ~ Leve en la mayoría
-El síndrome inflamatorio aparece cuando ya nadie se acuerda del covid. Fiebre de varios días, dolor de panza fuerte, ojos rojos, y la presión baja. ~ SIM-Ped: 2–6 semanas después
-Se parece al Kawasaki, pero es de niños más grandes, con más dolor de panza y el corazón más tomado. ~ A diferencia de Kawasaki: mayor edad, shock, digestivo
-Muchos terminan operados por una supuesta apendicitis. Antes de operar, preguntá si tuvo covid o contacto hace un mes. ~ Simula apendicitis
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Lo común", "Lo que viene después"]]
+Dejamos atrás «Dengue» y empezamos Covid en el niño. ~ Pediatría, semana 26
+== Entenderlo a fondo | ["steps", ["Signos de alarma"]]
+Signos de alarma: dificultad para respirar, hipoxemia con saturación de O2 <94% respirando aire ambiental, deshidratación o rechazo alimentario en lactantes, dificultad para alimentarse, confusión o somnolencia, dolor de pecho. ~ Lo tomaron en el examen ~ Conarem 2023
 == Lo común | ["cards",[["2–14","días de incubación"],["🤧","Leve casi siempre"],["🚫","No come"],["🫁","Le cuesta respirar"]]]
 Los síntomas aparecen entre dos y catorce días después del contagio. ~ Incubación: 2–14 días ~ Conarem 2025
 Rechaza la comida o está seco: alarma. ~ Alarma: deshidratación, no come ~ Conarem 2023
@@ -221,8 +198,5 @@ La dexametasona se usa solo si el niño necesita oxígeno. ~ Dexametasona: solo 
 Se parece a Kawasaki, pero es más grande, con panza y choque. ~ SIM-P: >5 años, GI, shock
 Se trata con inmunoglobulina y corticoide, y se le hace un ecocardiograma. ~ IgIV + metilprednisolona
 Con dolor de pecho y covid: internar. ~ Internar en referencia ~ Conarem 2024
-== Caso | ["caso",["🫀","Niño de 10 años, tuvo covid hace un mes. Fiebre de 4 días, vómitos, ojos rojos, presión 75/40, fracción de eyección 38 %.","¿Le pasás 60 ml/kg?"]]
-Con un corazón que bombea tan poco, no se le puede dar mucho líquido de golpe. ~ FE baja: bolos chicos de 5–10 ml/kg
-Se empieza temprano con adrenalina o milrinona, para ayudar al corazón. ~ Inotrópico precoz
-Inmunoglobulina, corticoide, aspirina baja, y controlar coronarias. ~ IgIV + corticoide + AAS baja
 Con esto cerramos la semana veintiséis. ¡Muy bien, doc!
+

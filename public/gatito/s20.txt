@@ -17,39 +17,39 @@ Pantorrilla que duele al caminar: femoral superficial. ~ Claudicación: femoral 
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🌬️ | Tráquea y pared torácica
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Estenosis traqueal", "Fístula con la arteria", "Pared", "Un caso para pensar"]]
-En esta clase vemos problemas de la tráquea y de la pared del tórax. Los de la tráquea casi siempre vienen de haber tenido un tubo o una traqueostomía, que lastiman la pared por la presión del manguito. ~ Tráquea y pared del tórax
-Uno la va cerrando de a poco. El otro la comunica con una arteria, y es una hemorragia mortal. Al final vemos los tumores de la pared.
-== Entenderlo a fondo | ["steps", ["El manguito aprieta", "La mucosa se queda sin sangre", "Se muere", "Cicatriza y se cierra", "O perfora una arteria"]]
-El globo del tubo tiene que tener menos presión que los capilares de la tráquea. Si pasa de treinta, los aplasta, y la mucosa se muere. ~ Presión del manguito: 20–30 cmH₂O
-La estenosis aparece semanas después de sacar el tubo. El paciente hace un ruido al respirar, y muchas veces lo tratan como asma. ~ Estridor tras intubación: no es asma
-En la fístula con la arteria innominada suele haber un sangrado chico de aviso. No hay que tomarlo a la ligera, porque el siguiente es masivo. ~ Sangrado centinela
-Se infla más el globo para comprimir, o se aprieta con el dedo contra el esternón, y así va al quirófano. ~ Hiperinflar o comprimir con el dedo
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Estenosis traqueal", "Fístula con la arteria", "Pared", "Una pregunta de examen"]]
+Empezamos la semana con este tema: Tráquea y pared torácica. Primero te cuento de qué se trata, y después vamos paso a paso. ~ Cirugía, semana 20
+Para ubicarnos, esto dice el cursillo. Tráquea, pared torácica, pulmón, mediastino y pleura: el cáncer pulmonar es la principal causa de muerte por cáncer.
+== Entenderlo a fondo | ["steps", ["Fístulas traqueales", "Neoplasias traqueales"]]
+Fístulas traqueales: las fístulas a la arteria traqueoinnominada se deben a baja colocación de la traqueostomía o inflación excesiva del globo traqueal. La colocación de la traqueostomía debe llevarse a cabo a través del segundo al cuarto anillos traqueales. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+El tratamiento es el retiro de las sondas y retirar al paciente del respirador.
+Neoplasias traqueales: son extremadamente poco comunes, la mayor parte son carcinomas escamosos relacionados con el tabaquismo y carcinomas quísticos adenoides.
+Hasta 50% de la longitud de la tráquea puede ser extirpada con anastomosis primaria.
 == Estenosis traqueal | ["steps",["Estuvo intubado","El manguito aprieta la mucosa","Se muere la mucosa","Cicatriza","Semanas después: estridor"]]
 Estuvo intubado, salió bien, y a las semanas silba al inspirar. ~ Estridor semanas después de intubación
 No mejora con salbutamol, porque el problema no está en los bronquios. ~ No responde a salbutamol: estenosis traqueal ~ Conarem 2020
 La cura es cortar el pedazo y unir. ~ Resección y anastomosis
-Se previene con el manguito por debajo de treinta. ~ Manguito 20–30 cmH₂O
 == Fístula con la arteria | ["cards",[["🩸","Sangrado rojo por la cánula"],["🎈","Manguito muy inflado"],["👆","Apretar con el dedo"],["🔪","Quirófano"]]]
 Sangre roja por la traqueostomía: fístula con la arteria innominada. ~ Fístula traqueoinnominada
 Pasa por el manguito inflado de más. ~ Hiperinflación del manguito ~ Conarem Sub 2026
 Inflá más el manguito, o metele el dedo y comprimí contra el esternón, camino a quirófano. ~ Inflar el manguito o compresión digital
 == Pared | ["scale",[["ok","Condroma","benigno común"],["bad","Condrosarcoma","el maligno primario más común: resecar"]]]
 Los tumores de costilla se sacan enteros, con borde. El condrosarcoma no responde a quimio ni radio. ~ Condrosarcoma: resección amplia
-== Caso | ["caso",["😮‍💨","Operada hace un mes del mediastino. Hipo, dolor en el hombro y falta de aire. En la placa, un hemidiafragma más alto.","¿Qué nervio se lastimó?"]]
-Hipo, hombro y diafragma alto: el frénico. ~ Parálisis del frénico ~ Conarem 2022
-Duele el hombro porque comparten las raíces C tres a C cinco. ~ Frénico: C3–C5
-Se confirma haciéndolo olfatear: ese lado sube en vez de bajar. ~ Prueba del olfateo: movimiento paradójico
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2011.", "El tratamiento definitivo de elección de una estenosis de la tráquea cervical es:"]]
+La respuesta es: Resección y anastomosis. ~ Resección y anastomosis ~ Conarem 2011
+El cursillo lo explica así. El tratamiento preferido es la resección primaria y anastomosis.
 
 # 🎯 | Nódulo y cáncer de pulmón
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "El nódulo", "Los tipos", "Pancoast", "¿Se opera?", "Un caso para pensar"]]
-Un nódulo es una mancha redonda de menos de tres centímetros en el pulmón, que suele encontrarse por casualidad. La pregunta es si es una cicatriz o un cáncer que recién empieza. ~ Nódulo: <3 cm · El cáncer que más mata
-El cáncer de pulmón es el que más muertes causa, y el cigarrillo es su principal culpable. Vemos sus tipos, sus síntomas a distancia, y a quién se puede operar.
-== Entenderlo a fondo | ["steps", ["Mancha en el pulmón", "¿Estaba en placas viejas?", "¿Creció?", "Bajo riesgo: controlar", "Alto: biopsia o sacar"]]
-Lo primero, y lo más barato, es buscar una placa vieja. Si hace dos años estaba igual, casi seguro es benigno. ~ Estable 2 años: benigno
-Los bordes lisos y el calcio en el centro tranquilizan. Los bordes con puntas, el tamaño y el cigarrillo preocupan. ~ Espiculado, grande, fumador: maligno
-El de células chicas crece muy rápido, y casi siempre ya viajó cuando lo encontrás. Por eso se trata con quimio y no con cirugía. ~ Células pequeñas: quimio, no cirugía
-Antes de operar hay que saber si el paciente aguanta con menos pulmón. Por eso se le pide una espirometría. ~ Operar: estadio + reserva pulmonar
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El nódulo", "Los tipos", "Pancoast", "¿Se opera?", "Una pregunta de examen"]]
+Dejamos atrás «Tráquea y pared torácica» y empezamos Nódulo y cáncer de pulmón. ~ Cirugía, semana 20
+Para ubicarnos, esto dice el cursillo. Adenocarcinoma: es el cáncer pulmonar más común, ocurre más a menudo en mujeres.
+== Entenderlo a fondo | ["steps", ["Adenocarcinoma", "Signos y síntomas relacionados con cáncer pulmonar primario", "Estadificación y tratamiento del cáncer pulmonar"]]
+Adenocarcinoma: cuando ocurren síntomas se deben a invasión pleural o de la pared torácica, como dolor de la pared torácica, dolor pleurítico o invasión intrapleural con derrame pleural maligno.
+Es el subtipo más frecuente en mujeres, pacientes con menos de 45 años y asiáticos.
+Signos y síntomas relacionados con cáncer pulmonar primario: los síntomas pulmonares incluyen tos, disnea, sibilancias, hemoptisis, neumonía y absceso pulmonar. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+El cáncer pulmonar es la causa más común de compresión de la médula espinal, las lesiones son principalmente líticas.
+Estadificación y tratamiento del cáncer pulmonar: la tomografía permite la valoración de la afectación de los ganglios linfáticos hiliares y mediastínicos.
+Para la enfermedad más avanzada, el tratamiento consiste en quimioterapia con o sin radioterapia.
 == El nódulo | ["scale",[["ok","Tranquilo","calcio central, liso, 2 años igual"],["bad","Sospechoso","espículas, >2 cm, crece, fumador"]]]
 Menos de tres centímetros, rodeado de pulmón sano, sin atelectasia. ~ <3 cm, sin atelectasia ~ Conarem 2021
 Casi siempre se lo encuentra por casualidad, en un estudio pedido por otra cosa. ~ Hallazgo incidental ~ Conarem Sub 2024
@@ -66,22 +66,22 @@ Toma ganglio estrellado, pared y plexo braquial. ~ Pancoast ~ Conarem 2019
 Quimio con radio primero, y después cirugía. ~ Quimiorradioterapia → cirugía
 == ¿Se opera? | ["scale",[["ok","I y II","cirugía"],["warn","III","quimio, radio, a veces cirugía"],["bad","IV y microcítico","no quirúrgico"]]]
 La operación clásica en un estadio temprano es sacar el lóbulo entero, la lobectomía. ~ Estadio temprano: lobectomía
-Antes se mira cuánto pulmón le va a quedar. ~ VEF1 y DLCO predichos >40 %
 Si el paciente está ronco, el tumor ya tomó el nervio recurrente izquierdo. ~ Ronquera: recurrente laríngeo izquierdo
-== Caso | ["caso",["🚬","Hombre de 62 años, fumador. Masa hiliar de 5 cm, sodio de 118, confuso.","¿Qué tipo es?"]]
-Central, fumador y sodio bajo: microcítico con S I A D H. ~ Microcítico + SIADH
-Como está confuso, se le da solución salina hipertónica, pero despacio. ~ Sintomático: NaCl 3 %
-El tumor no se opera. Quimio, que además corrige el sodio. ~ Quimioterapia ± radio
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2026.", "¿Cuáles son considerados tumores pulmonares de Pancoast?"]]
+La respuesta es: Cualquiera de los tumores del surco superior. ~ Cualquiera de los tumores del surco superior ~ Conarem 2026
+El cursillo lo explica así. El síndrome de Pancoast se produce en tumores que se originan en el ápice posterior (surco superior), existe dolor en la pared torácica apical o en el hombro, síndrome de Horner por invasión del ganglio simpático estelar y dolor radicular en el miembro torácico superior por invasión de las raíces del plexo braquial.
 
 # 🦠 | Infecciones y mediastino
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Absceso", "Mediastino, por compartimentos", "Mediastinitis", "Un caso para pensar"]]
-El absceso de pulmón es un pozo de pus dentro del pulmón, casi siempre porque el paciente aspiró secreciones de la boca. Se cura con antibióticos, sin operar. ~ Absceso de pulmón y mediastino
-Después pasamos al mediastino, que es el espacio entre los dos pulmones. Ahí puede haber tumores, según el compartimento, y una infección gravísima.
-== Entenderlo a fondo | ["steps", ["Aspira saliva", "Bacterias sin aire", "El tejido se muere", "Se forma un hueco con pus", "Drena por el bronquio"]]
-Aparece en quien perdió la conciencia o tiene mala dentadura: alcohólicos, epilépticos, sedados. El aliento huele muy mal. ~ Aspiración + mala dentadura
-Suele estar en las partes que quedan más abajo cuando uno está acostado, sobre todo del lado derecho, porque ese bronquio es más recto. ~ Segmentos declives del derecho
-Drena solo hacia el bronquio, así que casi nunca se opera. Necesita semanas de antibiótico, hasta que la placa se limpia. ~ Antibiótico 4–8 semanas
-La mediastinitis es otra cosa. Puede venir de una infección de una muela que baja por el cuello, o de un esófago roto. Ahí el antibiótico solo no alcanza: hay que abrir y drenar. ~ Mediastinitis: drenaje quirúrgico urgente
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Absceso", "Mediastino, por compartimentos", "Mediastinitis", "Una pregunta de examen"]]
+En la clase anterior vimos «Nódulo y cáncer de pulmón». Ahora pasamos a otro tema: Infecciones y mediastino. ~ Cirugía, semana 20
+Para ubicarnos, esto dice el cursillo. Mediastinitis: la mediastinitis aguda es un proceso infeccioso fulminante que se disemina con rapidez a lo largo de los planos fasciales continuos que conectan los compartimentos cervicales y mediastínicos. ~ Lo tomaron en el examen ~ Conarem Sub 2025
+== Entenderlo a fondo | ["steps", ["Absceso pulmonar", "Neoplasias mediastínicas", "Mediastinitis"]]
+Absceso pulmonar: la mayor parte de los abscesos pulmonares son infecciones por bacterias supurativas como consecuencia de broncoaspiración, y suelen ser polimicrobianos. ~ Lo tomaron en el examen ~ Conarem 2024
+El drenaje quirúrgico es poco común porque por lo general ocurre drenaje espontáneo a través del árbol traqueobronquial.
+Neoplasias mediastínicas: la hiperplasia tímica se reporta más a menudo después de quimioterapia para linfoma o tumores de células germinativas.
+El compartimiento anterior se afecta más a menudo, con afección ocasional del compartimiento medio y de los ganglios linfáticos hiliares.
+Mediastinitis: las infecciones se originan de perforaciones esofágicas, infecciones esternales, orofaríngeas o del cuello.
+La mediastinitis aguda es una urgencia quirúrgica, el tratamiento se dirige a la corrección del problema primario y el desbridamiento y drenaje del proceso infeccioso que se disemina. ~ Lo tomaron en el examen ~ Conarem 2018
 == Absceso | ["steps",["Aspira","Se necrosa","Se llena de pus","Rompe al bronquio: vómica"]]
 La mayoría es por aspiración: alcohólico, convulsión, mala dentadura. ~ Absceso: broncoaspiración ~ Conarem 2024
 Se cura con antibiótico, semanas. No se opera de entrada. ~ Antibiótico prolongado; drena solo
@@ -95,20 +95,19 @@ Timoma con debilidad que empeora a la tarde: miastenia. ~ Timoma: miastenia grav
 == Mediastinitis | ["cards",[["🍖","Se perforó el esófago"],["🫧","Aire en el cuello"],["🌡️","Sepsis en horas"],["🔪","Drenar ya"]]]
 Corre por los planos del cuello al tórax en horas. ~ Fulminante, por planos aponeuróticos ~ Conarem Sub 2025
 Lo más común es el esófago perforado. ~ Causa: perforación esofágica
-== Caso | ["caso",["🦷","Se tragó una prótesis dental hace 2 días. Fiebre, dolor torácico, aire en el mediastino y derrame izquierdo.","¿Esperás?"]]
-Perforación de esófago con empiema: es quirúrgico. ~ Perforación + empiema
-Toracotomía izquierda, limpiar, cerrar la perforación y desviar. ~ Toracotomía, desbridar, sutura, exclusión ~ Conarem 2018
-Antibiótico, nada por boca, y alimentar por yeyuno. ~ Antibiótico + yeyunostomía
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2025.", "¿Cuál de los tumores mediastínicos en adultos pueden ubicarse en cualquiera de los compartimientos?"]]
+La respuesta es: Mesenquimatosos. ~ Mesenquimatosos ~ Conarem 2025
+El cursillo lo explica así. Tumores mesenquimatosos: 7%, todos los compartimientos.
 
 # 💧 | Pleura
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Derrame", "Empiema", "Neumotórax", "Mesotelioma", "Un caso para pensar"]]
-La pleura son las dos hojas que envuelven al pulmón. En ese espacio puede juntarse líquido, pus o aire, y en todos los casos el pulmón se aplasta. ~ Pleura: líquido, pus o aire
-Vemos cómo se analiza el líquido, cuándo hace falta poner un tubo, cuándo se opera un neumotórax, y el tumor propio de la pleura, que es el mesotelioma.
-== Entenderlo a fondo | ["steps", ["Se junta líquido", "Se punza", "Claro: trasudado", "Con pus: tubo", "Tabicado: cirugía"]]
-El empiema pasa por tres etapas. Primero el líquido es claro, después se llena de fibrina y tabiques, y al final forma una cáscara que atrapa al pulmón. ~ Exudativa → fibrinopurulenta → organizada
-En la primera alcanza con un tubo. En la segunda hay que romper los tabiques, con fibrinolíticos o por videotoracoscopia. En la tercera hay que pelar esa cáscara. ~ Tubo → VATS → decorticación
-Un neumotórax se opera si se repite, si el aire no para de salir en varios días, o si trabaja en algo peligroso, como piloto o buzo. ~ Operar: recidiva, fuga persistente, profesión
-El mesotelioma aparece treinta o cuarenta años después de trabajar con asbesto. Por eso hay que preguntar por trabajos muy viejos. ~ Mesotelioma: latencia 30–40 años
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Derrame", "Empiema", "Neumotórax", "Mesotelioma", "Una pregunta de examen"]]
+Ya vimos «Infecciones y mediastino». El tema que sigue es Pleura. ~ Cirugía, semana 20
+Para ubicarnos, esto dice el cursillo. Neumotórax espontáneo: el neumotórax espontáneo primario se define como el neumotórax sin enfermedad pulmonar subyacente.
+== Entenderlo a fondo | ["steps", ["Neumotórax espontáneo", "Tumores de la pleura"]]
+Neumotórax espontáneo: el tratamiento consiste en la introducción de sonda torácica con sello de agua.
+El neumotórax catamenial es una causa poco común de neumotórax espontáneo en mujeres en la segunda y tercera décadas de la vida y ocurre 72 h después del inicio de la menstruación, posiblemente esté relacionada con endometriosis.
+Tumores de la pleura: el mesotelioma maligno es el tipo más común de tumor de la pleura.
+El tumor suele ser multicéntrico, con múltiples nódulos de base pleural.
 == Derrame | ["chest","derrame"]
 Uno solo de los tres criterios ya es exudado. ~ Light: basta un criterio
 Proteína mayor a cero coma cinco. L D H mayor a cero coma seis, o mayor a dos tercios del normal. ~ >0,5 / >0,6 / >2/3 ~ Conarem 2026
@@ -116,29 +115,27 @@ Es un trasudado cuando la causa es el corazón, la cirrosis o un síndrome nefr�
 Es un exudado cuando la causa es una neumonía, un cáncer o una tuberculosis. ~ Exudado: infección, cáncer, TBC
 En la mujer, el maligno más común viene de la mama. ~ Mujer: cáncer de mama ~ FCM-UNA 2026
 == Empiema | ["time",[["Exudativa","líquido claro: tubo"],["Fibrinopurulenta","tabiques: tubo + fibrinolítico o VATS"],["Organizada","cáscara: decorticar"]]]
-Pus, p H menor a siete veinte o glucosa menor a sesenta: hay que poner tubo. ~ Drenar: pus, pH <7,2, glucosa <60
 Cuanto más esperás, más se encierra el pulmón. ~ Tardío: decorticación
 == Neumotórax | ["chest","neumo"]
 Joven, alto, flaco y fumador: se rompió una ampolla. ~ Espontáneo: bulla subpleural ~ FCM-UNA 2023
 Chico y sin síntomas: oxígeno y mirar. Grande: tubo. ~ >2–3 cm o con síntomas: drenar
-Se opera si repite, si es de los dos lados, o si el pulmón no sube en cinco días. ~ Cirugía: recidiva, bilateral, fuga >5 días
 Después de operar, lo que más pasa es que el pulmón no termina de expandir. ~ Complicación: falta de expansión ~ Conarem 2018
 == Mesotelioma | ["cards",[["🏗️","Asbesto"],["⏳","20–40 años después"],["🧱","Pleura gruesa"],["😖","Dolor + derrame"]]]
 Trabajó con asbesto hace treinta años: mesotelioma. ~ Mesotelioma: asbesto
-== Caso | ["caso",["🥛","Tres días después de una cirugía de esófago, el tubo saca líquido como leche, un litro por día.","¿Qué es y qué medís?"]]
-Líquido lechoso: se lastimó el conducto torácico. ~ Quilotórax
-Triglicéridos mayores a ciento diez lo confirman. ~ Triglicéridos >110 mg/dl
-Nada por boca, nutrición en vena y octreótido. Si no cierra, ligar el conducto. ~ Ayuno + NPT + octreótido → ligadura
+== Pregunta de examen | ["caso", ["📝", "En un paciente de 70 años se ha detectado una tumoración en canal rectal etapa II (T3 N0 M0), con resultado histológico de adenocarcinoma moderadamente diferenciado.", "¿Cuál debería ser el tratamiento a plantear?"]]
+La respuesta es: Radioterapia combinada con quimioterapia y posterior resección quirúrgica. ~ Radioterapia combinada con quimioterapia y posterior resección quirúrgica ~ Conarem 2020
+El cursillo lo explica así. Las opciones para el tratamiento incluye atención paliativa (pleurodesis con talco y la inserción de catéteres permanentes), resección quirúrgica (neumonectomía extrapleural, pleurectomía y decorticación) y abordajes multimodales (combinación de cirugía, quimioterapia y radioterapia).
 
 # 🏺 | Aorta torácica y disección
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Aneurisma", "Disección", "Las clasificaciones", "Un caso para pensar"]]
-La aorta torácica es la parte que está dentro del pecho. Cuando su pared se debilita, puede dilatarse de a poco, y es un aneurisma, o rasgarse de golpe, y es una disección. ~ Aorta torácica: se dilata o se rasga
-Vemos desde qué tamaño se opera, y cómo se clasifica la disección, porque de esa letra depende si el paciente va al quirófano o a terapia.
-== Entenderlo a fondo | ["steps", ["La pared se debilita", "Se dilata", "Más diámetro: más tensión", "Se rasga por dentro", "La sangre abre otro camino"]]
-Cuanto más ancha es la aorta, más tensión soporta su pared. Es como un globo: cuando ya está muy inflado, un poquito más lo rompe. ~ Ley de Laplace
-Se opera cerca de los cinco centímetros y medio, y antes en el Marfan, porque su pared es más débil. ~ Ascendente ≥5,5 cm; Marfan antes
-En la disección, la sangre entra en la pared y la separa en dos capas. Puede tapar cualquier rama: por eso un paciente viene con dolor de pecho y otro con una pierna sin pulso. ~ Tapa ramas: ACV, IAM, isquemia de pierna
-Si toma la ascendente, el riesgo de morir sube cerca de uno por ciento por hora. Por eso no se espera. ~ Tipo A: ≈1 % de mortalidad por hora
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Aneurisma", "Disección", "Las clasificaciones"]]
+Dejamos atrás «Pleura» y empezamos Aorta torácica y disección. ~ Cirugía, semana 20
+Para ubicarnos, esto dice el cursillo. Aneurisma de la aorta torácica: es una dilatación localizada y permanente de la aorta que alcanza un diámetro mayor al 50% de lo normal en un punto determinado. ~ Lo tomaron en el examen ~ Conarem Sub 2024
+== Entenderlo a fondo | ["steps", ["Lesión traqueal", "Aneurisma de la aorta torácica"]]
+Lesión traqueal: puede producirse por la inhalación de humo o gases tóxicos, la aspiración de líquidos u objetos sólidos, intubación, traumatismo e iatrogenia en procedimientos quirúrgicos.
+Aneurisma de la aorta torácica: los aneurismas se pueden localizar en un solo segmento o pueden involucrar múltiples segmentos.
+En casos extremos toda la aorta puede padecer aneurisma y esta condición se denomina mega aorta.
+Los verdaderos a su vez pueden ser fusiformes (más comunes y son simétricos) o saculares (son evaginaciones localizadas).
+Los aneurismas falsos o también llamados pseudoaneurisma son fugas en la pared que están contenidos por la capa externa o por el tejido periaórtico.
 == Aneurisma | ["aorta","tor"]
 Es que mida al menos cincuenta por ciento más de lo normal. ~ Aneurisma: ≥50 % del diámetro ~ Conarem Sub 2024
 El aneurisma puede tomar un solo segmento de la aorta, o varios. ~ Uno o varios segmentos ~ Conarem 2021
@@ -147,31 +144,23 @@ Se opera la ascendente con cinco y medio, y antes si es Marfan. ~ Ascendente ≥
 Crawford dos es el más largo: desde la subclavia hasta abajo de los riñones. ~ Crawford II: el más extenso ~ FCM-UNA 2026
 == Disección | ["aorta","dis"]
 Dolor que rasga, de golpe, que se corre a la espalda, y pulsos distintos. ~ Dolor desgarrante + diferencia de pulsos
-La sangre abre la pared y hace un túnel falso. ~ Falsa luz
 == Las clasificaciones | ["scale",[["bad","DeBakey I","ascendente y sigue: Stanford A"],["bad","DeBakey II","solo ascendente: Stanford A"],["warn","DeBakey III","solo descendente: Stanford B"]]]
 En la clasificación de DeBakey, el tipo dos toma solamente la aorta ascendente. ~ Tipo II: ascendente ~ Conarem 2020
 A, de arriba, se opera. B, de abajo, se medica. ~ Stanford A: cirugía · B: médico
 La B se opera si se rompe, si no llega sangre a un órgano, o si el dolor no cede. ~ B complicada: endoprótesis
-== Caso | ["caso",["😖","Hombre de 58 años, hipertenso. Dolor en el pecho que pasó a la espalda. Presión 200/110 en un brazo y 150/90 en el otro.","¿Aspirina y heparina?"]]
-¡No! Si es disección, lo hacés sangrar. ~ No antitrombóticos
-Betabloqueante primero, y después vasodilatador. Al revés, el corazón se acelera y abre más. ~ Esmolol o labetalol → nitroprusiato
-Meta: pulso de sesenta, y sistólica de cien a ciento veinte. ~ FC <60, PAS 100–120
-Angiotomografía, y si es la ascendente, quirófano. ~ AngioTC → A: cirugía
 
 # 🎈 | Aneurisma abdominal y carótida
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Aorta abdominal", "Cuándo operar", "Carótida", "Un caso para pensar"]]
-El aneurisma abdominal crece en silencio durante años, y muchas veces se descubre por casualidad. Si se rompe, la mayoría muere antes de llegar al hospital. ~ Aorta abdominal · Carótida: la arteria del cerebro
-Después vemos la carótida, que lleva la sangre al cerebro. Si se tapa por una placa, puede causar un A C V. En las dos, la pregunta es cuándo conviene operar.
-== Entenderlo a fondo | ["steps", ["Cigarrillo, edad y presión", "La aorta se dilata", "Crece despacio", "5,5 cm: reparar", "Dolor + shock: roto"]]
-Cuando se rompe, la mitad de los pacientes no llega al hospital. Por eso, a los hombres de más de sesenta y cinco que fumaron se les hace una ecografía una vez. ~ Tamizaje: varón 65–75 fumador
-La tríada de la rotura es dolor de espalda, hipotensión y una masa que late. Muchas veces se confunde con un cólico renal. ~ Se confunde con cólico renal
-Un hombre mayor con un primer cólico renal tiene un aneurisma hasta que lo descartes. ~ Primer cólico >60 años: descartar AAA
-En la carótida, se opera sobre todo si ya dio síntomas y está tapada más de un setenta por ciento. Conviene hacerlo en las primeras dos semanas, que es cuando más se repite. ~ Sintomática 70–99 %: <2 semanas
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Aorta abdominal", "Cuándo operar", "Carótida"]]
+En la clase anterior vimos «Aorta torácica y disección». Ahora pasamos a otro tema: Aneurisma abdominal y carótida. ~ Cirugía, semana 20
+== Entenderlo a fondo | ["steps", ["Causas del aneurisma de la aorta torácica", "Diagnóstico", "Tratamiento"]]
+Causas del aneurisma de la aorta torácica: la infección primaria de la pared aórtica que resulta en aneurisma es rara y aunque estas lesiones se denominan como aneurismas micóticos suelen estar causados por bacterias y los microorganismos más comunes son Staphylococcus aureus, Staphylococcus epidermidis, Salmonella y Streptococcus.
+La infección a menudo produce aneurismas saculares localizados en áreas de tejido aórtico destruido por el proceso infeccioso. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+Aneurismas de la aorta torácica y disección aórtica. Diagnóstico: La ecocardiografía transtorácica y la transesofágica proporcionan una excelente visualización de la aorta ascendente.
+La tomografía es la modalidad de imagen más útil para valorar los aneurismas de la aorta torácica, ya que además de establecer un diagnóstico nos aporta información sobre la ubicación, extensión, anomalías anatómicas y la relación del aneurisma con las ramas vasculares.
+Aneurismas de la aorta torácica y disección aórtica. Tratamiento: El seguimiento por imágenes y el control agresivo de la presión arterial son los pilares del tratamiento inicial para pacientes asintomáticos.
 == Aorta abdominal | ["aorta","abd"]
-Nueve de cada diez están debajo de las renales. ~ Infrarrenal: 90 %
 Hombre, mayor y fumador. La diabetes, curiosamente, protege. ~ Riesgo: varón, tabaco, edad; no diabetes
-Ecografía una vez a los hombres que fumaron, de sesenta y cinco a setenta y cinco. ~ Tamizaje: varón fumador 65–75
-== Cuándo operar | ["bars",[["<4 cm",10,"control"],["4–5,4",35,"control c/6–12 m"],["≥5,5",75,"operar"],["7 cm",100,">50 % a 5 años"]]]
+== Cuándo operar | ["bars", [["<4 cm", 10, "control"], ["≥5,5", 75, "operar"], ["7 cm", 100, ">50 % a 5 años"]]]
 Cinco y medio en el hombre, cinco en la mujer, o si crece un centímetro por año. ~ ≥5,5 cm (mujer 5,0) o >1 cm/año
 En una pregunta vieja la respuesta es seis. Hoy se usa cinco y medio. ~ 📝 Nota: Conarem 2018 marca 6 cm
 De siete con tres, intacto: internar, bajar la presión y repararlo en esa internación. ~ 7,3 cm intacto: internar y reparar ~ Conarem Sub 2024
@@ -180,54 +169,48 @@ Por dentro, con endoprótesis, si el cuello no está muy doblado. ~ EVAR: ángul
 La placa de la carótida se busca con una ecografía Doppler. ~ Eco-Doppler dúplex
 En asintomáticos con más de sesenta por ciento, operar baja el riesgo a la mitad. ~ Reduce 53 % el ACV ipsolateral ~ Conarem 2026
 Si está tapada del todo, no se toca. ~ Oclusión completa: médico
-== Caso | ["caso",["💥","Hombre de 71 años. Dolor de espalda súbito, presión 80/50, masa que late en el abdomen.","¿Tomografía?"]]
-Dolor, hipotensión y masa que late: aneurisma roto. ~ Tríada del AAA roto
-Está inestable, así que va directo al quirófano, sin tomografía. ~ Inestable: quirófano sin TC
-Poco líquido. Con ochenta de presión alcanza, porque si subís más, lo reventás. ~ Hipotensión permisiva: PAS 70–90
 
 # 🦵 | Arterias de las piernas
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Claudicación", "Índice tobillo-brazo", "Isquemia aguda", "Un caso para pensar"]]
-Las arterias de las piernas pueden taparse de a poco, por placas, o de golpe, por un coágulo. Son dos situaciones muy distintas. ~ Piernas sin sangre: de a poco o de golpe
-En la primera, al paciente le duele al caminar, y hay tiempo. En la segunda, la pierna se muere en horas. Vemos cómo se clasifican y qué se hace en cada una.
-== Entenderlo a fondo | ["steps", ["Placa en la arteria", "En reposo alcanza", "Al caminar no alcanza", "Duele", "Para y se le pasa"]]
-El dolor aparece en el músculo que está por debajo de donde se tapó. Pantorrilla: femoral. Glúteo y muslo: ilíaca. ~ Duele un nivel por debajo
-Caminar hasta que duele, parar y seguir, hace crecer vasos nuevos. Funciona casi tan bien como operar. ~ Caminata supervisada: 1.ª línea
-Si duele de noche en reposo y mejora colgando la pierna de la cama, está en peligro de perderla. ~ Dolor en reposo: isquemia crítica
-En la isquemia aguda, el nervio es lo primero que sufre. Si siente hormigueo pero mueve los dedos, hay tiempo. Si no los mueve, quedan pocas horas. ~ Sensibilidad primero, movimiento después
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Claudicación", "Índice tobillo-brazo", "Isquemia aguda", "Una pregunta de examen"]]
+Ya vimos «Aneurisma abdominal y carótida». El tema que sigue es Arterias de las piernas. ~ Cirugía, semana 20
+Para ubicarnos, esto dice el cursillo. Enfermedades arteriales. Clasificación de Rutherford: tiene cuatro grados (0-III) y siete categorías (0-6). ~ Lo tomaron en el examen ~ Conarem 2020 y 2021
+== Entenderlo a fondo | ["steps", ["Valoración diagnóstica", "Enfermedad oclusiva aortoilíaca"]]
+Enfermedades arteriales. Valoración diagnóstica: un índice tobillo/brazo <0.9 se correlaciona con incremento en el riesgo de infarto miocárdico e indica enfermedad vascular periférica significativa.
+La angiografía diagnóstica se considera el método ideal en las imágenes vasculares.
+Enfermedad oclusiva aortoilíaca: la porción distal de la aorta abdominal y las arterias ilíacas son sitios que con frecuencia se afectan por aterosclerosis.
+La enfermedad oclusiva aortoiliaca tipo III afecta a casi 65% de los pacientes con enfermedad oclusiva aortoilíaca, es una enfermedad generalizada que se observa por arriba y por debajo del ligamento inguinal.
 == Claudicación | ["scale",[["warn","Fontaine II","duele al caminar"],["bad","III","duele en reposo"],["bad","IV","úlcera, gangrena"]]]
 Dolor en reposo: tres. Con úlcera: cuatro. ~ Fontaine III: reposo · IV: úlcera
 Rutherford: claudicación grave es grado uno, categoría tres. ~ Rutherford I-3: claudicación grave ~ Conarem 2021
 Categoría cinco es pérdida menor de tejido. ~ Rutherford 5: pérdida menor ~ Conarem 2020
 La pantorrilla se queja por la femoral superficial. ~ Pantorrilla: femoral superficial ~ Conarem 2019
 Dolor en los glúteos, impotencia y pulsos femorales ausentes forman el síndrome de Leriche. ~ Leriche: aortoilíaca
-== Índice tobillo-brazo | ["bars",[["Normal",95,"1,0–1,4"],["Claudica",65,"<0,9"],["Crítica",30,"<0,4"]]]
+== Índice tobillo-brazo | ["bars", [["Normal", 95, "1,0–1,4"], ["Claudica", 65, "<0,9"]]]
 Dividís la presión del tobillo por la del brazo. ~ ITB <0,9: enfermedad arterial
 En el diabético sale falsamente alto, porque la arteria está calcificada. ~ Calcificado: ITB no confiable
-Dejar de fumar, caminar, aspirina o clopidogrel, y estatina. ~ Caminar supervisado + antiagregante + estatina
 == Isquemia aguda | ["cards",[["😖","Dolor"],["⚪","Pálida"],["🚫","Sin pulso"],["🧊","Fría"],["🖐️","No siente"],["🦿","No mueve"]]]
 Seis P. Cuando no siente y no mueve, el tiempo se acabó. ~ 6 P; parestesia y parálisis: tardías
 Lo más común es un coágulo del corazón que frena en la femoral. ~ Embolia: bifurcación femoral
 Heparina ya, y Fogarty. Hay seis horas. ~ Heparina + embolectomía <6 h
 El stent recubierto se usa cuando hay una arteria rota o una fístula. ~ Stent cubierto: rotura, fístula AV ~ Conarem Sub 2026
-== Caso | ["caso",["🦶","Le sacaron un coágulo de la pierna tras 8 horas de isquemia. Dos horas después: pantorrilla dura, dolor al estirarle los dedos. Tiene pulso.","¿Está bien porque tiene pulso?"]]
-No es eso. Al volver la sangre, el músculo se hinchó: es un síndrome compartimental. ~ Compartimental: dolor al estirar
-El pulso se pierde al final. No lo esperes. ~ El pulso no lo descarta
-Fasciotomía de los cuatro compartimentos, y cuidar el riñón y el potasio. ~ Fasciotomía; vigilar K y mioglobina
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Primer Turbo Conarem.", "Los pacientes con claudicación por lo común tienen un índice tobillo- brazo de:"]]
+La respuesta es: 0.5 a 0.7. ~ 0.5 a 0.7 ~ Primer Turbo Conarem
+El cursillo lo explica así. Los pacientes con claudicación por lo común tienen un índice tobillo/brazo de 0.5 a 0.7 y aquellos con dolor en reposo tienen cifras de 0.3 a 0.5.
 
 # 🍝 | Intestino y riñón sin sangre
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Mesentérica aguda", "Crónica", "Arteria renal", "Un caso para pensar"]]
-Las placas y los coágulos no solo tapan el corazón y las piernas. También pueden tapar las arterias del intestino y las del riñón. ~ El intestino y el riñón también se quedan sin sangre
-La del intestino es una de las urgencias más difíciles de reconocer, porque el paciente se queja muchísimo y al examinarlo casi no encontrás nada.
-== Entenderlo a fondo | ["steps", ["Se tapa la mesentérica", "El intestino duele muchísimo", "Examen casi normal", "Horas después: se necrosa", "Peritonitis"]]
-Al principio solo sufre la capa de adentro, y el peritoneo está sano. Por eso el dolor es enorme y el abdomen está blando. ~ Dolor desproporcionado al examen
-Cuando el abdomen se pone duro, el intestino ya está muerto. Hay que sospecharla antes, en un paciente mayor con fibrilación auricular. ~ FA + dolor súbito: angioTC
-Un lactato normal no la descarta. Sube tarde. ~ Lactato normal no descarta
-La forma crónica es distinta. Le duele después de comer, y por eso le tiene miedo a la comida y adelgaza. ~ Crónica: dolor posprandial, pérdida de peso
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Mesentérica aguda", "Crónica", "Arteria renal"]]
+Dejamos atrás «Arterias de las piernas» y empezamos Intestino y riñón sin sangre. ~ Cirugía, semana 20
+== Entenderlo a fondo | ["steps", ["Enfermedades arteriales", "Valoración diagnóstica"]]
+Enfermedades arteriales: el síndrome doloroso de la enfermedad arterial se divide en agudo y crónico.
+El dolor de inicio súbito puede indicar oclusión completa de un vaso importante, dando origen a un dolor más intenso con isquemia crítica, produciendo gangrena de la extremidad inferior o infarto intestinal.
+El dolor crónico es consecuencia de una oclusión ateroesclerótica más lenta y progresiva, que puede compensarse con el desarrollo de circulación colateral.
+Los pacientes con isquemia mesentérica crónica tal vez presenten dolor abdominal posprandial y pérdida de peso, el paciente tiene temor de comer a causa del dolor.
+El dolor en la pantorrilla con el ejercicio refleja enfermedad de la arteria femoral superficial, el dolor en las nalgas refleja enfermedad ilíaca. ~ Lo tomaron en el examen ~ Conarem 2019
+Enfermedades arteriales. Valoración diagnóstica: los pacientes con claudicación por lo común tienen un índice tobillo/brazo de 0.5 a 0.7 y aquellos con dolor en reposo tienen cifras de 0.3 a 0.5.
 == Mesentérica aguda | ["steps",["Fibrilación auricular","Un coágulo a la mesentérica superior","Dolor terrible, panza blanda","Lactato","Horas después: peritonitis"]]
 Le duele muchísimo y el abdomen está blando. Esa diferencia es la clave. ~ Dolor desproporcionado
 La causa más común es un émbolo que viaja desde el corazón. ~ Embolia: la más frecuente
 Hay que pedir una angiotomografía sin demora. ~ AngioTC
-Heparina, antibiótico, y sacar el coágulo. Se corta lo muerto y se vuelve a mirar en un día. ~ Embolectomía + resección + second look
 == Crónica | ["scale",[["warn","Angina intestinal","duele después de comer"],["warn","Miedo a comer","baja de peso"],["ok","Ligamento arcuato","comprime el tronco celíaco"]]]
 Come, le duele, y deja de comer. ~ Dolor posprandial + pérdida de peso
 La compresión del tronco celíaco da isquemia crónica. ~ Tronco celíaco: crónica ~ Conarem Sub 2023
@@ -235,20 +218,16 @@ La compresión del tronco celíaco da isquemia crónica. ~ Tronco celíaco: cró
 Hipertensión que aparece antes de los treinta o de golpe después de los cincuenta y cinco. ~ Sospechar HTA renovascular
 La displasia se dilata con balón, y muy bien. ~ Displasia: angioplastia
 Riñones que empeoran con enalapril: estenosis en los dos. ~ Creatinina ↑ con IECA: bilateral
-== Caso | ["caso",["🫃","Mujer de 76 años con fibrilación auricular sin anticoagular. Dolor abdominal brutal hace 3 horas, abdomen blando, lactato 5.","¿Le das analgésico y observás?"]]
-Dolor que no coincide con la palpación, y fibrilación: embolia mesentérica. ~ FA + dolor desproporcionado
-Cada hora cuenta: después de doce, se muere la mayoría. ~ Demora: mortalidad >60 %
-Necesita la angiotomografía y la cirugía hoy mismo. ~ AngioTC → revascularizar
 
 # 🟣 | Venas y linfa
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Trombosis", "Alba y cerúlea", "Várices", "Linfedema", "Un caso para pensar"]]
-Hasta ahora vimos arterias, que llevan la sangre. Las venas la traen de vuelta, y para eso necesitan válvulas que funcionen y que nada las tape. ~ Venas: la sangre no vuelve bien
-Si se forma un coágulo, es una trombosis. Si fallan las válvulas, aparecen las várices. Y si lo que falla son los vasos linfáticos, la pierna se hincha y se endurece.
-== Entenderlo a fondo | ["steps", ["La sangre sube contra la gravedad", "El músculo la empuja", "Las válvulas no la dejan bajar", "Si fallan: se acumula", "Várices y úlceras"]]
-La pantorrilla es el corazón de las venas: al caminar, exprime la sangre hacia arriba. Quedarse quieto apaga esa bomba. ~ Bomba muscular de la pantorrilla
-Una trombosis puede dejar las válvulas dañadas para siempre. Años después, la pierna sigue hinchada, manchada, y con úlceras. ~ Síndrome postrombótico
-La ecografía muestra que la vena no se aplasta al apretarla. Eso es lo que diagnostica el coágulo. ~ Vena que no se comprime: trombosis
-En el linfedema, el líquido tiene proteínas y se endurece. No mejora con diuréticos, sino con compresión, masajes y cuidado de la piel. ~ Linfedema: no a los diuréticos
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Trombosis", "Alba y cerúlea", "Várices", "Linfedema"]]
+En la clase anterior vimos «Intestino y riñón sin sangre». Ahora pasamos a otro tema: Venas y linfa. ~ Cirugía, semana 20
+== Entenderlo a fondo | ["steps", ["Tromboembolia venosa (TEV)", "Otros tipos de trombosis venosa", "Venas varicosas"]]
+Tromboembolia venosa (TEV): de los pacientes con TEV sintomáticos, un tercio desarrolla embolia pulmonar (EP) y dos tercios TVP. Los tres fenómenos de Virchow (estasis del flujo, daño endotelial e hipercoagulabilidad) contribuyen a la evolución del TEV. ~ Lo tomaron en el examen ~ Conarem Sub 2025
+La hipercoagulabilidad relativa es el más importante en la mayoría de los casos de TEV espontánea, en tanto que la estasis y el daño endotelial tienen más importancia en los enfermos con TEV secundaria. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+Otros tipos de trombosis venosa: cuando recurre en sitios variables en venas superficiales normales quizás indique alguna neoplasia maligna oculta o alguna enfermedad sistémica, este trastorno se conoce como tromboflebitis migrans.
+Los signos clínicos incluyen eritema, calor y sensibilidad en la distribución de las venas afectadas, que pueden palparse como un cordón.
+Venas varicosas: cuando se encuentran venas varicosas, quizá se observen venas dilatadas y tortuosas, telangiectasias y varicosidades reticulares finas.
 == Trombosis | ["cards",[["🛑","Quieto"],["🩹","Vena lastimada"],["🧪","Sangre espesa"],["🦵","Pierna hinchada"]]]
 Virchow: quietud, lesión y sangre que coagula fácil. ~ Tríada de Virchow
 Eco Doppler: la vena no se aplasta. ~ Eco: vena no compresible
@@ -264,8 +243,5 @@ Hoy se cierran con láser o radiofrecuencia. ~ Ablación endovenosa
 == Linfedema | ["scale",[["warn","Primario","congénito, raro"],["warn","Secundario","cirugía, radio, filaria: más común"]]]
 No podés pellizcar la piel del segundo dedo: linfedema. ~ Signo de Stemmer
 Compresión y drenaje. Los diuréticos no sirven. ~ Compresión; diuréticos no
-== Caso | ["caso",["🦵","Mujer de 45 años. Úlcera en la cara externa del pie, muy dolorosa, bordes netos, sin pulsos, pie frío.","¿Vendaje compresivo?"]]
-Dolorosa, por fuera, y sin pulsos: es arterial. ~ Úlcera arterial: distal, dolorosa, sin pulso
-Si la vendás fuerte, le cortás lo poco que llega. ~ Compresión: contraindicada
-Se le mide el índice tobillo brazo, se hace un Doppler, y se destapa la arteria. ~ Revascularizar
 Con esto cerramos la semana veinte. ¡Pulso firme, doc!
+

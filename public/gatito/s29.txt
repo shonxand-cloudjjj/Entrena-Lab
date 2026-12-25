@@ -19,14 +19,14 @@ Policitemia: hematocrito menor a cuarenta y cinco. ~ PV: <45 % varón, <42 % muj
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🚨 | Urgencias del cáncer
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Vena cava superior", "Médula comprimida", "Neutropenia febril", "Paraneoplásicos", "Un caso para pensar"]]
-Un paciente con cáncer puede llegar a la guardia por algo que lo mata en horas, y muchas veces no es el tumor en sí, sino lo que aprieta o lo que produce. ~ Urgencias que causa un tumor
-Vemos cuatro situaciones: la vena cava aplastada, la médula comprimida, la fiebre sin defensas, y las hormonas que fabrica el tumor. Lo que se busca es reconocerlas rápido.
-== Entenderlo a fondo | ["steps", ["El tumor aprieta", "O fabrica sustancias", "O la quimio baja las defensas", "Aparece en horas", "Tratar antes de confirmar"]]
-En la compresión de la médula, lo que decide es cómo está al empezar el tratamiento. Si todavía camina, probablemente siga caminando. Si ya no, rara vez vuelve. ~ Médula: el pronóstico es el estado al tratar
-Un dolor de espalda nuevo en alguien con cáncer, que empeora acostado, es una compresión hasta demostrar lo contrario. ~ Cáncer + dolor de espalda: RM
-En la neutropenia, el paciente no puede formar pus. La única señal puede ser la fiebre, y el antibiótico va en la primera hora. ~ Sin neutrófilos no hay pus
-El calcio alto es la urgencia más común del cáncer. El paciente está constipado, confuso y muy seco. Primero líquido, y después un bifosfonato. ~ Hipercalcemia: la más frecuente
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Vena cava superior", "Médula comprimida", "Neutropenia febril", "Paraneoplásicos"]]
+Empezamos la semana con este tema: Urgencias del cáncer. Primero te cuento de qué se trata, y después vamos paso a paso. ~ Medicina Interna, semana 29
+Para ubicarnos, esto dice el cursillo. Urgencias obstructivas: el síndrome de vena cava superior (SVCS) es la manifestación clínica de la obstrucción de esta vena, con reducción grave del retorno venoso de cabeza, cuello y brazos. ~ Lo tomaron en el examen ~ Conarem 2022 y 2024
+== Entenderlo a fondo | ["steps", ["Urgencias obstructivas", "Síndromes paraneoplásicos"]]
+Urgencias obstructivas: el cáncer pulmonar es la causa más común de la compresión maligna de la médula espinal.
+El cáncer pulmonar es la causa de la gran parte de casos de hemoptisis. ~ El cáncer pulmonar es la causa de la gran parte de casos de hemoptisis
+Síndromes paraneoplásicos: el término síndromes paraneoplásicos alude a los trastornos que acompañan a los tumores benignos o malignos, pero que no están directamente relacionados con los efectos de masa o con la invasión. ~ Lo tomaron en el examen ~ Conarem 2023
+Los tumores de origen neuroendocrino, como el carcinoma pulmonar microcítico y los carcinoides, son causas frecuentes de síndromes paraneoplásicos.
 == Vena cava superior | ["cards",[["😶","Cara y brazos hinchados"],["🌅","Peor a la mañana"],["🫁","Pulmón, linfoma"],["🩻","TC con contraste"]]]
 Peor al agacharse, con venas en el pecho. ~ Vena cava superior ~ Conarem 2022 y 2024
 Casi siempre hay tiempo para la biopsia. Solo el estridor o el edema cerebral no esperan. ~ Biopsia antes, salvo estridor o edema cerebral
@@ -37,25 +37,20 @@ La columna torácica es la que se afecta con más frecuencia. ~ Columna torácic
 Se da dexametasona enseguida, incluso antes de la resonancia. ~ Dexametasona inmediata
 == Neutropenia febril | ["scale",[["bad","<500 neutrófilos + 38,3","antibiótico en 60 min"],["warn","Sin pus","no hay con qué fabricarlo"]]]
 Celulitis sin pus, y neumonía sin nada en la placa. ~ Neutropénico: sin pus ni infiltrado ~ Conarem 2022
-Se empieza con cefepime, o con piperacilina tazobactam. ~ Cefepime o pip-tazo
 Si sigue con fiebre después de cuatro a siete días, se agrega un antifúngico. ~ 4–7 días: antifúngico
 == Paraneoplásicos | ["scale",[["bad","Microcítico","sodio bajo, Cushing, Lambert-Eaton"],["bad","Epidermoide","calcio alto"],["warn","Riñón","policitemia"]]]
 El tumor manda señales a distancia, sea benigno o maligno. ~ Tumor benigno o maligno ~ Conarem 2023
-== Caso | ["caso",["💥","Hombre con linfoma, 24 h de quimio. Calambres, potasio 7,1, fósforo 9, calcio 6,2, úrico 15, no orina.","¿Qué le das primero?"]]
-Con la quimio se rompieron muchas células de golpe: es una lisis tumoral. ~ Lisis tumoral
-El potasio primero: calcio, insulina con glucosa. ~ Gluconato de calcio + insulina-glucosa
-Se da rasburicasa para bajar el ácido úrico, y si no orina, diálisis. ~ Rasburicasa; diálisis
-Alopurinol previene, pero no baja lo que ya está. ~ Alopurinol: solo previene
 
 # 🧲 | Falta hierro o hay inflamación
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los números", "Inflamación", "Tratar", "Un caso para pensar"]]
-Las dos anemias más frecuentes tienen el hierro bajo en la sangre, y por eso se confunden. En una, el hierro falta de verdad. En la otra hay, pero está guardado porque el cuerpo está inflamado. ~ Hierro: ¿falta o está guardado?
-La ferritina, que mide el depósito, es la que las separa. Vemos cómo leer esos números, y cómo se trata cada una.
-== Entenderlo a fondo | ["steps", ["Falta: ferritina baja", "Inflamación: hierro encerrado", "La médula no recibe", "Glóbulos chicos o normales"]]
-Pensá en el hierro como plata en el banco. La ferritina es la caja de ahorro, y el hierro en sangre es lo que llevás en el bolsillo. ~ Ferritina: depósito
-En la inflamación hay plata en el banco, pero está bloqueada. El cuerpo la esconde, porque las bacterias también necesitan hierro. ~ Inflamación: hierro secuestrado
-La ferritina sube con la inflamación. Por eso, si está inflamado, un valor de sesenta puede esconder una falta de hierro. ~ Con inflamación: ferritina <100 sugiere déficit
-En un hombre o en una mujer que ya no menstrúa, la falta de hierro es sangrado del intestino hasta que se demuestre lo contrario. Dar hierro y no buscar es perder un cáncer. ~ Buscar cáncer digestivo
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los números", "Inflamación", "Tratar"]]
+Dejamos atrás «Urgencias del cáncer» y empezamos Falta hierro o hay inflamación. ~ Medicina Interna, semana 29
+== Entenderlo a fondo | ["steps", ["Ferropenia y otras anemias hipoproliferativas", "Otras anemias hipoproliferativas"]]
+Ferropenia y otras anemias hipoproliferativas: las anemias hipoproliferativas son las relacionadas con eritrocitos normocíticos y normocrómicos y con respuesta de reticulocitos muy bajas.
+La ferropriva es la más común, seguida de la anemia por inflamación.
+Otras anemias hipoproliferativas: las concentraciones séricas de ferritina suelen ser la característica diferencial más importante entre ambas, ya que en la anemia de la inflamación existe hierro sérico bajo y saturación de transferrina de 15-20%, pero con ferritina sérica normal o aumentada.
+La anemia vinculada a la inflamación o la infección aguda suele ser leve.
+Los pacientes con anemia secundaria a inflamación aguda o crónica muestran un modelo distintivo de concentración sérica de hierro baja, TIBC normal o baja, porcentaje de saturación de la transferrina baja y concentración sérica de ferritina normal o alta. ~ Lo tomaron en el examen ~ FCM-UNA 2024
+En la anemia de las nefropatías crónicas, la anemia se debe sobre todo a la incapacidad de producir cantidades suficientes de EPO y a un acortamiento de la supervivencia de los eritrocitos.
 == Los números | ["scale",[["warn","Falta hierro","ferritina BAJA, transferrina alta"],["warn","Inflamación","ferritina alta, transferrina baja"],["ok","Talasemia","ferritina normal, VCM muy bajo"]]]
 Hierro bajo, ferritina baja y saturación baja. ~ Ferropenia ~ FCM-UNA 2025
 En el hombre, es sangrado del intestino hasta demostrar lo contrario. ~ Varón: buscar sangrado digestivo
@@ -68,21 +63,17 @@ La capacidad de fijación está baja o normal, no alta. ~ 📝 Nota: en inflamac
 == Tratar | ["scale",[["ok","Boca","día por medio se absorbe mejor"],["warn","Vena","no tolera, no absorbe, Crohn, riñón"]]]
 Un comprimido día por medio, en ayunas. ~ Hierro oral en días alternos
 El hierro se sigue dando unos meses más, hasta que se llena el depósito. ~ 3–6 meses
-== Caso | ["caso",["💊","Mujer de 48 años con anemia ferropénica. Tomó hierro 3 meses y no subió. No sangra. Diarrea de vez en cuando.","¿Más dosis?"]]
-Si lo toma y no sube, no lo absorbe. ~ No responde: malabsorción
-Si no mejora con hierro por boca, buscá una celíaca con el anticuerpo anti transglutaminasa. ~ Anti-transglutaminasa IgA
-Pensá también en Helicobacter, en una gastritis atrófica, y en si toma omeprazol. ~ H. pylori, gastritis atrófica, IBP
-Mientras se estudia, se le da el hierro por la vena. ~ Hierro IV
 
 # 🎈 | B12 y hemólisis
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "B12 y folato", "Hemólisis", "Un caso para pensar"]]
-Cuando faltan vitamina B doce o folato, la célula no puede dividirse bien, y los glóbulos rojos salen grandes. La B doce, además, daña los nervios. ~ Glóbulos grandes o glóbulos que se rompen
-Después vemos las anemias en que los glóbulos se fabrican bien, pero se rompen antes de tiempo. Eso es hemólisis, y hay que saber si el culpable es un anticuerpo.
-== Entenderlo a fondo | ["steps", ["B12 y folato copian el ADN", "Faltan: la célula crece y no se divide", "Glóbulo grande", "La B12 además cuida los nervios"]]
-La B doce se une a una proteína del estómago, el factor intrínseco, y se absorbe al final del intestino delgado. Puede fallar en cualquiera de esos pasos. ~ Factor intrínseco + íleon
-El depósito de B doce dura años, y el de folato, meses. Por eso, un alcohólico queda sin folato mucho antes. ~ Reserva: B12 3–5 años · Folato 3–4 meses
-Si das solo folato a quien le falta B doce, la anemia mejora y los nervios se siguen dañando. Por eso se miden las dos. ~ No dar folato solo
-En la hemólisis se rompen glóbulos: suben la bilirrubina indirecta y la L D H, y baja la haptoglobina. El Coombs te dice si el culpable es un anticuerpo. ~ Coombs positivo: autoinmune
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "B12 y folato", "Hemólisis", "Una pregunta de examen"]]
+En la clase anterior vimos «Falta hierro o hay inflamación». Ahora pasamos a otro tema: B12 y hemólisis. ~ Medicina Interna, semana 29
+Para ubicarnos, esto dice el cursillo. Anemia hemolítica adquirida: la causa infecciosa más frecuente de anemia hemolítica en zonas endémicas es el paludismo. ~ Lo tomaron en el examen ~ FCM-UNA 2025
+== Entenderlo a fondo | ["steps", ["Anemias hemolíticas", "Anemias hemolíticas hereditarias", "Anemia hemolítica autoinmune"]]
+Anemias hemolíticas: con respecto a su causa primaria, las anemias pueden ser hereditarias o adquiridas.
+La hemólisis por lo general es extravascular y causa aumento de las concentraciones séricas de bilirrubina no conjugada y de la aspartato aminotransferasa.
+Anemias hemolíticas hereditarias: la esferocitosis hereditaria es un tipo relativamente frecuente de anemia hemolítica.
+La existencia de una fragilidad osmótica eritrocitaria es la principal prueba diagnóstica.
+Anemia hemolítica autoinmune: la tríada se compone de anemia, ictericia y esplenomegalia.
 == B12 y folato | ["scale",[["bad","B12","vegano, anemia perniciosa, metformina; NERVIOS"],["warn","Folato","alcohol, embarazo; sin nervios"]]]
 V C M de ciento diez con hormigueo: B doce. ~ B12: neurológico ~ Conarem 2022
 En la sangre se ven neutrófilos con el núcleo partido en muchos lóbulos. ~ Hipersegmentados
@@ -90,21 +81,20 @@ En la sangre se ven neutrófilos con el núcleo partido en muchos lóbulos. ~ Hi
 == Hemólisis | ["steps",["Sube LDH","Sube bilirrubina indirecta","Baja haptoglobina","Suben reticulocitos","Coombs"]]
 En la hemólisis, la haptoglobina siempre baja. ~ Haptoglobina ↓ ~ FCM-UNA 2023
 Si vive o viajó a una zona donde hay paludismo, buscalo. ~ Infecciosa: paludismo ~ Conarem 2025
-Caliente es I g G: lupus, metildopa, corticoide. Fría es I g M: mycoplasma, abrigo. ~ Caliente: IgG, corticoide · Fría: IgM, abrigo
-== Caso | ["caso",["🟡","Mujer de 35 años. Pálida, amarilla, bazo. Hb 5,1, Coombs IgG positivo. El banco dice que ninguna sangre es compatible.","¿No la transfundís?"]]
-El anticuerpo ataca a todas. No va a haber una compatible perfecta. ~ Autoanticuerpo: todas incompatibles
-Si corre peligro, se le pasa la menos incompatible, despacio. ~ Riesgo vital: transfundir la menos incompatible
-Se empieza con prednisona, y si no responde, rituximab. ~ Prednisona 1 mg/kg → rituximab
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2025.", "La causa infecciosa más frecuente de anemia hemolítica en zonas endémicas es:"]]
+La respuesta es: Paludismo. ~ Paludismo ~ Conarem 2025
+El cursillo lo explica así. Anemia hemolítica adquirida: la causa infecciosa más frecuente de anemia hemolítica en zonas endémicas es el paludismo.
 
 # 🏭 | La médula: fallas y excesos
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Aplasia", "Policitemia", "Leucemias", "Un caso para pensar"]]
-La médula ósea es la fábrica de la sangre, y está adentro de los huesos. Puede fallar de tres maneras: puede vaciarse, puede fabricar de más, o puede llenarse de células malignas. ~ Médula: fabrica de menos, de más, o mal
-Vemos un ejemplo de cada una: la aplasia, la policitemia y las leucemias. Para las leucemias, lo importante es la edad y qué célula se ve.
-== Entenderlo a fondo | ["steps", ["Célula madre", "Se agota: aplasia", "Se multiplica de más: policitemia", "Se queda inmadura: leucemia aguda"]]
-En la leucemia aguda, las células no maduran, y se acumulan rápido. El paciente enferma en semanas. En la crónica maduran, pero son demasiadas, y puede pasar años sin saberlo. ~ Aguda: inmaduras · Crónica: maduras
-En la policitemia, la sangre está tan espesa que se forman coágulos. Un signo típico es que pica después de un baño caliente. ~ Prurito acuagénico; riesgo: trombosis
-Se trata sacándole sangre, para mantener el hematocrito por debajo de cuarenta y cinco. ~ Flebotomía: Hto <45 %
-En la mieloide crónica, dos cromosomas intercambiaron un pedazo, y se fabrica una enzima que no se apaga. El imatinib la bloquea, y cambió una enfermedad mortal en una crónica. ~ t(9;22), BCR-ABL: imatinib
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Aplasia", "Policitemia", "Leucemias", "Una pregunta de examen"]]
+Ya vimos «B12 y hemólisis». El tema que sigue es La médula: fallas y excesos. ~ Medicina Interna, semana 29
+== Entenderlo a fondo | ["steps", ["Aplasia medular", "Manifestaciones clínicas", "Leucemia mieloide crónica (LMC)"]]
+Aplasia medular: es la pancitopenia con reducción del número de células en la médula ósea.
+La aplasia medular es una secuela aguda sustancial de la radiación; el benceno es una causa notoria de insuficiencia medular.
+Leucemia mieloide aguda (LMA). Manifestaciones clínicas: los pacientes tienen síntomas inespecíficos que inician de manera gradual o súbita, y que son consecuencia de la anemia, leucocitosis, leucopenia, disfunción leucocitaria o trombocitopenia.
+Para la fecha del diagnóstico por lo común se identifican fiebre, infección y hemorragia, con menor frecuencia aparecen en el comienzo esplenomegalia, hepatomegalia, linfadenopatía y dolor de huesos. ~ Lo tomaron en el examen ~ Conarem 2025
+Leucemia mieloide crónica (LMC): es un trastorno clonal de las células madre hematopoyéticas, causada por productos quiméricos de BCR-ABL (una tirosina cinasa) consecuencia de la translocación equilibrada recíproca entre los cromosomas 9 y 22 t (9;22), conocido como cromosoma Filadelfia.
+Sin tratamiento, la evolución puede ser bifásica o trifásica, con una fase temprana de evolución lenta o fase crónica, seguida a menudo de una fase acelerada y una fase blástica terminal.
 == Aplasia | ["cards",[["⬇️","Todo bajo"],["🧈","Médula con grasa"],["🚫","Sin bazo grande"],["🔁","Trasplante o inmunosupresor"]]]
 En la aplasia bajan las tres series, y la médula está reemplazada por grasa. ~ Pancitopenia + médula adiposa ~ Conarem 2020
 Si es grave y el paciente tiene menos de cuarenta años, se le hace un trasplante de médula. ~ <40 años grave: trasplante ~ FCM-UNA 2025
@@ -119,44 +109,34 @@ El primer síntoma de la leucemia aguda suele ser el cansancio. ~ LMA: fatiga ~ 
 La mieloide crónica da un bazo muy grande, y se trata con imatinib. ~ LMC: BCR-ABL, esplenomegalia
 Plaquetas bajas es mal pronóstico, no bueno. ~ Trombocitopenia: mal pronóstico ~ FCM-UNA 2024
 Si muta a T tres quince I, ponatinib. ~ T315I: ponatinib ~ Conarem 2026
-== Caso | ["caso",["🩸","Mujer de 30 años. Sangra encías y nariz. Blastos con bastones de Auer, fibrinógeno 70, dímero D altísimo.","¿Esperás la genética?"]]
-Una leucemia aguda con coagulación descontrolada es la promielocítica. ~ LMA promielocítica: t(15;17)
-La tretinoína se empieza hoy, con la sola sospecha, porque la hemorragia puede matarlo. ~ ATRA inmediato
-Plaquetas y fibrinógeno. Se cura nueve de cada diez, si no sangra antes. ~ Curación 90 %; muerte precoz por hemorragia
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2020.", "El diagnóstico de aplasia medular se establece por:"]]
+La respuesta es: Pancitopenia y médula ósea adiposa. ~ Pancitopenia y médula ósea adiposa ~ Conarem 2020
+El cursillo lo explica así. El diagnóstico se basa en la combinación de pancitopenia y médula ósea adiposa.
 
 # 🦴 | Mieloma
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "CRAB", "Pronóstico", "Un caso para pensar"]]
-Las células plasmáticas viven en la médula y fabrican anticuerpos. En el mieloma, una de ellas se vuelve maligna, se multiplica, y fabrica un solo anticuerpo que no sirve. ~ Mieloma: cáncer de las células que fabrican anticuerpos
-Eso rompe los huesos, sube el calcio, daña el riñón y causa anemia. Le da a personas mayores, que consultan por dolor de espalda.
-== Entenderlo a fondo | ["steps", ["Plasmocito maligno", "Fabrica un solo anticuerpo", "Activa las células que comen hueso", "Sube el calcio", "Se tapa el riñón"]]
-Los tumores que van al hueso suelen dejar zonas blancas en la gammagrafía. El mieloma no, porque destruye y no repara. Por eso se pide tomografía o resonancia, y no gammagrafía. ~ Lesiones líticas: gammagrafía no sirve
-Un mayor con dolor de espalda, anemia y riñón malo tiene un mieloma hasta que hagas una electroforesis. ~ Dolor + anemia + creatinina: electroforesis
-Fabrica muchos anticuerpos, pero todos iguales e inútiles. Por eso se infecta tanto, sobre todo de neumonía. ~ Infecciones: primera causa de muerte
-Hay que cuidarle el riñón: nada de antiinflamatorios, mucho líquido, y evitar el contraste. ~ Evitar AINE y contraste
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "CRAB", "Pronóstico"]]
+Dejamos atrás «La médula: fallas y excesos» y empezamos Mieloma. ~ Medicina Interna, semana 29
+== Entenderlo a fondo | ["steps", ["Mieloma múltiple (MM)"]]
+Mieloma múltiple (MM): constituye una proliferación maligna de las células plasmáticas derivadas de un solo clon.
+La mediana de edad al momento del diagnóstico es de 69 años.
 == CRAB | ["cards",[["Ca","calcio alto"],["R","riñón"],["A","anemia"],["B","hueso: dolor"]]]
 Dolor de hueso, el síntoma más común. ~ Dolor óseo
-Pico monoclonal, y más de diez por ciento de plasmáticas. ~ ≥10 % de plasmáticas + CRAB
 Más de una lesión en la resonancia ya es mieloma activo, aunque la radiografía sea normal. ~ >1 lesión focal en RM: activo ~ Conarem Sub 2026
 == Pronóstico | ["scale",[["bad","del(17p), t(4;14)","alto riesgo"],["bad","β2-microglobulina","alta: peor"],["ok","Albúmina","alta: mejor"]]]
 Beta dos microglobulina: lo que más pronostica. ~ β2-microglobulina ~ Conarem Sub 2024
 La deleción diecisiete p indica mal pronóstico. ~ del(17p) ~ Conarem Sub 2026
 El riñón se daña por el calcio alto, según el examen. ~ Riñón: hipercalcemia ~ Conarem 2018
 Y por las cadenas livianas, que tapan los túbulos. Hoy es la respuesta más aceptada. ~ 📝 Nota: riñón de mieloma por cadenas ligeras
-== Caso | ["caso",["🫘","Hombre de 67 años con dolor lumbar. Creatinina 5, calcio 12,9, Hb 8. La tira dice proteína ± y el cociente da 6 g.","¿Por qué no coincide?"]]
-La tira solo ve albúmina. Las cadenas livianas no las ve. ~ Tira: albúmina · Cociente: todas
-El riñón se dañó por las proteínas del mieloma, que tapan los túbulos. ~ Nefropatía por cilindros
-Líquido, bortezomib con dexametasona, y nada de antiinflamatorios. ~ Hidratar + bortezomib-dexametasona; no AINE
-En este paciente hay que evitar el contraste, que empeora el riñón. ~ Evitar contraste
 
 # 🧱 | Plaquetas
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Von Willebrand", "Trombótica", "Por heparina", "Un caso para pensar"]]
-Cuando un vaso se rompe, las plaquetas se pegan a la pared y forman el primer tapón. Para pegarse necesitan un pegamento, que es el factor de von Willebrand. ~ Plaquetas: el primer tapón
-Si falta el pegamento, la persona sangra. Y hay dos enfermedades en que las plaquetas bajan porque se gastan haciendo coágulos: ahí el problema no es sangrar, sino tapar vasos.
-== Entenderlo a fondo | ["steps", ["Se rompe el vaso", "El von Willebrand hace de pegamento", "Se pega la plaqueta", "Llama a otras", "Tapón"]]
-El von Willebrand es el trastorno hereditario de sangrado más común. Sangra de la nariz, de las encías y en la regla, y en el hemograma las plaquetas son normales. ~ Von Willebrand: plaquetas normales
-En la púrpura trombótica falta la enzima que corta ese pegamento. Queda demasiado largo, y las plaquetas se pegan solas. ~ PTT: falta ADAMTS13
-Sin tratamiento, nueve de cada diez mueren. Por eso, con anemia, plaquetas bajas y esquistocitos se empieza la plasmaféresis sin esperar el resultado. ~ Plasmaféresis urgente
-Con la heparina, el cuerpo fabrica anticuerpos que activan las plaquetas. Hay que suspenderla y dar otro anticoagulante, aunque las plaquetas estén bajas, porque el peligro es el coágulo. ~ TIH: suspender y anticoagular con otro
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Von Willebrand", "Trombótica", "Por heparina", "Una pregunta de examen"]]
+En la clase anterior vimos «Mieloma». Ahora pasamos a otro tema: Plaquetas. ~ Medicina Interna, semana 29
+Para ubicarnos, esto dice el cursillo. Enfermedad de von Willebrand (EVW): es el trastorno hemorrágico hereditario más frecuente.
+== Entenderlo a fondo | ["steps", ["Trombocitopenia inducida por heparina", "Enfermedad de von Willebrand (EVW)"]]
+Trombocitopenia inducida por heparina: no suele ser grave, la cifra mínima rara vez es <20.000/μL, no causa hemorragia sino que aumenta mucho el riesgo de trombosis.
+Se produce por la formación de anticuerpos contra el complejo de la proteína plaquetaria específica factor plaquetario 4 con heparina.
+Enfermedad de von Willebrand (EVW): los síntomas predominantes son hemorragias mucosas, la menorragia es una manifestación frecuente.
+La base del tratamiento para la enfermedad de tipo 1 es la desmopresina, la misma se reserva para extracciones dentales, amigdalectomía, y procedimientos prostáticos. ~ Lo tomaron en el examen ~ Conarem 2021
 == Von Willebrand | ["cards",[["🩹","Moretones, reglas"],["👨‍👩‍👧","Familia"],["💉","Desmopresina"],["🧲","Pega la plaqueta"]]]
 Es el que pega la plaqueta a la pared. ~ Defecto de adhesión ~ Conarem Sub 2024
 Antes de sacarle una muela a alguien con el tipo uno, se le da desmopresina. ~ Tipo 1: desmopresina ~ Conarem 2021
@@ -169,21 +149,21 @@ La coagulación está normal. En la C I D, no. ~ PTT: TP y TTPa normales
 == Por heparina | ["steps",["Día 5 a 10","Plaquetas caen 50 %","Y hace TROMBOS","Cortar toda heparina","Argatrobán o fondaparinux"]]
 La heparina puede bajar las plaquetas, y al mismo tiempo causar trombosis. ~ TIH: trombosis
 Aparece entre los cinco y los diez días de empezar la heparina. ~ 5–10 días ~ Conarem Sub 2024
-Warfarina recién cuando pasen de ciento cincuenta mil. ~ Warfarina: plaquetas >150.000
-== Caso | ["caso",["🦵","Operada de cadera, día 8 con enoxaparina. Plaquetas de 260 a 90 mil, y una trombosis nueva en la pierna.","¿Subís la enoxaparina?"]]
-Al contrario. La heparina es la culpable. ~ Suspender toda heparina
-Cuatro T alto: no esperes el anticuerpo. ~ 4T alto: tratar
-Argatrobán, y anticuerpo contra factor plaquetario cuatro. ~ Argatrobán + anti-PF4
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "Entre los trastornos hemostáticos primarios por defecto de la adhesión plaquetaria, se encuentran:"]]
+La respuesta es: Enfermedad de Von Willebrand. ~ Enfermedad de Von Willebrand ~ Cursillo de Apo
+El cursillo lo explica así. Para los demás subtipos, la enfermedad tipo 3 y para la mayoría de los procedimientos que requieren períodos más prolongados de hemostasia normal, puede administrarse el factor von Willebrand.
 
 # ⚖️ | Coagulación y anticoagulantes
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "TP y TTPa", "CID", "Los remedios", "Un caso para pensar"]]
-Después del tapón de plaquetas, los factores de la coagulación forman una red que lo afirma. Se los mide con dos análisis: el T P y el T T P A. ~ Coagulación: qué mide cada análisis
-Saber cuál se altera te dice dónde está la falla y qué remedio está tomando el paciente. Vemos eso, la coagulación que se descontrola, y cómo se revierte cada anticoagulante.
-== Entenderlo a fondo | ["steps", ["Vía extrínseca: TP", "Vía intrínseca: TTPa", "Se juntan", "Trombina", "Fibrina"]]
-El T P mira al factor siete, que es el que menos dura. Por eso es el primero que se altera con la warfarina o cuando falla el hígado. ~ TP: factor VII, warfarina, hígado
-Si un tiempo está largo, se mezcla con plasma normal. Si se corrige, faltaba un factor. Si no, hay un anticuerpo que lo bloquea. ~ Mezcla: corrige = déficit · No corrige = inhibidor
-En la coagulación intravascular se forman coágulos por todos lados, se gastan los factores, y el paciente sangra. No es una enfermedad: siempre hay que buscar qué la provocó. ~ CID: tratar la causa
-La warfarina, los primeros días, coagula de más, porque baja antes las proteínas que protegen. Por eso se empieza junto con heparina. ~ Warfarina: solapar con heparina ≥5 días
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "TP y TTPa", "CID", "Los remedios", "Una pregunta de examen"]]
+Ya vimos «Plaquetas». El tema que sigue es Coagulación y anticoagulantes. ~ Medicina Interna, semana 29
+Para ubicarnos, esto dice el cursillo. Parenterales: la heparina es un anticoagulante que activa a la antitrombina.
+== Entenderlo a fondo | ["steps", ["Parenterales", "Nuevos anticoagulantes orales", "Fibrinolíticos"]]
+Parenterales: se debe administrar por vía parenteral, por lo general se administra por vía subcutánea o por venoclisis.
+La trombocitopenia provocada por la heparina y la osteoporosis son menos comunes con la HBPM que con la HNF. El fondaparinux cataliza la inhibición del FXa por la antitrombina y no aumenta la velocidad de inhibición de la trombina.
+Nuevos anticoagulantes orales: todos estos fármacos tienen inicio y fin de acción rápidos, están diseñados para producir un nivel predecible de anticoagulación y su administración es más conveniente que la de warfarina porque se administran en dosis fijas, sin necesidad de vigilancia obligada de la coagulación.
+Existe dispepsia hasta en 10% de los pacientes tratados con dabigatrán; este problema mejora con el tiempo y puede disminuirse con la administración del fármaco con alimentos. ~ Lo tomaron en el examen ~ Conarem 2020
+Fibrinolíticos: se pueden utilizar fibrinolíticos para degradar trombos y se administran por vía parenteral o a través de catéteres.
+La plasmina degrada luego la matriz de fibrina de los trombos y origina productos de degradación de fibrina solubles.
 == TP y TTPa | ["scale",[["warn","TTPa largo","VIII, IX, XI, heparina, lúpico"],["warn","TP largo","VII, warfarina, vitamina K"],["bad","Los dos","CID, hígado"]]]
 T T P A con hemofilia y heparina. T P con warfarina. ~ TTPa: intrínseca · TP: extrínseca
 == CID | ["cards",[["⬇️","Plaquetas, fibrinógeno"],["⬆️","Dímero D, PDF"],["🔺","Esquistocitos"],["🦠","Sepsis"]]]
@@ -195,21 +175,20 @@ Dabigatrán da acidez al diez por ciento. ~ Dabigatrán: dispepsia ~ Conarem 202
 Warfarina en los primeros días puede necrosar la piel. ~ Warfarina: necrosis, días 2–5 ~ Conarem 2019
 Pasa porque la proteína C cae antes. Por eso se arranca con heparina. ~ ↓ proteína C: superponer heparina 5 días
 Con una válvula mecánica, el único anticoagulante por boca es la warfarina. ~ Válvula mecánica: warfarina
-== Caso | ["caso",["🩹","Hombre de 70 años sin antecedentes. Hematomas enormes sin golpe. TTPa 85, no corrige con plasma normal. TP y plaquetas normales.","¿Hemofilia a los 70?"]]
-Al mezclar con plasma normal no se corrige: hay un anticuerpo que bloquea al factor. ~ Mezcla no corrige: inhibidor
-Fabricó anticuerpos contra el factor ocho: hemofilia adquirida. ~ Hemofilia A adquirida
-Buscá qué lo provocó: un cáncer, un lupus o un embarazo reciente. ~ Asociada: cáncer, autoinmune, posparto
-Factor siete activado para frenar, y corticoide con ciclofosfamida. ~ Factor VIIa + inmunosupresión
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2020.", "Existe dispepsia en un 10% de los pacientes tratados con:"]]
+La respuesta es: Dabigatrán. ~ Dabigatrán ~ Conarem 2020
+El cursillo lo explica así. Existe dispepsia hasta en 10% de los pacientes tratados con dabigatrán; este problema mejora con el tiempo y puede disminuirse con la administración del fármaco con alimentos.
 
 # 💉 | Transfusión
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cuándo", "Lo que puede salir mal", "Masiva", "Un caso para pensar"]]
-La transfusión salva vidas, pero también tiene riesgos. Por eso hoy se transfunde menos que antes, y solo cuando hace falta. ~ Transfundir: con un motivo, no por un número
-Vemos desde qué hemoglobina se indica, las reacciones que pueden aparecer mientras pasa la bolsa, y qué se hace en una hemorragia masiva.
-== Entenderlo a fondo | ["steps", ["¿La necesita?", "Grupo y compatibilidad", "Pasar una bolsa", "Vigilar los primeros 15 minutos", "Volver a medir"]]
-Se pasa una sola bolsa y se vuelve a evaluar. Casi todas las complicaciones aumentan con cada unidad que se agrega. ~ De a una unidad
-La reacción más grave es que le pasen sangre de otro grupo, y casi siempre es por un error de identificación. Confirmar el nombre junto a la cama salva vidas. ~ Hemolítica aguda: error de identificación
-Si le falta el aire, hay dos posibilidades. Si está hinchado y con presión alta, es demasiado volumen. Si tiene fiebre y presión baja, es una lesión del pulmón por anticuerpos. ~ TACO: presión alta · TRALI: presión baja
-En una transfusión masiva hay que reponer calcio, porque el conservante de las bolsas lo atrapa. ~ Citrato: hipocalcemia
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cuándo", "Lo que puede salir mal", "Masiva"]]
+Dejamos atrás «Coagulación y anticoagulantes» y empezamos Transfusión. ~ Medicina Interna, semana 29
+Para ubicarnos, esto dice el cursillo. Biología de la transfusión y tratamiento transfusional. Pruebas antes de la transfusión: consisten en las pruebas de tipificación para determinar el fenotipo ABO y Rh de los eritrocitos del receptor.
+== Entenderlo a fondo | ["steps", ["Antígenos y anticuerpos de los grupos sanguíneos", "Pruebas antes de la transfusión"]]
+Antígenos y anticuerpos de los grupos sanguíneos: los sistemas antigénicos más importantes para la medicina transfusional comprenden a los eritrocitos, plaquetas, neutrófilos y antígenos leucocíticos humanos (HLA).
+Biología de la transfusión y tratamiento transfusional. Pruebas antes de la transfusión: las pruebas cruzadas se solicitan cuando es probable que el paciente necesite una transfusión de concentrado de eritrocitos.
+Se elige sangre para reacciones cruzadas que sea compatible en cuanto al grupo ABO y que carezca de antígenos para los cuales el paciente tiene aloanticuerpos.
+Las reacciones cruzadas no reactivas confirman la ausencia de cualquier incompatibilidad mayor, en tal caso se reserva la unidad para el paciente.
+En el caso de pacientes Rh negativo, deben realizarse todos los esfuerzos para proporcionar componentes de sangre Rh negativo a fin de evitar la aloinmunización a los antígenos D.
 == Cuándo | ["bars",[["Estable",70,"Hb <7"],["Corazón",80,"<8"],["Plaquetas",10,"<10.000"],["Plaquetas + punción",50,"<50.000"]]]
 Se transfunde con hemoglobina menor a siete, o menor a ocho si está enfermo del corazón. ~ Hb <7; cardiópata <8
 Cada bolsa de glóbulos sube la hemoglobina cerca de un gramo. ~ 1 unidad: +1 g/dl
@@ -221,28 +200,18 @@ Los dos ahogan. T R A L I con presión baja, y T A C O con presión alta. ~ TRAL
 Con I E C A puede bajar la presión. ~ IECA: hipotensión ~ Conarem 2023
 == Masiva | ["cards",[["1:1:1","glóbulos, plasma, plaquetas"],["🧂","Calcio baja: citrato"],["🧊","Frío"],["🍌","Potasio sube"]]]
 Más de diez en un día. Cuidá el calcio. ~ Masiva: hipocalcemia, hiperpotasemia, hipotermia
-== Caso | ["caso",["🌡️","A los 5 minutos de empezar: escalofríos, dolor en la espalda, presión 70/40, orina color vino.","¿Le das paracetamol y seguís?"]]
-¡No! Le están pasando sangre de otro grupo. ~ Hemolítica aguda: incompatibilidad ABO
-Parar, dejar la vía con salino, y no la misma tubuladura. ~ Detener + salino por vía nueva
-Mandar la bolsa y sangre al banco. Coombs, hemoglobina en orina. ~ Coombs directo + hemoglobinuria
-Casi siempre fue un error de identificación. ~ Causa: error de identificación
 
 # 🔎 | Buscar el cáncer a tiempo
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "A quién y con qué", "Trampas", "Un caso para pensar"]]
-Hacer tamizaje es buscar un cáncer en una persona que no siente nada, porque encontrado temprano se puede curar. Pero no sirve para todos los cánceres ni a cualquier edad. ~ Tamizaje: buscar cáncer en gente sana
-Vemos cuáles se buscan, a quién, con qué estudio y cada cuánto. Son números, y se preguntan tal cual.
-== Entenderlo a fondo | ["steps", ["Enfermedad frecuente", "Con una etapa silenciosa", "Un test bueno y barato", "Un tratamiento que funciona temprano"]]
-Para que buscar un cáncer sirva, tienen que cumplirse esas condiciones. Si no, solo se consigue preocupar a gente sana. ~ Requisitos de un buen tamizaje
-Encontrar más casos no significa salvar más vidas. A veces se descubre un tumor que nunca iba a molestar. Se llama sobrediagnóstico. ~ Sobrediagnóstico
-También engaña la supervivencia. Si lo descubro dos años antes, parece que vive dos años más, aunque muera el mismo día. ~ Sesgo de anticipación
-Por eso, lo que vale es que baje la mortalidad. Lo lograron el cuello del útero, el colon, la mama, y el pulmón en fumadores. ~ Demostrado: cuello, colon, mama, pulmón en fumadores
-== A quién y con qué | ["scale",[["ok","Mama","mamografía 40–74, cada 2 años"],["ok","Cuello","21–65"],["ok","Colon","45–75"],["ok","Pulmón","50–80, fumó 20 paquetes-año: TC"],["warn","Próstata","55–69: conversar"]]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "A quién y con qué"]]
+En la clase anterior vimos «Transfusión». Ahora pasamos a otro tema: Buscar el cáncer a tiempo. ~ Medicina Interna, semana 29
+Para ubicarnos, esto dice el cursillo. Detección oportuna: la detección es más beneficiosa, eficaz y económica cuando la enfermedad en cuestión es frecuente en la población estudiada.
+== Entenderlo a fondo | ["steps", ["Detección oportuna", "Trombocitosis esencial"]]
+Detección oportuna: la detección anual o bianual mediante mamografía, más la exploración clínica mamaria en mujeres con riesgo normal >50 años, disminuye la mortalidad por cáncer de mama.
+Ningún estudio de autoexploración mamaria ha mostrado disminuir la mortalidad.
+Trombocitosis esencial: se manifiesta clínicamente por la producción excesiva de plaquetas, sin causa definible.
+La supervivencia de pacientes con trombocitosis no difiere de la correspondiente a la población general.
+== A quién y con qué | ["scale", [["ok", "Mama", "mamografía 40–74, cada 2 años"], ["ok", "Cuello", "21–65"], ["ok", "Colon", "45–75"], ["warn", "Próstata", "55–69: conversar"]]]
 Pulmón: tomografía de baja dosis cada año. ~ Pulmón: TC de baja dosis anual
 Ovario y páncreas: no hay tamizaje para la población general. ~ Ovario, páncreas: no tamizar
-== Trampas | ["scale",[["warn","Anticipación","lo encontrás antes, pero vive lo mismo"],["warn","Duración","encontrás los lentos"],["warn","Sobrediagnóstico","nunca lo hubiera matado"]]]
-Que viva «más años desde el diagnóstico» no prueba que sirva. ~ Lo que vale: baja la mortalidad
-== Caso | ["caso",["🚬","Hombre de 66 años, fumó un paquete diario 35 años, dejó hace 8. Pide una radiografía de tórax por las dudas.","¿Se la pedís?"]]
-La radiografía de tórax no sirve para esto, porque no baja la mortalidad. ~ Rx: no sirve como tamizaje
-Cumple para tomografía de baja dosis, cada año, hasta los ochenta. ~ TC anual: 50–80, ≥20 paq-año, dejó <15 años
-Hay que avisarle que muchos de los nódulos que se encuentran no son cáncer. ~ Falsos positivos frecuentes
 Con esto cerramos la semana veintinueve. ¡Sangre fría, doc!
+

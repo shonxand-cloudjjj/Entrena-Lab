@@ -17,14 +17,15 @@ Tratada una semana antes del parto y V D R L muy alto: penicilina diez días. ~ 
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🔴 | Manchas rojas
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las clásicas", "Sarampión: qué mandar", "Mononucleosis", "Un caso para pensar"]]
-Un exantema es una erupción de manchas que aparece junto con una infección, casi siempre por un virus. Hay varias enfermedades clásicas, y a simple vista se parecen. ~ Exantema: manchas en la piel con fiebre
-Lo que las separa es el orden: qué tuvo antes, cuántos días de fiebre, dónde empezaron las manchas y hacia dónde fueron. El sarampión es el que no se puede pasar por alto.
-== Entenderlo a fondo | ["steps", ["Virus en la sangre", "Llega a la piel", "Mancha", "El orden y el lugar dan el nombre"]]
-El sarampión contagia por el aire, y queda flotando dos horas en un cuarto. De diez personas sin vacuna que se crucen con él, nueve se enferman. ~ Sarampión: el más contagioso
-Contagia desde cuatro días antes hasta cuatro días después de que salen las manchas. Por eso hay que aislarlo y avisar en el momento. ~ Contagia: −4 a +4 días; notificar
-La rubéola casi no enferma al niño. Se vacuna para proteger al bebé de la embarazada que tiene cerca. ~ Rubéola: protege al feto
-En la quinta enfermedad, cuando aparecen las mejillas rojas ya no contagia. Pero puede hacer peligrar a una embarazada, o a un niño con anemia hemolítica. ~ Parvovirus: hidropesía, crisis aplásica
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las clásicas", "Sarampión: qué mandar", "Mononucleosis", "Una pregunta de examen"]]
+Empezamos la semana con este tema: Manchas rojas. Primero te cuento de qué se trata, y después vamos paso a paso. ~ Pediatría, semana 30
+== Entenderlo a fondo | ["steps", ["Sarampión", "Eritema infeccioso (quinta enfermedad)", "Roséola (sexta enfermedad o exantema súbito)"]]
+Sarampión: se caracteriza por fiebre alta, enantema, tos, coriza, conjuntivitis y un exantema marcado.
+Se debe obtener confirmación serológica mediante la identificación de anticuerpos IgM; el aislamiento del virus a partir de la sangre, de la orina o de secreciones respiratorias puede llevarse a cabo mediante cultivo o mediante la reacción en cadena de la polimerasa. ~ Lo tomaron en el examen ~ Conarem 2023
+Eritema infeccioso (quinta enfermedad): es la manifestación más frecuente de la infección por el parvovirus B19. ~ Es la manifestación más frecuente de la infección por el parvovirus B19
+La fase inicial se caracteriza por rubefacción facial eritematosa descrita como un aspecto de “mejillas abofeteadas”. El exantema se extiende con rapidez o de forma simultánea al tronco y a la zona proximal de las extremidades en la segunda fase.
+El aclaramiento central de las lesiones maculares se produce rápidamente y da al exantema un aspecto reticulado, en encaje.
+Roséola (sexta enfermedad o exantema súbito): se caracteriza por la aparición brusca de fiebre alta, que puede acompañarse de irritabilidad.
 == Las clásicas | ["scale",[["bad","Sarampión","tos, ojos, Koplik; baja de la cara"],["ok","Rubéola","leve, ganglios de la nuca"],["warn","Escarlatina","lija, pliegues, se pela"],["ok","Quinta","cachetada; parvovirus"],["ok","Sexta","fiebre 3 días, después manchas"]]]
 Sarampión: tos, mocos y ojos rojos, tres C, y después brota desde la cara. ~ Sarampión: 3 C + Koplik
 Quinta: cachetada roja y encaje en los brazos. ~ Eritema infeccioso: parvovirus B19
@@ -39,25 +40,24 @@ Si estuvo en contacto con un enfermo, la vacuna sirve dentro de los tres días. 
 La mononucleosis tarda en aparecer entre treinta y cincuenta días. ~ 30–50 días ~ Conarem 2019
 Le dieron amoxicilina y se llenó de manchas: es esto. ~ Amoxicilina: exantema
 Sin deporte de contacto tres a cuatro semanas, por el bazo. ~ Bazo: reposo deportivo
-== Caso | ["caso",["🤰","Maestra embarazada de 10 semanas. Un alumno tiene «la cachetada». Ella se siente bien.","¿Riesgo?"]]
-Parvovirus destruye los glóbulos rojos del bebé. ~ Parvovirus: anemia fetal, hidrops
-Pedí I g G e I g M. Si tiene I g G, está protegida. ~ IgG +: inmune
-Si se contagió, ecografía cada semana, por dos o tres meses. ~ Infectada: Doppler de ACM semanal
-El niño ya no contagia cuando aparece la mancha. ~ Con exantema: ya no contagia
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "El enantema denominado manchas de Koplik es el signo patognomónico de:"]]
+La respuesta es: Sarampión. ~ Sarampión ~ Cursillo de Apo
+El cursillo lo explica así. El enantema (manchas de Koplik) es el signo patognomónico del sarampión, debuta como unas lesiones rojizas individuales con unos puntos de color blanco azulado en el centro, en la cara interna de las mejillas, a la altura de los premolares.
 
 # 🫧 | Ampollas y Kawasaki
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Vesículas", "Impétigo", "Kawasaki", "Un caso para pensar"]]
-Seguimos con la piel, pero ahora con lesiones que tienen líquido o costra, como la varicela, la enfermedad de mano pie boca y el impétigo. ~ Lesiones con líquido, costras y vasos inflamados
-Al final vemos la enfermedad de Kawasaki, que empieza como una fiebre con manchas pero inflama los vasos, y puede dañar las arterias del corazón si no se trata a tiempo.
-== Entenderlo a fondo | ["steps", ["Ampolla con líquido claro", "Se rompe", "Costra", "Sobreinfección: el peligro", "Fiebre de 5 días: Kawasaki"]]
-La varicela tiene lesiones de todas las edades al mismo tiempo, como un cielo estrellado. Contagia hasta que todas tienen costra. ~ Contagia hasta que todo es costra
-Nunca se le da aspirina, porque puede causar un daño grave del hígado y del cerebro, el síndrome de Reye. Tampoco ibuprofeno. ~ No AAS (Reye) ni ibuprofeno
-El impétigo se trata para que no se extienda. Curarlo no evita la nefritis, pero sí evita que contagie a los hermanos. ~ Impétigo: puede seguir una nefritis
-En el Kawasaki, la fiebre se va sola. El problema es que las coronarias pueden dilatarse. La inmunoglobulina antes del décimo día baja ese riesgo del veinticinco al cinco por ciento. ~ IgIV <10 días: aneurismas 25 % → 5 %
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Vesículas", "Impétigo", "Kawasaki", "Una pregunta de examen"]]
+Dejamos atrás «Manchas rojas» y empezamos Ampollas y Kawasaki. ~ Pediatría, semana 30
+Para ubicarnos, esto dice el cursillo. Enfermedad de Kawasaki (EK): es una enfermedad sistémica inflamatoria que se manifiesta en forma de vasculitis que afecta principalmente a las arterias coronarias.
+== Entenderlo a fondo | ["steps", ["Enfermedad mano-pie-boca", "Enfermedad de Kawasaki (EK)", "Impétigo"]]
+Enfermedad mano-pie-boca: en la mayoría de los casos se debe al virus Coxsackie A16. ~ En la mayoría de los casos se debe al virus Coxsackie A16
+La enfermedad de mano-pie-boca causada por enterovirus A71 puede estar asociada a afectación neurológica y cardiopulmonar, sobre todo en los niños pequeños.
+Enfermedad de Kawasaki (EK): la fase febril aguda se caracteriza por fiebre y otros signos de enfermedad aguda, suele durar 1-2 semanas.
+La fase subaguda se asocia a descamación, trombocitosis, aparición de aneurismas de las arterias coronarias y el mayor riesgo de muerte súbita en los pacientes que desarrollan aneurismas, generalmente dura 3 semanas. ~ Lo tomaron en el examen ~ Conarem 2021
+Impétigo: en la mayoría de los casos se aísla EGA o Staphylococcus aureus, o una combinación de ambos. ~ Lo tomaron en el examen ~ Conarem 2018
+Se caracteriza por ampollas flácidas y transparentes, la distribución habitual incluye la cara, las nalgas, el tronco y el periné.
 == Vesículas | ["scale",[["warn","Varicela","todas las etapas juntas"],["ok","Mano-pie-boca","Coxsackie; después se caen las uñas"],["ok","Herpangina","solo atrás de la garganta"],["warn","Herpes","encías, babea"]]]
 Mácula, pápula, vesícula y costra, todo a la vez. ~ Varicela: polimorfa ~ FCM-UNA 2021
 Uñas que se caen: mano pie boca, no herpangina. ~ Onicomadesis: mano-pie-boca ~ Conarem Sub 2025
-Aspirina en varicela: nunca. Síndrome de Reye. ~ AAS: Reye
 Aciclovir: mayores de doce, asma, corticoides, o si es grave. ~ Aciclovir: ≥12 años o riesgo
 == Impétigo | ["scale",[["warn","No ampolloso","costra miel: S. aureus y estreptococo"],["warn","Ampolloso","S. aureus"]]]
 El impétigo común puede ser por estafilococo o por estreptococo. ~ No ampolloso: S. aureus + EGA ~ Conarem 2018
@@ -66,21 +66,20 @@ Si son pocas lesiones, alcanza con una crema de mupirocina. ~ Limitado: mupiroci
 Se diagnostica con fiebre de cinco días o más, y cuatro de cinco signos. ~ Fiebre ≥5 días + 4 de 5
 La subaguda dura unas tres semanas, y ahí salen los aneurismas. ~ Subaguda: ≈3 semanas ~ Conarem 2021
 Inmunoglobulina dos gramos por kilo, y aspirina, antes del día diez. ~ IgIV 2 g/kg + AAS <10 días
-== Caso | ["caso",["😭","Bebé de 5 meses. Fiebre 7 días, irritable, solo ojos rojos y mancha. Plaquetas 620.000, PCR 120, leucocitos en orina sin bacterias.","¿No cumple criterios, descartás?"]]
-En el bebé Kawasaki viene incompleto, y es donde más coronarias daña. ~ Incompleto: <6 meses, mayor riesgo
-Fiebre de siete días y P C R alta sin foco: ecocardiograma. ~ Ecocardiograma
-Pus en la orina sin bacterias es una pista. ~ Piuria estéril
-El tratamiento es inmunoglobulina en la vena, con aspirina. ~ Tratar: IgIV + AAS
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "El exantema que al inicio consiste en máculas, luego en pápulas y después en vesículas, es característica de:"]]
+La respuesta es: Varicela. ~ Varicela ~ Cursillo de Apo
+El cursillo lo explica así. Mientras las lesiones iniciales se encuentran en la fase de costras, aparecen otras nuevas en el tronco y después en las extremidades; esta presencia simultánea de lesiones en varias fases de evolución es característica de la varicela.
 
 # 🌡️ | Fiebre sin foco
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por edad", "Rochester", "Bacteriemia oculta", "Origen desconocido", "Un caso para pensar"]]
-A veces un niño chico tiene fiebre y, por más que lo examines, no encontrás la causa. Casi siempre es un virus, pero unos pocos tienen bacterias en la sangre o en la orina. ~ Fiebre sin foco: no se encuentra de dónde viene
-Cuanto más chico, menos signos da y más riesgo tiene. Por eso la conducta depende de la edad. Vemos qué se hace en cada caso.
-== Entenderlo a fondo | ["steps", ["¿Qué edad tiene?", "Menos de 1 mes: internar todo", "1 a 3 meses: análisis", "Más grande: mirar cómo está"]]
-El bebé chico no localiza la infección. Una bacteria en la orina puede pasar a la sangre y a las meninges sin dar otra señal que la fiebre. ~ No localiza la infección
-El número de la fiebre importa menos que el aspecto. Un niño de cuarenta grados que juega cuando le baja preocupa menos que uno de treinta y ocho que está apagado. ~ Importa el aspecto
-Si después de darle paracetamol sigue sin reaccionar, es una mala señal. ~ Reevaluar sin fiebre
-De todas las bacterias escondidas, la más común es la infección de orina. En una nena o un bebé con fiebre sin causa, pedí orina siempre. ~ La más frecuente: infección urinaria
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Por edad", "Rochester", "Bacteriemia oculta", "Origen desconocido"]]
+En la clase anterior vimos «Ampollas y Kawasaki». Ahora pasamos a otro tema: Fiebre sin foco. ~ Pediatría, semana 30
+Para ubicarnos, esto dice el cursillo. Fiebre sin foco en el RN y lactante pequeño: la fiebre sin foco hace referencia a una temperatura rectal ≥38 °C como único síntoma de presentación.
+== Entenderlo a fondo | ["steps", ["Fiebre sin foco en el RN y lactante pequeño", "Lactantes de 22–60 días con buen aspecto y fiebre ≥38 °C"]]
+Fiebre sin foco en el RN y lactante pequeño: se produce una infección bacteriana grave (IBG) en el 7-13% de los RN y lactantes pequeños con fiebre.
+El término infección bacteriana invasiva (IBI), que hace referencia a la bacteriemia y la meningitis, reconoce que los lactantes con ITU pueden tratarse de forma diferente (p. ej., a menudo con antibióticos orales) que aquellos con bacteriemia o meningitis.
+Escherichia coli es el principal microorganismo causante de IBG, seguido por estreptococos del grupo B. Se desarrollaron protocolos para identificar a los lactantes con riesgo bajo de IBG, a los cuales se puede tratar fuera del hospital.
+El protocolo más actual es la pauta de la American Academy of Pediatrics (AAP), que considera las ITU por separado de la bacteriemia y la meningitis.Se debe insistir en que estos criterios se aplican al niño con buen aspecto; los que tengan un aspecto grave (sépticos) requieren evaluación, reanimación y tratamiento antibiótico empírico rápidos (en un plazo de 1 hora).
+Lactantes de 22–60 días con buen aspecto y fiebre ≥38 °C: La conducta depende de la edad, el análisis de orina y los marcadores inflamatorios.
 == Por edad | ["scale",[["bad","0–21 días","sangre, orina, LCR, internar"],["warn","22–60","marcadores deciden"],["ok","3–36 meses","aspecto + orina"]]]
 Menos de un mes, no hay discusión. ~ RN: estudio completo + antibiótico
 En el bebé más chico, el germen principal es la Escherichia coli. ~ E. coli: principal
@@ -94,21 +93,16 @@ Desde que existe la vacuna del neumococo, casi desapareció. ~ Vacunados: <1 %
 Más de tres semanas en el niño, o una internado sin respuesta. ~ FOD ~ Conarem 2025
 Uno de cada cuatro queda sin causa. ~ 25 % indeterminada ~ Conarem Sub 2026
 La causa reumática más común es la artritis juvenil, además del lupus. ~ AIJ ~ Conarem 2023
-== Caso | ["caso",["👶","Bebé de 12 días. 38,1 en casa. Llega sin fiebre, mama bien, rosado.","¿Lo mandás a casa?"]]
-Nunca. A esa edad la única señal puede ser esa. ~ Fiebre en casa: cuenta
-Sangre, orina con sonda y punción lumbar. ~ Hemocultivo, urocultivo, LCR
-Se le da ampicilina junto con cefotaxima o gentamicina. ~ Ampicilina + cefotaxima
-Aciclovir si hay vesículas, convulsión o mamá con herpes. ~ Sospecha de herpes: aciclovir
 
 # 🧠 | Meningitis y más
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "El líquido", "Cómo se ve", "Tratar", "Encefalitis y absceso", "Un caso para pensar"]]
-La meningitis es la infección de las membranas que envuelven al cerebro. La que causan las bacterias puede matar en horas o dejar sordo al niño, y la de los virus suele curarse sola. ~ Meningitis: se inflama lo que cubre al cerebro
-Se separan con la punción lumbar, que analiza el líquido. Vemos cómo leerlo, cómo se ve un bebé con meningitis, y qué se le da.
-== Entenderlo a fondo | ["steps", ["Bacteria en la nariz", "Pasa a la sangre", "Cruza al líquido", "Se inflama", "Sube la presión en la cabeza"]]
-En el bebé no busques la nuca rígida. Mirá si llora distinto, si vomita, si tiene la fontanela abombada, o si llora más cuando lo alzan. ~ Lactante: fontanela, llanto, irritabilidad
-En el líquido, las bacterias se comen la glucosa y llaman a los neutrófilos. Los virus no comen glucosa y llaman a los linfocitos. ~ Bacteriana: ↓glucosa, neutrófilos
-El corticoide, antes o junto con el primer antibiótico, evita la sordera en la meningitis por Haemophilus. Después ya no sirve. ~ Dexametasona: antes de la primera dosis
-Al terminar, a todos se les hace un estudio de audición, porque la sordera es la secuela más común. ~ Secuela más común: sordera
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El líquido", "Cómo se ve", "Tratar", "Encefalitis y absceso", "Una pregunta de examen"]]
+Ya vimos «Fiebre sin foco». El tema que sigue es Meningitis y más. ~ Pediatría, semana 30
+Para ubicarnos, esto dice el cursillo. Meningitis bacteriana aguda después del periodo neonatal: uno de los principales factores de riesgo de meningitis bacteriana es la ausencia de inmunidad previa a agentes patógenos y serotipos específicos.
+== Entenderlo a fondo | ["steps", ["Meningitis bacteriana aguda después del periodo neonatal", "Absceso cerebral"]]
+Meningitis bacteriana aguda después del periodo neonatal: el análisis del LCR de pleocitosis neutrofílica y una concentración elevada de proteínas y disminuida de glucosa podría sugerir un diagnóstico de meningitis bacteriana. ~ Lo tomaron en el examen ~ Conarem 2018
+El régimen antibiótico empírico recomendado es vancomicina combinada con una cefalosporina de tercera generación.
+Absceso cerebral: cerca del 80% de los abscesos se producen en los lóbulos frontal, parietal y temporal. ~ Cerca del 80% de los abscesos se producen en los lóbulos frontal, parietal y temporal
+No se recomienda rutinariamente la PL en los casos de abscesos cerebrales porque el procedimiento podría producir una herniación cerebral debida al aumento de la presión intracraneal.
 == El líquido | ["scale",[["bad","Bacteriana","neutrófilos, glucosa <40, proteína >100"],["ok","Viral","linfocitos, glucosa normal"],["warn","Tuberculosa","linfocitos, glucosa baja, proteína altísima"]]]
 Con ese líquido, la meningitis es bacteriana. ~ PMN, hipoglucorraquia ~ Conarem 2018
 Punción con sangre: restá un miligramo de proteína por cada mil hematíes. ~ 1 mg/dl por 1.000 hematíes ~ Conarem 2023
@@ -122,20 +116,20 @@ A los contactos de un caso de meningococo se les da rifampicina o ceftriaxona. ~
 Cambió la conducta con fiebre: aciclovir, sin esperar. ~ Encefalitis: aciclovir empírico
 Absceso: resonancia, y no pinches la espalda. ~ Absceso: RM; punción contraindicada
 El Campylobacter jejuni suele ser la infección previa al Guillain Barré. ~ C. jejuni ~ Conarem 2022
-== Caso | ["caso",["🟣","Niña de 3 años. Fiebre hace 8 horas, manchas violetas que crecen mientras la mirás, presión 60/30.","¿Punción lumbar?"]]
-Está en shock, así que la punción lumbar se deja para después. ~ Shock: diferir la punción
-Es una infección por meningococo en la sangre. La ceftriaxona va en minutos. ~ Ceftriaxona inmediata
-Líquido, adrenalina, e hidrocortisona, porque pueden sangrar las suprarrenales. ~ Waterhouse-Friderichsen: hidrocortisona
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2023.", "En una punción lumbar traumática, la concentración de proteínas en el LCR se incrementa en aproximadamente:"]]
+La respuesta es: 1 mg/dl por cada 1.000 hematíes/mm³. ~ 1 mg/dl por cada 1.000 hematíes/mm³ ~ Conarem 2023
+El cursillo lo explica así. En una punción traumática, la concentración de proteínas en el LCR se incrementa en, aproximadamente 1 mg/dl por cada 1.000 hematíes/mm3.
 
 # 🦴 | Hueso y articulación
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Osteomielitis", "Artritis séptica", "Un caso para pensar"]]
-Las bacterias de la sangre pueden instalarse en el hueso, y es una osteomielitis, o en la articulación, y es una artritis séptica. El niño tiene fiebre y deja de usar esa pierna o ese brazo. ~ Infección en el hueso o en la articulación
-La artritis séptica es una urgencia, porque el pus destruye el cartílago en días. Vemos cómo distinguirlas y qué se hace.
-== Entenderlo a fondo | ["steps", ["Bacteria en la sangre", "Se frena en la metáfisis", "Crece adentro del hueso", "El pus corta la sangre", "O pasa a la articulación"]]
-En el hueso que crece hay unos vasos que hacen un codo, y ahí la sangre circula lento. Es el lugar donde se quedan las bacterias. ~ Metáfisis: flujo lento
-En la cadera, esa zona está dentro de la articulación. Por eso una infección del hueso puede volverse una artritis séptica. ~ Cadera: metáfisis intraarticular
-Para separar una artritis séptica de una sinovitis pasajera se usan cuatro datos: fiebre, no apoya, V S G alta, y leucocitos altos. ~ Kocher: 4 criterios
-En la cadera, el pus a presión corta la sangre de la cabeza del fémur. Hay que operar en horas, no al día siguiente. ~ Cadera séptica: drenaje urgente
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Osteomielitis", "Artritis séptica"]]
+Dejamos atrás «Meningitis y más» y empezamos Hueso y articulación. ~ Pediatría, semana 30
+== Entenderlo a fondo | ["steps", ["Osteomielitis", "Artritis séptica"]]
+Osteomielitis: las bacterias son los patógenos más frecuentes en las infecciones esqueléticas agudas. ~ Lo tomaron en el examen ~ Conarem 2023
+S. aureus es el microorganismo más frecuente en la osteomielitis en todos los grupos de edad.
+En neonatos también son frecuentes las infecciones por estreptococos del grupo B y por bacilos entéricos gramnegativos.
+Se deben obtener hemocultivos en todos los casos en que se sospeche una osteomielitis.
+El tratamiento de la osteomielitis crónica consiste en la extirpación quirúrgica de las fístulas y secuestros, si existen.
+Artritis séptica: S. aureus es el agente causal de artritis bacteriana más frecuente en todos los grupos de edad.
 == Osteomielitis | ["cards",[["🦵","Metáfisis"],["🦠","S. aureus"],["🩻","Rx normal 10–14 días"],["🧲","RM"]]]
 Fiebre, dolor de pierna y no camina. ~ Sospechar osteomielitis ~ Conarem 2023
 Hemograma, P C R, hemocultivos, radiografía, y antibiótico en vena. ~ Estudios + antibiótico IV ~ Conarem 2023
@@ -143,23 +137,18 @@ Una radiografía normal no la descarta, porque los cambios tardan en verse. ~ Rx
 En el niño con drepanocitosis, pensá en Salmonella. ~ Drepanocitosis: Salmonella
 == Artritis séptica | ["steps",["No mueve la articulación","Fiebre","No apoya","Eco: líquido","Cadera: quirófano"]]
 Lo que más sugiere es que no la mueve, de golpe. ~ Limitación funcional aguda ~ FCM-UNA 2026
-Kocher: fiebre, no apoya, V S G de más de cuarenta, blancos de más de doce mil. ~ Kocher: 4 criterios
 Cadera: cada hora daña la cabeza del fémur. ~ Cadera: drenaje urgente
-== Caso | ["caso",["🚶","Niño de 5 años. Cojea hace un día, tuvo resfrío. Sin fiebre, VSG 12, blancos 8.000, apoya con dolor.","¿Séptica?"]]
-No cumple ninguno de los criterios de Kocher, así que una artritis séptica es muy poco probable. ~ Kocher 0: <1 %
-Sinovitis transitoria: la causa más común de cojera. ~ Sinovitis transitoria
-Ibuprofeno, reposo, y volver si aparece fiebre. ~ Ibuprofeno + control 24–48 h
-Si sigue a las dos semanas: Perthes. ~ Persiste: Legg-Calvé-Perthes
 
 # 💧 | Orina
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Tomar bien la muestra", "Qué tiene", "Después", "Un caso para pensar"]]
-La infección de orina es de las infecciones bacterianas más comunes en los niños. En el bebé, el único síntoma puede ser la fiebre. ~ Infección de orina en el niño
-La mitad del problema es tomar bien la muestra, porque se contamina con facilidad. Después vemos cómo se trata, y a quién hay que estudiarle los riñones.
-== Entenderlo a fondo | ["steps", ["Bacterias del intestino", "Suben por la uretra", "Vejiga", "Riñón: fiebre", "Cicatriz si se demora"]]
-En un bebé, fiebre con infección de orina se trata como una infección del riñón, aunque no puedas confirmarlo. ~ Fiebre + ITU: pielonefritis
-Empezar el antibiótico en los primeros días evita la cicatriz en el riñón, que años después puede dar presión alta. ~ Tratar <48–72 h: menos cicatrices
-La bolsita sirve si sale normal, porque descarta. Si sale alterada hay que confirmar con una sonda, porque casi seguro se contaminó. ~ Bolsa: solo para descartar
-Muchos niños que repiten infecciones aguantan las ganas y están constipados. Corregir eso vale más que un antibiótico preventivo. ~ Disfunción vejiga-intestino
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Tomar bien la muestra", "Qué tiene", "Después"]]
+En la clase anterior vimos «Hueso y articulación». Ahora pasamos a otro tema: Orina. ~ Pediatría, semana 30
+Para ubicarnos, esto dice el cursillo. Infecciones del tracto urinario (ITU). Diagnóstico: puede sospecharse una ITU a partir de los síntomas o de los resultados de un análisis de orina, pero debe realizarse un urocultivo para su confirmación y tratamiento adecuado.
+== Entenderlo a fondo | ["steps", ["Diagnóstico", "Cultivo de orina"]]
+Infecciones del tracto urinario (ITU). Diagnóstico: en los niños que controlan los esfínteres, una muestra obtenida a mitad de la micción suele ser adecuada.
+Para los niños de 2-24 meses y en los niños que no posean un adecuado control de los esfínteres, debe obtenerse mediante sondaje o punción suprapúbica. ~ Lo tomaron en el examen ~ Conarem 2022
+Los nitritos y la esterasa leucocitaria por lo general son positivos en la orina infectada.
+Las bacterias generalmente necesitan 4 horas para metabolizar los nitratos a nitritos.
+Cultivo de orina: la orina para cultivo y recuento de colonias se obtiene a partir de la orina clara evacuada a mitad de la micción, por catéter urinario o por aspiración suprapúbica.
 == Tomar bien la muestra | ["scale",[["ok","No controla","sonda o punción suprapúbica"],["ok","Controla","chorro medio"],["bad","Bolsita","solo sirve si da negativa"]]]
 En el que usa pañal: sonda o punción. ~ Sondaje o punción suprapúbica ~ Conarem 2022
 No se hace un cultivo con bolsita, porque casi siempre se contamina. ~ Bolsa: 85 % falsos positivos
@@ -171,20 +160,16 @@ Se trata con una cefalosporina durante siete a diez días. ~ Cefixima o ceftriax
 Ecografía después de la primera con fiebre. ~ 1.ª ITU febril: ecografía
 La cistografía no se le hace a todos, solo si la ecografía es anormal o si se repite. ~ CUMS: eco anormal, atípica o recurrente
 El estreñimiento hace que la infección vuelva, así que también se trata. ~ Tratar el estreñimiento
-== Caso | ["caso",["👶","Bebé de 3 semanas con fiebre, vómitos y amarillo. Orina con E. coli. Sodio 122, potasio 7.","¿Solo infección?"]]
-Tiene el sodio bajo y el potasio alto, por el problema del riñón. ~ Hiponatremia + hiperpotasemia
-Puede ser seudohipoaldosteronismo por la infección, o una hiperplasia suprarrenal. ~ Seudohipoaldosteronismo vs HSC
-Diecisiete hidroxiprogesterona, hidrocortisona por las dudas, y ecografía. ~ 17-OHP + hidrocortisona + ecografía
 
 # ❤️ | Fiebre reumática y sífilis
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Jones", "Sífilis congénita", "Qué hago con el bebé", "Un caso para pensar"]]
-La fiebre reumática es una reacción de las defensas a una angina por estreptococo, que semanas después inflama las articulaciones y puede dañar para siempre las válvulas del corazón. ~ Dos enfermedades que dejan daño si no se tratan
-La sífilis congénita pasa de la madre al bebé, y se evita por completo tratando a la embarazada. Vemos cómo se diagnostica cada una.
-== Entenderlo a fondo | ["steps", ["Garganta sin tratar", "Autoinmunidad: corazón", "Sífilis sin tratar", "Cruza la placenta", "Las dos se evitan con penicilina"]]
-La penicilina es la protagonista de las dos. Una ampolla a tiempo evita una válvula dañada, y otra evita un bebé enfermo. ~ Penicilina benzatínica
-En la sífilis congénita, más de la mitad de los bebés parecen sanos al nacer. Por eso se decide por los análisis de la madre, y no por cómo se ve. ~ La mayoría nace asintomático
-La madre está bien tratada solo si recibió penicilina, en la dosis correcta, y al menos cuatro semanas antes del parto. ~ Adecuado: penicilina ≥4 semanas antes
-En la fiebre reumática, los movimientos raros de la corea pueden aparecer meses después. Con eso solo ya se hace el diagnóstico. ~ Corea: alcanza sola para el diagnóstico
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Jones", "Sífilis congénita", "Qué hago con el bebé", "Una pregunta de examen"]]
+Ya vimos «Orina». El tema que sigue es Fiebre reumática y sífilis. ~ Pediatría, semana 30
+Para ubicarnos, esto dice el cursillo. Sífilis: es una infección sistémica crónica de transmisión sexual o vertical causada por Treponema pallidum.
+== Entenderlo a fondo | ["steps", ["Prevención secundaria", "Tratamiento"]]
+Fiebre reumática aguda (FRA). Prevención secundaria: los pacientes con carditis en el episodio inicial deben recibir profilaxis antibiótica a largo plazo hasta bien entrada la edad adulta, e incluso de por vida.
+El régimen de elección es una única inyección IM de penicilina G benzatina cada 4 semanas.
+Sífilis. Tratamiento: un resultado positivo de VDRL en el LCR de un RN justifica el tratamiento para neurosífilis.
+En el 15-20% de los pacientes tratados con penicilina se produce una reacción febril sistémica aguda transitoria (reacción de Jarisch-Herxheimer) debida a la liberación masiva de antígenos durante la lisis bacteriana.
 == Jones | ["scale",[["bad","Mayores","artritis, carditis, corea, nódulos, eritema marginado"],["ok","Menores","fiebre, artralgia, VSG, PR largo"]]]
 Que le duela la articulación es un criterio menor. Que esté inflamada es uno mayor. ~ Artralgia: menor ~ FCM-UNA 2022
 Dos mayores, o uno mayor con dos menores, más estreptococo. ~ 2 mayores o 1 + 2, + evidencia de EGA
@@ -192,27 +177,24 @@ Si tuvo fiebre reumática, se erradica aunque no tenga síntomas. ~ Portador: tr
 Después necesita penicilina benzatínica durante años, para que no se repita. ~ Profilaxis: benzatínica
 == Sífilis congénita | ["time",[["<2 años","mocos con sangre, hígado, palmas que se pelan"],[">2 años","dientes, sordera, córnea"]]]
 La atrofia óptica es de la tardía. ~ Atrofia óptica: tardía ~ Conarem Sub 2025
-La tríada de Hutchinson junta dientes deformados, sordera e inflamación de la córnea. ~ Hutchinson: dientes, sordera, queratitis
 == Qué hago con el bebé | ["scale",[["bad","Madre sin tratar, con eritromicina o <4 semanas","caso: estudiar y tratar"],["bad","VDRL 4 veces el materno","10 días IV"],["ok","Bien tratada, bebé normal","1 dosis o seguir"]]]
 Si la madre recibió eritromicina, no cuenta como tratada, porque no protege al bebé. ~ Eritromicina: no válida ~ FCM-UNA 2025
 Última dosis dos días antes: estudiar completo. ~ <4 semanas antes: hemograma, VDRL, Rx, LCR ~ Conarem 2020
 Penicilina cristalina, cien a ciento cincuenta mil por kilo. ~ 100.000–150.000 U/kg/día × 10 ~ FCM-UNA 2022
 Si se salta más de un día, se empieza de nuevo. ~ Pierde >1 día: reiniciar
-== Caso | ["caso",["👣","Recién nacido normal, VDRL 1:64. Mamá 1:16, una benzatínica hace 7 días.","¿Una dosis y a casa?"]]
-Cuatro veces más que la mamá, y ella tratada tarde. ~ VDRL ≥4 veces la materna
-Es sífilis congénita, aunque se vea perfecto. ~ Asintomático no descarta
-El bebé recibe penicilina cristalina en la vena por diez días. ~ Cristalina IV 10 días ~ Conarem Sub 2026
-Se le hace una punción lumbar, radiografías de los huesos largos y un hemograma. ~ LCR + Rx huesos + hemograma
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "RN de término, hijo de madre con (VDRL 1:16) durante el embarazo. La madre recibió una dosis única de penicilina benzatínica 7 días antes del parto. Al nacimiento el RN presenta examen físico normal y VDRL: 1:64. Conducta en el neonato::"]]
+La respuesta es: Penicilina G cristalina endovenosa por 10 días. ~ Penicilina G cristalina endovenosa por 10 días ~ Cursillo de Apo
+El cursillo lo explica así. Los lactantes diagnosticados y tratados de sífilis congénita después de 1 mes de edad deben ser tratados con penicilina G cristalina acuosa (200.000-300.000 U/kg/día i.v. administradas como 50.000 U/kg cada 4-6 horas durante 10 días).
 
 # 💉 | Las que evita la vacuna
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Tos convulsa", "Paperas", "Difteria y tétanos", "Un caso para pensar"]]
-Hay enfermedades que antes mataban a muchos niños y que hoy se ven poco, porque existe una vacuna. Vuelven cuando la gente deja de vacunarse. ~ Enfermedades casi olvidadas gracias a las vacunas
-Vemos la tos convulsa, que es muy peligrosa en el bebé, las paperas, la difteria y el tétanos. Lo importante es saber reconocerlas y qué hacer con los contactos.
-== Entenderlo a fondo | ["steps", ["Una toxina hace el daño", "La vacuna enseña a frenarla", "Si baja la vacunación", "Vuelve la enfermedad"]]
-En la tos convulsa, el antibiótico no acorta la tos si se da tarde, porque la toxina ya actuó. Sirve para que deje de contagiar. ~ Antibiótico: corta el contagio
-El bebé muere antes de poder vacunarse. Por eso se vacuna a la embarazada, y los anticuerpos le llegan por la placenta. ~ dTpa en cada embarazo
-En la difteria y el tétanos, lo urgente es la antitoxina. La que ya se pegó al nervio o al corazón no se puede despegar. ~ Antitoxina: cuanto antes
-Haber tenido tétanos no deja defensas, porque la cantidad de toxina que enferma es demasiado chica. Al que se curó igual hay que vacunarlo. ~ El tétanos no deja inmunidad
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Tos convulsa", "Paperas", "Difteria y tétanos", "Una pregunta de examen"]]
+Dejamos atrás «Fiebre reumática y sífilis» y empezamos Las que evita la vacuna. ~ Pediatría, semana 30
+Para ubicarnos, esto dice el cursillo. Difteria: es una infección tóxica aguda causada generalmente por Corynebacterium diphtheriae, este microorganismo es un habitante exclusivo de las mucosas y la piel del ser humano.
+== Entenderlo a fondo | ["steps", ["Difteria", "Tétanos"]]
+Difteria: la diseminación se produce a través de las gotitas respiratorias, por contacto directo con secreciones respiratorias de individuos sintomáticos o por los exudados de lesiones cutáneas infectadas.
+Los pacientes con difteria laríngea tienen un riesgo importante de asfixia a causa del edema local de los tejidos blandos y de la obstrucción de las vías respiratorias por la membrana diftérica.
+Tétanos: la mayoría de los casos de tétanos no neonatal se deben a una lesión traumática, a menudo una herida penetrante causada por un objeto sucio.
+El trismo es el primer síntoma en cerca de la mitad de los casos de tétanos generalizado.
 == Tos convulsa | ["time",[["Catarral","1–2 sem: más contagia"],["Paroxística","tos, gallo, vómito"],["Convalecencia","meses"]]]
 En el bebé no hay gallo: hay apnea. ~ Lactante: apnea
 Linfocitos altísimos. P C R de nasofaringe. ~ PCR nasofaríngea ~ Conarem Sub 2026
@@ -221,14 +203,12 @@ Azitromicina al enfermo y a toda la casa. ~ Azitromicina a todos los contactos
 Vacuna en cada embarazo, desde la semana veintisiete. ~ dTpa: 27–36 semanas
 == Paperas | ["cards",[["🐹","Bilateral 70 %"],["😖","DUELE"],["🥚","Testículo"],["🧠","Meningitis"]]]
 Es de los dos lados y duele. ~ Bilateral y dolorosa ~ Conarem 2025
-Testículo inflamado después de la pubertad. Rara vez deja estéril. ~ Orquitis: pospuberal
 == Difteria y tétanos | ["scale",[["bad","Difteria","membrana gris que sangra, cuello de toro; antitoxina"],["bad","Tétanos","mandíbula cerrada, consciente; inmunoglobulina"]]]
 Una membrana gris pegada en la garganta es difteria, y la antitoxina se da enseguida. ~ Difteria: antitoxina + penicilina
 Lo que mata en la difteria es el daño que la toxina le hace al corazón. ~ Miocarditis: causa de muerte
 Tétanos: los espasmos se disparan con luz y ruido. ~ Tétanos: Ig + metronidazol + benzodiacepina
-== Caso | ["caso",["😷","Bebé de 6 semanas. Tos hace 10 días, se pone azul, linfocitos 45.000, presión pulmonar altísima.","¿Es un resfrío fuerte?"]]
-Es una tos convulsa maligna, la forma más grave. ~ Tos ferina maligna
-Tantos glóbulos blancos tapan los vasos del pulmón. ~ Hiperleucocitosis → hipertensión pulmonar
-Terapia, azitromicina y exanguinotransfusión para sacar blancos. ~ UCI + exanguinotransfusión
-Se previene vacunando a la madre durante el embarazo. ~ Prevención: dTpa materna
+== Pregunta de examen | ["caso", ["📝", "Llega a consulta UFS, un niño de 10 años con fiebre, adenomegalias importantes que deforman el cuello, rinitis serosanguinolenta, membranas blanco grisáceas en faringe.", "¿Cuál seria el diagnostico mas probable?"]]
+La respuesta es: Difteria. ~ Difteria ~ Conarem 2013
+El cursillo lo explica así. Los pacientes con difteria laríngea tienen un riesgo importante de asfixia a causa del edema local de los tejidos blandos y de la obstrucción de las vías respiratorias por la membrana diftérica.
 Con esto cerramos la semana treinta. ¡Sos lo más, doc!
+

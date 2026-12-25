@@ -18,14 +18,15 @@ Si tiene crisis de dolor de cabeza, sudor y palpitaciones, pedí metanefrinas. ~
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🧠 | Hipófisis
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Le falta todo", "Prolactina", "Acromegalia", "Un caso para pensar"]]
-La hipófisis es una glándula del tamaño de una arveja, en la base del cerebro, que da órdenes a casi todas las demás. Puede fallar por fabricar de menos o de más. ~ Hipófisis: la glándula que manda a las demás
-Cuando fabrica de menos, van fallando las otras glándulas. Cuando fabrica de más, casi siempre es por un tumor benigno, y los síntomas dependen de qué hormona produce.
-== Entenderlo a fondo | ["steps", ["El hipotálamo ordena", "La hipófisis manda", "La glándula fabrica", "Avisa que ya está", "Se frena el circuito"]]
-El sistema funciona como un termostato. Si hay mucha hormona, la hipófisis deja de mandar. Casi todas las pruebas usan esa idea: frenar o estimular, y ver qué hace. ~ Retroalimentación negativa
-La prolactina es la excepción. Siempre está frenada por la dopamina. Si se corta la comunicación con el cerebro, todas bajan y ella sube. ~ Prolactina: frenada por dopamina
-Por eso el prolactinoma es el único que se trata primero con pastillas, la cabergolina, que imita a la dopamina y achica el tumor. ~ Prolactinoma: cabergolina, no cirugía
-Un tumor grande aprieta el cruce de los nervios ópticos, y el paciente deja de ver a los costados. Choca con los marcos de las puertas. ~ Hemianopsia bitemporal
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Le falta todo", "Prolactina", "Acromegalia"]]
+Empezamos la semana con este tema: Hipófisis. Primero te cuento de qué se trata, y después vamos paso a paso. ~ Medicina Interna, semana 21
+Para ubicarnos, esto dice el cursillo. Trastornos de la corteza suprarrenal. Tratamiento: el tratamiento preferido en la enfermedad de Cushing es la extirpación selectiva del tumor hipofisario corticotropo.
+== Entenderlo a fondo | ["steps", ["Hiperprolactinemia", "Tratamiento"]]
+Hiperprolactinemia: es el síndrome hipofisario más común con hipersecreción en varones y mujeres.
+Los adenomas hipofisarios secretores de prolactina (prolactinomas) son la causa más frecuente de concentraciones >200 μg/L de dicha hormona.
+Trastornos de la corteza suprarrenal. Tratamiento: el síndrome de Cushing manifiesto conlleva un mal pronóstico si no se trata. ~ Lo tomaron en el examen ~ Conarem 2019
+En la enfermedad independiente de ACTH, el tratamiento consiste en la extirpación quirúrgica del tumor suprarrenal.
+La metirapona y el ketoconazol son fármacos orales con eficacia establecida en el síndrome de Cushing.
 == Le falta todo | ["steps",["GH: lo primero","FSH y LH","TSH","ACTH: lo último y lo peor"]]
 Cuando la hipófisis se apaga, se van en ese orden. ~ GH → FSH/LH → TSH → ACTH
 Después de radiar el cráneo, aparece entre cinco y quince años. ~ Radiación: 5–15 años ~ Conarem Sub 2023
@@ -39,52 +40,47 @@ Se trata con cabergolina, aunque sea grande. Es el único tumor de hipófisis qu
 Primero I G F uno. Se confirma si la hormona no baja con azúcar. ~ Inicial: IGF-1 ~ FCM-UNA 2025
 El tratamiento es sacar el tumor de la hipófisis, entrando por la nariz. ~ Cirugía transesfenoidal
 Mueren del corazón, y tienen más pólipos: colonoscopia. ~ Riesgo: CV, pólipos de colon
-== Caso | ["caso",["💥","Hombre de 50 años con un adenoma. Cefalea de trueno, ve doble, vómitos, presión 80/50.","¿Meningitis?"]]
-Adenoma, cefalea súbita y visión doble: sangró adentro. ~ Apoplejía hipofisaria
-La presión está baja porque se quedó sin A C T H. ~ Falla aguda de ACTH
-Hidrocortisona ya, antes de la resonancia, y neurocirugía. ~ Hidrocortisona 100 mg IV inmediata
 
 # 🐌 | Hipotiroidismo
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cómo se ve", "Tratar", "Subclínico", "El enfermo grave", "Un caso para pensar"]]
-La tiroides regula la velocidad del cuerpo. Cuando falta su hormona, todo se enlentece: el pulso, el intestino, el pensamiento. La causa más común es que las propias defensas destruyen la glándula. ~ Hipotiroidismo: todo va lento
-Vemos cómo se reconoce, cómo se trata, qué hacer cuando el análisis está alterado pero el paciente no siente nada, y la forma grave.
-== Entenderlo a fondo | ["steps", ["Falta T4", "El metabolismo se enlentece", "Sube la TSH para estimularla", "La tiroides no responde"]]
-La T S H es el mejor análisis, porque sube antes de que baje la hormona. Es el grito de la hipófisis pidiendo más. ~ TSH: el más sensible
-En un joven sano se da la dosis completa. En un anciano o un cardíaco se empieza con muy poco, porque acelerar el corazón de golpe puede causarle un infarto. ~ Anciano o cardiópata: 12,5–25 µg
-La pastilla se toma en ayunas, lejos del hierro, el calcio y el omeprazol. Y se controla a las seis semanas, no antes, porque tarda en estabilizarse. ~ Ayunas; control a las 6–8 semanas
-En el coma mixedematoso está frío, lento y casi no respira. Se da hidrocortisona antes, por si también le falta cortisol. ~ Mixedema: hidrocortisona y después T4
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cómo se ve", "Tratar", "Subclínico", "El enfermo grave", "Una pregunta de examen"]]
+Dejamos atrás «Hipófisis» y empezamos Hipotiroidismo. ~ Medicina Interna, semana 21
+== Entenderlo a fondo | ["steps", ["Hipotiroidismo", "Causas importante de hipotiroidismo: Primario", "Síndrome del eutiroideo enfermo"]]
+Hipotiroidismo: La deficiencia de yodo sigue siendo la causa más frecuente de hipotiroidismo en el mundo, provocando bocio endémico y cretinismo, aunque es una causa poco frecuente de hipotiroidismo del adulto en regiones con suficiencia de yodo. ~ La deficiencia de yodo sigue siendo la causa más frecuente de hipotiroidismo en el mundo
+El hipotiroidismo neonatal ocurre en aproximadamente 1 de cada 2 000 a 4 000 recién nacidos y, aunque puede ser transitorio, en la mayoría de los casos es permanente.
+Trastornos de la glándula tiroides. Causas importante de hipotiroidismo: Primario: transitorio: tiroiditis asintomática, tiroiditis puerperal, tiroiditis subaguda, interrupción del tratamiento suprafisiológico con tiroxina en pacientes con glándula tiroides intacta, tras la administración de ¹³¹I o de la tiroidectomía subtotal para la enfermedad de Graves. ~ Lo tomaron en el examen ~ FCM-UNA 2024
+Secundario: hipopituitarismo, déficit o inactividad aislada de TSH, tratamiento con bexaroteno, enfermedades hipotalámicas.
+Síndrome del eutiroideo enfermo: cualquier enfermedad aguda grave puede causar anomalías de las concentraciones de TSH o de las hormonas tiroideas en ausencia de enfermedad tiroidea subyacente.
+El patrón hormonal más frecuente es la reducción de T3 total y libre con concentraciones normales de T4 y TSH.
 == Cómo se ve | ["tiro","hipo"]
 Todo va lento: frío, sueño, estreñimiento, piel seca y pulso bajo. ~ Bradicardia, piel seca, ↑ peso ~ Conarem Sub 2025
 La presión que sube es la diastólica. ~ HTA diastólica ~ Conarem 2025
 La piel se hincha sin dejar marca. ~ Mixedema: sin fóvea
 En el mundo falta yodo. Donde hay yodo, es Hashimoto. ~ Mundo: yodo · Con yodo: Hashimoto
-== Tratar | ["scale",[["ok","Joven","1,6 µg/kg de levotiroxina"],["warn","Anciano o corazón enfermo","empezar con 12,5–25"],["bad","Embarazada","subir 30 %; TSH <2,5"]]]
+== Tratar | ["scale", [["warn", "Anciano o corazón enfermo", "empezar con 12,5–25"], ["bad", "Embarazada", "subir 30 %; TSH <2,5"]]]
 En el embarazo, la meta del primer trimestre es menos de dos coma cinco. ~ Gestante: TSH <2,5 ~ Conarem 2019 y 2020
 En ayunas, lejos del hierro y del calcio. Control a las seis semanas. ~ TSH a las 6–8 semanas
 == Subclínico | ["scale",[["ok","TSH <10, sin síntomas","mirar"],["warn","TSH ≥10, embarazo, síntomas","tratar"]]]
 T S H alta con T cuatro normal: subclínico. Muchos no necesitan pastilla. ~ Subclínico: tratar si TSH ≥10 ~ Conarem 2018
 == El enfermo grave | ["cards",[["⬇️","T3 baja"],["➖","TSH normal"],["➖","T4 normal"],["🚫","No tratar"]]]
 En la terapia intensiva la T tres baja sola. No se toca. ~ Eutiroideo enfermo: T3 baja
-== Caso | ["caso",["🥶","Mujer de 78 años, dejó la levotiroxina. Temperatura 33, somnolienta, pulso 42, sodio 122.","¿Qué le das primero?"]]
-Está fría, lenta y casi no despierta: es un coma mixedematoso. ~ Coma mixedematoso
-Primero se le da hidrocortisona, porque también puede faltarle cortisol. ~ Hidrocortisona 100 mg antes
-Levotiroxina en vena, y calentarla por fuera despacio. ~ Levotiroxina IV + calentar pasivo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del 2do Simulacro Intensivo 2026.", "Patrón hormonal más frecuente en el síndrome del eutiroideo enfermo es:"]]
+La respuesta es: Disminución de T3 total y libre con concentraciones normales de T4 y TSH. ~ Disminución de T3 total y libre con concentraciones normales de T4 y TSH ~ 2do Simulacro Intensivo 2026
+El cursillo lo explica así. El patrón hormonal más frecuente es la reducción de T3 total y libre con concentraciones normales de T4 y TSH.
 
 # 🔥 | Hipertiroidismo
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Graves", "Gammagrafía", "Tratar", "Tormenta", "Un caso para pensar"]]
-En el hipertiroidismo pasa lo contrario: sobra hormona, y el cuerpo va acelerado. El paciente adelgaza aunque coma, transpira, tiembla y tiene palpitaciones. ~ Hipertiroidismo: todo va acelerado
-La causa más común es la enfermedad de Graves. Vemos cómo se separa de las otras causas con una gammagrafía, y qué tratamientos hay.
-== Entenderlo a fondo | ["steps", ["Anticuerpo que imita a la TSH", "Estimula sin parar", "Mucha hormona", "La TSH baja a cero", "Todo se acelera"]]
-En el Graves, el anticuerpo se sienta en el lugar de la T S H y nadie lo puede apagar. También actúa detrás del ojo, y por eso los ojos salen para afuera. ~ TRAb: tiroides y órbita
-La gammagrafía contesta una pregunta: si la glándula está fabricando de más, o si está rota y derramando lo que tenía guardado. ~ Capta: fabrica · No capta: derrama
-Eso cambia todo, porque los remedios que frenan la fábrica no sirven si no está fabricando. En la tiroiditis se da solo un betabloqueante. ~ Tiroiditis: sin antitiroideos
-El yodo radiactivo es muy eficaz, pero puede empeorar los ojos, y está prohibido en el embarazo. ~ Yodo: no en embarazo ni oftalmopatía activa
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Graves", "Gammagrafía", "Tratar", "Tormenta", "Una pregunta de examen"]]
+En la clase anterior vimos «Hipotiroidismo». Ahora pasamos a otro tema: Hipertiroidismo. ~ Medicina Interna, semana 21
+== Entenderlo a fondo | ["steps", ["Causas importantes de tirotoxicosis: Hipertiroidismo primari", "Bocio y enfermedad tiroidea nodular"]]
+Causas importantes de tirotoxicosis: Hipertiroidismo primario: hipertiroidismo secundario: adenoma hipofisario secretor de TSH, síndrome de resistencia a la hormona tiroidea, tumores secretores de gonadotropina coriónica, tirotoxicosis gravídica.
+Bocio y enfermedad tiroidea nodular: el bocio es el aumento de tamaño de la glándula tiroides.
+Se denomina bocio difuso no tóxico o simple cuando se produce un aumento de tamaño difuso de la glándula en ausencia de nódulos e hipertiroidismo.
+El bocio difuso en todo el mundo se debe con mayor frecuencia a la deficiencia de yodo. ~ El bocio difuso en todo el mundo se debe con mayor frecuencia a la deficiencia de yodo
+Si la función tiroidea está conservada, muchos de los bocios son asintomáticos.
+El adenoma tóxico consiste en un nódulo tiroideo solitario de funcionamiento autónomo.
 == Graves | ["tiro","graves"]
 El paciente típico es joven, con la tiroides agrandada de forma pareja y los ojos saltones. ~ Bocio difuso, autoinmune, jóvenes ~ Conarem Sub 2024
 El ojo y la tiroides comparten el receptor de T S H. ~ Autoantígeno: receptor de TSH ~ FCM-UNA 2021
-El tabaco empeora los ojos. El yodo radiactivo también. ~ Orbitopatía: no tabaco; cuidado con yodo-131
 == Gammagrafía | ["scale",[["bad","Capta todo","Graves"],["warn","Capta un punto","adenoma tóxico"],["ok","No capta","tiroiditis, pastillas"]]]
-¿Fabrica de más, o se está derramando? Eso contesta. ~ Alta captación: fabrica · Baja: se derrama
 Si la T S H está baja y hay un nódulo, se pide una gammagrafía para ver si está caliente. ~ Nódulo caliente: gammagrafía ~ Conarem 2021
 Duele el cuello después de un resfrío: De Quervain. Ibuprofeno y betabloqueante, sin antitiroideos. ~ De Quervain: AINE; antitiroideos no ~ FCM-UNA 2023
 == Tratar | ["steps",["Betabloqueante para los síntomas","Metimazol 12–18 meses","Yodo radiactivo o cirugía","Embarazo, 1.er trimestre: PTU"]]
@@ -92,27 +88,26 @@ En la mayoría de los pacientes se empieza con metimazol. ~ Metimazol: inicial ~
 Fiebre y dolor de garganta tomando metimazol: suspender y pedir hemograma hoy. ~ Agranulocitosis ~ Conarem Sub 2026
 El propiltiouracilo puede causar una falla grave del hígado. ~ PTU: hepatotoxicidad
 == Tormenta | ["steps",["Propranolol","PTU 500–1.000 mg","Una hora después, yodo","Hidrocortisona","Enfriar; nunca aspirina"]]
-La tormenta tiroidea da fiebre alta, delirio y mucha taquicardia. ~ Tormenta: fiebre, delirio, FC >140
 Para frenar el corazón se usa propranolol en dosis altas. ~ Propranolol ~ FCM-UNA 2025
 Si das el yodo antes, le das leña al fuego. ~ Yodo DESPUÉS del antitiroideo
 La aspirina está prohibida, porque suelta más hormona en la sangre. ~ AAS: contraindicada
-== Caso | ["caso",["🤒","Mujer con metimazol hace 6 semanas. Fiebre 39,2, dolor de garganta, úlceras en la boca. Neutrófilos 280.","¿Amigdalitis?"]]
-Con ese hemograma no se puede seguir: el remedio le bajó los neutrófilos. Es una agranulocitosis. ~ Neutrófilos <500: agranulocitosis
-Hay que suspenderlo, dar un antibiótico amplio, y un factor que estimule la médula. ~ Suspender + antibiótico + G-CSF ~ Conarem Sub 2026
-Y no se le da nunca más, ni metimazol ni propiltiouracilo. ~ No rotar a PTU
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2021.", "En un paciente con clínica y laboratorio de hipertiroidismo, con sospecha por examen físico y ecografía de tiroides de un nódulo solitario de tiroides, como prueba diagnóstica definitiva de nódulo hiperfuncionante usted solicitará:"]]
+La respuesta es: Gammagrafía tiroidea. ~ Gammagrafía tiroidea ~ Conarem 2021
+El cursillo lo explica así. La gammagrafía tiroidea ofrece una prueba diagnóstica definitiva y demuestra la captación focal en el nódulo hiperfuncional.
 
 # 🎗️ | Nódulo y cáncer de tiroides
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "El nódulo", "Los tipos", "Las familias", "Un caso para pensar"]]
-Encontrar un nódulo en la tiroides es muy frecuente, y la gran mayoría son benignos. El trabajo es detectar al que es cáncer, sin operar a todos. ~ Nódulo tiroideo: 9 de cada 10 son benignos
-Vemos el orden del estudio, que empieza por la T S H y la ecografía. Después los tipos de cáncer, del que casi nunca mata al que es de los más agresivos.
-== Entenderlo a fondo | ["steps", ["Nódulo", "TSH baja: ¿caliente?", "TSH normal: ecografía", "Sospechoso: punción", "Bethesda decide"]]
-Lo que más preocupa en la ecografía es que sea oscuro, con calcificaciones chiquitas, bordes irregulares, o más alto que ancho. ~ Hipoecoico, microcalcificaciones, más alto que ancho
-El papilar viaja a los ganglios, y aun así tiene muy buen pronóstico, sobre todo en jóvenes. El folicular viaja por la sangre, al hueso y al pulmón. ~ Papilar: ganglios · Folicular: sangre
-El medular no nace de las células que fabrican hormona, sino de las que producen calcitonina. Por eso no capta yodo, y el yodo no lo cura. ~ Medular: células C, no capta yodo
-Uno de cada cuatro medulares es hereditario. Se busca el gen RET, y a los hijos que lo tienen se les saca la tiroides de chicos. ~ RET: tiroidectomía preventiva
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El nódulo", "Los tipos", "Las familias", "Una pregunta de examen"]]
+Ya vimos «Hipertiroidismo». El tema que sigue es Nódulo y cáncer de tiroides. ~ Medicina Interna, semana 21
+Para ubicarnos, esto dice el cursillo. Cáncer de tiroides: es la neoplasia maligna más frecuente del sistema endocrino.
+== Entenderlo a fondo | ["steps", ["Trastornos de la glándula tiroides", "Cáncer de tiroides", "MEN 1"]]
+Trastornos de la glándula tiroides: el déficit de yodo sigue siendo la causa más frecuente de deficiencia mental prevenible.
+Si la concentración de TSH es anormal se deben cuantificar las concentraciones de hormona tiroidea circulante para confirmar el diagnóstico de hipertiroidismo (supresión de TSH) o de hipotiroidismo (elevación de TSH).
+Cáncer de tiroides: la supresión de TSH con levotiroxina es un pilar fundamental del tratamiento.
+El cáncer medular de tiroides puede ser esporádico o familiar (MEN 2A, MEN 2B y cáncer medular de tiroides familiar sin otras características de MEN). ~ Lo tomaron en el examen ~ Conarem 2021
+MEN 1: se caracteriza por la tríada de tumores que atacan paratiroides, islotes de Langerhans y adenohipófisis. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+Los gastrinomas comprenden >50% de todos los tumores neuroendocrinos de páncreas en MEN 1.
 == El nódulo | ["steps",["TSH","TSH baja: gammagrafía","TSH normal o alta: ecografía","Sospechoso: aguja fina"]]
 Un nódulo caliente, que fabrica hormona, casi nunca es cáncer. ~ Nódulo caliente: benigno
-Feo en la ecografía: oscuro, con puntitos de calcio, más alto que ancho. ~ Hipoecoico, microcalcificaciones, más alto que ancho
 El nódulo sospechoso se estudia con una punción con aguja fina. ~ PAAF
 == Los tipos | ["scale",[["ok","Papilar","80 %; ganglios; el mejor"],["warn","Folicular","sangre: hueso y pulmón"],["bad","Medular","calcitonina, familia, MEN 2"],["bad","Anaplásico","anciano, crece en semanas"]]]
 Papilar: el más común, va por linfa. ~ Papilar: vía linfática
@@ -122,20 +117,19 @@ Si la calcitonina está alta y hay familiares enfermos, es un cáncer medular. ~
 El M E N uno afecta a tres glándulas con P: paratiroides, páncreas y pituitaria. ~ MEN 1: 3 P ~ Conarem Sub 2026
 En la uno, lo primero que aparece es el calcio alto. ~ MEN 1: hiperparatiroidismo 90 %
 Medular: antes de operar, buscá el feocromocitoma. ~ Medular: descartar feocromocitoma antes
-== Caso | ["caso",["👨‍👩‍👦","Hombre de 34 años con medular. Tiene un hijo de 5 años.","¿Qué hacés con el nene?"]]
-Un cuarto son hereditarios: estudio del gen R E T a los dos. ~ Protooncogén RET
-Si el nene lo tiene, se saca la tiroides antes de que aparezca el cáncer. ~ Tiroidectomía profiláctica
-Y a los dos, metanefrinas y calcio. ~ Metanefrinas + calcio
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "Paciente con nódulo tiroideo sólido, duro, con niveles elevados de calcitonina en sangre. Antecedentes familiares de cáncer de tiroides. Su sospecha diagnóstica sería de:"]]
+La respuesta es: Cáncer medular de tiroides. ~ Cáncer medular de tiroides ~ Cursillo de Apo
+El cursillo lo explica así. El cáncer medular de tiroides puede ser esporádico o familiar (MEN 2A, MEN 2B y cáncer medular de tiroides familiar sin otras características de MEN).
 
 # 🌙 | Cushing y aldosterona
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cushing", "Paso a paso", "Aldosterona", "Feocromocitoma", "Un caso para pensar"]]
-Las glándulas suprarrenales están encima de los riñones, y fabrican tres hormonas importantes: cortisol, aldosterona y adrenalina. ~ Suprarrenal que fabrica de más
-Si sobra cortisol, es el síndrome de Cushing. Si sobra aldosterona, hay presión alta con potasio bajo. Y si sobra adrenalina, es un feocromocitoma, con crisis de presión.
-== Entenderlo a fondo | ["steps", ["Sobra cortisol: engorda y se debilita", "Sobra aldosterona: sal y presión", "Sobra adrenalina: crisis"]]
-El cortisol prepara para la emergencia: sube el azúcar, y deshace músculo y hueso para conseguir energía. Con años de exceso, el paciente tiene panza grande y piernas flacas. ~ Cushing: obesidad central, debilidad proximal
-La causa más común es que le dieron corticoides. Preguntá también por cremas, inyecciones y hierbas. ~ Causa más común: corticoides externos
-El orden del estudio importa. Primero se demuestra que sobra cortisol, después se mide la ACTH, y recién al final se pide la imagen. ~ Confirmar → ACTH → imagen
-En el feocromocitoma se da primero un bloqueante alfa, y después el beta. Si das el beta solo, los vasos se cierran y la presión se dispara. ~ Alfa antes que beta
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cushing", "Paso a paso", "Aldosterona", "Feocromocitoma", "Una pregunta de examen"]]
+Dejamos atrás «Nódulo y cáncer de tiroides» y empezamos Cushing y aldosterona. ~ Medicina Interna, semana 21
+== Entenderlo a fondo | ["steps", ["Síndrome de Cushing", "Diagnóstico"]]
+Síndrome de Cushing: la causa más común del síndrome de Cushing es el uso médico de glucocorticoides; entre las causas endógenas, los adenomas hipofisarios afectan a cerca del 70% de los pacientes. ~ La causa más común del síndrome de Cushing es el uso médico de glucocorticoides
+En casos con niveles muy elevados de cortisol, este puede saturar la enzima renal 11β-hidroxiesteroide deshidrogenasa tipo 2, provocando efectos mineralocorticoides como hipopotasemia y edema. ~ Lo tomaron en el examen ~ Conarem 2026
+Trastornos de la corteza suprarrenal. Diagnóstico: el diagnóstico de síndrome de Cushing se basa en la corroboración del hipercortisolismo endógeno por medio de estudios de laboratorio.
+La medición del cortisol libre en orina de 24 h es una técnica de detección inicial precisa y rentable.
+La valoración de pacientes con síndrome de Cushing confirmado inicia con el diagnóstico diferencial de exceso de cortisol dependiente o independiente de ACTH. ~ Lo tomaron en el examen ~ FCM-UNA 2024 y Conarem 2022
 == Cushing | ["cards",[["🌕","Cara de luna"],["🟣","Estrías violetas >1 cm"],["💪","No sube escaleras"],["🩹","Piel fina, moretones"]]]
 Lo más común es gordura central y piel fina. ~ Obesidad central + piel delgada ~ Conarem 2023
 La causa número uno somos nosotros: los corticoides recetados. ~ 1.ª causa: glucocorticoides
@@ -152,20 +146,18 @@ El regaliz imita esto, porque frena la enzima once beta. ~ 11β-HSD2: inactiva e
 == Feocromocitoma | ["steps",["Metanefrinas","Tomografía","Alfa primero: 7–14 días","Líquido y sal","Beta después","Cirugía"]]
 Si das betabloqueante primero, le provocás una crisis. ~ Alfa ANTES que beta
 La regla del diez ya quedó corta: hasta cuatro de cada diez son hereditarios. ~ 📝 Nota: hoy ≈30–40 % hereditario
-== Caso | ["caso",["📈","Hombre de 41 años, 3 antihipertensivos y sigue en 170/105. Potasio 2,9. Tomografía: nódulo de 1,5 cm en la derecha.","¿Operás?"]]
-Todavía no. El nódulo puede ser casualidad. ~ Nódulo ≠ culpable
-Cociente aldosterona renina, confirmar, y muestra de venas. ~ Confirmar + cateterismo
-Si el tumor está en la derecha, se saca esa glándula por laparoscopia. ~ Adrenalectomía laparoscópica ~ Conarem Sub 2026
+== Pregunta de examen | ["caso", ["📝", "Una vez confirmado un síndrome de Cushing por criterios clínicos y de laboratorio,", "¿cuál es la prueba que se realiza para averiguar la causa?"]]
+La respuesta es: Determinación de ACTH plasmática matutina. ~ Determinación de ACTH plasmática matutina ~ Conarem 2022
 
 # 🧂 | Insuficiencia suprarrenal
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Primaria o secundaria", "Lo que se ve", "Tratar", "Un caso para pensar"]]
-Ahora el problema contrario: a la suprarrenal le falta cortisol, que es la hormona que permite soportar el estrés. Sin cortisol, una simple infección puede matar al paciente. ~ Suprarrenal que fabrica de menos
-Puede fallar la propia glándula, o la hipófisis que la manda. Hay datos muy claros para separarlas, y uno de ellos es el color de la piel.
-== Entenderlo a fondo | ["steps", ["Falta cortisol", "Baja el azúcar y la presión", "Falta aldosterona", "Se pierde sal, sube el potasio", "Shock"]]
-Si falla la glándula, faltan el cortisol y la aldosterona. Por eso baja el sodio, sube el potasio, y tiene ganas de comer sal. ~ Primaria: falta también aldosterona
-La hipófisis grita más fuerte, con mucha ACTH, y esa hormona también oscurece la piel. Mirá las encías, los pliegues de las manos y las cicatrices. ~ ACTH alta: hiperpigmentación
-Si falla la hipófisis, la piel está pálida y el potasio es normal, porque la aldosterona la maneja el riñón. ~ Secundaria: piel pálida, K⁺ normal
-La causa más común es suspender de golpe un corticoide que tomó por semanas. Y ante fiebre o cirugía, estos pacientes tienen que triplicar la dosis. ~ No suspender de golpe; duplicar o triplicar en estrés
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Primaria o secundaria", "Lo que se ve", "Tratar"]]
+En la clase anterior vimos «Cushing y aldosterona». Ahora pasamos a otro tema: Insuficiencia suprarrenal. ~ Medicina Interna, semana 21
+== Entenderlo a fondo | ["steps", ["Hiperprolactinemia", "Síndrome de Cushing"]]
+Hiperprolactinemia: el embarazo y la lactancia son causas fisiológicas de hiperprolactinemia. ~ El embarazo y la lactancia son causas fisiológicas de hiperprolactinemia
+La hiperprolactinemia relacionada con el sueño vuelve a la normalidad a la 1 h del despertar.
+La insuficiencia renal crónica hace que aumente la prolactina porque disminuye la depuración periférica.
+Los antipsicóticos y los antidepresivos son una causa relativamente frecuente de hiperprolactinemia leve.
+Síndrome de Cushing: este síndrome refleja las manifestaciones clínicas que son resultado de la exposición crónica al exceso de glucocorticoides de cualquier causa.
 == Primaria o secundaria | ["scale",[["bad","Primaria","ACTH alta, piel oscura, POTASIO alto"],["warn","Secundaria","ACTH baja, pálido, potasio normal"]]]
 En la primaria falta todo. En la secundaria la aldosterona sigue. ~ Secundaria: mineralocorticoide normal ~ Conarem 2019
 Se pone oscuro porque la A C T H estimula la melanina. ~ ↑ACTH: hiperpigmentación
@@ -176,20 +168,17 @@ Se confirma con cosintropina: el cortisol no sube. ~ Prueba de cosintropina
 == Tratar | ["scale",[["ok","Todos los días","hidrocortisona 15–25 mg + fludrocortisona"],["warn","Fiebre o cirugía","doble o triple"],["bad","Crisis","100 mg IV + salino 1 L/h"]]]
 En la forma primaria se dan dos remedios: hidrocortisona y fludrocortisona. ~ Hidrocortisona + fludrocortisona ~ FCM-UNA 2026
 En la crisis no se espera el laboratorio. ~ Crisis: tratar sin esperar
-== Caso | ["caso",["💊","Tomó prednisona 6 meses por su artritis y la dejó de golpe. A los 5 días: astenia, somnolencia, 70/40, glucemia 55, sodio 122.","¿Sepsis?"]]
-Dejó el corticoide de golpe y sus glándulas estaban dormidas. ~ Supresión suprarrenal ~ Conarem 2021
-Se le dan cien miligramos de hidrocortisona, solución salina y glucosa. ~ Hidrocortisona 100 mg + salino glucosado
-Quien toma más de tres semanas, se baja de a poco. ~ >3 semanas: descenso gradual
 
 # 🍬 | Diabetes: diagnóstico y pastillas
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los números", "Las pastillas", "A quién le toca qué", "Lo que daña", "Un caso para pensar"]]
-En la diabetes, el azúcar queda en la sangre porque falta insulina o porque no hace efecto. Durante años no da síntomas, pero va dañando los ojos, los riñones, los nervios y las arterias. ~ Diabetes: azúcar alta de forma crónica
-Vemos los números para diagnosticarla, las pastillas y a quién le conviene cada una, y cómo se vigila cada daño.
-== Entenderlo a fondo | ["steps", ["Azúcar alta por años", "Se pega a las proteínas", "Daña vasos chicos: ojo, riñón, nervio", "Daña vasos grandes: corazón, cerebro"]]
-La hemoglobina glicosilada es como un promedio de los últimos tres meses. No la podés engañar portándote bien la semana del análisis. ~ HbA1c: promedio de 3 meses
-Cuando se diagnostica la tipo dos, la persona ya la tiene hace años. Por eso se le miran los ojos, los pies y la orina desde el primer día. ~ DM2: buscar complicaciones al diagnóstico
-La metformina se da primero, porque no engorda, no baja de más el azúcar y es barata. Se evita si el riñón está muy mal. ~ Metformina: 1.ª línea; no con TFG <30
-Si además tiene el corazón o el riñón enfermos, se le agrega una gliflozina o un agonista del G L P uno, aunque el azúcar ya esté bien, porque le alargan la vida. ~ iSGLT2 o arGLP-1: protegen corazón y riñón
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Los números", "Las pastillas", "A quién le toca qué", "Lo que daña", "Una pregunta de examen"]]
+Ya vimos «Insuficiencia suprarrenal». El tema que sigue es Diabetes: diagnóstico y pastillas. ~ Medicina Interna, semana 21
+Para ubicarnos, esto dice el cursillo. Diabetes mellitus (DM). Tratamiento de la DM2: entre las estrategias farmacológicas se encuentran los hipoglucemiantes orales, insulina y otros fármacos que mejoren el control de la glucemia.
+== Entenderlo a fondo | ["steps", ["Criterios diagnósticos de DM", "Tratamiento de la DM1", "Tratamiento de la DM2"]]
+Criterios diagnósticos de DM: síntomas de diabetes más concentración de glucemia al azar >200 mg/100 ml o bien, glucosa plasmática en ayuno >126 mg/100 mL o bien, hemoglobina A1c >6.5% o bien, glucosa plasmática a las 2 h >200 mg/100 ml durante una prueba oral de tolerancia a la glucosa. ~ Lo tomaron en el examen ~ Conarem 2025
+Diabetes mellitus (DM). Tratamiento de la DM1: es esencial la administración de insulina basal.
+Se administran junto con una insulina de acción corta, en un intento de simular la liberación fisiológica con los alimentos.
+Diabetes mellitus (DM). Tratamiento de la DM2: tienen el potencial de provocar hipoglucemia profunda y persistente, particularmente en ancianos. ~ Lo tomaron en el examen ~ Conarem 2021
+Los inhibidores de DPP-IV (como sitagliptina) inhiben la degradación de GLP-1 por lo que prolongan la acción endógena de GLP-1, estimulan la secreción de insulina en ausencia de hipoglucemia o incremento ponderal y tienen un efecto preferente en la glucemia posprandial.
 == Los números | ["bars",[["Ayunas",63,"≥126"],["2 horas",100,"≥200"],["HbA1c",65,"≥6,5 %"]]]
 Hay diabetes si la glucosa en ayunas es de ciento veintiséis o más, en dos días distintos. ~ Ayunas ≥126 mg/dl ~ FCM-UNA 2025
 Prediabetes: hemoglobina glicada de cinco coma siete a seis coma cuatro. ~ Prediabetes: 5,7–6,4 % ~ FCM-UNA 2022
@@ -206,47 +195,40 @@ Si es hipertenso y diabético, conviene el enalapril, porque protege al riñón.
 == Lo que daña | ["cards",[["👁️","Retina: fondo de ojo anual"],["🫘","Riñón: albúmina en orina"],["🦶","Nervio: guante y calcetín"],["🫀","Corazón: lo que mata"]]]
 El nervio se daña desde la punta de los pies, parejo. ~ Polineuropatía distal simétrica ~ FCM-UNA 2026 y Conarem Sub 2025
 Dolor fuerte en cadera y muslo de un lado, con debilidad: radiculoplexopatía. ~ Radiculoplexopatía ~ Conarem 2020
-== Caso | ["caso",["😮‍💨","Mujer de 55 años con empagliflozina, operada hace 2 días y casi no come. Vómitos, respira hondo. Glucemia 190.","¿Descartás cetoacidosis por la glucemia?"]]
-No. Con S G L T dos puede haber cetoacidosis con azúcar casi normal. ~ Cetoacidosis euglucémica ~ Conarem Sub 2026
-Hay que pedir gases y cetonas en la sangre, aunque el azúcar no esté tan alta. ~ Gases + cetonemia
-Suspender, insulina con glucosa, y se avisa: se corta tres días antes de operar. ~ Suspender 3 días antes de cirugía
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2020.", "El mecanismo de acción de la metformina es:"]]
+La respuesta es: Disminuye la producción hepática de glucosa. ~ Disminuye la producción hepática de glucosa ~ Conarem 2020
+El cursillo lo explica así. La metformina (biguanida) disminuye la producción hepática de glucosa y mejora ligeramente la utilización periférica del azúcar.
 
 # 🚑 | Urgencias del azúcar
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cetoacidosis", "Hiperosmolar", "Hipoglucemia", "Un caso para pensar"]]
-La diabetes tiene tres urgencias. En dos de ellas el azúcar está muy alta: una con ácidos en la sangre, que es la cetoacidosis, y otra sin ácidos pero con una deshidratación enorme. ~ Tres urgencias: con ácidos, sin ácidos y sin azúcar
-La tercera es lo contrario, el azúcar demasiado baja, y es la que mata más rápido. Vemos cómo se distinguen y en qué orden se trata cada una.
-== Entenderlo a fondo | ["steps", ["Sin insulina: cetonas", "Con poca: solo deshidratación", "Con demasiada: sin azúcar"]]
-En la hiperosmolar queda un poquito de insulina. Alcanza para no quemar grasa, pero no para bajar el azúcar. Por eso no hay ácido, y el azúcar sube muchísimo más. ~ Hiperosmolar: sin cetonas, glucosa >600
-En las dos, antes de la insulina hay que mirar el potasio. Si está por debajo de tres coma tres, la insulina lo hunde más y puede parar el corazón. Primero se repone. ~ K⁺ <3,3: reponer antes de la insulina
-Cuando el azúcar baja de doscientos cincuenta, se le agrega glucosa al suero, pero no se corta la insulina, porque todavía hace falta para frenar las cetonas. ~ Glucosa <250: agregar dextrosa, seguir insulina
-A un paciente confuso o en coma se le mide el azúcar antes que nada. La hipoglucemia se arregla en un minuto, y deja daño si se demora. ~ Todo confuso: glucemia capilar
-== Cetoacidosis | ["steps",["Salino: 2–3 litros las primeras horas","Potasio: ¿más de 3,3?","Insulina 0,1 U/kg/h","Glucosa al llegar a 200–250","No cortar hasta cerrar la brecha"]]
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cetoacidosis", "Hiperosmolar", "Hipoglucemia"]]
+Dejamos atrás «Diabetes: diagnóstico y pastillas» y empezamos Urgencias del azúcar. ~ Medicina Interna, semana 21
+== Entenderlo a fondo | ["steps", ["Deficiencia de hormona del crecimiento (GH) en el adulto", "Cetoacidosis diabética (CAD)", "Estado hiperosmolar hiperglucémico (EHH)", "Hipoglucemia"]]
+Deficiencia de hormona del crecimiento (GH) en el adulto: suele producirse por daño adquirido de células somatotropas de la hipófisis o de células hipotalámicas.
+Cetoacidosis diabética (CAD): suele desarrollarse en un plazo de 24 h.
+La CAD puede ser el complejo sintomático inicial que culmina en el diagnóstico de DM1.
+Estado hiperosmolar hiperglucémico (EHH): el paciente prototípico es un anciano con DM2 con antecedentes de varias semanas de duración de poliuria, pérdida de peso y disminución del consumo oral que culminan en confusión mental, letargo o coma.
+Con frecuencia es precipitado por una enfermedad concurrente grave, como infarto agudo de miocardio, apoplejía e infecciones.
+Hipoglucemia: se puede corroborar convincentemente si se detecta la triada de Whipple que consiste en (1) síntomas consistentes con hipoglucemia, (2) concentración plasmática baja de glucosa y (3) alivio de los síntomas una vez que aumenta la glucemia.
+== Cetoacidosis | ["steps", ["Salino: 2–3 litros las primeras horas", "Insulina 0,1 U/kg/h", "Glucosa al llegar a 200–250", "No cortar hasta cerrar la brecha"]]
 Lo primero que se da, antes que la insulina, es líquido. ~ Salino primero ~ Conarem 2021
-Si el potasio es menor a tres coma tres, no pongas insulina todavía. ~ K <3,3: reponer antes de la insulina
 El paciente respira hondo y rápido, y el aliento huele a manzana. ~ Kussmaul, aliento frutal
 == Hiperosmolar | ["scale",[["bad","Cetoacidosis","pH bajo, cetonas; joven; horas"],["bad","Hiperosmolar",">600, sin cetonas; anciano; días"]]]
-Azúcar de novecientos, sin cetonas y muy seco. ~ EHH: glucosa >600, osmolaridad >320
 Lo dispara una infección o dejar la insulina. ~ Desencadena: abandono, infección ~ FCM-UNA 2025
 En promedio, al paciente le faltan unos nueve litros de agua. ~ Déficit ≈9 L
 == Hipoglucemia | ["steps",["Baja la insulina","Sube el glucagón","Sube la adrenalina: tiembla, palpita","Cortisol y GH","Menos de 50: confusión"]]
 Lo primero que hace el cuerpo es frenar la insulina. ~ 1.ª defensa: ↓ insulina ~ Conarem Sub 2023
 Después suben glucagón, adrenalina, cortisol y hormona de crecimiento. ~ ↑ cortisol y GH ~ Conarem 2023
 Palpitaciones es neurógeno. Confusión es del cerebro. ~ Neurógeno: palpitaciones ~ Conarem Sub 2025
-== Caso | ["caso",["💤","Hombre con glibenclamida e insuficiencia renal. Encontrado inconsciente, glucemia 28. Con glucosa despierta.","¿Se va a casa?"]]
-No. La glibenclamida dura un día entero, y más con el riñón malo. ~ Sulfonilurea + ERC: dura >24 h
-Se lo interna con glucosa continua, porque la pastilla sigue actuando muchas horas. ~ Internar + glucosa continua
-Si la hipoglucemia se repite, el octreótido frena la liberación de insulina. ~ Recurrente: octreótido
-Y ese remedio no lo vuelve a tomar. ~ Suspender definitivamente
 
 # ⚖️ | Peso, grasas y síndrome metabólico
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Obesidad", "Síndrome metabólico", "Colesterol", "Un caso para pensar"]]
-La obesidad, el colesterol alto, la presión y el azúcar suelen venir juntos, y cada uno multiplica el riesgo de tener un infarto. ~ Obesidad, colesterol y riesgo del corazón
-Vemos cómo se clasifica la obesidad y cuándo se opera, qué hace falta para decir que alguien tiene síndrome metabólico, y qué remedio se usa para cada tipo de grasa.
-== Entenderlo a fondo | ["steps", ["Grasa en el abdomen", "Suelta sustancias que inflaman", "La insulina rinde menos", "Suben el azúcar y las grasas", "Se tapan las arterias"]]
-No toda la grasa es igual. La de la cadera casi no daña. La que rodea las tripas es la que enferma, y por eso se mide la cintura. ~ Grasa visceral: medir la cintura
-El colesterol LDL es el que entra en la pared de la arteria. Bajarlo evita infartos, y cuanto más bajo y por más tiempo, mejor. ~ LDL: causa directa de aterosclerosis
-La estatina se indica por el riesgo del paciente, no solo por el número. Alguien que ya tuvo un infarto la toma siempre. ~ Estatina: según el riesgo
-Si los triglicéridos pasan de quinientos o mil, el peligro inmediato no es el corazón, sino una pancreatitis. Ahí se usa un fibrato. ~ Triglicéridos >500–1.000: pancreatitis, fibratos
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Obesidad", "Síndrome metabólico", "Colesterol"]]
+En la clase anterior vimos «Urgencias del azúcar». Ahora pasamos a otro tema: Peso, grasas y síndrome metabólico. ~ Medicina Interna, semana 21
+== Entenderlo a fondo | ["steps", ["Hiperprolactinemia", "Cuadro clínico", "Clasificación del estado ponderal y el riesgo de enfermedad"]]
+Hiperprolactinemia: la estimulación de pezones y el orgasmo sexual también pueden aumentar la prolactina.
+La estimulación o el traumatismo de la pared torácica (cirugía, herpes zóster) desencadenan el arco reflejo de succión, y como resultado surge hiperprolactinemia.
+Síndrome de tumores hipofisarios. Cuadro clínico: la amenorrea, la galactorrea y la infertilidad son signos característicos de la hiperprolactinemia en mujeres.
+Obesidad. Clasificación del estado ponderal y el riesgo de enfermedad: Peso bajo con IMC < 18.5.
+Obesidad III, extrema, con IMC ≥ 40, riesgo de enfermedad extremadamente alto.
 == Obesidad | ["bars",[["Sobrepeso",60,"25–29,9"],["I",70,"30–34,9"],["II",85,"35–39,9"],["III",100,"≥40"]]]
 Estadio uno: treinta a treinta y cuatro coma nueve. ~ Obesidad I: 30–34,9 ~ Conarem 2021
 La base del tratamiento es combinar la dieta con el ejercicio. ~ Dieta + ejercicio
@@ -258,27 +240,22 @@ El L D L no es criterio. ~ LDL: no es criterio ~ FCM-UNA 2023
 Alto riesgo es L D L alto y H D L bajo. La opción que se marcó en dos mil dieciocho lo pone al revés. ~ 📝 Nota: riesgo = ↑LDL y ↓HDL
 Las estatinas suben un poco el riesgo de diabetes, y aun así conviene. ~ Estatinas: ↑ DM2 leve ~ Conarem 2020
 Triglicéridos de más de quinientos: el peligro es el páncreas. ~ TG >500: riesgo de pancreatitis
-== Caso | ["caso",["🧈","Hombre de 38 años con infarto. LDL 260, el papá murió a los 42. Bultitos duros en el tendón de Aquiles.","¿Qué tiene?"]]
-L D L altísimo, familia y xantomas en el tendón: hipercolesterolemia familiar. ~ Hipercolesterolemia familiar
-Estatina en dosis alta con ezetimiba, y si no llega, anti P C S K nueve. ~ Meta LDL <55 mg/dl
-Como es hereditario, hay que estudiar también a los hijos y a los hermanos. ~ Tamizaje en cascada
 
 # 🦴 | Calcio y hueso
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Paratiroides", "Calcio peligroso", "Osteoporosis", "Hierro y cobre", "Un caso para pensar"]]
-Las paratiroides son cuatro glándulas chiquitas detrás de la tiroides, y controlan el calcio de la sangre. Si trabajan de más, sacan calcio del hueso y lo suben en la sangre. ~ Calcio, hueso y metales
-Después vemos la osteoporosis, que es el hueso que perdió resistencia, y dos enfermedades en las que se acumula un metal: el hierro y el cobre.
-== Entenderlo a fondo | ["steps", ["PTH alta", "El hueso suelta calcio", "El riñón guarda calcio", "Sube en la sangre", "Piedras y huesos débiles"]]
-Hoy, el hiperparatiroidismo se descubre por casualidad, en un análisis de rutina. La mayoría no siente nada. ~ Hallazgo: calcio alto sin síntomas
-Se opera si tiene síntomas, piedras, osteoporosis, el riñón dañado, o si es menor de cincuenta. ~ Operar: síntomas, <50 años, daño de órgano
-El hueso no es una piedra: se rompe y se fabrica todo el tiempo. En la osteoporosis se rompe más de lo que se fabrica, y es silenciosa hasta que se quiebra. ~ Desequilibrio: resorción > formación
-Una fractura de cadera o de vértebra con un golpe leve ya es osteoporosis, sin importar lo que diga la densitometría. ~ Fractura por fragilidad = diagnóstico
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Paratiroides", "Osteoporosis", "Hierro y cobre"]]
+Ya vimos «Peso, grasas y síndrome metabólico». El tema que sigue es Calcio y hueso. ~ Medicina Interna, semana 21
+== Entenderlo a fondo | ["steps", ["Trastornos de las glándulas paratiroides", "Hipercalcemia", "Hipocalcemia"]]
+Trastornos de las glándulas paratiroides: las cuatro glándulas paratiroides producen la hormona paratiroidea (PTH), cuya función es regular la fisiología del calcio.
+La PTH actúa de manera directa en el hueso, en el cual induce la liberación de calcio, y en los riñones, donde intensifica la reabsorción del calcio y sintetiza 1,25-dihidroxivitamina D. La producción de PTH está regulada estrictamente por la concentración sérica de calcio ionizado.
+Hipercalcemia: el hiperparatiroidismo se caracteriza por la producción excesiva de PTH, es una causa frecuente de hipercalcemia y suele ser consecuencia de adenomas o hiperplasia.
+La hipercalcemia que producen las neoplasias también es frecuente y proviene de la producción excesiva de péptido relacionado con la hormona paratiroidea por parte de células cancerosas.
+Hipocalcemia: es menos frecuente que la hipercalcemia, las causas son insuficiencia renal crónica, hipoparatiroidismo hereditario y adquirido, deficiencia de vitamina D, pseudohipoparatiroidismo e hipomagnesemia.
+Se observa hipocalcemia aguda en pacientes graves o como consecuencia de fármacos, a menudo no requiere tratamiento específico.
 == Paratiroides | ["scale",[["warn","Primario","calcio alto, PTH alta: adenoma 80 %"],["warn","Secundario","calcio bajo, PTH alta: riñón, vitamina D"],["bad","Cáncer","calcio alto, PTH BAJA"]]]
 La mayoría no siente nada: calcio alto en un análisis. ~ Hiperparatiroidismo: asintomático 80 %
 Si la causa es un solo adenoma, se lo saca con cirugía. ~ Adenoma único: cirugía
 Da piedras en el riñón, dolor de huesos, molestias en la panza y cambios de ánimo. ~ Cálculos, hueso, dolor abdominal, psiquis
 Calcio alto con P T H baja: buscá un cáncer. ~ PTH baja: malignidad, vitamina D
-== Calcio peligroso | ["steps",["Salino 200–300 ml/h","Calcitonina: rápido","Zoledronato: a los 2 días","Diálisis si no hay riñón"]]
-Si el calcio pasa de catorce, o el paciente está confuso, es una urgencia. ~ >14 mg/dl: salino + calcitonina + zoledronato
 == Osteoporosis | ["bars",[["Normal",95,"≥−1"],["Osteopenia",70,"−1 a −2,5"],["Osteoporosis",45,"≤−2,5"]]]
 Densitometría a las mujeres desde sesenta y cinco, o fractura después de los cincuenta. ~ Densitometría: fractura ≥50 años ~ Conarem Sub 2025
 Alendronato apaga a los osteoclastos. En ayunas y media hora sin acostarse. ~ Bifosfonatos: ↓ osteoclastos ~ Conarem 2021
@@ -286,9 +263,5 @@ La calcitonina ya no se usa para esto. ~ Calcitonina: no recomendada ~ Conarem 2
 == Hierro y cobre | ["scale",[["bad","Hemocromatosis","hígado, diabetes, piel bronce: sangrías"],["bad","Wilson","joven, temblor, anillo en el ojo: quelantes"]]]
 El hígado es el primero en la hemocromatosis. Se trata con sangrías. ~ Hemocromatosis: hígado; flebotomía
 En la enfermedad de Wilson se junta cobre, y se elimina con remedios quelantes. ~ Wilson: quelantes ~ Conarem 2024
-== Caso | ["caso",["🖐️","Operada de tiroides ayer. Hormigueo en la boca, calambres. Al tomarle la presión se le contrae la mano.","¿Qué le falta?"]]
-En la operación se lastimaron las paratiroides, y por eso le falta calcio. ~ Hipocalcemia posquirúrgica
-La mano es Trousseau. El toquecito en la cara, Chvostek. ~ Trousseau, Chvostek
-Gluconato de calcio en vena, despacio y con monitor. ~ Gluconato de calcio IV en 10 min
-Después calcio con calcitriol, porque sin P T H no activa la vitamina D. ~ Calcio + calcitriol
 Con esto cerramos la semana veintiuno. ¡Sos un crack, doc!
+

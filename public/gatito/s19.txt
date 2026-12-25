@@ -17,19 +17,18 @@ Menos de noventa y dos: se repite con la curva entre las veinticuatro y veintioc
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
 # 🔪 | Cesárea e histerectomía
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "La cesárea paso a paso", "Parto después de una cesárea", "Histerectomía", "Un caso para pensar"]]
-En esta clase vemos las dos cirugías más comunes de la especialidad. La cesárea es el nacimiento por un corte en el abdomen y en el útero. La histerectomía es la extracción del útero. ~ Cesárea: por el abdomen · Histerectomía: sacar el útero
-Vemos los pasos de la cesárea en orden, si después se puede tener un parto normal, y qué se puede lesionar.
-== Entenderlo a fondo | ["steps", ["Piel, grasa y fascia", "Se separan los músculos", "Peritoneo", "Corte abajo en el útero", "Sale el bebé y se sutura"]]
-El corte bajo del útero sangra menos y cicatriza mejor. El corte vertical, en la parte de arriba, puede romperse en el próximo embarazo antes de las contracciones. ~ Segmentaria: menor riesgo de rotura
-Por eso, lo que decide si puede intentar un parto normal después no es la cicatriz de la piel, sino la del útero. ~ Importa la cicatriz uterina
-El antibiótico se da antes de cortar la piel, y no después de sacar al bebé. Así baja a la mitad la infección. ~ Cefazolina antes de la incisión
-En la histerectomía, el momento más peligroso es ligar la arteria uterina, porque el uréter pasa justo por debajo. ~ Uréter: cruza bajo la arteria uterina
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "La cesárea paso a paso", "Parto después de una cesárea", "Histerectomía"]]
+Empezamos la semana con este tema: Cesárea e histerectomía. Primero te cuento de qué se trata, y después vamos paso a paso. ~ Ginecología y Obstetricia, semana 19
+== Entenderlo a fondo | ["steps", ["Consideraciones para seleccionar la prueba de trabajo de par", "Colocación del TANN"]]
+Consideraciones para seleccionar la prueba de trabajo de parto: la mayoría de las mujeres con una histerotomía transversal baja son elegibles.
+A mayor tamaño del feto, menor índice de parto vaginal después de una cesárea.
+Colocación del TANN: consiste en cinco segmentos que comprimen las piernas (segmentos 1, 2 y 3), la pelvis (segmento 4) y el abdomen (segmento 5).
+El segmento abdominal incluye una bola de compresión de espuma que presiona en la zona del útero.
+Se puede usar la mnemotecnia de los 20: la liberación de la TANN comienza desde los segmentos inferiores (igual que al colocarlo), con intervalos de 20 minutos entre cada segmento y valiéndose de mediciones clínicas (pulso y PAS) antes de retirar cada segmento. ~ Lo tomaron en el examen ~ Conarem 2026
 == La cesárea paso a paso | ["layers",["Piel: Pfannenstiel, arriba del pubis","Aponeurosis: transversal","Peritoneo","Útero: segmento inferior, transversal"]]
 Pfannenstiel es el corte transversal, justo arriba del pubis. ~ Pfannenstiel: transversal suprapúbica
 En el útero se corta el segmento de abajo, que sangra menos y cicatriza mejor. ~ Segmentaria transversa: menos sangrado y rotura
 El corte vertical en el cuerpo, la clásica, deja el útero débil para siempre. ~ Clásica: próximo parto por cesárea
-Antibiótico antes del corte, no después de pinzar el cordón. ~ Cefazolina en los 60 min previos
 == Parto después de una cesárea | ["scale",[["ok","A favor","parto vaginal previo, cicatriz segmentaria, inicio espontáneo"],["bad","En contra","clásica, rotura previa, placenta previa"]]]
 Haber tenido un parto vaginal es lo que más ayuda. ~ Mejor predictor: parto vaginal previo
 El riesgo de rotura con una segmentaria es menor al uno por ciento. ~ Rotura: 0,5–1 %
@@ -38,24 +37,19 @@ Lo primero que avisa es el corazón del bebé. ~ Primer signo de rotura: alterac
 En la radical, la arteria uterina se liga donde nace, en la ilíaca interna. ~ Tipo III: uterinas en el origen ilíaco ~ Conarem 2025
 En la del parto cuesta encontrar el cuello, porque está borrado y dilatado. ~ Periparto: cuello borrado y dilatado ~ Conarem 2023
 El uréter pasa por debajo de la arteria uterina: agua debajo del puente. ~ Riesgo: lesión del uréter
-== Caso | ["caso",["💥","Mujer con una cesárea previa, en trabajo de parto con 8 cm. Dolor súbito, el latido fetal cae a 70 y la cabeza, que estaba encajada, sube.","¿Qué pasó?"]]
-La presentación sube: el bebé se está saliendo del útero. ~ Ascenso de la presentación: rotura uterina
-Laparotomía ya. No se espera ninguna ecografía. ~ Cesárea de emergencia
-Después se decide si se repara o se saca el útero, según el sangrado. ~ Reparar o histerectomía
 
 # 🤱 | Puerperio normal
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "El cuerpo vuelve", "Loquios", "La leche", "Un caso para pensar"]]
-El puerperio son las seis semanas en que el cuerpo de la mujer vuelve a como estaba antes del embarazo. Muchos cambios de esos días preocupan, y son normales. ~ Puerperio: las 6 semanas después del parto
-Vemos cómo se achica el útero, cómo son las pérdidas de sangre, y cuándo baja la leche. Conocer lo normal te permite reconocer una complicación.
-== Entenderlo a fondo | ["steps", ["Sale la placenta", "Caen las hormonas", "El útero se achica", "Se limpia por dentro", "Baja la leche"]]
-El útero pesa un kilo al terminar el parto, y en seis semanas vuelve a menos de cien gramos. Baja más o menos un dedo por día. ~ Involución: ≈1 cm por día
-Los dolores que siente al amamantar son contracciones por la oxitocina. Son buenas, porque ayudan a que sangre menos. ~ Entuertos: más al amamantar
-La leche no baja hasta el segundo o tercer día, porque hay que esperar que caiga la progesterona. Antes hay calostro, que es poco pero suficiente. ~ Bajada de la leche: días 2–4
-La tristeza de los primeros días es muy común y se va sola. Si pasa de dos semanas, o si no puede disfrutar ni dormir, es una depresión, y se trata. ~ Tristeza >2 semanas: depresión posparto
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "El cuerpo vuelve", "Loquios", "La leche"]]
+Dejamos atrás «Cesárea e histerectomía» y empezamos Puerperio normal. ~ Ginecología y Obstetricia, semana 19
+Para ubicarnos, esto dice el cursillo. Infección pélvica puerperal: la infección pélvica puerperal se refiere a cualquier infección bacteriana del aparato genital después del parto.
+== Entenderlo a fondo | ["steps", ["Vías urinarias", "Lactancia materna"]]
+Vías urinarias: la hiperfiltración glomerular normal inducida por el embarazo persiste durante el puerperio, pero vuelve a los valores iniciales anteriores al embarazo a las dos semanas.
+Como consecuencia, son frecuentes la distensión excesiva, el vaciado incompleto y el exceso de orina residual.
+Lactancia materna: después del parto, las mamas comienzan a secretar calostro.
+Los pezones requieren un poco más de atención a la limpieza y a las fisuras de la piel.
 == El cuerpo vuelve | ["time",[["Al salir la placenta","útero en el ombligo"],["2 semanas","ya no se palpa"],["6 semanas","tamaño normal"]]]
 El útero baja un dedo por día. ~ Involución: ≈1 cm por día
 A las dos semanas ya entró a la pelvis. ~ 2 semanas: intrapélvico
-Los entuertos son esos cólicos, peores en la que ya tuvo hijos y al dar el pecho. ~ Entuertos: multípara, lactancia; ceden al 3.er día
 Si esos dolores no se van, pensá en una infección del útero. ~ Persistentes: infección uterina ~ Conarem 2024
 == Loquios | ["time",[["Días 1–3","rubra: rojos"],["Días 4–10","serosa: rosados"],["Desde el 10","alba: blancos"]]]
 Rojo, rosado y blanco, en ese orden. ~ Rubra → serosa → alba ~ Conarem 2021
@@ -65,23 +59,17 @@ La vagina queda seca por falta de estrógenos, y eso molesta en las relaciones. 
 La prolactina fabrica, y la oxitocina empuja. ~ Prolactina: produce · Oxitocina: eyecta
 El calostro trae inmunoglobulina A, que protege el intestino del bebé. ~ Calostro: IgA secretora
 No amamanta: V I H, galactosemia del bebé, tuberculosis activa sin tratar, quimioterapia. ~ Contraindica: VIH, galactosemia, TBC activa sin tratar
-== Caso | ["caso",["😢","Mujer de 26 años, 3 semanas después del parto. Llora todos los días, no duerme aunque el bebé duerma, dice que su hija estaría mejor sin ella.","¿Es la tristeza normal?"]]
-La tristeza común empieza a los pocos días y se va antes de las dos semanas. ~ Tristeza puerperal: <2 semanas
-Esto dura más y es más hondo: depresión posparto. ~ Depresión posparto: >2 semanas
-Hay que preguntarle directamente si pensó en hacerse daño, a ella o al bebé. ~ Evaluar el riesgo, no dejarla sola
-Sertralina se puede dar mientras amamanta, junto con psicoterapia. ~ Sertralina + psicoterapia
 
 # 🌡️ | Infección puerperal
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Fiebre después del parto", "Endometritis", "Si no baja en tres días", "Un caso para pensar"]]
-Después del parto, el útero queda como una herida abierta, y las bacterias de la vagina pueden subir. Si se infecta, la mujer tiene fiebre y dolor en el abdomen bajo. ~ Infección puerperal: fiebre después del parto
-Pero no toda fiebre es del útero. Vemos cómo usar el día en que empieza para saber de dónde viene, cómo se trata, y qué pensar si no baja.
-== Entenderlo a fondo | ["steps", ["Útero como herida abierta", "Bacterias suben de la vagina", "Infectan la capa interna", "Fiebre y dolor", "Pueden llegar a la sangre"]]
-En la cesárea hay un corte, puntos y sangre acumulada. Es el lugar perfecto para que crezcan bacterias, y por eso el riesgo es mucho mayor. ~ Cesárea: factor principal
-Es una mezcla de gérmenes de la vagina, con y sin aire. Por eso se combinan clindamicina y gentamicina. ~ Polimicrobiana: clindamicina + gentamicina
-Con el antibiótico, nueve de cada diez mejoran en dos o tres días. Si no mejora, hay algo que el antibiótico no alcanza: un absceso, restos de placenta, o un coágulo infectado. ~ Sin mejoría a las 48–72 h: buscar foco
-El coágulo infectado de las venas de la pelvis es especial: tiene fiebre en picos, pero se la ve bien. Se le agrega heparina. ~ Tromboflebitis séptica pélvica: + heparina
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Fiebre después del parto", "Endometritis", "Si no baja en tres días", "Una pregunta de examen"]]
+En la clase anterior vimos «Puerperio normal». Ahora pasamos a otro tema: Infección puerperal. ~ Ginecología y Obstetricia, semana 19
+Para ubicarnos, esto dice el cursillo. Flemón parametrial: para algunas mujeres en las que se desarrolla metritis después de un parto por cesárea, la celulitis parametrial es intensa y forma un área de induración (flemón) dentro de las fibras de ligamento ancho.
+== Entenderlo a fondo | ["steps", ["Fiebre puerperal", "Tratamiento", "Flemón parametrial"]]
+Fiebre puerperal: la mayor parte de la fiebre persistente después del parto es efecto de una infección del tracto genital.
+Infección puerperal. Tratamiento: Si se desarrolla metritis después del parto, puede ser suficiente el tratamiento con un antibiótico por VO o IM. Para infecciones de moderadas a graves, está indicado el tratamiento intravenoso con un régimen antibiótico de amplio espectro.
+La mejoría ocurre en 48 a 72 h en casi el 90% de las mujeres tratadas con uno de los diversos regímenes.
+Flemón parametrial: los flemones son por lo regular unilaterales y con frecuencia se limitan al parametrio en la base del ligamento ancho. ~ Lo tomaron en el examen ~ Conarem 2023
 == Fiebre después del parto | ["cards",[["🫁","Pulmón: día 1"],["💧","Orina: día 1–2"],["🔴","Útero: día 2–3"],["🩹","Herida: día 4–7"],["🍼","Mama: semana 2–3"]]]
-La fecha en que empieza la fiebre te dice de dónde viene. ~ El día orienta el foco
 Fiebre puerperal: treinta y ocho grados, dos de los primeros diez días, sin contar el primero. ~ ≥38 °C, días 2 a 10 ~ Conarem 2021
 Hay otra versión de la pregunta que marca «las primeras veinticuatro horas». La definición clásica las excluye. ~ 📝 Nota: el primer día no cuenta
 == Endometritis | ["scale",[["bad","Riesgo mayor","la cesárea"],["warn","También","trabajo largo, bolsa rota, muchos tactos"]]]
@@ -93,27 +81,24 @@ Con alergia grave a la penicilina, la que cubre los grampositivos es la vancomic
 Nueve de cada diez mejoran en dos o tres días. Si no, buscá otra cosa. ~ 90 % mejora en 48–72 h
 El flemón es un endurecimiento en la base del ligamento ancho. ~ Flemón: base del ligamento ancho ~ Conarem 2023
 La herida infectada aparece hacia el cuarto día. ~ Herida: desde el 4.º día
-== Caso | ["caso",["📈","Mujer en el día 6 de una cesárea. Endometritis tratada hace 4 días. Se siente bien, pero sigue con picos de fiebre. Tomografía sin absceso.","¿Qué queda?"]]
-Se ve bien, pero tiene picos: fiebre enigmática. ~ Buen estado + picos de fiebre
-Tromboflebitis pélvica séptica: coágulos infectados en las venas del ovario. ~ Tromboflebitis pélvica séptica
-Se sigue el antibiótico, y muchos agregan heparina. ~ Antibiótico ± heparina
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2024.", "La alternativa terapéutica antibiótica en pacientes con reacción alérgica de tipo I a betalactámicos para el tratamiento de infecciones puerperales es:"]]
+La respuesta es: Vancomicina. ~ Vancomicina ~ Conarem 2024
+El cursillo lo explica así. La vancomicina es un glucopéptido antibiótico activo beta lactámico para pacientes con una reacción alérgica tipo 1 y se administra en casos de sospecha de infecciones por S. aureus y para tratar la colitis por C. difficile.
 
 # 🍬 | Vómitos, diabetes y tiroides
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Hiperemesis", "Diabetes gestacional", "Tiroides", "Un caso para pensar"]]
-Vemos tres problemas que aparecen o empeoran por las hormonas del embarazo. El primero es la hiperemesis, que son vómitos tan intensos que la mujer se deshidrata. ~ Tres problemas médicos que trae el embarazo
-El segundo es la diabetes gestacional, porque la placenta hace que la insulina rinda menos. Y el tercero es la tiroides, que puede funcionar de más o de menos.
-== Entenderlo a fondo | ["steps", ["hCG alta", "Náuseas", "Estimula la tiroides", "La placenta frena la insulina", "Sube el azúcar"]]
-En la hiperemesis baja de peso, se deshidrata, y aparecen cetonas en la orina. Eso la separa de las náuseas comunes. ~ Pérdida ≥5 % del peso + cetonas
-Si vomitó por semanas, le falta tiamina. Hay que dársela antes que el suero con glucosa, porque si no, se puede dañar el cerebro. ~ Tiamina antes de la glucosa
-En la diabetes gestacional, la mayoría se controla con la dieta y caminando. Si no alcanza, la insulina es la más segura, porque no cruza la placenta. ~ Dieta → insulina
-Después del parto se le va, pero es un aviso: la mitad tendrá diabetes en los próximos años. Se le repite el estudio, y se la controla de por vida. ~ ≈50 % tendrá DM2: control a futuro
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Hiperemesis", "Tiroides"]]
+Ya vimos «Infección puerperal». El tema que sigue es Vómitos, diabetes y tiroides. ~ Ginecología y Obstetricia, semana 19
+Para ubicarnos, esto dice el cursillo. Diabetes y embarazo: son un grupo de enfermedades metabólicas caracterizadas por hiperglucemia debida a un defecto en la secreción de insulina, en su acción, o ambas.
+== Entenderlo a fondo | ["steps", ["Hiperemesis gravídica", "Diabetes y embarazo"]]
+Hiperemesis gravídica: es mucho menos frecuente que la emesis y afecta al 0,5-2% de todas las gestaciones.
+No existe consenso acerca de la definición de la enfermedad, pero la mayoría de las definiciones incluyen vómitos persistentes en ausencia de otras patologías que los expliquen, con pérdida ponderal importante (>5% del peso inicial), cetonuria, deshidratación y trastornos hidroelectrolíticos. ~ Lo tomaron en el examen ~ Conarem 2021 y FCM-UNA 2022
+Diabetes y embarazo: la diabetes gestacional se define como cualquier grado de intolerancia a la glucosa que se inicia o es reconocida por primera vez durante el embarazo. ~ Lo tomaron en el examen ~ FCM-UNA 2021
+La hiperglucemia materna causa hiperinsulinemia fetal, la que a su vez estimula el crecimiento somático excesivo. ~ Lo tomaron en el examen ~ FCM-UNA 2022
 == Hiperemesis | ["scale",[["ok","Náusea común","empieza a las 5–6 semanas, se va a las 16"],["bad","Hiperemesis","pierde >5 % del peso, cetonas, potasio bajo"]]]
 Lo que la define es que pierde peso y se le alteran los electrolitos. ~ Trastorno hidroelectrolítico ~ Conarem 2021
 Diarrea no tiene. Si hay, buscá otra causa. ~ No incluye diarrea ~ FCM-UNA 2022
 Antes de poner glucosa, tiamina. Si no, le provocás un Wernicke. ~ Tiamina antes que glucosa
 Cuando es muy fuerte, descartá mola y embarazo gemelar. ~ Descartar mola y gemelar
-== Diabetes gestacional | ["bars",[["Ayunas",55,"≥92"],["1 hora",100,"≥180"],["2 horas",85,"≥153"]]]
-Un solo valor alterado ya hace el diagnóstico. ~ PTOG 75 g: un valor basta
 La placenta produce hormonas que frenan la insulina. ~ Lactógeno placentario: resistencia
 El azúcar cruza y la insulina no. El bebé fabrica su propia insulina, y crece. ~ Hiperinsulinismo fetal ~ FCM-UNA 2022
 Por eso es grande de hombros, y al nacer se queda sin azúcar. ~ Macrosomía, distocia de hombros, hipoglucemia neonatal
@@ -122,27 +107,23 @@ Dieta y caminar primero. Si no alcanza, insulina. ~ Dieta + ejercicio → insuli
 La hormona del embarazo se parece a la T S H. Por eso sube la T cuatro un tiempo. ~ hCG estimula el receptor de TSH
 Se normaliza sola entre las catorce y dieciocho semanas. ~ Tirotoxicosis transitoria: 14–18 sem ~ Conarem 2022
 Si es Graves: propiltiouracilo el primer trimestre, después metimazol. ~ 1.er trimestre: PTU
-== Caso | ["caso",["🍼","Bebé de 4.400 g, hijo de madre diabética. A la hora está tembloroso y flojito.","¿Qué medís primero?"]]
-Antes que nada, hay que medirle la glucemia. ~ Glucemia inmediata
-Se cortó el azúcar de la mamá, pero él sigue con la insulina alta. ~ Hiperinsulinismo persistente
-Alimentarlo pronto. Si tiene síntomas o es muy baja, glucosa en vena. ~ Alimentar o glucosa al 10 % 2 ml/kg
-A la mamá, curva de control entre las cuatro y doce semanas. ~ Madre: PTOG a las 4–12 semanas
 
 # 📈 | Hipertensión en el embarazo
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las cuatro", "Por qué pasa", "Grave", "HELLP", "Un caso para pensar"]]
-La presión alta es de las primeras causas de muerte materna. La forma más importante es la preeclampsia, que nace de una placenta mal implantada y termina dañando los vasos de todo el cuerpo. ~ HTA en el embarazo: 140/90 o más
-Hay cuatro cuadros distintos. Para separarlos se usan dos datos: si la presión alta empezó antes o después de las veinte semanas, y si hay daño de algún órgano.
-== Entenderlo a fondo | ["steps", ["La placenta se implanta mal", "Le llega poca sangre", "Suelta sustancias", "Dañan los vasos de la madre", "Presión, riñón, hígado y cerebro"]]
-En un embarazo normal, la placenta ensancha las arterias del útero. En la preeclampsia no lo logra, y quedan finas. ~ Falla la invasión de las arterias espirales
-La placenta con poca sangre suelta sustancias que cierran los vasos de la madre y los hacen perder líquido. Por eso, el único tratamiento que cura es sacar la placenta. ~ Cura: el nacimiento
-El sulfato de magnesio no es para la presión. Es para que no convulsione. Para la presión se usan labetalol, hidralazina o nifedipina. ~ Magnesio: anticonvulsivante, no antihipertensivo
-Mientras lo recibe, controlale los reflejos, la respiración y la orina. Si pierde los reflejos, se está intoxicando, y el antídoto es el gluconato de calcio. ~ Toxicidad: pierde el reflejo rotuliano; gluconato de calcio
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las cuatro", "Por qué pasa", "Grave", "HELLP", "Una pregunta de examen"]]
+Dejamos atrás «Vómitos, diabetes y tiroides» y empezamos Hipertensión en el embarazo. ~ Ginecología y Obstetricia, semana 19
+Para ubicarnos, esto dice el cursillo. Tratamiento anticonvulsivante de la pre-eclampsia severa y eclampsia: el sulfato de magnesio es la droga de elección para la prevención y el tratamiento de las convulsiones en la pre-eclampsia severa y en la eclampsia.
+== Entenderlo a fondo | ["steps", ["Hipertensión arterial crónica", "Preeclampsia", "Datos de laboratorio", "Tratamiento anticonvulsivante de la pre-eclampsia severa y e"]]
+Hipertensión arterial crónica: PA sistólica ≥140 mmHg y/o PA diastólica ≥90 mmHg en embarazo <20 semanas o previa al embarazo, y que persiste luego de las 12 semanas post parto. ~ Lo tomaron en el examen ~ Conarem 2018
+Preeclampsia: PA sistólica ≥140 mmHg y/o PA diastólica ≥90 mmHg en embarazo ≥20 semanas en una mujer previamente normotensa, con proteinuria significativa (proteinuria ≥300 mg en orina de 24 h o tirilla reactiva con ≥2++ o cociente proteinuria/creatinuria ≥0,3 en una orina simple al azar).
+La presencia de proteinuria cambia el diagnóstico de hipertensión gestacional al de pre-eclampsia.
+Datos de laboratorio: hemólisis, plaquetas <100.000 mm3, disfunción hepática con aumento de transaminasas (AST >40 UI/L, ALT >40 UI/L, LDH >600 UI/L y bilirrubinas aumentadas), creatinina >1,1 mg/dl o el doble o más de la creatinina sérica de base, en ausencia de otra enfermedad renal.
+Tratamiento anticonvulsivante de la pre-eclampsia severa y eclampsia: aunque la intoxicación por magnesio es rara se debe monitorear a la paciente evaluando si hubiera signos de intoxicación.
+Cada 1 h se debe asegurar que la frecuencia respiratoria sea ≥16 rpm, que los reflejos osteotendinosos estén presentes y que la diuresis sea ≥30 ml/hora en las 4 h previas.
 == Las cuatro | ["scale",[["warn","Crónica","antes de las 20 semanas"],["warn","Gestacional","después de las 20, sin proteína"],["bad","Preeclampsia","después de las 20, con proteína o daño"],["bad","Eclampsia","convulsiona"]]]
 La fecha que separa los cuadros son las veinte semanas de embarazo. ~ Corte: 20 semanas
 Alta a las diecisiete semanas: es crónica. ~ 17 semanas con HTA: crónica ~ Conarem 2018
 Proteinuria significativa: trescientos miligramos en un día. ~ ≥300 mg/24 h o cociente ≥0,3
 == Por qué pasa | ["steps",["Las arterias del útero no se abren","Placenta con poca sangre","Suelta sustancias a la madre","Se daña el endotelio","Presión, edema, riñón, hígado"]]
-Es una enfermedad de la placenta. Por eso se cura cuando sale. ~ Curación: extraer la placenta
 Aspirina baja antes de las dieciséis semanas en la de alto riesgo. ~ Prevención: AAS desde las 12 sem
 == Grave | ["cards",[["160/110","o más"],["🤕","Cefalea, ve luces"],["🫃","Dolor arriba a la derecha"],["🩸","Plaquetas <100.000"],["🫘","Creatinina >1,1"]]]
 Presión de ciento sesenta sobre ciento diez, y reflejos exaltados. ~ ≥160/110 + hiperreflexia ~ Conarem 2019
@@ -153,75 +134,64 @@ Se controla con el reflejo rotuliano. Si se pierde, parar y dar gluconato de cal
 En el HELLP, las transaminasas pasan de setenta. ~ AST/ALT >70 UI/L ~ Conarem 2022
 La versión de examen que dice «disminución de enzimas» está mal: suben. ~ 📝 Nota: las enzimas hepáticas SUBEN
 La forma de nacer la decide cómo está la mamá. ~ Vía del parto: según estado materno ~ FCM-UNA 2025
-== Caso | ["caso",["⚡","Mujer de 19 años, 35 semanas. Convulsiona en la sala de espera. Presión 170/115.","¿Diazepam?"]]
-Primero se la pone de costado y se cuida la vía aérea, con oxígeno. ~ Lateral izquierdo + O₂
-Magnesio, que es mejor que el diazepam en la eclampsia. ~ Sulfato de magnesio: elección
-Bajar la presión sin desplomarla, a ciento cuarenta o ciento cincuenta. ~ Meta: 140–150/90–100
-Cuando está estable, que nazca, sin importar las semanas. ~ Estabilizar → finalizar
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "Paciente nulípara de 35 años, gestante de 18 semanas, con presión arterial de 150/120, con proteinuria leve, sin síntomas de alarma. Su diagnóstico inicial sería de:"]]
+La respuesta es: Hipertensión crónica. ~ Hipertensión crónica ~ Cursillo de Apo
+El cursillo lo explica así. Hipertensión arterial crónica: PA sistólica ≥140 mmHg y/o PA diastólica ≥90 mmHg en embarazo <20 semanas o previa al embarazo, y que persiste luego de las 12 semanas post parto.
 
 # ⏱️ | Parto prematuro
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Quién y cuándo", "Las tres medicinas", "Cuándo no frenar", "Un caso para pensar"]]
-Un parto antes de las treinta y siete semanas es la principal causa de muerte del recién nacido. No siempre se puede evitar, pero sí se puede ganar tiempo. ~ Parto prematuro: antes de las 37 semanas
-Ese tiempo se usa para madurar los pulmones del bebé y proteger su cerebro. Vemos quién tiene riesgo, qué remedios se dan, y cuándo no hay que frenarlo.
-== Entenderlo a fondo | ["steps", ["Infección, estiramiento o sangrado", "Se sueltan prostaglandinas", "El cuello se acorta", "Contracciones", "Nace antes"]]
-Los remedios que frenan las contracciones no evitan el parto prematuro. Lo atrasan un par de días, y eso alcanza para lo importante. ~ Tocolíticos: ganan 48 h
-En esas cuarenta y ocho horas, el corticoide madura los pulmones, y además baja la hemorragia del cerebro y la enterocolitis. Es lo que más salva. ~ Corticoide: 24 a 34 semanas
-El magnesio, antes de las treinta y dos semanas, protege al cerebro del bebé de la parálisis cerebral. ~ Magnesio: neuroprotección <32 semanas
-No se frena si hay infección, sangrado grave, o si el bebé está mal, porque adentro corre más peligro que afuera. ~ No frenar: corioamnionitis, DPPNI, sufrimiento fetal
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Quién y cuándo", "Las tres medicinas", "Cuándo no frenar", "Una pregunta de examen"]]
+En la clase anterior vimos «Hipertensión en el embarazo». Ahora pasamos a otro tema: Parto prematuro. ~ Ginecología y Obstetricia, semana 19
+Para ubicarnos, esto dice el cursillo. Parto prematuro o pretérmino: es el nacimiento que se produce a partir de las 22 semanas de gestación (o peso >500 g) y antes de las 37 semanas cumplidas. ~ Lo tomaron en el examen ~ FCM-UNA 2021
+== Entenderlo a fondo | ["steps", ["Amenaza de parto pretérmino (APP)", "Tratamiento de la APP", "Condiciones para iniciar uteroinhibición en la APP", "Contraindicaciones para inhibir un trabajo de parto pretérmi"]]
+Amenaza de parto pretérmino (APP): contracciones uterinas de 2 o más en 10 minutos, con duración >30 segundos, con dilatación hasta 2 cm y borramiento ≤50% del cérvix, antes de las 37 semanas.
+Amenaza y trabajo de parto pretérmino. Tratamiento de la APP: Se han utilizado diversos fármacos para prevenir o inhibir el trabajo de parto pretérmino, pero ninguno es efectivo por completo.
+Los tocolíticos no prolongan mucho la gestación, sino que retrasan el parto en algunas mujeres hasta 48 h.
+Condiciones para iniciar uteroinhibición en la APP: diagnóstico de APP. Edad gestacional mayor a 22 y menor a 37 semanas por ecografía del primer trimestre o FUM confiable.
+Contraindicaciones para inhibir un trabajo de parto pretérmino: muerte fetal intrauterina, anomalía fetal incompatible con la vida, evidencia de compromiso fetal, restricción severa del crecimiento intrauterino, corioamnionitis, preeclampsia severa o eclampsia, hemorragia severa materna/desprendimiento de placenta, trabajo de parto con dilatación ≥ 4 cm. ~ Lo tomaron en el examen ~ Conarem 2023
 == Quién y cuándo | ["bars",[["Extremo",28,"<28 sem"],["Muy prematuro",32,"28–32"],["Tardío",37,"34–36,6"]]]
 Antes de las treinta y siete semanas es prematuro. ~ <37 semanas ~ FCM-UNA 2021
 El que más lo repite es el que ya tuvo uno. ~ Mayor riesgo: prematuro previo
 Cuello corto: menos de veinticinco milímetros antes de la semana veinticuatro. Progesterona vaginal. ~ Cérvix <25 mm: progesterona
 == Las tres medicinas | ["steps",["Nifedipina: gana 48 horas","Betametasona: madura el pulmón","Magnesio: cuida el cerebro (<32)","Penicilina si no se sabe del estreptococo"]]
 El tocolítico no evita el parto. Solo compra dos días. ~ Tocólisis: 48 horas
-Esos días son para el corticoide: dos dosis, entre las veinticuatro y treinta y cuatro semanas. ~ Betametasona 12 mg c/24 h × 2 (24–34 sem)
-Magnesio antes de las treinta y dos semanas baja la parálisis cerebral. ~ <32 sem: neuroprotección
 == Cuándo no frenar | ["cards",[["🦠","Corioamnionitis"],["🩸","Desprendimiento"],["⚡","Preeclampsia grave"],["🐣","Restricción grave"],["💔","Feto muerto"]]]
-Si adentro está peor que afuera, no lo frenes. ~ No frenar si el útero es más peligroso
 Restricción del crecimiento es contraindicación en el examen. ~ Contraindica: RCIU ~ Conarem 2023
-== Caso | ["caso",["🤰","30 semanas. Contracciones cada 4 minutos hace 3 horas, cuello de 3 cm. Sin fiebre, latido normal.","¿Qué le das?"]]
-Tiene cambios en el cuello: es trabajo de parto pretérmino. ~ Contracciones + cambios cervicales
-Se le dan cuatro cosas: nifedipina, betametasona, sulfato de magnesio y penicilina. ~ Nifedipina + betametasona + magnesio + penicilina
-No juntes nifedipina con mucho magnesio sin controlar la presión. ~ Vigilar hipotensión
-Trasladarla con el bebé adentro. El mejor transporte es el útero. ~ Traslado in útero
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2012.", "Se denomina parto de pretérmino a aquel que se produce antes de las:"]]
+La respuesta es: 37 semanas. ~ 37 semanas ~ Conarem 2012
+El cursillo lo explica así. Parto prematuro o pretérmino: es el nacimiento que se produce a partir de las 22 semanas de gestación (o peso >500 g) y antes de las 37 semanas cumplidas.
 
 # 🩸 | Sangrado de la segunda mitad
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las dos que se comparan", "Placenta previa", "Útero de Couvelaire", "Un caso para pensar"]]
-Cuando una embarazada sangra en la segunda mitad, hay que pensar en la placenta. Puede estar mal ubicada, tapando la salida, y eso es placenta previa. O puede despegarse antes de tiempo, y eso es desprendimiento. ~ Sangrado después de las 20 semanas: la placenta
-El dolor es lo que las separa. Y hay una regla de oro: no se hace tacto vaginal hasta saber dónde está la placenta.
-== Entenderlo a fondo | ["steps", ["Previa: tapa la salida", "El cuello se abre y sangra", "Sin dolor", "Desprendimiento: se despega", "Duele y se pone duro"]]
-En la placenta previa, el cuello se estira y arranca un pedacito. La sangre sale hacia afuera, roja y sin dolor. ~ Previa: roja, sin dolor
-En el desprendimiento, la sangre queda atrapada detrás. Irrita el músculo, que se contrae y no se relaja. Por eso el útero se siente como una tabla. ~ DPPNI: útero leñoso, doloroso
-Lo que ves salir no es todo lo que perdió. Puede estar en shock con muy poco sangrado visible. ~ Sangrado oculto: el shock no coincide
-El desprendimiento suelta sustancias que gastan los factores de la coagulación. Por eso hay que medir el fibrinógeno, que es lo primero que cae. ~ DPPNI: causa más común de CID obstétrica
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las dos que se comparan", "Placenta previa", "Útero de Couvelaire"]]
+Ya vimos «Parto prematuro». El tema que sigue es Sangrado de la segunda mitad. ~ Ginecología y Obstetricia, semana 19
+== Entenderlo a fondo | ["steps", ["Placenta previa", "Diagnóstico", "Grados del DPPNI: Grado I"]]
+Placenta previa: es la implantación variable de la placenta sobre el orificio cervical interno (OCI).
+El diagnóstico se realiza sobre la semana 32 de gestación, antes de esta semana se debe esperar el fenómeno de migración placentaria que se produce con el crecimiento uterino.
+La placenta previa oclusiva total es cuando el OCI está totalmente cubierto por la placenta.
+Hemorragia obstétrica. Diagnóstico: Para el sangrado uterino después de la mitad del embarazo, siempre se consideran la placenta previa y el desprendimiento prematuro de placenta.
+No debe excluirse la placenta previa hasta que el estudio ecográfico demuestre con claridad su ausencia.
+Grados del DPPNI: Grado I: grado II: DPPNI del 50%, moderado (hematoma de 500 cc) produce dolor permanente y sangrado vaginal oscuro.
 == Las dos que se comparan | ["scale",[["ok","Placenta previa","roja, sin dolor, útero blando, bebé bien"],["bad","Desprendimiento","oscura, dolor, útero de madera, bebé mal"]]]
 Previa: roja, sin dolor y de a poco. ~ Previa: roja, indolora ~ Conarem 2024
 En la previa el útero está blando. ~ Tono uterino normal ~ FCM-UNA 2021
 No metas los dedos hasta tener la ecografía. ~ Previa: NO hacer tacto
 El desprendimiento se relaciona con la hipertensión, los golpes, la cocaína y el tabaco. ~ DPPNI: HTA, trauma, cocaína
 == Placenta previa | ["prev",{}]
-Cesárea si tapa el cuello, entre las treinta y seis y treinta y siete semanas. ~ Oclusiva: cesárea 36–37 sem
 Si tiene placenta previa y ya tuvo cesáreas, sospechá que la placenta está pegada al músculo. ~ Previa + cesárea previa: acretismo
 El acretismo a veces sangra poco o se confunde con otras cosas. ~ Acretismo: sangrado inespecífico ~ Conarem 2023
 == Útero de Couvelaire | ["steps",["Se despega la placenta","La sangre queda atrapada","Se mete en el músculo","Útero morado y flojo","Se gasta la coagulación"]]
 La sangre infiltra el músculo y el útero queda morado. ~ Couvelaire: desprendimiento ~ FCM-UNA 2023
 Es la causa obstétrica más común de coagulación intravascular. ~ DPPNI: causa de CID
 La sangre que ves afuera puede ser poca, aunque adentro haya mucha. ~ Sangrado oculto: el shock no coincide
-== Caso | ["caso",["🪵","34 semanas, hipertensa. Dolor continuo, útero duro como madera, poco sangrado oscuro. Presión 90/60. Sin latido fetal.","¿Cesárea?"]]
-Feto muerto y madre en shock: desprendimiento grave. ~ DPPNI grado III
-Primero la mamá: sangre, plasma y fibrinógeno. ~ Reponer sangre y fibrinógeno
-Con el bebé muerto, si está estable, se prefiere el parto vaginal. ~ Feto muerto: vía vaginal si está estable
-Fibrinógeno menor a doscientos predice que va a sangrar feo. ~ Fibrinógeno <200: grave
 
 # 🟥 | Hemorragia posparto
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las cuatro T", "Prevenir", "Tratar", "Un caso para pensar"]]
-Al salir la placenta quedan vasos abiertos, y lo único que los cierra es la contracción del útero. Si eso falla, la mujer puede desangrarse en minutos. Es la hemorragia posparto. ~ HPP: sangrar de más después del parto
-Es la primera causa de muerte materna en el mundo. Vemos las cuatro causas, cómo se previene en todos los partos, y qué se hace paso a paso.
-== Entenderlo a fondo | ["steps", ["Sale la placenta", "El útero debería apretarse", "No se contrae", "Los vasos quedan abiertos", "Medio litro por minuto"]]
-Al final del embarazo, por el útero pasa más de medio litro de sangre por minuto. Si no se contrae, la mujer se desangra en diez minutos. ~ Flujo uterino: 500–700 ml/min
-Lo primero es tocar el útero. Si está blando, es atonía, y se lo masajea. Si está duro y sigue sangrando, hay que buscar un desgarro. ~ Blando: atonía · Duro: desgarro
-El ácido tranexámico evita que el coágulo se deshaga. Sirve si se da en las primeras tres horas. ~ Tranexámico: <3 h
-La oxitocina que se da a todas al nacer el bebé evita más de la mitad de estos casos. Es una de las medidas más eficaces que existen. ~ Prevención: oxitocina 10 UI a todas
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Las cuatro T", "Prevenir", "Tratar", "Una pregunta de examen"]]
+Dejamos atrás «Sangrado de la segunda mitad» y empezamos Hemorragia posparto. ~ Ginecología y Obstetricia, semana 19
+Para ubicarnos, esto dice el cursillo. Hemorragia posparto (HPP): es la pérdida sanguínea >500 ml en las primeras 24 h tras un parto vaginal o >1000 ml tras una cesárea, o la presencia de signos y síntomas de inestabilidad hemodinámica o necesidad de transfusión sanguínea.
+== Entenderlo a fondo | ["steps", ["Desgarros del canal de parto", "Hemorragia posparto (HPP)", "Suturas compresivas"]]
+Desgarros del canal de parto: hemorragia que se presenta luego del parto en presencia de útero bien contraído, el sangrado suele ser de menor cuantía, pero constante, puede comenzar después del expulsivo y antes o después del alumbramiento.
+Hemorragia posparto (HPP): el resto de fármacos uterotónicos están indicados en caso de que no esté disponible la oxitocina, o si no cede el sangrado tras su utilización: ergometrina 0,2 mg IM o EV, misoprostol 1 dosis de 800 µg sublingual preferente o por vía oral o rectal, ácido tranexámico 1 g EV. ~ Lo tomaron en el examen ~ Conarem 2026; Conarem 2024
+Suturas compresivas: esta técnica quirúrgica utiliza puntos con catgut crómico del núm. 2 para comprimir juntas las paredes uterinas anterior y posterior.
+Debido a su aspecto, también se denominan "soportes". Las suturas B-Lynch se utilizan sobre todo para tratar la atonía uterina. ~ Lo tomaron en el examen ~ Conarem 2021
 == Las cuatro T | ["bars",[["Tono",70,"70 %"],["Trauma",19,"desgarros"],["Tejido",10,"restos"],["Trombina",3,"coagulación"]]]
 Siete de cada diez son porque el útero no se contrae. ~ Tono: 70 %
 Útero duro y sigue sangrando: buscá un desgarro. ~ Útero firme + sangrado: trauma
@@ -232,24 +202,23 @@ Diez unidades de oxitocina apenas sale el bebé, a todas. ~ Oxitocina 10 UI ~ Co
 Si oxitocina y ergometrina fallan: misoprostol ochocientos sublingual. ~ Misoprostol 800 µg SL ~ Conarem 2024 y 2026
 Tranexámico antes de las tres horas. Después no sirve. ~ Tranexámico: <3 h
 B Lynch son tirantes que aprietan el útero. ~ B-Lynch: sutura de compresión ~ Conarem 2021
-== Caso | ["caso",["🎾","Tiran del cordón y aparece una masa roja en la vagina. No se palpa el fondo del útero. Shock que no coincide con la sangre perdida.","¿Qué es?"]]
-No se palpa el fondo: el útero se dio vuelta. ~ Inversión uterina
-No saques la placenta todavía: primero hay que volver a colocar el útero en su lugar. ~ No retirar la placenta
-Relajar el útero, empujarlo con el puño a su lugar, y recién ahí oxitocina. ~ Tocolítico → reponer → oxitocina
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2021.", "Las suturas compresivas en el útero para controlar la hemorragia por atonía puerperal intensa, que comprende la colocación de puntos de sutura con material reabsorbible, son conocidas como puntos de:"]]
+La respuesta es: B-Lynch. ~ B-Lynch ~ Conarem 2021
+El cursillo lo explica así. Debido a su aspecto, también se denominan "soportes". Las suturas B-Lynch se utilizan sobre todo para tratar la atonía uterina.
 
 # 🚨 | Código Rojo
-== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cuánto perdió", "Quién hace qué", "Primeros minutos", "Y 2 temas más", "Un caso para pensar"]]
-El Código Rojo es un protocolo para la hemorragia obstétrica. Como el tiempo es muy corto, cada persona del equipo ya sabe su tarea, y se cuentan los minutos. ~ Código Rojo: todos saben qué hacer y en qué orden
-Vemos cómo se calcula cuánta sangre perdió la mujer, qué hace cada uno, y qué se hace en los primeros minutos. Al final, la sepsis en la embarazada.
-== Entenderlo a fondo | ["steps", ["Se activa el código", "Cada uno a su tarea", "Dos vías y oxígeno", "Buscar la causa", "Sangre temprano"]]
-Las hemorragias se calculan mal: a ojo, siempre parece menos. Por eso se mira el estado de la paciente, no solo la sangre en las gasas. ~ A ojo se subestima
-El índice de shock ayuda mucho: es el pulso dividido la presión. Si da cerca de uno o más, está grave, aunque la presión parezca aceptable. ~ Índice de choque ≥0,9: alarma
-Uno manda y mira el reloj. Uno está con la paciente y le habla. Uno busca las vías y los remedios. Cuando todos hacen todo, nadie hace nada. ~ Roles definidos
-El traje aprieta las piernas y el abdomen, y manda esa sangre al corazón y al cerebro. Permite trasladarla viva. ~ Traje antichoque: puente para el traslado
+== De qué hablamos | ["steps", ["Entenderlo a fondo", "Cuánto perdió", "Quién hace qué", "Primeros minutos", "Y 2 temas más", "Una pregunta de examen"]]
+En la clase anterior vimos «Hemorragia posparto». Ahora pasamos a otro tema: Código Rojo. ~ Ginecología y Obstetricia, semana 19
+== Entenderlo a fondo | ["steps", ["Escala de alerta precoz obstétrica (EAPO)", "Instalar dos vías periféricas o accesos intravenosos (IV)", "Shock moderado", "Compresión abdominal de la aorta (CAA)"]]
+Escala de alerta precoz obstétrica (EAPO): debe ser utilizada en todas las pacientes como un instrumento de tamizaje y detección.
+El tiempo de control de la paciente debe ser cada 1 o 2 horas según los protocolos.
+Instalar dos vías periféricas o accesos intravenosos (IV): se prefieren dos accesos intravenosos (IV) periféricos para la administración de fármacos y fluidos, a menos que ya haya una vía venosa central.
+Shock moderado: PAS 70-90, pulso 101-120, palidez, frialdad, sudoración, agitada, pérdida de volumen de 26 a 35% o 1500 a 2000 mL. ~ Lo tomaron en el examen ~ Conarem 2021
+Compresión abdominal de la aorta (CAA): palpar la arteria femoral con cuatro dedos paralelos y justos por debajo del ligamento inguinal para comprobarla adecuación de la compresión.
+Si el pulso es palpable durante la compresión, la presión ejercida por el puño es insuficiente.
 == Cuánto perdió | ["scale",[["warn","Leve","1.000–1.500 ml: pulso 91–100"],["warn","Moderado","1.500–2.000: agitada, 101–120, PAS 70–79"],["bad","Grave","más de 2.000: letárgica, >120, PAS <70"]]]
 La gravedad se clasifica por el signo que esté peor, no por el promedio. ~ Manda el parámetro más alterado
 Agitada, pálida, sudorosa, ciento diez de pulso, setenta y cinco de sistólica: moderado. ~ Shock moderado ~ Conarem 2021
-El índice de shock es pulso dividido sistólica. Cero coma nueve o más, grave. ~ Índice de shock ≥0,9
 Primero actúa el simpático: cierra la piel para cuidar el cerebro. ~ Respuesta simpática ~ Conarem 2020
 == Quién hace qué | ["cards",[["👩‍⚕️","Coordinador: decide"],["1️⃣","Asistente 1: cabeza, aire, signos"],["2️⃣","Asistente 2: vías, sangre, fármacos"],["🏃","Circulante"]]]
 El asistente uno está en la cabecera: vía aérea y signos vitales. ~ Asistente 1: aire, signos, escala ~ Conarem 2024
@@ -266,8 +235,8 @@ Si le baja la presión, se vuelve a cerrar. ~ Cae la PAS 20 mmHg: volver a coloc
 == Sepsis | ["cards",[["≤100","sistólica"],["≥22","respiraciones"],["🧠","Confusa"],["≥65","meta de presión media"]]]
 Dos de tres: presión, respiración y conciencia. ~ qSOFA: PAS ≤100, FR ≥22, conciencia ~ Conarem 2026
 Noradrenalina para tener sesenta y cinco de media. ~ PAM ≥65 mmHg ~ Conarem 2025
-== Caso | ["caso",["🆘","Diez minutos después del parto: 1.800 ml, somnolienta, pulso 128, presión 72/40.","¿Leve, moderado o grave?"]]
-La cantidad dice moderado, pero el pulso y la conciencia dicen grave. ~ Vale el peor signo: grave
-Activá Código Rojo en voz alta, con hora. ~ Activar y anotar la hora
-Compresión de aorta, tranexámico, y sangre cero negativo sin cruzar. ~ O negativo sin cruzar en 15 min
+== Pregunta de examen | ["caso", ["📝", "Sobre la técnica de compresión abdominal de la aorta (CAA) en el choque hipovolémico,", "¿cómo debe verificarse que la presión ejercida es la adecuada?"]]
+La respuesta es: El pulso femoral no debe ser palpable durante la compresión. ~ El pulso femoral no debe ser palpable durante la compresión ~ Conarem 2026
+El cursillo lo explica así. Si el pulso es palpable durante la compresión, la presión ejercida por el puño es insuficiente.
 Con esto cerramos la semana diecinueve. ¡Salvaste vidas hoy, doc!
+
