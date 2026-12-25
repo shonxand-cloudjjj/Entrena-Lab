@@ -7,15 +7,15 @@ Vamos directo a lo que toman. ~ Medicina Interna: electrolitos, digestivo, híga
 Onda T picuda con Q R S ancho: calcio intravenoso primero. ~ Hiperpotasemia con ECG alterado: calcio IV ~ Conarem 2018 y 2020
 == Esófago y estómago | ["eso","aca"]
 Disfagia a sólidos y líquidos, regurgita y baja de peso: acalasia. ~ Acalasia ~ Conarem 2018
-Helicobacter: úlcera, linfoma MALT y cáncer. ~ H. pylori: linfoma MALT ~ Conarem 2019
+El Helicobacter puede causar úlcera, linfoma MALT y cáncer de estómago. ~ H. pylori: linfoma MALT ~ Conarem 2019
 == Intestino | ["gut","cu"]
-Colitis ulcerosa: continua, desde el recto. ~ Continua, sin mucosa sana en medio ~ Conarem 2025
-Con displasia grave: colectomía. ~ Displasia grave: colectomía ~ Conarem 2022 y FCM-UNA 2023
+La colitis ulcerosa empieza en el recto y sube de forma continua, sin dejar partes sanas. ~ Continua, sin mucosa sana en medio ~ Conarem 2025
+Si la biopsia muestra displasia grave, se saca el colon. ~ Displasia grave: colectomía ~ Conarem 2022 y FCM-UNA 2023
 == Cirrosis | ["liver","cirr"]
 Más de doscientos cincuenta neutrófilos en la ascitis: peritonitis bacteriana espontánea. ~ PBE: >250 PMN ~ Conarem 2019 y 2025
 Confuso y con temblor de manos: lactulosa y rifaximina. ~ Encefalopatía: lactulosa + rifaximina ~ Conarem 2025 y Sub 2026
 == Páncreas | ["cards",[["🧪","Lipasa: la más específica"],["×3","veces el límite"],["🪨","Causa n.º 1: cálculos"]]]
-Para pancreatitis aguda, la lipasa. ~ Lipasa >3 veces: la más específica ~ Conarem 2026
+Para diagnosticar una pancreatitis aguda, la mejor enzima es la lipasa. ~ Lipasa >3 veces: la más específica ~ Conarem 2026
 == ¡Listo! | ["cards",[["🫀","12 clases cortas"],["🐾","Un tema a la vez"]]]
 Ese fue el resumen. Elegí la clase que más te cueste y la vemos despacio.
 
@@ -25,7 +25,7 @@ Hay dos cosas que se confunden: cuánto líquido tiene el paciente, y qué tan c
 Por eso, primero se examina si le falta volumen, y después se mira el número. Vemos ese orden, y cómo se corrige.
 == ¿Le falta volumen? | ["cards",[["🧍","Taquicardia y presión baja al pararse"],["⬇️","Yugulares planas"],["<25","cloro en orina"]]]
 Al pararse se marea y se acelera: le falta volumen. ~ Hipovolemia: signos ortostáticos
-Se repone con salino isotónico. ~ Salino 0,9 %
+Si le falta volumen, se repone con solución salina isotónica. ~ Salino 0,9 %
 == Sodio bajo | ["scale",[["warn","Hipovolémica","vómito, diarrea, tiazidas: salino"],["warn","Euvolémica","SIADH, hipotiroidismo"],["warn","Hipervolémica","corazón, cirrosis, nefrótico"]]]
 Primero mirá el volumen. Seco, normal o hinchado. ~ Clasificar por volumen
 Con volumen normal, la causa más común es el S I A D H. ~ Euvolémica: SIADH ~ Conarem 2019
@@ -38,7 +38,7 @@ No más de ocho a diez por día. ~ Máximo 8–10 mEq/l en 24 h
 Y se suspenden los dos: la tiazida y el antidepresivo bajan el sodio. ~ Suspender tiazida e ISRS
 Si convulsionara, cien mililitros de salino al tres por ciento, aunque fuera crónica. ~ Convulsión: 100 ml de salino 3 %
 == Tres preguntas | ["steps",["¿Osmolaridad baja? Si es alta: glucosa","¿Orina diluida? <100: toma demasiada agua","¿Sodio en orina? <20: seco · >30: SIADH o diuréticos"]]
-Con eso resolvés casi cualquier hiponatremia. ~ Osmolaridad → orina → Na urinario
+Con esas tres preguntas resolvés casi cualquier caso de sodio bajo. ~ Osmolaridad → orina → Na urinario
 Con glucosa muy alta el sodio parece bajo: corregí uno coma seis por cada cien. ~ Glucosa: +1,6 a 2,4 por cada 100 mg/dl
 Y siempre pedí T S H y cortisol antes de decir S I A D H. ~ SIADH: descartar tiroides y suprarrenal
 
@@ -55,7 +55,7 @@ Gluconato de calcio, pasando en diez minutos. ~ Gluconato de calcio en 10 min ~ 
 Lo más eficaz para sacarlo es la hemodiálisis. ~ Más eficaz: hemodiálisis
 == Bajo | ["ecg","lok"]
 Diarrea o diuréticos. T plana, S T bajo y onda U. ~ T plana, ST bajo, onda U
-Si no corrige, falta magnesio. ~ No responde: corregir magnesio
+Si le das potasio y no sube, medí el magnesio, porque seguramente también falta. ~ No responde: corregir magnesio
 Y aumenta la toxicidad de la digoxina. ~ Predispone a toxicidad por digoxina
 == Caso | ["caso",["💓","Hombre con diálisis que faltó dos sesiones. Débil. Potasio 7,9, QRS ancho, sin onda P.","¿Orden?"]]
 El electro manda. Gluconato de calcio, ahora. ~ 1.º calcio: actúa en minutos
@@ -101,10 +101,10 @@ Gap normal: diarrea o acidosis tubular. Esa sí lleva bicarbonato. ~ Gap normal:
 Internado por insuficiencia cardíaca y con alcalosis: son los diuréticos. ~ Alcalosis metabólica: diuréticos ~ Conarem 2025
 == Respiratorias | ["scale",[["bad","Acidosis","respira poco: opiáceos, EPOC"],["warn","Alcalosis","respira mucho: ansiedad, salicilatos, sepsis"]]]
 En el paciente crítico, lo más frecuente es la alcalosis respiratoria. ~ Crítico: alcalosis respiratoria
-Fármaco clásico: los salicilatos. ~ Fármaco: salicilatos
+El remedio clásico que causa esta alteración son los salicilatos, como la aspirina. ~ Fármaco: salicilatos
 == Caso | ["caso",["🧪","Joven con vómitos. pH 7,18, HCO₃ 9, PaCO₂ 22, Na 132, Cl 92, glucosa 480.","¿Qué tiene?"]]
 Anión gap: ciento treinta y dos menos noventa y dos menos nueve. Treinta y uno. ~ Gap 31: alto
-Con esa glucosa, cetoacidosis diabética. ~ Cetoacidosis diabética
+Con esa glucosa tan alta, la causa es una cetoacidosis diabética. ~ Cetoacidosis diabética
 Winter: veintiuno y medio. Tiene veintidós: compensa bien. ~ Esperado 21,5: compensación correcta
 Salino, insulina, y potasio en cuanto baje de cinco. ~ Salino → insulina → potasio
 Antes de la insulina, mirá el potasio. Si es menor a tres coma tres, primero reponé. ~ K <3,3: reponer antes de la insulina
@@ -128,17 +128,17 @@ Se confirma con manometría. Se trata con dilatación o miotomía de Heller. ~ M
 El reflujo cambia el epitelio: Barrett. De ahí, adenocarcinoma. ~ Barrett → adenocarcinoma
 Con displasia de alto grado, tratamiento endoscópico: ablación o resección de la mucosa. ~ Displasia alto grado: ablación endoscópica ~ Conarem Sub 2026
 == Los demás | ["cards",[["🟢","Benigno más frecuente: leiomioma"],["👶","Congénito: atresia"],["🤮","Mallory-Weiss: vómito y sangre"],["🌀","Sacacorchos: espasmo"]]]
-Tumor benigno: leiomioma. ~ Benigno más frecuente: leiomioma ~ Conarem 2022
-Anomalía congénita: atresia esofágica. ~ Congénita más común: atresia ~ FCM-UNA 2024 y Conarem Sub 2024
+El tumor benigno más frecuente del esófago es el leiomioma. ~ Benigno más frecuente: leiomioma ~ Conarem 2022
+La malformación de nacimiento más común del esófago es la atresia. ~ Congénita más común: atresia ~ FCM-UNA 2024 y Conarem Sub 2024
 Dolor al tragar con sida: Candida, herpes o C M V. ~ Odinofagia + CD4 <100: infecciosa
 == Caso | ["caso",["🍖","Hombre de 62 años, reflujo de años. Hace 3 meses no pasa la carne, ahora ni el puré. Bajó 9 kilos.","¿Primer estudio?"]]
 Progresiva, a sólidos, con pérdida de peso: cáncer hasta demostrar lo contrario. ~ Disfagia progresiva + baja de peso: endoscopia
-Endoscopia con biopsia. ~ Endoscopia con biopsia
+El primer paso es una endoscopia, y tomar una biopsia. ~ Endoscopia con biopsia
 Con reflujo, adenocarcinoma del tercio inferior. Con tabaco y alcohol, epidermoide del medio. ~ Reflujo: adenocarcinoma distal · Tabaco: epidermoide
-Después, tomografía y ecoendoscopia para estadificar. ~ Estadificar: TC, PET, ecoendoscopia
+Una vez confirmado, la tomografía y la ecoendoscopia dicen hasta dónde llegó. ~ Estadificar: TC, PET, ecoendoscopia
 == Reflujo: cuándo mirar | ["scale",[["ok","Típico y joven","protector 8 semanas, sin endoscopia"],["bad","Alarma","disfagia, sangrado, anemia, baja de peso"],["warn","Varón >50, años de reflujo","buscar Barrett"]]]
-Pirosis típica: tratá directo. ~ Prueba con IBP
-Con alarma, endoscopia primero. ~ Alarma: endoscopia
+Si la acidez es típica y no hay alarmas, se trata directamente, sin estudios. ~ Prueba con IBP
+Si hay signos de alarma, primero se hace una endoscopia. ~ Alarma: endoscopia
 Mallory Weiss es un rasguño. Boerhaave es que se rompió todo: dolor y aire en el cuello. ~ Boerhaave: rotura completa, enfisema subcutáneo
 
 # 🔥 | Úlcera y Helicobacter
@@ -147,8 +147,8 @@ Una úlcera es una herida en la pared del estómago o del duodeno. Aparece cuand
 Vemos cómo se diferencian, cómo se elimina la bacteria, y qué hacer cuando la úlcera sangra o se perfora.
 == Duodenal o gástrica | ["scale",[["ok","Duodenal","duele en ayunas y de noche, calma al comer"],["bad","Gástrica","duele al comer; biopsia siempre"]]]
 La duodenal te despierta de noche y mejora comiendo. ~ Duodenal: 90 min–3 h después de comer, nocturna
-La gástrica puede ser cáncer: biopsia. ~ Gástrica: biopsiar
-La causa: Helicobacter o antiinflamatorios. ~ Úlcera duodenal: H. pylori ~ Conarem Sub 2025
+La úlcera del estómago siempre se biopsia, porque puede ser un cáncer. ~ Gástrica: biopsiar
+Las dos causas principales son el Helicobacter y los antiinflamatorios. ~ Úlcera duodenal: H. pylori ~ Conarem Sub 2025
 == Helicobacter | ["cards",[["💨","Urea en aliento: control"],["💩","Antígeno en heces: control"],["🧫","Cultivo: lento y caro"],["🩸","Serología: no sirve de control"]]]
 También causa linfoma MALT, que se cura con antibiótico. ~ Linfoma MALT ~ Conarem 2019
 El cultivo es lento, costoso y depende de la experiencia. ~ Cultivo ~ Conarem 2023
@@ -157,7 +157,7 @@ Para ver si se fue: aliento o heces, cuatro semanas después. ~ Erradicación: u
 Usados mucho tiempo, más neumonía de la comunidad. ~ IBP prolongado: neumonía extrahospitalaria ~ Conarem 2020
 En el examen, el más potente fue dexlansoprazol. ~ Más potente: dexlansoprazol ~ Conarem 2021
 == Úlceras raras | ["scale",[["bad","Zollinger-Ellison","gastrinoma, MEN 1"],["warn","Gastritis A","autoinmune, cuerpo, anemia perniciosa"],["warn","Gastritis B","H. pylori, antro"]]]
-Muchas úlceras que no curan: gastrinoma. ~ Zollinger-Ellison: gastrinoma ~ Conarem Sub 2024
+Si tiene muchas úlceras y no se curan, pensá en un gastrinoma, que es un tumor que produce gastrina. ~ Zollinger-Ellison: gastrinoma ~ Conarem Sub 2024
 == Caso | ["caso",["🩸","Hombre de 58 años con ibuprofeno diario. Vómito con sangre, presión 90/60, FC 115.","¿Qué va primero?"]]
 Primero, volumen y sangre. No la endoscopia. ~ 1.º estabilizar
 Protector en vena, y endoscopia en las primeras veinticuatro horas. ~ IBP IV + endoscopia <24 h
@@ -183,7 +183,7 @@ Whipple: diarrea, dolor articular y macrófagos P A S positivos. ~ Whipple: PAS 
 == Dónde se absorbe | ["scale",[["ok","Duodeno","hierro, calcio, folato"],["ok","Yeyuno","azúcares, proteínas, grasas"],["ok","Íleon terminal","B12 y sales biliares"]]]
 Según qué falta, sabés dónde está el problema. ~ Déficit → localización
 Falta B doce: íleon terminal, estómago o bacterias. ~ B12: íleon, gástrica atrófica, bacterias
-Falta hierro: duodeno, o sea celíaca. ~ Hierro: duodeno, celíaca
+El hierro se absorbe en el duodeno. Si falta sin otra explicación, pensá en celíaca. ~ Hierro: duodeno, celíaca
 == Caso | ["caso",["🥖","Mujer de 34 años con anemia ferropénica que no mejora con hierro. Sin diarrea. Osteopenia y dos abortos.","¿Qué buscás?"]]
 Celíaca sin diarrea. En el adulto es de lo más común. ~ Adulto: a menudo sin diarrea
 Anti transglutaminasa, y biopsia del duodeno comiendo gluten. ~ Anti-tTG + biopsia sin dejar el gluten
@@ -200,10 +200,10 @@ En la biopsia, neutrófilos, linfocitos y macrófagos. ~ Infiltrado mixto; absce
 Grave es más de seis deposiciones por día. ~ Grave: >6 deposiciones ~ Conarem Sub 2024
 == Crohn | ["gut","crohn"]
 De la boca al ano, salteado, y de todo el espesor. El recto suele estar sano. ~ Segmentaria, transmural; respeta el recto ~ Conarem Sub 2024
-Úlceras, empedrado, granulomas y fístulas. ~ Empedrado, granulomas, fístulas
+Son típicas las úlceras profundas, el aspecto de empedrado, los granulomas y las fístulas. ~ Empedrado, granulomas, fístulas
 Con fístula perianal: anti T N F, como infliximab. ~ Fistulizante grave: anti-TNF ~ Conarem Sub 2026
 == Fuera del intestino | ["cards",[["🦵","Eritema nodoso"],["🦴","Artritis"],["👁️","Uveítis"],["🫀","Colangitis esclerosante"],["🩸","Trombosis"]]]
-Piel, articulaciones, ojos e hígado. ~ Extraintestinales: la epilepsia no ~ FCM-UNA 2021
+Estas enfermedades también pueden afectar la piel, las articulaciones, los ojos y el hígado. ~ Extraintestinales: la epilepsia no ~ FCM-UNA 2021
 == Cáncer | ["steps",["Colitis de 8–10 años","Colonoscopia con biopsias","Displasia grave: colectomía"]]
 Diez años de colitis y displasia grave: colectomía. ~ Colectomía electiva ~ Conarem 2022 y FCM-UNA 2023
 == Intestino irritable | ["scale",[["ok","Irritable","mejora al defecar, sin alarma"],["bad","Alarma","sangre, baja de peso, de noche"]]]
@@ -212,7 +212,7 @@ La calprotectina lo separa de la enfermedad inflamatoria. ~ Calprotectina normal
 == Caso | ["caso",["🌡️","Mujer de 26 años con colitis ulcerosa. 12 deposiciones con sangre, fiebre, FC 125, abdomen distendido. Placa: colon transverso de 8 cm.","¿Qué es?"]]
 Más de seis centímetros y toxicidad: megacolon tóxico. ~ Colon >6 cm + toxicidad
 Ayuno, corticoide en vena, antibiótico, y al cirujano desde ya. ~ Corticoide IV + antibiótico + cirujano
-Nada de opiáceos, antidiarreicos ni colonoscopia. ~ Prohibido: opiáceos, loperamida, colonoscopia
+Están prohibidos los opiáceos, los antidiarreicos y la colonoscopia, porque pueden perforar el colon. ~ Prohibido: opiáceos, loperamida, colonoscopia
 Si en dos o tres días no mejora, colectomía. ~ Sin respuesta en 48–72 h: colectomía
 == El cigarrillo y otras diferencias | ["scale",[["warn","Colitis ulcerosa","fumar la protege; p-ANCA; se cura operando"],["warn","Crohn","fumar la empeora; ASCA; operar no cura"]]]
 La colitis se cura si sacás el colon. El Crohn vuelve en otra parte. ~ CU: colectomía cura · Crohn: recurre
@@ -230,9 +230,9 @@ Todas son A R N, menos la B. ~ Solo la B es ADN
 == Leer la B | ["scale",[["bad","HBsAg +","tiene el virus"],["warn","Anti-HBc IgM +","es aguda"],["bad","HBeAg +","se replica, contagia mucho"],["ok","Anti-HBs solo","vacunado"],["ok","Anti-HBs + anti-HBc","la tuvo y curó"]]]
 Antígeno de superficie: está infectado. La I g M del core dice que es reciente. ~ HBsAg: infección · IgM core: aguda
 El antígeno e significa que se está replicando. ~ HBeAg: replicación activa ~ Conarem 2011
-Solo anti superficie: vacunado. ~ Vacuna: solo anti-HBs
+Si solo tiene el anticuerpo contra la superficie, es porque está vacunado. ~ Vacuna: solo anti-HBs
 == B y C crónicas | ["scale",[["bad","B adquirida al nacer","90 % se hace crónica"],["ok","B en el adulto","95 % se cura"],["warn","C","mejor pronóstico: la histología"]]]
-La B se trata con tenofovir. ~ Hepatitis B crónica: tenofovir ~ Conarem Sub 2025
+La hepatitis B crónica se trata con tenofovir. ~ Hepatitis B crónica: tenofovir ~ Conarem Sub 2025
 En la C, lo que mejor indica la gravedad es la biopsia. ~ Hepatitis C: histología ~ Conarem 2022
 El cursillo dice interferón con ribavirina para la C. Hoy se usan antivirales directos, que curan más del noventa y cinco por ciento. ~ 📝 Nota: hoy, antivirales de acción directa; interferón ya no es la base
 == Caso | ["caso",["🧪","HBsAg positivo, anti-HBc total positivo, IgM negativo, HBeAg negativo, anti-HBe positivo, ADN bajo, transaminasas normales.","¿Qué le decís?"]]
@@ -242,7 +242,7 @@ No necesita tratamiento hoy, pero sí control cada seis meses y ecografía segú
 Vacunar a la familia y a la pareja. ~ Vacunar convivientes
 == La ventana | ["cards",[["HBsAg −","ya se fue"],["Anti-HBs −","todavía no llegó"],["IgM anti-HBc +","lo único que avisa"]]]
 Hay unas semanas en que parece todo negativo. Solo la I g M del core lo delata. ~ Período de ventana: IgM anti-HBc
-Por eso siempre se pide junto. ~ Pedir HBsAg + IgM anti-HBc
+Por eso siempre se pide junto con el antígeno de superficie, para no perderse ese período. ~ Pedir HBsAg + IgM anti-HBc
 == Me pinché | ["steps",["Lavar con agua y jabón","¿La fuente tiene B, C o VIH?","B: vacuna ± inmunoglobulina en 24 h","VIH: profilaxis antes de 72 h","C: controlar, no hay profilaxis"]]
 Riesgo por pinchazo: B treinta por ciento, C tres, V I H cero coma tres. ~ B 30 % · C 3 % · VIH 0,3 %
 Si estás vacunado y con anticuerpos, la B no te preocupa. ~ Anti-HBs ≥10: protegido
@@ -253,15 +253,15 @@ En la embarazada, la E es la más peligrosa. ~ Hepatitis E: grave en el embarazo
 No toda hepatitis es por un virus. El hígado también se daña por remedios, por las propias defensas, o por metales que se acumulan. ~ Hígado dañado sin virus
 El remedio más importante es el paracetamol, porque tiene antídoto. Al final vemos el síndrome de Gilbert, que pone amarillo al paciente pero no es una enfermedad.
 == Dos formas de dañar | ["scale",[["bad","Directa","depende de la dosis: paracetamol, tetracloruro"],["warn","Idiosincrásica","impredecible: amoxicilina-clavulánico"]]]
-Tóxico directo clásico: tetracloruro de carbono. ~ Directo: tetracloruro de carbono ~ Conarem 2023
-Si aparece ictericia, es grave. ~ Ictericia: hepatotoxicidad grave ~ Conarem 2021
-Lo primero es suspender el fármaco. ~ Suspender el fármaco ~ Conarem Sub 2026
+El ejemplo clásico de tóxico directo del hígado es el tetracloruro de carbono. ~ Directo: tetracloruro de carbono ~ Conarem 2023
+Si el paciente se pone amarillo, el daño del remedio es grave. ~ Ictericia: hepatotoxicidad grave ~ Conarem 2021
+Lo primero, siempre, es suspender el remedio sospechoso. ~ Suspender el fármaco ~ Conarem Sub 2026
 == Paracetamol | ["cards",[["25 g","puede matar"],["2 g","límite en alcohólicos"],["💉","N-acetilcisteína"]]]
 Es la primera causa de falla hepática aguda. Antídoto: acetilcisteína. ~ Antídoto: N-acetilcisteína
 == Autoinmune y Gilbert | ["scale",[["warn","Autoinmune","mujer, ANA, IgG alta: corticoides"],["ok","Gilbert","bilirrubina indirecta <3, con ayuno o estrés"],["bad","Budd-Chiari","trombosis de venas suprahepáticas"]]]
 Autoinmune tipo uno: mujer con anticuerpos antinucleares. ~ Autoinmune tipo 1: mujeres ~ Conarem Sub 2024
 Gilbert: se pone amarillo en ayunas. El fenobarbital lo normaliza. ~ Gilbert: fenobarbital normaliza ~ Conarem 2018
-Budd Chiari es de los vasos. ~ Vascular: Budd-Chiari ~ Conarem 2023
+El síndrome de Budd Chiari no es una hepatitis: es la obstrucción de las venas del hígado. ~ Vascular: Budd-Chiari ~ Conarem 2023
 == Caso | ["caso",["💊","Chica de 19 años, tomó 40 comprimidos de paracetamol hace 6 horas. Está bien, solo náuseas.","¿La mandás a casa?"]]
 Nunca. El primer día parecen estar bien. El hígado se rompe al segundo o tercero. ~ Primeras 24 h: casi asintomática
 Medir el nivel a partir de las cuatro horas y mirar el nomograma. ~ Nivel ≥4 h: Rumack-Matthew
@@ -282,19 +282,19 @@ Esa sangre trabada sube la presión en la vena porta, y de ahí salen todas las 
 == Alcohol | ["steps",["Hígado graso: >90 %","Hepatitis alcohólica","Cirrosis"]]
 La A S T es más alta que la A L T, y no pasa de cuatrocientos. ~ AST/ALT >1, <400
 Grave: prednisolona, cuarenta miligramos por día, cuatro semanas. ~ Hepatitis grave: 40 mg/día, 4 semanas ~ Conarem Sub 2023
-La pentoxifilina también la tomaron. ~ Pentoxifilina ~ Conarem 2020
+Otra opción que preguntaron para la hepatitis alcohólica es la pentoxifilina. ~ Pentoxifilina ~ Conarem 2020
 == Hipertensión portal | ["liver","cirr"]
 El hígado duro traba la sangre: várices, ascitis y bazo grande. ~ Gradiente >5 mmHg
 Child B es de siete a nueve puntos. ~ Child-Pugh B: 7–9 ~ Conarem Sub 2023
 == Várices | ["scale",[["ok","Prevenir","propranolol o nadolol, o ligadura"],["bad","Sangra","terlipresina u octreótido + ceftriaxona + ligadura"]]]
-Para prevenir: betabloqueante no selectivo. ~ Prevención: betabloqueante no selectivo ~ Conarem Sub 2025
-Si sangra: vasoconstrictor más antibiótico. ~ Sangrado: terlipresina + ceftriaxona ~ Conarem Sub 2026
+Para prevenir que sangren, se da un betabloqueante no selectivo, como el propranolol. ~ Prevención: betabloqueante no selectivo ~ Conarem Sub 2025
+Si ya está sangrando, se da un remedio que cierra los vasos, más un antibiótico. ~ Sangrado: terlipresina + ceftriaxona ~ Conarem Sub 2026
 == Ascitis infectada | ["cards",[[">250","neutrófilos"],["💉","Cefotaxima"],["🛡️","Profilaxis si sangró"]]]
 Ascitis con fiebre: punzá. Más de doscientos cincuenta neutrófilos, peritonitis espontánea. ~ PBE: >250 PMN/µl ~ Conarem 2019 y 2025
 Si sangró por várices, antibiótico para prevenirla. ~ Hemorragia: profilaxis antibiótica ~ Conarem 2019
 == Encefalopatía | ["cards",[["🖐️","Asterixis"],["🌙","Duerme de día"],["🥤","Lactulosa"],["💊","Rifaximina"]]]
 Confuso, con aleteo de manos y amonio alto. ~ Amonio + neurotoxinas ~ Conarem Sub 2026
-Lactulosa más rifaximina. ~ Lactulosa + rifaximina ~ Conarem 2025
+Se trata con lactulosa, que elimina el amonio, y se le suma rifaximina. ~ Lactulosa + rifaximina ~ Conarem 2025
 El antibiótico con menos efectos es la rifaximina. ~ Rifaximina ~ Conarem Sub 2024
 == Las biliares | ["scale",[["warn","Biliar primaria","mujer, prurito, antimitocondriales: ursodesoxicólico"],["warn","Esclerosante primaria","con colitis ulcerosa: trasplante"]]]
 Mujer con picazón y antimitocondriales: biliar primaria. ~ AMA 90 %: biliar primaria
@@ -310,7 +310,7 @@ Con peritonitis espontánea, también albúmina: protege el riñón. ~ PBE: cefo
 Tratamiento de la ascitis: menos sal, espironolactona y furosemida. ~ Espironolactona 100 : furosemida 40
 == Child, para acordarse | ["cards",[["🟡","Bilirrubina"],["🥚","Albúmina"],["🩸","INR"],["💧","Ascitis"],["🧠","Encefalopatía"]]]
 Cinco datos, de uno a tres puntos. ~ A: 5–6 · B: 7–9 · C: 10–15
-B es de siete a nueve. ~ Child B: 7–9 ~ Conarem Sub 2023
+El Child B va de siete a nueve puntos. ~ Child B: 7–9 ~ Conarem Sub 2023
 Qué dispara la encefalopatía: sangrado, infección, constipación, sedantes o potasio bajo. ~ Buscar siempre el desencadenante
 
 # 🔥 | Pancreatitis
@@ -324,14 +324,14 @@ Sin antibiótico preventivo. Nutrición por boca o sonda, temprano. ~ Enteral pr
 == Crónica | ["cards",[["🍺","Adulto: alcohol"],["🧒","Niño: fibrosis quística"],["⚪","Calcificaciones: patognomónico"],["🧪","Secretina: la prueba"]]]
 Dolor, grasa en las heces, baja de peso y diabetes. ~ Dolor, esteatorrea, diabetes
 La prueba más sensible y específica es la estimulación con secretina. ~ Estimulación con secretina ~ Conarem 2021
-Se tratan con enzimas pancreáticas. ~ Enzimas pancreáticas
+En la forma crónica, se le dan las enzimas que el páncreas ya no fabrica. ~ Enzimas pancreáticas
 == Caso | ["caso",["🔥","Mujer de 45 años con cálculos. Dolor en cinturón, lipasa 2.400, fiebre de 39, bilirrubina 6, colédoco dilatado.","¿CPRE?"]]
 Sí. Pancreatitis con colangitis: hay que destapar en menos de veinticuatro horas. ~ Colangitis: CPRE <24 h
 Si no hay colangitis ni obstrucción, la C P R E no va de entrada. ~ Sin colangitis: no CPRE urgente
 Y la vesícula se saca en la misma internación, para que no se repita. ~ Leve biliar: colecistectomía en la misma internación
 == Los primeros dos días | ["steps",["Ringer lactato, según respuesta","Analgesia, opiáceos si hace falta","Comer apenas tolere","TC recién a las 72 h si no mejora"]]
 El líquido temprano es lo que más ayuda. Pero sin ahogarlo. ~ Hidratación temprana y moderada
-Que coma pronto protege el intestino. ~ Alimentación precoz
+Empezar a comer pronto protege al intestino y baja el riesgo de infección. ~ Alimentación precoz
 La tomografía del primer día todavía no muestra la necrosis. ~ Necrosis: visible después de 72 h
 Buscá cálculos con ecografía, y mirá triglicéridos y calcio. ~ Eco + triglicéridos + calcio
 == Gravedad y colecciones | ["scale",[["warn","Antes de 4 semanas","líquido o necrosis sin pared"],["warn","Después de 4 semanas","pseudoquiste o necrosis encapsulada"],["bad","Gas adentro","necrosis infectada: antibiótico y drenar"]]]

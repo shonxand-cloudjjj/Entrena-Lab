@@ -10,9 +10,9 @@ La trombólisis es para el inestable, el que está hipotenso. ~ Trombólisis: so
 En el E P O C, el cociente después del broncodilatador es menor a cero coma siete. ~ FEV1/FVC <0,70 posbroncodilatador ~ FCM-UNA 2026
 El oxígeno es el único tratamiento farmacológico que baja la mortalidad sin discusión. ~ Oxígeno: baja la mortalidad ~ Conarem Sub 2023
 == Trabajo e intersticio | ["cards",[["⛏️","Cantera: silicosis"],["🏗️","Asbesto: mesotelioma"],["🐝","Panal de abeja: fibrosis idiopática"]]]
-Trabaja en una cantera: silicosis. ~ Cantera: silicosis ~ Conarem 2023
+Si el paciente trabajó en una cantera, pensá en silicosis. ~ Cantera: silicosis ~ Conarem 2023
 Mesotelioma y placas en la pleura: asbesto. ~ Mesotelioma, placas pleurales: asbesto ~ Conarem 2019
-Panal de abeja: fibrosis pulmonar idiopática. ~ Panal de abeja: FPI ~ Conarem 2025
+Si la tomografía muestra un pulmón en panal de abeja, es fibrosis pulmonar idiopática. ~ Panal de abeja: FPI ~ Conarem 2025
 == Pleura | ["chest","derrame"]
 Es exudado si cumple un solo criterio de Light. Por ejemplo, proteínas sobre cero coma cinco. ~ Exudado: proteínas pleura/suero >0,5 ~ FCM-UNA 2026
 La causa más común de trasudado es la insuficiencia cardíaca izquierda. ~ Trasudado: insuficiencia cardíaca izquierda ~ FCM-UNA 2026
@@ -85,7 +85,7 @@ Obstructivos: E P O C, asma, bronquiectasias y bronquiolitis. ~ EPOC, asma, bron
 En el enfisema, el pulmón perdió su elástico: queda inflado. ~ Enfisema: capacidad pulmonar total alta
 == Restrictivos | ["scale",[["warn","Parénquima","fibrosis, asbestosis, sarcoidosis"],["warn","Músculo","ELA, Guillain-Barré, miastenia"],["warn","Pared o pleura","cifoescoliosis, espondilitis, derrame"]]]
 Tres motivos para no llenarse: pulmón duro, músculo débil o caja que no se mueve. ~ Parénquima, neuromuscular o pared
-La sarcoidosis es del parénquima. ~ Sarcoidosis: restrictiva parenquimatosa ~ Conarem 2024
+La sarcoidosis también es restrictiva, porque daña el propio tejido del pulmón. ~ Sarcoidosis: restrictiva parenquimatosa ~ Conarem 2024
 La difusión de monóxido de carbono te ayuda: si está baja, el problema es el parénquima. ~ DLCO baja: parénquima
 La obstrucción grave junta dióxido de carbono: hipercapnia. ~ Obstrucción grave: hipercapnia ~ FCM-UNA 2023
 == Leer una espirometría | ["steps",["Mirá FEV1/FVC","Bajo: obstructivo","Normal o alto con FVC baja: sospechar restrictivo","Confirmar con capacidad pulmonar total","DLCO: ¿es el pulmón o la caja?"]]
@@ -128,7 +128,7 @@ En el lavado hay más de veinticinco por ciento de eosinófilos, pero en sangre 
 Responde muy bien a corticoides y no vuelve. ~ Corticoides: sin recaídas
 == Eosinófila crónica | ["cards",[["♀","Mujer de 45, con asma"],["📷","Negativo del edema pulmonar"],["🔁","Recae más de la mitad"]]]
 La placa es el negativo del edema: lo blanco está en la periferia. ~ «Negativo del edema pulmonar»
-También responde a corticoides, pero recae. ~ Recae >50 %
+También mejora con corticoides, pero más de la mitad de los pacientes recae al suspenderlos. ~ Recae >50 %
 == Las sistémicas | ["scale",[["bad","Poliangeítis eosinófila","asma + neuropatía + senos paranasales; ANCA en 66 %"],["bad","Hipereosinófilo",">1.500, daño de órganos, ANCA negativo"],["warn","Aspergilosis alérgica","asma + IgE alta + bronquiectasia central"]]]
 La granulomatosis eosinófila con poliangeítis es el antiguo Churg Strauss: asma de adulto, eosinofilia y mononeuritis. ~ Es un trastorno eosinofílico primario ~ Conarem Sub 2025
 El síndrome hipereosinófilo es más de varones, y daña el corazón. ~ Hipereosinófilo: más en varones ~ Conarem Sub 2024
@@ -137,7 +137,7 @@ Infiltrados que van y vienen, con eosinofilia, porque una larva pasa por el pulm
 La Fasciola no lo causa. Esa era la trampa. ~ Fasciola: no ~ FCM-UNA 2023
 == Caso | ["caso",["🌾","Granjero de 45 años. Cada vez que mueve heno, a la noche tiene fiebre, tos y disnea. El domingo está bien.","¿Qué es?"]]
 La pista es el reloj: aparece a las horas, y mejora cuando se aleja.
-Neumonitis por hipersensibilidad: pulmón de granjero. ~ Pulmón de granjero: actinomicetos, Aspergillus
+Es una neumonitis por hipersensibilidad, la que se conoce como pulmón de granjero. ~ Pulmón de granjero: actinomicetos, Aspergillus
 No es alergia inmediata, por eso no hay eosinófilos. En el lavado hay linfocitos. ~ Linfocitos, no eosinófilos
 == No los confundas | ["scale",[["ok","Aguda","varón joven, no recae, sangre puede ser normal"],["warn","Crónica","mujer con asma, periférica, recae"],["bad","Churg-Strauss","asma + nervio + riñón, ANCA"],["bad","Hipereosinófilo","corazón, sin asma ni ANCA"]]]
 Si solo está el pulmón: aguda o crónica. Si hay otros órganos, mirá el asma. ~ Solo pulmón: neumonía eosinófila
@@ -157,7 +157,7 @@ La aguda se ve como pavimento loco en la tomografía. ~ TACAR: pavimento loco ~ 
 Y tiene más riesgo de tuberculosis. Buscala. ~ Más riesgo de tuberculosis
 == Las otras | ["scale",[["warn","Carbón","con artritis reumatoide: Caplan"],["warn","Berilio","igual a la sarcoidosis; prueba de linfocitos"]]]
 Neumoconiosis del carbón más artritis reumatoide es síndrome de Caplan. ~ Carbón + artritis reumatoide: Caplan
-El berilio imita a la sarcoidosis. ~ Berilio: imita a la sarcoidosis
+El berilio da un cuadro que imita a la sarcoidosis, así que preguntá por el trabajo. ~ Berilio: imita a la sarcoidosis
 == Caso | ["caso",["⛏️","Trabajó 20 años en una cantera. Nódulos en lóbulos superiores y ganglios con calcio en cáscara de huevo. Ahora tiene fiebre y baja de peso.","¿Qué buscás?"]]
 Cantera y nódulos arriba: ya sabés que es silicosis.
 Pero la fiebre y la baja de peso no son de la silicosis. Buscá tuberculosis. ~ Silicosis + fiebre: tuberculosis
@@ -227,7 +227,7 @@ Disnea que avanza y tos seca. El estudio clave es la tomografía de alta resoluc
 == Fibrosis idiopática | ["cards",[["🐝","Panal de abeja"],["⬇️","Basal y subpleural"],["👴","Varón mayor, fumador"],["3–5 años","mitad sobrevive"]]]
 Es la más común de causa desconocida. Se ve panal de abeja en las bases. ~ Panal de abeja basal y subpleural ~ Conarem 2025
 Se trata con antifibróticos: nintedanib o pirfenidona. ~ Nintedanib o pirfenidona ~ Conarem Sub 2026
-Los inmunosupresores acá empeoran. ~ Inmunosupresores: empeoran
+En esta fibrosis no se dan inmunosupresores, porque empeoran al paciente. ~ Inmunosupresores: empeoran
 == Con enfermedad del tejido conectivo | ["scale",[["warn","Esclerosis sistémica","50 % en la forma difusa"],["warn","Artritis reumatoide","varón fumador, patrón de panal"],["warn","Dermatomiositis","anticuerpos antisintetasa"]]]
 Debilidad en hombros y caderas, que no puede levantarse de la silla: miositis. Buscá el pulmón. ~ Miositis: buscar enfermedad intersticial ~ Conarem Sub 2026
 La inespecífica tiene mejor pronóstico, y esa sí responde a corticoides. ~ NINE: buen pronóstico, corticoides
@@ -246,7 +246,7 @@ El líquido se saca con una aguja y se analiza. El resultado te dice si el probl
 == ¿Trasudado o exudado? | ["scale",[["ok","Trasudado","insuficiencia cardíaca izquierda, cirrosis"],["bad","Exudado","neumonía, cáncer, embolia, tuberculosis"]]]
 Es la primera pregunta. Y la causa más común de derrame es la insuficiencia cardíaca izquierda. ~ Más común: insuficiencia cardíaca izquierda ~ FCM-UNA 2026
 == Criterios de Light | ["cards",[["0,5","proteínas pleura/suero"],["0,6","LDH pleura/suero"],["⅔","LDH mayor a ⅔ del límite normal"]]]
-Con uno solo ya es exudado. ~ Proteínas >0,5 ~ FCM-UNA 2026
+Alcanza con que se cumpla uno solo de los criterios para decir que es un exudado. ~ Proteínas >0,5 ~ FCM-UNA 2026
 El tercero: L D H del líquido mayor a dos tercios del límite normal en suero. ~ LDH >⅔ del límite superior normal ~ Conarem 2025
 Si Light dice exudado pero vos creés que es del corazón, medí la diferencia entre suero y pleura. ~ Duda: gradiente suero–pleura
 Ojo: el cursillo dice albúmina mayor a tres coma uno. Ese número es de proteínas totales. El de albúmina es uno coma dos. ~ 📝 Nota: 3,1 g/dL es de proteínas; de albúmina, 1,2. El cursillo pone 3,1 de albúmina
@@ -258,7 +258,7 @@ Quilotórax: líquido lechoso, por rotura del conducto torácico, casi siempre p
 Por cáncer: pulmón, mama y linfoma. En la mujer, pensá en mama. ~ Neoplásico en mujer: mama ~ Conarem 2020
 == Caso | ["caso",["🌡️","Neumonía hace 6 días, sigue con fiebre. Punción pleural: pH 7,10, glucosa 35, pus.","¿Alcanza con antibiótico?"]]
 No alcanza. Hay pus, p H bajo y glucosa baja: es un empiema.
-Tubo de drenaje, además del antibiótico. ~ Empiema: tubo de drenaje
+Como hay pus, no alcanza con el antibiótico: hay que poner un tubo de drenaje. ~ Empiema: tubo de drenaje
 La glucosa está baja porque las bacterias y los neutrófilos se la comen, y el ácido baja el p H. ~ Glucosa y pH bajos: infección activa
 
 # 🎈 | Neumotórax
@@ -286,7 +286,7 @@ En la apnea del sueño, los músculos de la garganta se aflojan al dormir, la v�
 Eso se repite muchas veces por noche. Por eso ronca, no descansa, y le sube la presión.
 == Sospecha | ["cards",[["😤","Ronca"],["😴","Se duerme de día"],["⚖️","Obesidad"],["💊","Presión que no baja"]]]
 Lo más común es el ronquido, y de día, la somnolencia. ~ Ronquido y somnolencia diurna
-Factores: obesidad, varón y mayor edad. ~ Obesidad, varón, edad
+El riesgo es mayor en los varones, en las personas obesas y con la edad. ~ Obesidad, varón, edad
 En la presión de veinticuatro horas, no baja de noche. ~ Presión que no desciende de noche
 == Diagnóstico | ["scale",[["ok","Con síntomas","5 o más episodios por hora"],["warn","Sin síntomas","15 o más por hora"]]]
 Se confirma con polisomnografía. Con síntomas, desde cinco por hora. Sin síntomas, desde quince. ~ Polisomnografía: ≥5/h con síntomas, ≥15/h sin

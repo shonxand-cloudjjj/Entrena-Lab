@@ -5,15 +5,15 @@
 Acá se gana sabiendo qué anticuerpo va con qué enfermedad. ~ Medicina Interna: reumatología
 == Los anticuerpos | ["cards",[["Anti-Sm, anti-ADN","lupus"],["Anti-CCP","artritis reumatoide"],["Anti-β2GPI","antifosfolípido"],["Anti-Ro, La","Sjögren"],["PR3-ANCA","granulomatosis"]]]
 Lupus: anti S M y anti A D N. ~ Anti-Sm y anti-ADNdc ~ Conarem 2022 y Sub 2024
-Artritis reumatoide: anti C C P. ~ Anti-CCP: el más específico ~ Conarem 2026 y Sub 2026
+El anticuerpo más específico de la artritis reumatoide es el anti C C P. ~ Anti-CCP: el más específico ~ Conarem 2026 y Sub 2026
 == Tratamientos | ["scale",[["bad","Lupus con riñón","metilprednisolona + ciclofosfamida o micofenolato"],["ok","Reumatoide","metotrexato"],["warn","Antifosfolípido embarazada","heparina + aspirina"]]]
-Nefritis lúpica: pulsos de metilprednisolona. ~ 1 g/día por 3 días ~ Conarem 2021
-Reumatoide: metotrexato. ~ 1.ª línea: metotrexato ~ Conarem 2026
+La nefritis lúpica grave se trata con dosis muy altas de metilprednisolona en la vena. ~ 1 g/día por 3 días ~ Conarem 2021
+En la artritis reumatoide, el primer remedio es el metotrexato. ~ 1.ª línea: metotrexato ~ Conarem 2026
 == Vasos | ["scale",[["bad","Temporal","mayor de 50, cefalea, mandíbula, ceguera"],["warn","Takayasu","mujer joven, sin pulso"]]]
 Cefalea nueva en un mayor, con eritrosedimentación alta: arteritis temporal. ~ Células gigantes ~ Conarem 2024
 Takayasu toma el cayado de la aorta. ~ Takayasu: cayado y sus ramas ~ Conarem 2026
 == Piel y músculo | ["cards",[["💜","Párpado violeta: heliotropo"],["✊","Nudillos: Gottron"],["👃","Lupus pernio: sarcoidosis"]]]
-Gottron: dermatomiositis. ~ Gottron: dermatomiositis ~ Conarem 2023
+Las pápulas de Gottron, sobre los nudillos, son típicas de la dermatomiositis. ~ Gottron: dermatomiositis ~ Conarem 2023
 Lupus pernio no es lupus: es sarcoidosis. ~ Lupus pernio: sarcoidosis ~ Conarem 2019
 == ¡Listo! | ["cards",[["🦴","11 clases cortas"],["🐾","Un tema a la vez"]]]
 Ese fue el resumen. Elegí la clase que más te cueste y la vemos despacio.
@@ -35,8 +35,8 @@ Lo pulmonar más común es la pleuritis. ~ Pulmón: pleuritis
 Lo que más pesa es el riñón. ~ Más grave: nefritis
 == Tratar | ["scale",[["ok","Todos","hidroxicloroquina + protector solar"],["warn","Leve","antiinflamatorio, corticoide bajo"],["bad","Riñón, cerebro","metilprednisolona 1 g × 3 + micofenolato o ciclofosfamida"]]]
 Hidroxicloroquina para todos, con control de ojos cada año. ~ Hidroxicloroquina: fondo de ojo anual
-Nefritis: pulsos de metilprednisolona. ~ Pulsos: 1 g/día × 3 ~ Conarem 2021
-Después, corticoide con micofenolato o ciclofosfamida. ~ Clase III–IV: + micofenolato o ciclofosfamida ~ FCM-UNA 2024 y 2025
+Si el lupus inflama el riñón, se empieza con pulsos de metilprednisolona. ~ Pulsos: 1 g/día × 3 ~ Conarem 2021
+Después se sigue con corticoides, más micofenolato o ciclofosfamida. ~ Clase III–IV: + micofenolato o ciclofosfamida ~ FCM-UNA 2024 y 2025
 == Por fármacos | ["cards",[["Hidralazina",""],["Procainamida",""],["Isoniazida",""],["Antihistona +","sin riñón ni cerebro"]]]
 No toca riñón ni cerebro, y se va al suspender. ~ Farmacológico: antihistona, reversible
 == Caso | ["caso",["🌡️","Mujer de 24 años con lupus, prednisona 40 mg. Fiebre de 39, tos. PCR muy alta, complemento normal.","¿Brote o infección?"]]
@@ -55,12 +55,12 @@ En las arterias, lo más frecuente es el accidente cerebrovascular. ~ Arterial: 
 Son tres: anticoagulante lúpico, anticardiolipina y anti beta dos glicoproteína uno. ~ Anti-β2GPI ~ Conarem 2018
 Dos veces, con doce semanas en el medio. ~ Confirmar a las 12 semanas
 == Tratar | ["scale",[["bad","Ya tuvo trombosis","warfarina de por vida, INR 2–3"],["warn","Embarazada","heparina + aspirina 80 mg"],["ok","Solo anticuerpos","aspirina baja"]]]
-En el embarazo, heparina con aspirina. ~ Heparina + AAS 80 mg ~ Conarem 2018
+En el embarazo se usa heparina con aspirina, porque la warfarina está prohibida. ~ Heparina + AAS 80 mg ~ Conarem 2018
 Los anticoagulantes directos no se recomiendan en los de alto riesgo. ~ DOAC: evitar en triple positivo
 == Caso | ["caso",["🧠","Mujer de 30 años, sin factores de riesgo. ACV. Tuvo dos abortos. Plaquetas 95.000, TTPA largo que no corrige con plasma.","¿Qué pedís?"]]
 A C V joven, abortos, plaquetas bajas: los tres juntos.
 Si mezclás con plasma y no corrige, hay un inhibidor: anticoagulante lúpico. ~ No corrige con mezcla: inhibidor
-Los tres anticuerpos, y anticoagular. ~ Pedir los 3 anticuerpos + anticoagular
+Hay que pedir los tres anticuerpos y empezar a anticoagular. ~ Pedir los 3 anticuerpos + anticoagular
 
 # ✋ | Artritis reumatoide
 == De qué hablamos | ["steps", ["Cómo empieza", "Fuera de la articulación", "El laboratorio", "Tratar", "Un caso para pensar"]]
@@ -71,7 +71,7 @@ Manos y pies, en los dos lados, y rigidez de más de una hora a la mañana. ~ Si
 Muñeca, nudillos y la del medio. Las de la punta se salvan. ~ Carpo, MCF, IFP; respeta IFD
 Un signo que define: tenosinovitis de los flexores. ~ Tenosinovitis de flexores ~ Conarem 2025
 == Fuera de la articulación | ["cards",[["🔵","Nódulos: lo más común"],["🫁","Pleuritis, fibrosis"],["🫀","Pericarditis, mitral"],["🩸","Anemia normocítica"],["🦴","C1–C2 inestable"]]]
-La anemia es normocítica y normocrómica. ~ Hemograma: anemia normocítica ~ Conarem 2022 y 2024
+La anemia de la artritis reumatoide es por inflamación: glóbulos de tamaño y color normales. ~ Hemograma: anemia normocítica ~ Conarem 2022 y 2024
 Antes de intubarla, mirá el cuello: la primera y la segunda vértebra pueden estar flojas. ~ Subluxación C1–C2: radiografía prequirúrgica
 Artritis con bazo grande y neutrófilos bajos: Felty. ~ Felty: AR + esplenomegalia + neutropenia
 En el examen FCM marcaron que los nódulos no son característicos. El texto dice que son los más observados. ~ 📝 Nota: los nódulos sí son la manifestación extraarticular más común
@@ -81,11 +81,11 @@ Radiografía: erosiones y osteopenia cerca de la articulación. ~ Rx: erosiones,
 == Tratar | ["steps",["Metotrexato temprano + ácido fólico","Corticoide de puente","No alcanza: + anti-TNF","Antes: tuberculosis, hepatitis B"]]
 Metotrexato una vez por semana. No todos los días: eso mata. ~ Metotrexato semanal + folato ~ Conarem 2026
 Cuida el hígado, la médula y el pulmón. ~ Toxicidad: hígado, médula, neumonitis ~ Conarem Sub 2024
-En el embarazo, sulfasalazina o hidroxicloroquina. ~ Embarazo: sulfasalazina ~ Conarem 2019
+Si está embarazada se usa sulfasalazina o hidroxicloroquina, porque el metotrexato está prohibido. ~ Embarazo: sulfasalazina ~ Conarem 2019
 == Caso | ["caso",["😮‍💨","Mujer de 52 años con metotrexato hace 3 meses. Tos seca, fiebre y disnea. Infiltrado en los dos pulmones.","¿Neumonía?"]]
 Puede ser infección, pero también el remedio: neumonitis por metotrexato. ~ Neumonitis por metotrexato
 Se suspende, se busca infección, y corticoide. ~ Suspender + descartar infección + corticoide
-No se vuelve a dar. ~ No reintroducir
+Si se confirma, ese remedio no se le vuelve a dar. ~ No reintroducir
 
 # 🫀 | Fiebre reumática y artrosis
 == De qué hablamos | ["steps", ["Fiebre reumática", "Artrosis", "Comparar", "Un caso para pensar"]]
@@ -98,14 +98,14 @@ La artritis salta de una a otra, y pasa con aspirina. ~ Poliartritis migratoria
 Penicilina benzatínica cada tres a cuatro semanas, por años. ~ Profilaxis: benzatínica c/3–4 semanas
 == Artrosis | ["joint","oa"]
 Duele al usarla y mejora al parar. Rigidez de menos de media hora. ~ Mecánico; rigidez <30 min
-Se pierde el cartílago. ~ Pérdida del cartílago hialino
+En la artrosis se gasta el cartílago que protege los extremos del hueso. ~ Pérdida del cartílago hialino
 Dolor lumbar de un año que empeora al final del día y al agacharse: artrosis. ~ Artrosis de columna ~ Conarem 2018
 Punta de los dedos, Heberden. El del medio, Bouchard. ~ Heberden: IFD · Bouchard: IFP
 == Comparar | ["scale",[["ok","Artrosis","uso, tarde, pinza, osteofitos"],["bad","Reumatoide","reposo, mañana, erosión, simétrica"]]]
 ¿Cuándo duele más, a la mañana o a la tarde? Con esa pregunta separás la mayoría. ~ Mañana: inflamatorio · Tarde: mecánico
 Artrosis: bajar de peso, ejercicio, y antiinflamatorio en gel. ~ Peso, ejercicio, AINE tópico
 == Caso | ["caso",["🦵","Hombre de 66 años, rodilla que duele al subir escaleras. Hoy la tiene hinchada, roja y con fiebre de 38,6.","¿Es su artrosis?"]]
-La artrosis no da fiebre. ~ Fiebre: no es artrosis
+La artrosis no da fiebre. Si hay fiebre, buscá otra causa. ~ Fiebre: no es artrosis
 Rodilla roja y con fiebre se punza hoy: artritis séptica hasta demostrar lo contrario. ~ Monoartritis aguda febril: artrocentesis
 Más de cincuenta mil leucocitos, bacterias hasta que el cultivo diga que no. ~ >50.000 leucocitos: séptica
 
@@ -116,11 +116,11 @@ Casi siempre empieza con el fenómeno de Raynaud, que son dedos que cambian de c
 == Raynaud | ["scale",[["ok","Primario","joven, simétrico, sin heridas"],["bad","Secundario","úlceras, necrosis, ANA +"]]]
 Dedos blancos, azules y rojos con el frío. ~ Blanco → azul → rojo
 Si hay úlceras o necrosis, es secundario. ~ Úlceras digitales: secundario ~ Conarem 2026
-Se trata con abrigo y nifedipina. ~ Abrigo + nifedipina
+El Raynaud se trata con abrigo y con nifedipina, que abre los vasos. ~ Abrigo + nifedipina
 == Las dos formas | ["scale",[["warn","Limitada (CREST)","manos y cara; anticentrómero; hipertensión pulmonar"],["bad","Difusa","tronco; anti-Scl-70; fibrosis pulmonar, riñón"]]]
-Limitada: anticentrómero. Difusa: Scl setenta. ~ Limitada: anticentrómero · Difusa: anti-topoisomerasa I
+La forma limitada tiene anticuerpos anticentrómero, y la difusa, anti Scl setenta. ~ Limitada: anticentrómero · Difusa: anti-topoisomerasa I
 CREST: calcio, Raynaud, esófago, dedos y telangiectasias. ~ CREST
-Hoy se mueren del pulmón. ~ 1.ª causa de muerte: pulmón
+Hoy, la primera causa de muerte en esta enfermedad es el daño del pulmón. ~ 1.ª causa de muerte: pulmón
 == Crisis renal | ["cards",[["📈","Presión de golpe"],["🫘","Creatinina que sube"],["💊","Captopril"],["⚠️","Evitar corticoide alto"]]]
 Hipertensión de golpe en la forma difusa: crisis renal. ~ Difusa + HTA súbita: crisis renal
 Un I E C A la frena, aunque suba la creatinina. ~ IECA: salva el riñón
@@ -128,7 +128,7 @@ Los corticoides en dosis altas la provocan. ~ >15 mg de prednisona: riesgo
 == Caso | ["caso",["🧤","Mujer de 44 años. Raynaud, dedos hinchados y duros, acidez. En un mes la disnea avanzó.","¿Qué le controlás?"]]
 Piel dura en dedos, Raynaud y esófago: esclerosis sistémica.
 Tomografía de alta resolución y difusión, para ver fibrosis. ~ TACAR + DLCO: intersticial
-Y ecocardiograma, para la presión pulmonar. ~ Eco anual: hipertensión pulmonar
+Y cada año necesita un ecocardiograma, para detectar a tiempo la hipertensión pulmonar. ~ Eco anual: hipertensión pulmonar
 
 # 💧 | Sjögren, IgG4 y sarcoidosis
 == De qué hablamos | ["steps", ["Sjögren", "IgG4", "Sarcoidosis", "Un caso para pensar"]]
@@ -137,19 +137,19 @@ En la enfermedad por I g G cuatro forman masas que parecen tumores. Y en la sarc
 == Sjögren | ["cards",[["👁️","Arena en los ojos"],["👄","Boca seca, caries"],["🧪","Anti-Ro, anti-La"],["🎗️","Linfoma"]]]
 Boca y ojos secos en mujer de mediana edad. ~ Mujer de edad media; anti-Ro/La
 En la biopsia hay linfocitos, no granulomas. ~ Infiltrado linfocítico, sin granulomas ~ Conarem 2023
-Pulmón: tos seca. Riñón: nefritis intersticial. ~ Periepitelial: pulmón ~ Conarem Sub 2024
+El Sjögren también puede dar tos seca, por el pulmón, y una nefritis intersticial en el riñón. ~ Periepitelial: pulmón ~ Conarem Sub 2024
 Parótida que crece y no baja: linfoma. ~ Parótida persistente: linfoma
 == IgG4 | ["cards",[["🎈","Hincha y parece tumor"],["🥞","Páncreas"],["👁️","Glándulas"],["💊","Corticoides"]]]
 Parece cáncer y no lo es: páncreas, vía biliar, glándulas. ~ Lesiones tumefactas ~ Conarem 2023
-Mejora muchísimo con corticoides. ~ Glucocorticoides
+La enfermedad por I g G cuatro mejora muchísimo con corticoides. ~ Glucocorticoides
 == Sarcoidosis | ["scale",[["warn","Pulmón","ganglios en los dos hilios, tos y disnea"],["warn","Piel","eritema nodoso, lupus pernio"],["warn","Calcio","alto, por vitamina D"],["bad","Corazón y ojo","arritmia, uveítis"]]]
-Empieza con tos y disnea. ~ Inicio: tos y disnea ~ Conarem 2019
+La sarcoidosis suele empezar con tos y falta de aire. ~ Inicio: tos y disnea ~ Conarem 2019
 Placa violeta en la nariz: lupus pernio. ~ Lupus pernio ~ Conarem 2019
-Granulomas que no se necrosan. ~ Granuloma no caseificante
+En la biopsia se ven granulomas que no se necrosan, a diferencia de la tuberculosis. ~ Granuloma no caseificante
 Fiebre, eritema nodoso, tobillos y ganglios: Löfgren. Se cura solo. ~ Löfgren: buen pronóstico
 == Caso | ["caso",["👨","Hombre de 60 años con ictericia sin dolor. Masa en la cabeza del páncreas. IgG4 muy alta, glándulas submaxilares grandes.","¿Whipple?"]]
 Parece cáncer, pero las glándulas y la I g G cuatro no cierran con eso. ~ Pancreatitis autoinmune por IgG4
-Biopsia antes de operar. ~ Biopsia antes de resecar
+Antes de operar hay que hacer una biopsia, porque puede no ser un tumor. ~ Biopsia antes de resecar
 Corticoide: en semanas la masa se achica. ~ Responde a corticoide
 
 # 🎋 | Espondiloartritis
@@ -158,22 +158,22 @@ Las espondiloartritis son un grupo de enfermedades que inflaman la columna y el 
 El paciente típico es un hombre joven con dolor de espalda desde hace meses. Lo primero es aprender a separar ese dolor del dolor de espalda común.
 == Dolor de espalda que es inflamatorio | ["cards",[["<40","años"],["🌅","Peor en la madrugada"],["🏃","Mejora con ejercicio"],["3 meses","o más"]]]
 Le duele descansar y le mejora moverse: es inflamatorio. ~ Mejora con ejercicio, no con reposo
-Empieza en las sacroilíacas. ~ Sacroileítis: 1.ª manifestación
+La inflamación empieza en las articulaciones sacroilíacas, donde la columna se une a la pelvis. ~ Sacroileítis: 1.ª manifestación
 H L A B veintisiete positivo, factor reumatoide negativo. ~ HLA-B27 +, FR −
 == Fuera de la columna | ["scale",[["warn","Ojo","uveítis anterior: lo más frecuente"],["warn","Corazón","insuficiencia aórtica"],["bad","Columna","fractura con un golpe chico"]]]
-Ojo rojo y doloroso: uveítis anterior. ~ Uveítis anterior aguda ~ Conarem 2024
+Un ojo rojo y doloroso en este paciente es una uveítis anterior. ~ Uveítis anterior aguda ~ Conarem 2024
 La columna se fusiona como una caña de bambú, y se quiebra fácil, sobre todo en el cuello. ~ Columna en bambú; fractura cervical
 == Los primos | ["scale",[["warn","Reactiva","tras diarrea o clamidia: ojo, uretra, rodilla"],["warn","Psoriásica","dedo en salchicha, uñas, puntas"],["warn","Enteropática","con Crohn o colitis"]]]
 No puede ver, no puede orinar, no puede caminar: reactiva. ~ Reactiva: conjuntivitis + uretritis + artritis
 Psoriasis con dedo en salchicha y uñas con pozos: psoriásica. ~ Dactilitis, uñas, IFD, «lápiz en copa»
 == Tratar | ["steps",["Antiinflamatorio + ejercicio","No alcanza: anti-TNF","O anti-IL-17: secukinumab"]]
 El metotrexato no sirve para la columna. ~ FAME: no sirven en el eje axial
-Secukinumab bloquea la interleucina diecisiete A. ~ Secukinumab: anti-IL-17A ~ Conarem Sub 2025
+El secukinumab actúa bloqueando la interleucina diecisiete A. ~ Secukinumab: anti-IL-17A ~ Conarem Sub 2025
 Si tiene Crohn, no se usa el anti diecisiete. ~ Con EII: evitar anti-IL-17
 == Caso | ["caso",["🛏️","Varón de 24 años. Se despierta a las 4 con dolor lumbar, camina y se le pasa. Rx de sacroilíacas normal.","¿Descartás?"]]
-La radiografía tarda años en cambiar. ~ Rx: puede tardar años
+Una radiografía normal no lo descarta, porque tarda años en mostrar cambios. ~ Rx: puede tardar años
 Resonancia de sacroilíacas: muestra el edema del hueso. ~ RM: edema óseo precoz
-Antiinflamatorio a dosis plena, y ejercicio. ~ AINE + ejercicio
+El tratamiento inicial es un antiinflamatorio en dosis completa, más ejercicio. ~ AINE + ejercicio
 
 # 🩸 | Vasculitis de vasos grandes
 == De qué hablamos | ["steps", ["Arteritis temporal", "Takayasu", "Kawasaki y medianas", "Un caso para pensar"]]
@@ -192,7 +192,7 @@ Fiebre de cinco días, ojos rojos, labios partidos y ganglio: Kawasaki. ~ Kawasa
 Inmunoglobulina y aspirina antes de los diez días. ~ IgIV + AAS <10 días
 Poliarteritis: aneurismas en rosario, y respeta el pulmón. ~ PAN: microaneurismas, respeta pulmón
 == Caso | ["caso",["👁️","Mujer de 74 años, cefalea hace 3 semanas, VSG 98. Hoy perdió la visión de un ojo por unos minutos.","¿Esperás la biopsia?"]]
-No. En horas puede quedar ciega. ~ No esperar la biopsia
+No hay que esperar la biopsia: en horas puede quedar ciega. Se empieza el corticoide ya. ~ No esperar la biopsia
 Metilprednisolona ya, y la biopsia dentro de las dos semanas sigue sirviendo. ~ Corticoide IV inmediato; biopsia <2 semanas
 Visión perdida no vuelve. Lo que cuidás es el otro ojo. ~ Proteger el otro ojo
 
@@ -202,16 +202,16 @@ Cuando se inflaman los vasos más chicos, los órganos que sufren son los que ti
 Hay tres que se asocian a unos anticuerpos llamados ANCA. Se separan por si hay asma, granulomas, o ninguna de las dos cosas.
 == Las tres con ANCA | ["scale",[["bad","Granulomatosis con poliangeítis","nariz + pulmón + riñón; PR3"],["bad","Poliangeítis microscópica","pulmón + riñón; MPO; sin granulomas"],["bad","Eosinofílica","asma + eosinófilos + nervio; MPO"]]]
 Sinusitis que no cura, nódulos y riñón: granulomatosis. ~ GPA: vía aérea alta 95 %, PR3
-Nariz en silla de montar. ~ Nariz en silla de montar
+El cartílago de la nariz se destruye, y queda hundida, como una silla de montar. ~ Nariz en silla de montar
 Con asma, la eosinofílica. Mirá el corazón. ~ EGPA: ecocardiograma a todos
 == Tratar | ["steps",["Inducir: corticoide + rituximab o ciclofosfamida","Mantener: rituximab o azatioprina","Prevenir Pneumocystis","TMP-SMX"]]
-Grave: corticoide con otro inmunosupresor. ~ Inducción: corticoide + inmunosupresor ~ Conarem Sub 2026
+Si es grave, se combina un corticoide con otro inmunosupresor. ~ Inducción: corticoide + inmunosupresor ~ Conarem Sub 2026
 Si es solo nariz y senos, trimetoprima sulfa ayuda. ~ TMP-SMX: forma sinonasal ~ Conarem 2020
 La ciclofosfamida daña la vejiga. Los corticoides, la mente. ~ Psicosis: glucocorticoides ~ Conarem 2025
 == Por complejos | ["scale",[["ok","IgA (Schönlein-Henoch)","niño: púrpura en piernas, panza, rodillas, riñón"],["warn","Crioglobulinas","hepatitis C, C4 bajo"]]]
 Niño con manchas que se palpan, dolor de panza y articulaciones. ~ Púrpura palpable + abdomen + artritis + riñón
 Las plaquetas están normales. Controlá la orina seis meses. ~ Plaquetas normales; orina por 6 meses
-Púrpura con hepatitis C: crioglobulinas. ~ Hepatitis C: crioglobulinemia
+Una púrpura en alguien con hepatitis C hace pensar en crioglobulinas. ~ Hepatitis C: crioglobulinemia
 == Caso | ["caso",["👃","Hombre de 45 años. Sinusitis con costras y sangre hace 4 meses. Ahora tose sangre, creatinina 3,1, hematuria.","¿Qué pedís y qué hacés hoy?"]]
 Nariz, pulmón y riñón, los tres. PR tres ANCA. ~ PR3-ANCA + biopsia
 Pero no esperes: pulsos de corticoide hoy. ~ Metilprednisolona inmediata
@@ -226,14 +226,14 @@ Vemos los tres tipos principales, cómo se diferencian por la piel y la edad, y 
 No puede peinarse ni levantarse de la silla. ~ Debilidad proximal y simétrica
 Cuerpos de inclusión: mayor de cincuenta, dedos flojos, y los corticoides no sirven. ~ >50 años: cuerpos de inclusión
 == La piel | ["cards",[["💜","Heliotropo: párpados"],["✊","Gottron: nudillos"],["🧣","Chal y escote en V"],["🖐️","Manos de mecánico"]]]
-Párpados violetas y nudillos rojos. ~ Heliotropo y Gottron ~ Conarem 2023
+En la dermatomiositis hay un color violeta en los párpados y manchas rojas en los nudillos. ~ Heliotropo y Gottron ~ Conarem 2023
 En el lupus es al revés: se mancha entre los nudillos. ~ Lupus: respeta los nudillos
 == Estudio | ["steps",["CPK y aldolasa","Anticuerpos: Jo-1, Mi-2","Electromiografía o resonancia","Biopsia","Buscar cáncer"]]
-Primero, enzimas musculares. ~ CK y aldolasa ~ Conarem 2022
+El primer análisis que se pide son las enzimas del músculo, como la C K. ~ CK y aldolasa ~ Conarem 2022
 Anti Jo uno: pulmón, artritis y manos de mecánico. ~ Antisintetasa: pulmón intersticial
 En el adulto con dermatomiositis, buscá un cáncer: ovario, pulmón, digestivo. ~ Dermatomiositis: tamizar neoplasia
 == Caso | ["caso",["💊","Mujer con estatina hace 6 meses. Dolor muscular, CPK 600, fuerza normal, piel normal.","¿Es miositis?"]]
-Dolor sin debilidad no es miositis. ~ Miositis: debilidad, no solo dolor
+Le duele, pero no tiene debilidad. Eso no es una miositis. ~ Miositis: debilidad, no solo dolor
 Es la estatina. Se suspende, y tiene que bajar en semanas. ~ Miopatía por estatina: suspender
 Si sigue subiendo y aparece debilidad, pensá en la forma autoinmune por estatinas. ~ Persiste: anti-HMGCR
 
@@ -250,15 +250,15 @@ Las mujeres son la minoría, y casi todas después de la menopausia. ~ Mujeres: 
 Durante el ataque no empieces alopurinol sin cubrir. Si ya lo tomaba, no lo cortes. ~ Si ya lo toma: no suspender
 Meta: menos de seis, y menos de cinco con tofos. ~ <6 mg/dl; tofos graves <5 ~ Conarem Sub 2026
 Alopurinol: empezar bajo. Lo grave es la necrólisis de la piel. ~ Alopurinol: NET ~ Conarem 2020
-Con azatioprina, peligro: aplasia. ~ + azatioprina: mielosupresión
+Si el paciente toma azatioprina, el alopurinol es peligroso, porque apaga la médula. ~ + azatioprina: mielosupresión
 == Pirofosfato | ["scale",[["warn","Pseudogota","rodilla, anciano; romboides, positiva"],["ok","Rx","línea blanca en el cartílago"]]]
-La más tomada es la rodilla. ~ Rodilla ~ Conarem Sub 2023
+La articulación que más se afecta por el pirofosfato es la rodilla. ~ Rodilla ~ Conarem Sub 2023
 Si es joven, buscá hierro, paratiroides y magnesio bajo. ~ <60 años: hemocromatosis, hiperparatiroidismo, hipomagnesemia
 == Fibromialgia | ["cards",[["😣","Dolor en todo el cuerpo"],["😴","Duerme mal"],["🧪","Análisis normales"],["🏃","Ejercicio, duloxetina"]]]
 Dolor de más de tres meses, con todo normal. ~ Dolor difuso >3 meses, estudios normales
 Ejercicio, dormir mejor, amitriptilina o duloxetina. Opiáceos, no. ~ Ejercicio + amitriptilina/duloxetina
 == Caso | ["caso",["🦶","Hombre de 58 años, creatinina 2,3, toma hidroclorotiazida. Dedo gordo rojo y caliente hace 12 horas.","¿Qué le das?"]]
 Con ese riñón, antiinflamatorio no, y colchicina con muchísimo cuidado. ~ ERC: evitar AINE; colchicina reducida
-Corticoide corto, o una infiltración. ~ Prednisona o infiltración
+Entonces se usa un corticoide por pocos días, o una infiltración en la articulación. ~ Prednisona o infiltración
 Y cambiar la tiazida: sube el ácido úrico. Losartán lo baja. ~ Cambiar tiazida; losartán es uricosúrico
 Con esto cerramos la semana diecisiete. ¡Qué nivel, doc!

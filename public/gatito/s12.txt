@@ -8,7 +8,7 @@ Neoplasia endocrina múltiple tipo dos: carcinoma medular. ~ MEN 2A y 2B: carcin
 Para seguir el cáncer de mama avanzado: C A quince tres. ~ CA 15-3: mama avanzada ~ Conarem Sub 2025
 == Rechazo | ["time",[["Minutos u horas","hiperagudo: anticuerpos ya formados"],["Días o semanas","agudo: células y anticuerpos"],["Meses o años","crónico: fibrosis"]]]
 El hiperagudo es por anticuerpos que ya estaban, y termina en coagulación. ~ Hiperagudo: anticuerpos preformados ~ Conarem 2026
-El agudo es celular y humoral. ~ Agudo: celular y humoral ~ Conarem 2020
+En el rechazo agudo participan las células y también los anticuerpos. ~ Agudo: celular y humoral ~ Conarem 2020
 == Seguridad | ["scale",[["ok","Cuasi error","no llegó a lesionar"],["warn","Evento adverso","lesión por el tratamiento"],["bad","Evento centinela","muerte o lesión grave inesperada"]]]
 Si no lesionó al paciente, es un cuasi error. ~ Cuasi error: sin lesión ~ Conarem 2025
 == ¡Listo! | ["cards",[["🎗️","9 clases cortas"],["🐾","Un tema a la vez"]]]
@@ -27,7 +27,7 @@ Mientras no cruza la membrana basal, es in situ. Si la cruza, es invasor. ~ Lím
 Y el primer ganglio al que llega es el centinela. ~ Ganglio centinela: primer drenaje
 == Las causas | ["cards",[["🚬","60–90 %: ambiente"],["🦠","15 %: virus"],["☀️","Sol: piel"],["🧫","H. pylori: estómago"],["🌽","Aflatoxina: hígado"],["🏗️","Asbesto: mesotelioma"]]]
 La mayoría es por el ambiente. Los virus causan quince de cada cien. ~ Ambiente 60–90 %; virus 15 %
-Heridas, inflamación y radiación también. ~ Radiación: el físico mejor conocido
+También pueden causar cáncer las heridas crónicas, la inflamación y la radiación. ~ Radiación: el físico mejor conocido
 == Paso a paso | ["steps",["Una célula muta","Se divide más que las otras","Suma otras mutaciones","In situ","Rompe la membrana","Viaja y anida"]]
 No es una mutación, son varias. Por eso el cáncer es más común en los viejos. ~ Hacen falta ≥4–5 mutaciones
 En el colon se ve clarísimo: pólipo chico, pólipo grande, cáncer. Tarda unos diez años. ~ Adenoma → carcinoma: ≈10 años
@@ -35,7 +35,7 @@ Esa es la ventana para la colonoscopia. ~ Ventana para detectar
 == Por dónde se va | ["scale",[["warn","Carcinomas","primero por linfáticos"],["bad","Sarcomas","por sangre: pulmón"],["warn","Ovario","por el peritoneo"]]]
 Los carcinomas van a ganglios. Los sarcomas, por sangre al pulmón. ~ Carcinoma: linfática · Sarcoma: hematógena
 Del colon, al hígado, por la vena porta. ~ Colon: hígado por la porta
-De mama y próstata, al hueso. ~ Mama y próstata: hueso
+El cáncer de mama y el de próstata suelen dar metástasis en los huesos. ~ Mama y próstata: hueso
 
 # 👨‍👩‍👧 | Cáncer que se hereda
 == De qué hablamos | ["steps", ["¿Cuándo sospechar?", "Gen por gen", "Lynch y RET", "Un caso para pensar", "Cuándo operar antes"]]
@@ -62,14 +62,14 @@ En el M E N dos, primero descartá feocromocitoma. Si no, la anestesia lo mata. 
 Antes de tratar un cáncer hay que contestar dos preguntas: qué es exactamente, y hasta dónde llegó. La primera la responde la biopsia, y la segunda, la estadificación. ~ Biopsia: qué es · TNM: hasta dónde llegó
 Vemos cómo se toma bien una biopsia, qué significan las letras T, N y M, y para qué sirven de verdad los marcadores en la sangre.
 == La biopsia | ["scale",[["ok","Aguja fina","rápida, pero no muestra la arquitectura"],["warn","Incisional","saca un pedazo: lesiones grandes"],["ok","Escisional","saca todo con margen"]]]
-Sin biopsia no hay cáncer. ~ Diagnóstico definitivo: biopsia
+Ningún cáncer se confirma sin una biopsia: es la que da el diagnóstico definitivo. ~ Diagnóstico definitivo: biopsia
 En tiroides, la punción se informa con Bethesda, seis grupos. ~ Tiroides: PAAF, criterios de Bethesda ~ Conarem 2024
 == TNM | ["cards",[["T","tamaño del tumor"],["N","ganglios"],["M","metástasis"]]]
 T es tumor, N ganglios y M metástasis. ~ Solo con confirmación microscópica
 == Marcadores | ["scale",[["ok","CEA","colon: seguir, no buscar"],["ok","CA 15-3","mama avanzada"],["ok","CA 19-9","páncreas"],["ok","AFP","hígado, células germinales"],["ok","PSA","próstata; sube también en lo benigno"]]]
 Sirven más para seguir que para diagnosticar. ~ Uso principal: seguimiento
-Mama avanzada: C A quince tres. ~ CA 15-3 ~ Conarem Sub 2025
-Alfafetoproteína en tumores germinales: saco vitelino. ~ AFP: tumor del saco vitelino ~ Conarem 2020
+El C A quince tres se usa para seguir un cáncer de mama avanzado. ~ CA 15-3 ~ Conarem Sub 2025
+La alfafetoproteína sube en algunos tumores germinales, sobre todo el del saco vitelino. ~ AFP: tumor del saco vitelino ~ Conarem 2020
 == Nódulo pulmonar | ["chest","normal"]
 La mayoría aparece por casualidad en una placa. ~ Nódulo solitario: hallazgo incidental ~ Conarem Sub 2024
 == Caso | ["caso",["📈","Operado de cáncer de colon hace 1 año. El CEA era 3, ahora 14. Se siente bien.","¿Qué hacés?"]]
@@ -90,33 +90,33 @@ Para tratar un cáncer hay herramientas que actúan en un lugar, como la cirugí
 Vemos cómo se combinan, qué efecto malo tiene cada quimioterápico, que es lo que más preguntan, y qué cánceres se pueden prevenir.
 == Las piezas | ["scale",[["ok","Cirugía y radio","control local"],["ok","Quimio, hormonas, inmuno","control a distancia"],["warn","Neoadyuvante","antes de operar"],["warn","Adyuvante","después de operar"]]]
 Cirugía y radio, para lo local. Lo sistémico, para lo que viajó. ~ Local: cirugía, radio · Sistémico: quimio
-Neoadyuvante va antes. Adyuvante, después. ~ Neo: antes · Adyuvante: después
+El tratamiento neoadyuvante se da antes de operar, y el adyuvante, después. ~ Neo: antes · Adyuvante: después
 == Los quimios | ["scale",[["warn","Alquilantes","ciclofosfamida, cisplatino: rompen ADN"],["warn","Antimetabolitos","metotrexato: fase S"],["warn","Vinca","vincristina: no arma el huso"],["warn","Taxanos","paclitaxel: no lo desarma"]]]
 Los alquilantes matan en cualquier fase. Los antimetabolitos, en la S. ~ Alquilantes: cualquier fase · Antimetabolitos: S
 Pegan donde las células se dividen rápido: médula, mucosas y pelo. ~ Tóxicos: médula, mucosas, pelo
 == Prevenir | ["cards",[["💊","Tamoxifeno: mama"],["💉","Vacuna de hepatitis B"],["🔪","Cirugía profiláctica: APC, BRCA"]]]
-Tamoxifeno en mujeres de alto riesgo. ~ Tamoxifeno: quimioprevención de mama
+En las mujeres con riesgo alto, el tamoxifeno sirve para prevenir el cáncer de mama. ~ Tamoxifeno: quimioprevención de mama
 Radioterapia después de operar: esperar tres o cuatro semanas. ~ Radio posoperatoria: 3–4 semanas
 == Toxicidad con nombre | ["cards",[["🫀","Doxorrubicina: corazón"],["🫁","Bleomicina: pulmón"],["🫘","Cisplatino: riñón y oído"],["🖐️","Vincristina: nervios"],["🩸","Ciclofosfamida: vejiga"]]]
 Cada uno tiene su órgano. Eso sí cae. ~ Un órgano por fármaco
-Doxorrubicina, corazón. Bleomicina, pulmón. Cisplatino, riñón. ~ Doxo: corazón · Bleo: pulmón · Cis: riñón
+La doxorrubicina daña el corazón, la bleomicina daña el pulmón, y el cisplatino, el riñón. ~ Doxo: corazón · Bleo: pulmón · Cis: riñón
 Ciclofosfamida: cistitis con sangre. Se previene con mesna. ~ Ciclofosfamida: mesna
 == Caso | ["caso",["🌡️","Diez días después de la quimio. Fiebre de 38,5. Neutrófilos 300.","¿Esperás los cultivos?"]]
 Neutropenia febril. Es una urgencia, aunque se lo vea bien. ~ <500 neutrófilos + fiebre: urgencia
 Cultivos y antibiótico contra Pseudomonas en la primera hora. ~ Antipseudomonas en <1 h
-Piperacilina tazobactam o cefepima. ~ Pip-tazo o cefepima
+El antibiótico tiene que cubrir Pseudomonas: piperacilina tazobactam o cefepima. ~ Pip-tazo o cefepima
 
 # 🛡️ | Rechazo
 == De qué hablamos | ["steps", ["El reloj", "Hiperagudo", "Agudo y crónico", "Las palabras", "Un caso para pensar", "Cómo evitarlo"]]
 Cuando se trasplanta un órgano, las defensas del paciente lo reconocen como extraño y lo atacan. Eso es el rechazo. ~ Rechazo: la defensa ataca al órgano nuevo
 Hay tres tipos, y se separan por el tiempo que pasó desde la operación: minutos, semanas o años. Cada uno tiene un mecanismo distinto, y por eso un tratamiento distinto.
 == El reloj | ["time",[["Minutos a horas","hiperagudo"],["Días a semanas","agudo: el más común"],["Después, lento","crónico: fibrosis"]]]
-El tiempo te da el tipo. ~ Hiperagudo, agudo, crónico
+Para saber qué tipo de rechazo es, fijate cuánto tiempo pasó desde el trasplante. ~ Hiperagudo, agudo, crónico
 == Hiperagudo | ["steps",["Anticuerpos que ya estaban","Activan el complemento","Coagulación intravascular","El injerto se necrosa"]]
 Se pone negro en la mesa de operaciones: anticuerpos preformados contra HLA o grupo sanguíneo. ~ Anti-HLA o ABO preformados
 Lo que mata al injerto es la coagulación intravascular. ~ Evento final: coagulación intravascular ~ Conarem 2026
 == Agudo y crónico | ["scale",[["warn","Agudo","linfocitos T y anticuerpos"],["bad","Crónico","fibrosis, pérdida lenta"]]]
-El agudo mezcla células y anticuerpos. ~ Agudo: celular + humoral ~ Conarem 2020
+El rechazo agudo aparece en semanas o meses, y participan células y anticuerpos. ~ Agudo: celular + humoral ~ Conarem 2020
 == Las palabras | ["cards",[["Auto","de vos mismo"],["Alo","de otra persona"],["Xeno","de otra especie"],["Ortotópico","mismo lugar"],["Heterotópico","otro lugar"]]]
 Alotrasplante es entre personas. El hígado va en su lugar, y el riñón en otro. ~ Hígado: ortotópico · Riñón: heterotópico
 == Caso | ["caso",["🫘","Trasplante renal hace 3 semanas. Baja la orina y sube la creatinina. Tacrolimus en nivel normal, eco sin obstrucción.","¿Qué sospechás?"]]
@@ -126,7 +126,7 @@ Biopsia para confirmar, y pulsos de corticoide. ~ Biopsia → metilprednisolona
 Si es por anticuerpos, plasmaféresis e inmunoglobulina. ~ Humoral: plasmaféresis + IgIV
 == Cómo evitarlo | ["steps",["Grupo ABO compatible","HLA lo más parecido posible","Prueba cruzada negativa","Inmunosupresión de por vida"]]
 La prueba cruzada mezcla suero del receptor con células del donante. Si reacciona, no se trasplanta. ~ Prueba cruzada +: contraindica
-Eso hizo casi desaparecer el hiperagudo. ~ Previene el hiperagudo
+Gracias a esa prueba previa, el rechazo hiperagudo casi desapareció. ~ Previene el hiperagudo
 Injerto contra huésped es al revés: las células del donante atacan. Típico de médula ósea. ~ Injerto contra huésped: médula ósea
 
 # 💊 | Inmunosupresores e infecciones
@@ -136,20 +136,20 @@ Vemos el efecto típico de cada uno, y qué infección esperar según los meses 
 == Cada uno con su problema | ["scale",[["warn","Tacrolimus","diabetes nueva, riñón"],["warn","Ciclosporina","riñón, potasio alto"],["warn","Micofenolato","diarrea; teratógeno"],["warn","Azatioprina","médula; cuidado con alopurinol"],["warn","Sirolimus","triglicéridos"]]]
 Los inhibidores de calcineurina, tacrolimus y ciclosporina, dañan el riñón. ~ Calcineurina: nefrotóxicos
 Si quiere embarazarse, azatioprina en lugar de micofenolato. ~ Embarazo: azatioprina, no micofenolato
-Azatioprina con alopurinol: pancitopenia. ~ + alopurinol: pancitopenia
+Si se junta azatioprina con alopurinol, la médula se apaga y bajan todas las células. ~ + alopurinol: pancitopenia
 == Las infecciones | ["time",[["Primer mes","las de la cirugía"],["Después","CMV, Epstein-Barr, herpes"],["Más de 6 meses","hongos, según el ambiente"]]]
 Al principio, las quirúrgicas: E. coli y Enterococcus en el abdomen. ~ Temprana abdominal: E. coli y Enterococcus ~ Conarem Sub 2024
-Trimetoprima sulfa previene Pneumocystis. ~ TMP-SMX: previene Pneumocystis
+La trimetoprima sulfa se da para prevenir la neumonía por Pneumocystis. ~ TMP-SMX: previene Pneumocystis
 == Los cánceres | ["cards",[["🧴","Piel no melanoma"],["🩸","Linfoma: Epstein-Barr"],["🟣","Kaposi"]]]
 Con tanta inmunosupresión aparecen cáncer de piel, linfoma y Kaposi. ~ Piel, linfoma no Hodgkin, Kaposi
 == Caso | ["caso",["🤒","Trasplantado de riñón hace 3 meses. Fiebre, blancos bajos, diarrea y transaminasas altas.","¿Qué virus?"]]
 Entre el primer y el sexto mes, el rey es el citomegalovirus. ~ 1–6 meses: CMV
 Fiebre con leucopenia, y un órgano tomado. ~ Fiebre + leucopenia: CMV
-Ganciclovir. Y se previene con valganciclovir. ~ Ganciclovir; profilaxis: valganciclovir
+Se trata con ganciclovir. Para prevenirlo se usa valganciclovir. ~ Ganciclovir; profilaxis: valganciclovir
 == Interacciones | ["scale",[["bad","Suben el tacrolimus","claritromicina, azoles, diltiazem, pomelo"],["bad","Lo bajan","rifampicina, fenitoína, hierba de San Juan"]]]
 Antes de darle un antibiótico a un trasplantado, pensá en el citocromo. ~ CYP3A4: revisar interacciones
 Un azol lo intoxica. La rifampicina lo hace rechazar. ~ Azoles: toxicidad · Rifampicina: rechazo
-Y ninguna vacuna de virus vivos. ~ Sin vacunas vivas
+Y un paciente sin defensas no puede recibir vacunas de virus vivos. ~ Sin vacunas vivas
 
 # 🫘 | Órgano por órgano
 == De qué hablamos | ["steps", ["Riñón", "Hígado", "Los otros", "A quién le toca el hígado", "Muerte encefálica"]]
@@ -204,7 +204,7 @@ Después de una vía central, radiografía de tórax, tenga o no síntomas. ~ V�
 Después de la tiroides, ronquera es el recurrente, y hormigueo es calcio bajo. ~ Ronquera: recurrente · Parestesias: hipocalcemia
 == En la sala | ["scale",[["warn","Arritmia","fibrilación auricular, días 3–5"],["warn","Infección n.º 1","urinaria, por sonda"],["warn","Neumonía","la más común con respirador"],["bad","Fiebre en 6 h","fascitis por estreptococo"]]]
 La infección de hospital más frecuente es la urinaria. ~ Nosocomial n.º 1: urinaria
-Transfundir con hemoglobina menor a siete. ~ Transfusión: Hb <7
+Se transfunde cuando la hemoglobina baja de siete. ~ Transfusión: Hb <7
 == Temperatura | ["scale",[["bad","Hipertermia maligna","succinilcolina o gases: dantroleno"],["warn","Menos de 35 °C","arritmias"]]]
 Sube la fiebre de golpe en la anestesia, con rigidez: dantroleno. ~ Hipertermia maligna: dantroleno
 El cursillo tiene un error: dice que la hiponatremia es por falta de líquidos. Esa es la hipernatremia. ~ 📝 Nota: poco líquido: hipernatremia · Sobrecarga: hiponatremia
@@ -218,5 +218,5 @@ Absceso solo y estable: drenaje con aguja. ~ Absceso: drenaje percutáneo
 == Realimentación | ["steps",["Desnutrido grave","Le das glucosa","La insulina mete fósforo a la célula","Fósforo muy bajo","No respira, arritmias"]]
 Si hace días que no come, no arranques a full. ~ Empezar bajo, subir de a poco
 Lo que cae es el fósforo, y también potasio y magnesio. ~ ↓Fósforo, ↓K, ↓Mg
-Y tiamina antes de la glucosa. ~ Tiamina primero
+Y la tiamina se da antes que la glucosa, para no dañar el cerebro. ~ Tiamina primero
 Con esto cerramos la semana doce. ¡Una menos, doc!

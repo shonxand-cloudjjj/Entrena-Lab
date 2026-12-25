@@ -55,7 +55,7 @@ Si pegás los cuatro, lo convertís en uno a tensión. ~ Cerrado del todo: riesg
 Tres o más costillas seguidas, rotas en dos lugares. Un pedazo flota y se mueve al revés. ~ Evidente si respira espontáneamente ~ Conarem Sub 2026
 == Caso | ["caso",["🏍️","Choque en moto. FR 36, presión 70/40, yugulares llenas, lado izquierdo sin ruidos y que suena a tambor.","¿Qué es?"]]
 Sin ruidos y timpánico: hay aire. Con hipotensión: está a tensión.
-Descomprimir ya. ~ Timpánico + hipotensión: a tensión
+Es un neumotórax a tensión. Hay que descomprimir ya, sin esperar una placa. ~ Timpánico + hipotensión: a tensión
 Si sonara apagado, sería sangre: hemotórax. Esa es la diferencia. ~ Timpánico: aire · Mate: sangre
 Y si las yugulares estuvieran planas, faltaría volumen. ~ Yugulares planas: hipovolemia
 == Costillas rotas | ["scale",[["warn","Dolor","respira poco: neumonía"],["ok","Lo mejor","analgesia, epidural o bloqueo"],["bad","1.ª y 2.ª costilla","golpe enorme: mirar la aorta"]]]
@@ -78,7 +78,7 @@ Cinco lugares: afuera, tórax, abdomen, pelvis y huesos largos. ~ Buscar en 5 si
 La pelvis es la que más esconde. ~ Pelvis compleja: 1.500–2.000 ml o más ~ FCM-UNA 2025
 == Reponer | ["steps",["2 vías gruesas, calibre 16","Ringer lactato: hasta 2 litros","Sigue hipotenso: transfusión masiva","Meta: orina 0,5 ml/kg/h"]]
 La meta es la perfusión de los tejidos, no un número de presión. ~ Objetivo: perfusión hística ~ Conarem 2023
-Si no hay vía, aguja intraósea. ~ Sin acceso: vía intraósea
+Si no conseguís una vía en la vena, se pone una aguja en el hueso, que es la vía intraósea. ~ Sin acceso: vía intraósea
 Se transfunde con hemoglobina menor a siete. ~ Transfundir: Hb <7
 == Caso | ["caso",["🚗","Choque frontal. FC 130, presión 85/60, confuso, piel fría. Tórax limpio, FAST negativo, pelvis inestable.","¿Clase y dónde sangra?"]]
 Pulso de ciento treinta, hipotenso y confundido: clase tres. ~ Clase III: 1.500–2.000 ml
@@ -95,7 +95,7 @@ Dentro del tórax hay dos hemorragias que matan rápido. En una, la sangre llena
 Vemos cómo se distinguen, qué se hace en cada una, y en qué pocos casos se abre el tórax en la misma guardia.
 == Hemotórax masivo | ["chest","hemo"]
 Más de mil quinientos mililitros en la pleura. Es la lesión más importante de la C. ~ >1.500 ml: la principal amenaza ~ Conarem Sub 2023
-Lleva tubo y quirófano. ~ Tubo + cirugía
+El hemotórax masivo necesita dos cosas: un tubo de drenaje y cirugía. ~ Tubo + cirugía
 == Taponamiento | ["heart",{"fluid":1}]
 Una puñalada en el tórax, hipotenso y con el cuello hinchado. ~ Herida precordial + yugulares ingurgitadas ~ Conarem 2018 y FCM-UNA 2026
 Beck: hipotensión, yugulares llenas, no aplanadas, y ruidos lejanos. ~ Yugulares distendidas, no aplanadas ~ FCM-UNA 2022
@@ -126,7 +126,7 @@ El epidural: pierde la conciencia, se recupera, y vuelve a caer. ~ Epidural: int
 Se opera si la línea media se corre más de cinco milímetros. ~ Desplazamiento >5 mm: evacuar
 Lo peor para ese cerebro es la hipotensión y la falta de oxígeno. ~ Evitar hipotensión e hipoxia; tratar PIC >20
 == La médula | ["cards",[["Central","brazos peor que piernas, anciano"],["Anterior","pierde fuerza y dolor"],["Brown-Séquard","media médula: puñalada"],["Neurógeno","hipotenso con pulso lento"]]]
-Hipotenso con pulso lento: shock neurógeno. ~ Hipotensión + bradicardia: neurógeno
+Si está hipotenso pero con el pulso lento, es un shock neurógeno, por lesión de la médula. ~ Hipotensión + bradicardia: neurógeno
 Brown Séquard: del lado de la lesión pierde fuerza, y del otro, dolor y temperatura. ~ Brown-Séquard: hemisección
 En la médula ya no se dan corticoides. ~ Corticoides: no recomendados
 == Glasgow, punto por punto | ["cards",[["👁️ 4","Ojos: solo, voz, dolor, nada"],["🗣️ 5","Habla: orientado a nada"],["💪 6","Motor: obedece a nada"]]]
@@ -145,7 +145,7 @@ En el trauma de abdomen, la gran pregunta no es qué órgano se rompió, sino si
 Vemos primero el golpe cerrado, después las heridas de bala y cuchillo, y qué se hace cuando el paciente está demasiado grave para una operación larga.
 == Trauma cerrado | ["steps",["FAST","Inestable y positivo: laparotomía","Estable y positivo: tomografía","Inestable y negativo: aspirado peritoneal"]]
 Todo depende de la estabilidad. Inestable con F A S T positivo, al quirófano. ~ Inestable + FAST (+): laparotomía ~ Conarem 2024
-Estable, tomografía. ~ Estable: TC
+Si el paciente está estable, hay tiempo para una tomografía. ~ Estable: TC
 Panza dura como tabla, también se opera. ~ Rigidez abdominal: cirugía urgente ~ Conarem 2024
 == Penetrante | ["scale",[["bad","Bala en la cara anterior","laparotomía"],["ok","Bala en cuadrante superior derecho, estable","tomografía y observar"],["warn","Toracoabdominal","laparoscopia: mirar el diafragma"],["warn","Flanco o espalda","TC con contraste"]]]
 Bala que entra al abdomen por adelante: nueve de cada diez tienen lesión grave. Laparotomía. ~ Bala anterior: laparotomía ~ Conarem 2024
@@ -181,7 +181,7 @@ Si la vejiga se rompe hacia el peritoneo, se opera. Si es afuera, alcanza con la
 == Caso | ["caso",["🚻","Fractura de pelvis. Sangre en el meato y no puede orinar.","¿Sonda?"]]
 No. Si la uretra está cortada a medias, la sonda la termina de cortar.
 Primero uretrografía retrógrada. Si está rota, talla suprapúbica. ~ Uretrografía → sonda suprapúbica
-Vejiga: cistografía. Riñón: tomografía con contraste. ~ Vejiga: cistografía · Riñón: TC
+La vejiga se estudia con una cistografía, y el riñón, con una tomografía con contraste. ~ Vejiga: cistografía · Riñón: TC
 == Pelvis que sangra | ["steps",["Faja a la altura de los trocánteres","Sangre","FAST: ¿abdomen también?","Embolizar o empaquetar"]]
 La faja va en los trocánteres, no en la cintura. Cierra el libro y baja el sangrado. ~ Faja en los trocánteres mayores
 La mayoría sangra de venas. Si es de arteria, embolización. ~ Arterial: angioembolización
@@ -193,7 +193,7 @@ Frente a un quemado hay que contestar dos preguntas: cuánta superficie de piel 
 Vemos cómo se calcula cada una, los tipos de quemadura, y qué pacientes tienen que ir a un centro especializado.
 == La regla de los 9 | ["body","nueves"]
 Cabeza nueve, cada brazo nueve, cada pierna dieciocho, y el tronco dieciocho adelante y dieciocho atrás. ~ Cabeza 9 · Brazo 9 · Pierna 18 · Tronco 18+18
-Un brazo y una pierna: veintisiete. ~ Brazo + pierna: 27 % ~ Conarem 2025
+Por ejemplo, un brazo y una pierna completos suman veintisiete por ciento. ~ Brazo + pierna: 27 % ~ Conarem 2025
 Las de primer grado no se cuentan. ~ No contar las de primer grado
 == Profundidad | ["layers",["1.º grado: epidermis. Duele, sin ampollas","2.º grado: dermis. Ampollas, duele mucho","3.º grado: todo el espesor. Duro, no duele","4.º grado: músculo y hueso"]]
 La segunda es la que más duele, y hace ampollas. ~ 2.º grado: ampollas y mucho dolor
@@ -204,7 +204,7 @@ La causa más común de internación es la flama. ~ Flama: principal causa de in
 La excepción es el ácido fluorhídrico, que también licúa. ~ Fluorhídrico: licuefacción
 Lavado con agua treinta minutos. El polvo se cepilla primero. ~ Irrigar ≥30 min; polvo: retirarlo en seco
 == Caso | ["caso",["🔥","Hombre de 70 kilos. Quemadura de segundo grado en todo el brazo derecho y toda la cara anterior del tronco.","¿Qué superficie?"]]
-Brazo, nueve. Tronco adelante, dieciocho. ~ 9 + 18
+El brazo vale nueve, y la parte de adelante del tronco, dieciocho. ~ 9 + 18
 Veintisiete por ciento. Más de diez, así que lleva líquidos y va a un centro de quemados. ~ 27 %: líquidos y centro de quemados
 En el niño la cabeza vale más, y las piernas menos. ~ Niño: cabeza 18 %, piernas menos
 La palma del paciente, con los dedos, es uno por ciento. ~ Palma con dedos: 1 %
@@ -225,8 +225,8 @@ Si inhaló humo, intubá temprano, antes de que se cierre. ~ Inhalación: intuba
 En la intoxicación por monóxido, el oxímetro miente. Medí carboxihemoglobina. ~ CO: el oxímetro engaña; O₂ al 100 %
 Acidosis láctica que no se va: pensá en cianuro. ~ Cianuro: acidosis láctica persistente
 == Lo que no | ["scale",[["bad","No","antibiótico profiláctico, corticoides"],["ok","Sí","antitetánica, sulfadiazina de plata, analgesia, abrigo"]]]
-Nada de antibióticos para prevenir. ~ Sin antibióticos profilácticos
-Tópico, sulfadiazina de plata. ~ Sulfadiazina de plata
+No se dan antibióticos para prevenir, porque no evitan la infección y crean resistencia. ~ Sin antibióticos profilácticos
+Lo que sí se usa es una crema con antibiótico sobre la piel, como la sulfadiazina de plata. ~ Sulfadiazina de plata
 == Complicaciones | ["cards",[["🎈","Compartimental abdominal"],["💉","Infección del catéter"],["🦵","Trombosis: hasta 25 %"],["🔪","Circunferencial: escarotomía"]]]
 Si le das mucho líquido, puede hacer compartimental: sube la presión en la vía aérea. ~ Presión alta en la vía aérea ~ Conarem 2023
 Tiene mucho riesgo de infección por el catéter. ~ Infección del torrente sanguíneo ~ Conarem Sub 2023
@@ -271,7 +271,7 @@ Vemos primero los factores que la frenan, después las enfermedades hereditarias
 == Los factores | ["cards",[["🍬","Diabetes"],["💊","Corticoides"],["🍽️","Desnutrición"],["🦠","Infección"],["🫁","Falta de oxígeno"],["☢️","Radiación"]]]
 Todo lo que baja el oxígeno o las defensas la frena. ~ Hipoxia, diabetes, corticoides, desnutrición
 La vitamina C hace falta para el colágeno. La A revierte el efecto de los corticoides. ~ Vitamina C: colágeno · Vitamina A: contra corticoides
-El zinc también. ~ Zinc: epitelización
+También hace falta zinc, porque participa en la formación de la piel nueva. ~ Zinc: epitelización
 == Las heredadas | ["scale",[["warn","Ehlers-Danlos","piel elástica, hernias, colágeno defectuoso"],["warn","Marfan","fibrilina: alto, aorta"],["warn","Osteogénesis imperfecta","colágeno I: huesos frágiles"]]]
 Un niño con hernias que se repiten y moretones: Ehlers Danlos. ~ Hernias + hematomas en un niño: Ehlers-Danlos
 == Cicatriz de más | ["scale",[["ok","Hipertrófica","no sale del borde, mejora sola"],["bad","Queloide","se pasa del borde, vuelve"]]]
@@ -281,7 +281,7 @@ Son la causa más común de obstrucción del intestino delgado. ~ Adherencias: 1
 Se previenen tratando bien los tejidos: sin dejar que se sequen y sin isquemia. ~ Evitar desecación e isquemia ~ Conarem 2023
 == Caso | ["caso",["💊","Toma prednisona hace años y necesita una cirugía de abdomen.","¿Con qué ayudás a la herida?"]]
 El corticoide frena la inflamación, y sin inflamación no arranca la reparación. ~ Corticoide: frena la fase inflamatoria
-La vitamina A contrarresta ese efecto. ~ Vitamina A: revierte el efecto
+La vitamina A sirve para contrarrestar ese efecto de los corticoides. ~ Vitamina A: revierte el efecto
 Y controlá la glucemia, la nutrición y el cigarrillo. ~ Glucemia, nutrición, no fumar
 == Queloide | ["cards",[["👂","Oreja"],["🫁","Esternón"],["💪","Hombro"],["✂️","Cortarlo solo: vuelve"]]]
 Sale en oreja, esternón y hombros, y más en piel oscura. ~ Oreja, preesternal, deltoides

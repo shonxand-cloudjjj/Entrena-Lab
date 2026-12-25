@@ -10,11 +10,11 @@ El prematuro se corrige según cuánto pesó. ~ <1.000 g: 3 años · <1.500: 2 �
 Yodo y hierro son los que quitan potencial cognitivo. ~ Yodo y hierro ~ Conarem 2018
 La leche materna tiene poca vitamina D. ~ Suplementar vitamina D ~ Conarem Sub 2025
 == Anemia | ["cards",[["🧊","Come hielo o tierra: hierro"],["💊","3–6 mg/kg de hierro elemental"],["📅","Hierro desde el 4.º mes"]]]
-Pálido y come hielo: falta hierro. ~ Pica y pagofagia: ferropenia ~ Conarem Sub 2024
+Un niño pálido que come hielo o tierra tiene, casi seguro, falta de hierro. ~ Pica y pagofagia: ferropenia ~ Conarem Sub 2024
 La dosis se calcula en hierro elemental. ~ 3–6 mg/kg/día de hierro elemental ~ FCM-UNA 2022 y 2026
 == Parásitos | ["cards",[["🌙","Pica de noche atrás: oxiuros"],["🪢","Ovillo que tapa: Ascaris"],["🐕","Perro: Toxocara"],["🦶","Pie descalzo: uncinaria, Strongyloides"]]]
 Panza hinchada y elimina lombrices: obstrucción por Ascaris. ~ Obstrucción intestinal: Ascaris ~ Conarem 2023 y Sub 2024
-Entamoeba: metronidazol. ~ Amebiasis: metronidazol ~ Conarem 2021
+La amebiasis, causada por la Entamoeba, se trata con metronidazol. ~ Amebiasis: metronidazol ~ Conarem 2021
 == ¡Listo! | ["cards",[["🥣","11 clases cortas"],["🐾","Un tema a la vez"]]]
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
@@ -37,7 +37,7 @@ Con la talla es distinto: debajo de menos dos ya es talla baja. ~ Talla baja: <�
 Edema en los dos pies es grave, aunque el peso esté bien. ~ Edema bilateral: siempre grave
 Hacia arriba: más de uno, sobrepeso, y más de dos, obesidad. En percentiles, noventa y cinco. ~ Obesidad: >+2 DE o IMC ≥p95 ~ Conarem 2022
 == Caso | ["caso",["📊","Niña de 3 años. P/T entre −1 y −2, T/E entre −2 y −3, PC normal.","¿Diagnóstico completo?"]]
-Vamos una por una.
+Tenés tres medidas, así que las miramos una por una.
 Peso para la talla en menos uno: riesgo de desnutrición. ~ P/T −1 a −2: riesgo
 Talla en menos dos: talla baja. Cabeza normal. ~ T/E −2 a −3: talla baja
 Se dice todo junto: riesgo de desnutrición, talla baja, normocéfala. ~ Riesgo de desnutrición + talla baja + normocéfalo ~ Conarem 2025
@@ -77,7 +77,7 @@ Señales de que pasó la etapa: vuelve el apetito y baja el edema. ~ Pasa de fas
 == Vitamina A | ["cards",[["50.000","UI: menos de 6 meses"],["100.000","UI: 6 a 12 meses"],["200.000","UI: más de 1 año"]]]
 A los ocho meses, cien mil unidades. ~ 6–12 meses: 100.000 UI ~ Conarem Sub 2023 y Sub 2026
 == Caso | ["caso",["⚠️","Niño grave. Al tercer día le dan F-100 a voluntad. Al quinto: taquicardia, hígado grande, no respira bien, fósforo de 0,9.","¿Qué pasó?"]]
-Comió demasiado rápido: síndrome de realimentación.
+Lo realimentaron demasiado rápido, y apareció un síndrome de realimentación.
 La insulina metió el fósforo, el potasio y el magnesio en la célula. ~ ↓Fósforo, ↓K, ↓Mg
 Volver atrás con la comida, y reponer. ~ Reducir aporte + reponer
 La alarma es un pulso y una respiración que suben de golpe. ~ Alerta: ↑FC y ↑FR
@@ -92,7 +92,7 @@ Manchas de Bitot: como espuma blanca en la conjuntiva. ~ Bitot: placas espumosas
 La forma que trabaja en la célula es el ácido retinoico. ~ Forma más activa: ácido retinoico ~ Conarem 2019
 Mucha también es mala: fontanela abombada y dolor de cabeza. ~ Exceso: seudotumor cerebral
 == Vitamina D | ["steps",["Sin vitamina D no entra calcio","Baja el calcio, sube la PTH","Baja el fósforo","El hueso no se endurece: raquitismo"]]
-El hueso crece, pero blando. ~ Raquitismo: mala mineralización
+En el raquitismo, el hueso sigue creciendo, pero queda blando porque no se mineraliza. ~ Raquitismo: mala mineralización
 El cursillo dice alta mineralización. Es al revés: mala mineralización. ~ 📝 Nota: el PDF dice «alta mineralización»; es deficiente
 Muñecas anchas, rosario en las costillas, piernas arqueadas y fosfatasa alcalina alta. ~ Rosario, muñecas anchas, FA alta
 == Dar y no pasarse | ["scale",[["ok","Menor de 1 año","400 UI por día"],["warn","Leche materna","trae poca"],["bad","Exceso","calcio alto: vómitos, poliuria, cálculos"]]]
@@ -120,12 +120,12 @@ Sin vitamina C no hay buen colágeno: escorbuto. ~ Escorbuto: encías, dolor de 
 Ayuda a absorber el hierro. Dalos juntos. ~ Mejora la absorción de hierro
 El rosario del escorbuto es puntiagudo y duele. El del raquitismo es redondo y no duele. ~ Rosario: escorbuto doloroso · raquitismo indoloro
 == Zinc y yodo | ["scale",[["warn","Zinc","no crece, dermatitis en boca y ano, diarrea"],["bad","Yodo","1.ª causa evitable de daño cognitivo"]]]
-Zinc: crecimiento y cientos de enzimas. ~ Zinc: crecimiento lineal, enzimas ~ Conarem 2023 y 2024
-Yodo y hierro protegen el cerebro. ~ Yodo y hierro: potencial cognitivo ~ Conarem 2018
+El zinc hace falta para crecer y para que funcionen cientos de enzimas. ~ Zinc: crecimiento lineal, enzimas ~ Conarem 2023 y 2024
+El yodo y el hierro son los que protegen el desarrollo del cerebro. ~ Yodo y hierro: potencial cognitivo ~ Conarem 2018
 No des zinc y hierro a la misma hora, porque compiten. ~ Zinc e hierro: separar
 == Caso | ["caso",["🌽","Niño de 5 años desnutrido que come casi solo maíz. Manchas oscuras en cuello y manos, justo donde da el sol. Diarrea.","¿Qué falta?"]]
 La mancha en el cuello es el collar de Casal. ~ Collar de Casal: niacina
-Pelagra: niacina, y comida variada. ~ Pelagra: B3
+Es pelagra, por falta de niacina. Se trata con niacina y una comida variada. ~ Pelagra: B3
 
 # 🩸 | Anemia: por dónde empezar
 == De qué hablamos | ["steps", ["El número", "El camino", "Cómo se adapta", "Las que confunden", "Un caso para pensar"]]
@@ -136,7 +136,7 @@ El corte depende de la edad: once, once y medio, doce. ~ 11 – 11,5 – 12 g/dl
 Los primeros tres estudios: hemograma, frotis y reticulocitos. ~ Hemograma, frotis, reticulocitos ~ Conarem Sub 2026
 == El camino | ["steps",["¿Reticulocitos altos? Se rompen o se pierden","¿Bajos? No se fabrican","Mirar el tamaño: VCM","Chico: hierro, talasemia","Grande: folato, B12"]]
 Los reticulocitos te dicen si la médula está respondiendo. ~ Altos: hemólisis o sangrado · Bajos: producción
-El tamaño ordena el resto. ~ Micro, normo o macrocítica
+El tamaño del glóbulo rojo te dice por qué camino seguir. ~ Micro, normo o macrocítica
 == Cómo se adapta | ["cards",[["💓","Late más"],["🫁","Saca más oxígeno"],["🧠","Manda sangre al cerebro"],["👂","Soplo por flujo"]]]
 Sube el gasto cardíaco. Lo que no baja es el consumo de oxígeno. ~ No disminuye el consumo de O₂ ~ FCM-UNA 2024
 Por eso muchas veces se oye un soplo. ~ Soplo funcional ~ FCM-UNA 2026
@@ -181,8 +181,8 @@ Coombs positivo, autoinmune. Negativo, mirá la forma. ~ Coombs: separa la inmun
 == Drepanocítica | ["scale",[["bad","Fiebre","urgencia: ceftriaxona, neumococo"],["bad","Dolor","vasooclusión; dactilitis en el bebé"],["bad","Bazo que crece de golpe","secuestro: shock"],["bad","Tórax agudo","fiebre + infiltrado"]]]
 Con fiebre no se espera: ya no tiene bazo que lo defienda. ~ Fiebre: emergencia, asplenia funcional
 Dedos hinchados en un bebé es lo primero. ~ 1.ª manifestación: dactilitis
-Osteomielitis por Salmonella. ~ Osteomielitis: Salmonella y S. aureus
-Hidroxiurea, vacunas y penicilina preventiva. ~ Hidroxiurea, penicilina, vacunas
+En estos niños, la infección del hueso muchas veces es por Salmonella. ~ Osteomielitis: Salmonella y S. aureus
+Se les da hidroxiurea, todas las vacunas, y penicilina para prevenir infecciones. ~ Hidroxiurea, penicilina, vacunas
 == Esferocitosis y G6PD | ["scale",[["warn","Esferocitosis","familia, bazo grande, CHCM alta, cálculos"],["warn","G6PD","varón; habas, sulfas, infección"]]]
 Esferocitosis: sacar el bazo la cura, desde los seis años. ~ Esplenectomía: ≥6 años, vacunar antes
 Orina oscura uno o dos días después de comer habas: G seis P D. ~ G6PD: hemólisis a las 24–48 h
@@ -211,7 +211,7 @@ Se trata con ivermectina. Hacelo antes de dar corticoides, porque se disemina. ~
 Caminito rojo que avanza y pica: larva migrans cutánea. ~ Tracto serpiginoso: larva migrans ~ FCM-UNA 2023
 == Oxiuros y Trichuris | ["scale",[["ok","Oxiuros","pica de noche, no duerme; cinta adhesiva"],["bad","Trichuris","disentería, prolapso rectal"]]]
 El hombre es el único huésped del oxiuro. No le eches la culpa al perro. ~ Único huésped: el hombre ~ Conarem 2022
-Pica de noche y no duerme. ~ Prurito nocturno, sueño interrumpido ~ FCM-UNA 2023
+Los oxiuros pican de noche alrededor del ano, y por eso el niño no duerme bien. ~ Prurito nocturno, sueño interrumpido ~ FCM-UNA 2023
 Se trata toda la familia, y se repite a las dos semanas. ~ Albendazol a todos; repetir a las 2 semanas
 == Caso | ["caso",["🤢","Niño de 5 años, zona rural. Vómitos, panza hinchada hace 2 días, vomitó una lombriz. Se palpa una masa que se mueve.","¿Le das albendazol?"]]
 Masa, vómitos y lombriz: ovillo de Ascaris. ~ Obstrucción por Ascaris
@@ -224,7 +224,7 @@ Ahora vemos parásitos distintos a los gusanos comunes. Los protozoos son de una
 Lo importante es reconocer qué cuadro da cada uno, porque el tratamiento cambia.
 == Ameba y Giardia | ["scale",[["bad","Entamoeba","sangre y moco; absceso en el hígado"],["warn","Giardia","sin sangre, grasosa, gases, no crece"]]]
 Ameba: colon y sangre. Metronidazol, y después un amebicida luminal. ~ Metronidazol + paromomicina ~ Conarem 2021
-Giardia: duodeno, heces grasosas y flatulencia. ~ Diarrea, hinchazón, flatulencia ~ FCM-UNA 2024
+La Giardia vive en el duodeno, y causa materia fecal con grasa y muchos gases. ~ Diarrea, hinchazón, flatulencia ~ FCM-UNA 2024
 Alcanzan diez quistes, y el cloro no los mata. Hay que hervir el agua. ~ 10–100 quistes; resisten cloro y UV ~ Conarem Sub 2026
 Más en déficit de I g A y en fibrosis quística. ~ Inmunodeficiencia, fibrosis quística ~ Conarem Sub 2023
 == Toxocara | ["scale",[["bad","Visceral","1–2 años, cachorro, hígado grande, eosinófilos"],["bad","Ocular","mayor, un ojo, sin eosinofilia"]]]
@@ -242,11 +242,11 @@ La sarna y los piojos son parásitos que viven en la piel y en el pelo. No son p
 Por eso el error más común es tratar solo al niño. Vemos cómo se reconocen y cómo se tratan bien.
 == Escabiosis | ["cards",[["🌙","Pica de noche"],["👨‍👩‍👧","Toda la familia"],["🖐️","Entre los dedos, muñecas"],["👶","Lactante: palmas, plantas, cabeza"]]]
 Pica de noche y a todos en la casa: sarna. ~ Prurito nocturno + convivientes
-La marca típica es el surco. ~ Lesión clásica: túnel o surco
+La lesión típica es el surco, que es el túnel que cava el parásito en la piel. ~ Lesión clásica: túnel o surco
 En el lactante aparece en cabeza, palmas y plantas. ~ Lactante: cuero cabelludo, palmas, plantas
 == Tratamiento | ["steps",["Permetrina al 5 %, 8–14 horas","Lactante: también la cabeza","A toda la casa el mismo día","Lavar ropa y sábanas","Repetir en una semana"]]
 En el lactante la crema va en todo el cuerpo, incluida la cabeza. ~ <2 años: incluir cuero cabelludo ~ Conarem Sub 2026
-Grave o inmunodeprimido: ivermectina por boca. ~ Grave: ivermectina oral ~ Conarem Sub 2023
+Si es muy extensa, o el niño no tiene defensas, se da ivermectina por boca. ~ Grave: ivermectina oral ~ Conarem Sub 2023
 La picazón puede seguir dos a cuatro semanas, y no es fracaso. ~ Prurito residual: 2–4 semanas
 == Piojos | ["cards",[["👧","3–12 años"],["🤝","Cabeza con cabeza"],["🚫","Lindano y malatión: no en lactantes"]]]
 Se contagia de cabeza a cabeza. No vuelan ni saltan. ~ Contacto directo

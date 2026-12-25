@@ -11,8 +11,8 @@ Y su objetivo es distribuir los recursos de manera equitativa y justa. ~ Distrib
 U S F estándar urbana: de tres mil quinientas a cinco mil personas. ~ USF estándar: 3.500–5.000 ~ Conarem 2020, 2023 y 2024
 La minga ambiental, una vez al año. ~ Minga: 1 por año ~ Conarem 2022
 == Promoción | ["scale",[["ok","Carta de Ottawa","1986: promoción de la salud"],["warn","Prevención primaria","antes de enfermar"],["warn","Secundaria","detectar temprano"]]]
-Ottawa es promoción de la salud. ~ Ottawa: promoción ~ Conarem 2018 y 2022
-Diagnóstico y tratamiento temprano: prevención secundaria. ~ Secundaria: diagnóstico precoz ~ Conarem 2019 y 2022
+La Carta de Ottawa es el documento de la promoción de la salud. ~ Ottawa: promoción ~ Conarem 2018 y 2022
+Encontrar una enfermedad temprano y tratarla es prevención secundaria. ~ Secundaria: diagnóstico precoz ~ Conarem 2019 y 2022
 == Lo que más mata | ["bars",[["Circulatorio",100,"141,9"],["Tumores",48,"68,2"],["Respiratorio",39,"55,9"]]]
 Primero, el aparato circulatorio. Segundo, los tumores. ~ 1.º circulatorio · 2.º tumores ~ Conarem 2020, 2021, 2023 y 2024
 En dos mil veintiuno el covid los pasó a todos, pero el examen marca circulatorio. ~ 📝 Nota: covid 2021, 194 por 100.000
@@ -40,7 +40,7 @@ Universal, integral, equitativo, eficiente, flexible y participativo. ~ Las 6 de
 También tiene que cuidar a la familia de fundirse por una enfermedad. ~ Proteger de las consecuencias económicas
 == Caso | ["caso",["🧾","Marcos trabaja con contrato y le descuentan del sueldo para el IPS. Se atienden él, su esposa y sus hijos.","¿Qué modelo es?"]]
 Cuota obligatoria, atada al trabajo, y cubre a la familia. ~ Cuota + trabajo + familia
-Seguro social, modelo Bismarck. ~ Bismarck
+Es el modelo del seguro social, que se llama Bismarck. ~ Bismarck
 El I P S se financia entre tres: nueve por ciento el trabajador, catorce la patronal, y uno y medio el Estado. ~ IPS: 9 % + 14 % + 1,5 % ~ Conarem 2019
 
 # 🧭 | Determinantes y equidad
@@ -54,34 +54,34 @@ La cohesión social es el puente entre la posición social y la salud. ~ Cohesi�
 == Las cuatro categorías | ["cards",[["🌳","Ambientales: agua, aire, suelo"],["👥","Socioeconómicos y culturales"],["🏥","Servicios de salud"],["🧬","Biológicos"]]]
 Donde nacés, vivís y trabajás pesa más que tus genes. ~ Circunstancias donde se nace, vive y trabaja
 == Palabras que se confunden | ["scale",[["ok","Equidad","sin diferencias INJUSTAS"],["ok","Solidaridad","trabajar juntos por el bien común"],["ok","Acceso universal","sin barreras"],["ok","Cobertura","el sistema tiene CAPACIDAD"]]]
-Equidad: ausencia de diferencias injustas. ~ Equidad ~ Conarem 2018 y 2024
-Acceso es que no haya barreras. ~ Acceso: sin barreras ~ Conarem 2018, 2023 y 2026
+Equidad quiere decir que no haya diferencias injustas entre las personas. ~ Equidad ~ Conarem 2018 y 2024
+Acceso quiere decir que no haya barreras para atenderse. ~ Acceso: sin barreras ~ Conarem 2018, 2023 y 2026
 Cobertura es que haya con qué responder: locales, personal, remedios y plata. ~ Cobertura: capacidad de responder ~ Conarem 2019 y 2024
 Las industrias que venden lo que hace mal son determinantes comerciales. ~ Determinantes comerciales: barrera ~ Conarem 2025
 == Caso | ["caso",["🚌","En una compañía hay USF con médico y remedios. Pero no hay colectivo, y la señora que solo habla guaraní dice que nadie le entiende.","¿Falta acceso o cobertura?"]]
 Hay médico y hay remedios: capacidad hay. ~ Cobertura: presente
 Lo que falla es llegar y entenderse: barrera geográfica y cultural. ~ Barreras geográfica y sociocultural
-Falta acceso. ~ Problema de ACCESO
+Entonces, el problema es de acceso, no de cobertura. ~ Problema de ACCESO
 
 # 📜 | Política Nacional 2015–2030
 == De qué hablamos | ["steps", ["Valores: son cuatro", "Principios: son nueve", "Las siete estrategias", "Un caso para pensar"]]
 La Política Nacional de Salud es el documento que dice hacia dónde quiere ir Paraguay en salud, desde dos mil quince hasta dos mil treinta. Su meta es que todos tengan acceso y cobertura. ~ Política Nacional: el plan de salud hasta 2030
 El examen pregunta listas: cuáles son los valores, cuáles los principios y cuáles las estrategias. La trampa es que mezclan una lista con otra.
 == Valores: son cuatro | ["cards",[["🫀","Derecho a la salud"],["⚖️","Equidad"],["🤝","Solidaridad"],["🌈","Respeto a la diversidad"]]]
-Solo cuatro valores. Aprendételos de memoria. ~ 4 valores ~ Conarem 2020, 2021 y 2022
-Derecho, equidad, solidaridad y diversidad. ~ Derecho, equidad, solidaridad, diversidad
+Los valores son solamente cuatro, así que conviene aprenderlos de memoria. ~ 4 valores ~ Conarem 2020, 2021 y 2022
+Son el derecho a la salud, la equidad, la solidaridad y el respeto a la diversidad. ~ Derecho, equidad, solidaridad, diversidad
 Si la opción dice eficiencia o integralidad, es un principio, no un valor. ~ Trampa: eficiencia es principio
 == Principios: son nueve | ["cards",[["🌍","Universalidad · Integralidad"],["💛","Calidad y humanización"],["⚙️","Eficiencia · Sostenibilidad"],["🔎","Responsabilidad · Transparencia"],["🗣️","Participación · Intersectorialidad"]]]
 Integralidad: desde la promoción hasta los paliativos y el autocuidado. ~ Integralidad ~ Conarem 2020
 Sostenibilidad: que dure para las próximas generaciones. ~ Sostenibilidad: estable en el tiempo
-Intersectorialidad: trabajar con otros sectores. ~ Intersectorialidad ~ Conarem 2018
+Intersectorialidad quiere decir trabajar junto con otros sectores, como educación. ~ Intersectorialidad ~ Conarem 2018
 == Las siete estrategias | ["steps",["Rectoría y gobernanza","Atención primaria en redes","Acción intersectorial","Eficiencia del sistema","Talento humano","Fronteras; y 7: medicamentos"]]
-La cinco es el talento humano. ~ Estrategia 5: talento humano ~ Conarem 2020
+La estrategia número cinco es el desarrollo del talento humano. ~ Estrategia 5: talento humano ~ Conarem 2020
 El objetivo grande: acceso y cobertura universal, para reducir las inequidades. ~ Objetivo: acceso y cobertura universales ~ Conarem 2024
 == Caso | ["caso",["🎯","Te preguntan: «¿Cuál de estos es un VALOR de la Política Nacional? Eficiencia, sostenibilidad, solidaridad o transparencia».","¿Cuál marcás?"]]
 Repasá los cuatro: derecho, equidad, solidaridad y diversidad.
-Solidaridad es la única. ~ Solidaridad
-Las otras tres son principios. ~ Eficiencia, sostenibilidad y transparencia: principios
+De las opciones, la única que es un valor es la solidaridad. ~ Solidaridad
+Las otras tres son principios, y por eso están mal. ~ Eficiencia, sostenibilidad y transparencia: principios
 
 # 🏢 | El Sistema Nacional de Salud
 == De qué hablamos | ["steps", ["Ley 1032 del 96", "Las tres direcciones", "Quiénes lo forman", "Segmentado y fragmentado", "Un caso para pensar"]]
@@ -89,25 +89,25 @@ En Paraguay hay muchas instituciones que atienden: el Ministerio, el I P S, las 
 Vemos para qué se creó, qué hace cada dirección, y por qué se dice que está segmentado y fragmentado.
 == Ley 1032 del 96 | ["cards",[["🎯","Objetivo: distribuir con equidad"],["🧱","Pilar: atención integral"],["📜","Fundamento: derecho a la salud"],["👥","Para toda la población"]]]
 Objetivo, distribuir de forma equitativa y justa los recursos. ~ Objetivo ~ Conarem 2025 y 2026
-Pilar básico, la atención integral. ~ Pilar: atención integral ~ Conarem 2026
+Su pilar básico es la atención integral. ~ Pilar: atención integral ~ Conarem 2026
 Fundamento, una política que haga real el derecho a la salud. ~ Fundamento: vigencia del derecho a la salud ~ Conarem 2026
-Beneficiarios, todos. ~ Beneficiarios: la población total ~ Conarem 2023
+Los beneficiarios son todos los habitantes, no solo los que aportan. ~ Beneficiarios: la población total ~ Conarem 2023
 == Las tres direcciones | ["scale",[["ok","Dirección Médica Nacional","normas y gerencia"],["ok","Fondo Nacional de Salud","la plata"],["ok","Superintendencia","acredita y controla la calidad"]]]
-Dirección Médica: normaliza y gerencia. ~ Dirección Médica Nacional ~ Conarem 2018
-Fondo Nacional: financia. ~ Fondo Nacional de Salud ~ Conarem 2021
-Superintendencia: acredita y controla la calidad. ~ SUPSALUD ~ Conarem 2020 y 2022
+La Dirección Médica Nacional pone las normas y gerencia los servicios. ~ Dirección Médica Nacional ~ Conarem 2018
+El Fondo Nacional de Salud se ocupa del financiamiento. ~ Fondo Nacional de Salud ~ Conarem 2021
+La Superintendencia de Salud acredita los servicios y controla la calidad. ~ SUPSALUD ~ Conarem 2020 y 2022
 Acreditar es evaluar cada tanto, para garantizar calidad. ~ Acreditación: evaluación periódica ~ Conarem 2023
 == Quiénes lo forman | ["scale",[["ok","Integradas","públicas, o >50 % de plata del Estado"],["warn","Adscriptas o coordinadas","privadas, con o sin fines de lucro"],["warn","Mixta","Cruz Roja"]]]
 Privada, con lucro o sin lucro: adscripta. ~ Adscriptas: derecho privado ~ Conarem 2025
 Entre el Ministerio y el I P S está casi todo lo público. ~ MSPBS + IPS: 95 % del sector público
 El Ministerio es rector: pone las normas y los programas. ~ Rectoría: MSPBS ~ Conarem 2018
 == Segmentado y fragmentado | ["scale",[["bad","Segmentación","PERSONAS separadas por trabajo o dinero"],["bad","Fragmentación","SERVICIOS que no se coordinan"]]]
-Segmentar separa a la gente. ~ Segmentación: por inserción laboral o pago ~ Conarem 2019 y 2023
-Fragmentar separa a los servicios. ~ Fragmentación: sin coordinación ~ Conarem 2019, 2021 y 2022
+Segmentar es separar a la gente, según su trabajo o su dinero. ~ Segmentación: por inserción laboral o pago ~ Conarem 2019 y 2023
+Fragmentar es que los servicios trabajen por separado, sin coordinarse. ~ Fragmentación: sin coordinación ~ Conarem 2019, 2021 y 2022
 Resultado: el mismo derecho en el papel, y distintos beneficios en la práctica. ~ Beneficios desiguales ~ Conarem 2026
 == Caso | ["caso",["🔁","Una señora sin seguro va a una USF, la mandan al hospital sin papel, y ahí le repiten todos los análisis porque no se comunican.","¿Segmentación o fragmentación?"]]
 El problema es que dos servicios no se hablan. ~ Falla la coordinación
-Fragmentación. ~ Fragmentación
+Entonces, lo que describe el caso es fragmentación. ~ Fragmentación
 Si te dijeran que a ella le toca otro hospital por no tener seguro, sería segmentación. ~ Por no tener seguro: segmentación
 
 # 📋 | FESP: funciones esenciales
@@ -116,7 +116,7 @@ Las Funciones Esenciales de Salud Pública, que se abrevian FESP, son las tareas
 Son once, y están numeradas. El problema es que existen dos listas con números distintos, y por eso confunden. Lo aclaramos.
 == Para qué son | ["cards",[["🔎","Evaluar: 1, 2, 3"],["📜","Políticas: 4, 5"],["💰","Recursos: 6, 7, 8"],["🚪","Acceso: 9, 10, 11"]]]
 Son las competencias y acciones para mejorar la salud de la población. ~ FESP ~ Conarem 2018 y 2021
-Hoy están ordenadas en cuatro grupos. ~ 4 grupos: evaluación, políticas, recursos, acceso
+En la lista nueva, las funciones están agrupadas en cuatro grupos. ~ 4 grupos: evaluación, políticas, recursos, acceso
 == Hay dos listas | ["scale",[["warn","La de Paraguay","3 promoción · 8 recursos humanos"],["ok","La renovada de la OPS","3 investigación · 6 recursos humanos"]]]
 Ésta es la trampa: el número cambia según la lista. ~ 📝 Nota: valen las dos; si no aclaran, la de Paraguay
 En la de Paraguay, la tres es promoción de la salud. ~ Paraguay: FESP 3, promoción ~ Conarem 2023
@@ -125,12 +125,12 @@ Recursos humanos es la ocho en una, y la seis en la otra. ~ RR. HH.: 8 (Paraguay
 Guiate por el nombre de la función, más que por el número. ~ Leer el nombre, no el número
 == Las que no cambian | ["steps",["1: seguimiento y análisis de la situación","2: vigilancia, investigación y control de riesgos"]]
 Evaluar cómo está la gente y cómo andan los servicios: uno. ~ FESP 1 ~ Conarem 2023
-Vigilar brotes y riesgos: dos. ~ FESP 2: vigilancia
+La función dos es vigilar los brotes y controlar los riesgos. ~ FESP 2: vigilancia
 == Cómo le fue a Paraguay | ["bars",[["Promoción",77,"77 %"],["RR. HH.",67,"67 %"],["Acceso",66,"66 %"],["Regulación",43,"43 %"],["Calidad",17,"17 %"]]]
 En la medición de dos mil ocho, la mejor fue promoción. ~ Mejor: promoción, 77 %
-La peor, garantizar la calidad. ~ Peor: calidad, 17 %
+La peor calificada fue garantizar la calidad de los servicios. ~ Peor: calidad, 17 %
 == Caso | ["caso",["📚","El Ministerio capacita al personal según lo que necesita cada región, y evalúa los resultados.","¿Qué función es?"]]
-Capacitar gente: desarrollo de recursos humanos. ~ Desarrollo de recursos humanos ~ Conarem 2024
+Capacitar al personal corresponde al desarrollo de recursos humanos. ~ Desarrollo de recursos humanos ~ Conarem 2024
 El Word de exámenes la marca como ocho, y un simulacro como seis: son las dos listas. ~ FESP 8 o 6 según la lista
 
 # 🏡 | Atención primaria
@@ -138,11 +138,11 @@ El Word de exámenes la marca como ocho, y un simulacro como seis: son las dos l
 La atención primaria de la salud es una forma de organizar el sistema que empieza cerca de la casa de la gente, previene antes de curar, y hace participar a la comunidad. Se definió en Alma Ata, en mil novecientos setenta y ocho. ~ APS: la salud cerca de la gente
 Vemos esa definición, sus características, y qué cosas la ayudan o la frenan.
 == Alma-Ata | ["cards",[["🔬","Con ciencia"],["👍","Aceptada por la gente"],["💵","A un costo que se pueda"],["🗣️","Con participación"]]]
-Métodos prácticos, científicos y socialmente aceptables. ~ APS: Alma-Ata ~ Conarem 2018 y 2023
+Alma Ata la definió como atención con métodos prácticos, científicos y socialmente aceptables. ~ APS: Alma-Ata ~ Conarem 2018 y 2023
 Es lo esencial, lo más cerca posible de la casa. ~ Primer contacto
 No es solo atender: coordina con otros sectores. ~ Intersectorial ~ Conarem 2018 y 2023
 == Las cuatro C | ["steps",["Contacto primero","Continua","Comprensiva","Coordinada"]]
-Primer contacto, continua, comprensiva y coordinada. ~ Las 4 C
+Son cuatro: tiene que ser el primer contacto, continua, comprensiva y coordinada. ~ Las 4 C
 Longitudinalidad es que el mismo equipo te siga a lo largo de la vida. ~ Longitudinalidad: vínculo en el tiempo
 == Valores, principios y elementos | ["scale",[["ok","Valores: 3","derecho, equidad, solidaridad"],["ok","Principios: 7","participación, justicia social, sostenibilidad, intersectorialidad…"],["ok","Elementos","primer contacto, cobertura, equipo"]]]
 En la atención primaria los valores son tres, no cuatro. ~ APS: 3 valores
@@ -151,10 +151,10 @@ Necesita un marco legal sólido, y recursos que se sostengan. ~ Marco legal + re
 Se adapta a cualquier país, y hay evidencia de que funciona. ~ Adaptable, con evidencia ~ Conarem 2025
 == Lo que ayuda y lo que frena | ["scale",[["ok","Ayuda","cobertura universal, servicios según necesidad"],["bad","Frena","mal empleo, poca formación, pensar solo en curar"]]]
 Mal empleo y competencias flojas: barrera de recursos humanos. ~ Barrera: empleo y competencias ~ Conarem 2026
-Cobertura universal y coordinación: facilitadores. ~ Facilitador: cobertura y coordinación ~ Conarem 2026
+La cobertura universal y la coordinación son facilitadores de la atención primaria. ~ Facilitador: cobertura y coordinación ~ Conarem 2026
 == Caso | ["caso",["🏥","Un intendente quiere gastar todo el presupuesto en un tomógrafo. La mitad de las embarazadas no se controla.","¿Qué le decís?"]]
 Plata concentrada en alta tecnología es una barrera para la atención primaria. ~ Barrera: gasto en alta tecnología
-Primero, equipos cerca de la gente. ~ Priorizar el primer nivel
+Lo primero es poner equipos de salud cerca de la gente. ~ Priorizar el primer nivel
 Se resuelve la mayoría de los problemas, y cuesta menos. ~ APS: más costo-eficiente
 
 # 🩺 | La USF por dentro
@@ -164,7 +164,7 @@ Vemos quiénes forman ese equipo, qué tipos de unidad hay, y a dónde se manda 
 == El equipo | ["cards",[["👩‍⚕️","Médico"],["🩺","Lic. enfermería"],["🤰","Lic. obstetricia"],["💉","Auxiliar o técnico"],["🦷","Odontólogo: 1 cada 3 USF"],["🏘️","Agente: hasta 1.000 personas"]]]
 Un odontólogo cada tres U S F. ~ Odontólogo: 1 cada 3 USF
 La pregunta de dos mil veinte dice cada dos. Es la norma vieja. ~ 📝 Nota: para mí, 1 cada 3 (Conarem 2020 decía 2)
-Un agente comunitario cada mil habitantes. ~ Agente comunitario: hasta 1.000
+Hay un agente comunitario cada mil habitantes. ~ Agente comunitario: hasta 1.000
 == Los tipos | ["scale",[["ok","Estándar","L–V 7 a 15; 3.500–5.000"],["ok","Extendida","L–V 7 a 21"],["warn","Satélite","hasta 1.000; la lleva enfermera u obstetra"],["warn","Móvil","itinerante, desde la Región"],["ok","Ampliada","24 horas, con laboratorio"]]]
 Estándar urbana: tres mil quinientos a cinco mil. ~ Estándar ~ Conarem 2020, 2023 y 2024
 Satélite: chica, hasta mil, y depende de otra. ~ Satélite: hasta 1.000 personas
@@ -172,7 +172,7 @@ La ampliada es la única que atiende las veinticuatro horas. ~ Ampliada: 24/7 + 
 == Los niveles | ["layers",["I: USF, baja complejidad","II: distrital, 4 especialidades básicas","III: hospital general, regional","IV: especializado, nacional"]]
 Clínica, cirugía, pediatría y gineco: segundo nivel. ~ 2.º nivel: 4 especialidades ~ Conarem 2020
 Nivel de atención es ordenar los recursos por capas. ~ Nivel: organización estratificada ~ Conarem 2024
-La red se llama Tesai Pyahura. ~ RIISS: Tesai Pyahura
+En Paraguay, la red de servicios se llama Tesai Pyahura. ~ RIISS: Tesai Pyahura
 La referencia va para arriba, y el retorno vuelve con el resumen. ~ Referencia ↑ · Retorno ↓ con epicrisis
 == Caso | ["caso",["🚐","Una comunidad dispersa del Chaco, sin local ni caminos firmes todo el año. Un equipo sale de la Región con vehículo, según un calendario.","¿Qué USF es?"]]
 No tiene local fijo, y va y viene: móvil. ~ USF móvil: itinerante
@@ -187,7 +187,7 @@ Territorializar es ordenar el área y planificar según lo que se encuentra. ~ T
 En la comunidad indígena, primero se habla con el líder, y se respeta su organización. ~ Respetar territorio, líderes y cultura ~ Conarem 2025
 == Los cuatro grupos | ["bars",[["I · Sano",30,"1 vez al año"],["II · Riesgo",60,"2 veces"],["III · Enfermo",60,"2; crónico: 3 o más"],["IV · Discapacidad",90,"3 veces"]]]
 Uno, sano. Dos, riesgo. Tres, enfermo. Cuatro, discapacidad. ~ I–II–III–IV ~ Conarem 2022
-Discapacidad: tres veces al año. ~ Grupo IV: 3 por año ~ Conarem 2025
+A la persona con discapacidad se la controla tres veces al año. ~ Grupo IV: 3 por año ~ Conarem 2025
 Un simulacro pone dos veces. El texto de este año dice tres. ~ 📝 Nota: vale 3 por año
 El hipertenso o diabético también, tres o más. ~ Crónico priorizado: ≥3
 == Principios | ["cards",[["🛡️","Profiláctico"],["🔄","Dinámico"],["➡️","Continuo"],["👤","Individualizado"],["🧩","Integral"],["🌍","Universal"],["👥","En equipo"]]]
@@ -197,7 +197,7 @@ Para contar como dispensarizado tiene que ser del territorio, y estar evaluado y
 Aty guasu, dos veces al año. Minga, una. ~ Aty guasu 2 · Minga 1 ~ Conarem 2022
 == Caso | ["caso",["👵","Doña Eli, 62 años, fuma, sin enfermedades. En el control le encontrás presión alta tres veces.","¿De qué grupo a cuál pasa?"]]
 Fumaba y estaba sana: grupo dos, riesgo. ~ Fumadora: grupo II
-Ahora tiene hipertensión: pasa al tres. ~ HTA: grupo III
+Ahora tiene hipertensión, que es una enfermedad, así que pasa al grupo tres. ~ HTA: grupo III
 Y como es crónica, se la ve tres veces o más. ~ Control ≥3 por año
 Que cambie de grupo es lo dinámico. ~ Principio dinámico
 
@@ -211,19 +211,19 @@ Fijate: ecosistema estable. Si dice inestable, es la trampa. ~ Ecosistema ESTABL
 La definición: dar a la gente los medios para controlar y mejorar su salud. ~ Dar control sobre la propia salud
 == Cinco acciones | ["steps",["Políticas públicas sanas","Ambientes favorables","Acción comunitaria","Aptitudes personales","Reorientar los servicios"]]
 La salud, en todas las áreas de gobierno. ~ Salud en todas las políticas ~ Conarem 2025
-Sin la comunidad no se sostiene. ~ Participación comunitaria ~ Conarem 2025
+Sin la participación de la comunidad, ningún cambio se sostiene. ~ Participación comunitaria ~ Conarem 2025
 Los procesos son tres: mediación, abogacía, e información y comunicación. ~ Mediación, abogacía, comunicación ~ Conarem 2024
 == Promoción y prevención | ["scale",[["ok","Promoción","a TODOS, sobre los determinantes"],["ok","Primaria","sanos en riesgo: vacuna"],["warn","Secundaria","ya empezó, sin síntomas: Papanicolaou"],["bad","Terciaria","enfermo: rehabilitar"]]]
 Vacuna y educación sexual contra el cáncer de cuello: primaria. ~ Primaria: vacuna VPH ~ Conarem 2024
-Buscar y tratar temprano: secundaria. ~ Secundaria ~ Conarem 2019 y 2022
-Primaria baja la incidencia. ~ Primaria: ↓ incidencia ~ Conarem 2022
+La prevención secundaria es buscar la enfermedad temprano y tratarla. ~ Secundaria ~ Conarem 2019 y 2022
+La prevención primaria evita que aparezcan casos nuevos, o sea, baja la incidencia. ~ Primaria: ↓ incidencia ~ Conarem 2022
 == Comunicar | ["steps",["Conocer la realidad","Decidir cómo intervenir","Ejecutar","Monitorear y evaluar"]]
 Público primario es el que tiene que cambiar. El secundario influye en él. ~ Primario: cambia · Secundario: influye
 Adaptar el mensaje a quién lo recibe. ~ Adaptar el mensaje ~ Conarem 2025
 Sala de situación: C controla, T trabaja, D decide. ~ Salas C, T y D
 == Caso | ["caso",["🍼","Campaña para que las madres vacunen. Hacés un taller con las abuelas, porque en ese barrio mandan ellas.","¿Quién es el público primario?"]]
 La que tiene que hacer la acción es la madre: primario. ~ Madres: público primario
-Las abuelas influyen: secundario. ~ Abuelas: público secundario
+Las abuelas influyen sobre las madres, así que son el público secundario. ~ Abuelas: público secundario
 Y para saber por qué no vacunan, un grupo focal. ~ Creencias y miedos: grupo focal ~ Conarem 2021
 
 # 🤰 | Materna, adolescencia y familia
@@ -233,18 +233,18 @@ Vemos qué hace que un control prenatal sea bueno, qué vacunas se ponen, los de
 == Control prenatal | ["cards",[["⏰","Precoz"],["🔁","Periódico"],["🧩","Completo"],["🌍","Amplia cobertura"]]]
 Precoz, periódico, completo y de amplia cobertura. ~ Prenatal eficiente ~ Conarem 2019
 Cuatro controles o más es el indicador. ~ ≥4 controles ~ Conarem 2026
-Ácido fólico, para el tubo neural. ~ Ácido fólico: tubo neural ~ Conarem 2023
+El ácido fólico se da para prevenir los defectos del tubo neural. ~ Ácido fólico: tubo neural ~ Conarem 2023
 El texto de este año dice cinco miligramos, desde dos meses antes. El examen de dos mil veinticuatro marcó tres meses. ~ 📝 Nota: para mí, 3 meses antes (0,4 mg; con riesgo, 5 mg)
 == Vacunas en el embarazo | ["scale",[["ok","Tdpa","una dosis desde las 20 semanas"],["ok","Influenza","desde las 20 semanas"],["ok","Td","si le faltan dosis"],["bad","Rubéola","no; en el puerperio sí"]]]
-Td o Tdpa, e influenza. ~ Td/Tdpa + influenza ~ Conarem 2021
+En el embarazo se ponen la vacuna Td o Tdpa, y la de la influenza. ~ Td/Tdpa + influenza ~ Conarem 2021
 Rubéola tiene virus vivo: se espera al puerperio. ~ Rubéola: puerperio ~ Conarem 2022
 == Anticoncepción y derechos | ["scale",[["ok","1","sin límites"],["ok","2","beneficio mayor que riesgo"],["warn","3","riesgo mayor que beneficio"],["bad","4","riesgo inaceptable"]]]
-Categoría dos: gana el beneficio. ~ Categoría 2 ~ Conarem 2020
+En la categoría dos, el beneficio del método es mayor que el riesgo. ~ Categoría 2 ~ Conarem 2020
 Consentimiento escrito, solo para lo definitivo: ligadura y vasectomía. ~ Ligadura y vasectomía ~ Conarem 2020 y 2024
 No hace falta el permiso de la pareja. ~ Decide solo la persona
 Elegir bien informado es respeto, autonomía y conversación de ida y vuelta. ~ Elección informada ~ Conarem 2025
 == Adolescentes | ["cards",[["10–19","años"],["🤝","Servicios amigables"],["🤐","Confidencialidad"],["👂","Escuchar sin juzgar"]]]
-Atención integral, amigable y con equipo. ~ Servicios amigables e integrales ~ Conarem 2025
+La atención tiene que ser integral, amigable, y con un equipo de distintas profesiones. ~ Servicios amigables e integrales ~ Conarem 2025
 Constitución: artículo sesenta y ocho, salud. Sesenta y uno, planificación familiar. ~ Art. 68: salud · Art. 61: planificación
 == Caso | ["caso",["🧑‍🎓","Chica de 16 años, sola en la USF. Empezó a tener relaciones sin protección, y pide análisis.","¿Le decís que vuelva con la mamá?"]]
 Se la atiende hoy, de forma integral. ~ Atención integral ~ Conarem 2022
@@ -261,26 +261,26 @@ Arriba, la inmediata. En la última línea, la básica. ~ De inmediata a básica
 Se arruinó: anular, no romper, y mandarlo. ~ Anular, no destruir ~ Conarem 2025
 Tinta azul, imprenta, sin siglas y sin dejar en blanco. ~ Tinta azul, sin abreviaturas
 No sabés la causa exacta: la más probable, según la clínica. ~ La más probable ~ Conarem 2026
-Muerte violenta o dudosa: médico forense. ~ Violenta o dudosa: forense
+Si la muerte fue violenta o dudosa, interviene el médico forense. ~ Violenta o dudosa: forense
 == Nació vivo o no | ["scale",[["ok","Respiró una vez","NACIDO VIVO: dos certificados si muere"],["bad","Ninguna señal","defunción fetal"]]]
 Un solo latido, o un movimiento, ya es nacido vivo. ~ Cualquier señal de vida: nacido vivo
 Neonatal precoz, los primeros siete días. Tardía, hasta los veintiocho. ~ Precoz <7 d · Tardía 7–27 d
 Materna: hasta cuarenta y dos días después. Tardía, hasta un año. ~ Materna ≤42 d · Tardía <1 año
 == Las tasas | ["scale",[["warn","Mortalidad general","por 1.000 habitantes"],["warn","Infantil","<1 año, por 1.000 nacidos vivos"],["bad","Materna","por 100.000 nacidos vivos"],["ok","Ajustada por edad","para COMPARAR"]]]
-Infantil, sobre mil nacidos vivos. ~ Infantil: ×1.000 NV ~ Conarem 2018
-Materna, sobre cien mil nacidos vivos. ~ Materna: ×100.000 NV ~ Conarem 2018
+La mortalidad infantil se calcula por cada mil nacidos vivos. ~ Infantil: ×1.000 NV ~ Conarem 2018
+La mortalidad materna se calcula por cada cien mil nacidos vivos. ~ Materna: ×100.000 NV ~ Conarem 2018
 Para comparar dos países con distinta edad, ajustada. ~ Ajustada: comparar poblaciones ~ Conarem 2026
-General, cada mil habitantes. ~ Bruta: ×1.000 hab. ~ Conarem 2021
+La mortalidad general se calcula por cada mil habitantes. ~ Bruta: ×1.000 hab. ~ Conarem 2021
 == Paraguay en números | ["cards",[["74,9","años de vida"],["2,4","hijos por mujer"],["51,9 %","cesáreas (2021)"],["19,7 %","tiene IPS"],["72,9 %","sin seguro"],["0,2","hab/km²: Alto Paraguay"]]]
 Uno de cada cinco tiene I P S, sobre todo en la ciudad. ~ IPS ≈20 %, urbana ~ Conarem 2019, 2020 y 2026
-Alto Paraguay, el menos poblado. ~ Alto Paraguay: 0,2 hab/km² ~ Conarem 2023
-Circulatorio, lo que más mata. ~ Circulatorio ~ Conarem 2021, 2023 y 2024
-Arriba se ensancha la pirámide: envejecemos. ~ Cúspide ancha: envejecimiento ~ Conarem 2026
+El departamento menos poblado es Alto Paraguay. ~ Alto Paraguay: 0,2 hab/km² ~ Conarem 2023
+Lo que más mata en el país son las enfermedades del aparato circulatorio. ~ Circulatorio ~ Conarem 2021, 2023 y 2024
+La punta de la pirámide se ensancha, y eso quiere decir que la población envejece. ~ Cúspide ancha: envejecimiento ~ Conarem 2026
 Si la pregunta da un año, usá el dato de ese año: en dos mil dieciocho, cesáreas cincuenta coma nueve. ~ 2018: cesárea 50,9 %, fecundidad 2,5 ~ Conarem 2021
 == Caso | ["caso",["📝","Hombre diabético. La diabetes le dañó el riñón, el riñón le subió el potasio, y el potasio le paró el corazón.","¿Qué va en la primera línea y qué en la última?"]]
 Paro no se anota: es la forma en que todos morimos. ~ «Paro» no es una causa
-Línea a, hiperpotasemia: lo último. ~ a) Hiperpotasemia
-Línea b, insuficiencia renal crónica. ~ b) Enfermedad renal crónica
+En la línea a va lo último que pasó, que es el potasio alto. ~ a) Hiperpotasemia
+En la línea b va lo que lo provocó, que es la insuficiencia renal crónica. ~ b) Enfermedad renal crónica
 Última línea, diabetes: la básica, la que empezó todo. ~ c) Diabetes: causa básica
 Esa es la que cuentan las estadísticas. ~ Se tabula la causa básica
 
@@ -289,8 +289,8 @@ Esa es la que cuentan las estadísticas. ~ Se tabula la causa básica
 La epidemiología estudia las enfermedades en los grupos de personas, no en un solo paciente: cuántos se enferman, quiénes, dónde y por qué. ~ Epidemiología: cuántos, quiénes, dónde y por qué
 El examen pide las palabras exactas. Vemos cómo se describe un germen, cuándo algo es un brote o una epidemia, los tipos de vigilancia, y cómo se investiga un brote.
 == Las palabras exactas | ["scale",[["ok","Infectividad","entra y se multiplica"],["warn","Patogenicidad","ENFERMA al infectado"],["bad","Virulencia","enferma GRAVE"],["bad","Letalidad","mata a los enfermos"]]]
-Patogenicidad: produce enfermedad. ~ Patogenicidad ~ Conarem 2024
-Epidemiología es frecuencia, distribución y determinantes. ~ Epidemiología ~ Conarem 2026
+Patogenicidad es la capacidad del germen de producir enfermedad en el que infectó. ~ Patogenicidad ~ Conarem 2024
+La epidemiología estudia la frecuencia, la distribución y los determinantes de las enfermedades. ~ Epidemiología ~ Conarem 2026
 == Cuántos y dónde | ["scale",[["ok","Conglomerado","casos juntos, a confirmar"],["ok","Endemia","siempre está"],["warn","Brote","aumento en un lugar chico"],["bad","Epidemia","más de lo esperado, zona grande"],["bad","Pandemia","cruza fronteras"]]]
 Conglomerado puede ser el principio de un brote. ~ Conglomerado → brote → epidemia
 Caso índice es el primero que VE el epidemiólogo. Primario, el que la TRAJO. ~ Índice: detectado · Primario: introdujo
@@ -299,22 +299,22 @@ De la exposición a los síntomas: incubación. ~ Incubación ~ Conarem 2026
 Período patogénico: se rompió el equilibrio y el cuerpo ya cambió. ~ Patogénico ~ Conarem 2023
 La cadena: agente, reservorio, salida, transmisión, entrada y huésped. ~ Cadena: 6 eslabones ~ Conarem 2025
 == Vigilar | ["scale",[["ok","Pasiva","te mandan los datos: barata"],["warn","Activa","vos salís a buscar"],["warn","Centinela","algunos lugares elegidos"],["ok","Universal","todos notifican"]]]
-Información para la acción. ~ Vigilancia: información para la acción
+La vigilancia es reunir información para poder actuar. ~ Vigilancia: información para la acción
 Los eventos obligatorios usan más la universal. ~ ENO: universal ~ Conarem 2024
-Centinela: algunos sitios, según el evento. ~ Centinela ~ Conarem 2021
+En la vigilancia centinela participan solo algunos sitios elegidos. ~ Centinela ~ Conarem 2021
 == Medir en un brote | ["bars",[["Incidencia",90,"casos NUEVOS"],["Prevalencia",60,"todos los que hay"],["Tasa de ataque",75,"incidencia en el brote, en %"]]]
-Velocidad de casos nuevos: incidencia. ~ Incidencia ~ Conarem 2019
-En un brote, tasa de ataque. ~ Tasa de ataque ~ Conarem 2019
+La incidencia mide la velocidad con que aparecen casos nuevos. ~ Incidencia ~ Conarem 2019
+En un brote, esa incidencia se llama tasa de ataque. ~ Tasa de ataque ~ Conarem 2019
 == Causa | ["steps",["Primero la causa, después el efecto","Asociación fuerte","Más dosis, más efecto","Otros estudios coinciden","Si la sacás, mejora"]]
 La única obligatoria es que la causa venga antes. ~ Temporalidad ~ Conarem 2026
 Contestar cuántos: cuantitativa. Contestar por qué: cualitativa. ~ Cualitativa: grupo focal, entrevistas, talleres
 == Caso | ["caso",["🥗","Cumpleaños con 60 personas. 24 con vómitos y diarrea esa noche. Una nena había llegado con diarrea; el primero que consultó fue un tío.","¿Tasa de ataque, primario e índice?"]]
-Veinticuatro sobre sesenta: cuarenta por ciento. ~ Tasa de ataque: 24/60 = 40 %
-La nena la introdujo: caso primario. ~ Nena: caso primario
+Se enfermaron veinticuatro de sesenta, o sea, el cuarenta por ciento. ~ Tasa de ataque: 24/60 = 40 %
+La nena fue la que trajo la enfermedad, así que es el caso primario. ~ Nena: caso primario
 El tío fue el primero que se detectó: caso índice. ~ Tío: caso índice
 Y primero controlás: fuente, transmisión y susceptibles. No esperes el informe final. ~ Control inmediato
 == Definir un caso | ["scale",[["warn","Sospechoso","clínica, sin laboratorio"],["warn","Probable","clínica, laboratorio no definitivo"],["bad","Confirmado","laboratorio definitivo o nexo"],["ok","Descartado","laboratorio negativo"]]]
-Confirmado puede no tener síntomas. ~ Confirmado: con o sin síntomas
+Un caso puede estar confirmado aunque la persona no tenga síntomas. ~ Confirmado: con o sin síntomas
 Un simulacro define sospechoso como «sin evidencia definitiva». En el texto, eso es probable. ~ 📝 Nota: para mí, sospechoso es SIN laboratorio
 
 # 🌎 | IAAS, clima y alimentación
@@ -322,11 +322,11 @@ Un simulacro define sospechoso como «sin evidencia definitiva». En el texto, e
 Cerramos con tres temas cortos. Primero, las infecciones asociadas a la atención de la salud, que son las que el paciente se agarra en el hospital. ~ Hospital, enfermedades que vuelven y alimentación
 Después, por qué aparecen enfermedades nuevas y vuelven las viejas. Y al final, el clima, la pobreza y la alimentación, con los programas del país.
 == Infección en el hospital | ["cards",[["🚿","Sonda urinaria"],["🌬️","Respirador"],["🔪","Herida operatoria"],["🩸","Catéter CENTRAL"]]]
-No estaba, ni incubándose, cuando entró. ~ IAAS: no presente al ingreso
+Es una infección que no estaba, ni se estaba incubando, cuando el paciente entró al hospital. ~ IAAS: no presente al ingreso
 Es el catéter central, no el periférico. ~ Catéter venoso central
-Factores: huésped, agente y ambiente. ~ Huésped, agente, ambiente ~ Conarem 2024
+Los factores que influyen son tres: el paciente, el germen y el ambiente. ~ Huésped, agente, ambiente ~ Conarem 2024
 Lo que más previene es lavarse las manos. ~ Higiene de manos
-Sonda urinaria: riesgo medio. Cirugía: alto. ~ Medio: sonda · Alto: cirugía, inmunodeprimido
+Tener una sonda urinaria es riesgo medio, y una cirugía es riesgo alto. ~ Medio: sonda · Alto: cirugía, inmunodeprimido
 == Lo que vuelve | ["scale",[["warn","Emergente","nueva o que aumenta"],["bad","Reemergente","estaba controlada y volvió"]]]
 Resistencia a los antibióticos: hace que vuelvan. ~ Reemergencia: resistencia ~ Conarem 2025
 Factores: sociales, atención de salud y conducta humana. ~ Factores contribuyentes ~ Conarem 2023 y 2024
@@ -337,7 +337,7 @@ Seguridad es que haya y puedas. Soberanía es decidir. ~ Seguridad: acceso · So
 Sindemia: hambre, obesidad y clima, juntas y peor. ~ Sindemia: epidemias que interactúan
 Pobreza extrema: no alcanza ni para la canasta de alimentos. ~ Extrema: < canasta alimentaria · No extrema: < canasta básica
 == Los programas | ["scale",[["ok","Tekoporã","transferencia de dinero"],["ok","Tenonderã","estabilidad económica"],["ok","Tekoha","título de la tierra"],["ok","PANI","nutrición: <5 años y embarazadas"]]]
-Tekoha es tierra. Tekoporã es dinero. ~ Tekoha: tierra · Tekoporã: transferencia
+El programa Tekoha es para la tierra, y Tekoporã da ayuda en dinero. ~ Tekoha: tierra · Tekoporã: transferencia
 P A N I: chicos menores de cinco y embarazadas. ~ PANI: <5 años y embarazadas
 == Caso | ["caso",["🛏️","Paciente internado por una fractura. Al sexto día, con sonda, tiene fiebre y orina turbia. Un compañero de sala tiene diarrea desde antes de internarse.","¿Las dos son IAAS?"]]
 La del que tiene sonda empezó adentro: sí. ~ Con sonda, día 6: IAAS

@@ -5,9 +5,9 @@
 Vamos con lo que más toman. ~ Pediatría: asma, neuro, endocrino, cardio
 == Asma | ["flow","rev"]
 La tos que vuelve en el niño casi siempre es hiperreactividad bronquial. ~ Tos recurrente: hiperreactividad bronquial ~ Conarem 2022 y Sub 2024
-Síntomas todos los días: persistente moderada. ~ Diarios: persistente moderada ~ Conarem 2018
+Si tiene síntomas todos los días, el asma es persistente moderada. ~ Diarios: persistente moderada ~ Conarem 2018
 == Neuro | ["scale",[["ok","Febril simple","menos de 15 minutos, una sola"],["bad","Estado epiléptico","más de 5 minutos"],["bad","Cefalea + HTA + pulso lento","presión en el cerebro"]]]
-Simple dura menos de quince minutos. ~ Febril simple: <15 min ~ Conarem 2024
+Una convulsión febril simple dura menos de quince minutos. ~ Febril simple: <15 min ~ Conarem 2024
 Más de cinco minutos: se trata como estado epiléptico. ~ >5 min ~ FCM-UNA 2026
 Lo que obliga a pedir imagen en una cefalea es el examen anormal. ~ Examen neurológico anormal ~ Conarem 2018 y 2020
 == Diabetes | ["cards",[["💧","Orina mucho, toma mucho"],["🍎","Aliento a manzana"],["🧠","Edema cerebral: lo temido"]]]
@@ -15,7 +15,7 @@ Lo más temido de la cetoacidosis en el niño es el edema cerebral. ~ CAD: edema
 == Corazón | ["cong","fallot"]
 Azul y no mejora con oxígeno: prostaglandina ya. ~ Cianosis que no responde a O₂: PGE1 ~ Conarem Sub 2023
 Cianótica con mucho flujo al pulmón: transposición. ~ Hiperflujo + cianosis: TGA ~ Conarem 2020
-En prematuros, el ductus. ~ Prematuro: ductus ~ Conarem 2022
+En los prematuros, el problema más común es que el ductus no se cierre. ~ Prematuro: ductus ~ Conarem 2022
 == ¡Listo! | ["cards",[["🫀","10 clases cortas"],["🐾","Un tema a la vez"]]]
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
@@ -30,9 +30,9 @@ Una bronquiolitis leve de ambulatorio no cuenta como factor. ~ Bronquiolitis lev
 Tos seca y sibilancias espiratorias que van y vienen, peor de noche. ~ Tos seca + sibilancias intermitentes ~ FCM-UNA 2021
 == Cuánto tiene | ["scale",[["ok","Intermitente","hasta 2 días por semana"],["warn","Leve","más de 2, no todos"],["warn","Moderada","todos los días; FEV1 60–80 %"],["bad","Grave","todo el día; <60 %"]]]
 Contá los días por semana con síntomas. ~ Clasificar por días con síntomas
-Diario, con algo de limitación: moderada. ~ Diario: persistente moderada ~ Conarem 2018
+Si tiene síntomas a diario y algo de limitación, es persistente moderada. ~ Diario: persistente moderada ~ Conarem 2018
 == Tratar | ["steps",["Rescate: salbutamol","Persistente: corticoide inhalado","No alcanza: subir o sumar LABA","Grave y alérgico: omalizumab","Siempre con aerocámara"]]
-Toda persistente lleva corticoide inhalado. ~ Persistente: CI, el más eficaz
+Toda asma persistente lleva un corticoide inhalado todos los días. ~ Persistente: CI, el más eficaz
 Antes de subir, revisá la técnica, si lo usa y si alguien fuma en casa. ~ Técnica, adherencia, humo
 El corticoide inhalado quita como un centímetro de talla. El asma mal controlada quita más. ~ CI: ≈1 cm de talla final
 == La crisis | ["scale",[["warn","Moderada","habla en frases, SpO₂ 90–95"],["bad","Grave","palabras, usa músculos, <90"],["bad","Tórax silencioso","casi no entra aire: por parar"]]]
@@ -40,7 +40,7 @@ Salbutamol cada veinte minutos en la primera hora, oxígeno y corticoide. ~ Salb
 Si no silba más pero está peor, no mejoró: no entra aire. ~ Tórax silente: paro inminente
 Sulfato de magnesio en la que no cede. ~ Refractaria: magnesio IV
 == Caso | ["caso",["🫁","Niño de 7 años en crisis hace 6 horas. Estaba en 60 respiraciones, ahora 24. Somnoliento, PaCO₂ 48.","¿Está mejorando?"]]
-Al revés. Se está cansando. ~ Agotamiento respiratorio
+Es al revés: en una crisis, un dióxido de carbono normal quiere decir que se está cansando. ~ Agotamiento respiratorio
 En una crisis, el dióxido de carbono tiene que estar bajo. Normal o alto es alarma. ~ PaCO₂ normal o alta en crisis: grave
 Terapia intensiva: magnesio, adrenalina o salbutamol en vena, y preparar el tubo. ~ UTI + magnesio + ventilación
 
@@ -62,7 +62,7 @@ Presión alta, pulso lento y respiración irregular: el cerebro no tiene lugar. 
 Cabecera a treinta grados, manitol o salino hipertónico, y neurocirugía. ~ 30°, manitol o salino 3 %, tomografía
 == Caso | ["caso",["👀","Chica de 15 años con sobrepeso, toma isotretinoína. Cefalea diaria, ve borroso, papilas hinchadas. Resonancia normal.","¿Qué es?"]]
 Papila hinchada con resonancia normal: hipertensión intracraneal idiopática. ~ Pseudotumor cerebri
-Disparan: sobrepeso, vitamina A, tetraciclinas. ~ Obesidad, vitamina A, tetraciclinas
+Los factores que la disparan son la obesidad, la vitamina A y las tetraciclinas. ~ Obesidad, vitamina A, tetraciclinas
 Punción: presión alta, líquido normal. Acetazolamida, y bajar de peso. ~ PL >25–28 cmH₂O; acetazolamida
 El riesgo es que se quede sin visión. ~ Riesgo: ceguera
 
@@ -84,7 +84,7 @@ De costado, sin meterle nada en la boca, y mirar el reloj. ~ Lateral, no introdu
 == Caso | ["caso",["🌡️","Bebé de 4 meses con fiebre de 39 y una convulsión de 3 minutos. Ahora parece bien.","¿Febril simple?"]]
 Tiene cuatro meses: está fuera de la edad. ~ <6 meses: no es febril simple
 A esa edad la meningitis no avisa con rigidez. Punción lumbar. ~ <6 meses: punción lumbar siempre
-Y antibiótico hasta tener el resultado. ~ Antibiótico empírico
+Y se le da antibiótico hasta tener el resultado de los cultivos. ~ Antibiótico empírico
 
 # ⚡ | Epilepsia y estado epiléptico
 == De qué hablamos | ["steps", ["Los síndromes", "El reloj del estado", "Un caso para pensar"]]
@@ -98,14 +98,14 @@ Bebé que se dobla en salvas al despertar: West. Es urgente. ~ West: espasmos + 
 == El reloj del estado | ["time",[["0–5 min","aire, costado, glucemia"],["5 min","midazolam o diazepam"],["10 min","repetir la dosis"],["20 min","fenitoína, levetiracetam o valproato"],["40 min","anestesia"]]]
 Más de cinco minutos ya no va a parar sola. ~ Estado: >5 min ~ FCM-UNA 2026
 Benzodiacepina. Si no hay vena, midazolam en la nariz o el músculo. ~ Sin vía: midazolam IN o IM
-Siempre glucemia. ~ Medir glucosa
+En todo niño que convulsiona hay que medir la glucosa. ~ Medir glucosa
 Cuarenta y cinco minutos sin despertar entre crisis: estado convulsivo. ~ Estado convulsivo ~ Conarem 2022
 Lo primero siempre es la evaluación rápida y ordenada: aire, respiración, circulación. ~ ABC sistemático ~ Conarem 2025
 == Caso | ["caso",["🧒","Niño de 6 años. La maestra dice que se distrae: se queda fijo 10 segundos, parpadea, y sigue. 20 veces por día.","¿Déficit de atención?"]]
 El distraído vuelve si lo tocás. Éste no. ~ No responde al estímulo: ausencia
 Lo hacés soplar tres minutos, y aparece. ~ Hiperventilación: la reproduce
 Electro con punta onda de tres por segundo, y etosuximida. ~ Punta-onda 3 Hz → etosuximida
-Carbamazepina las empeora. ~ Carbamazepina: empeora ausencias
+La carbamazepina no se usa, porque empeora las crisis de ausencia. ~ Carbamazepina: empeora ausencias
 
 # 🐢 | Hipotiroidismo
 == De qué hablamos | ["steps", ["Congénito", "Adquirido", "Un caso para pensar"]]
@@ -119,7 +119,7 @@ Levotiroxina antes de las dos semanas, y el cerebro se salva. ~ Tratar antes de 
 A los dos años el cerebro ya tiene el ochenta por ciento del tamaño adulto. ~ 2 años: ≈80 % del volumen ~ Conarem 2020
 == Adquirido | ["steps",["Hashimoto","Deja de crecer","Bocio firme","Piel seca, frío, sueño","Las notas siguen bien"]]
 Lo primero es que deja de crecer. ~ 1.er signo: frena el crecimiento
-Hashimoto: anticuerpos anti peroxidasa. ~ Anti-TPO +
+La causa más común es Hashimoto, que tiene anticuerpos anti peroxidasa. ~ Anti-TPO +
 Down, Turner y diabetes tipo uno: controlar la tiroides cada año. ~ Tamizar: Down, Turner, DM1
 == Caso | ["caso",["👶","Resultado del talón a los 8 días: TSH 92. El bebé come y se ve bien.","¿Repetís y esperás?"]]
 No esperes. Sacás sangre de vena para confirmar, y empezás el mismo día. ~ TSH muy alta: tratar sin esperar
@@ -141,7 +141,7 @@ Primero agua. La insulina, una hora después, y sin bolo. ~ Insulina: 0,05–0,1
 Potasio casi desde el principio, porque se desploma. ~ Reponer potasio
 == Lo temido | ["cards",[["🤕","Cefalea"],["🐌","Pulso lento"],["😴","Se duerme"],["💧","Se orina"],["🧂","Manitol o salino 3 %"]]]
 Venía mejorando y a las horas le duele la cabeza y se duerme: edema cerebral. ~ 4–12 h: edema cerebral ~ Conarem 2025
-Manitol ya. No esperes la tomografía. ~ Manitol 0,5–1 g/kg inmediato
+Es edema cerebral. Se da manitol enseguida, sin esperar la tomografía. ~ Manitol 0,5–1 g/kg inmediato
 == Todos los días | ["scale",[["ok","Basal + bolo","una lenta y una rápida por comida"],["warn","Alba","sube a la madrugada por hormonas"],["warn","Somogyi","rebote de una hipoglucemia"]]]
 Amanece alto. ¿Alba o Somogyi? Medí a las tres de la mañana. ~ Glucemia a las 3 a. m.: baja en Somogyi
 Hipoglucemia: quince gramos de azúcar, esperar quince minutos. Si está inconsciente, glucagón. ~ 15 g y 15 min; inconsciente: glucagón
@@ -164,12 +164,12 @@ Para un bebé, comer es hacer ejercicio. ~ IC del lactante: suda y se cansa al m
 En el mayor, no aguanta el recreo, o le duele la panza. ~ Escolar: fatiga, dolor abdominal
 Furosemida, I E C A y más calorías. ~ Furosemida, IECA, dieta hipercalórica
 == ¿Está azul de verdad? | ["scale",[["ok","Manos y pies","acrocianosis: normal"],["bad","Lengua y labios","central: corazón o pulmón"],["bad","Solo las piernas","ductus al revés"]]]
-Mirá la lengua. ~ Cianosis central: lengua
+Para saber si está azul de verdad, mirale la lengua. ~ Cianosis central: lengua
 Prueba de oxígeno al cien por ciento: si no sube, es corazón. ~ Hiperoxia: no sube → cardiopatía
 Saturación en mano derecha y pie, a todos, antes del alta. ~ Tamizaje: oximetría pre y posductal
 == Caso | ["caso",["👣","Recién nacido de 24 horas. Mano derecha 98 %, pie 89 %.","¿Qué te dice?"]]
 Hay nueve puntos de diferencia: la sangre azul va a las piernas por el ductus. ~ Diferencia >3 %: anormal
-Coartación, arco interrumpido o hipertensión pulmonar. ~ Coartación, arco interrumpido, HPPRN
+Las tres posibilidades son coartación, arco aórtico interrumpido o hipertensión pulmonar. ~ Coartación, arco interrumpido, HPPRN
 Ecocardiograma hoy, y prostaglandina si se descompensa. ~ Ecocardiograma + PGE1
 
 # 🩷 | Cardiopatías rosadas
@@ -182,22 +182,22 @@ La más común de todas es la comunicación interventricular. ~ CIV: la más fre
 Las chiquitas hacen mucho ruido y se cierran solas. ~ Pequeñas: cierran 30–50 %
 Las grandes dan falla a las cuatro a seis semanas, cuando baja la presión del pulmón. ~ Grandes: IC a las 4–6 semanas
 == CIA | ["cong","cia"]
-Segundo ruido desdoblado y siempre igual. ~ R2 desdoblado fijo
+En la comunicación interauricular, el segundo ruido se escucha desdoblado, y siempre igual al respirar. ~ R2 desdoblado fijo
 La de la fosa oval se llama ostium secundum. ~ Ostium secundum ~ Conarem 2021
-Suele no dar síntomas hasta adulto. ~ Asintomática en la infancia
-Síndrome de Down: canal auriculoventricular. ~ Down: canal AV
+Suele no dar síntomas en la infancia, y se descubre de adulto. ~ Asintomática en la infancia
+En el niño con síndrome de Down, la cardiopatía típica es el canal auriculoventricular. ~ Down: canal AV
 == Ductus | ["cong","cap"]
 Soplo continuo, como una máquina, y pulsos saltones. ~ Soplo en maquinaria, pulso saltón
 Es la del prematuro, y de la rubéola. ~ Prematuro; rubéola ~ Conarem 2022
 En el prematuro se cierra con ibuprofeno, indometacina o paracetamol. En el de término no funciona. ~ Prematuro: ibuprofeno/indometacina
 == Los tapones | ["scale",[["bad","Coartación","brazos altos, piernas bajas; Turner"],["warn","Estenosis pulmonar","balón; Noonan"],["warn","Estenosis aórtica","bicúspide; síncope con ejercicio"]]]
-Palpá los pulsos femorales a todos. ~ Coartación: femorales débiles
+A todos los bebés hay que palparles los pulsos femorales, para no perderse una coartación. ~ Coartación: femorales débiles
 Coartación grave en el recién nacido: prostaglandina. ~ Neonato: PGE1
 Estenosis pulmonar grave: falla derecha y cianosis. ~ EP crítica: falla derecha + cianosis ~ Conarem 2018
 == Eisenmenger | ["steps",["Años de mucho flujo","Las arterias del pulmón se endurecen","La presión se da vuelta","Se pone azul","Ya no se puede cerrar"]]
 Por eso las grandes se cierran temprano. ~ Eisenmenger: inversión, inoperable
 == Caso | ["caso",["🏃","Varón de 11 años, dolor de piernas al correr. Presión del brazo 148/85, de la pierna 95/60. Muescas en las costillas.","¿Qué tiene?"]]
-Alta arriba, baja abajo: coartación. ~ Coartación de aorta
+La presión está alta en los brazos y baja en las piernas: es una coartación de aorta. ~ Coartación de aorta
 Las muescas son arterias que se agrandaron para rodear el tapón. ~ Muescas costales: colaterales
 Todo niño hipertenso: presión en brazo y pierna. ~ HTA infantil: medir 4 miembros
 
@@ -207,25 +207,25 @@ En las cardiopatías cianóticas, la sangre sin oxígeno pasa directamente al cu
 Se dividen según le llegue poca o mucha sangre al pulmón, y eso se ve en la radiografía. La más preguntada es la tetralogía de Fallot.
 == Las dos familias | ["scale",[["bad","Poco flujo al pulmón","Fallot, atresia tricuspídea o pulmonar, Ebstein"],["bad","Mucho flujo","transposición, tronco, retorno anómalo"]]]
 Mirá la placa: ¿pulmones negros o blancos? ~ Rx: flujo bajo o alto
-La interauricular no es cianótica. ~ CIA seno venoso: no cianótica ~ Conarem 2025
-Azul con mucho flujo: transposición. ~ TGA: hiperflujo ~ Conarem 2020
+La comunicación interauricular no pone azul al niño. ~ CIA seno venoso: no cianótica ~ Conarem 2025
+Si está azul pero el pulmón tiene mucha sangre, pensá en la transposición de los grandes vasos. ~ TGA: hiperflujo ~ Conarem 2020
 == Fallot | ["cong","fallot"]
 Cuatro cosas: pulmonar estrecha, agujero, aorta que cabalga y ventrículo derecho grueso. ~ Estenosis pulmonar + CIV + cabalgamiento + HVD
 Tiene poco flujo al pulmón, no mucho. ~ Hipoflujo, no hiperflujo ~ Conarem Sub 2023
-Corazón en bota. ~ Rx: bota o zueco
+En la radiografía, el corazón del Fallot tiene forma de bota. ~ Rx: bota o zueco
 == La crisis azul | ["steps",["Llora y se pone muy azul","Rodillas al pecho","Oxígeno y calma","Morfina","Líquidos, propranolol, fenilefrina"]]
 Rodillas contra el pecho: sube la presión abajo y empuja la sangre al pulmón. ~ Genupectoral: ↑ resistencia sistémica
 Por eso los más grandes se ponen en cuclillas. ~ Cuclillas: mecanismo compensador
 == Transposición | ["cong","tga"]
 Dos circuitos que no se tocan. Vive mientras haya un agujero que mezcle. ~ Circuitos en paralelo
 Muy azul en las primeras horas, y de madre diabética. ~ Cianosis precoz; madre diabética, varón
-Corazón en huevo. ~ Rx: huevo
+En la transposición, el corazón de la radiografía tiene forma de huevo. ~ Rx: huevo
 Prostaglandina, abrir el tabique con balón, y operar en las primeras semanas. ~ PGE1 → Rashkind → Jatene
 == Caso | ["caso",["💙","Recién nacido de 10 horas. Azul, satura 68 %, no sube con oxígeno al 100 %. Sin soplo, pulmones limpios. No hay ecógrafo.","¿Esperás el traslado?"]]
-No mejora con oxígeno: es corazón. ~ Hiperoxia negativa: cardiopatía
+Le diste oxígeno y no mejoró: el problema es del corazón, no del pulmón. ~ Hiperoxia negativa: cardiopatía
 Prostaglandina E ya, sin esperar la ecografía. ~ PGE1 sin demora ~ Conarem Sub 2023
 Puede dejar de respirar: tené listo para intubar. ~ PGE1: riesgo de apnea
-Y trasladar. ~ Traslado con infusión
+Y hay que trasladarlo con esa infusión funcionando. ~ Traslado con infusión
 
 # 🚨 | Shock en el niño
 == De qué hablamos | ["steps", ["Los tipos", "Lo que avisa", "Tratar", "Un caso para pensar"]]
@@ -242,11 +242,11 @@ Presión mínima: setenta más el doble de la edad. ~ PAS mínima: 70 + 2 × eda
 Después de cada bolo tocá el hígado y escuchá el pulmón. ~ Reevaluar: hepatomegalia, crepitantes
 Si aparece hígado grande, pará: el corazón no puede. ~ Hígado que crece: frenar líquidos
 Con corazón enfermo, cinco a diez por kilo. ~ Cardiogénico: 5–10 ml/kg ~ Conarem 2020
-Sin vena en minutos, intraósea. ~ Intraósea
+Si en pocos minutos no conseguís una vena, ponés una aguja intraósea. ~ Intraósea
 La hipovolemia no es causa de cardiogénico. ~ Cardiogénico: no hipovolemia ~ Conarem Sub 2024
 == Caso | ["caso",["👶","Bebé de 9 días. Dejó de comer, gris, FC 195, hígado a 5 cm, pulsos femorales que no se palpan. Le pasaron 40 ml/kg y está peor.","¿Sepsis?"]]
 Puede ser. Pero empeoró con líquidos, tiene hígado grande y no hay femorales. ~ Empeora con volumen: cardíaco
 Nueve días es justo cuando se cierra el ductus: coartación crítica. ~ 1.ª–2.ª semana: ductus-dependiente
-Prostaglandina, inotrópico, y antibiótico igual. ~ PGE1 + inotrópico + antibiótico
+Se le da prostaglandina, un remedio que fortalezca el corazón, y también antibiótico por las dudas. ~ PGE1 + inotrópico + antibiótico
 En todo recién nacido en shock, pensá en las tres: sepsis, corazón y suprarrenal. ~ Neonato en shock: sepsis, ductus, suprarrenal
 Con esto cerramos la semana dieciocho. ¡Llegaste lejísimos, doc!

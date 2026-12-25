@@ -4,14 +4,14 @@
 ¡Hola! Hoy toca Ginecología: anticoncepción, controles e infecciones.
 Vamos con lo que más toman. ~ Ginecología: anticoncepción, bienestar, infecciones
 == Flujos | ["scale",[["warn","Vaginosis","gris, pescado, células guía"],["warn","Tricomonas","espumoso, amarillo, pica"],["ok","Cándida","blanco, grumos, pica"]]]
-Células guía: vaginosis bacteriana. ~ Células clue: vaginosis ~ Conarem 2018
-Espumoso y maloliente: tricomonas. Metronidazol. ~ Tricomonas: metronidazol ~ Conarem 2018 y FCM-UNA 2021
+Si en el microscopio se ven células guía, es una vaginosis bacteriana. ~ Células clue: vaginosis ~ Conarem 2018
+Un flujo espumoso y con mal olor es por tricomonas, y se trata con metronidazol. ~ Tricomonas: metronidazol ~ Conarem 2018 y FCM-UNA 2021
 == Úlceras | ["scale",[["ok","Duele","herpes, chancroide"],["bad","No duele","sífilis"],["warn","Ganglios con surco","linfogranuloma"]]]
 Una sola, limpia, de borde firme, sin dolor: sífilis. ~ Chancro: indoloro ~ Conarem 2023
-Signo del surco: linfogranuloma venéreo. ~ Linfogranuloma: Chlamydia L1–L3 ~ Conarem 2020 y 2023
+El signo del surco, con ganglios arriba y abajo del ligamento, es del linfogranuloma venéreo. ~ Linfogranuloma: Chlamydia L1–L3 ~ Conarem 2020 y 2023
 == Anticoncepción | ["scale",[["bad","Pastilla combinada","no con trombosis, migraña con aura, fumadora >35"],["bad","DIU de cobre","no en Wilson"]]]
 Cirugía grande: suspender la pastilla seis semanas antes. ~ Suspender ACO 6 semanas antes ~ Conarem 2024
-Wilson no puede usar cobre. ~ T de cobre: no en Wilson ~ Conarem Sub 2023
+La mujer con enfermedad de Wilson no puede usar un dispositivo de cobre. ~ T de cobre: no en Wilson ~ Conarem Sub 2023
 == ¡Listo! | ["cards",[["🌷","8 clases cortas"],["🐾","Un tema a la vez"]]]
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
@@ -22,7 +22,7 @@ Son muy seguros, pero el estrógeno favorece los coágulos. Por eso lo más impo
 == Cómo funcionan | ["steps",["El progestágeno frena la LH","No hay pico: no ovula","El estrógeno frena la FSH","No crece el folículo","Moco espeso, endometrio fino"]]
 Lo principal es que no se ovula. ~ Inhiben la ovulación
 El estrógeno bloquea la F S H. ~ Estrógeno: bloquea FSH ~ Conarem 2018
-El parche lleva norelgestromina con etinilestradiol. ~ Parche: norelgestromina + EE ~ Conarem 2020
+El parche combina dos hormonas: norelgestromina y etinilestradiol. ~ Parche: norelgestromina + EE ~ Conarem 2020
 Y tiene un poco más de riesgo de trombosis. ~ Parche: más TEV
 == Quién no puede | ["cards",[["🩸","Trombosis"],["🧠","ACV, infarto"],["🤕","Migraña con aura"],["🚬","Fuma y >35"],["🎗️","Cáncer de mama"],["🤱","Lactancia temprana"]]]
 Fumadora de más de treinta y cinco: no. ~ Categoría 4: ≥35 y ≥15 cigarrillos
@@ -36,8 +36,8 @@ Rifampicina y algunos anticonvulsivos le quitan efecto. ~ Rifampicina, carbamaze
 == Caso | ["caso",["🦵","Mujer de 24 años, pastilla hace 3 meses. Pantorrilla hinchada, dolor en el pecho al respirar, pulso 115.","¿Ansiedad?"]]
 Pastilla nueva, pierna hinchada y dolor al respirar: embolia pulmonar. ~ TEP por ACO
 El riesgo es mayor el primer año. ~ TEV: mayor en el primer año
-Anticoagular, angiotomografía, y suspender el estrógeno. ~ Anticoagular + AngioTC
-Después, solo progestágeno o cobre. ~ Futuro: progestágeno solo o DIU
+Se la anticoagula, se pide una angiotomografía, y se suspende el estrógeno. ~ Anticoagular + AngioTC
+Después solo puede usar métodos con progestágeno solo, o el dispositivo de cobre. ~ Futuro: progestágeno solo o DIU
 
 # 🌀 | DIU, implante y emergencia
 == De qué hablamos | ["steps", ["Los más seguros", "Los dos DIU", "Solo progestágeno", "Emergencia y definitivo", "Un caso para pensar"]]
@@ -47,7 +47,7 @@ Vemos en qué se diferencian, qué opción tiene la que no puede usar estrógeno
 Los que no dependen de acordarse son los que menos fallan. ~ Larga duración: los más eficaces
 Sirven también en adolescentes y en quien nunca tuvo hijos. ~ Aptos en adolescentes y nulíparas
 == Los dos DIU | ["scale",[["ok","Levonorgestrel","moco espeso; menos regla"],["warn","Cobre","mata al espermatozoide; más regla"]]]
-El hormonal espesa el moco. ~ DIU-LNG: espesa el moco ~ Conarem 2020
+El dispositivo hormonal actúa espesando el moco, para que no pasen los espermatozoides. ~ DIU-LNG: espesa el moco ~ Conarem 2020
 El cobre: no en Wilson ni con reglas enormes. ~ Cobre: no en Wilson ~ Conarem Sub 2023
 Si se embaraza con D I U, primero descartá que sea ectópico. ~ Embarazo con DIU: descartar ectópico
 == Solo progestágeno | ["cards",[["🤱","Sirve en lactancia"],["🩸","Manchado irregular"],["🥚","Quistes funcionales"],["💉","Inyección: tarda en volver"]]]
@@ -57,7 +57,7 @@ La inyección trimestral demora la vuelta de la fertilidad, y baja el hueso. ~ D
 == Emergencia y definitivo | ["time",[["72 h","levonorgestrel 1,5 mg"],["5 días","ulipristal"],["5 días","DIU de cobre: el mejor"]]]
 El más eficaz es el cobre, hasta cinco días. ~ Más eficaz: DIU de cobre
 Retrasa la ovulación. No interrumpe un embarazo. ~ Levonorgestrel: retrasa la ovulación
-Ligadura: pensala como definitiva. ~ Esterilización: no reversible fácil ~ FCM-UNA 2026
+La ligadura de trompas hay que pensarla como definitiva, porque es difícil revertirla. ~ Esterilización: no reversible fácil ~ FCM-UNA 2026
 == Caso | ["caso",["🌀","Mujer con DIU de cobre hace 2 años. Test positivo de 6 semanas, dentro del útero, hilos visibles. Quiere seguir.","¿Lo dejás?"]]
 Se saca, si se ven los hilos. ~ Hilos visibles: retirar
 Si lo dejás, sube el aborto séptico y el parto prematuro. ~ Dejarlo: ↑ aborto séptico, prematuro
@@ -74,16 +74,16 @@ El virus que se busca es el papiloma humano. ~ Pap + HPV: más sensible ~ Conare
 == Ecografía | ["scale",[["ok","Transvaginal","vejiga vacía, mejor detalle"],["ok","Abdominal","vejiga llena"],["ok","Con solución salina","pólipos, miomas"]]]
 Sonohisterografía: suero en la cavidad por un catéter. ~ Sonohisterografía ~ Conarem 2023
 Se hace en los primeros diez días del ciclo. ~ Días 5–10 del ciclo
-Después de ovular, el endometrio brilla. ~ Secretor: ecógeno ~ Conarem Sub 2023
-Antes de ovular tiene tres líneas. ~ Proliferativo: trilaminar
-Tumor de ovario: ecografía. ~ Ovario: ecografía ~ Conarem Sub 2024
+Después de ovular, en la ecografía el endometrio se ve blanco y brillante. ~ Secretor: ecógeno ~ Conarem Sub 2023
+Antes de ovular, el endometrio se ve con tres líneas. ~ Proliferativo: trilaminar
+Un tumor de ovario se estudia primero con una ecografía. ~ Ovario: ecografía ~ Conarem Sub 2024
 == Trompas | ["scale",[["ok","Histerosalpingografía","infertilidad, sinequias"],["bad","No","embarazo, infección"]]]
 Para ver sinequias sí se puede hacer. ~ Sinequias: indicación, no contraindicación ~ FCM-UNA 2023
 Si las trompas se llenan y no sale, están tapadas. ~ No derrama: obstrucción
 == Caso | ["caso",["🥚","Mujer de 58 años. Quiste de ovario de 7 cm, tabiques gruesos, partes sólidas, líquido en la panza. CA-125 de 480.","¿Repetís en 3 meses?"]]
-Posmenopausia, sólido, tabiques y líquido: maligno. ~ Sólido + tabiques + ascitis: maligno
-No se punza, porque se derrama. ~ No puncionar
-Derivar a oncólogo ginecólogo. ~ Cirugía de estadificación
+Es posmenopáusica, y la masa tiene partes sólidas, tabiques y líquido: parece maligna. ~ Sólido + tabiques + ascitis: maligno
+No se la punza, porque se podrían derramar células del tumor en el abdomen. ~ No puncionar
+Hay que derivarla a un ginecólogo oncólogo, para que la opere bien desde el principio. ~ Cirugía de estadificación
 Quiste simple y chico en la joven, en cambio, se controla. ~ Simple <5 cm premenopáusica: control
 
 # 🐟 | Flujos
@@ -94,16 +94,16 @@ Las causas son tres: la vaginosis, la candidiasis y la tricomoniasis. Se separan
 Los lactobacilos hacen ácido, y el ácido protege. ~ Lactobacillus: ácido láctico ~ Conarem Sub 2023
 Si faltan los que hacen peróxido, sube el p H. ~ ↓ lactobacilos: ↑ pH ~ Conarem 2025
 == Los tres | ["scale",[["warn","Vaginosis","pH >4,5; gris; olor; NO inflama"],["warn","Tricomonas","pH >4,5; verde; cuello en frutilla"],["ok","Cándida","pH <4,5; grumos; inflama"]]]
-Vaginosis: tres de cuatro de Amsel. ~ Amsel: flujo, pH, olor, células guía
+La vaginosis se diagnostica si se cumplen tres de los cuatro criterios de Amsel. ~ Amsel: flujo, pH, olor, células guía
 No se inflama, por eso se llama vaginosis y no vaginitis. ~ Vaginosis: sin inflamación
 En la cándida sí hay inflamación, y no hay células guía. ~ Cándida: inflama; sin células guía ~ FCM-UNA 2021 y 2022
 == Tratar | ["scale",[["ok","Vaginosis","metronidazol 500 c/12 h × 7 días"],["ok","Tricomonas","metronidazol; tratar a la pareja"],["ok","Cándida","fluconazol 150 mg única"]]]
-Vaginosis: siete días. ~ Metronidazol 500 mg × 7 días ~ Conarem 2019
+La vaginosis se trata con metronidazol durante siete días. ~ Metronidazol 500 mg × 7 días ~ Conarem 2019
 Clindamicina en crema debilita el látex: sin preservativo cinco días. ~ Clindamicina crema: látex 5 días ~ Conarem Sub 2026
 Solo en tricomonas se trata a la pareja siempre. ~ Pareja: tricomonas
 En la embarazada con cándida, óvulos, no pastilla. ~ Embarazo: azol tópico 7 días
 == Caso | ["caso",["🔁","Mujer de 32 años, quinta candidiasis del año. Fluconazol la mejora una semana.","¿Otra dosis única?"]]
-Cuatro o más por año: recurrente. ~ ≥3–4 por año: recurrente
+Si tiene cuatro o más episodios por año, la candidiasis es recurrente. ~ ≥3–4 por año: recurrente
 Cultivo, porque puede ser glabrata, y pedir glucemia y V I H. ~ Cultivo: C. glabrata; glucemia, VIH
 Fluconazol tres dosis, y después una por semana, seis meses. ~ Inducción + semanal × 6 meses
 
@@ -112,16 +112,16 @@ Fluconazol tres dosis, y después una por semana, seis meses. ~ Inducción + sem
 Una úlcera genital casi siempre es por una infección de transmisión sexual. Las más comunes son el herpes y la sífilis, pero hay otras dos que también se preguntan. ~ Úlcera genital: herida en la zona genital
 Para saber cuál es, se hacen tres preguntas: si duele, cuántas hay y cómo es el fondo. Además, tener una úlcera facilita el contagio del V I H.
 == Cuatro | ["scale",[["ok","Herpes","varias, vesículas, duele: el más común"],["bad","Sífilis","una, firme, limpia, no duele"],["warn","Chancroide","sucia, blanda, duele, ganglio con pus"],["warn","Linfogranuloma","úlcera chica, ganglio con surco"]]]
-¿Duele? ¿Cuántas? ¿El fondo es limpio? ~ Dolor, número y fondo
+Frente a una úlcera hacé tres preguntas: si duele, cuántas hay, y si el fondo está limpio. ~ Dolor, número y fondo
 == Herpes | ["steps",["Entra por la piel","Sube por el nervio","Duerme en el ganglio","Baja y vuelve a salir"]]
-Se esconde en la raíz dorsal. ~ Latente en el ganglio dorsal ~ Conarem Sub 2024
+El virus del herpes queda escondido en el ganglio del nervio, y por eso vuelve. ~ Latente en el ganglio dorsal ~ Conarem Sub 2024
 En las jóvenes, hoy el tipo uno es la causa más común. ~ HSV-1: más común en jóvenes ~ Conarem Sub 2026
-Contagia aunque no tenga lesiones. ~ Excreción asintomática
+La persona puede contagiar aunque en ese momento no tenga lesiones. ~ Excreción asintomática
 Aciclovir siete a diez días. Si repite mucho, todos los días. ~ Aciclovir; supresión si ≥6 por año
 == Sífilis | ["time",[["3 semanas","chancro"],["2 meses","palmas y plantas"],["Años","aorta, cerebro"]]]
-Chancro solo, sin dolor, borde firme. ~ Primaria ~ Conarem 2023
+El chancro de la sífilis es una sola úlcera, que no duele y tiene el borde duro. ~ Primaria ~ Conarem 2023
 V D R L busca y sigue. F T A confirma. ~ VDRL/RPR: tamizaje · FTA-ABS: confirma
-Penicilina benzatínica, dos coma cuatro millones. ~ Benzatínica 2,4 MU
+Se cura con penicilina benzatínica, dos millones cuatrocientas mil unidades. ~ Benzatínica 2,4 MU
 == Linfogranuloma | ["cards",[["L1-L2-L3","Chlamydia"],["〰️","Signo del surco"],["💊","Doxiciclina 21 días"]]]
 Chlamydia, serotipos L uno a L tres. ~ L1, L2, L3 ~ Conarem Sub 2024
 Ganglios arriba y abajo del ligamento, con un surco. ~ Signo del surco ~ Conarem 2020 y 2023
@@ -136,7 +136,7 @@ La clamidia y el gonococo infectan primero el cuello del útero, muchas veces si
 El problema es lo que deja: esterilidad, embarazo ectópico y dolor crónico. Por eso se trata ante la mínima sospecha, y también a la pareja.
 == Cervicitis | ["scale",[["bad","Gonococo","pus; ceftriaxona"],["warn","Chlamydia","silenciosa; doxiciclina"]]]
 Pus en el cuello, y sangra al tocarlo. ~ Cervicitis: pus + friabilidad
-Se tratan los dos juntos. ~ Tratar ambos
+Como la clamidia y el gonococo suelen venir juntos, se tratan los dos. ~ Tratar ambos
 En el examen: ceftriaxona doscientos cincuenta con azitromicina un gramo. ~ Ceftriaxona 250 mg + azitromicina 1 g ~ Conarem 2026
 Las guías actuales usan quinientos de ceftriaxona, y doxiciclina para la clamidia. ~ 📝 Nota: CDC hoy, ceftriaxona 500 mg ± doxiciclina 7 días
 Control a los tres meses, y dentro del año. ~ Repetir la prueba: 3 a 12 meses ~ Conarem Sub 2026
@@ -145,10 +145,10 @@ Dolor bajo, y le duele al mover el cuello: ya la tratás. ~ Dolor al mover el c�
 Tres episodios: cuatro de cada diez quedan infértiles. ~ 3 episodios: 40 % infertilidad ~ Conarem Sub 2026
 Dolor arriba a la derecha con hígado normal: Fitz Hugh Curtis. ~ Fitz-Hugh-Curtis: perihepatitis
 == Tratar | ["scale",[["ok","Casa","ceftriaxona + doxiciclina + metronidazol, 14 días"],["bad","Internar","embarazo, absceso, vómitos, no mejora"]]]
-No esperes los cultivos. ~ Tratamiento empírico
+El tratamiento se empieza sin esperar el resultado de los cultivos. ~ Tratamiento empírico
 Y a la pareja, de los últimos dos meses. ~ Pareja de los últimos 60 días
 == Caso | ["caso",["🫧","Mujer de 29 años tratada hace 3 días por inflamatoria pélvica. Sigue con 39 y una masa anexial de 8 cm.","¿Cambiás el antibiótico y a casa?"]]
-Masa y fiebre: absceso tuboovárico. ~ Absceso tuboovárico
+Además de la infección hay una masa y fiebre: es un absceso tuboovárico. ~ Absceso tuboovárico
 Internar, antibiótico en vena, y drenar con imagen si es grande. ~ ≥7–8 cm: drenaje guiado
 Si de golpe le baja la presión, se rompió: quirófano. ~ Rotura: sepsis, cirugía
 
@@ -159,7 +159,7 @@ Vemos esa diferencia y la vacuna. Después el Zika, que importa por el daño al 
 == Papiloma | ["scale",[["ok","6 y 11","verrugas: 90 %"],["bad","16 y 18","cáncer: 70 %"]]]
 Las verrugas no se vuelven cáncer. Son otros tipos. ~ Verrugas: 6 y 11 · Cáncer: 16 y 18
 Podofilina no en embarazo. Ácido tricloroacético sí. ~ Embarazo: tricloroacético o crioterapia
-Cesárea solo si tapan la salida. ~ Cesárea: solo si obstruyen
+Las verrugas no obligan a una cesárea, salvo que tapen la salida del bebé. ~ Cesárea: solo si obstruyen
 Vacuna antes de empezar la vida sexual. ~ Vacuna: 9–14 años
 == Zika | ["time",[["2 semanas","fiebre, ojos rojos"],["Hasta 6 meses","semen, según el examen"],["Embarazo","microcefalia"]]]
 En el examen: seis meses en el semen. ~ Zika en semen: 6 meses ~ Conarem 2021
@@ -180,10 +180,10 @@ Vemos cuándo se trata, y cuándo no aunque haya bacterias. Después las infecci
 == Orina | ["scale",[["ok","Cistitis","arde, seguido; nitrofurantoína 5 días"],["bad","Pielonefritis","fiebre, espalda; ceftriaxona"],["warn","Asintomática","solo si está embarazada"]]]
 Bacterias sin síntomas: solo se trata a la embarazada, o antes de operar la vía urinaria. ~ Asintomática: tratar en embarazo
 En ella, una de cada cuatro termina en pielonefritis. ~ Sin tratar: 25 % sintomática ~ FCM-UNA 2023
-Ciprofloxacina no, en el embarazo. ~ Ciprofloxacina: no ~ FCM-UNA 2024
+La ciprofloxacina no se usa en el embarazo. ~ Ciprofloxacina: no ~ FCM-UNA 2024
 Recurrente: dos en seis meses, o tres en un año. ~ Recurrente: ≥2 en 6 m o ≥3 en 12 m
 == Después de operar | ["cards",[["🔪","Histerectomía: la que más se infecta"],["💉","Cefazolina 1 hora antes"],["🌡️","Fiebre 48 h: buscar foco"]]]
-Una dosis antes del corte. ~ Profilaxis: cefazolina en 60 min
+Para prevenir la infección se da una sola dosis de antibiótico antes del corte. ~ Profilaxis: cefazolina en 60 min
 Cúpula vaginal con dolor y fiebre: celulitis o absceso. ~ Cúpula: celulitis, absceso
 == Shock tóxico | ["steps",["Tampón olvidado","Estafilococo con toxina","Fiebre 39 de golpe","Piel como quemada de sol","Presión baja","Se pela a las 2 semanas"]]
 Mancha difusa, presión baja y tres órganos. ~ Shock tóxico: S. aureus, TSST-1

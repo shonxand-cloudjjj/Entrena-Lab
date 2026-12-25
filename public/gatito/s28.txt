@@ -4,17 +4,17 @@
 ¡Hola! Hoy toca Cirugía: colon, recto, ano, apéndice y bazo.
 Vamos con lo que más toman. ~ Cirugía: colon, apéndice, bazo
 == Divertículos | ["scale",[["ok","Hinchey I–II","absceso: antibiótico, drenaje"],["bad","III","pus: peritonitis"],["bad","IV","materia fecal"]]]
-Hinchey tres: peritonitis purulenta. ~ Hinchey III: purulenta ~ Conarem 2026
+En la clasificación de Hinchey, el tres es una peritonitis con pus. ~ Hinchey III: purulenta ~ Conarem 2026
 La fístula más común es a la vejiga. ~ Colovesical ~ Conarem 2023
 == Cáncer | ["colon","cancer"]
 El pólipo más peligroso es el velloso. ~ Velloso: mayor riesgo ~ Conarem 2022
-Recto: resonancia para estadificar. ~ Recto: RM ~ Conarem 2021
+El cáncer de recto se estadifica con una resonancia. ~ Recto: RM ~ Conarem 2021
 Recto T tres: quimio con radio, y después cirugía. ~ T3N0: neoadyuvancia ~ Conarem 2020
 == Ano | ["scale",[["ok","Fisura","atrás, en el medio"],["warn","Hemorroide IV","no entra más"]]]
-Fisura: línea media posterior. ~ Fisura: posterior ~ Conarem Sub 2023
-Grado cuatro: no se reduce. ~ Grado IV ~ Conarem 2023
+La fisura típica está en la línea media, en la parte de atrás del ano. ~ Fisura: posterior ~ Conarem Sub 2023
+La hemorroide de grado cuatro queda afuera y ya no se puede volver a meter. ~ Grado IV ~ Conarem 2023
 == Bazo | ["cards",[["🧫","Quiste: parásito"],["⚪","Esferocitosis: sacarlo"],["💉","Vacunas antes"]]]
-Quiste del bazo: parásito, hidatidosis. ~ Quiste: parasitario ~ Conarem 2023
+El quiste más común del bazo es por un parásito, el de la hidatidosis. ~ Quiste: parasitario ~ Conarem 2023
 == ¡Listo! | ["cards",[["🧻","9 clases cortas"],["🐾","Un tema a la vez"]]]
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
@@ -25,11 +25,11 @@ Vemos qué arterias se cortan en cada operación, qué es un estoma, que es saca
 == Qué se saca | ["colon","ap"]
 Derecha: ileocólica, cólica derecha y rama derecha de la media. ~ Derecha: ileocólica + CD + rama derecha CM ~ Conarem Sub 2026
 Arriba y medio del recto: resección anterior baja. ~ RAB: recto superior y medio ~ Conarem 2020
-Todo, con ano: ileostomía de Brooke. ~ Proctocolectomía total: Brooke ~ Conarem 2025
+Si se saca todo el colon junto con el ano, queda una ileostomía de Brooke, que es definitiva. ~ Proctocolectomía total: Brooke ~ Conarem 2025
 Tumor muy bajo que toma el esfínter: Miles. ~ Miles: abdominoperineal
 La fascia que separa recto de próstata o vagina: Denonvilliers. ~ Denonvilliers ~ Conarem 2025 y Sub 2023
 == Estomas | ["scale",[["ok","Marcar antes","parado, sentado y acostado"],["warn","Ileostomía","mucho líquido: se deshidrata"],["warn","Colostomía","hernia al lado"]]]
-Se marca antes de operar. ~ Marcar el sitio antes ~ Conarem Sub 2024
+El lugar del estoma se marca antes de operar, con el paciente parado y sentado. ~ Marcar el sitio antes ~ Conarem Sub 2024
 Con los años, hernia al lado del estoma. ~ Tardía: hernia paraostomal ~ Conarem 2022
 Color normal: rojo húmedo. Negro: no le llega sangre. ~ Negro: isquemia
 == Después de operar | ["time",[["Días 1–3","íleo"],["Días 5–7","se abre la unión"],["Semana 1–2","absceso"]]]
@@ -38,7 +38,7 @@ Absceso en la pelvis: drenaje con imagen. ~ Drenaje percutáneo ~ Conarem 2022
 == Caso | ["caso",["💧","Hombre con ileostomía hace 2 semanas. Saca 2,5 litros por día, mareado, creatinina 2,8, sodio 124.","¿Que tome más agua?"]]
 No. El agua sola le arrastra más sal. ~ Agua libre: empeora
 Suero salino en vena, y por boca, suero con sal y azúcar. ~ Salino IV + suero oral glucosalino
-Loperamida antes de comer. ~ Loperamida
+Se le da loperamida antes de comer, para que el intestino vaya más lento. ~ Loperamida
 Más de litro y medio por día es alto débito. ~ Alto débito: >1,5 L/día
 
 # 🔥 | Colitis ulcerosa y Crohn
@@ -46,20 +46,20 @@ Más de litro y medio por día es alto débito. ~ Alto débito: >1,5 L/día
 La colitis ulcerosa y el Crohn son inflamaciones crónicas del intestino. Se tratan con remedios, y el cirujano entra cuando los remedios no alcanzan o aparece una complicación. ~ EII: lo que le toca al cirujano
 En la ulcerosa, sacar todo el colon la cura. En el Crohn, operar no cura, así que se saca lo menos posible. Esa diferencia ordena la clase.
 == Diferencias | ["scale",[["warn","Colitis ulcerosa","recto y sube, seguido, mucosa, sangre"],["bad","Crohn","boca a ano, saltea, toda la pared, fístulas"]]]
-Ulcerosa: siempre recto, sin saltear. ~ CU: recto, continua, mucosa
-Colangitis esclerosante va con la ulcerosa. ~ Colangitis esclerosante primaria ~ Conarem Sub 2023
-La primera línea: sulfasalazina y mesalazina. ~ 5-ASA ~ Conarem Sub 2024
+La colitis ulcerosa siempre toma el recto, y sube sin dejar partes sanas. ~ CU: recto, continua, mucosa
+La colangitis esclerosante se asocia sobre todo a la colitis ulcerosa. ~ Colangitis esclerosante primaria ~ Conarem Sub 2023
+El primer tratamiento son la sulfasalazina y la mesalazina. ~ 5-ASA ~ Conarem Sub 2024
 == Cuándo se opera | ["scale",[["bad","Urgencia","fulminante que no mejora, perforación, megacolon"],["warn","Programada","displasia, no responde"],["ok","Crohn","solo lo que molesta"]]]
-Fulminante que no cede rápido: colectomía. ~ Colitis fulminante ~ Conarem 2021
+Si la colitis es fulminante y no mejora rápido, se saca el colon. ~ Colitis fulminante ~ Conarem 2021
 La ulcerosa se cura sacando colon y recto. El Crohn no. ~ CU: proctocolectomía cura · Crohn: no
 Con ocho años de enfermedad, colonoscopia todos los años o cada dos. ~ Vigilancia: desde los 8 años
 == Megacolon tóxico | ["steps",["Colon transverso >6 cm","Fiebre, pulso rápido","Sin opiáceos ni loperamida","Corticoide 48–72 h","No mejora: colectomía"]]
-Más de seis centímetros, y tóxico. ~ Megacolon: >6 cm + toxicidad
-Nada de colonoscopia ni loperamida. ~ No colonoscopia, no antidiarreicos
+Es un megacolon tóxico cuando el colon mide más de seis centímetros y el paciente está muy enfermo. ~ Megacolon: >6 cm + toxicidad
+No se hace colonoscopia ni se da loperamida, porque el colon puede perforarse. ~ No colonoscopia, no antidiarreicos
 == Caso | ["caso",["🌡️","Mujer con colitis ulcerosa, 5 días con corticoide en vena. Sigue con 10 deposiciones con sangre, PCR 90.","¿Más corticoide?"]]
 Tercer día sin respuesta: hay que cambiar. ~ Falla al 3.er día
-Descartá citomegalovirus y Clostridium. ~ Descartar CMV y C. difficile
-Infliximab o ciclosporina. Si no, cirugía. ~ Infliximab o ciclosporina → colectomía
+Antes hay que descartar una infección por citomegalovirus y por Clostridioides. ~ Descartar CMV y C. difficile
+Se intenta con infliximab o ciclosporina, y si no mejora, se opera. ~ Infliximab o ciclosporina → colectomía
 
 # 🎈 | Divertículos
 == De qué hablamos | ["steps", ["Por qué salen", "Se inflama", "Se fistuliza o sangra", "Un caso para pensar"]]
@@ -69,38 +69,38 @@ Los problemas empiezan si uno se inflama, se perfora o sangra. Vemos cómo se mi
 La presión empuja la mucosa donde entran los vasos. ~ Pulsión ~ Conarem 2025 y Sub 2023
 Son falsos: solo mucosa. Más en el sigmoide. ~ Falsos; sigmoide
 == Se inflama | ["scale",[["ok","Simple","dolor izquierdo, fiebre: casa"],["warn","Absceso >3–4 cm","drenar con imagen"],["bad","Peritonitis","operar"]]]
-Apendicitis del lado izquierdo. ~ Dolor en FII + fiebre ~ Conarem 2018
+La diverticulitis se parece a una apendicitis, pero del lado izquierdo. ~ Dolor en FII + fiebre ~ Conarem 2018
 Tomografía. Colonoscopia recién a las seis semanas. ~ TC; colonoscopia a las 6–8 semanas
 Hinchey tres es pus, cuatro es materia fecal. ~ III: pus · IV: fecal ~ Conarem 2026
 Hartmann: sacar, y dejar un ano arriba. ~ Hartmann
 El cursillo recomienda operar tras el segundo episodio. Hoy se decide caso por caso. ~ 📝 Nota: ya no es por número de episodios
 == Se fistuliza o sangra | ["scale",[["warn","A la vejiga","orina con aire"],["warn","Sangra","mucho, sin dolor; para solo 80 %"]]]
 Orina con burbujas: fístula a la vejiga. ~ Colovesical: neumaturia ~ Conarem 2023
-Sangrado: ocho de diez paran solos. ~ 80 % autolimitado ~ Conarem Sub 2024
-Si sigue, angiografía, que además tapa. ~ Angiografía: embolización ~ FCM-UNA 2026
+Cuando un divertículo sangra, en ocho de cada diez casos para solo. ~ 80 % autolimitado ~ Conarem Sub 2024
+Si no para, se hace una angiografía, que muestra el vaso y permite taparlo. ~ Angiografía: embolización ~ FCM-UNA 2026
 == Caso | ["caso",["🩸","Hombre de 74 años. Tres evacuaciones de sangre roja abundante, sin dolor. Presión 84/50, pulso 124.","¿Colonoscopia?"]]
-Primero, sangre. ~ Reanimar primero
+Lo primero es reponerle la sangre que perdió. ~ Reanimar primero
 Muy inestable con sangre roja: puede venir de arriba. Mirá el estómago. ~ Descartar hemorragia alta
 Angiotomografía, y si se ve dónde, embolizar. ~ AngioTC → embolización
-Colonoscopia cuando esté estable. ~ Estable: colonoscopia <24 h
+La colonoscopia se hace cuando ya está estable. ~ Estable: colonoscopia <24 h
 
 # 🧬 | Pólipos y familias
 == De qué hablamos | ["steps", ["Los pólipos", "Familias", "Buscar", "Un caso para pensar"]]
 Un pólipo es un bulto que crece en la pared del colon. Es importante porque la mayoría de los cánceres de colon empiezan como un pólipo, y tardan años en cambiar. ~ Pólipo: el paso anterior al cáncer
 Si se lo saca a tiempo, el cáncer se evita. Vemos cuáles son peligrosos, qué familias tienen cientos, y desde qué edad hay que buscarlos.
 == Los pólipos | ["bars",[["Hiperplásico",5,"casi nada"],["Tubular",20,"5 %"],["Tubulovelloso",45,"22 %"],["Velloso",80,"40 %"]]]
-Velloso, villano. ~ Velloso ~ Conarem 2022
+De los pólipos, el velloso es el que más riesgo tiene de volverse cáncer. ~ Velloso ~ Conarem 2022
 Tarda unos diez años en volverse cáncer. ~ Adenoma → carcinoma: ≈10 años
 == Familias | ["scale",[["bad","Poliposis familiar","APC: miles; 100 % a los 50"],["bad","Lynch","reparadores: pocos pólipos, derecho, endometrio"],["ok","Peutz-Jeghers","manchas en el labio"]]]
 Miles de pólipos después de la pubertad. ~ PAF ~ Conarem 2024
-Gen supresor A P C. ~ APC ~ FCM-UNA 2022
+La causa es una mutación del gen A P C, que normalmente frena los tumores. ~ APC ~ FCM-UNA 2022
 Lynch es más común que la poliposis. ~ Lynch: reparación de ADN ~ Conarem Sub 2026
 Tres familiares, dos generaciones, uno antes de los cincuenta. ~ Ámsterdam 3-2-1: <50 años ~ Conarem 2020
 Lynch también da endometrio, ovario y estómago. ~ Lynch II: otros carcinomas ~ Conarem 2018
 == Buscar | ["scale",[["ok","Colonoscopia","desde los 45, cada 10 años"],["warn","Sangre oculta","se le escapa la mitad"],["ok","Familiar","10 años antes que él, o a los 40"]]]
-Sangre oculta: poca sensibilidad. ~ Sangre oculta ~ Conarem 2023
+El test de sangre oculta es sencillo, pero se le escapan muchos casos. ~ Sangre oculta ~ Conarem 2023
 == Caso | ["caso",["👩‍👧","Mujer de 38 años. Cáncer de colon derecho. La mamá, endometrio a los 45. El abuelo, colon a los 48.","¿Solo la operás?"]]
-Es Lynch hasta demostrar lo contrario. ~ Sospechar Lynch
+Es un síndrome de Lynch hasta que se demuestre lo contrario. ~ Sospechar Lynch
 Buscar inestabilidad en el tumor, y el gen. ~ MSI / inmunohistoquímica → gen
 Colectomía más amplia, y sacar útero y ovarios cuando termine de tener hijos. ~ Colectomía subtotal; histerectomía profiláctica
 Hijos y hermanos: colonoscopia desde los veinte o veinticinco. ~ Familiares: colonoscopia desde los 20–25
@@ -111,21 +111,21 @@ El cáncer de colon y recto es de los más frecuentes, y se puede curar si se en
 A la derecha, el colon es ancho, y el tumor sangra sin que nadie lo note. A la izquierda es angosto, y lo tapa. Vemos cómo se estadifica, y por qué el recto se trata distinto.
 == Derecho o izquierdo | ["colon","cancer"]
 Derecho: ancho y líquido. Sangra de a poco: anemia. ~ Derecho: anemia
-Izquierdo: angosto y sólido. Tapa. ~ Izquierdo: obstrucción ~ FCM-UNA 2026
-Hombre con anemia por hierro: colonoscopia. ~ Ferropenia en varón: colonoscopia
+A la izquierda el colon es más angosto y la materia fecal es sólida, así que el tumor lo tapa. ~ Izquierdo: obstrucción ~ FCM-UNA 2026
+Todo hombre adulto con anemia por falta de hierro necesita una colonoscopia. ~ Ferropenia en varón: colonoscopia
 == Estadio | ["layers",["T1: submucosa","T2: músculo","T3: pasa el músculo","T4: serosa u órgano"]]
 Músculo con tres ganglios: T dos, N uno b. ~ T2 N1b ~ Conarem 2026
 Uno a tres ganglios es N uno. Cuatro o más, N dos. ~ N1: 1–3 · N2: ≥4
 El ganglio es lo que más pronostica. ~ Pronóstico: ganglios
-Va al hígado. ~ Metástasis: hígado
+Las metástasis del colon van primero al hígado, por la vena porta. ~ Metástasis: hígado
 == Tratar | ["scale",[["ok","Colon","operar; quimio si hay ganglios"],["warn","Recto T3 o N+","quimiorradio → cirugía"],["ok","Metástasis de hígado","se puede sacar"]]]
-Recto dos: quimio con radio antes. ~ Recto T3: neoadyuvancia ~ Conarem 2020
-Sacar al menos doce ganglios. ~ ≥12 ganglios
+En el cáncer de recto avanzado se da quimioterapia con radioterapia antes de operar. ~ Recto T3: neoadyuvancia ~ Conarem 2020
+En la cirugía hay que sacar al menos doce ganglios, para estadificar bien. ~ ≥12 ganglios
 C E A no diagnostica. Sirve para seguir. ~ CEA: seguimiento
 == Caso | ["caso",["🚧","Hombre de 70 años. Sin gases hace 4 días, panza enorme. Tomografía: tumor de sigmoide, ciego de 13 cm.","¿Cuánto podés esperar?"]]
 Ciego de más de doce: está por romperse. ~ Ciego >12 cm: riesgo de perforación
 La válvula no deja volver: asa cerrada. ~ Válvula competente: asa cerrada
-Hartmann, o stent y operar después. ~ Hartmann, o stent como puente
+Las opciones son una operación de Hartmann, o poner un stent y operar más adelante. ~ Hartmann, o stent como puente
 
 # 🌀 | Colon que no camina
 == De qué hablamos | ["steps", ["Vólvulo", "Ogilvie", "Isquémica", "Clostridioides", "Un caso para pensar"]]
@@ -136,42 +136,42 @@ Anciano estreñido, panza enorme de golpe: grano de café. ~ Sigmoide: grano de 
 Se destuerce con el endoscopio, y se opera en la misma internación, porque vuelve. ~ Devolvulación → sigmoidectomía programada
 Si hay peritonitis, no lo destuerzas: opera. ~ Peritonitis: cirugía directa
 == Ogilvie | ["steps",["Internado, operado, opiáceos","Colon enorme, nada lo tapa","Corregir potasio y magnesio","Neostigmina","Endoscopio"]]
-Parece tapado, y no hay nada. ~ Ogilvie: sin obstrucción mecánica ~ Conarem 2024
-Neostigmina, con monitor por la bradicardia. ~ Neostigmina ~ Conarem Sub 2023
+En el Ogilvie, el colon parece obstruido, pero no hay nada que lo tape. ~ Ogilvie: sin obstrucción mecánica ~ Conarem 2024
+Se trata con neostigmina, con el paciente monitorizado, porque le puede bajar mucho el pulso. ~ Neostigmina ~ Conarem Sub 2023
 == Isquémica | ["cards",[["👵","Mayor, presión baja"],["📍","Ángulo esplénico"],["🩸","Dolor + diarrea con sangre"],["💧","Líquido, antibiótico"]]]
 Después de una cirugía de aorta: diarrea con sangre. ~ Colitis isquémica ~ Conarem 2019
 Ángulo esplénico, donde se juntan dos riegos. ~ Ángulo esplénico
-Ocho de diez curan sin operar. ~ Mayoría: tratamiento médico
+Ocho de cada diez pacientes con colitis isquémica se curan sin operarse. ~ Mayoría: tratamiento médico
 == Clostridioides | ["cards",[["💊","Tomó antibiótico"],["💩","Diarrea con olor"],["🧼","Agua y jabón, no alcohol"],["💉","Vancomicina ORAL"]]]
 Vancomicina por boca, o fidaxomicina. En vena no llega. ~ Vancomicina oral o fidaxomicina
 == Caso | ["caso",["☕","Hombre de 82 años. Panza como tambor hace un día. Grano de café. Tenso, con defensa, lactato 5.","¿Endoscopio?"]]
-Defensa y lactato: ya está muerto. ~ Defensa + lactato: gangrena
-Destorcerlo suelta toxinas y se perfora. ~ No devolvular
-Hartmann directo. ~ Hartmann
+Tiene el abdomen duro y el lactato alto: esa parte del intestino ya está muerta. ~ Defensa + lactato: gangrena
+Si está muerto no se lo destuerce, porque soltaría toxinas y podría perforarse. ~ No devolvular
+Se saca ese tramo con una operación de Hartmann. ~ Hartmann
 
 # 🚽 | El ano
 == De qué hablamos | ["steps", ["Hemorroides", "Fisura", "Absceso y fístula", "Un caso para pensar"]]
 Las enfermedades del ano son muy comunes, y el paciente suele decir siempre que son hemorroides, aunque no lo sean. Hay que preguntar bien. ~ Ano: ¿sangra, duele o supura?
 Si sangra y no duele, suelen ser hemorroides. Si duele al evacuar, una fisura. Y si hay un bulto con fiebre, un absceso. Vemos cómo se trata cada una.
 == Hemorroides | ["scale",[["ok","I","sangra, no sale"],["ok","II","sale y entra sola"],["warn","III","la empuja"],["bad","IV","no entra"]]]
-Interna: cubierta de mucosa, no duele. ~ Interna: mucosa, indolora ~ Conarem 2024
+La hemorroide interna está cubierta de mucosa, y por eso sangra pero no duele. ~ Interna: mucosa, indolora ~ Conarem 2024
 Externa: piel, y duele cuando se trombosa. ~ Externa trombosada: extirpar <72 h
 Fibra, banda en dos y tres, cirugía en cuatro. ~ I–II: fibra, banda · IV: cirugía
 Sangrado en mayor de cuarenta y cinco: no le eches la culpa a la hemorroide sin mirar el colon. ~ ≥45 años: colonoscopia
 == Fisura | ["steps",["Heces duras","Se raja atrás","Duele horrible al evacuar","El esfínter se cierra","No cicatriza"]]
-Atrás, en el medio. ~ Posterior media ~ Conarem Sub 2023
+La fisura típica está atrás, en la línea media. ~ Posterior media ~ Conarem Sub 2023
 Al costado: pensá en Crohn, tuberculosis, V I H o cáncer. ~ Lateral: buscar otra causa
 Baños tibios, fibra y diltiazem en crema. ~ Diltiazem o nitroglicerina tópica
-Si no, esfinterotomía lateral. ~ Esfinterotomía lateral interna
+Si no cura con tratamiento, se corta parte del esfínter interno. ~ Esfinterotomía lateral interna
 == Absceso y fístula | ["scale",[["ok","Interesfinteriana","la más común"],["warn","Transesfinteriana","viene del isquiorrectal"],["bad","Extraesfinteriana","la más rara"]]]
 Absceso se abre hoy. Antibiótico solo no sirve. ~ Absceso: drenar
-Isquiorrectal deja fístula transesfinteriana. ~ Transesfinteriana ~ Conarem Sub 2023
-Extraesfinteriana, la menos común. ~ Extraesfinteriana ~ FCM-UNA 2026
+El absceso isquiorrectal suele dejar una fístula que atraviesa el esfínter. ~ Transesfinteriana ~ Conarem Sub 2023
+La fístula extraesfinteriana es la menos frecuente. ~ Extraesfinteriana ~ FCM-UNA 2026
 Goodsall: si se abre atrás, va curva al medio. ~ Regla de Goodsall
-Prolapso chico de recto: Delorme. ~ Delorme ~ Conarem Sub 2023
+Si el prolapso del recto es chico, se repara con la técnica de Delorme. ~ Delorme ~ Conarem Sub 2023
 Presión de reposo: cuarenta a ochenta, del interno. ~ Reposo: 40–80 mmHg ~ Conarem Sub 2024
 == Caso | ["caso",["⚫","Diabético con absceso perianal drenado ayer. Hoy fiebre 39,5, piel negra en el escroto, crepita, presión 80/50.","¿Cambiás el antibiótico?"]]
-Piel negra, gas y shock: Fournier. ~ Gangrena de Fournier
+Tiene la piel negra, gas en los tejidos y está en shock: es una gangrena de Fournier. ~ Gangrena de Fournier
 Cada hora que pasa, sube la mortalidad. ~ Urgencia quirúrgica
 Desbridar todo, antibiótico amplio con clindamicina, y volver a mirar en un día. ~ Desbridar + carbapenem + vancomicina + clindamicina
 
@@ -183,7 +183,7 @@ El dolor empieza alrededor del ombligo y después baja a la derecha. Vemos ese r
 Primero duele, y después vomita. Si vomita primero, dudá. ~ Dolor ANTES que vómito
 Se corre porque al principio duele la víscera, y después el peritoneo. ~ Visceral → parietal
 Dolor en la fosa derecha con defensa. ~ Apendicitis ~ Conarem Sub 2024
-Con diarrea, puede estar perforada. ~ Diarrea: perforación ~ Conarem 2023
+Si además tiene diarrea, puede estar ya perforada. ~ Diarrea: perforación ~ Conarem 2023
 == Quiénes engañan | ["scale",[["warn","Embarazada","más arriba; 2.º trimestre: más negativas"],["warn","VIH","sin leucocitosis absoluta"],["bad","Niño y anciano","llegan perforados"]]]
 V I H: los blancos no suben. ~ VIH: sin leucocitosis absoluta ~ Conarem 2025
 Embarazo: más apéndices sanos en el segundo trimestre. ~ Negativas: 2.º trimestre ~ Conarem 2021
@@ -194,11 +194,11 @@ Apéndice sano: lo más común, inflamatoria pélvica. ~ Apéndice normal: EIP ~
 Mucocele: pasar a cirugía abierta, para no derramarlo. ~ Mucocele: convertir ~ Conarem 2025 y Sub 2023
 Si sangra la arteria, ampliá la herida hacia adentro. ~ Extender medialmente ~ Conarem Sub 2026
 == Tumores | ["scale",[["ok","Carcinoide <1 cm, punta","con sacar el apéndice alcanza"],["bad",">2 cm o base","hemicolectomía derecha"],["bad","Adenocarcinoma","se presenta como apendicitis"]]]
-Adenocarcinoma: se disfraza de apendicitis. ~ Adenocarcinoma: apendicitis aguda ~ Conarem 2020
+El adenocarcinoma del apéndice se presenta como si fuera una apendicitis. ~ Adenocarcinoma: apendicitis aguda ~ Conarem 2020
 Con metástasis en el hígado y rubor: sacar las dos cosas. ~ Carcinoide + metástasis: resecar ambas ~ FCM-UNA 2023
 == Caso | ["caso",["🗓️","Hombre de 40 años. Dolor derecho hace 8 días, masa que se toca, 37,9. Tomografía: flemón sin absceso.","¿Lo operás hoy?"]]
 Ocho días y masa: todo pegado. Si operás, terminás sacando medio colon. ~ Plastrón: no operar de entrada
-Antibiótico y mirar. ~ Antibiótico
+Se trata con antibiótico, y se lo controla de cerca. ~ Antibiótico
 A las seis semanas, colonoscopia, porque a los cuarenta puede ser un cáncer. ~ ≥40 años: colonoscopia a las 6–8 semanas
 
 # 🫐 | Bazo
@@ -206,19 +206,19 @@ A las seis semanas, colonoscopia, porque a los cuarenta puede ser un cáncer. ~ 
 El bazo filtra la sangre, elimina los glóbulos viejos y defiende contra ciertas bacterias. Se puede vivir sin él, pero con más riesgo de una infección grave. ~ Bazo: filtra la sangre y defiende
 Vemos en qué enfermedades conviene sacarlo, qué vacunas necesita ese paciente, y otros problemas del bazo.
 == Cuándo sacarlo | ["scale",[["bad","Trauma inestable",""],["warn","Esferocitosis con síntomas","desde los 6 años"],["warn","Púrpura inmune","si fallan corticoide e Ig"]]]
-Púrpura: cuando fallan corticoide e inmunoglobulina. ~ PTI refractaria ~ Conarem 2025
-Esferocitosis con anemia. ~ Esferocitosis sintomática ~ Conarem 2022
-Laparoscopia si no es gigante. ~ Laparoscópica: elección
+En la púrpura inmune se saca el bazo cuando fallan los corticoides y la inmunoglobulina. ~ PTI refractaria ~ Conarem 2025
+En la esferocitosis se saca si la anemia da síntomas. ~ Esferocitosis sintomática ~ Conarem 2022
+Se hace por laparoscopia, salvo que el bazo sea gigante. ~ Laparoscópica: elección
 Hiperesplenismo: faltan células, y la médula está bien. ~ Hiperesplenismo: citopenia + médula normal ~ Conarem 2025
 == Sin bazo | ["steps",["Vacunas 2 semanas antes","Neumococo, meningococo, Hib","Fiebre: antibiótico YA","Gripe cada año"]]
 Vacunar dos semanas antes, o dos después. ~ Vacunas: 14 días antes o después
 Fiebre en uno sin bazo: se da el antibiótico, y después se estudia. ~ Fiebre: ceftriaxona inmediata
-Suben las plaquetas después. ~ Trombocitosis posesplenectomía
+Después de sacar el bazo, suben las plaquetas. ~ Trombocitosis posesplenectomía
 == Quistes y arteria | ["scale",[["warn","Hidatídico","no pinchar a ciegas"],["bad","Aneurisma esplénico","embarazo: se rompe"]]]
-Quiste: parasitario, el más común. ~ Quiste: Echinococcus ~ Conarem 2023
+El quiste más común del bazo es el parasitario. ~ Quiste: Echinococcus ~ Conarem 2023
 Aneurisma de la esplénica: tratar si mide dos centímetros o quiere embarazo. ~ ≥2 cm o embarazo: tratar
 == Caso | ["caso",["🚨","Hombre sin bazo hace 6 años, sin vacunas. Fiebre hace 5 horas, manchas violetas, presión 70/40.","¿Esperás el cultivo?"]]
 Sepsis fulminante postesplenectomía. Mata a la mitad. ~ OPSI: mortalidad 50 %
-Neumococo, casi siempre. ~ S. pneumoniae
-Ceftriaxona y vancomicina en minutos. ~ Ceftriaxona + vancomicina inmediatas
+En una persona sin bazo, el germen casi siempre es el neumococo. ~ S. pneumoniae
+Se le dan ceftriaxona y vancomicina en minutos, sin esperar los estudios. ~ Ceftriaxona + vancomicina inmediatas
 Con esto cerramos la semana veintiocho. ¡Bien, doc!

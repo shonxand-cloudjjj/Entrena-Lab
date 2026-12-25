@@ -7,8 +7,8 @@ Convulsiones, derrames, cefaleas, memoria y debilidad. Vamos. ~ Medicina Interna
 Cuatro horas y media, con presión menor a ciento ochenta y cinco sobre ciento diez. ~ Alteplase: <4,5 h, <185/110 ~ Conarem Sub 2026
 Cara y brazo del lado contrario: cerebral media. ~ ACM: cara y brazo contralateral ~ FCM-UNA 2025
 == Convulsiones | ["scale",[["bad","Convulsiona","diazepam"],["ok","Sin interacciones","levetiracetam"],["bad","Embarazo","nunca valproico"]]]
-Levetiracetam casi no interactúa. ~ Levetiracetam ~ Conarem 2021
-Valproico no, en la embarazada. ~ Valproico: teratógeno ~ FCM-UNA 2021
+El levetiracetam es cómodo, porque casi no interactúa con otros remedios. ~ Levetiracetam ~ Conarem 2021
+El ácido valproico no se usa en la embarazada, porque causa malformaciones. ~ Valproico: teratógeno ~ FCM-UNA 2021
 == Debilidad | ["scale",[["bad","Guillain-Barré","sube, sin reflejos; líquido sin células"],["warn","Miastenia","se cansa; reflejos normales"]]]
 Guillain Barré pierde los reflejos. Miastenia, no. ~ Guillain-Barré: arreflexia ~ Conarem 2025
 Párpado que cae a la tarde y mastica con cansancio: miastenia. ~ Miastenia: fatigable ~ Conarem Sub 2023 y Sub 2025
@@ -24,22 +24,22 @@ Vemos cómo se diferencia de un desmayo, qué remedio conviene a cada persona, y
 == Tipos | ["scale",[["warn","Focal","un lado; puede estar despierto o no"],["bad","Tónico-clónica","todo el cuerpo"],["ok","Ausencia","segundos, no se cae, sin confusión"]]]
 Focal puede ser con o sin conciencia, y puede extenderse. ~ Focal: ± conciencia, puede generalizar ~ FCM-UNA 2022
 Ausencia: se apaga unos segundos, y vuelve como si nada. ~ Ausencia: sin confusión posterior ~ Conarem 2018 y Sub 2025
-Las ausencias son genéticas. ~ Ausencias: base genética ~ Conarem Sub 2023
+Las crisis de ausencia tienen una causa genética. ~ Ausencias: base genética ~ Conarem Sub 2023
 En el mayor de sesenta y cinco, la causa es vascular. ~ >65 años: ACV ~ Conarem Sub 2025
 == ¿Desmayo o convulsión? | ["scale",[["ok","Desmayo","sacude <15 segundos, vuelve rápido"],["bad","Convulsión","minutos, lengua mordida, confuso"],["warn","Psicógena","ojos cerrados, prolactina normal"]]]
 En el desmayo puede sacudirse, pero menos de quince segundos. ~ Síncope: <15 s ~ Conarem 2020
 Prolactina a los treinta minutos: sube en la orgánica. ~ Prolactina a los 30 min ~ Conarem 2024
 == El fármaco según la persona | ["scale",[["ok","Varios remedios","levetiracetam"],["bad","Quiere embarazo","no valproico"],["warn","Cálculos renales","no topiramato"],["warn","Asiático","HLA-B*1502 y carbamazepina"]]]
-Con cálculos, topiramato no. ~ Topiramato: cálculos ~ FCM-UNA y Conarem Sub 2024
+Si el paciente tuvo cálculos en el riñón, evitá el topiramato. ~ Topiramato: cálculos ~ FCM-UNA y Conarem Sub 2024
 En la mujer que quiere hijos, el examen marcó carbamazepina. ~ Deseo de embarazo: carbamazepina ~ Conarem Sub 2024
 Hoy se prefieren lamotrigina o levetiracetam, con ácido fólico. ~ 📝 Nota: preferir lamotrigina o levetiracetam
 Dos fármacos bien usados que fallan: refractaria. Temporal, se opera. ~ Lobectomía temporal ~ Conarem Sub 2025
 == El estado | ["steps",["5 minutos: ya es","Aire, glucosa, tiamina","Lorazepam o diazepam","Fenitoína, valproato o levetiracetam","Midazolam o propofol + EEG"]]
-Lo primero es una benzodiacepina. ~ Diazepam ~ Conarem 2025
+El primer remedio para cortar la convulsión es una benzodiacepina. ~ Diazepam ~ Conarem 2025
 El cursillo dice quince a treinta minutos. Para tratar, son cinco. ~ 📝 Nota: hoy el límite para tratar es 5 min
 == Caso | ["caso",["🤰","Mujer de 36 semanas. Presión 170/110, cefalea, no ve, convulsiona. Resonancia: edema atrás, en los dos occipitales.","¿Qué es?"]]
 Ceguera, convulsión y edema de atrás: encefalopatía posterior reversible. ~ PRES
-La causa acá es la eclampsia. ~ PRES: eclampsia ~ Conarem Sub 2025
+En esta mujer, la causa es la eclampsia. ~ PRES: eclampsia ~ Conarem Sub 2025
 Magnesio, bajar la presión y nacimiento. Suele volver a ver. ~ Magnesio + antihipertensivo + parto
 
 # 🧠 | Isquemia cerebral
@@ -53,7 +53,7 @@ Cerebelo: vértigo, vómitos y no puede caminar. ~ Vertebrobasilar: vértigo, di
 == Los minutos | ["steps",["¿Cuándo lo vieron bien por última vez?","Glucemia","Tomografía sin contraste","<4,5 h: alteplase","Vaso grande <24 h: trombectomía"]]
 La tomografía es para ver que no haya sangre. En las primeras horas puede ser normal. ~ TC: descartar hemorragia
 La hora que cuenta es la última en que estuvo bien. ~ Hora: última vez normal
-Dos millones de neuronas por minuto. ~ 1,9 millones de neuronas/min
+Por cada minuto con la arteria tapada mueren casi dos millones de neuronas. ~ 1,9 millones de neuronas/min
 == La presión | ["scale",[["ok","Sin alteplase","dejar hasta 220/120"],["warn","Con alteplase","<185/110, luego <180/105"],["bad","Hemorragia","sistólica 140"]]]
 No la bajes de más: esa presión está alimentando la zona en peligro. ~ Penumbra: no bajar bruscamente
 == Después | ["scale",[["ok","Aspirina","24 h después del alteplase"],["ok","Fibrilación","anticoagular"],["ok","Carótida 70–99 %","operar en 2 semanas"],["ok","Todos","estatina"]]]
@@ -71,7 +71,7 @@ En la hemorragia cerebral se rompe un vaso. Si la sangre queda dentro del cerebr
 Por fuera puede parecerse a un A C V isquémico, pero el tratamiento es opuesto. Por eso, antes de tratar, siempre se hace una tomografía.
 == Dos tipos | ["scale",[["bad","En el cerebro","hipertensión: putamen"],["bad","Alrededor","aneurisma: trueno"]]]
 El lugar más común de la hipertensiva es el putamen. ~ HTA: putamen
-Joven con derrame: preguntá por cocaína. ~ <45 años: cocaína, anfetaminas
+Si un joven tiene una hemorragia cerebral, preguntale por cocaína. ~ <45 años: cocaína, anfetaminas
 En el anciano, repetida y cerca de la corteza: amiloide. ~ Lobar recurrente: angiopatía amiloide
 == Subaracnoidea | ["steps",["La peor cefalea de su vida","Tomografía","Normal: punción lumbar","Sangre igual en los 4 tubos","Angiotomografía"]]
 Los tubos no se aclaran: no fue la aguja. ~ Sangre igual en tubo 1 y 4 ~ Conarem Sub 2026
@@ -82,14 +82,14 @@ Al séptimo día, si se pone confuso, es vasoespasmo. ~ Vasoespasmo: días 4–1
 == Caso | ["caso",["💊","Mujer de 72 años con warfarina, INR 4,2. Cefalea, vómitos, se duerme. Tomografía: sangre en el cerebelo de 4 cm.","¿Qué hacés?"]]
 Revertir ya: vitamina K y complejo protrombínico. ~ Vit K + concentrado de protrombina
 Cerebelo de más de tres centímetros se opera: aprieta el tronco. ~ Cerebelo >3 cm: evacuar
-Con dabigatrán es idarucizumab. ~ Dabigatrán: idarucizumab
+Si el anticoagulante fuera dabigatrán, el antídoto sería el idarucizumab. ~ Dabigatrán: idarucizumab
 
 # 🤕 | Cefaleas
 == De qué hablamos | ["steps", ["Las tres primarias", "Cortar y prevenir", "Las raras", "Un caso para pensar"]]
 La mayoría de los dolores de cabeza no tienen una lesión detrás: el dolor es la enfermedad. Son tres los principales: la tensional, la migraña y la cefalea en racimos. ~ Cefalea primaria: el dolor ES la enfermedad
 Se separan por cómo es el dolor, cuánto dura y qué hace el paciente mientras le duele. Vemos cómo se corta cada uno, y cómo se previene.
 == Las tres primarias | ["scale",[["ok","Tensional","banda, los dos lados: la más común"],["warn","Migraña","4–72 h, un lado, late, luz"],["bad","Racimos","ojo rojo, 15–180 min, camina"]]]
-La más común es la tensional. ~ Tensional ~ FCM-UNA 2025
+De las tres, la más común es la cefalea tensional. ~ Tensional ~ FCM-UNA 2025
 Migraña: cuatro a setenta y dos horas, de un lado, y empeora al moverse. ~ Migraña: 4–72 h ~ Conarem 2021
 Lo que más la acompaña son las náuseas. ~ Náuseas ~ Conarem Sub 2023
 Migraña se acuesta. Racimos no puede quedarse quieto. ~ Migraña: quieto · Racimos: agitado
@@ -101,9 +101,9 @@ Segundos, muchas veces por día, con ojo rojo: lidocaína en vena. ~ SUNCT: lido
 Si se cura con indometacina, es hemicránea. ~ Hemicránea: indometacina
 == Caso | ["caso",["😴","Mujer de 30 años que toma anticonceptivos. Cefalea hace 10 días, vómitos, papila hinchada, y hoy convulsionó.","¿Migraña?"]]
 Papila hinchada y pastilla: pensá en un trombo de las venas. ~ Trombosis venosa cerebral
-Resonancia con venografía. ~ RM + venografía
+Hay que pedir una resonancia que muestre también las venas. ~ RM + venografía
 Heparina, aunque haya un poco de sangre. ~ Heparina, aun con hemorragia
-Y suspender el anticonceptivo. ~ Suspender estrógenos
+Y se suspende el anticonceptivo, porque favoreció el coágulo. ~ Suspender estrógenos
 
 # 🗝️ | Demencias
 == De qué hablamos | ["steps", ["Quién es quién", "Lo que se puede arreglar", "Wernicke", "Un caso para pensar"]]
@@ -111,18 +111,18 @@ La demencia es la pérdida de la memoria y de otras funciones del cerebro, al pu
 Hay otras que se distinguen por cómo empiezan. Y algunas se pueden curar, por eso siempre hay que buscarlas antes de resignarse.
 == Quién es quién | ["scale",[["warn","Alzheimer","memoria reciente; hipocampo"],["warn","Vascular","escalones, infartos"],["warn","Lewy","ve cosas, parkinson, fluctúa"],["warn","Frontotemporal","apático, desinhibido, come de más"]]]
 Al principio, la imagen del Alzheimer puede ser normal. ~ Alzheimer precoz: imagen normal ~ Conarem 2021
-Infartos múltiples: vascular. ~ Vascular ~ Conarem 2020
+Si la causa son muchos infartos chiquitos, la demencia es vascular. ~ Vascular ~ Conarem 2020
 Apatía, desinhibición, comer de más y manías: frontotemporal. ~ Frontotemporal ~ Conarem 2022 y 2023
-El electro no sirve para diagnosticarlo. ~ EEG: no característico ~ Conarem Sub 2023
+El electroencefalograma no sirve para diagnosticar el Alzheimer. ~ EEG: no característico ~ Conarem Sub 2023
 == Lo que se puede arreglar | ["cards",[["🦋","TSH"],["💉","B12"],["💧","Hidrocefalia normotensiva"],["😔","Depresión"],["🧪","Sífilis, VIH"]]]
 Camina con pies pegados, se orina y se olvida: hidrocefalia normotensiva. ~ Marcha + incontinencia + demencia
-Depresión puede imitar una demencia. ~ Seudodemencia depresiva
+Una depresión en un anciano puede parecer una demencia, y se cura. ~ Seudodemencia depresiva
 == Wernicke | ["steps",["Alcohol, vómitos, desnutrición","Falta tiamina","Ojos, marcha, confusión","Tiamina antes que glucosa","Si no: Korsakoff, inventa recuerdos"]]
 Ojos que no se mueven, marcha torpe y confuso. ~ Wernicke: déficit de tiamina ~ Conarem 2024
-No siempre se recupera todo. ~ Recuperación: no siempre total ~ Conarem Sub 2023
+Aunque se trate, no siempre se recupera del todo. ~ Recuperación: no siempre total ~ Conarem Sub 2023
 == Caso | ["caso",["👻","Hombre de 74 años. Ve niños en la sala, a ratos está bien y a ratos no, camina rígido. Le dan haloperidol y queda duro como piedra.","¿Qué tiene?"]]
 Visiones, fluctúa y parkinson: cuerpos de Lewy. ~ Cuerpos de Lewy
-Son hipersensibles a los antipsicóticos. ~ Haloperidol: contraindicado
+Estos pacientes son muy sensibles a los antipsicóticos, y pueden empeorar mucho. ~ Haloperidol: contraindicado
 Suspender, y rivastigmina. Quetiapina mínima, si no queda otra. ~ Rivastigmina; quetiapina en dosis baja
 
 # 🫨 | Parkinson y movimientos
@@ -130,33 +130,33 @@ Suspender, y rivastigmina. Quetiapina mínima, si no queda otra. ~ Rivastigmina;
 En la enfermedad de Parkinson se mueren las neuronas que fabrican dopamina, que es la que permite iniciar y suavizar los movimientos. Por eso el paciente se mueve lento, está rígido y tiembla en reposo. ~ Parkinson: falta dopamina
 Vemos cómo se diagnostica, cómo se trata, y otros problemas del movimiento que se le parecen.
 == Parkinson | ["cards",[["🤏","Tiembla en reposo"],["🐢","Lento"],["⚙️","Rueda dentada"],["🚶","Se desequilibra"]]]
-Lento, más temblor o rigidez. ~ Bradicinesia + temblor o rigidez
+Para diagnosticarlo tiene que haber lentitud, y además temblor o rigidez. ~ Bradicinesia + temblor o rigidez
 La inestabilidad es cardinal, pero llega tarde. ~ Inestabilidad postural ~ Conarem Sub 2025
-Levodopa con carbidopa. ~ Levodopa/carbidopa ~ FCM-UNA 2025
-Metoclopramida y antipsicóticos lo imitan. ~ Secundario: antidopaminérgicos
+El remedio más eficaz es la levodopa, que se da junto con carbidopa. ~ Levodopa/carbidopa ~ FCM-UNA 2025
+La metoclopramida y los antipsicóticos pueden causar un cuadro igual al Parkinson. ~ Secundario: antidopaminérgicos
 == Otros | ["scale",[["ok","Temblor esencial","al usar la mano, familia, mejora con alcohol: propranolol"],["bad","Huntington","corea + psiquis, 40 años, papá"],["warn","Sydenham","niña tras estreptococo"],["warn","Piernas inquietas","hierro bajo"]]]
 Tiembla al tomar la sopa: esencial. En reposo: Parkinson. ~ Acción: esencial · Reposo: Parkinson
-Huntington: repeticiones C A G. ~ Huntington: CAG, dominante
+El Huntington se debe a que una parte del gen, C A G, está repetida demasiadas veces. ~ Huntington: CAG, dominante
 == Caso | ["caso",["🔥","Paciente con Parkinson, internado, le suspendieron la levodopa por 3 días. Fiebre 40, rígido, confuso, CPK 9.000.","¿Meningitis?"]]
 Rígido, fiebre y C P K altísima, tras cortar la levodopa. ~ Síndrome tipo neuroléptico maligno
 Devolverle la levodopa, aunque sea por sonda, y enfriar. ~ Reiniciar levodopa + enfriar + líquidos
-Dantroleno o bromocriptina si es grave. ~ Dantroleno, bromocriptina
+Si es grave, se usan dantroleno o bromocriptina. ~ Dantroleno, bromocriptina
 
 # 🧤 | Nervios
 == De qué hablamos | ["steps", ["Guante y calcetín", "La cara", "Un caso para pensar"]]
 Las neuropatías son enfermedades de los nervios que van a los brazos, las piernas y la cara. Dan hormigueo, dolor, falta de sensibilidad o debilidad. ~ Neuropatía: se dañan los nervios de brazos y piernas
 Primero vemos las que empiezan en los pies y suben, donde la causa más común es la diabetes. Después la parálisis de la cara, y cómo saber si viene del nervio o del cerebro.
 == Guante y calcetín | ["cards",[["🍬","Diabetes: la más común"],["🍷","Alcohol"],["💊","Isoniazida, quimio"],["💉","B12"]]]
-La diabetes, la primera causa. ~ Polineuropatía: DM2 ~ FCM-UNA 2021
+La primera causa de esta neuropatía es la diabetes. ~ Polineuropatía: DM2 ~ FCM-UNA 2021
 Pregabalina, duloxetina o amitriptilina para el dolor. ~ Dolor neuropático: duloxetina, pregabalina
 == La cara | ["scale",[["warn","Bell","toda la media cara; no cierra el ojo"],["bad","Derrame","solo abajo; la frente se mueve"],["warn","Trigémino","descarga al lavarse los dientes"]]]
 ¿Arruga la frente? Si puede, es del cerebro. ~ Frente conservada: central
-Prednisona en los primeros días. ~ Bell: prednisona <5 días ~ Conarem 2019 y 2020
+La parálisis de Bell se trata con prednisona, y hay que empezarla en los primeros días. ~ Bell: prednisona <5 días ~ Conarem 2019 y 2020
 Y cuidar el ojo, que no se cierra. ~ Proteger la córnea
-Trigémino: carbamazepina. ~ Trigémino: carbamazepina
+La neuralgia del trigémino se trata con carbamazepina. ~ Trigémino: carbamazepina
 == Caso | ["caso",["👂","Hombre con media cara caída. Dolor fuerte en el oído, vesículas en la oreja, vértigo.","¿Bell común?"]]
 Vesículas en la oreja: es el virus de la varicela. ~ Ramsay Hunt: herpes zóster
-Aciclovir o valaciclovir, con prednisona. ~ Valaciclovir + prednisona
+Se le da aciclovir o valaciclovir, junto con prednisona. ~ Valaciclovir + prednisona
 Se recupera peor que Bell. Empezá antes de tres días. ~ Peor pronóstico; tratar <72 h
 
 # 🎯 | Esclerosis múltiple
@@ -166,13 +166,13 @@ Le da sobre todo a mujeres jóvenes, y viene por brotes. Vemos cómo se diagnost
 == Brotes | ["cards",[["👁️","Neuritis: duele y no ve"],["🖐️","Hormigueo"],["⚡","Lhermitte al bajar la cabeza"],["🔥","Empeora con calor"]]]
 Lesiones en distintos lugares, y en distintos momentos. ~ Diseminación en espacio y tiempo
 Lo primero no suele ser la debilidad: es lo sensitivo o la vista. ~ Inicio: sensitivo u óptico ~ FCM-UNA 2024
-Resonancia: manchas alrededor de los ventrículos. ~ RM: placas periventriculares
-Bandas oligoclonales en el líquido. ~ LCR: bandas oligoclonales
+En la resonancia se ven manchas alrededor de los ventrículos del cerebro. ~ RM: placas periventriculares
+En el líquido de la punción lumbar aparecen bandas oligoclonales. ~ LCR: bandas oligoclonales
 == Tratar | ["scale",[["bad","Brote","metilprednisolona 1 g × 3–5"],["ok","Largo plazo","anti-CD20, natalizumab, interferón"]]]
 El corticoide acorta el brote, pero no cambia el final. ~ Corticoide: acorta el brote
 == Neuromielitis | ["scale",[["bad","NMO","los dos ojos + médula larga; AQP4"],["warn","EM","un ojo, placas chicas"]]]
 Acuaporina cuatro, en el setenta por ciento. ~ NMO: anti-AQP4 70 % ~ Conarem Sub 2025
-No le des interferón: la empeora. ~ Interferón: empeora la NMO
+En la neuromielitis no se da interferón, porque la empeora. ~ Interferón: empeora la NMO
 == Caso | ["caso",["👁️","Mujer de 28 años. Dolor al mover el ojo y ve los colores apagados. Dos manchas en la resonancia. Le das prednisona 60 mg por boca.","¿Está bien?"]]
 En la neuritis óptica, esa dosis por boca sube las recaídas. ~ Prednisona oral estándar: ↑ recidivas
 Metilprednisolona en vena, un gramo, tres días. ~ Metilprednisolona 1 g IV × 3
@@ -183,20 +183,20 @@ Y con esas manchas, seguimiento por esclerosis. ~ Placas en RM: alto riesgo de E
 En esta clase vemos enfermedades que quitan la fuerza. En el Guillain Barré se dañan los nervios, y la debilidad sube desde los pies en días. En la miastenia falla la unión entre el nervio y el músculo, y el paciente se cansa a medida que usa la fuerza. ~ Debilidad: ¿el nervio o la unión con el músculo?
 En las dos, el peligro es que se debiliten los músculos que respiran.
 == Guillain-Barré | ["steps",["Diarrea o resfrío","1–3 semanas","Piernas flojas que sube","Sin reflejos","Puede dejar de respirar"]]
-Proteína alta y sin células. ~ Disociación albuminocitológica ~ Conarem 2021
+En el líquido cefalorraquídeo hay muchas proteínas, pero casi no hay células. ~ Disociación albuminocitológica ~ Conarem 2021
 Sin fiebre al inicio. Si hay, dudá. ~ Fiebre al inicio: dudar
-Inmunoglobulina o plasmaféresis. Corticoides no. ~ IgIV ~ Conarem 2019
+Se trata con inmunoglobulina o plasmaféresis. Los corticoides no sirven. ~ IgIV ~ Conarem 2019
 Capacidad vital menor a veinte por kilo: intubar. ~ CV <20 ml/kg: intubar
 == Miastenia | ["steps",["Anticuerpos tapan el receptor","Se cansa al repetir","Párpado, vista doble, masticar","Reflejos y sensibilidad normales"]]
 Empeora con el día, y mejora con hielo en el párpado. ~ Prueba del hielo +
 Anti receptor de acetilcolina. Tomografía por el timo. ~ Anti-AChR; TC: timoma
-Piridostigmina, corticoide, y sacar el timo. ~ Piridostigmina + inmunosupresor + timectomía
+Se trata con piridostigmina y corticoides, y muchas veces se saca el timo. ~ Piridostigmina + inmunosupresor + timectomía
 == Botulismo y Lambert | ["scale",[["bad","Botulismo","BAJA, pupilas grandes, conserva casera"],["warn","Lambert-Eaton","mejora al repetir; cáncer de pulmón"]]]
-Guillain sube. Botulismo baja. ~ Guillain: asciende · Botulismo: desciende
+En el Guillain Barré la debilidad sube desde los pies. En el botulismo baja desde la cara. ~ Guillain: asciende · Botulismo: desciende
 Lambert: mejora con el uso, y buscá un microcítico. ~ Lambert-Eaton: microcítico
 == Caso | ["caso",["😮‍💨","Mujer con miastenia. Le dan ciprofloxacina por una cistitis. A los 2 días no traga, voz nasal, no levanta la cabeza. Satura 97 %.","¿Tranquilo, satura bien?"]]
 No te confíes: la saturación cae al final. ~ SatO₂ normal: engaña
-Capacidad vital, y a intensiva. ~ Crisis miasténica: medir CV
+Hay que medirle la capacidad vital, y llevarla a terapia intensiva. ~ Crisis miasténica: medir CV
 Quinolonas, aminoglucósidos, magnesio y betabloqueantes la descompensan. ~ Evitar: quinolonas, aminoglucósidos, Mg
-Plasmaféresis o inmunoglobulina. ~ Plasmaféresis o IgIV
+El tratamiento de la crisis es plasmaféresis o inmunoglobulina. ~ Plasmaféresis o IgIV
 Con esto cerramos la semana veinticinco. ¡Qué cabeza, doc!

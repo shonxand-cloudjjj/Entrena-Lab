@@ -7,12 +7,12 @@ Vamos con lo que más toman. ~ Ginecología: vulva, SUA, endometriosis
 FIGO tres: dentro del músculo, tocando el endometrio. ~ FIGO 3 ~ Conarem 2026
 Lo que más lo hace crecer es la progesterona. ~ Mitógeno: progesterona ~ Conarem Sub 2025
 == Endometriosis | ["scale",[["ok","Diagnóstico","laparoscopia"],["ok","Profunda","resonancia"],["ok","Tratar","progestágenos"]]]
-Primera línea: progestágenos. ~ Progestágenos ~ Conarem 2025
-Profunda: resonancia. ~ Profunda: RM ~ Conarem 2025
+El primer tratamiento de la endometriosis son los progestágenos. ~ Progestágenos ~ Conarem 2025
+Si la endometriosis es profunda, se estudia con una resonancia. ~ Profunda: RM ~ Conarem 2025
 == Adenomiosis | ["cards",[["🩸","Regla abundante"],["😖","Dolorosa"],["🧱","Pared gruesa"]]]
-Endometrio adentro del músculo. ~ Adenomiosis: menorragia + dismenorrea ~ Conarem 2019 y 2025
+En la adenomiosis, el endometrio se mete adentro del músculo del útero. ~ Adenomiosis: menorragia + dismenorrea ~ Conarem 2019 y 2025
 == Hormonas | ["ciclo",{}]
-Dopamina frena la prolactina. ~ Dopamina ~ Conarem 2025
+La dopamina es la que frena la producción de prolactina. ~ Dopamina ~ Conarem 2025
 El estrógeno más potente es el estradiol. ~ 17β-estradiol ~ Conarem 2020
 == ¡Listo! | ["cards",[["🌺","7 clases cortas"],["🐾","Un tema a la vez"]]]
 Ese fue el resumen. Elegí una clase y la vemos despacio.
@@ -24,21 +24,21 @@ Lo más importante es la que pica hace mucho en una mujer mayor, porque algunas 
 == Pica | ["scale",[["warn","Liquen escleroso","blanca, fina, borra los labios"],["warn","Liquen plano erosivo","roja, duele, también boca y vagina"],["ok","Liquen simple","gruesa de tanto rascar"],["ok","Psoriasis","placa roja neta"]]]
 Escleroso: papel de cigarrillo, pica más de noche. ~ Liquen escleroso: nocturno ~ Conarem Sub 2025
 Una de cada cuatro tiene otra enfermedad autoinmune. ~ 20–30 % autoinmune ~ Conarem Sub 2023
-Clobetasol. ~ Clobetasol 0,05 % ~ Conarem Sub 2024
+El tratamiento es una crema con un corticoide potente, el clobetasol. ~ Clobetasol 0,05 % ~ Conarem Sub 2024
 Puede volverse cáncer: toda zona que no cura, biopsia. ~ Riesgo de carcinoma ≈5 %
-El erosivo es el más difícil. ~ Liquen plano erosivo ~ Conarem 2019
+El liquen plano erosivo es el más difícil de tratar. ~ Liquen plano erosivo ~ Conarem 2019
 == Bultos | ["scale",[["ok","Quiste epitelial","el más común, en la vulva"],["warn","Bartolino","a las 4 o las 8; absceso"],["ok","Siringoma","glándula sudorípara benigna"]]]
-Quiste de inclusión: vulva. ~ Quiste de inclusión: vulva ~ Conarem 2026
-Bartolino que duele: Word o marsupializar. ~ Absceso: catéter de Word o marsupialización
-En mayor de cuarenta, biopsiarlo. ~ >40 años: biopsia
-Siringoma: benigno, de glándula ecrina. ~ Siringoma ~ Conarem Sub 2024
+El quiste de inclusión es uno de los bultos más comunes de la vulva. ~ Quiste de inclusión: vulva ~ Conarem 2026
+Si la glándula de Bartolino duele por un absceso, se drena con un catéter de Word, o se marsupializa. ~ Absceso: catéter de Word o marsupialización
+En una mujer mayor de cuarenta, ese bulto se biopsia, porque puede ser un cáncer. ~ >40 años: biopsia
+El siringoma es un tumor benigno de las glándulas del sudor. ~ Siringoma ~ Conarem Sub 2024
 == Vulvodinia | ["cards",[["🔥","Ardor >3 meses"],["👀","Se ve normal"],["🧩","Muchas causas"],["💊","Amitriptilina"]]]
 Le arde y no se ve nada. ~ Vulvodinia: multifactorial ~ Conarem Sub 2024
-Hisopo: le duele solo con tocar. ~ Prueba del hisopo
+La prueba es tocar con un hisopo: a la paciente le duele con solo apoyarlo. ~ Prueba del hisopo
 Sacar jabones, amitriptilina y kinesiología de piso pélvico. ~ Amitriptilina + kinesiología
 == Caso | ["caso",["👵","Mujer de 70 años con liquen escleroso hace años, dejó el clobetasol. Úlcera de 2 cm en el labio mayor que no cierra hace 2 meses.","¿Más crema?"]]
 Úlcera que no cierra sobre un liquen: cáncer hasta demostrar lo contrario. ~ Descartar carcinoma escamoso
-Biopsia del borde. ~ Biopsia incisional del borde
+Hay que tomar una biopsia del borde de la lesión. ~ Biopsia incisional del borde
 Si entra más de un milímetro, hay que mirar los ganglios. ~ Invasión >1 mm: ganglios inguinales
 Y si los sacás, la pierna se puede hinchar. ~ Linfadenectomía: linfedema ~ Conarem 2020
 
@@ -48,19 +48,19 @@ El sangrado uterino anormal es el que cambia en cantidad, en duración o en mome
 Las causas se ordenan con una palabra, PALM COEIN: las primeras se ven en una imagen, y las otras no. La causa más probable depende de la edad.
 == PALM-COEIN | ["scale",[["warn","Se ve","Pólipo, Adenomiosis, Leiomioma, Maligno"],["warn","No se ve","Coagulación, Ovulación, Endometrio, Iatrogenia"]]]
 Lo que se ve en la imagen, y lo que no. ~ PALM: estructural · COEIN: no
-Entre reglas se llama metrorragia. ~ Intermenstrual: metrorragia ~ FCM-UNA 2021
-Más de ochenta mililitros es mucho. ~ Abundante: >80 ml
+El sangrado que aparece entre una regla y otra se llama metrorragia. ~ Intermenstrual: metrorragia ~ FCM-UNA 2021
+Se considera abundante cuando se pierden más de ochenta mililitros. ~ Abundante: >80 ml
 == Según la edad | ["time",[["Niña","cuerpo extraño"],["Adolescente","no ovula; Von Willebrand"],["Fértil","EMBARAZO primero"],["Perimenopausia","no ovula"],["Después","cáncer de endometrio"]]]
-En la niña, algo se metió. ~ Niña: cuerpo extraño ~ Conarem Sub 2026
+En una niña que sangra, pensá que se metió un objeto en la vagina. ~ Niña: cuerpo extraño ~ Conarem Sub 2026
 En los dos extremos es que el eje no funciona bien. ~ Adolescencia y perimenopausia: eje ~ Conarem 2019
 A toda mujer en edad fértil, test de embarazo. ~ Siempre β-hCG
 Baja la progesterona de golpe, y sangra: privación. ~ Privación ~ Conarem 2020
 == Tratar | ["scale",[["ok","Tranexámico","solo los días de regla"],["ok","DIU hormonal","el mejor médico"],["ok","Ablación","no si quiere hijos o hiperplasia"]]]
 Tranexámico tapa los sitios de lisina del plasminógeno. ~ Tranexámico ~ Conarem 2019
-Ablación no, si hay hiperplasia. ~ Ablación: no en hiperplasia ~ Conarem 2021
+La ablación del endometrio no se hace si hay hiperplasia, porque podría esconder un cáncer. ~ Ablación: no en hiperplasia ~ Conarem 2021
 == Caso | ["caso",["🧓","Mujer de 61 años, menopausia a los 51. Manchó un día. Endometrio de 9 mm.","¿Fue una sola vez, la mandás a casa?"]]
 Una sola gota después de la menopausia ya se estudia. ~ Sangrado posmenopáusico: siempre estudiar
-Más de cuatro milímetros: biopsia. ~ Endometrio >4 mm: biopsia
+Su endometrio mide más de cuatro milímetros, así que necesita una biopsia. ~ Endometrio >4 mm: biopsia
 Hiperplasia atípica: uno de cada tres ya tiene cáncer. Histerectomía. ~ Atípica: histerectomía
 Si no puede operarse, progestágeno y biopsia cada tres meses. ~ Progestina + biopsia c/3 meses ~ Conarem 2022
 
@@ -71,19 +71,19 @@ Que sangre, duela o impida un embarazo depende de dónde está. Vemos esa clasif
 == FIGO | ["mioma",{}]
 Cero, uno y dos: adentro de la cavidad. Son los que sangran. ~ 0–2: submucosos, sangran
 Tres toca el endometrio, pero es todo intramural. ~ 3: contacto con el endometrio ~ Conarem 2026
-Cinco a siete: hacia afuera. Aprietan. ~ 5–7: subserosos, comprimen
+Los tipos cinco a siete crecen hacia afuera, y molestan porque aprietan otros órganos. ~ 5–7: subserosos, comprimen
 Cada mioma nace de una sola célula, y son independientes. ~ Monoclonales e independientes ~ Conarem 2023
 == Quién y qué hacer | ["scale",[["warn","Riesgo","obesidad, no tuvo hijos, raza negra"],["ok","Protege","hijos, anticonceptivos"],["ok","Submucoso","histeroscopia"],["ok","Quiere hijos","miomectomía"],["ok","No quiere","histerectomía, embolización"]]]
-Peso alto, más miomas. ~ IMC alto ~ FCM-UNA 2021
-Sin síntomas, no se tocan. ~ Asintomático: observar
+Las mujeres con más peso tienen más miomas. ~ IMC alto ~ FCM-UNA 2021
+Si el mioma no da síntomas, solo se controla. ~ Asintomático: observar
 Análogos de GnRH antes de operar, para achicar. ~ GnRH preoperatorio: 3 meses
 == Endometrio maligno | ["scale",[["ok","Tipo I","estrógeno, obesa, 80 %"],["bad","Tipo II","delgada, anciana, seroso, agresivo"]]]
-Obesidad fabrica estrógeno. ~ Obesidad: factor de riesgo ~ Conarem 2020
-Tipo dos: posmenopausia y sin estrógeno. ~ Tipo II ~ Conarem 2021
+La grasa del cuerpo fabrica estrógeno, y por eso la obesidad aumenta el riesgo. ~ Obesidad: factor de riesgo ~ Conarem 2020
+El tipo dos aparece después de la menopausia, y no depende del estrógeno. ~ Tipo II ~ Conarem 2021
 Lo malo es que entre al músculo y a los vasos linfáticos. ~ Mal pronóstico: invasión linfovascular ~ Conarem 2023
 == Caso | ["caso",["🌡️","Embarazada de 22 semanas con un mioma de 8 cm. Dolor muy fuerte y localizado, febrícula. Bebé bien.","¿Lo sacás?"]]
 Creció más rápido que su sangre, y se infartó. ~ Degeneración roja
-Se maneja con analgésico y reposo. ~ Analgesia + hidratación
+Se maneja con analgésicos, líquido y reposo. ~ Analgesia + hidratación
 Miomectomía en el embarazo, casi nunca: sangra muchísimo. ~ No miomectomía en el embarazo
 
 # 🌋 | Endometriosis y adenomiosis
@@ -93,13 +93,13 @@ Eso inflama, duele y puede dificultar el embarazo. En la adenomiosis, el mismo t
 == Cómo llega | ["steps",["La regla va también para atrás","Las células se pegan","Las defensas no limpian","Se fabrican su estrógeno","Inflaman y duelen"]]
 Le pasa a casi todas, pero solo algunas no lo limpian. ~ Menstruación retrógrada + falla inmune ~ Conarem 2020
 No le hace caso a la progesterona: tiene mucho receptor beta y poco alfa. ~ ↑ER-β, ↓ER-α: resistencia a progesterona ~ Conarem 2021, 2022 y 2023
-Duele porque sensibiliza los nervios. ~ Dolor: sensibilización nerviosa ~ Conarem Sub 2025
+Duele porque la inflamación vuelve más sensibles a los nervios de la zona. ~ Dolor: sensibilización nerviosa ~ Conarem Sub 2025
 == Las pistas | ["cards",[["😖","Regla que duele cada vez más"],["💔","Duele al tener relaciones"],["🚽","Duele al evacuar"],["👶","No se embaraza"]]]
 Dolor que no cede con ibuprofeno, y no se embaraza. ~ Infertilidad ~ Conarem Sub 2025
 Puede estar en ovario, peritoneo, intestino, cicatriz y hasta pulmón. ~ Múltiples sitios ~ FCM-UNA 2023
 == Estudiar | ["scale",[["ok","Laparoscopia","el estándar"],["ok","Eco transvaginal","endometrioma: vidrio esmerilado"],["ok","Resonancia","la profunda"]]]
-Quiste con puntitos finos adentro: endometrioma. ~ Endometrioma ~ Conarem Sub 2023 y Sub 2025
-Laparoscopia, el estándar. ~ Laparoscopía ~ Conarem Sub 2025
+Un quiste de ovario con puntitos finos adentro es un endometrioma. ~ Endometrioma ~ Conarem Sub 2023 y Sub 2025
+El estudio que la confirma es la laparoscopia. ~ Laparoscopía ~ Conarem Sub 2025
 Hoy se puede empezar a tratar sin operar. ~ Tratamiento empírico: válido
 == Adenomiosis | ["scale",[["warn","Mujer","40 años, con hijos"],["warn","Útero","grande, blando, parejo"],["warn","Eco","una pared más gruesa"]]]
 Útero grande y blando, que duele y sangra. ~ Útero globoso, doloroso
@@ -115,23 +115,23 @@ Los anticonceptivos no la ayudan a embarazarse. ~ Hormonas: no mejoran la fertil
 Cuando a una mujer le duele el abdomen bajo, lo primero es saber si empezó de golpe o si lleva meses. ~ Dolor pélvico: ¿de golpe o de meses?
 De golpe puede ser una urgencia, como un embarazo ectópico o un ovario que se torció. Si es crónico, dura más de seis meses, y muchas veces la causa no es ginecológica.
 == De golpe | ["scale",[["bad","Ectópico","test positivo, atraso"],["bad","Torsión","masa, vómitos, va y viene"],["warn","Quiste roto","después de relaciones"],["warn","Inflamatoria","fiebre, flujo"],["bad","Apéndice",""]]]
-Primero, test de embarazo. ~ 1.º β-hCG
-Torsión: el Doppler puede ser normal. ~ Torsión: Doppler normal no descarta
+En toda mujer en edad fértil, lo primero es un test de embarazo. ~ 1.º β-hCG
+Si sospechás una torsión de ovario, un Doppler normal no la descarta. ~ Torsión: Doppler normal no descarta
 Se destuerce y se conserva, aunque esté morado. ~ Detorsión y conservar
 == Crónico | ["cards",[["🌋","Endometriosis: la primera"],["🦋","Congestión: várices"],["🚽","Intestino irritable"],["💧","Vejiga dolorosa"],["🪢","Pudendo"]]]
 Más de seis meses. La primera es la endometriosis. ~ Crónico: endometriosis
 Congestión: vena ovárica de seis milímetros o más, y peor parada. ~ Vena ovárica ≥6 mm ~ Conarem 2024
-Duele porque esas venas liberan sustancias. ~ Mediadores nociceptivos ~ Conarem 2019
+Las venas dilatadas de la pelvis liberan sustancias que causan dolor. ~ Mediadores nociceptivos ~ Conarem 2019
 El dolor crónico cambia el cerebro: menos tálamo. ~ ↓ sustancia gris talámica ~ Conarem 2026
 == Otros | ["scale",[["ok","Dismenorrea primaria","joven, primer día; ibuprofeno"],["warn","Al entrar","vulvitis"],["warn","Profunda","endometriosis"],["warn","Vejiga dolorosa","duele al llenarse"]]]
 Dismenorrea primaria: después de descartar lo demás. ~ Primaria: descartar secundarias ~ Conarem Sub 2026
-Le duele al entrar: vulvitis. ~ Dispareunia de inserción: vulvitis ~ Conarem Sub 2023
+Si le duele al comienzo de la penetración, la causa suele ser una vulvitis. ~ Dispareunia de inserción: vulvitis ~ Conarem Sub 2023
 Vejiga que duele al llenarse y mejora al orinar: mastocitos y pared permeable. ~ Cistitis intersticial ~ Conarem 2019
 Remanente o retención: cambia si el pedacito quedó sin querer o a propósito. ~ Retención vs remanente: cantidad de tejido ~ Conarem 2021
 == Caso | ["caso",["🌀","Chica de 17 años. Dolor derecho que viene y va hace un día, vómitos. Ovario de 9 cm con Doppler presente.","¿Descartás torsión?"]]
 No. El ovario tiene dos arterias, y una puede seguir andando. ~ Doble irrigación: flujo no descarta
 Ovario grande, dolor intermitente y vómitos: laparoscopia hoy. ~ Laparoscopia urgente
-Destorcer, y sacar el quiste. ~ Detorsión + quistectomía
+Hay que destorcer el ovario, y sacar el quiste. ~ Detorsión + quistectomía
 
 # 🎢 | El ciclo
 == De qué hablamos | ["steps", ["Quién manda", "Los pulsos", "Quién hace qué", "Endometrio", "Un caso para pensar"]]
@@ -146,15 +146,15 @@ La segunda mitad dura siempre lo mismo: catorce días. ~ Fase lútea: ≈14 día
 GnRH folicular: más frecuentes y más bajos. ~ Folicular: ↑ frecuencia, ↓ amplitud ~ Conarem 2019
 Si le das GnRH continua, se apaga todo. ~ Continua: frena la hipófisis
 == Quién hace qué | ["scale",[["ok","Teca","andrógenos: LH"],["ok","Granulosa","los convierte en estrógeno: FSH"],["ok","Inhibina B","frena FSH"]]]
-Dos células, dos hormonas. ~ Dos células, dos gonadotropinas
+En el ovario trabajan dos células, y cada una responde a una hormona distinta de la hipófisis. ~ Dos células, dos gonadotropinas
 Inhibina B frena la F S H en la primera mitad. ~ Inhibina B: folicular ~ Conarem 2021
 El primer paso, cortar la cadena del colesterol, es la desmolasa. ~ Desmolasa ~ Conarem 2024
-Estriol es del embarazo. ~ Estriol: embarazo ~ Conarem Sub 2023
+El estriol es el estrógeno propio del embarazo. ~ Estriol: embarazo ~ Conarem Sub 2023
 == Endometrio | ["steps",["Estrógeno: crece","Progesterona: madura","Día 6 tras ovular: máximo","Sin embarazo: cae todo","Factor tisular: frena la sangre"]]
 Secreción máxima a los seis días de ovular. ~ Máximo: día 6 posovulación ~ Conarem Sub 2023
-El factor hístico prende la coagulación. ~ Factor hístico: coagulación ~ Conarem 2024
+El factor hístico del endometrio pone en marcha la coagulación, y ayuda a cortar la regla. ~ Factor hístico: coagulación ~ Conarem 2024
 == Caso | ["caso",["🍼","Mujer de 27 años sin regla hace 5 meses, con leche. No está embarazada. Toma risperidona. Prolactina 85.","¿Resonancia ya?"]]
-Primero mirá los remedios. ~ Fármacos: 1.ª causa a descartar
+Antes de pensar en un tumor, revisá qué remedios toma. ~ Fármacos: 1.ª causa a descartar
 Risperidona bloquea la dopamina, que era el freno. ~ Antidopaminérgicos: ↑ prolactina
 T S H y función renal, y hablar con su psiquiatra para cambiarla. ~ TSH; cambiar a aripiprazol con su psiquiatra
 No se la saques por tu cuenta. ~ No suspender sin psiquiatría
@@ -167,10 +167,10 @@ Vemos qué pasa cuando hay embarazo, qué efectos tiene cada tipo de progestáge
 La h C G se parece a la L H, y mantiene el cuerpo lúteo. ~ hCG: sostiene el cuerpo lúteo
 Más alta de lo esperado: gemelos, mola o Down. ~ Alta: gemelar, mola, Down
 == Progestágenos | ["scale",[["ok","Drospirenona","4.ª generación; retiene menos agua"],["ok","Levonorgestrel","2.ª; menos trombosis"]]]
-Drospirenona es de cuarta. ~ Drospirenona: 4.ª generación ~ FCM-UNA 2023
+La drospirenona es un progestágeno de cuarta generación. ~ Drospirenona: 4.ª generación ~ FCM-UNA 2023
 Se parece a la espironolactona: cuidado con el potasio. ~ Antimineralocorticoide: ↑ K
 == Fase lútea corta | ["steps",["Poca LH","Cuerpo lúteo flojo","Poca progesterona","Regla antes"]]
-Fase corta: poca L H. ~ Fase lútea corta: ↓ LH ~ Conarem Sub 2023
+Una fase lútea corta se debe a que hubo poca L H. ~ Fase lútea corta: ↓ LH ~ Conarem Sub 2023
 == Caso | ["caso",["🏃","Corredora de 21 años sin regla hace 8 meses. IMC 17,5. FSH, LH y estradiol bajos. Fractura por estrés.","¿Anticonceptivos y listo?"]]
 El hipotálamo se apagó: no hay energía para un embarazo. ~ Amenorrea hipotalámica funcional
 La pastilla trae la regla, pero no arregla el hueso. ~ ACO: no recupera el hueso

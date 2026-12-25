@@ -5,15 +5,15 @@
 Vamos con lo que más toman. ~ Cirugía: hígado, vesícula, páncreas
 == Hígado | ["cards",[["🩸","Hemangioma: el sólido benigno común"],["💊","Adenoma: anticonceptivos, operar"],["✋","Pringle: apretar la tríada"]]]
 El tumor sólido benigno más común es el hemangioma. ~ Hemangioma ~ Conarem 2021, Sub 2026 y FCM-UNA 2026
-Child B: siete a nueve puntos. ~ Child B: 7–9 ~ Conarem 2020
+Un cirrótico Child B tiene de siete a nueve puntos. ~ Child B: 7–9 ~ Conarem 2020
 == Vesícula | ["scale",[["ok","Ecografía","el primer estudio"],["ok","Operar temprano","en la aguda"],["ok","Embarazada","2.º trimestre"]]]
-Colecistitis: ecografía y operar pronto. ~ Eco + colecistectomía temprana ~ Conarem 2023 y Sub 2024
+La colecistitis se ve en la ecografía, y se opera pronto. ~ Eco + colecistectomía temprana ~ Conarem 2023 y Sub 2024
 == Páncreas | ["bili","panc"]
 Necrosis infectada: primero drenar con imagen, y después lo grande. ~ Tratamiento escalonado ~ Conarem 2026
 Falla de órgano que se va antes de dos días: transitoria. ~ Transitoria: <48 h ~ Conarem 2022
-Amarillo sin dolor: tumor. ~ Ictericia indolora: colangiocarcinoma, páncreas ~ Conarem 2022
+Un paciente amarillo y sin dolor tiene un tumor hasta que se demuestre lo contrario. ~ Ictericia indolora: colangiocarcinoma, páncreas ~ Conarem 2022
 == Hormonas | ["scale",[["bad","Insulinoma","Whipple: azúcar baja"],["bad","Vipoma","diarrea, potasio bajo, sin ácido"],["warn","Somatostatinoma","cálculos, diabetes, esteatorrea"]]]
-Tríada de Whipple: insulinoma. ~ Insulinoma ~ Conarem 2020
+La tríada de Whipple es la del insulinoma: síntomas de azúcar baja, azúcar baja medida, y mejoría al comer. ~ Insulinoma ~ Conarem 2020
 == ¡Listo! | ["cards",[["🟢","8 clases cortas"],["🐾","Un tema a la vez"]]]
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
@@ -31,7 +31,7 @@ Dolor, ascitis e hígado grande de golpe. ~ Dolor + ascitis + hepatomegalia
 Lo que mata es que sangren las várices. ~ Muerte: várices
 Si no para con bandas: T I P S. ~ TIPS precoz <72 h en Child B–C
 == Falla aguda | ["steps",["Paracetamol","INR alto + confuso","Cerebro se hincha","N-acetilcisteína","Trasplante"]]
-Mueren por la presión del cerebro. ~ Muerte: hipertensión intracraneal ~ Conarem 2022
+Lo que los mata es la hinchazón del cerebro, que sube la presión dentro del cráneo. ~ Muerte: hipertensión intracraneal ~ Conarem 2022
 Paracetamol es la primera causa en occidente. N acetilcisteína siempre. ~ Paracetamol: N-acetilcisteína
 == Caso | ["caso",["🧮","Hombre con cirrosis: bilirrubina 2,5, albúmina 3, INR 1,9, sin encefalopatía, ascitis controlada. Quieren sacarle la vesícula sin urgencia.","¿Clase?"]]
 Dos, dos, dos, uno y dos: nueve puntos. B alta. ~ 2 + 2 + 2 + 1 + 2 = 9: Child B
@@ -51,13 +51,13 @@ Albendazol antes, y sacar sin derramar. Si se derrama, anafilaxia. ~ Albendazol 
 En dos mil veinticinco marcaron parásito como causa más frecuente de quiste. Los libros dicen simple. ~ 📝 Nota: Conarem 2025, parasitaria; en general, simple
 == Tumores buenos | ["scale",[["ok","Hemangioma","se llena desde el borde; no biopsiar"],["bad","Adenoma","anticonceptivos; sangra; operar"],["ok","Hiperplasia focal","cicatriz en el centro; nada"]]]
 Hemangioma: la tomografía se llena de afuera hacia adentro. ~ Hemangioma: realce centrípeto
-Adenoma: por anticonceptivos. ~ Adenoma: ACO ~ Conarem 2021
+El adenoma del hígado se relaciona con los anticonceptivos. ~ Adenoma: ACO ~ Conarem 2021
 Es el benigno que se opera aunque no moleste. ~ Adenoma: resecar ~ Conarem 2019
 == Caso | ["caso",["💥","Mujer de 32 años con anticonceptivos hace 10 años. Dolor derecho súbito, presión 80/50, líquido en el abdomen. Hígado con masa de 8 cm.","¿Ectópico?"]]
 Hay que descartarlo, pero la masa cuenta otra historia. ~ β-hCG + eco
-Adenoma roto. ~ Adenoma hepático roto
+Es un adenoma del hígado que se rompió y está sangrando. ~ Adenoma hepático roto
 Reanimar y embolizar. Se saca después, en frío. ~ Embolización → resección diferida
-Y nunca más estrógenos. ~ Suspender ACO
+Y no puede volver a tomar estrógenos. ~ Suspender ACO
 
 # 🎗️ | Cáncer de hígado y vía biliar
 == De qué hablamos | ["steps", ["Hepatocarcinoma", "Metástasis", "Colangiocarcinoma", "Un caso para pensar"]]
@@ -65,20 +65,20 @@ El tumor maligno más común en el hígado es una metástasis, sobre todo del co
 Vemos cómo se reconoce por la forma en que toma el contraste, y qué se le ofrece. Después, el cáncer de los conductos de la bilis.
 == Hepatocarcinoma | ["cards",[["🫀","Cirrosis"],["🦠","Hepatitis B sin cirrosis"],["🩻","Brilla y se lava"],["🔎","Eco cada 6 meses"]]]
 Se llena rápido y se vacía rápido: no hace falta biopsia en el cirrótico. ~ Realce arterial + lavado: diagnóstico
-Lo mejor, sacarlo. ~ Resección ~ Conarem 2020
+Si se puede, el mejor tratamiento es sacarlo. ~ Resección ~ Conarem 2020
 Con cirrosis: trasplante si es uno de cinco, o tres de tres. ~ Milán: 1 ≤5 cm o 3 ≤3 cm
 == Metástasis | ["scale",[["bad","Lo más común","del colon"],["ok","¿Se puede sacar?","si queda hígado: 20–30 %"]]]
 Lo que importa es cuánto hígado queda. ~ Hígado residual ~ Conarem 2019
 Es lo más común que se ve en el hígado. ~ Tumor más común: metástasis colorrectal
 Couinaud: dos y tres es el lateral izquierdo. Seis y siete, el posterior derecho. ~ II–III: lateral izq · VI–VII: posterior der ~ Conarem 2018 y Sub 2023
-Pringle: apretar la tríada portal. ~ Pringle ~ Conarem Sub 2023
+La maniobra de Pringle consiste en apretar la tríada portal, para cortar el sangrado del hígado. ~ Pringle ~ Conarem Sub 2023
 == Colangiocarcinoma | ["scale",[["bad","Klatskin","donde se juntan los conductos"],["warn","Bismuth IIIb","llega al izquierdo"],["bad","Bismuth IV","los dos lados"]]]
-Klatskin está arriba, en la confluencia. ~ Klatskin: tercio superior ~ Conarem 2018
+El tumor de Klatskin está arriba, donde se juntan los dos conductos del hígado. ~ Klatskin: tercio superior ~ Conarem 2018
 Tres B: izquierdo secundario. Cuatro: los dos. ~ IIIb: izquierdo · IV: ambos ~ Conarem 2025 y Sub 2023
 == Caso | ["caso",["🟡","Hombre de 66 años, amarillo sin dolor hace 3 semanas, se rasca, bajó 7 kilos. Vesícula grande que se palpa y no duele.","¿Piedra?"]]
 Vesícula grande, amarillo y sin dolor: Courvoisier. Tumor, no piedra. ~ Courvoisier: neoplasia
 Con piedras la vesícula está arrugada, y no se estira. ~ Litiasis: vesícula escleroatrófica
-Tomografía, y ecoendoscopía. ~ TC pancreática ± ecoendoscopía
+Se le pide una tomografía, y si hace falta, una ecoendoscopia. ~ TC pancreática ± ecoendoscopía
 
 # 🟢 | Vesícula
 == De qué hablamos | ["steps", ["Piedras", "Se inflama", "Se parece", "Bouveret", "Un caso para pensar"]]
@@ -86,24 +86,24 @@ La vesícula guarda la bilis, y ahí pueden formarse piedras. La mayoría de la 
 El cólico aparece cuando una piedra tapa la salida por un rato. Si queda trabada, la vesícula se inflama, y eso es la colecistitis. Vemos esa diferencia y las formas raras.
 == Piedras | ["bili","lit"]
 Más de la mitad colesterol: piedra de colesterol. ~ Colesterol: >50 % ~ FCM-UNA 2025
-Sin síntomas no se operan. ~ Asintomática: observar
+Las piedras que no dan síntomas no se operan. ~ Asintomática: observar
 Porcelana, pólipo de más de un centímetro: sí. ~ Porcelana o pólipo >1 cm: operar
-La vesícula no tiene submucosa. ~ Sin submucosa ni muscular de la mucosa ~ Conarem 2026
+La vesícula tiene una particularidad: no tiene submucosa. ~ Sin submucosa ni muscular de la mucosa ~ Conarem 2026
 == Se inflama | ["steps",["Piedra en el cístico","Dolor >6 horas","Fiebre","Murphy","Ecografía"]]
-Se tapa el cístico. ~ Obstrucción del cístico ~ FCM-UNA 2025
+La colecistitis empieza cuando una piedra tapa el conducto cístico. ~ Obstrucción del cístico ~ FCM-UNA 2025
 Ya venía con cólicos, ocho de cada diez. ~ 80 % con cólicos previos ~ Conarem 2024
 Ecografía: pared de más de cuatro milímetros, líquido y Murphy. ~ Eco ~ Conarem 2023
-Operar en los primeros tres días. ~ Precoz: <72 h ~ Conarem Sub 2024
-Muy delicado: drenar la vesícula. ~ Colecistostomía ~ Conarem 2021
-En la embarazada, segundo trimestre. ~ 2.º trimestre ~ Conarem 2021
+Conviene operar dentro de los primeros tres días. ~ Precoz: <72 h ~ Conarem Sub 2024
+Si está demasiado grave para operarlo, se drena la vesícula con un tubo. ~ Colecistostomía ~ Conarem 2021
+En la embarazada, el mejor momento para operar es el segundo trimestre. ~ 2.º trimestre ~ Conarem 2021
 == Se parece | ["scale",[["warn","Fitz-Hugh-Curtis","joven, flujo, hígado normal"],["bad","Sin piedras","en terapia, ayuno: grave"]]]
 Joven con dolor derecho y flujo: Fitz Hugh Curtis. ~ Fitz-Hugh-Curtis ~ Conarem 2020
 Sin piedras: cinco a diez por ciento, en pacientes críticos. ~ Alitiásica: 5–10 % ~ FCM-UNA 2021
 == Bouveret | ["steps",["Piedra grande","Agujero al duodeno","Se traba en el píloro: Bouveret","O en el íleon: íleo biliar"]]
-Tapa la salida del estómago: Bouveret. ~ Bouveret ~ Conarem 2026
+Si la piedra pasa al duodeno y tapa la salida del estómago, es el síndrome de Bouveret. ~ Bouveret ~ Conarem 2026
 == Caso | ["caso",["✂️","Día 3 de una colecistectomía. Dolor, fiebre, panza hinchada. Ecografía: líquido. Bilirrubina 2,4.","¿Qué pasó?"]]
-Está saliendo bilis. ~ Fuga biliar
-Casi siempre del muñón del cístico. ~ Muñón cístico, conducto de Luschka
+Está saliendo bilis dentro del abdomen: es una fuga biliar. ~ Fuga biliar
+Casi siempre sale del muñón del conducto cístico, donde se puso el clip. ~ Muñón cístico, conducto de Luschka
 Drenar, y C P R E con stent. ~ Drenaje percutáneo + CPRE con stent
 Las lesiones de la vía biliar son casi todas nuestras. ~ Lesión: iatrogénica ~ Conarem 2024
 Por eso, la visión crítica antes de cortar. ~ Visión crítica de seguridad
@@ -113,26 +113,26 @@ Por eso, la visión crítica antes de cortar. ~ Visión crítica de seguridad
 Cuando la piedra sale de la vesícula y se traba en el colédoco, que es el conducto principal, la bilis no pasa. El paciente se pone amarillo, con orina oscura. ~ La piedra en el conducto principal
 Si esa bilis detenida se infecta, es una colangitis, y es una urgencia. Vemos cómo se destapa. Después, los quistes, la colangitis esclerosante y el cáncer de vesícula.
 == Piedra en el colédoco | ["scale",[["ok","Primero","ecografía"],["ok","Duda","resonancia o ecoendoscopía"],["ok","Segura","CPRE para sacarla"]]]
-Ecografía, el primero. ~ 1.º ecografía ~ Conarem 2021
-Aunque no dé síntomas, se saca. ~ Asintomática: CPRE programada ~ Conarem 2018
+El primer estudio es la ecografía. ~ 1.º ecografía ~ Conarem 2021
+La piedra del colédoco se saca aunque no dé síntomas, a diferencia de la de la vesícula. ~ Asintomática: CPRE programada ~ Conarem 2018
 == Colangitis | ["scale",[["warn","Charcot","fiebre, dolor, amarillo"],["bad","Reynolds","+ shock + confuso"]]]
-Fiebre, amarillo y dolor. ~ Charcot
+La tríada de Charcot es fiebre, color amarillo y dolor. ~ Charcot
 Con presión baja y confuso: hay que destapar hoy. ~ Reynolds: CPRE urgente
 Antibiótico, líquido, y C P R E. ~ Antibiótico + drenaje
 == Quistes del colédoco | ["scale",[["bad","I","todo el conducto: sacar"],["warn","II","bolsita al costado: sacar la bolsita"],["ok","III","en el duodeno: esfinterotomía"],["bad","IVa","adentro y afuera"],["bad","V","Caroli"]]]
-Uno: resecar y hepaticoyeyunostomía. ~ I: resección + Roux ~ Conarem 2019
-Dos: divertículo. Tres: esfinterotomía. ~ II: divertículo · III: esfinterotomía ~ Conarem Sub 2025
-Cuatro A: intra y extrahepático. ~ IVa ~ Conarem 2023
-Se sacan porque pueden volverse cáncer. ~ Riesgo de colangiocarcinoma
+El tipo uno se saca, y se une el conducto al intestino. ~ I: resección + Roux ~ Conarem 2019
+El tipo dos es un divertículo, y se saca. El tipo tres se trata cortando el esfínter por endoscopia. ~ II: divertículo · III: esfinterotomía ~ Conarem Sub 2025
+El tipo cuatro A toma los conductos de adentro y de afuera del hígado. ~ IVa ~ Conarem 2023
+Se sacan porque con los años pueden volverse un cáncer. ~ Riesgo de colangiocarcinoma
 == Esclerosante | ["cards",[["📿","Rosario en la resonancia"],["🩸","Colitis ulcerosa: 2 de 3"],["🎗️","Colangiocarcinoma"]]]
-Dos tercios tienen colitis ulcerosa. ~ CEP: colitis ulcerosa ~ Conarem 2021
-También con tiroiditis de Riedel. ~ Riedel ~ Conarem 2026
+Dos de cada tres pacientes con colangitis esclerosante tienen también colitis ulcerosa. ~ CEP: colitis ulcerosa ~ Conarem 2021
+También se asocia a la tiroiditis de Riedel. ~ Riedel ~ Conarem 2026
 == Cáncer de vesícula | ["scale",[["ok","T1a","ya está con la vesícula"],["warn","T2–T3","reoperar: hígado y ganglios"]]]
-Nueve de diez tienen piedras. ~ >90 % con colelitiasis ~ Conarem Sub 2025
+Nueve de cada diez pacientes con cáncer de vesícula tienen piedras. ~ >90 % con colelitiasis ~ Conarem Sub 2025
 Alto en Chile, México y pueblos nativos. ~ Epidemiología ~ Conarem 2024
 T dos o T tres por casualidad: volver a operar. ~ T2–T3: ampliar ~ Conarem 2019
 == Caso | ["caso",["🌡️","Mujer de 72 años. Amarilla, 39,8, presión 78/45, no sabe dónde está. Colédoco de 14 mm con piedra.","¿Qué hace la diferencia?"]]
-La pentada completa. ~ Reynolds
+Además de fiebre, ictericia y dolor, está confuso y en shock: es la pentada de Reynolds. ~ Reynolds
 Líquido, noradrenalina y antibiótico, pero lo que la salva es destapar. ~ Drenaje biliar: lo que salva
 C P R E en horas. Si no se puede, drenaje por la piel. ~ CPRE <12–24 h; alternativa: percutáneo
 La piedra puede esperar: alcanza con un stent. ~ Inestable: solo stent
@@ -144,24 +144,24 @@ Vemos cómo se confirma, cómo se sabe qué tan grave es, qué colecciones de l�
 == Diagnóstico | ["bili","panc"]
 Dos de tres: dolor, enzimas tres veces, o imagen. ~ 2 de 3: dolor, amilasa/lipasa ×3, TC
 Con triglicéridos altísimos la amilasa puede dar normal. ~ Hiperlipidemia: amilasa normal ~ Conarem 2023
-Piedras en ella, alcohol en él. ~ Litiasis y alcohol
+En las mujeres la causa más común son las piedras, y en los varones, el alcohol. ~ Litiasis y alcohol
 Hematocrito alto: el líquido se fue para atrás. ~ Secuestro retroperitoneal ~ Conarem 2023
 == Qué tan grave | ["scale",[["ok","Leve","sin falla ni complicación"],["warn","Moderada","falla <48 h o complicación"],["bad","Grave","falla >48 h"]]]
 Cuarenta y ocho horas, esa es la línea. ~ <48 h: transitoria ~ Conarem 2022
-Necrosis infectada: en el examen, grave. ~ Necrosis infectada: grave ~ Conarem 2024, 2025 y Sub 2023
+Para el examen, si la necrosis está infectada, la pancreatitis ya es grave. ~ Necrosis infectada: grave ~ Conarem 2024, 2025 y Sub 2023
 Por Atlanta, sin falla de órgano sería moderada. ~ 📝 Nota: Atlanta 2012, sin falla >48 h = moderadamente grave
 Ranson biliar al ingreso: L D H mayor a cuatrocientos. ~ Ranson biliar: LDH >400 ~ Conarem Sub 2025
 == Las colecciones | ["time",[["<4 sem, líquido","colección aguda"],[">4 sem, líquido","pseudoquiste"],["<4 sem, necrosis","colección necrótica"],[">4 sem, necrosis","necrosis con pared"]]]
 Cuatro semanas es lo que tarda en hacerse la pared. ~ Corte: 4 semanas
-Líquido con pared: pseudoquiste. ~ Pseudoquiste: >4 semanas ~ Conarem Sub 2024
-Con sólido y pared: necrosis encapsulada. ~ WON ~ Conarem 2026
+Una colección de líquido con pared propia es un pseudoquiste. ~ Pseudoquiste: >4 semanas ~ Conarem Sub 2024
+Si adentro hay también partes sólidas, se llama necrosis encapsulada. ~ WON ~ Conarem 2026
 == Tratar | ["steps",["Ringer, sin pasarse","Dolor","Comer apenas pueda","Antibiótico solo si se infecta","Infectada: drenar primero","Vesícula en la misma internación"]]
-Comer temprano, no ayuno largo. ~ Nutrición enteral precoz
+Conviene que coma temprano, en vez de un ayuno largo. ~ Nutrición enteral precoz
 Escalonado: drenaje, y recién después sacar lo muerto. ~ Step-up ~ Conarem 2026
 C P R E solo si hay colangitis o sigue tapado. ~ CPRE urgente: solo con colangitis
 == Caso | ["caso",["🫧","Semana 3 de una pancreatitis necrotizante. Fiebre nueva, blancos 22.000, tomografía con burbujas en la necrosis.","¿A quirófano?"]]
-Burbujas: se infectó. ~ Gas: necrosis infectada
-Operar temprano es peor. ~ Necrosectomía precoz: ↑ mortalidad
+Si aparecen burbujas de gas en la tomografía, la necrosis se infectó. ~ Gas: necrosis infectada
+Operar temprano empeora el pronóstico, así que se espera. ~ Necrosectomía precoz: ↑ mortalidad
 Meropenem, drenaje, y tratar de llegar a la cuarta semana. ~ Carbapenem + drenaje; diferir ≥4 semanas
 Uno de cada tres no necesita nada más. ~ 35 % cura solo con drenaje
 
@@ -170,18 +170,18 @@ Uno de cada tres no necesita nada más. ~ 35 % cura solo con drenaje
 En la pancreatitis crónica, la inflamación se repite durante años, casi siempre por el alcohol, y el páncreas se llena de cicatrices y calcio. Eso ya no vuelve atrás. ~ Pancreatitis crónica: el páncreas se seca
 Queda dolor, no digiere las grasas, y aparece diabetes. Vemos cómo se reemplaza lo que falta, y cuándo se opera por el dolor.
 == Qué queda | ["cards",[["😖","Dolor"],["🧈","Heces con grasa"],["🍬","Diabetes"],["🪨","Calcio en la imagen"]]]
-Alcohol y tabaco. ~ Alcohol + tabaco
+Las dos causas principales son el alcohol y el tabaco. ~ Alcohol + tabaco
 Cuando pierde el noventa por ciento, aparece la grasa. ~ Esteatorrea: >90 % perdido
-Enzimas con la comida, y vitaminas. ~ Enzimas pancreáticas
+Se le dan enzimas junto con la comida, y las vitaminas que le faltan. ~ Enzimas pancreáticas
 La diabetes de páncreas hace hipoglucemias, porque también falta glucagón. ~ Diabetes 3c: hipoglucemias
-Páncreas dividido: forma obstructiva. ~ Divisum: obstructiva ~ Conarem 2019
-Cambridge moderada: conducto principal alterado. ~ Cambridge moderada ~ Conarem Sub 2025
+El páncreas dividido es una causa de la forma obstructiva. ~ Divisum: obstructiva ~ Conarem 2019
+En la clasificación de Cambridge, es moderada cuando ya está alterado el conducto principal. ~ Cambridge moderada ~ Conarem Sub 2025
 == Operar | ["scale",[["ok","Conducto ancho >7 mm","Puestow: derivar"],["warn","Masa en la cabeza","Whipple, Frey o Beger"]]]
 Ancho, se deriva. Angosto con masa, se saca. ~ Dilatado: pancreatoyeyunostomía
 Whipple también se usa en la crónica. ~ Duodenopancreatectomía ~ Conarem Sub 2026
 == Caso | ["caso",["🩸","Alcohólico con pseudoquiste. Baja la hemoglobina, sangra por el ampolla, dolor. Várices solo en el fondo del estómago. Hígado normal.","¿Cirrosis?"]]
 Hígado normal y várices solo del fondo: se trombosó la vena esplénica. ~ Trombosis esplénica: várices gástricas aisladas
-Se cura sacando el bazo. ~ Esplenectomía
+Como el problema es la vena del bazo tapada, se cura sacando el bazo. ~ Esplenectomía
 Sangre por la ampolla: seudoaneurisma que sangra al conducto. ~ Hemosuccus pancreaticus: angiografía
 
 # 🎯 | Cáncer y tumores del páncreas
@@ -189,22 +189,22 @@ Sangre por la ampolla: seudoaneurisma que sangra al conducto. ~ Hemosuccus pancr
 El cáncer de páncreas es de los más agresivos, porque da síntomas tarde. Si está en la cabeza del páncreas, tapa la bilis, y el paciente se pone amarillo. ~ Cáncer de páncreas y otros tumores
 Hay otros tumores que fabrican hormonas, y dan cuadros muy llamativos. Y también hay quistes, donde lo difícil es decidir cuál puede volverse cáncer.
 == Adenocarcinoma | ["bili","tum"]
-Dolor y amarillo. ~ Dolor + ictericia ~ Conarem Sub 2024
+Los dos síntomas principales son el dolor y el color amarillo. ~ Dolor + ictericia ~ Conarem Sub 2024
 Diabetes nueva en un flaco mayor: buscalo. ~ Diabetes de reciente inicio
-Casi siempre llega tarde. ~ Irresecable al diagnóstico ~ Conarem 2019
+Casi siempre se descubre cuando ya no se puede operar. ~ Irresecable al diagnóstico ~ Conarem 2019
 Metástasis en hígado o peritoneo: no se opera. ~ Contraindica: metástasis, implantes ~ Conarem 2023 y 2024
 Whipple en centros sin experiencia: más de veinte por ciento de mortalidad. ~ Poca experiencia: >20 % ~ Conarem 2018
 == Neuroendocrinos | ["scale",[["warn","Insulinoma","el más común; benigno; Whipple"],["bad","Gastrinoma","úlceras que vuelven, diarrea"],["bad","Vipoma","agua, potasio bajo, sin ácido"],["bad","Glucagonoma","mancha que migra, diabetes"],["warn","Somatostatinoma","cálculos, diabetes, grasa"]]]
 Hipoglucemia con síntomas, que se va con azúcar. ~ Tríada de Whipple ~ Conarem 2020
 Insulina y péptido C altos. Si el péptido C es bajo, se la inyectó. ~ Péptido C ↑: insulinoma · ↓: insulina externa
-Gastrinoma: triángulo de Passaro. ~ Passaro ~ Conarem 2022
+El gastrinoma se busca en el triángulo de Passaro, entre el páncreas, el duodeno y el cístico. ~ Passaro ~ Conarem 2022
 El examen marcó páncreas. Hoy se ve más en el duodeno. ~ 📝 Nota: Conarem 2023, páncreas; la mayoría es duodenal
 Diarrea de agua y potasio bajo: vipoma. ~ Vipoma ~ Conarem Sub 2023
-Cálculos, diabetes y grasa: somatostatinoma. ~ Somatostatinoma ~ Conarem 2026
+Si tiene cálculos, diabetes y grasa en la materia fecal, pensá en un somatostatinoma. ~ Somatostatinoma ~ Conarem 2026
 == Quistes | ["scale",[["ok","Seroso","benigno, panal"],["bad","Mucinoso","mujer, cola: sacar"],["bad","IPMN principal","conducto ancho: sacar"]]]
 Conducto principal ancho con moco: se opera. ~ IPMN de conducto principal: resecar ~ Conarem 2019
 == Caso | ["caso",["🧃","Día 7 de un Whipple. El drenaje saca 300 ml con amilasa altísima. Hoy, sangre roja por el drenaje, y para solo.","¿Tranquilo porque paró?"]]
 Amilasa alta: la unión del páncreas pierde. ~ Fístula pancreática
-Ese sangrado chico es un aviso. ~ Sangrado centinela: seudoaneurisma
+Ese sangrado chico es el aviso de uno grande: hay una arteria a punto de romperse. ~ Sangrado centinela: seudoaneurisma
 Angiotomografía ya, y embolizar. En horas puede sangrar de verdad. ~ AngioTC → embolización
 Con esto cerramos la semana treinta y dos. ¡Tremendo, doc!

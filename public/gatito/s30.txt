@@ -4,13 +4,13 @@
 ¡Hola! Hoy toca Pediatría: enfermedades con manchas, fiebre e infecciones.
 Vamos con lo que más toman. ~ Pediatría: infectología
 == Manchas | ["scale",[["bad","Sarampión","puntitos blancos en la boca, después manchas"],["warn","Escarlatina","áspera como lija"],["ok","Súbito","baja la fiebre y brota"]]]
-Koplik en la mejilla: sarampión. ~ Koplik: sarampión ~ FCM-UNA 2021 y Conarem Sub 2025
+Los puntitos blancos en la mejilla son las manchas de Koplik, y son del sarampión. ~ Koplik: sarampión ~ FCM-UNA 2021 y Conarem Sub 2025
 Áspera, roja y con lengua en frutilla: escarlatina. ~ Escarlatina ~ Conarem Sub 2024
 Rosada, uno a tres días, cuando se va la fiebre: súbito. ~ Exantema súbito ~ Conarem 2018
 == Fiebre | ["scale",[["bad","<28 días","internar y estudiar todo"],["warn","29–90 días","criterios de Rochester"],["ok",">3 meses, buen aspecto","orina"]]]
 Fiebre sin foco: lo más común es la orina. ~ ITU: la bacteriana más frecuente ~ Conarem 2018
 == Meningitis | ["cards",[["🥛","Turbio"],["⬆️","Neutrófilos"],["⬇️","Glucosa"],["⬆️","Proteína"]]]
-Neutrófilos altos y glucosa baja: bacteriana. ~ Bacteriana ~ Conarem 2018
+Neutrófilos altos y glucosa baja en el líquido: la meningitis es bacteriana. ~ Bacteriana ~ Conarem 2018
 == Sífilis congénita | ["scale",[["bad","Mal tratada","o a último momento: tratar 10 días"],["ok","Bien tratada","seguir"]]]
 Tratada una semana antes del parto y V D R L muy alto: penicilina diez días. ~ Penicilina cristalina 10 días ~ Conarem Sub 2026
 == ¡Listo! | ["cards",[["🌡️","8 clases cortas"],["🐾","Un tema a la vez"]]]
@@ -23,15 +23,15 @@ Lo que las separa es el orden: qué tuvo antes, cuántos días de fiebre, dónde
 == Las clásicas | ["scale",[["bad","Sarampión","tos, ojos, Koplik; baja de la cara"],["ok","Rubéola","leve, ganglios de la nuca"],["warn","Escarlatina","lija, pliegues, se pela"],["ok","Quinta","cachetada; parvovirus"],["ok","Sexta","fiebre 3 días, después manchas"]]]
 Sarampión: tos, mocos y ojos rojos, tres C, y después brota desde la cara. ~ Sarampión: 3 C + Koplik
 Quinta: cachetada roja y encaje en los brazos. ~ Eritema infeccioso: parvovirus B19
-Sexta: cuando baja la fiebre, brota. ~ Súbito: HHV-6 ~ Conarem 2018
+En la sexta enfermedad, las manchas aparecen justo cuando baja la fiebre. ~ Súbito: HHV-6 ~ Conarem 2018
 == Sarampión: qué mandar | ["steps",["Avisar en 24 horas","Suero: IgM","Hisopado y orina: PCR","Aislar: aire","Vitamina A 2 días"]]
 Suero para I g M, y orina con hisopado para P C R. ~ IgM + PCR ~ Conarem 2023
 Vitamina A a todos baja la mortalidad. ~ Vitamina A: 2 dosis
 Contagia desde cuatro días antes hasta cuatro después de la mancha. ~ Contagio: −4 a +4 días
-La neumonía es lo que mata. ~ Muerte: neumonía
-Contacto: vacuna en tres días. ~ Contacto: vacuna <72 h o Ig <6 días
+Lo que mata en el sarampión es, sobre todo, la neumonía. ~ Muerte: neumonía
+Si estuvo en contacto con un enfermo, la vacuna sirve dentro de los tres días. ~ Contacto: vacuna <72 h o Ig <6 días
 == Mononucleosis | ["cards",[["😴","Cansadísimo"],["👅","Amígdalas con blanco"],["🫐","Bazo grande"],["💊","Amoxicilina: brota"]]]
-Incubación: treinta a cincuenta días. ~ 30–50 días ~ Conarem 2019
+La mononucleosis tarda en aparecer entre treinta y cincuenta días. ~ 30–50 días ~ Conarem 2019
 Le dieron amoxicilina y se llenó de manchas: es esto. ~ Amoxicilina: exantema
 Sin deporte de contacto tres a cuatro semanas, por el bazo. ~ Bazo: reposo deportivo
 == Caso | ["caso",["🤰","Maestra embarazada de 10 semanas. Un alumno tiene «la cachetada». Ella se siente bien.","¿Riesgo?"]]
@@ -50,17 +50,17 @@ Uñas que se caen: mano pie boca, no herpangina. ~ Onicomadesis: mano-pie-boca ~
 Aspirina en varicela: nunca. Síndrome de Reye. ~ AAS: Reye
 Aciclovir: mayores de doce, asma, corticoides, o si es grave. ~ Aciclovir: ≥12 años o riesgo
 == Impétigo | ["scale",[["warn","No ampolloso","costra miel: S. aureus y estreptococo"],["warn","Ampolloso","S. aureus"]]]
-El común lo hacen los dos. ~ No ampolloso: S. aureus + EGA ~ Conarem 2018
-Mupirocina si es poco. ~ Limitado: mupirocina
+El impétigo común puede ser por estafilococo o por estreptococo. ~ No ampolloso: S. aureus + EGA ~ Conarem 2018
+Si son pocas lesiones, alcanza con una crema de mupirocina. ~ Limitado: mupirocina
 == Kawasaki | ["steps",["Fiebre ≥5 días","Ojos rojos sin pus","Labios rajados, lengua frutilla","Manos hinchadas, se pelan","Ganglio >1,5 cm","Manchas"]]
-Fiebre, y cuatro de cinco. ~ Fiebre ≥5 días + 4 de 5
+Se diagnostica con fiebre de cinco días o más, y cuatro de cinco signos. ~ Fiebre ≥5 días + 4 de 5
 La subaguda dura unas tres semanas, y ahí salen los aneurismas. ~ Subaguda: ≈3 semanas ~ Conarem 2021
 Inmunoglobulina dos gramos por kilo, y aspirina, antes del día diez. ~ IgIV 2 g/kg + AAS <10 días
 == Caso | ["caso",["😭","Bebé de 5 meses. Fiebre 7 días, irritable, solo ojos rojos y mancha. Plaquetas 620.000, PCR 120, leucocitos en orina sin bacterias.","¿No cumple criterios, descartás?"]]
 En el bebé Kawasaki viene incompleto, y es donde más coronarias daña. ~ Incompleto: <6 meses, mayor riesgo
 Fiebre de siete días y P C R alta sin foco: ecocardiograma. ~ Ecocardiograma
 Pus en la orina sin bacterias es una pista. ~ Piuria estéril
-Inmunoglobulina. ~ Tratar: IgIV + AAS
+El tratamiento es inmunoglobulina en la vena, con aspirina. ~ Tratar: IgIV + AAS
 
 # 🌡️ | Fiebre sin foco
 == De qué hablamos | ["steps", ["Por edad", "Rochester", "Bacteriemia oculta", "Origen desconocido", "Un caso para pensar"]]
@@ -68,21 +68,21 @@ A veces un niño chico tiene fiebre y, por más que lo examines, no encontrás l
 Cuanto más chico, menos signos da y más riesgo tiene. Por eso la conducta depende de la edad. Vemos qué se hace en cada caso.
 == Por edad | ["scale",[["bad","0–21 días","sangre, orina, LCR, internar"],["warn","22–60","marcadores deciden"],["ok","3–36 meses","aspecto + orina"]]]
 Menos de un mes, no hay discusión. ~ RN: estudio completo + antibiótico
-Escherichia coli, primero. ~ E. coli: principal
+En el bebé más chico, el germen principal es la Escherichia coli. ~ E. coli: principal
 == Rochester | ["cards",[["😊","Buen aspecto, sano"],["5.000–15.000","leucocitos"],["<1.500","cayados"],["<10","leucocitos en orina"]]]
 Cayados menores a mil quinientos: bajo riesgo. ~ Neutrófilos inmaduros <1.500 ~ Conarem 2018
 Procalcitonina hoy es la que mejor separa. ~ Procalcitonina >0,5: riesgo
 == Bacteriemia oculta | ["cards",[["39 °C","o más"],[">15.000","leucocitos"],["⬆️","PCR"],["💧","Orina normal"]]]
 Blancos de diecinueve mil quinientos, P C R alta y orina limpia. ~ Riesgo de bacteriemia oculta ~ Conarem 2019
-Con vacuna de neumococo casi desapareció. ~ Vacunados: <1 %
+Desde que existe la vacuna del neumococo, casi desapareció. ~ Vacunados: <1 %
 == Origen desconocido | ["scale",[["warn","Infección","la primera"],["warn","Tejido conectivo","artritis juvenil, lupus"],["bad","Cáncer","leucemia, linfoma"],["ok","Sin saber","25 %"]]]
 Más de tres semanas en el niño, o una internado sin respuesta. ~ FOD ~ Conarem 2025
 Uno de cada cuatro queda sin causa. ~ 25 % indeterminada ~ Conarem Sub 2026
-Artritis juvenil, además del lupus. ~ AIJ ~ Conarem 2023
+La causa reumática más común es la artritis juvenil, además del lupus. ~ AIJ ~ Conarem 2023
 == Caso | ["caso",["👶","Bebé de 12 días. 38,1 en casa. Llega sin fiebre, mama bien, rosado.","¿Lo mandás a casa?"]]
 Nunca. A esa edad la única señal puede ser esa. ~ Fiebre en casa: cuenta
 Sangre, orina con sonda y punción lumbar. ~ Hemocultivo, urocultivo, LCR
-Ampicilina con cefotaxima o gentamicina. ~ Ampicilina + cefotaxima
+Se le da ampicilina junto con cefotaxima o gentamicina. ~ Ampicilina + cefotaxima
 Aciclovir si hay vesículas, convulsión o mamá con herpes. ~ Sospecha de herpes: aciclovir
 
 # 🧠 | Meningitis y más
@@ -90,21 +90,21 @@ Aciclovir si hay vesículas, convulsión o mamá con herpes. ~ Sospecha de herpe
 La meningitis es la infección de las membranas que envuelven al cerebro. La que causan las bacterias puede matar en horas o dejar sordo al niño, y la de los virus suele curarse sola. ~ Meningitis: se inflama lo que cubre al cerebro
 Se separan con la punción lumbar, que analiza el líquido. Vemos cómo leerlo, cómo se ve un bebé con meningitis, y qué se le da.
 == El líquido | ["scale",[["bad","Bacteriana","neutrófilos, glucosa <40, proteína >100"],["ok","Viral","linfocitos, glucosa normal"],["warn","Tuberculosa","linfocitos, glucosa baja, proteína altísima"]]]
-Bacteriana. ~ PMN, hipoglucorraquia ~ Conarem 2018
+Con ese líquido, la meningitis es bacteriana. ~ PMN, hipoglucorraquia ~ Conarem 2018
 Punción con sangre: restá un miligramo de proteína por cada mil hematíes. ~ 1 mg/dl por 1.000 hematíes ~ Conarem 2023
 == Cómo se ve | ["time",[["Bebé","irritable, fontanela, no come"],["Niño","cefalea, nuca"],["Mancha violeta","meningococo"]]]
 Antes de los dieciocho meses la nuca puede no estar dura. ~ <18 meses: sin rigidez
 == Tratar | ["steps",["Hemocultivo","Dexametasona","Ceftriaxona + vancomicina","Punción si es segura"]]
 No demores el antibiótico por la tomografía. ~ No demorar antibiótico
 Si deja de oír, es la secuela más común. Audiometría a todos. ~ Secuela: hipoacusia
-Contactos de meningococo: rifampicina o ceftriaxona. ~ Contactos: rifampicina
+A los contactos de un caso de meningococo se les da rifampicina o ceftriaxona. ~ Contactos: rifampicina
 == Encefalitis y absceso | ["scale",[["bad","Herpes","temporal, raro, convulsiona: aciclovir"],["bad","Absceso","foco + fiebre; sinusitis, corazón; NO punción"]]]
 Cambió la conducta con fiebre: aciclovir, sin esperar. ~ Encefalitis: aciclovir empírico
 Absceso: resonancia, y no pinches la espalda. ~ Absceso: RM; punción contraindicada
-Campylobacter jejuni antecede al Guillain Barré. ~ C. jejuni ~ Conarem 2022
+El Campylobacter jejuni suele ser la infección previa al Guillain Barré. ~ C. jejuni ~ Conarem 2022
 == Caso | ["caso",["🟣","Niña de 3 años. Fiebre hace 8 horas, manchas violetas que crecen mientras la mirás, presión 60/30.","¿Punción lumbar?"]]
-En shock no se punza. ~ Shock: diferir la punción
-Meningococemia: ceftriaxona en minutos. ~ Ceftriaxona inmediata
+Está en shock, así que la punción lumbar se deja para después. ~ Shock: diferir la punción
+Es una infección por meningococo en la sangre. La ceftriaxona va en minutos. ~ Ceftriaxona inmediata
 Líquido, adrenalina, e hidrocortisona, porque pueden sangrar las suprarrenales. ~ Waterhouse-Friderichsen: hidrocortisona
 
 # 🦴 | Hueso y articulación
@@ -114,14 +114,14 @@ La artritis séptica es una urgencia, porque el pus destruye el cartílago en d�
 == Osteomielitis | ["cards",[["🦵","Metáfisis"],["🦠","S. aureus"],["🩻","Rx normal 10–14 días"],["🧲","RM"]]]
 Fiebre, dolor de pierna y no camina. ~ Sospechar osteomielitis ~ Conarem 2023
 Hemograma, P C R, hemocultivos, radiografía, y antibiótico en vena. ~ Estudios + antibiótico IV ~ Conarem 2023
-La radiografía normal no la descarta. ~ Rx normal al inicio
-Drepanocítico: Salmonella. ~ Drepanocitosis: Salmonella
+Una radiografía normal no la descarta, porque los cambios tardan en verse. ~ Rx normal al inicio
+En el niño con drepanocitosis, pensá en Salmonella. ~ Drepanocitosis: Salmonella
 == Artritis séptica | ["steps",["No mueve la articulación","Fiebre","No apoya","Eco: líquido","Cadera: quirófano"]]
 Lo que más sugiere es que no la mueve, de golpe. ~ Limitación funcional aguda ~ FCM-UNA 2026
 Kocher: fiebre, no apoya, V S G de más de cuarenta, blancos de más de doce mil. ~ Kocher: 4 criterios
 Cadera: cada hora daña la cabeza del fémur. ~ Cadera: drenaje urgente
 == Caso | ["caso",["🚶","Niño de 5 años. Cojea hace un día, tuvo resfrío. Sin fiebre, VSG 12, blancos 8.000, apoya con dolor.","¿Séptica?"]]
-Cero criterios de Kocher. ~ Kocher 0: <1 %
+No cumple ninguno de los criterios de Kocher, así que una artritis séptica es muy poco probable. ~ Kocher 0: <1 %
 Sinovitis transitoria: la causa más común de cojera. ~ Sinovitis transitoria
 Ibuprofeno, reposo, y volver si aparece fiebre. ~ Ibuprofeno + control 24–48 h
 Si sigue a las dos semanas: Perthes. ~ Persiste: Legg-Calvé-Perthes
@@ -132,17 +132,17 @@ La infección de orina es de las infecciones bacterianas más comunes en los ni�
 La mitad del problema es tomar bien la muestra, porque se contamina con facilidad. Después vemos cómo se trata, y a quién hay que estudiarle los riñones.
 == Tomar bien la muestra | ["scale",[["ok","No controla","sonda o punción suprapúbica"],["ok","Controla","chorro medio"],["bad","Bolsita","solo sirve si da negativa"]]]
 En el que usa pañal: sonda o punción. ~ Sondaje o punción suprapúbica ~ Conarem 2022
-Cultivo con bolsita, no. ~ Bolsa: 85 % falsos positivos
-Leucocitos con nitritos: infección. ~ Leucocituria + nitritos ~ FCM-UNA 2026
+No se hace un cultivo con bolsita, porque casi siempre se contamina. ~ Bolsa: 85 % falsos positivos
+Leucocitos y nitritos juntos en la orina hacen pensar en una infección. ~ Leucocituria + nitritos ~ FCM-UNA 2026
 == Qué tiene | ["scale",[["bad","Pielonefritis","fiebre, espalda, neutrófilos"],["ok","Cistitis","arde, sin fiebre"]]]
-Suben los neutrófilos, no los linfocitos. ~ Pielonefritis: neutrofilia ~ Conarem 2024
-Cefalosporina siete a diez días. ~ Cefixima o ceftriaxona 7–10 días
+En la pielonefritis suben los neutrófilos, no los linfocitos. ~ Pielonefritis: neutrofilia ~ Conarem 2024
+Se trata con una cefalosporina durante siete a diez días. ~ Cefixima o ceftriaxona 7–10 días
 == Después | ["steps",["Ecografía tras la primera febril","Cistografía si la eco sale mal o repite","Reflujo I–III: esperar","IV–V: profilaxis, cirugía"]]
 Ecografía después de la primera con fiebre. ~ 1.ª ITU febril: ecografía
-Cistografía no a todos. ~ CUMS: eco anormal, atípica o recurrente
-El estreñimiento la repite: tratalo. ~ Tratar el estreñimiento
+La cistografía no se le hace a todos, solo si la ecografía es anormal o si se repite. ~ CUMS: eco anormal, atípica o recurrente
+El estreñimiento hace que la infección vuelva, así que también se trata. ~ Tratar el estreñimiento
 == Caso | ["caso",["👶","Bebé de 3 semanas con fiebre, vómitos y amarillo. Orina con E. coli. Sodio 122, potasio 7.","¿Solo infección?"]]
-Sodio bajo con potasio alto. ~ Hiponatremia + hiperpotasemia
+Tiene el sodio bajo y el potasio alto, por el problema del riñón. ~ Hiponatremia + hiperpotasemia
 Puede ser seudohipoaldosteronismo por la infección, o una hiperplasia suprarrenal. ~ Seudohipoaldosteronismo vs HSC
 Diecisiete hidroxiprogesterona, hidrocortisona por las dudas, y ecografía. ~ 17-OHP + hidrocortisona + ecografía
 
@@ -151,23 +151,23 @@ Diecisiete hidroxiprogesterona, hidrocortisona por las dudas, y ecografía. ~ 17
 La fiebre reumática es una reacción de las defensas a una angina por estreptococo, que semanas después inflama las articulaciones y puede dañar para siempre las válvulas del corazón. ~ Dos enfermedades que dejan daño si no se tratan
 La sífilis congénita pasa de la madre al bebé, y se evita por completo tratando a la embarazada. Vemos cómo se diagnostica cada una.
 == Jones | ["scale",[["bad","Mayores","artritis, carditis, corea, nódulos, eritema marginado"],["ok","Menores","fiebre, artralgia, VSG, PR largo"]]]
-Artralgia es menor, artritis es mayor. ~ Artralgia: menor ~ FCM-UNA 2022
+Que le duela la articulación es un criterio menor. Que esté inflamada es uno mayor. ~ Artralgia: menor ~ FCM-UNA 2022
 Dos mayores, o uno mayor con dos menores, más estreptococo. ~ 2 mayores o 1 + 2, + evidencia de EGA
 Si tuvo fiebre reumática, se erradica aunque no tenga síntomas. ~ Portador: tratar si hay antecedente de FR ~ Conarem 2021
-Benzatínica por años. ~ Profilaxis: benzatínica
+Después necesita penicilina benzatínica durante años, para que no se repita. ~ Profilaxis: benzatínica
 == Sífilis congénita | ["time",[["<2 años","mocos con sangre, hígado, palmas que se pelan"],[">2 años","dientes, sordera, córnea"]]]
 La atrofia óptica es de la tardía. ~ Atrofia óptica: tardía ~ Conarem Sub 2025
-Hutchinson: dientes, oído y ojo. ~ Hutchinson: dientes, sordera, queratitis
+La tríada de Hutchinson junta dientes deformados, sordera e inflamación de la córnea. ~ Hutchinson: dientes, sordera, queratitis
 == Qué hago con el bebé | ["scale",[["bad","Madre sin tratar, con eritromicina o <4 semanas","caso: estudiar y tratar"],["bad","VDRL 4 veces el materno","10 días IV"],["ok","Bien tratada, bebé normal","1 dosis o seguir"]]]
-Eritromicina no cuenta. ~ Eritromicina: no válida ~ FCM-UNA 2025
+Si la madre recibió eritromicina, no cuenta como tratada, porque no protege al bebé. ~ Eritromicina: no válida ~ FCM-UNA 2025
 Última dosis dos días antes: estudiar completo. ~ <4 semanas antes: hemograma, VDRL, Rx, LCR ~ Conarem 2020
 Penicilina cristalina, cien a ciento cincuenta mil por kilo. ~ 100.000–150.000 U/kg/día × 10 ~ FCM-UNA 2022
 Si se salta más de un día, se empieza de nuevo. ~ Pierde >1 día: reiniciar
 == Caso | ["caso",["👣","Recién nacido normal, VDRL 1:64. Mamá 1:16, una benzatínica hace 7 días.","¿Una dosis y a casa?"]]
 Cuatro veces más que la mamá, y ella tratada tarde. ~ VDRL ≥4 veces la materna
 Es sífilis congénita, aunque se vea perfecto. ~ Asintomático no descarta
-Cristalina en vena diez días. ~ Cristalina IV 10 días ~ Conarem Sub 2026
-Punción lumbar, huesos largos y hemograma. ~ LCR + Rx huesos + hemograma
+El bebé recibe penicilina cristalina en la vena por diez días. ~ Cristalina IV 10 días ~ Conarem Sub 2026
+Se le hace una punción lumbar, radiografías de los huesos largos y un hemograma. ~ LCR + Rx huesos + hemograma
 
 # 💉 | Las que evita la vacuna
 == De qué hablamos | ["steps", ["Tos convulsa", "Paperas", "Difteria y tétanos", "Un caso para pensar"]]
@@ -183,12 +183,12 @@ Vacuna en cada embarazo, desde la semana veintisiete. ~ dTpa: 27–36 semanas
 Es de los dos lados y duele. ~ Bilateral y dolorosa ~ Conarem 2025
 Testículo inflamado después de la pubertad. Rara vez deja estéril. ~ Orquitis: pospuberal
 == Difteria y tétanos | ["scale",[["bad","Difteria","membrana gris que sangra, cuello de toro; antitoxina"],["bad","Tétanos","mandíbula cerrada, consciente; inmunoglobulina"]]]
-Membrana gris pegada: antitoxina ya. ~ Difteria: antitoxina + penicilina
-La toxina daña el corazón. ~ Miocarditis: causa de muerte
+Una membrana gris pegada en la garganta es difteria, y la antitoxina se da enseguida. ~ Difteria: antitoxina + penicilina
+Lo que mata en la difteria es el daño que la toxina le hace al corazón. ~ Miocarditis: causa de muerte
 Tétanos: los espasmos se disparan con luz y ruido. ~ Tétanos: Ig + metronidazol + benzodiacepina
 == Caso | ["caso",["😷","Bebé de 6 semanas. Tos hace 10 días, se pone azul, linfocitos 45.000, presión pulmonar altísima.","¿Es un resfrío fuerte?"]]
-Tos convulsa maligna. ~ Tos ferina maligna
+Es una tos convulsa maligna, la forma más grave. ~ Tos ferina maligna
 Tantos glóbulos blancos tapan los vasos del pulmón. ~ Hiperleucocitosis → hipertensión pulmonar
 Terapia, azitromicina y exanguinotransfusión para sacar blancos. ~ UCI + exanguinotransfusión
-Se previene vacunando a la mamá. ~ Prevención: dTpa materna
+Se previene vacunando a la madre durante el embarazo. ~ Prevención: dTpa materna
 Con esto cerramos la semana treinta. ¡Sos lo más, doc!

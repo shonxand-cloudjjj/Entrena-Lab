@@ -4,12 +4,12 @@
 ¡Hola! Hoy toca Ginecología: amenorrea, ovario poliquístico, infertilidad, menopausia y piso pélvico.
 Vamos con lo que más toman. ~ Ginecología: endocrino y piso pélvico
 == Sin regla | ["scale",[["bad","FSH alta","el ovario se apagó"],["warn","FSH baja","el cerebro no manda: Kallmann"],["warn","Todo normal","el útero: Asherman"]]]
-Kallmann: hipogonadotrófico. ~ Kallmann ~ Conarem 2022
+En el síndrome de Kallmann falla el cerebro: no manda las hormonas al ovario. ~ Kallmann ~ Conarem 2022
 F S H alta dos veces, antes de los cuarenta: insuficiencia ovárica. ~ IOP: 2 FSH con un mes ~ Conarem 2021 y Sub 2026
 == Poliquístico | ["cards",[["📅","No ovula"],["🧔","Andrógenos"],["🥚","Muchos folículos"],["⬇️","SHBG"]]]
 La globulina que transporta hormonas está baja. ~ SHBG baja ~ Conarem 2019 y 2024
 == Fertilidad | ["cards",[["🥚","Reserva: antimülleriana"],["32","años: empieza a caer"],["🏃","Poca movilidad: astenospermia"]]]
-Reserva del ovario: hormona antimülleriana. ~ AMH ~ Conarem 2024 y Sub 2025
+La reserva del ovario se mide con la hormona antimülleriana. ~ AMH ~ Conarem 2024 y Sub 2025
 == Orina y prolapso | ["scale",[["warn","Esfuerzo","tose y se moja: cabestrillo"],["warn","Urgencia","no llega: vejiga hiperactiva"]]]
 Cabestrillo: debajo del medio de la uretra. ~ Uretra media ~ Conarem 2023
 == ¡Listo! | ["cards",[["🌙","7 clases cortas"],["🐾","Un tema a la vez"]]]
@@ -20,24 +20,24 @@ Ese fue el resumen. Elegí una clase y la vemos despacio.
 Amenorrea quiere decir que no hay menstruación. Si nunca la tuvo, es primaria. Si la tenía y se cortó, es secundaria, y la primera causa es el embarazo. ~ Amenorrea: falta de menstruación
 Para que haya regla tienen que funcionar el cerebro, el ovario y el útero, y la salida tiene que estar abierta. El estudio consiste en ver cuál de esos falla.
 == Primaria o secundaria | ["scale",[["warn","Primaria","15 años sin regla, o 13 sin mamas"],["warn","Secundaria","3 meses si era regular"]]]
-Lo primero, siempre, test de embarazo. ~ 1.º β-hCG
+Lo primero, siempre, es un test de embarazo. ~ 1.º β-hCG
 Asherman no puede ser primaria: es una cicatriz. ~ Asherman: secundaria ~ FCM-UNA 2022
 == ¿Tiene mamas? ¿Tiene útero? | ["scale",[["bad","Mamas no, útero sí","Turner, Kallmann"],["warn","Mamas sí, útero no","Rokitansky o insensibilidad"],["warn","Las dos sí","himen, poliquístico"]]]
 Mamas dicen que hay estrógeno. Útero dice que no hubo antimülleriana. ~ Mamas = estrógeno · Útero = sin AMH
 Sin útero y cuarenta y seis X X, con vello: Rokitansky. ~ Rokitansky: 46,XX, vello normal
 Sin útero, X Y y sin vello: insensibilidad a andrógenos. ~ Insensibilidad: 46,XY ~ Conarem 2018
 == El camino | ["steps",["β-hCG","TSH y prolactina","FSH","Alta: ovario","Baja: hipófisis o hipotálamo","Normal: útero, poliquístico"]]
-Prolactina de más de cien: resonancia. ~ PRL >100: RM ~ Conarem Sub 2025
-Hipergonadotrófico es del ovario. ~ Hiper: ovario ~ Conarem 2021
+Si la prolactina pasa de cien, se pide una resonancia para buscar un tumor. ~ PRL >100: RM ~ Conarem Sub 2025
+Si las hormonas de la hipófisis están altas, el que falla es el ovario. ~ Hiper: ovario ~ Conarem 2021
 El hipo empieza arriba, en el hipotálamo. ~ Hipo: hipotálamo ~ Conarem Sub 2023
 == Insuficiencia ovárica | ["cards",[["<40","años"],["🔥","Sofocos"],["🧬","Turner, X frágil"],["💊","Hormonas hasta los 50"]]]
-Sofocos, lo más común. ~ IOP: sofocos ~ Conarem Sub 2025
+El síntoma más común son los sofocos. ~ IOP: sofocos ~ Conarem Sub 2025
 Dos F S H de más de treinta o cuarenta, con un mes. ~ FSH >30–40, dos veces ~ Conarem Sub 2026
 Se le dan hormonas hasta los cincuenta, para cuidar hueso y corazón. ~ Reemplazo hasta la edad de menopausia
 == Caso | ["caso",["📏","Chica de 16 años sin regla ni mamas. 1,42 m, cuello ancho, FSH 78.","¿Qué más mirás?"]]
 Baja, cuello ancho y F S H alta: Turner. ~ Turner: 45,X
 Cariotipo. Si tiene Y, hay que sacar las gónadas. ~ Con Y: gonadectomía
-Corazón: aorta bicúspide y coartación. ~ Ecocardiograma + RM de aorta
+Hay que estudiarle el corazón, porque puede tener aorta bicúspide o una coartación. ~ Ecocardiograma + RM de aorta
 Estrógeno de a poco, y después progesterona. ~ Estrógeno gradual → progestágeno
 
 # 🥚 | Ovario poliquístico
@@ -49,20 +49,20 @@ Rotterdam: dos de tres, y descartar lo demás. ~ Rotterdam: 2 de 3 ~ Conarem Sub
 En la adolescente la ecografía no vale. ~ Adolescente: sin criterio ecográfico
 == Por qué | ["steps",["GnRH rápida","Sube LH más que FSH","La teca hace andrógenos","Insulina alta: más andrógenos","Hígado: menos SHBG","Más testosterona libre"]]
 L H más que F S H. ~ ↑ LH/FSH ~ Conarem 2021
-No ovula: poca progesterona. ~ Progesterona baja ~ Conarem 2022
+Como no ovula, le falta progesterona. ~ Progesterona baja ~ Conarem 2022
 Se cae el pelo por la cinco alfa reductasa. ~ Alopecia: 5α-reductasa ~ Conarem 2023
 == Tratar | ["scale",[["ok","Primero","bajar 5–10 % del peso"],["ok","Regla y vello","anticonceptivo; + espironolactona"],["ok","Quiere embarazo","letrozol"],["ok","Azúcar","metformina"]]]
-Para embarazarse, letrozol. ~ Ovulación: letrozol
+Si quiere embarazarse, el remedio de elección es el letrozol. ~ Ovulación: letrozol
 Hay que hacer que sangre al menos cada tres meses, para cuidar el endometrio. ~ Riesgo: cáncer de endometrio
 En el embarazo: más hipertensión y diabetes. ~ Embarazo: HTA ~ Conarem Sub 2025
 == Lo que no es | ["scale",[["bad","Voz grave, clítoris grande, rápido","tumor"],["warn","17-OHP alta","hiperplasia suprarrenal"],["warn","Cushing",""]]]
-Voz grave y clítoris grande: tumor. ~ Virilización: tumor ~ Conarem Sub 2026
+Si se le puso la voz grave y le creció el clítoris, hay que buscar un tumor. ~ Virilización: tumor ~ Conarem Sub 2026
 Diecisiete hidroxiprogesterona para la hiperplasia no clásica. ~ 17-OHP ~ Conarem 2022
 == Caso | ["caso",["🎚️","Mujer de 29 años. En 4 meses: voz grave, calvicie, clítoris de 2 cm. Testosterona 280, DHEA-S normal.","¿Anticonceptivos?"]]
-Cuatro meses es demasiado rápido. ~ Rápida evolución: tumor
+Cuatro meses es demasiado rápido para un ovario poliquístico. ~ Rápida evolución: tumor
 Testosterona de más de doscientos con DHEA S normal: ovario. ~ T >200 + DHEA-S normal: ovario
 Si la DHEA S fuera mayor a setecientos, suprarrenal. ~ DHEA-S >700: suprarrenal
-Ecografía: Sertoli Leydig. Cirugía. ~ Sertoli-Leydig: cirugía
+La ecografía muestra una masa: es un tumor de Sertoli Leydig, y se opera. ~ Sertoli-Leydig: cirugía
 
 # 👫 | No se embarazan
 == De qué hablamos | ["steps", ["Cuándo estudiar", "Tres preguntas", "Reserva", "Semen", "Pérdidas repetidas", "Un caso para pensar"]]
@@ -74,21 +74,21 @@ La caída fuerte empieza a los treinta y dos. ~ Declina: 32 años ~ FCM-UNA 2026
 == Tres preguntas | ["steps",["¿Ovula? Progesterona","¿Están libres las trompas?","¿Y el semen?"]]
 Progesterona siete días antes de la regla. ~ Progesterona: fase lútea media
 El examen marca el día veintitrés o veinticuatro. ~ Día 23–24 ~ Conarem 2018
-Dolorcito a mitad del ciclo: Mittelschmerz. ~ Mittelschmerz ~ Conarem 2024
-Moco abundante y transparente: hay estradiol. ~ Moco: estradiol ~ Conarem 2024
+Algunas sienten un dolor leve a mitad del ciclo, que es el de la ovulación. ~ Mittelschmerz ~ Conarem 2024
+Un moco abundante y transparente indica que hay buen estradiol. ~ Moco: estradiol ~ Conarem 2024
 == Reserva | ["cards",[["AMH","la mejor"],["FSH día 3","alta: poca"],["🔍","Folículos antrales"]]]
-Antimülleriana, mejor que F S H. ~ AMH ~ Conarem 2024 y Sub 2025
+La antimülleriana mide mejor la reserva que la F S H. ~ AMH ~ Conarem 2024 y Sub 2025
 == Semen | ["scale",[["warn","Pocos","oligo"],["warn","Lentos","asteno"],["warn","Feos","terato"],["bad","Ninguno","azoospermia"]]]
-Lentos: astenospermia. ~ Astenospermia ~ Conarem Sub 2024
+Si los espermatozoides se mueven poco, se llama astenospermia. ~ Astenospermia ~ Conarem Sub 2024
 Muy pocos con cariotipo normal: cromosoma Y. ~ Microdeleción del Y ~ Conarem Sub 2024
-Se repite a los tres meses. ~ Repetir a los 3 meses
+Si sale alterado, se repite a los tres meses, que es lo que tardan en formarse. ~ Repetir a los 3 meses
 == Pérdidas repetidas | ["scale",[["warn","Coagulación","antifosfolípidos"],["warn","Útero","tabique"],["warn","Genes","cariotipo de los dos"]]]
 Anticoagulante lúpico, anticardiolipina y anti beta dos. ~ Antifosfolípidos ~ Conarem 2020
 Tabicado pierde más que bicorne. Se corta por histeroscopia. ~ Tabicado: histeroscopia
-Bicorne: Strassman. ~ Strassman ~ Conarem 2022
+El útero bicorne, en casos elegidos, se repara con la operación de Strassman. ~ Strassman ~ Conarem 2022
 == Caso | ["caso",["🫃","Mujer en tratamiento para embarazo, le inyectaron hCG hace 7 días. Panza hinchada, vómitos, orina poco, hematocrito 52.","¿Embarazo?"]]
 Los ovarios soltaron una sustancia que hace gotear los vasos. ~ Hiperestimulación ovárica: VEGF
-Hematocrito alto: sangre espesa, y trombos. ~ Riesgo: trombosis, falla renal
+El hematocrito alto significa que la sangre está espesa, y puede formar coágulos. ~ Riesgo: trombosis, falla renal
 Internar, cristaloide, albúmina, heparina, y drenar si no respira. ~ Líquidos + albúmina + heparina
 Se evita con letrozol, dosis bajas y congelando embriones. ~ Prevención: disparar con agonista GnRH
 
@@ -99,23 +99,23 @@ Esa falta de estrógeno causa los sofocos, la sequedad, y la pérdida de hueso. 
 == El camino | ["time",[["Transición","ciclos que varían"],["Última regla","51 años"],["12 meses después","recién se dice menopausia"]]]
 Al inicio los ciclos cambian, y todavía ovula. ~ Transición temprana: intervalos variables ~ Conarem Sub 2025
 F S H alta, irregular y sin ovular. ~ Transición: ↑ FSH ~ Conarem 2023
-Antes de los cuarenta es precoz. ~ Precoz: <40 años ~ Conarem 2018
+Si llega antes de los cuarenta años, es precoz. ~ Precoz: <40 años ~ Conarem 2018
 == Sofocos | ["steps",["Baja el estrógeno","El termostato se achica","Vasodilata: calor","Suda","Tiembla"]]
 Se abren los vasos de la piel. ~ Vasodilatación periférica ~ Conarem Sub 2023
 Si le sacaron los ovarios, son más bruscos. ~ Quirúrgica: más graves ~ Conarem 2022
-Peso alto y tabaco los empeoran. ~ IMC alto, tabaco ~ Conarem 2025
+El sobrepeso y el tabaco empeoran los sofocos. ~ IMC alto, tabaco ~ Conarem 2025
 == Hormonas | ["scale",[["ok","Con útero","estrógeno + progesterona"],["ok","Sin útero","solo estrógeno"],["ok","Ventana","<60 años o <10 de menopausia"],["bad","No","cáncer de mama, trombosis, sangrado sin estudiar, infarto"]]]
 Estrógeno solo, con útero, da cáncer de endometrio. ~ Con útero: agregar progestágeno
-Por la piel, menos trombosis. ~ Transdérmico: menos TEV
+Las hormonas que se dan por la piel causan menos trombosis que las pastillas. ~ Transdérmico: menos TEV
 Si no puede: venlafaxina, gabapentina o fezolinetant. ~ No hormonal: venlafaxina, fezolinetant
 Relaciones con dolor: ospemifeno, o estrógeno local. ~ Ospemifeno ~ Conarem Sub 2024
 Con calcio muy bajo, cautela con el estrógeno. ~ Hipocalcemia pronunciada ~ Conarem Sub 2026
 == Hueso | ["cards",[["💊","Corticoide >3 meses"],["👵","Edad, fractura"],["🚬","Tabaco"],["📉","T ≤ −2,5"]]]
 Corticoide más de tres meses: riesgo mayor. ~ Corticoide >3 meses ~ Conarem 2021
 == Caso | ["caso",["🥵","Mujer de 53 años, sofocos que no la dejan dormir. Con útero. Tuvo cáncer de mama hace 3 años, toma tamoxifeno.","¿Parche?"]]
-Con cáncer de mama no. ~ Cáncer de mama: THM contraindicada
+Si tuvo cáncer de mama, no puede usar hormonas. ~ Cáncer de mama: THM contraindicada
 Paroxetina tampoco: le quita efecto al tamoxifeno. ~ Paroxetina: inhibe CYP2D6
-Venlafaxina o gabapentina. ~ Venlafaxina o gabapentina
+Se le puede ofrecer venlafaxina o gabapentina. ~ Venlafaxina o gabapentina
 
 # 💦 | Incontinencia
 == De qué hablamos | ["steps", ["Tose o corre", "Estudiar", "Remedios culpables", "Tratar", "Un caso para pensar"]]
@@ -124,18 +124,18 @@ Hay dos tipos principales. En una se escapa al toser o hacer fuerza. En la otra,
 == Tose o corre | ["scale",[["warn","Esfuerzo","tose, ríe: uretra floja"],["warn","Urgencia","de golpe, no llega"],["warn","Rebosa","gotea siempre, vejiga llena"]]]
 Cae la presión de cierre de la uretra. ~ ↓ presión de cierre ~ Conarem 2023
 Urgencia, muchas veces de día y de noche: vejiga hiperactiva. ~ Vejiga hiperreactiva ~ Conarem Sub 2023
-Peso, el riesgo independiente. ~ IMC ~ Conarem 2021
-Haber tenido hijos, no la nuliparidad. ~ Nuliparidad: no es riesgo ~ FCM-UNA 2026
+El sobrepeso es un factor de riesgo por sí solo. ~ IMC ~ Conarem 2021
+Aumenta el riesgo haber tenido partos, no el no haberlos tenido. ~ Nuliparidad: no es riesgo ~ FCM-UNA 2026
 == Estudiar | ["steps",["Orina: descartar infección","Diario de 3 días","Tos con vejiga llena","Residuo"]]
 Residuo mayor a ciento cincuenta: no vacía. ~ Residuo >150 ml: retención
 == Remedios culpables | ["scale",[["warn","Relajan la vejiga","opiáceos, anticolinérgicos"],["warn","Abren la uretra","bloqueantes alfa: prazosina"],["warn","Más orina","diuréticos"]]]
-Opiáceos: se llena y rebosa. ~ Opiáceos: retención ~ Conarem 2024
-Bloqueantes alfa: se abre. ~ α-bloqueantes ~ Conarem Sub 2023
+Los opiáceos hacen que la vejiga no se vacíe, se llene de más y rebose. ~ Opiáceos: retención ~ Conarem 2024
+Los bloqueantes alfa aflojan la uretra, y la orina se escapa. ~ α-bloqueantes ~ Conarem Sub 2023
 == Tratar | ["scale",[["ok","Todas","Kegel, bajar de peso"],["ok","Esfuerzo","cabestrillo en uretra media"],["ok","Urgencia","horarios, mirabegrón, oxibutinina, bótox"]]]
-Cabestrillo. ~ Uretra media ~ Conarem 2023
-Por arriba del pubis: retropúbico. ~ Retropúbico ~ Conarem Sub 2026
+El tratamiento quirúrgico es una cinta que sostiene la uretra, el cabestrillo. ~ Uretra media ~ Conarem 2023
+Si la cinta sale por arriba del pubis, se llama retropúbica. ~ Retropúbico ~ Conarem Sub 2026
 Burch fija al ligamento de Cooper, el iliopectíneo. ~ Burch: iliopectíneo ~ Conarem 2022 y Sub 2023
-Inyección en la uretra: esfínter débil. ~ Inyección: esfínter intrínseco ~ Conarem Sub 2025
+Las inyecciones en la uretra se usan cuando lo que está débil es el esfínter. ~ Inyección: esfínter intrínseco ~ Conarem Sub 2025
 Anticolinérgico: boca seca, pulso rápido, y confunde al anciano. ~ Taquicardia ~ Conarem Sub 2023
 == Caso | ["caso",["💧","Mujer operada de histerectomía hace 10 días. Se moja todo el tiempo, de día y de noche, sin ganas ni tos.","¿Kegel?"]]
 Continuo, y después de una cirugía: hay un agujero. ~ Continua posquirúrgica: fístula
@@ -148,17 +148,17 @@ Chica: sonda por semanas. Si no, cirugía a los tres meses. ~ Sonda 4–6 sem �
 La vejiga, el útero y el recto están sostenidos por ligamentos y músculos. Cuando ese sostén se debilita, sobre todo por los partos, los órganos bajan, y la mujer siente un bulto en la vagina. ~ Prolapso: los órganos bajan por la vagina
 Vemos qué sostiene cada parte, cómo se mide cuánto bajó, y qué opciones hay, con y sin cirugía.
 == Por qué baja | ["layers",["Nivel I: cuelga de uterosacros y cardinales","Nivel II: paredes a los costados","Nivel III: cuerpo perineal"]]
-Es una hamaca con tres amarres. ~ DeLancey: 3 niveles
+Imaginate una hamaca sostenida por tres amarres, a distinta altura. ~ DeLancey: 3 niveles
 Nivel dos: los costados, hasta las espinas. ~ Nivel II: paravaginal ~ Conarem 2022
 Parto, edad, tos y peso. El estrógeno alto no. ~ Hiperestrogenismo: no es riesgo ~ FCM-UNA 2023
 == Medir | ["scale",[["ok","I",">1 cm arriba del himen"],["warn","II","entre −1 y +1"],["bad","III","más de 1 cm afuera"],["bad","IV","todo afuera"]]]
-La referencia es el himen. ~ POP-Q: referencia himen
+Para medir cuánto bajó, el punto de referencia es el himen. ~ POP-Q: referencia himen
 De la parte de atrás del hiato al medio del ano: cuerpo perineal. ~ Cuerpo perineal ~ Conarem Sub 2026
 Lo que la trae es sentir un bulto. ~ Síntoma: abultamiento
 == Tratar | ["scale",[["ok","No molesta","nada"],["ok","Pesario","anillo; Gellhorn si es grande"],["ok","Cirugía","sacrocolpopexia, colporrafia"]]]
-Prolapso grande: Gellhorn. ~ Gellhorn ~ Conarem Sub 2024
+Si el prolapso es grande, se usa un pesario de Gellhorn. ~ Gellhorn ~ Conarem Sub 2024
 Si sangra con el pesario, se lastimó la vagina. ~ Sangrado: ulceración ~ Conarem Sub 2026
-Sacarlo un tiempo, y estrógeno local. ~ Retirar + estrógeno tópico
+Hay que sacarlo por un tiempo, y poner estrógeno local para que cure la lesión. ~ Retirar + estrógeno tópico
 == Caso | ["caso",["👵","Mujer de 78 años, prolapso total. Creatinina 3,4, los dos riñones dilatados.","¿Por qué el riñón?"]]
 El útero al bajar dobla los uréteres. ~ Prolapso IV: obstrucción ureteral
 Subirlo con un pesario, y el riñón mejora. ~ Reducir con pesario: desobstruye
@@ -174,13 +174,13 @@ No se juntan: didelfo o bicorne. No se borra: tabicado. ~ Falla fusión: bicorne
 Mirá siempre los riñones: se forman juntos. ~ Buscar anomalía renal
 == Himen y vagina | ["scale",[["ok","Himen imperforado","membrana azul, dolor cada mes"],["warn","Tabique transverso","más arriba, no azul"]]]
 Dolor cada mes, sin regla, y una bolsa azul: se abre. ~ Himen imperforado: himenotomía
-No lo punces. ~ No puncionar: infección
+No hay que punzarlo con una aguja, porque se infecta. ~ No puncionar: infección
 == Sexo y genes | ["scale",[["warn","Turner","45,X"],["warn","Klinefelter","47,XXY: alto, testículo chico"],["warn","Swyer","46,XY con útero"],["bad","HSC","46,XX virilizada; pierde sal"]]]
-Turner y Klinefelter, los más comunes. ~ Los más frecuentes
+Los dos más comunes son el síndrome de Turner y el de Klinefelter. ~ Los más frecuentes
 Niña con genitales ambiguos y vómitos a las dos semanas: hidrocortisona. ~ HSC 21-hidroxilasa: crisis salina
 == Caso | ["caso",["😖","Chica de 14 años. Regla desde los 13, normal, pero cada mes el dolor empeora del lado derecho. Masa vaginal lateral. Sin riñón derecho.","¿Dismenorrea común?"]]
 Regla normal de un lado, y el otro tapado. ~ Hemivagina obstruida
-Sin riñón de ese lado: OHVIRA. ~ OHVIRA: didelfo + hemivagina + agenesia renal
-Resonancia, y cortar el tabique. ~ RM → resección del tabique
-Si se demora, termina con endometriosis. ~ Demora: endometriosis
+Le falta el riñón de ese lado, y con la vagina obstruida forma el síndrome OHVIRA. ~ OHVIRA: didelfo + hemivagina + agenesia renal
+Se confirma con una resonancia, y se corta el tabique para que salga la sangre. ~ RM → resección del tabique
+Si se demora el diagnóstico, la sangre retenida termina causando endometriosis. ~ Demora: endometriosis
 Con esto cerramos la semana treinta y uno. ¡Enorme, doc!

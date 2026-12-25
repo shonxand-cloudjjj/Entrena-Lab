@@ -5,17 +5,17 @@
 Vacunas cae todos los años. Vamos. ~ Pediatría: emergencias, desarrollo, vacunas
 == Triángulo | ["scale",[["warn","Aspecto","tono, consuelo, mirada, voz"],["warn","Respiración","ruidos, tiraje"],["bad","Piel","pálido, moteado, azul"]]]
 Rosado, con tiraje e irritable: falla respiratoria. ~ TEP: insuficiencia respiratoria ~ Conarem 2022
-Los tres lados mal: falla cardiorrespiratoria. ~ Falla cardiorrespiratoria ~ Conarem 2026
+Si están mal los tres lados del triángulo, es una falla cardiorrespiratoria. ~ Falla cardiorrespiratoria ~ Conarem 2026
 La palidez es de la piel, no del aspecto. ~ Palidez: circulación ~ Conarem 2021
 == Reanimar | ["cards",[["15:2","dos personas"],["1/3","del tórax"],["2 J/kg","primera descarga"],["🔁","Pocas pausas"]]]
-Dos rescatadores: quince a dos. ~ 15:2 ~ Conarem 2019
+Con dos rescatadores se hacen quince compresiones y dos ventilaciones. ~ 15:2 ~ Conarem 2019
 Un tercio de la profundidad del tórax. ~ 1/3 del tórax ~ Conarem 2021
-Dos joules por kilo, y seguir. ~ 2 J/kg ~ Conarem Sub 2026
+La primera descarga es de dos joules por kilo, y después se sigue comprimiendo. ~ 2 J/kg ~ Conarem Sub 2026
 == Desarrollo | ["time",[["7 meses","se gira, se sienta"],["12 meses","orden simple sin gestos"],["24 meses","frases, escaleras"]]]
-Obedece sin gestos: doce meses. ~ 12 meses ~ Conarem 2024
+A los doce meses obedece una orden sin que le hagas gestos. ~ 12 meses ~ Conarem 2024
 == Vacunas | ["cards",[["15 m","hepatitis A, varicela"],["18 m","hexavalente, SPR"],["9–14 a","VPH, Tdpa"]]]
-Hepatitis A, a los quince meses. ~ Hepatitis A: 15 meses ~ Conarem 2024
-Atrasado: seguí desde donde quedó. ~ No reiniciar ~ Conarem 2023
+La vacuna de la hepatitis A se da a los quince meses. ~ Hepatitis A: 15 meses ~ Conarem 2024
+Si está atrasado, no se empieza de nuevo: se sigue desde donde quedó. ~ No reiniciar ~ Conarem 2023
 == ¡Listo! | ["cards",[["🚑","9 clases cortas"],["🐾","Un tema a la vez"]]]
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
@@ -24,20 +24,20 @@ Ese fue el resumen. Elegí una clase y la vemos despacio.
 Cuando entra un niño grave a la guardia, no se empieza por el estetoscopio. En unos segundos, mirándolo desde la puerta, podés saber si está grave y qué sistema está fallando. ~ Evaluar a un niño grave antes de tocarlo
 Eso se llama triángulo de evaluación pediátrica. Después se sigue con el orden de letras A, B, C, D y E, y se elige cómo darle oxígeno.
 == El triángulo | ["scale",[["warn","Aspecto mal, lo demás bien","cerebro, azúcar, tóxico"],["warn","Solo respiración","dificultad"],["bad","Aspecto + respiración","falla respiratoria"],["bad","Solo piel","shock compensado"],["bad","Todo","por parar"]]]
-Sin tocarlo. Solo mirás y escuchás. ~ Sin tocar al niño
+En este paso no lo tocás: solamente mirás y escuchás. ~ Sin tocar al niño
 Aspecto: tono, reacción, consuelo, mirada y llanto. ~ TICLS: aspecto
 Se toma en serio lo que ves: si está irritable y no se consuela, algo pasa. ~ No consolable: alarma
 == Después | ["steps",["ABCDE","AVDI: Alerta, Voz, Dolor, Inconsciente","SAMPLE","Reevaluar siempre"]]
-D: responde solo si le duele. ~ D: dolor ~ Conarem 2023
+En la escala rápida de conciencia, la letra D quiere decir que solo responde al dolor. ~ D: dolor ~ Conarem 2023
 SAMPLE: la L es última comida, y la E, eventos. ~ L: última ingesta · E: eventos ~ Conarem 2021 y Sub 2024
 Un lactante: cien a ciento cincuenta latidos. ~ 2 meses: 100–150 lpm ~ FCM-UNA 2022
 == Oxígeno | ["scale",[["ok","Cánula","hasta 4 L: 24–40 %"],["ok","Venturi","exacto"],["warn","Con reservorio","10–15 L: 90 %"],["bad","Bolsa y máscara","no respira bien"]]]
 Seis respiraciones por minuto: no alcanza con oxígeno, ventilá. ~ Bradipnea: ventilar con bolsa ~ Conarem 2025
 Si no sabés intubar, la bolsa es más segura. ~ Bolsa-máscara: más segura ~ Conarem Sub 2024
-Venturi: flujo de cinco a diez. ~ Venturi: 5–10 L ~ Conarem Sub 2023
+La máscara Venturi se usa con un flujo de cinco a diez litros. ~ Venturi: 5–10 L ~ Conarem Sub 2023
 == Caso | ["caso",["😴","Niña de 14 meses con bronquiolitis. Hace 1 hora respiraba a 68 con tiraje. Ahora 22, sin tiraje, tranquila, pálida, no mira a la mamá.","¿Mejoró?"]]
-Mirá el aspecto: no te mira. ~ Aspecto alterado
-Se cansó. Está por parar. ~ Fatiga: paro inminente
+Lo que más preocupa es su aspecto: no te mira ni te sigue. ~ Aspecto alterado
+Se cansó de respirar, y está por hacer un paro. ~ Fatiga: paro inminente
 Ventilar con bolsa ya, y preparar el tubo. ~ Ventilación + intubación
 
 # 🫀 | Reanimación
@@ -49,41 +49,41 @@ Al niño lo mata el oxígeno, no el infarto. ~ Paro: asfíctico
 Por eso, menos de sesenta con mala perfusión: comprimir. ~ FC <60 + mala perfusión: RCP
 Solo y sin testigos: dos minutos de reanimación, y después llamás. ~ Solo, no presenciado: RCP 2 min y llamar
 == De calidad | ["cards",[["100–120","por minuto"],["4–5 cm","1/3 del tórax"],["⬆️","Que vuelva del todo"],["15:2","o 30:2 si estás solo"]]]
-Lo más importante: no parar. ~ Minimizar interrupciones ~ Conarem 2024
+Lo más importante es no interrumpir las compresiones. ~ Minimizar interrupciones ~ Conarem 2024
 Con tubo: una ventilación cada dos o tres segundos. ~ Con tubo: 20–30/min
 == Ritmos | ["scale",[["bad","Se descargan","fibrilación y taquicardia sin pulso"],["warn","No","asistolia, actividad sin pulso: adrenalina"]]]
 Dos, cuatro, y después cuatro o más. ~ 2 → 4 → ≥4 J/kg ~ Conarem 2018 y Sub 2026
 Adrenalina cada tres a cinco minutos. En los que no se descargan, cuanto antes. ~ Adrenalina 0,01 mg/kg c/3–5 min
-Refractaria: amiodarona o lidocaína. ~ Lidocaína ~ Conarem Sub 2026
+Si la arritmia no cede con las descargas, se usa amiodarona o lidocaína. ~ Lidocaína ~ Conarem Sub 2026
 Después de la adrenalina, buscá la causa. ~ H y T ~ Conarem Sub 2023
 == Con pulso | ["scale",[["warn","Lento","oxígeno, ventilar; comprimir; adrenalina"],["ok","Bloqueo o vagal","atropina"],["warn","Rapidísimo sin P","soplar una pajita; adenosina"]]]
-Lento: primero oxígeno, y mirar. ~ Bradicardia: O₂ y reevaluar ~ Conarem 2019
-Atropina es para el bloqueo. ~ Atropina: bloqueo ~ Conarem Sub 2024
+Si el pulso está lento, primero se le da oxígeno y se lo vuelve a evaluar. ~ Bradicardia: O₂ y reevaluar ~ Conarem 2019
+La atropina se reserva para cuando hay un bloqueo del corazón. ~ Atropina: bloqueo ~ Conarem Sub 2024
 Sin onda P, fijo y rápido: que sople una pajita. ~ TSV estable: maniobra vagal ~ Conarem 2019
 Satura mal y de un lado no entra aire: el tubo se fue a la derecha. ~ Verificar el tubo ~ Conarem 2025
 == Caso | ["caso",["🥽","Niño de 4 años sacado de la pileta. No respira, no tiene pulso. Estás solo.","¿Empezás comprimiendo?"]]
 Ahogado: le falta oxígeno. Primero, cinco ventilaciones. ~ Ahogado: ventilar primero
-Después comprimir, dos minutos, y llamar. ~ RCP 2 min → pedir ayuda
+Después se comprime durante dos minutos, y recién ahí se va a pedir ayuda. ~ RCP 2 min → pedir ayuda
 No pierdas tiempo tratando de sacarle agua. ~ No intentar drenar agua
-Si vuelve, igual se interna. ~ Recuperado: internar ≥8 h
+Aunque se recupere del todo, igual se lo interna para observarlo. ~ Recuperado: internar ≥8 h
 
 # ☠️ | Intoxicaciones
 == De qué hablamos | ["steps", ["Los cuatro cuadros", "Sacar o no sacar", "Antídotos", "Un caso para pensar"]]
 Los niños chicos se llevan todo a la boca, y muchas veces nadie sabe qué tomaron. Pero los tóxicos se agrupan en unos pocos cuadros, y mirando las pupilas, la piel y el pulso podés adivinar el grupo. ~ Intoxicación: ¿qué tomó?
 Vemos esos cuadros, cuándo sirve el carbón activado y cuándo es peligroso, y qué antídoto tiene cada tóxico.
 == Los cuatro cuadros | ["scale",[["bad","Colinérgico","moja todo, pupila chica: organofosforado"],["warn","Anticolinérgico","seco, rojo, loco, pupila grande"],["bad","Opiáceo","no respira, pupila chica"],["warn","Simpático","sudado, pupila grande"]]]
-Seco es anticolinérgico. Sudado es simpático. ~ Seco: anticolinérgico · Sudado: adrenérgico
-Insecticida y sudoración: atropina. ~ Organofosforado: atropina ~ Conarem 2023
+Si está con la piel seca, es un cuadro anticolinérgico. Si está sudado, es simpático. ~ Seco: anticolinérgico · Sudado: adrenérgico
+Si estuvo con insecticidas y transpira mucho, el antídoto es la atropina. ~ Organofosforado: atropina ~ Conarem 2023
 Se da hasta que se secan los bronquios, no hasta la pupila. ~ Meta: secar bronquios
 == Sacar o no sacar | ["scale",[["ok","Carbón","primera hora, 1 g/kg"],["bad","No","cáusticos, hidrocarburos, hierro, dormido"],["bad","Nunca","hacer vomitar"]]]
-Carbón en la primera hora. ~ Carbón activado: <1 h
+El carbón activado sirve sobre todo en la primera hora. ~ Carbón activado: <1 h
 El examen: con el intestino quieto y más de unas horas, no corresponde. ~ Hipoperistaltismo ~ Conarem 2024
 == Antídotos | ["cards",[["Paracetamol","N-acetilcisteína"],["Opiáceo","naloxona"],["Hierro","deferoxamina"],["Betabloqueante","glucagón"]]]
-Paracetamol: medí a las cuatro horas. ~ Paracetamol: nivel a las 4 h
+En la intoxicación por paracetamol, el nivel en sangre se mide a las cuatro horas. ~ Paracetamol: nivel a las 4 h
 Las primeras veinticuatro horas puede verse bien. ~ 1.er día: engaña
 == Caso | ["caso",["🔋","Niño de 2 años. Babea, no quiere comer hace 3 horas. Placa: moneda en el esófago, con doble borde.","¿Esperás que pase?"]]
 Doble borde no es una moneda: es una pila. ~ Doble halo: pila de botón
-En dos horas perfora. ~ Quema en 2 h
+Una pila en el esófago puede perforarlo en dos horas. ~ Quema en 2 h
 Miel en el camino, si es mayor de un año, y endoscopía ya. ~ Miel + endoscopía <2 h
 Si perfora la aorta, sangra días después. ~ Riesgo: fístula aortoesofágica
 
@@ -92,25 +92,25 @@ Si perfora la aorta, sangra días después. ~ Riesgo: fístula aortoesofágica
 El trauma es la primera causa de muerte en los niños mayores de un año. Se lo atiende con el mismo orden que al adulto, pero su cuerpo es distinto: la cabeza pesa más, y los huesos se doblan antes de romperse. ~ Trauma: ¿la historia coincide con la lesión?
 Y siempre hay que preguntarse si lo que cuentan explica la lesión. Vemos qué señales obligan a pensar en maltrato.
 == Trauma | ["scale",[["ok","La mayoría","cerrado; cabeza"],["bad","Shock","taquicardia; la presión cae al final"],["ok","Sin vena","tibia: 1–2 cm debajo de la tuberosidad"]]]
-Intraósea en la tibia. ~ Intraósea ~ Conarem Sub 2023
-Veinte por kilo, y después sangre. ~ 20 ml/kg → sangre 10 ml/kg
+Si no hay vena, se pone una aguja en la tibia, que es la vía intraósea. ~ Intraósea ~ Conarem Sub 2023
+Se le dan veinte mililitros por kilo de suero, y si sigue mal, sangre. ~ 20 ml/kg → sangre 10 ml/kg
 Tomografía normal no descarta la médula: en el niño puede lastimarse sin fractura. ~ SCIWORA: RM
 == Cabeza | ["bars",[["Leve",95,"14–15"],["Moderado",70,"9–13"],["Grave",40,"≤8"]]]
-Ocho o menos: grave, e intubar. ~ Glasgow ≤8: severo ~ Conarem 2024
+Con un Glasgow de ocho o menos, el trauma es grave y hay que intubarlo. ~ Glasgow ≤8: severo ~ Conarem 2024
 Dolor abre dos, sonidos dos, retira cuatro: ocho. ~ 2 + 2 + 4 = 8 ~ Conarem Sub 2023
 El edema es máximo a los dos o tres días. ~ PIC máxima: 48–72 h ~ Conarem 2020
-Suero salino, nunca hipotónico. ~ Evitar hipotónicos ~ Conarem Sub 2024
-Presión de perfusión: cincuenta. ~ PPC: ≈50 mmHg ~ Conarem 2019
+Se usa suero salino, y nunca uno hipotónico, porque hincha el cerebro. ~ Evitar hipotónicos ~ Conarem Sub 2024
+La presión de perfusión del cerebro tiene que estar cerca de cincuenta. ~ PPC: ≈50 mmHg ~ Conarem 2019
 == Maltrato | ["cards",[["🩹","Moretón en bebé que no gatea"],["🦴","Costillas de atrás"],["👁️","Sangre en la retina"],["🗣️","El cuento cambia"]]]
 El que no se para no se golpea. ~ <4–6 meses con hematoma: estudiar
-El abandono es lo más común. ~ Más frecuente: negligencia
+La forma de maltrato más común es el abandono. ~ Más frecuente: negligencia
 Uno de cada cuatro niños lo sufre. ~ OMS: 23 % maltrato físico ~ Conarem Sub 2026
 Es obligación avisar, con la sospecha alcanza. ~ Notificación obligatoria ante sospecha
 == Caso | ["caso",["👶","Bebé de 3 meses. «Se cayó del sofá». Vómitos, somnoliento, moretón en la oreja, fontanela tensa.","¿Alcanza con una placa?"]]
 Moretón en la oreja, y una historia que no cierra. ~ Regla TEN-4: torso, oreja, cuello
 Tomografía, fondo de ojo y radiografías de todo el esqueleto. ~ TC + fondo de ojo + serie ósea
-Se interna, para protegerlo y tratarlo. ~ Internar + notificar
-Y mirá a los hermanos. ~ Evaluar hermanos
+Se lo interna, para protegerlo y para tratarle las lesiones. ~ Internar + notificar
+Y también hay que revisar a los hermanos. ~ Evaluar hermanos
 
 # 🔥 | Quemaduras y apéndice
 == De qué hablamos | ["steps", ["Cuánto", "Líquido", "Sospechá maltrato", "Apéndice", "Un caso para pensar"]]
@@ -120,17 +120,17 @@ Después vemos la apendicitis, que en los más chiquitos es difícil de reconoce
 Esta regla es de adultos. En el niño, desde los catorce años. ~ Regla de los nueve: ≥14 años ~ Conarem 2023
 El niño tiene la cabeza más grande y las piernas más cortas. ~ Lund-Browder: niños
 Quemadura chica: la palma del niño con los dedos es uno por ciento. ~ Palma: 1 % ~ Conarem Sub 2024
-Lo colorado no se cuenta. ~ 1.er grado: no se suma
+Las zonas que solo están coloradas no se cuentan. ~ 1.er grado: no se suma
 == Líquido | ["steps",["Más de 10–15 %","4 ml × kg × %","Mitad en 8 horas","Desde que se quemó","Orina 1 ml/kg/h","+ mantenimiento"]]
 Desde que se quemó, no desde que llegó. ~ Contar desde la quemadura
-Cuatro por kilo por porcentaje. ~ Parkland ~ Conarem 2021
+La cuenta es cuatro mililitros, por kilo, por porcentaje de piel quemada. ~ Parkland ~ Conarem 2021
 Más de quince por ciento: vía central lo antes posible, si empezaste con intraósea. ~ IO → vía central ~ Conarem Sub 2026
 == Sospechá maltrato | ["scale",[["bad","Guante o calcetín","lo metieron"],["bad","Nalgas","agua caliente"],["ok","Cara y pecho","se tiró la olla"]]]
 La cara no es lo típico del maltrato. ~ Cara: no sugiere maltrato ~ Conarem 2021
-Bordes netos y sin salpicaduras: sí. ~ Simétricas, borde neto: maltrato
+Si la quemadura tiene los bordes netos y no hay salpicaduras, sospechá maltrato. ~ Simétricas, borde neto: maltrato
 == Apéndice | ["cards",[["⏰","48–72 h: se rompe"],["🔍","Ecografía"],["👶","<5 años: llegan rotas"]]]
 Se perfora entre las cuarenta y ocho y setenta y dos horas. ~ Perforación: 48–72 h ~ Conarem Sub 2023
-Ecografía en buenas manos. ~ Ecografía ~ Conarem 2022
+El estudio de elección es la ecografía, si la hace alguien con experiencia. ~ Ecografía ~ Conarem 2022
 == Caso | ["caso",["🚒","Niña de 6 años, 20 kg, incendio en casa. Quemada 25 %, voz ronca, hollín en la nariz. Satura 99 %.","¿Tranquilo con la saturación?"]]
 No: el oxímetro confunde el monóxido con oxígeno. ~ CO: SatO₂ falsamente normal
 Oxígeno al cien por ciento, y pedí carboxihemoglobina. ~ O₂ 100 % + COHb
@@ -143,27 +143,27 @@ Lactato muy alto: pensá en cianuro. Hidroxocobalamina. ~ Lactato >8–10: hidro
 El desarrollo es lo que el niño va aprendiendo a hacer. Hay edades esperadas para cada cosa, con un margen, y pasado ese margen hay que estudiarlo. ~ Desarrollo: qué hace a cada edad y qué alarma
 Vemos los hitos que más preguntan, las señales de alarma, y dos diagnósticos frecuentes: el autismo y el déficit de atención.
 == Los hitos | ["time",[["2 meses","sonríe"],["4","sostiene la cabeza"],["6–7","se sienta, gira"],["9","pinza, gatea, extraña"],["12","camina, papá mamá"],["24","2–3 palabras, corre"]]]
-Siete meses: gira. ~ 7 meses: gira ~ Conarem 2025
+A los siete meses, el bebé se da vuelta solo. ~ 7 meses: gira ~ Conarem 2025
 Miedo a extraños: seis a ocho meses. ~ Extraños: 6–8 meses ~ Conarem 2026
-Doce: obedece sin gestos. ~ Orden sin gestos: 12 meses ~ Conarem 2024
+A los doce meses obedece una orden sencilla, sin que le hagas gestos. ~ Orden sin gestos: 12 meses ~ Conarem 2024
 Dos años: sube escaleras de a uno, garabatea y ayuda a desvestirse. ~ 24 meses ~ Conarem 2023 y 2024
-Entiende antes de lo que habla. ~ Receptivo antes que expresivo ~ Conarem 2021
+El niño entiende muchas palabras antes de poder decirlas. ~ Receptivo antes que expresivo ~ Conarem 2021
 == Banderas rojas | ["scale",[["bad","2 meses","no sonríe ni fija la mirada"],["bad","6–9","no se sienta"],["bad","12","no señala, no balbucea"],["bad","18","no camina"],["bad","A cualquier edad","PIERDE lo que tenía"]]]
 Perder lo que ya hacía es siempre grave. ~ Regresión: siempre estudiar
-No habla: primero, el oído. ~ Retraso del lenguaje: audiometría
+Si un niño no habla, lo primero es comprobar que escuche bien. ~ Retraso del lenguaje: audiometría
 Corregí por prematurez hasta los dos años. ~ Edad corregida hasta los 2 años
 == Autismo | ["cards",[["👀","No mira, no señala"],["🔁","Repite, se fija"],["🗣️","Lenguaje distinto"],["🕐","18 y 24 meses: tamizar"]]]
-Lo social es lo central. ~ Interacción social ~ Conarem 2021
-El lenguaje tiene un desarrollo distinto. ~ Lenguaje anómalo ~ Conarem 2023
-No es culpa de las vacunas. ~ Sin relación con vacunas
-Melatonina ayuda a dormirse antes. ~ Melatonina: ↓ latencia ~ Conarem Sub 2026
+Lo principal en el autismo es la dificultad para relacionarse con los demás. ~ Interacción social ~ Conarem 2021
+El lenguaje también se desarrolla de una manera distinta. ~ Lenguaje anómalo ~ Conarem 2023
+Las vacunas no causan autismo, y eso está demostrado. ~ Sin relación con vacunas
+La melatonina puede ayudarlo a dormirse antes. ~ Melatonina: ↓ latencia ~ Conarem Sub 2026
 == Déficit de atención | ["scale",[["warn","Antes de los 12 años",""],["warn","En dos lugares","casa y escuela"],["ok","Metilfenidato","+ conducta"]]]
 Se distrae, olvida y no para, en casa y en la escuela. ~ TDAH ~ Conarem Sub 2025
-Metilfenidato. ~ Metilfenidato ~ Conarem Sub 2023
-Controlá peso, talla y presión. ~ Vigilar peso, talla, PA
+El remedio más usado para el déficit de atención es el metilfenidato. ~ Metilfenidato ~ Conarem Sub 2023
+Mientras lo toma, hay que controlarle el peso, la talla y la presión. ~ Vigilar peso, talla, PA
 == Caso | ["caso",["🧸","Niño de 20 meses. No señala, no responde a su nombre, alinea autos. A los 14 meses decía 6 palabras, ahora ninguna.","¿Esperás a los 3 años?"]]
-Perdió palabras y no comparte. ~ Regresión + falta de atención conjunta
-Audiometría, y derivar ya. ~ Audiometría + derivar
+Perdió palabras que ya decía, y no comparte lo que le interesa. Eso es una alarma. ~ Regresión + falta de atención conjunta
+Se le pide una audiometría, y se lo deriva ahora, sin esperar. ~ Audiometría + derivar
 La estimulación empieza sin esperar el diagnóstico. ~ Intervención temprana inmediata
 
 # 💛 | Salud mental
@@ -192,13 +192,13 @@ Es el esquema regular de Paraguay, dos mil veintiséis. ~ PAI Paraguay 2026
 A los doce: triple viral, amarilla y neumococo. ~ 12 meses: SPR, AA, PCV13 ~ Conarem 2020
 B C G cuida de las formas graves. ~ BCG: miliar y meníngea ~ FCM-UNA 2026 y Conarem Sub 2023
 == Después | ["time",[["15 meses","varicela, hepatitis A, influenza"],["18 meses","hexavalente, SPR 2, influenza"],["4 años","IPV, DPT"],["5 años","varicela 2"],["9–14 años","VPH única, Tdpa"]]]
-Quince meses: hepatitis A y varicela. ~ 15 meses ~ Conarem 2024 y 2025
-Hexavalente: dos, cuatro, seis y dieciocho. ~ Hexavalente: 4 dosis ~ Conarem Sub 2024
+A los quince meses se ponen las vacunas de la hepatitis A y de la varicela. ~ 15 meses ~ Conarem 2024 y 2025
+La hexavalente se da a los dos, cuatro, seis y dieciocho meses. ~ Hexavalente: 4 dosis ~ Conarem Sub 2024
 De nueve a catorce: papiloma y Tdpa. ~ VPH + Tdpa ~ Conarem Sub 2024
 Papiloma, desde dos mil veinticuatro, una sola dosis. ~ VPH: dosis única desde 2024
 Las preguntas viejas hablan de dos o tres dosis. Quedate con el esquema de hoy. ~ 📝 Nota: preguntas previas a 2024 usan 2–3 dosis
 == Atrasado | ["steps",["No se empieza de nuevo","Dar todo lo que falta hoy","4 semanas entre dosis","Vivas: el mismo día o 4 semanas"]]
-Seguí desde donde quedó. ~ Continuar el esquema ~ Conarem 2023
+El esquema atrasado se continúa desde donde quedó, no se reinicia. ~ Continuar el esquema ~ Conarem 2023
 Tres años sin triple viral: dos dosis, con cuatro semanas. ~ SPR: 2 dosis, ≥4 semanas ~ Conarem Sub 2024
 Rotavirus tiene límite: nunca después de los ocho meses. ~ Rotavirus: hasta los 8 meses ~ Conarem 2018
 Y no antes de las seis semanas. ~ 1.ª dosis: ≥6 semanas ~ FCM-UNA 2023
@@ -206,32 +206,32 @@ Y no antes de las seis semanas. ~ 1.ª dosis: ≥6 semanas ~ FCM-UNA 2023
 Un resfrío no es motivo para no vacunar. ~ Resfrío leve: no contraindica
 Hoy: hexavalente dos, neumococo, triple viral, amarilla e influenza. ~ Aplicar todo lo faltante
 Rotavirus ya no: se pasó la edad. ~ Rotavirus: ya no
-Y la próxima, en cuatro semanas. ~ Próxima: ≥4 semanas
+Y la próxima dosis va por lo menos cuatro semanas después. ~ Próxima: ≥4 semanas
 
 # 🛡️ | Vacunas: quién no y por qué
 == De qué hablamos | ["steps", ["Vivas o no", "Quién no recibe vivas", "Situaciones", "Herida y tétanos", "Un caso para pensar"]]
 Hay vacunas hechas con el germen vivo pero debilitado, y otras con el germen muerto o con un pedacito. Las vivas pueden causar la enfermedad en alguien sin defensas. ~ Contraindicaciones: verdaderas y falsas
 De ahí salen casi todas las contraindicaciones. Vemos cuáles son verdaderas, cuáles son mitos, y qué se hace con una herida y el tétanos.
 == Vivas o no | ["scale",[["bad","Vivas","SPR, varicela, amarilla, rotavirus, BCG"],["ok","No vivas","hepatitis A y B, VPH, IPV, tétanos, gripe"]]]
-Sarampión, paperas, rubéola y varicela: vivas. ~ Vivas atenuadas ~ Conarem Sub 2026
-Papiloma no tiene virus vivo. ~ VPH: no viva ~ Conarem 2025
-Los adyuvantes son sales de aluminio. ~ Adyuvante: aluminio ~ Conarem 2021
+Las vacunas de sarampión, paperas, rubéola y varicela tienen virus vivos. ~ Vivas atenuadas ~ Conarem Sub 2026
+La vacuna del papiloma no tiene virus vivo. ~ VPH: no viva ~ Conarem 2025
+Los adyuvantes, que refuerzan la respuesta de la vacuna, son sales de aluminio. ~ Adyuvante: aluminio ~ Conarem 2021
 == Quién no recibe vivas | ["cards",[["🤰","Embarazo"],["🛡️","Inmunodeficiencia grave"],["💊","Prednisona ≥2 mg/kg 14 días"],["💉","Inmunoglobulina reciente"]]]
 V I H sin síntomas y con buenas defensas: sí recibe la triple viral. ~ VIH asintomático: SPR sí ~ Conarem 2019
 Polio oral, no en V I H. ~ OPV: no en VIH ~ FCM-UNA 2022
 Una mancha en la piel no contraindica. ~ Rash: no contraindica ~ Conarem 2022
 Después de inmunoglobulina de varicela, cinco meses. ~ VariZIG: esperar 5 meses ~ Conarem Sub 2023
 Amarilla: nunca en menores de seis meses. ~ Fiebre amarilla: no <6 meses ~ Conarem 2023
-Déficit de complemento: todas. ~ Complemento: todas ~ Conarem Sub 2023
+El que tiene un déficit de complemento puede recibir todas las vacunas. ~ Complemento: todas ~ Conarem Sub 2023
 == Situaciones | ["scale",[["ok","Sin bazo, drepanocítico","Hib aunque sea grande"],["ok","Nefrótico","conjugada, y a las 8 semanas polisacárida"],["ok","Embarazada","Tdpa, influenza"],["ok","Capullo","vacunar a los que lo rodean"]]]
 Hib en mayores de cinco: sin bazo, V I H o leucemia. ~ Hib >5 años ~ Conarem 2019
 Neumococo: primero conjugada, y ocho semanas después polisacárida. ~ PCV → 8 sem → PPSV23 ~ Conarem 2018
-Efecto capullo: influenza a la familia. ~ Capullo: influenza ~ Conarem 2025 y Sub 2023
+El efecto capullo es vacunar a la familia contra la influenza, para proteger al bebé. ~ Capullo: influenza ~ Conarem 2025 y Sub 2023
 Nirsevimab no es vacuna: son anticuerpos hechos. ~ Pasiva artificial: nirsevimab ~ Conarem Sub 2026
 == Herida y tétanos | ["scale",[["ok","Limpia","vacuna si pasaron 10 años"],["bad","Sucia","vacuna si pasaron 5; inmunoglobulina si no completó 3"]]]
-Sucia y mal vacunado: las dos. ~ Tdpa + inmunoglobulina ~ Conarem Sub 2025
+Si la herida está sucia y no está bien vacunado, recibe la vacuna y también la inmunoglobulina. ~ Tdpa + inmunoglobulina ~ Conarem Sub 2025
 == Caso | ["caso",["😮","Cinco minutos después de vacunarlo, niño de 4 años con ronchas, tose, se marea, presión baja.","¿Antihistamínico?"]]
-Piel, pulmón y presión: anafilaxia. ~ Anafilaxia
+Tiene ronchas, le cuesta respirar y le bajó la presión: es una anafilaxia. ~ Anafilaxia
 Adrenalina en el muslo, cero coma cero uno por kilo. ~ Adrenalina IM 0,01 mg/kg en el muslo
 Acostado, líquido y oxígeno. Repetir a los cinco minutos. ~ Repetir c/5–15 min
 Por eso se espera un rato en el vacunatorio. ~ Observar 15–30 min

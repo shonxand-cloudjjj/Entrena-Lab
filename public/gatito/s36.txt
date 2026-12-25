@@ -4,8 +4,8 @@
 ¡Hola! Llegaste a la última. Hoy toca Cirugía: pared abdominal, hernias y tiroides.
 Vamos con lo que más toman. ~ Cirugía: pared, hernias, tiroides
 == Hernias | ["scale",[["ok","Directa","por dentro de los vasos epigástricos"],["ok","Indirecta","por fuera: la más común"],["bad","Femoral","debajo del ligamento: se estrangula"]]]
-Directa: adentro de los epigástricos. ~ Directa: medial a los epigástricos ~ Conarem 2021
-Femoral sin malla: McVay. ~ McVay ~ Conarem 2023
+La hernia directa sale por adentro de los vasos epigástricos. ~ Directa: medial a los epigástricos ~ Conarem 2021
+La hernia femoral, si no se puede poner malla, se repara con la técnica de McVay. ~ McVay ~ Conarem 2023
 Sin malla si está contaminado o estrangulado. ~ Malla: no si hay contaminación ~ Conarem 2022
 == Después | ["cards",[["💧","No puede orinar"],["🦠","Infección → eventración"]]]
 Lo más común tras la laparoscopia es que no orine. ~ Retención urinaria ~ Conarem 2019 y Sub 2025
@@ -20,12 +20,12 @@ Ese fue el resumen. Elegí una clase y la vemos despacio.
 Una hernia es la salida de un órgano o de grasa por un punto débil de la pared del abdomen. Ese punto puede ser natural, como el ombligo, o quedar después de una operación, y entonces se llama eventración. ~ Hernia: algo sale por un punto débil
 Vemos por qué aparece, cuáles son las hernias con nombre propio, y qué se hace si una herida se abre y salen las tripas.
 == Eventración | ["scale",[["bad","Infección de la herida","la principal"],["warn","Obesidad, tabaco, tos",""],["ok","Cierre","puntos chicos, 4 a 1"]]]
-Infección. ~ Infección de sitio quirúrgico ~ Conarem 2023
+Lo que más favorece una eventración es que se haya infectado la herida. ~ Infección de sitio quirúrgico ~ Conarem 2023
 Muchas veces no se encuentra una causa única. ~ Causa: difícil de precisar ~ Conarem 2024
 Hilo cuatro veces más largo que la herida. ~ Relación hilo/herida ≥4:1
 Bajar de peso y dejar de fumar antes de arreglarla. ~ Optimizar antes
 == Otras hernias | ["scale",[["ok","Umbilical del niño","se cierra sola hasta los 4–5 años"],["bad","Umbilical del cirrótico","controlar la ascitis; no esperar que se rompa"],["bad","Richter","solo un borde: sin obstrucción"],["warn","Spiegel","al costado del recto: engaña"]]]
-Umbilical: puede estar desde que nace. ~ Umbilical ~ Conarem 2024
+La hernia umbilical puede estar desde el nacimiento. ~ Umbilical ~ Conarem 2024
 Richter: se gangrena sin tapar el intestino. ~ Richter: estrangula sin obstruir
 == Bultos y evisceración | ["scale",[["warn","Desmoide","después del embarazo; vuelve; Gardner"],["bad","Se abre la herida","día 5–8, líquido rosado"],["ok","Hematoma del recto","anticoagulada que tose"]]]
 Desmoide: nace en la aponeurosis de adelante. ~ Desmoide ~ Conarem 2022
@@ -35,9 +35,9 @@ Quiste del mesenterio: se mueve hacia los lados. ~ Tillaux ~ Conarem 2023
 Riñones tapados por una fibrosis atrás: corticoide y stent. ~ Fibrosis retroperitoneal: IgG4
 == Caso | ["caso",["😷","Mujer de 74 años con warfarina, bronquitis. Dolor súbito y masa abajo a la izquierda. Le duele MÁS al tensar la panza. Hb bajó 3.","¿Diverticulitis?"]]
 Duele más al tensar: está en la pared, no adentro. ~ Carnett +: pared
-Hematoma del recto. ~ Hematoma de la vaina de los rectos
-Tomografía, revertir la warfarina, y analgesia. ~ TC + revertir anticoagulación
-Si sigue sangrando, embolizar la epigástrica. ~ Persiste: embolización
+Tiene un hematoma dentro del músculo recto del abdomen. ~ Hematoma de la vaina de los rectos
+Se le hace una tomografía, se revierte la warfarina, y se le calma el dolor. ~ TC + revertir anticoagulación
+Si sigue sangrando, se tapa la arteria epigástrica por cateterismo. ~ Persiste: embolización
 
 # 🩲 | Hernia inguinal: el mapa
 == De qué hablamos | ["steps", ["Dónde salen", "Nyhus", "¿Y si no entra?", "Un caso para pensar"]]
@@ -58,7 +58,7 @@ Hombre con pocas molestias: puede esperar. La femoral, nunca. ~ Femoral: siempre
 == Caso | ["caso",["👵","Mujer de 80 años, delgada. Vómitos y panza hinchada hace 2 días. Nadie le miró la ingle: bultito de 2 cm debajo del ligamento.","¿Es un ganglio?"]]
 Obstrucción más bultito en la ingle: hernia femoral. ~ Femoral encarcelada
 Por eso toda obstrucción se examina con las ingles al aire. ~ Obstrucción: examinar ingles
-Cirugía hoy, mirar el intestino. ~ Cirugía urgente ± resección
+Hay que operarla hoy, y revisar si el intestino está vivo. ~ Cirugía urgente ± resección
 Sin malla si hay que cortar: McVay. ~ Contaminada: McVay ~ Conarem 2023
 
 # 🔧 | Hernia inguinal: el arreglo
@@ -66,7 +66,7 @@ Sin malla si hay que cortar: McVay. ~ Contaminada: McVay ~ Conarem 2023
 Ya sabemos por dónde sale la hernia. Ahora vemos cómo se repara. La idea es reforzar la pared, y hoy casi siempre se usa una malla, porque la hernia vuelve menos. ~ Reparar: cerrar el agujero, casi siempre con malla
 Vemos las técnicas que preguntan, abiertas y por laparoscopia, y las complicaciones, sobre todo el dolor que queda por un nervio atrapado.
 == Con o sin malla | ["scale",[["ok","Lichtenstein","malla, sin tensión: la de siempre"],["ok","Shouldice","sin malla, 4 capas: la mejor sin malla"],["warn","Bassini","músculos al ligamento"],["warn","McVay","al ligamento de Cooper: femoral"]]]
-Shouldice es abierta. ~ Shouldice: abierta ~ FCM-UNA 2025
+La técnica de Shouldice se hace por cirugía abierta. ~ Shouldice: abierta ~ FCM-UNA 2025
 Bassini cose oblicuo interno, transverso y fascia. ~ Bassini ~ Conarem 2019
 Los une al ligamento inguinal. El de Cooper es el McVay. ~ 📝 Nota: Conarem 2021 marca Cooper; Bassini va al ligamento inguinal
 Malla no, con pus o intestino muerto. ~ Contaminación: sin malla ~ Conarem 2022
@@ -75,14 +75,14 @@ La que entra tiene más riesgo adentro. ~ TAPP: lesión intraabdominal ~ Conarem
 Triángulo del peligro: entre el deferente y los vasos. Ahí están los ilíacos. ~ Peligro: deferente – vasos espermáticos ~ Conarem 2026
 Triángulo del dolor, al lado: nervios. Sin grapas. ~ Dolor: lateral; no grapar
 == Problemas | ["cards",[["💧","No orina"],["⚡","Dolor >3 meses: 10 %"],["🥚","Testículo sin sangre"],["🔁","Vuelve"]]]
-No orina: por la anestesia general. ~ Retención urinaria ~ Conarem 2019 y Sub 2025
+Algunos no pueden orinar después de la operación, por efecto de la anestesia general. ~ Retención urinaria ~ Conarem 2019 y Sub 2025
 Dolor que quema en la ingle: nervio ilioinguinal. ~ Inguinodinia: ilioinguinal
 == Riesgo antes de operar | ["bars",[["ASA 1",20,"sano"],["ASA 2",40,"leve"],["ASA 3",65,"grave, limita"],["ASA 4",85,"amenaza la vida"],["ASA 5",100,"moribundo"]]]
-Enfermedad seria que lo limita: tres. ~ ASA 3 ~ Conarem 2021 y 2025
+Un paciente con una enfermedad seria que lo limita es un ASA tres. ~ ASA 3 ~ Conarem 2021 y 2025
 Relajante de más de una hora: pancuronio. ~ Pancuronio: larga duración ~ Conarem 2025
 == Caso | ["caso",["🥚","Hombre de 30 años, día 3 de Lichtenstein. Testículo hinchado, duro y muy doloroso. Doppler con flujo bajo.","¿Es la hinchazón normal?"]]
 El edema de la bolsa es común, pero el testículo duro no. ~ Orquitis isquémica
-Las venitas del cordón se trombosaron. ~ Trombosis del plexo pampiniforme
+Se le trombosaron las venas chiquitas que rodean al cordón. ~ Trombosis del plexo pampiniforme
 Analgésico, hielo y elevar. Puede achicarse con los meses. ~ Conservador; riesgo de atrofia
 Si no hay nada de flujo, volver a mirar. ~ Sin flujo: explorar
 
@@ -91,22 +91,22 @@ Si no hay nada de flujo, volver a mirar. ~ Sin flujo: explorar
 La tiroides está en el cuello, delante de la tráquea, y tiene muy cerca dos cosas que no se pueden lastimar: los nervios que mueven las cuerdas vocales, y las paratiroides, que controlan el calcio. ~ Tiroides: anatomía que evita desastres
 Vemos de dónde viene la glándula, por dónde pasan esos nervios, y cuándo se opera un Graves o un bocio.
 == Origen | ["cards",[["👅","Nace en la lengua"],["⬇️","Baja por el medio"],["🔵","Quiste tirogloso: sube al sacar la lengua"],["✂️","Sistrunk"]]]
-Línea media. ~ Tirogloso: línea media ~ FCM-UNA 2021
+El quiste tirogloso está en la línea media del cuello. ~ Tirogloso: línea media ~ FCM-UNA 2021
 Se saca con el centro del hioides. ~ Sistrunk: con hioides
 Antes, ecografía: a veces es la única tiroides que tiene. ~ Verificar tiroides normal
-Al costado del cuello es branquial. ~ Lateral: quiste branquial
+Si el quiste está al costado del cuello, es branquial. ~ Lateral: quiste branquial
 == Nervios y paratiroides | ["scale",[["bad","Recurrente","ronco; los dos: se ahoga"],["warn","Laríngeo superior","pierde los agudos"],["warn","Paratiroides","arriba: detrás del nervio"]]]
-Paratiroides superiores: dorsales al recurrente. ~ Superiores: dorsales al NLR ~ Conarem 2020
+Las paratiroides superiores están por detrás del nervio recurrente. ~ Superiores: dorsales al NLR ~ Conarem 2020
 Uno lastimado: ronco. Los dos: no respira. ~ Bilateral: obstrucción, traqueostomía
 == Graves y bocio | ["scale",[["ok","Preparar","metimazol + yodo 10 días"],["ok","Volvió tras operar","yodo radiactivo"],["warn","Crece igual con T4","aguja y cirugía"],["bad","Aprieta","cirugía"]]]
-Volvió después de operar: yodo radiactivo. ~ Recidiva: I-131 ~ Conarem 2023
+Si el hipertiroidismo vuelve después de operar, se usa yodo radiactivo. ~ Recidiva: I-131 ~ Conarem 2023
 Crece aunque tome hormona: punción, y tiroidectomía. ~ PAAF + tiroidectomía ~ Conarem 2022
-Tiroiditis subaguda capta poquito. ~ Subaguda: ↓ captación ~ Conarem 2020
-Se trata solo el síntoma. ~ Sintomático ~ FCM-UNA 2021
+En la tiroiditis subaguda, la gammagrafía muestra que la glándula capta muy poco yodo. ~ Subaguda: ↓ captación ~ Conarem 2020
+En ese caso solo se tratan los síntomas, porque se cura sola. ~ Sintomático ~ FCM-UNA 2021
 == Caso | ["caso",["🎈","Seis horas después de una tiroidectomía. El cuello se hincha, voz ronca, no puede respirar acostada, estridor.","¿Llamás al ecografista?"]]
 Está sangrando adentro, y le aprieta la vía aérea. ~ Hematoma cervical asfíctico
 Abrí los puntos ahí mismo, en la cama. Todos los planos. ~ Abrir la herida en la cama
-Después intubar, y quirófano. ~ Intubar → quirófano
+Después hay que intubarla, y llevarla al quirófano. ~ Intubar → quirófano
 Cada minuto sin abrir hace más difícil intubar. ~ No demorar por estudios
 
 # 🎗️ | Cáncer de tiroides: operar
@@ -116,18 +116,18 @@ La mayoría son cánceres con muy buen pronóstico, y la discusión es si sacar 
 == La aguja | ["scale",[["ok","Bethesda II","control"],["warn","III–IV","genes o lobectomía"],["bad","V–VI","operar"]]]
 Folicular en la aguja: no distingue bueno de malo. ~ Bethesda IV: folicular
 En el examen le dan hasta cincuenta por ciento de malignidad, y cirugía. ~ Folicular: valorar cirugía ~ Conarem 2020
-Hoy se calcula cerca de treinta. ~ 📝 Nota: Bethesda 2023, IV ≈30 %
+Según los datos más nuevos, el riesgo está cerca del treinta por ciento. ~ 📝 Nota: Bethesda 2023, IV ≈30 %
 == Cuánto sacar | ["scale",[["ok","<1 cm","mirar o lobectomía"],["ok","1–4 cm","lobectomía o total"],["bad",">4 cm, ganglios, sale","total + yodo"]]]
 En el examen: tiroidectomía total, con pocas complicaciones. ~ Tiroidectomía total ~ Conarem 2023
 Más de cuatro centímetros: se puede dar yodo radiactivo. ~ >4 cm: I-131 ~ Conarem 2022
 Después, ecografía a los seis y doce meses, y cada año. ~ Eco: 6 y 12 meses, luego anual ~ Conarem 2025
-Tiroglobulina, si ya no tiene tiroides. ~ Seguimiento: tiroglobulina
+Si ya no tiene tiroides, se la controla midiendo la tiroglobulina. ~ Seguimiento: tiroglobulina
 == Los malos | ["scale",[["bad","Medular","calcitonina; no capta yodo; total + ganglios"],["bad","Anaplásico","anciano, semanas, BRAF y p53"]]]
-Medular: M E N dos. ~ Medular: MEN 2 ~ Conarem 2018
-Antes de operar, metanefrinas. ~ Descartar feocromocitoma
+El cáncer medular se asocia al síndrome M E N dos. ~ Medular: MEN 2 ~ Conarem 2018
+Por eso, antes de operar hay que medir metanefrinas, para descartar un feocromocitoma. ~ Descartar feocromocitoma
 Anaplásico: B R A F y p cincuenta y tres. ~ Anaplásico: BRAF, p53 ~ FCM-UNA 2022
 == Caso | ["caso",["🪨","Mujer de 76 años con bocio viejo. En 4 semanas creció como piedra, ronca, no traga, estridor.","¿Tiroidectomía?"]]
-Semanas, piedra y ronca: anaplásico. ~ Anaplásico
+Creció en semanas, es duro como piedra y está ronca: es un cáncer anaplásico. ~ Anaplásico
 Biopsia con aguja gruesa: puede ser un linfoma, y ése se cura con quimio. ~ Descartar linfoma: aguja gruesa
 Asegurar la vía aérea, y buscar B R A F. ~ BRAF V600E: dabrafenib + trametinib
 Y hablar temprano con ella de qué quiere. ~ Paliativos desde el inicio
@@ -139,7 +139,7 @@ Si reconocés esos patrones, vas a poder contestar aunque no te acuerdes del dat
 == Lo que se repite siempre | ["cards",[["🩸","Inestable: primero estabilizar"],["🤰","Mujer fértil: test de embarazo"],["🍬","Confuso: glucemia"],["🩹","Obstruido: mirar ingles"]]]
 Si está inestable, la respuesta casi nunca es «pedir una tomografía». ~ Inestable: tratar antes de estudiar
 Mirá bien si pregunta el primer paso, el mejor estudio o el tratamiento definitivo. ~ Leer qué pide: inicial, mejor o definitivo
-Subrayá la palabra «excepto». ~ Cuidado con «excepto» y «no»
+Cuando leas la pregunta, subrayá la palabra «excepto», porque cambia todo. ~ Cuidado con «excepto» y «no»
 == Cómo repasar | ["steps",["Un resumen","Preguntas de esa semana","Mirar las falladas","Volver a los 3 días","Volver a la semana"]]
 Fallar y mirar por qué enseña más que releer. ~ Recuperar > releer
 Poquito todos los días gana a mucho un solo día. ~ Repaso espaciado
@@ -147,5 +147,5 @@ Y dormí: lo que estudiás se guarda mientras dormís. ~ Dormir consolida la mem
 == Caso | ["caso",["😮‍💨","Doc que estudió 36 semanas. Faltan días para el examen, está cansado y siente que no sabe nada.","¿Qué le indicás?"]]
 Es normal: cuanto más sabés, más ves lo que falta. ~ Sentirlo no es no saber
 Repasar lo que ya viste, no empezar temas nuevos. ~ Última semana: solo repaso
-Comer, dormir y descansar un rato. ~ Descanso: parte del plan
+Y no te olvides de comer, dormir y descansar un rato. ~ Descanso: parte del plan
 Con esto cerramos la semana treinta y seis, y todo el cursillo. ¡Lo hiciste, doc! Estoy orgulloso de vos.

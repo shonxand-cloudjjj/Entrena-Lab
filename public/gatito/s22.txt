@@ -35,7 +35,7 @@ La sangre microscópica puede seguir uno o dos años, y está bien. ~ Microhemat
 A los dos días: I g A. A las dos semanas: estreptococo. ~ 1–2 días: IgA · 1–2 semanas: posestreptocócica
 Sordo y con el cristalino en cono: Alport. ~ Alport: hipoacusia, lenticono anterior
 == Caso | ["caso",["⚡","Niño de 7 años con orina oscura hace 3 días. Presión 160/105, cefalea, ve borroso, y convulsiona.","¿Epilepsia?"]]
-Es la presión: encefalopatía hipertensiva. ~ Encefalopatía hipertensiva: GN aguda ~ Conarem 2019 y 2024
+La causa es la presión tan alta: es una encefalopatía hipertensiva. ~ Encefalopatía hipertensiva: GN aguda ~ Conarem 2019 y 2024
 Labetalol o nicardipina en goteo. Bajar un cuarto en ocho horas, no de golpe. ~ Bajar ≤25 % en 8 h
 Y furosemida. La otra complicación es que se llene el corazón. ~ IC por hipervolemia ~ Conarem 2019
 
@@ -47,19 +47,19 @@ En la infancia casi siempre es de cambios mínimos, que responde a los corticoid
 Pierde proteína, baja la albúmina, se hincha y suben las grasas. ~ Proteinuria, hipoalbuminemia, edema, hiperlipidemia ~ Conarem Sub 2026
 Proteínas de más de cuarenta por metro cuadrado por hora, o índice mayor a dos. ~ >40 mg/m²/h o índice >2
 Entre dos y seis años, sin presión alta ni sangre: cambios mínimos. ~ 2–6 años: cambios mínimos ~ Conarem 2018
-El complemento está normal. ~ C3 y C4 normales ~ FCM-UNA 2021
+En la enfermedad de cambios mínimos, el complemento está normal. ~ C3 y C4 normales ~ FCM-UNA 2021
 == Prednisona | ["steps",["60 mg/m²/día, 4–6 semanas","40 mg/m² día por medio, 4–6 semanas","Bajar de a poco"]]
 No hace falta biopsia si es típico. ~ Típico: sin biopsia
-Tiene que responder en cuatro semanas. ~ Remisión: 4 semanas ~ Conarem 2021
-Recaída: tres cruces, tres días seguidos. ~ Recaída: ≥3+ por 3 días ~ Conarem Sub 2024
+Con la prednisona, el niño tiene que mejorar dentro de las cuatro semanas. ~ Remisión: 4 semanas ~ Conarem 2021
+Es una recaída si vuelve a tener tres cruces de proteína durante tres días seguidos. ~ Recaída: ≥3+ por 3 días ~ Conarem Sub 2024
 Si no responde, biopsia: suele ser focal y segmentaria. ~ Corticorresistente: biopsia, GEFS
 == Lo que mata | ["cards",[["🦠","Peritonitis: neumococo"],["🩸","Trombosis"],["💉","Neumococo e influenza sí"],["🚫","Vivas: con dosis alta no"]]]
-Pierde los anticuerpos por la orina. ~ Pierde IgG y factor B
+Lo peligroso es que pierde los anticuerpos por la orina, y queda sin defensas. ~ Pierde IgG y factor B
 Vacunas vivas recién con menos de uno por kilo por día. ~ Vivas: prednisona <1 mg/kg/día
 == Caso | ["caso",["🌡️","Niña de 4 años con nefrótico, muy hinchada. Fiebre, dolor abdominal, panza dura.","¿Apendicitis?"]]
 Nefrótico con ascitis y fiebre: peritonitis espontánea. ~ Peritonitis bacteriana espontánea
 Neumococo, el más común. Se punza el líquido. ~ S. pneumoniae
-Cefotaxima antes de tener el cultivo. ~ Ceftriaxona o cefotaxima
+Se empieza cefotaxima antes de tener el resultado del cultivo. ~ Ceftriaxona o cefotaxima
 
 # 🚱 | Falla renal y urémico hemolítico
 == De qué hablamos | ["steps", ["Aguda", "Urémico hemolítico", "Crónica", "Un caso para pensar"]]
@@ -71,15 +71,15 @@ Prerrenal todavía no tiene isquemia sostenida. Si se mantiene, ya es daño. ~ I
 Recién nacido varón que orina a gotitas: válvulas de uretra posterior. ~ Válvulas de uretra posterior
 == Urémico hemolítico | ["steps",["Carne mal cocida","Diarrea con sangre","5–10 días","Pálido, orina poco","Plaquetas bajas, glóbulos rotos"]]
 Anemia con glóbulos rotos, plaquetas bajas y riñón. ~ SHU: hemólisis + trombocitopenia + LRA
-Escherichia coli que fabrica toxina Shiga. ~ E. coli O157:H7
+La causa es una Escherichia coli que fabrica la toxina Shiga. ~ E. coli O157:H7
 No le des antibiótico ni antidiarreico: libera más toxina. ~ Evitar antibióticos y antidiarreicos
 == Crónica | ["cards",[["📏","No crece"],["🩸","Anemia: eritropoyetina"],["🦴","Hueso: fósforo, vitamina D"],["🫘","<5 años: malformación"]]]
-Menor de cinco: malformación. Mayor: glomerulonefritis. ~ <5 años: congénitas · >5: glomerulares
+En menores de cinco años, la causa suele ser una malformación. En mayores, una glomerulonefritis. ~ <5 años: congénitas · >5: glomerulares
 El niño con riñón enfermo no crece. ~ Retraso del crecimiento
 == Caso | ["caso",["🍔","Niña de 3 años. Diarrea con sangre hace una semana. Hoy pálida, sin orinar hace 14 horas. Hb 6,8, plaquetas 45.000, creatinina 3, potasio 6,9.","¿Plaquetas?"]]
 No le pases plaquetas, salvo que sangre: empeoran los trombos. ~ Evitar plaquetas
 El potasio es lo que la mata hoy: calcio, insulina con glucosa y salbutamol. ~ K 6,9: gluconato de calcio, insulina, salbutamol
-No orina: diálisis. ~ Anuria + K refractario: diálisis
+No orina y el potasio no baja: necesita diálisis. ~ Anuria + K refractario: diálisis
 Transfundir glóbulos rojos despacio, por el volumen. ~ GR lento si Hb <7
 
 # 🦴 | Artritis juvenil y lupus
@@ -88,20 +88,20 @@ La artritis idiopática juvenil es una inflamación de las articulaciones que em
 Vemos sus formas, y por qué se controla el ojo aunque no duela. Después, el lupus en la adolescente y el que pasa de la madre al bebé.
 == Artritis juvenil | ["scale",[["ok","Oligo","1–4: rodilla; ANA + → ojo"],["warn","Poli","5 o más"],["bad","Sistémica","fiebre en picos + mancha salmón"]]]
 Antes de los dieciséis años, más de seis semanas. ~ <16 años, ≥6 semanas
-La oligoarticular toma rodilla o tobillo. ~ Oligoarticular: rodilla, tobillo ~ FCM-UNA 2024
+La forma oligoarticular toma pocas articulaciones, sobre todo la rodilla o el tobillo. ~ Oligoarticular: rodilla, tobillo ~ FCM-UNA 2024
 Fiebre de treinta y nueve que baja sola, con mancha rosada: sistémica. ~ Fiebre en picos + exantema ~ Conarem 2019
 Niña con A N A positivo: oculista cada tres meses, aunque vea bien. ~ Uveítis silenciosa: lámpara de hendidura
-Antiinflamatorio, después metotrexato. ~ AINE → metotrexato
+Se empieza con un antiinflamatorio, y si no alcanza, se pasa al metotrexato. ~ AINE → metotrexato
 == Lupus en la adolescente | ["cards",[["🌞","Mancha en la cara con sol"],["🫘","Riñón"],["🧪","ANA, anti-ADN, anti-Sm"],["⬇️","C3 y C4"]]]
 Mancha con el sol, hígado y bazo grandes y Coombs positivo. ~ Fotosensible + hemólisis ~ Conarem 2024
 Fármacos que lo provocan: fenitoína, entre otros. ~ Fenitoína, penicilina, amiodarona ~ Conarem 2021
 A N A de uno en ochenta es la puerta de entrada. ~ Criterio de entrada: ANA ≥1:80 ~ Conarem 2026
-Anti Smith es el específico. ~ Anti-Sm ~ Conarem 2019
+El anticuerpo específico del lupus es el anti Smith. ~ Anti-Sm ~ Conarem 2019
 == Lupus neonatal | ["steps",["Mamá con anti-Ro","Pasa la placenta","Mancha en la piel: se va","Bloqueo del corazón: no se va"]]
 La mancha se va en seis meses. El bloqueo queda, y necesita marcapasos. ~ Bloqueo AV congénito: anti-Ro
 == Caso | ["caso",["🌡️","Niño con artritis sistémica. De golpe: fiebre que ya no baja, sangra, plaquetas 60.000, ferritina 18.000, VSG que BAJÓ.","¿Está mejorando porque bajó la VSG?"]]
-Al contrario. Se consumió el fibrinógeno. ~ VSG baja por ↓ fibrinógeno
-Síndrome de activación de macrófagos: mata. ~ Activación macrofágica
+Que haya bajado no es buena señal. Bajó porque se consumió el fibrinógeno. ~ VSG baja por ↓ fibrinógeno
+Es un síndrome de activación de macrófagos, una complicación que puede matar. ~ Activación macrofágica
 Corticoide en pulsos y ciclosporina o anakinra. ~ Metilprednisolona + ciclosporina/anakinra
 
 # 🩸 | Niño que sangra
@@ -114,20 +114,20 @@ Primero hemograma, T P y T T P A. ~ Hemograma, TP, TTPa
 == Inmune | ["steps",["Tuvo un virus","1–4 semanas","Moretones de golpe","Se ve sano","Solo plaquetas bajas"]]
 El resto del hemograma es normal, y no hay bazo grande. ~ PTI: solo plaquetas bajas ~ Conarem 2019
 Si no sangra de verdad, se mira. Ocho de cada diez se curan solos en seis meses. ~ Leve: observar; 75–80 % remite
-Sangra: inmunoglobulina o corticoide. ~ IgIV o prednisona
+Si está sangrando, se le da inmunoglobulina o corticoide. ~ IgIV o prednisona
 == Hemofilia | ["cards",[["♂️","Varones"],["8","A"],["9","B"],["🦵","Hemartrosis"],["⬆️","TTPa"]]]
 Le falta el factor ocho o el nueve. Alarga el T T P A. ~ A: VIII · B: IX; TTPa largo
 Golpe en la cabeza: primero el factor, y después la tomografía. ~ TCE: factor ANTES de la imagen
-Nada intramuscular y nada de aspirina. ~ No IM, no AAS
+A un hemofílico no se le ponen inyecciones en el músculo, ni se le da aspirina. ~ No IM, no AAS
 Mujer con reglas enormes: Von Willebrand, el más común de todos. ~ Von Willebrand: el más frecuente
 == Schönlein-Henoch | ["cards",[["🦵","Púrpura que se palpa"],["🫃","Cólico"],["🦴","Rodillas, tobillos"],["🫘","Riñón"]]]
-Plaquetas y coagulación normales. ~ Plaquetas normales ~ Conarem 2018 y 2023
+En esta púrpura, las plaquetas y la coagulación son normales, porque el problema es el vaso. ~ Plaquetas normales ~ Conarem 2018 y 2023
 Panza que duele mucho: puede ser invaginación. ~ Complicación: invaginación
 == CID | ["scale",[["bad","Plaquetas",""],["bad","Fibrinógeno","bajo"],["bad","Dímero D","alto"],["bad","TP y TTPa","largos"]]]
 Gasta todo: plaquetas, factores y fibrinógeno. Se trata la causa. ~ CID: tratar la causa
 == Caso | ["caso",["🩹","Niña de 5 años. Moretones hace una semana, plaquetas 12.000. Pálida, le duelen las piernas de noche. Hb 7, bazo 4 cm.","¿Inmune? ¿Prednisona?"]]
 ¡Alto! La inmune no da anemia, ni bazo, ni dolor de hueso. ~ PTI no da anemia ni bazo
-Es leucemia hasta demostrar lo contrario. ~ Sospechar leucemia
+Con ese cuadro, es una leucemia hasta que se demuestre lo contrario. ~ Sospechar leucemia
 Si le das prednisona antes de la médula, tapás el diagnóstico. ~ NO corticoide antes del medulograma
 
 # 🧬 | Leucemias
@@ -160,11 +160,11 @@ Arriba de la clavícula, siempre se biopsia. ~ Supraclavicular: biopsia
 Ganglio con V S G de ciento veinte y sin foco: internar por probable linfoma. ~ Internar: probable linfoma ~ Conarem 2025
 Se saca entero. Con la aguja no alcanza. ~ Biopsia excisional
 == Hodgkin y no Hodgkin | ["scale",[["ok","Hodgkin","adolescente, lento, cuello, célula de Reed-Sternberg"],["bad","No Hodgkin","más chico, rapidísimo, abdomen o tórax"]]]
-Ojos de búho: Reed Sternberg. ~ Hodgkin: Reed-Sternberg
+En el Hodgkin se ve la célula de Reed Sternberg, que parece dos ojos de búho. ~ Hodgkin: Reed-Sternberg
 Fiebre, sudor de noche y más de diez por ciento del peso: síntomas B. ~ Síntomas B
 Burkitt duplica su tamaño en un día. ~ Burkitt: t(8;14), Epstein-Barr
 == Caso | ["caso",["🫃","Varón de 6 años. Panza que creció en 10 días, vómitos. Masa en el íleon. Úrico 14, potasio 6.","¿Empezás la quimio ya?"]]
-Crece así de rápido: Burkitt. ~ Burkitt abdominal
+El tumor que crece así de rápido es el linfoma de Burkitt. ~ Burkitt abdominal
 Ya se está lisando solo, sin tratamiento. ~ Lisis tumoral espontánea
 Primero líquido abundante y rasburicasa, y después quimio. ~ Hidratación + rasburicasa → quimio
 Rasburicasa no, si tiene déficit de G seis P D. ~ Rasburicasa: no en G6PD
@@ -180,15 +180,15 @@ Wilms: riñón, y se lo encuentra la mamá al bañarlo. ~ Wilms: masa renal; hem
 No la palpes muchas veces: se puede romper. ~ No palpar repetidamente
 == Hueso | ["scale",[["bad","Osteosarcoma","rodilla, metáfisis, sol naciente"],["bad","Ewing","diáfisis, capas de cebolla, fiebre"]]]
 Osteosarcoma: el más común, en el estirón. ~ Osteosarcoma: sol naciente
-Ewing: parece una osteomielitis. ~ Ewing: t(11;22), capas de cebolla
+El sarcoma de Ewing da fiebre y dolor, y por eso se confunde con una infección del hueso. ~ Ewing: t(11;22), capas de cebolla
 Dolor de hueso que lo despierta: radiografía. ~ Dolor óseo nocturno: Rx
 == Ojo y cerebro | ["scale",[["bad","Retinoblastoma","reflejo blanco en la foto"],["bad","Cerebro","vómito a la mañana, camina mal"]]]
-Reflejo blanco: oculista esta semana. ~ Leucocoria: retinoblastoma
+Si la pupila se ve blanca en vez de roja, tiene que verlo un oftalmólogo esta misma semana. ~ Leucocoria: retinoblastoma
 Los del cerebro son los sólidos más comunes, casi siempre atrás. ~ Sólido más frecuente: SNC, fosa posterior
 == Caso | ["caso",["👀","Bebé de 14 meses. Moretones alrededor de los dos ojos sin golpe, irritable, ojos que saltan, panza dura.","¿Maltrato?"]]
 Hay que pensarlo siempre, pero acá hay más: una masa y ojos que bailan. ~ Opsoclono-mioclono + equimosis periorbitaria
-Neuroblastoma con metástasis en la órbita. ~ Neuroblastoma metastásico
-Catecolaminas en orina, tomografía y médula. ~ VMA y HVA en orina
+Es un neuroblastoma que dio metástasis en la órbita del ojo. ~ Neuroblastoma metastásico
+Se piden catecolaminas en la orina, una tomografía, y un estudio de la médula ósea. ~ VMA y HVA en orina
 
 # 🧤 | Esclerodermia y Henoch a fondo
 == De qué hablamos | ["steps", ["Esclerodermia", "Henoch paso a paso", "Un caso para pensar"]]
@@ -202,7 +202,7 @@ Metotrexato si está activa, para que no deforme el miembro. ~ Activa: metotrexa
 == Henoch paso a paso | ["time",[["Resfrío","1–3 semanas antes"],["Piel","púrpura en nalgas y piernas"],["Panza y rodillas","días"],["Riñón","hasta 6 meses"]]]
 Es la vasculitis más común del niño. ~ Vasculitis más frecuente en niños
 Se cura sola en un mes. Lo que deja huella es el riñón. ~ Pronóstico: lo define el riñón
-Orina y presión, seis meses. ~ Control de orina y PA: 6 meses
+Hay que controlarle la orina y la presión durante seis meses, por el riñón. ~ Control de orina y PA: 6 meses
 Paracetamol, reposo, y corticoide si le duele mucho la panza. ~ Dolor abdominal intenso: prednisona
 == Caso | ["caso",["🫃","Niño de 6 años con púrpura en las piernas. Hoy cólicos fuertes, se dobla, y heces con sangre.","¿Es el dolor de siempre?"]]
 Puede ser, pero hay que descartar una invaginación. ~ Descartar invaginación

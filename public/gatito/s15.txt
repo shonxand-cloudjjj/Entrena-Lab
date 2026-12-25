@@ -4,7 +4,7 @@
 ¡Hola! Hoy toca Obstetricia: el trabajo de parto, de principio a fin.
 Vamos a lo que más toman. ~ Ginecobstetricia: el parto
 == Las tres etapas | ["steps",["1: se borra y se dilata","2: sale el bebé","3: sale la placenta"]]
-Dilatación, expulsión y alumbramiento. ~ Fase 3: tres etapas ~ Conarem 2021
+Las tres etapas del parto son la dilatación, la expulsión del bebé y el alumbramiento de la placenta. ~ Fase 3: tres etapas ~ Conarem 2021
 Si la placenta se separa por el borde y sangra antes de salir: Duncan. ~ Duncan: por la periferia ~ Conarem 2023
 == El monitor | ["ctg","tardia"]
 Desaceleración tardía: falta oxígeno. Las dos causas son hipotensión por epidural y mucha oxitocina. ~ Tardías: hipotensión por epidural, hiperestimulación ~ Conarem 2023
@@ -70,8 +70,8 @@ En la de cara, el punto de referencia para la posición es el mentón. ~ Cara: m
 En el examen, al tacto para reconocer la cara, marcaron la nariz. ~ Reparo al tacto en cara: nariz ~ FCM-UNA 2021
 Y el diámetro que ofrece la cara es el submentobregmático. ~ Cara: submentobregmático ~ FCM-UNA 2021
 == Leopold | ["steps",["1.ª: ¿qué hay en el fondo?","2.ª: ¿dónde está la espalda?","3.ª: ¿qué se presenta, se mueve?","4.ª: ¿cuánto bajó?"]]
-Fondo, espalda, presentación y descenso. ~ Fondo → dorso → presentación → descenso
-La primera palpa el fondo. ~ 1.ª maniobra: fondo uterino ~ FCM-UNA 2022
+Las cuatro maniobras buscan, en orden: el fondo, la espalda, la presentación y cuánto bajó. ~ Fondo → dorso → presentación → descenso
+Con la primera maniobra se palpa el fondo del útero. ~ 1.ª maniobra: fondo uterino ~ FCM-UNA 2022
 Donde está la espalda, ahí escuchás el corazón. ~ Latidos: del lado del dorso
 == Caso | ["caso",["🖐️","Leopold: arriba algo duro que rebota; abajo algo blando e irregular. Latidos por encima del ombligo.","¿Cómo viene?"]]
 Lo duro que rebota es la cabeza, y está arriba: viene de nalgas. ~ Cabeza en el fondo: podálica
@@ -92,7 +92,7 @@ En el examen, la cabeza busca el oblicuo más favorable. ~ Estrecho superior: ob
 Sale la cabeza, y al girar por fuera, los hombros quedan anteroposteriores. ~ Rotación externa: biacromial anteroposterior ~ Conarem 2023
 == Asinclitismo | ["scale",[["warn","Anterior","sutura cerca del sacro: se ve el parietal anterior"],["warn","Posterior","sutura cerca del pubis: se ve el parietal posterior"]]]
 Se nombra por el parietal que más se toca. ~ Se nombra por el parietal que se presenta
-Sutura pegada al pubis: posterior. ~ Sutura junto al pubis: posterior ~ Conarem 2023
+Si la sutura de la cabeza está pegada al pubis, el asinclitismo es posterior. ~ Sutura junto al pubis: posterior ~ Conarem 2023
 == El bebé moldeado | ["skull","caput"]
 La cabeza se amolda, y sale con un chichón blando que ya está al nacer. ~ Caput: desde el nacimiento
 Si aparece a las veinticuatro horas y crece, es cefalohematoma. ~ Aparece después: cefalohematoma ~ FCM-UNA 2025
@@ -102,13 +102,13 @@ Si aparece a las veinticuatro horas y crece, es cefalohematoma. ~ Aparece despu�
 A veces el parto empieza bien pero se detiene. Antes de decidir una cesárea hay que pensar por qué, y hay tres sospechosos: la fuerza, el bebé y la pelvis. ~ Distocia: el parto no avanza
 Vemos cuánto tiempo hay que esperar, cuándo se puede ayudar con oxitocina, y cuándo ya no tiene sentido seguir.
 == Fuerza, bebé o pelvis | ["cards",[["💪","Fuerza floja"],["👶","Bebé grande o mal puesto"],["🦴","Pelvis chica"]]]
-Siempre pensá en las tres P. ~ Potencia, pasajero, pasaje
+Si el parto no avanza, pensá siempre en tres cosas: la fuerza, el bebé y la pelvis. ~ Potencia, pasajero, pasaje
 Si fallan las contracciones, es distocia dinámica. ~ Dinámica: contracción alterada ~ Conarem 2020 y 2021
 == Los números | ["scale",[["ok","Buenas","3–5 en 10 min, 200 unidades Montevideo"],["warn","Flojas","<180: oxitocina"],["bad","Demasiadas",">5 en 10 min: parar la oxitocina"]]]
 Detenida es más de dos horas sin dilatar en la fase activa. ~ Activa: <1 cm/h o 2 h sin avance ~ Conarem 2022
-Las flojas son las más comunes. ~ Hipotónica: la más frecuente
+Lo más común es que las contracciones sean demasiado flojas. ~ Hipotónica: la más frecuente
 == Caso | ["caso",["📉","Primeriza, 7 cm hace 3 horas. Contracciones 2 cada 10 minutos, flojas. Bolsa íntegra, latidos normales, pelvis buena.","¿Cesárea?"]]
-Todavía no. Falta fuerza. ~ Falla la potencia
+Todavía no corresponde una cesárea. Lo que falta es fuerza, y eso se puede corregir. ~ Falla la potencia
 Romper la bolsa y oxitocina. Después reevaluar. ~ Amniotomía + oxitocina
 Cesárea si no avanza en cuatro horas con buenas contracciones, o seis si son malas. ~ Detención: 4 h con buena dinámica, 6 h con mala
 Antes, que se mueva, que tome agua y que no esté sola. ~ Movimiento, hidratación, acompañamiento
@@ -125,7 +125,7 @@ Lo que más preguntan son las desaceleraciones, que son las caídas del latido. 
 == Lo normal | ["ctg","normal"]
 Línea de base entre ciento diez y ciento sesenta, y que tiemble un poco. ~ Basal 110–160, variabilidad 6–25
 Que suba con los movimientos es excelente señal. ~ Aceleraciones: descartan acidemia
-Taquicardia: pensá primero en fiebre materna. ~ Taquicardia: fiebre materna
+Si el corazón del bebé va muy rápido, pensá primero en que la madre tiene fiebre. ~ Taquicardia: fiebre materna
 Lo que más preocupa es que la línea quede plana. ~ Variabilidad perdida: el signo aislado más fiable
 == Temprana | ["ctg","temprana"]
 Baja junto con la contracción, como un espejo: le aprietan la cabeza. No pasa nada. ~ Temprana: compresión de cabeza, benigna
@@ -139,7 +139,7 @@ Cambiar de posición muchas veces la resuelve. ~ Cambiar la posición materna
 Una onda perfecta, como un mar: anemia fetal grave. ~ Sinusoidal: anemia grave (Rh, vasa previa)
 Categoría tres: sin variabilidad con tardías, variables o bradicardia; o sinusoidal. ~ Categoría III ~ Conarem 2022
 == Qué hago | ["steps",["De costado a la izquierda","Suero","Parar la oxitocina","Buscar cordón o desprendimiento","No mejora: que nazca"]]
-Primero ayudás al bebé desde adentro. ~ Reanimación intrauterina
+Antes de sacarlo, se intenta mejorar al bebé dentro del útero. ~ Reanimación intrauterina
 El oxígeno a la mamá ya no se usa de rutina. ~ O₂ materno: no de rutina
 Si tenés dudas, p H del cuero cabelludo: menos de siete veinte es malo. Se parece al arterial umbilical. ~ pH <7,20; similar a arteria umbilical ~ Conarem 2023
 El meconio con hipoxia crónica tiene la eritropoyetina alta. ~ Hipoxia crónica: EPO fetal ~ Conarem 2023
@@ -168,11 +168,11 @@ De costado, suero rápido y vasopresor. En minutos se recupera el bebé también
 Inducir es provocar el parto cuando es más seguro que el bebé nazca que seguir esperando, por ejemplo si la madre tiene la presión alta. ~ Inducir: empezar el parto antes de que empiece solo
 Para que funcione, el cuello tiene que estar maduro. Vemos cómo se mide, con qué se madura, y en quién está prohibido.
 == ¿Está maduro? | ["cards",[["📏","Dilatación"],["📄","Borramiento"],["⬇️","Altura"],["🧽","Consistencia"],["🧭","Posición"]]]
-Bishop mide cinco cosas del cuello. ~ Bishop: 5 parámetros
+El puntaje de Bishop mide cinco características del cuello del útero. ~ Bishop: 5 parámetros
 Más de ocho, inducí directo. Seis o menos, primero madurá. ~ >8: favorable · ≤6: madurar
 == Con qué | ["scale",[["ok","Cuello maduro","oxitocina, romper la bolsa"],["warn","Cuello duro","misoprostol 25 µg vaginal, dinoprostona, sonda Foley"],["bad","Cesárea previa","no misoprostol: rotura"]]]
 Con cicatriz en el útero, el misoprostol puede romperlo. ~ Cesárea previa: no prostaglandinas
-Ahí sirve la sonda Foley. ~ Con cicatriz: método mecánico
+En esa mujer con una cicatriz, es más seguro madurar el cuello con una sonda Foley. ~ Con cicatriz: método mecánico
 Más de cinco contracciones en diez minutos: cortar la oxitocina. ~ Taquisistolia: >5 en 10 min, suspender
 == Cuándo sí y cuándo no | ["scale",[["ok","Sí","bolsa rota, hipertensión, 41 semanas, diabetes"],["bad","No","placenta previa, cesárea clásica, transversa, herpes activo"]]]
 Antes de las treinta y nueve, solo con motivo médico. ~ Electiva: nunca antes de las 39 semanas
@@ -192,7 +192,7 @@ Uno de cada cuatro trae el cordón en el cuello. Si está flojo, se pasa por arr
 Sale la cabeza y se vuelve a meter, como una tortuga. ~ Signo de la tortuga
 Pedí ayuda. Muslos contra la panza, y presión arriba del pubis. Nunca en el fondo. ~ McRoberts + suprapúbica, nunca fúndica ~ Conarem 2022
 Si no sale: rotar los hombros o sacar el brazo de atrás. ~ Woods, Rubin, brazo posterior
-Riesgo del bebé: plexo braquial. ~ Lesión: plexo braquial, clavícula
+El riesgo para el bebé es que se le lesione el plexo braquial, que son los nervios del brazo. ~ Lesión: plexo braquial, clavícula
 == La placenta | ["steps",["Oxitocina 10 U apenas nace","Pinzar el cordón a los 1–3 minutos","Tracción suave sosteniendo el útero","Masaje y revisar que esté completa"]]
 Signos de que se soltó: chorro de sangre, cordón que baja, útero que se hace redondo. ~ Chorro, cordón que baja, fondo globuloso
 El manejo activo baja la hemorragia a la mitad. ~ Manejo activo: ↓ 50 % la hemorragia
@@ -200,7 +200,7 @@ Si tirás sin contener el útero, lo podés dar vuelta. ~ Tracción sin contratr
 == Desgarros y episiotomía | ["layers",["1.º: piel y mucosa","2.º: músculos del periné","3.º: esfínter (3a, 3b, 3c)","4.º: mucosa del recto"]]
 Segundo grado: músculos, sin esfínter. La episiotomía equivale a eso. ~ 2.º: músculos perineales ~ Conarem 2024
 La media duele menos y cura mejor, pero se puede ir hasta el ano. ~ Media: menos dolor, más riesgo de 3.º–4.º ~ Conarem 2023
-No se hace de rutina. ~ Episiotomía: selectiva
+La episiotomía no se hace de rutina, sino solo cuando hace falta. ~ Episiotomía: selectiva
 == Caso | ["caso",["🩸","Quince minutos después del parto. Sangra mucho, el útero está blando por encima del ombligo. FC 118.","¿Primero?"]]
 Útero blando: atonía, la causa de siete de cada diez. ~ Atonía: 70 %
 Masaje, oxitocina, y ácido tranexámico antes de las tres horas. ~ Masaje + oxitocina + tranexámico
@@ -218,7 +218,7 @@ El pie es la más peligrosa, porque deja lugar para que caiga el cordón. ~ Pod�
 Si mira las estrellas, con la cabeza estirada, cesárea. ~ Feto astrónomo: hiperextensión, cesárea ~ Conarem 2023
 == Maniobras | ["scale",[["ok","Bracht","brazos y cabeza juntos, hacia la panza"],["ok","Mauriceau","la cabeza"],["ok","Piper","fórceps para la cabeza última"]]]
 Bracht ayuda a sacar brazos y cabeza. ~ Bracht: brazos y cabeza ~ FCM-UNA 2022
-Mauriceau es para la cabeza. ~ Mauriceau: cabeza ~ FCM-UNA 2021
+La maniobra de Mauriceau se usa para sacar la cabeza en el parto de nalgas. ~ Mauriceau: cabeza ~ FCM-UNA 2021
 No tires. Dejá que salga solo hasta el ombligo. ~ No traccionar antes del ombligo
 Riesgo: prematuro, gemelos, placenta previa, mucho o poco líquido. La cesárea previa no lo es. ~ No predispone: cesárea previa ~ FCM-UNA 2023
 == Fórceps o ventosa | ["scale",[["warn","Fórceps","más desgarros de la madre; nervio facial"],["warn","Ventosa","más sangre en la cabeza; ≥34 semanas"]]]
@@ -229,5 +229,5 @@ Elliot: ramas fenestradas y cierre inglés. Kielland: para rotar. ~ Elliot: fene
 == Caso | ["caso",["🪢","Se rompe la bolsa y aparece el cordón en la vagina. Latido fetal 70, dilatación 5 cm.","¿Qué hacés con tu mano?"]]
 La mano adentro, empujando la cabeza hacia arriba, y no la saques. ~ Elevar la presentación
 De rodillas con la cola arriba, y a cesárea. ~ Genupectoral → cesárea urgente
-No intentes meter el cordón. ~ No reintroducir el cordón
+No intentes meter el cordón de nuevo, porque al tocarlo sus vasos se cierran. ~ No reintroducir el cordón
 Con esto cerramos la semana quince. ¡Qué parto, doc! Bien ahí.

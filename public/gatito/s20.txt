@@ -42,8 +42,8 @@ Un nódulo es una mancha redonda de menos de tres centímetros en el pulmón, qu
 El cáncer de pulmón es el que más muertes causa, y el cigarrillo es su principal culpable. Vemos sus tipos, sus síntomas a distancia, y a quién se puede operar.
 == El nódulo | ["scale",[["ok","Tranquilo","calcio central, liso, 2 años igual"],["bad","Sospechoso","espículas, >2 cm, crece, fumador"]]]
 Menos de tres centímetros, rodeado de pulmón sano, sin atelectasia. ~ <3 cm, sin atelectasia ~ Conarem 2021
-Casi siempre se encuentra de casualidad. ~ Hallazgo incidental ~ Conarem Sub 2024
-Con rayitas alrededor, corona radiata: maligno. ~ Corona radiata: maligno ~ Conarem Sub 2026
+Casi siempre se lo encuentra por casualidad, en un estudio pedido por otra cosa. ~ Hallazgo incidental ~ Conarem Sub 2024
+Si tiene rayitas alrededor, como un sol, es sospechoso de cáncer. Eso se llama corona radiata. ~ Corona radiata: maligno ~ Conarem Sub 2026
 Lo primero es buscar una placa vieja. ~ Comparar con imágenes previas
 == Los tipos | ["bars",[["Adenocarcinoma",45,"periférico, no fumador"],["Epidermoide",25,"central, calcio alto"],["Microcítico",15,"central, hormonas"],["Células grandes",5,""]]]
 El adenocarcinoma es el más común, y aparece en la periferia. ~ Adenocarcinoma: el más frecuente
@@ -55,12 +55,12 @@ Dolor de hombro y brazo, con párpado caído y pupila chica. ~ Horner: ptosis, m
 Toma ganglio estrellado, pared y plexo braquial. ~ Pancoast ~ Conarem 2019
 Quimio con radio primero, y después cirugía. ~ Quimiorradioterapia → cirugía
 == ¿Se opera? | ["scale",[["ok","I y II","cirugía"],["warn","III","quimio, radio, a veces cirugía"],["bad","IV y microcítico","no quirúrgico"]]]
-Lobectomía es lo clásico. ~ Estadio temprano: lobectomía
+La operación clásica en un estadio temprano es sacar el lóbulo entero, la lobectomía. ~ Estadio temprano: lobectomía
 Antes se mira cuánto pulmón le va a quedar. ~ VEF1 y DLCO predichos >40 %
-Ronquera: ya tomó el recurrente izquierdo. ~ Ronquera: recurrente laríngeo izquierdo
+Si el paciente está ronco, el tumor ya tomó el nervio recurrente izquierdo. ~ Ronquera: recurrente laríngeo izquierdo
 == Caso | ["caso",["🚬","Hombre de 62 años, fumador. Masa hiliar de 5 cm, sodio de 118, confuso.","¿Qué tipo es?"]]
 Central, fumador y sodio bajo: microcítico con S I A D H. ~ Microcítico + SIADH
-Está confuso: salino hipertónico, despacio. ~ Sintomático: NaCl 3 %
+Como está confuso, se le da solución salina hipertónica, pero despacio. ~ Sintomático: NaCl 3 %
 El tumor no se opera. Quimio, que además corrige el sodio. ~ Quimioterapia ± radio
 
 # 🦠 | Infecciones y mediastino
@@ -74,8 +74,8 @@ Se opera si es mayor a seis centímetros, sangra mucho o no cede. ~ Cirugía: >6
 Bolita de hongos dentro de una caverna vieja: aspergiloma. Si sangra mucho, se saca. ~ Aspergiloma: cavidad previa, hemoptisis
 == Mediastino, por compartimentos | ["scale",[["warn","Anterior","timoma, tiroides, teratoma, linfoma"],["ok","Medio","quistes, ganglios"],["warn","Posterior","tumores de nervios"]]]
 Adelante, las cuatro T: timoma, tiroides, teratoma y terrible linfoma. ~ Anterior: 4 T
-Germinales del adulto: mediastino anterior. ~ Células germinativas: anterior ~ Conarem Sub 2023
-Los mesenquimatosos pueden estar en cualquiera. ~ Mesenquimatosos: cualquier lugar ~ Conarem 2025
+En el adulto, los tumores de células germinales aparecen en el mediastino anterior. ~ Células germinativas: anterior ~ Conarem Sub 2023
+Los tumores mesenquimatosos pueden aparecer en cualquiera de los compartimentos. ~ Mesenquimatosos: cualquier lugar ~ Conarem 2025
 Timoma con debilidad que empeora a la tarde: miastenia. ~ Timoma: miastenia gravis
 == Mediastinitis | ["cards",[["🍖","Se perforó el esófago"],["🫧","Aire en el cuello"],["🌡️","Sepsis en horas"],["🔪","Drenar ya"]]]
 Corre por los planos del cuello al tórax en horas. ~ Fulminante, por planos aponeuróticos ~ Conarem Sub 2025
@@ -92,8 +92,8 @@ Vemos cómo se analiza el líquido, cuándo hace falta poner un tubo, cuándo se
 == Derrame | ["chest","derrame"]
 Uno solo de los tres criterios ya es exudado. ~ Light: basta un criterio
 Proteína mayor a cero coma cinco. L D H mayor a cero coma seis, o mayor a dos tercios del normal. ~ >0,5 / >0,6 / >2/3 ~ Conarem 2026
-Trasudado: corazón, cirrosis, nefrótico. ~ Trasudado: IC, cirrosis, nefrótico
-Exudado: neumonía, cáncer, tuberculosis. ~ Exudado: infección, cáncer, TBC
+Es un trasudado cuando la causa es el corazón, la cirrosis o un síndrome nefrótico. ~ Trasudado: IC, cirrosis, nefrótico
+Es un exudado cuando la causa es una neumonía, un cáncer o una tuberculosis. ~ Exudado: infección, cáncer, TBC
 En la mujer, el maligno más común viene de la mama. ~ Mujer: cáncer de mama ~ FCM-UNA 2026
 == Empiema | ["time",[["Exudativa","líquido claro: tubo"],["Fibrinopurulenta","tabiques: tubo + fibrinolítico o VATS"],["Organizada","cáscara: decorticar"]]]
 Pus, p H menor a siete veinte o glucosa menor a sesenta: hay que poner tubo. ~ Drenar: pus, pH <7,2, glucosa <60
@@ -116,7 +116,7 @@ La aorta torácica es la parte que está dentro del pecho. Cuando su pared se de
 Vemos desde qué tamaño se opera, y cómo se clasifica la disección, porque de esa letra depende si el paciente va al quirófano o a terapia.
 == Aneurisma | ["aorta","tor"]
 Es que mida al menos cincuenta por ciento más de lo normal. ~ Aneurisma: ≥50 % del diámetro ~ Conarem Sub 2024
-Puede tomar uno o varios segmentos. ~ Uno o varios segmentos ~ Conarem 2021
+El aneurisma puede tomar un solo segmento de la aorta, o varios. ~ Uno o varios segmentos ~ Conarem 2021
 Si se infecta, suele ser por estafilococo. ~ Micótico: S. aureus ~ Conarem Sub 2026
 Se opera la ascendente con cinco y medio, y antes si es Marfan. ~ Ascendente ≥5,5 cm; Marfan ≥5
 Crawford dos es el más largo: desde la subclavia hasta abajo de los riñones. ~ Crawford II: el más extenso ~ FCM-UNA 2026
@@ -124,7 +124,7 @@ Crawford dos es el más largo: desde la subclavia hasta abajo de los riñones. ~
 Dolor que rasga, de golpe, que se corre a la espalda, y pulsos distintos. ~ Dolor desgarrante + diferencia de pulsos
 La sangre abre la pared y hace un túnel falso. ~ Falsa luz
 == Las clasificaciones | ["scale",[["bad","DeBakey I","ascendente y sigue: Stanford A"],["bad","DeBakey II","solo ascendente: Stanford A"],["warn","DeBakey III","solo descendente: Stanford B"]]]
-DeBakey dos: solo la ascendente. ~ Tipo II: ascendente ~ Conarem 2020
+En la clasificación de DeBakey, el tipo dos toma solamente la aorta ascendente. ~ Tipo II: ascendente ~ Conarem 2020
 A, de arriba, se opera. B, de abajo, se medica. ~ Stanford A: cirugía · B: médico
 La B se opera si se rompe, si no llega sangre a un órgano, o si el dolor no cede. ~ B complicada: endoprótesis
 == Caso | ["caso",["😖","Hombre de 58 años, hipertenso. Dolor en el pecho que pasó a la espalda. Presión 200/110 en un brazo y 150/90 en el otro.","¿Aspirina y heparina?"]]
@@ -147,12 +147,12 @@ En una pregunta vieja la respuesta es seis. Hoy se usa cinco y medio. ~ 📝 Not
 De siete con tres, intacto: internar, bajar la presión y repararlo en esa internación. ~ 7,3 cm intacto: internar y reparar ~ Conarem Sub 2024
 Por dentro, con endoprótesis, si el cuello no está muy doblado. ~ EVAR: ángulo del cuello <60° ~ Conarem Sub 2026
 == Carótida | ["scale",[["bad","Con síntomas y 70–99 %","endarterectomía en 2 semanas"],["warn","Sin síntomas y >60 %","algunos se benefician"],["ok","100 %","no se opera"]]]
-Se busca con dúplex. ~ Eco-Doppler dúplex
+La placa de la carótida se busca con una ecografía Doppler. ~ Eco-Doppler dúplex
 En asintomáticos con más de sesenta por ciento, operar baja el riesgo a la mitad. ~ Reduce 53 % el ACV ipsolateral ~ Conarem 2026
 Si está tapada del todo, no se toca. ~ Oclusión completa: médico
 == Caso | ["caso",["💥","Hombre de 71 años. Dolor de espalda súbito, presión 80/50, masa que late en el abdomen.","¿Tomografía?"]]
 Dolor, hipotensión y masa que late: aneurisma roto. ~ Tríada del AAA roto
-Inestable: directo a quirófano. ~ Inestable: quirófano sin TC
+Está inestable, así que va directo al quirófano, sin tomografía. ~ Inestable: quirófano sin TC
 Poco líquido. Con ochenta de presión alcanza, porque si subís más, lo reventás. ~ Hipotensión permisiva: PAS 70–90
 
 # 🦵 | Arterias de las piernas
@@ -164,7 +164,7 @@ Dolor en reposo: tres. Con úlcera: cuatro. ~ Fontaine III: reposo · IV: úlcer
 Rutherford: claudicación grave es grado uno, categoría tres. ~ Rutherford I-3: claudicación grave ~ Conarem 2021
 Categoría cinco es pérdida menor de tejido. ~ Rutherford 5: pérdida menor ~ Conarem 2020
 La pantorrilla se queja por la femoral superficial. ~ Pantorrilla: femoral superficial ~ Conarem 2019
-Glúteo, impotencia y sin femorales: Leriche. ~ Leriche: aortoilíaca
+Dolor en los glúteos, impotencia y pulsos femorales ausentes forman el síndrome de Leriche. ~ Leriche: aortoilíaca
 == Índice tobillo-brazo | ["bars",[["Normal",95,"1,0–1,4"],["Claudica",65,"<0,9"],["Crítica",30,"<0,4"]]]
 Dividís la presión del tobillo por la del brazo. ~ ITB <0,9: enfermedad arterial
 En el diabético sale falsamente alto, porque la arteria está calcificada. ~ Calcificado: ITB no confiable
@@ -173,9 +173,9 @@ Dejar de fumar, caminar, aspirina o clopidogrel, y estatina. ~ Caminar supervisa
 Seis P. Cuando no siente y no mueve, el tiempo se acabó. ~ 6 P; parestesia y parálisis: tardías
 Lo más común es un coágulo del corazón que frena en la femoral. ~ Embolia: bifurcación femoral
 Heparina ya, y Fogarty. Hay seis horas. ~ Heparina + embolectomía <6 h
-Stent recubierto: trauma vascular y fístulas. ~ Stent cubierto: rotura, fístula AV ~ Conarem Sub 2026
+El stent recubierto se usa cuando hay una arteria rota o una fístula. ~ Stent cubierto: rotura, fístula AV ~ Conarem Sub 2026
 == Caso | ["caso",["🦶","Le sacaron un coágulo de la pierna tras 8 horas de isquemia. Dos horas después: pantorrilla dura, dolor al estirarle los dedos. Tiene pulso.","¿Está bien porque tiene pulso?"]]
-No. Es síndrome compartimental por reperfusión. ~ Compartimental: dolor al estirar
+No es eso. Al volver la sangre, el músculo se hinchó: es un síndrome compartimental. ~ Compartimental: dolor al estirar
 El pulso se pierde al final. No lo esperes. ~ El pulso no lo descarta
 Fasciotomía de los cuatro compartimentos, y cuidar el riñón y el potasio. ~ Fasciotomía; vigilar K y mioglobina
 
@@ -185,8 +185,8 @@ Las placas y los coágulos no solo tapan el corazón y las piernas. También pue
 La del intestino es una de las urgencias más difíciles de reconocer, porque el paciente se queja muchísimo y al examinarlo casi no encontrás nada.
 == Mesentérica aguda | ["steps",["Fibrilación auricular","Un coágulo a la mesentérica superior","Dolor terrible, panza blanda","Lactato","Horas después: peritonitis"]]
 Le duele muchísimo y el abdomen está blando. Esa diferencia es la clave. ~ Dolor desproporcionado
-Causa más común: embolia. ~ Embolia: la más frecuente
-Angiotomografía sin demora. ~ AngioTC
+La causa más común es un émbolo que viaja desde el corazón. ~ Embolia: la más frecuente
+Hay que pedir una angiotomografía sin demora. ~ AngioTC
 Heparina, antibiótico, y sacar el coágulo. Se corta lo muerto y se vuelve a mirar en un día. ~ Embolectomía + resección + second look
 == Crónica | ["scale",[["warn","Angina intestinal","duele después de comer"],["warn","Miedo a comer","baja de peso"],["ok","Ligamento arcuato","comprime el tronco celíaco"]]]
 Come, le duele, y deja de comer. ~ Dolor posprandial + pérdida de peso
@@ -198,7 +198,7 @@ Riñones que empeoran con enalapril: estenosis en los dos. ~ Creatinina ↑ con 
 == Caso | ["caso",["🫃","Mujer de 76 años con fibrilación auricular sin anticoagular. Dolor abdominal brutal hace 3 horas, abdomen blando, lactato 5.","¿Le das analgésico y observás?"]]
 Dolor que no coincide con la palpación, y fibrilación: embolia mesentérica. ~ FA + dolor desproporcionado
 Cada hora cuenta: después de doce, se muere la mayoría. ~ Demora: mortalidad >60 %
-Angiotomografía y cirugía hoy. ~ AngioTC → revascularizar
+Necesita la angiotomografía y la cirugía hoy mismo. ~ AngioTC → revascularizar
 
 # 🟣 | Venas y linfa
 == De qué hablamos | ["steps", ["Trombosis", "Alba y cerúlea", "Várices", "Linfedema", "Un caso para pensar"]]
@@ -222,5 +222,5 @@ Compresión y drenaje. Los diuréticos no sirven. ~ Compresión; diuréticos no
 == Caso | ["caso",["🦵","Mujer de 45 años. Úlcera en la cara externa del pie, muy dolorosa, bordes netos, sin pulsos, pie frío.","¿Vendaje compresivo?"]]
 Dolorosa, por fuera, y sin pulsos: es arterial. ~ Úlcera arterial: distal, dolorosa, sin pulso
 Si la vendás fuerte, le cortás lo poco que llega. ~ Compresión: contraindicada
-Índice tobillo brazo, Doppler, y destapar. ~ Revascularizar
+Se le mide el índice tobillo brazo, se hace un Doppler, y se destapa la arteria. ~ Revascularizar
 Con esto cerramos la semana veinte. ¡Pulso firme, doc!

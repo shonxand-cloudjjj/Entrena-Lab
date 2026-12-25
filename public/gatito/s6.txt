@@ -29,7 +29,7 @@ Es la muerte de un lactante que queda sin explicación, incluso después de la a
 Es la causa más frecuente de muerte después del primer mes. El pico es entre uno y cuatro meses. ~ Pico: 1–4 meses
 == Riesgo y protección | ["scale",[["bad","Aumentan","boca abajo, colecho, tabaco, cama blanda, calor, prematurez"],["ok","Protegen","boca arriba, pecho, chupete, cuna propia"]]]
 Riesgos: boca abajo, compartir la cama, tabaco, ropa blanda y mucho calor. ~ Prono, colecho, tabaco, calor ~ Conarem 2022 y 2026
-Protegen el pecho y el chupete. ~ Protegen: lactancia y chupete
+En cambio, la lactancia materna y el chupete protegen. ~ Protegen: lactancia y chupete
 Consejo al alta: boca arriba, colchón firme, misma pieza pero su propia cuna. ~ Boca arriba, firme, cuna propia ~ Conarem 2022
 == Por qué pasa | ["cards",[["🧠","Tronco inmaduro"],["📅","Edad crítica: 1–4 meses"],["🛏️","Un factor de afuera"]]]
 Se junta un bebé vulnerable, una edad crítica y un factor externo. ~ Modelo del triple riesgo
@@ -67,19 +67,19 @@ Hay tres causas que hay que saber separar: el pulmón inmaduro del prematuro, el
 Al pulmón inmaduro le falta surfactante, y los alvéolos se pegan. ~ Déficit de surfactante; menos edad, más riesgo ~ Conarem Sub 2024
 Más riesgo si la madre es diabética, si es cesárea o si son gemelos. ~ Más riesgo: diabetes materna, cesárea ~ FCM-UNA 2021 y 2023
 En minutos tiene quejido, tiraje y aleteo, y empeora hasta el tercer día. ~ Quejido, tiraje; pico a los 3 días
-La placa: vidrio esmerilado con broncograma. ~ Rx: vidrio esmerilado + broncograma aéreo ~ Conarem Sub 2025
+En la placa, el pulmón se ve como un vidrio esmerilado, con los bronquios dibujados en negro. ~ Rx: vidrio esmerilado + broncograma aéreo ~ Conarem Sub 2025
 == Prevenir y tratar | ["steps",["Antes de nacer: betametasona, 24–36 semanas","Al nacer: CPAP nasal","No responde: intubar + surfactante"]]
 El corticoide a la madre baja la mortalidad, la hemorragia cerebral y la enterocolitis. ~ Corticoide prenatal: 24–36 semanas
 Al nacer, C P A P. Si no alcanza, surfactante por el tubo. ~ CPAP; si falla, surfactante endotraqueal ~ Conarem 2024
 == Taquipnea transitoria | ["cards",[["🔪","Cesárea sin trabajo de parto"],["💧","Líquido en las cisuras"],["⏱️","Mejora rápido"]]]
 Es el pulmón húmedo: quedó líquido por no pasar por el parto. ~ Cesárea sin trabajo de parto ~ Conarem Sub 2023
-Mejora rápido y con poco oxígeno. ~ Mejora con O₂ <40 %; es de exclusión
+Mejora en uno o dos días, y necesita poco oxígeno. ~ Mejora con O₂ <40 %; es de exclusión
 == Aspiración de meconio | ["cards",[["📅","Término o postérmino"],["🐝","Infiltrados parcheados"],["🎈","Pulmón inflado"],["⚠️","Hipertensión pulmonar"]]]
 Bebé de cuarenta semanas, con líquido verde, y dificultad respiratoria. ~ 40 semanas + meconio + infiltrados parcheados ~ Conarem Sub 2024
 Puede dar neumotórax e hipertensión pulmonar persistente. ~ Riesgo: neumotórax, hipertensión pulmonar
 == Compará | ["scale",[["bad","Membrana hialina","prematuro, pulmón chico, vidrio esmerilado"],["ok","Taquipnea transitoria","cesárea, líquido en cisuras, mejora en 72 h"],["bad","Meconio","postérmino, pulmón inflado, parches"],["bad","Neumonía","bolsa rota, fiebre; se parece a la hialina"]]]
 Mirá la edad gestacional y el volumen del pulmón. Con eso ya acertás casi siempre. ~ Edad gestacional + volumen pulmonar
-Hialina, pulmón chico. Meconio, pulmón inflado. ~ Hialina: chico · Meconio: inflado
+En la membrana hialina, el pulmón se ve chico. En la aspiración de meconio, se ve inflado. ~ Hialina: chico · Meconio: inflado
 == Caso | ["caso",["👶","Recién nacido de 32 semanas con quejido y tiraje a los 10 minutos. Placa en vidrio esmerilado, con CPAP necesita cada vez más oxígeno.","¿Qué sigue?"]]
 Treinta y dos semanas y vidrio esmerilado: membrana hialina.
 Ya tiene C P A P y no alcanza: surfactante por la tráquea. ~ CPAP insuficiente: surfactante ~ Conarem 2024
@@ -96,14 +96,14 @@ Un pH menor a seis coma siete es de muy mal pronóstico. ~ pH <6,7 y déficit de
 La resonancia es la imagen más sensible. ~ Imagen más sensible: resonancia
 == Enfriar | ["steps",["Empezar antes de las 6 horas","33–34 °C","Durante 72 horas","Recalentar lento: <0,5 °C por hora"]]
 La hipotermia protege el cerebro, pero hay que empezar antes de las seis horas. ~ Hipotermia: <6 h, 33–34 °C, 72 h
-Para las convulsiones, fenobarbital. ~ Convulsiones: fenobarbital
+Si el bebé tiene convulsiones, el primer remedio es el fenobarbital. ~ Convulsiones: fenobarbital
 == Por qué hay que apurarse | ["time",[["Primeros minutos","falta energía, se hinchan las células"],["1–6 horas","ventana: parece mejorar"],["6–72 horas","segunda ola de muerte neuronal"]]]
 El daño viene en dos olas. La segunda empieza después de unas horas. ~ Falla energética primaria y secundaria
 El frío frena esa segunda ola. Por eso hay solo seis horas para empezar. ~ Ventana terapéutica: 6 h
 == Caso | ["caso",["🥶","Término, desprendimiento de placenta, Apgar 2 y 4, pH 6,95. A las 2 horas: letárgico, flácido, en flexión, pupilas chicas.","¿Estadio y conducta?"]]
 Letárgico, hipotónico y con flexión: estadio dos. ~ Estadio 2
 Tiene dos horas de vida, así que está a tiempo: hipotermia. ~ <6 h: hipotermia 33–34 °C, 72 h
-Si convulsiona, fenobarbital. ~ Convulsiones: fenobarbital
+Si llega a convulsionar, se le da fenobarbital. ~ Convulsiones: fenobarbital
 
 # 🐣 | Prematuridad
 == De qué hablamos | ["steps", ["Las categorías", "Los riesgos", "Chico para la edad", "Seguimiento", "Un caso para pensar", "Qué controlar"]]
@@ -141,8 +141,8 @@ Reactantes: proteína C reactiva, procalcitonina y eritrosedimentación. ~ PCR, 
 Bolsa rota de más de dieciocho horas, fiebre materna, infección urinaria. Contá los factores. ~ Bolsa rota >18 h, corioamnionitis, ITU
 Asintomático con uno o dos: laboratorio y decidís según el resultado. ~ 1–2 factores: laboratorio y decidir ~ Conarem 2025
 == Antibióticos | ["cards",[["Precoz","ampicilina + gentamicina"],["Meningitis","cefotaxima"],["Tardía","vancomicina + aminoglucósido"]]]
-Precoz: ampicilina más gentamicina. ~ Precoz: ampicilina + gentamicina
-Si hay meningitis, cefotaxima. ~ Meningitis: cefotaxima
+En la sepsis precoz se usan dos antibióticos juntos: ampicilina y gentamicina. ~ Precoz: ampicilina + gentamicina
+Si además tiene meningitis, se usa cefotaxima, porque llega mejor al cerebro. ~ Meningitis: cefotaxima
 == TORCH y sífilis | ["cards",[["T","Toxoplasma"],["O","Otros: sífilis, parvovirus, Zika"],["R","Rubéola"],["C","Citomegalovirus"],["H","Herpes"]]]
 Pensá en TORCH si creció poco, o tiene hígado grande y petequias. ~ TORCH: retraso del crecimiento, anomalías
 Sífilis: si la madre no se trató, o recibió eritromicina, el bebé se considera infectado. ~ Madre sin tratar o con eritromicina: sífilis congénita ~ FCM-UNA 2025
@@ -180,10 +180,10 @@ La indirecta entra al cerebro, casi siempre cuando pasa de veinte. ~ Indirecta >
 Se trata con fototerapia. Si falla, o hay signos neurológicos, exanguinotransfusión. ~ Fototerapia; si falla, exanguinotransfusión
 La fototerapia está prohibida en la porfiria. ~ Fototerapia: contraindicada en porfiria
 == Caso | ["caso",["🟡","Cinco horas de vida, amarillo hasta el ombligo. Mamá O positivo, primer embarazo.","¿Qué pedís?"]]
-Cinco horas: es patológico, sin discusión.
+Tiene cinco horas de vida y ya está amarillo: eso es siempre patológico.
 Bilirrubina total y directa, hemograma, grupo y Coombs. ~ Bilirrubinas, hemograma, grupo, Coombs ~ Conarem 2023
 Madre O y primer hijo: lo más probable es A B O. ~ Madre O, primer hijo: ABO
-Y fototerapia mientras llegan los resultados. ~ Fototerapia precoz
+Mientras esperás los resultados, ya empezás la fototerapia. ~ Fototerapia precoz
 == Por qué se ponen amarillos | ["steps",["Más glóbulos rojos y viven menos","Hígado con poca enzima","Intestino que la reabsorbe","Sube la indirecta"]]
 El recién nacido rompe muchos glóbulos rojos, y su hígado todavía es lento. ~ Más producción, menos conjugación
 Si come poco, no hace caca, y la bilirrubina vuelve a la sangre. ~ Poca ingesta: circulación enterohepática
@@ -246,7 +246,7 @@ Algunos no lo logran: el prematuro, el chico, y sobre todo el hijo de madre diab
 El hijo de madre diabética viene con mucha insulina, y al cortar el cordón se queda sin azúcar. ~ Hiperinsulinismo transitorio
 Bebé grande, con temblor o convulsión: glucemia ya. ~ Grande + convulsión: glucemia ~ Conarem 2023
 == Qué hacer | ["scale",[["ok","Asintomático","pecho, y controlar a los 30 minutos"],["bad","Con síntomas","2 ml/kg de glucosa al 10 % IV"],["bad","Nunca","suero glucosado por boca"]]]
-Si está bien y succiona, pecho. ~ Asintomático: pecho materno ~ Conarem Sub 2025
+Si el bebé está bien y succiona con fuerza, lo primero es darle pecho. ~ Asintomático: pecho materno ~ Conarem Sub 2025
 Si tiene síntomas, dos mililitros por kilo de glucosa al diez por ciento, intravenosa. ~ Sintomático: glucosa 10 %, 2 ml/kg IV ~ Conarem 2022
 No des glucosa por boca: libera insulina y baja de rebote. ~ Glucosa oral: rebote
 Después va la infusión. Ojo: el cursillo escribe seis a ocho miligramos por kilo, y le falta decir por minuto. ~ 📝 Nota: infusión de 6–8 mg/kg/min; el PDF omite «por minuto»
@@ -254,7 +254,7 @@ Después va la infusión. Ojo: el cursillo escribe seis a ocho miligramos por ki
 El calcio bajo da irritabilidad y convulsiones, con el Q T largo. ~ Hipocalcemia: QT largo, convulsiones
 El magnesio bajo es del hijo de madre diabética, y suele venir con el calcio bajo. ~ Hipomagnesemia: madre diabética
 == Caso | ["caso",["🍬","Hijo de madre diabética, 4.300 gramos, 1 hora de vida. Tiembla y tuvo una convulsión. Glucemia 22.","¿Pecho o vena?"]]
-Está convulsionando: vena.
+Como está convulsionando, no se le da nada por boca: la glucosa va por la vena.
 Dos mililitros por kilo de glucosa al diez. Son unos ocho o nueve mililitros. ~ 4,3 kg × 2 ml = 8,6 ml de D10
 Y enseguida la infusión, porque si no, rebota. ~ Bolo + infusión continua
 Si estuviera asintomático, pecho y control en treinta minutos. ~ Sin síntomas: pecho y control

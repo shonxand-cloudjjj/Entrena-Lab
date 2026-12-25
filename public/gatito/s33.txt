@@ -4,15 +4,15 @@
 ¡Hola! Hoy toca Medicina Interna: infecciones, terapia y cuidados paliativos.
 Es la semana más larga. Vamos por lo que más toman. ~ Medicina Interna: infectología y críticos
 == Lo grave | ["scale",[["bad","Sepsis","noradrenalina, media ≥65"],["bad","SDRA grave","PaO₂/FiO₂ <100: 6 ml/kg"],["bad","Meningitis >50 años","+ ampicilina"]]]
-Noradrenalina primero. ~ Noradrenalina, PAM ≥65 ~ Conarem Sub 2026
-Volumen corriente: seis por kilo. ~ 6 ml/kg, meseta ≤30 ~ Conarem Sub 2026
+En el shock séptico, el primer vasopresor es la noradrenalina. ~ Noradrenalina, PAM ≥65 ~ Conarem Sub 2026
+En el S D R A se ventila con poco volumen: seis mililitros por kilo. ~ 6 ml/kg, meseta ≤30 ~ Conarem Sub 2026
 Mayor con meningitis: ceftriaxona, vancomicina y ampicilina. ~ + ampicilina por Listeria ~ Conarem 2025
 == Pistas de germen | ["cards",[["🐑","Ovejas: Coxiella"],["🍷","Encías malas: anaerobios"],["💉","Drogas: S. aureus"],["🐀","Agua, ictericia, riñón: leptospira"]]]
-Ovejas o cabras: Coxiella. ~ Coxiella burnetii ~ Conarem 2022
-Amarillo, riñón y agua sucia: leptospirosis. ~ Leptospirosis ~ Conarem 2024
+Si trabaja con ovejas o cabras, pensá en Coxiella. ~ Coxiella burnetii ~ Conarem 2022
+Si está amarillo, le falla el riñón y estuvo en agua sucia, es leptospirosis. ~ Leptospirosis ~ Conarem 2024
 == Tratamientos | ["scale",[["ok","Criptococo","anfotericina + flucitosina"],["ok","Sífilis temprana","benzatínica 2,4"],["ok","Pneumocystis","trimetoprima-sulfa"]]]
 Tinta china positiva: anfotericina con flucitosina, dos semanas. ~ Criptococo ~ Conarem 2026
-Sífilis secundaria: una benzatínica. ~ Benzatínica 2,4 MU ~ Conarem 2026
+La sífilis secundaria se cura con una sola dosis de penicilina benzatínica. ~ Benzatínica 2,4 MU ~ Conarem 2026
 == ¡Listo! | ["cards",[["🦠","12 clases cortas"],["🐾","Un tema a la vez"]]]
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
@@ -22,13 +22,13 @@ La primera clase de esta semana no es de infecciones: es sobre cómo hablar con 
 Los cuidados paliativos no son dejar de tratar, sino tratar los síntomas. Vemos quién decide, cómo se escala el tratamiento del dolor, y qué se hace en los últimos días.
 == Decir la verdad | ["steps",["S: lugar tranquilo","P: ¿qué sabe?","I: ¿qué quiere saber?","K: contarle","E: acompañar la emoción","S: plan"]]
 La familia pide que no le digas. Él pregunta. Manda él. ~ Autonomía: informar ~ Conarem 2026
-K es dar el conocimiento. ~ K: conocimiento ~ Conarem 2023
-Después de decirlo, callate un ratito. ~ Silencio y empatía
+En el protocolo para dar malas noticias, la letra K es el momento de dar la información. ~ K: conocimiento ~ Conarem 2023
+Después de decirlo, quedate en silencio un momento, para que pueda reaccionar. ~ Silencio y empatía
 == Dolor | ["scale",[["ok","Leve","paracetamol"],["warn","Fuerte","morfina con horario + rescate"],["ok","De nervio","gabapentina"]]]
 Laxante desde el primer día. El estreñimiento no se pasa solo. ~ Opioide: estreñimiento, prevenir ~ Conarem 2023
-Dolor de nervio: gabapentina. ~ Gabapentina ~ Conarem 2023
+Para el dolor de un nervio se usa gabapentina. ~ Gabapentina ~ Conarem 2023
 Respira ocho por minuto y no despierta: naloxona de a poquito. ~ Naloxona ~ Conarem 2024
-Postrado y sin energía: dexametasona. ~ Dexametasona 8 mg ~ Conarem 2022
+Si está postrado y sin energía, la dexametasona puede mejorarlo por un tiempo. ~ Dexametasona 8 mg ~ Conarem 2022
 == Al final | ["scale",[["ok","Falta de aire","morfina en dosis baja"],["ok","Delirio","haloperidol"],["ok","Secreciones","escopolamina"]]]
 Morfina para la falta de aire no acelera la muerte. ~ Disnea: morfina
 Sacar un respirador que ya no ayuda es aceptado éticamente. ~ Retirar soporte fútil: ético
@@ -44,7 +44,7 @@ Rotar a fentanilo o metadona, a menor dosis. ~ Rotar opioide: fentanilo, metadon
 En el shock, a los tejidos no les llega suficiente oxígeno. El más frecuente en terapia es el séptico, en el que una infección abre todos los vasos y la presión se cae. ~ Shock: tocar la piel orienta
 Vemos cómo reconocer cada tipo tocando los pies del paciente, qué se hace en la primera hora de una sepsis, y el pulmón que se inunda después, que es el S D R A.
 == Tocar los pies | ["scale",[["bad","Fríos","corazón, sangrado, obstrucción"],["warn","Calientes","sepsis, anafilaxia"]]]
-Pies calientes: vasos abiertos. ~ Caliente: distributivo
+Si los pies están calientes, los vasos están abiertos: es un shock distributivo. ~ Caliente: distributivo
 Se mira por tres ventanas: piel, riñón y cerebro. ~ Ventanas: SNC, riñón, piel ~ Conarem 2022
 Dímero altísimo y presión que cae: embolia, obstructivo. ~ TEP: obstructivo ~ Conarem 2022
 == Sepsis | ["steps",["Lactato","Cultivos","Antibiótico <1 h","30 ml/kg","Noradrenalina","Buscar el foco"]]
@@ -52,13 +52,13 @@ Germen y receptores, y las citocinas se disparan. ~ PRR → citocinas ~ Conarem 
 El pulmón es el foco más común. ~ Foco: neumonía ~ Conarem 2023
 Fiebre no está en el quick S O F A. ~ qSOFA: sin temperatura ~ Conarem Sub 2023
 Necesita vasopresor y lactato mayor a dos: choque séptico. ~ Choque séptico ~ Conarem 2025
-Procalcitonina para decidir cuándo parar. ~ Procalcitonina ~ Conarem 2025
-No responde a dos vasopresores: hidrocortisona. ~ Refractario: hidrocortisona ~ Conarem Sub 2024
+La procalcitonina ayuda a decidir cuándo se puede suspender el antibiótico. ~ Procalcitonina ~ Conarem 2025
+Si no responde a dos vasopresores, se agrega hidrocortisona. ~ Refractario: hidrocortisona ~ Conarem Sub 2024
 == SDRA | ["bars",[["Leve",85,"200–300"],["Moderado",55,"100–200"],["Grave",28,"<100"]]]
-Menos de cien: grave. ~ Grave: <100 ~ Conarem Sub 2023
+Si el cociente de oxígeno es menor a cien, el S D R A es grave. ~ Grave: <100 ~ Conarem Sub 2023
 Seis por kilo de peso ideal, y meseta de treinta. ~ Protectora ~ Conarem Sub 2026
 Boca abajo dieciséis horas, si es menos de ciento cincuenta. ~ Prono: <150
-Seco: poco líquido y diuréticos. ~ Restricción hídrica ~ Conarem 2024
+Al paciente se lo mantiene más bien seco, con poco líquido y diuréticos. ~ Restricción hídrica ~ Conarem 2024
 == Caso | ["caso",["🩸","Mujer con choque séptico, dosis altas de noradrenalina. Mide 1,55 y pesa 95. La ventilan con 570 ml. Meseta 36.","¿Está bien, 6 por 95?"]]
 Los pulmones no engordan. Se usa el peso ideal. ~ Peso IDEAL, no real
 Un metro cincuenta y cinco: cuarenta y ocho kilos. Son doscientos noventa mililitros. ~ 48 kg × 6 = 290 ml
@@ -70,23 +70,23 @@ Se tolera el dióxido de carbono alto. ~ Hipercapnia permisiva
 El coma es la pérdida de la conciencia de la que no se puede despertar al paciente. Puede ser por algo que afecta a todo el cuerpo, como el azúcar baja, o por una lesión del cerebro. ~ Coma e infecciones del cerebro
 Después vemos las infecciones: la meningitis, que no puede esperar, la que da un hongo en pacientes con V I H, y el absceso.
 == Coma | ["scale",[["ok","Pupilas chicas que reaccionan","tóxico, metabólico, puente"],["bad","Una dilatada y fija","hernia: manitol"],["warn","Cheyne-Stokes","los dos hemisferios"]]]
-Glucosa, tiamina y naloxona, siempre. ~ Glucemia, tiamina, naloxona
-La mayoría es metabólico. ~ Metabólico: lo más común
-Cheyne Stokes: los dos hemisferios. ~ Bihemisférico ~ Conarem 2024
-Subaracnoidea: puede aturdir el corazón. ~ HSA: troponina, IC ~ Conarem 2023
+A todo paciente en coma se le controla la glucosa, y se le da tiamina y naloxona. ~ Glucemia, tiamina, naloxona
+La mayoría de los comas son de causa metabólica, no por una lesión del cerebro. ~ Metabólico: lo más común
+La respiración de Cheyne Stokes indica que sufren los dos hemisferios. ~ Bihemisférico ~ Conarem 2024
+Una hemorragia subaracnoidea puede dañar el corazón, y subir la troponina. ~ HSA: troponina, IC ~ Conarem 2023
 == Meningitis | ["scale",[["bad","Adulto","ceftriaxona + vancomicina"],["bad",">50, alcohol, embarazo","+ ampicilina"],["warn","Confuso desde el inicio","+ aciclovir"]]]
 Dexametasona antes o junto con la primera dosis. ~ Dexametasona antes o con el antibiótico
-Mayor de cincuenta: ampicilina por Listeria. ~ Listeria: ampicilina ~ Conarem 2025
-Epidemias: meningococo. ~ N. meningitidis ~ Conarem Sub 2025
+En mayores de cincuenta años se agrega ampicilina, para cubrir Listeria. ~ Listeria: ampicilina ~ Conarem 2025
+El que causa las epidemias es el meningococo. ~ N. meningitidis ~ Conarem Sub 2025
 Tomografía antes solo si está comatoso, con foco, papiledema o V I H. ~ TC antes: foco, coma, papiledema, inmunodepresión
 == Criptococo | ["steps",["VIH con CD4 <100","Cefalea de semanas","Tinta china +","Anfotericina + flucitosina 2 sem","Sacar líquido todos los días","Fluconazol"]]
 La presión es lo que mata: punciones repetidas. ~ Presión >25: punciones diarias
-Anfotericina con flucitosina, y después fluconazol. ~ Anfotericina B + flucitosina → fluconazol ~ Conarem 2026
-Antirretrovirales recién a las cuatro semanas. ~ TAR: a las 4–6 semanas
+Se empieza con anfotericina y flucitosina, y después se sigue con fluconazol. ~ Anfotericina B + flucitosina → fluconazol ~ Conarem 2026
+Los antirretrovirales se empiezan recién a las cuatro o seis semanas. ~ TAR: a las 4–6 semanas
 == Absceso | ["cards",[["👂","Oído, mastoides"],["🤕","Cefalea"],["🧲","Anillo en la RM"],["🚫","No punción lumbar"]]]
-Oído medio y mastoides. ~ Otitis, mastoiditis ~ Conarem 2025
-Más de dos y medio: aspirar. ~ >2,5 cm: aspirar
-Quistes con un puntito adentro: neurocisticercosis. ~ Neurocisticercosis: escólex
+Muchas veces la infección viene del oído medio o de la mastoides. ~ Otitis, mastoiditis ~ Conarem 2025
+Si mide más de dos centímetros y medio, se lo aspira. ~ >2,5 cm: aspirar
+Si hay quistes con un puntito adentro, es una neurocisticercosis. ~ Neurocisticercosis: escólex
 == Caso | ["caso",["🐱","Hombre con VIH, CD4 40. Hemiparesia, fiebre. Resonancia: varios anillos en los ganglios de la base. IgG de toxoplasma positiva.","¿Biopsia?"]]
 Varios anillos, C D cuatro bajo e I g G: toxoplasmosis. ~ Toxoplasmosis cerebral
 Se trata y se mira: pirimetamina con sulfadiazina, o trimetoprima sulfa. ~ Pirimetamina + sulfadiazina
@@ -100,19 +100,19 @@ Eso se calcula con un puntaje. Vemos cómo se usa, qué germen corresponde a cad
 Cero a uno, casa. Dos, sala. Tres o más, terapia. ~ CURB-65: 0–1 casa · 2 sala · ≥3 UCI ~ FCM-UNA 2025
 P S I clase uno: mortalidad cero coma uno. ~ PSI I: 0,1 % ~ Conarem 2021
 == Qué germen | ["scale",[["bad","Neumococo","el más común; un lóbulo"],["ok","Mycoplasma","joven sano"],["warn","Anaerobios","alcohol, encías"],["bad","S. aureus","después de la gripe"],["warn","Legionella","aire acondicionado, diarrea, sodio bajo"]]]
-Neumococo. ~ S. pneumoniae ~ Conarem Sub 2025
-Joven sano: Mycoplasma. ~ Mycoplasma ~ Conarem 2018 y 2025
-Alcohólico con gingivitis: anaerobios. ~ Anaerobios ~ Conarem 2025
-Ovejas: Coxiella. ~ Coxiella ~ Conarem 2022
+El germen más común de la neumonía es el neumococo. ~ S. pneumoniae ~ Conarem Sub 2025
+En un joven sano, pensá en Mycoplasma. ~ Mycoplasma ~ Conarem 2018 y 2025
+En un alcohólico con mala dentadura, pensá en bacterias anaerobias. ~ Anaerobios ~ Conarem 2025
+Si estuvo en contacto con ovejas, pensá en Coxiella. ~ Coxiella ~ Conarem 2022
 == Tratar | ["scale",[["ok","Casa, sano","amoxicilina o doxiciclina"],["warn","Sala","betalactámico + macrólido"],["bad","UCI","betalactámico + azitromicina o quinolona"]]]
-En terapia, siempre dos. ~ UCI: betalactámico + azitromicina ~ Conarem 2026
+En terapia intensiva se usan siempre dos antibióticos juntos. ~ UCI: betalactámico + azitromicina ~ Conarem 2026
 Cinco días, si está sin fiebre y estable. ~ ≥5 días
-Del hospital: Pseudomonas y estafilococo resistente. ~ Nosocomial: Pseudomonas, SARM
+En la neumonía del hospital hay que cubrir Pseudomonas y estafilococo resistente. ~ Nosocomial: Pseudomonas, SARM
 == Gripe | ["scale",[["warn","A","pandemias"],["ok","B","miositis en niños"],["bad","Grave","los dos pulmones"]]]
-Influenza B: le duelen las pantorrillas. ~ Tipo B: miositis ~ Conarem 2024
+La influenza B puede inflamar los músculos, y al niño le duelen las pantorrillas. ~ Tipo B: miositis ~ Conarem 2024
 Oseltamivir en dos días, o a cualquier hora si está internado. ~ Oseltamivir <48 h o internado
 == Caso | ["caso",["🩸","Mujer de 25 años, gripe hace 6 días, mejoraba. Hoy 40 de fiebre, tose sangre, cavidades en la placa, blancos 1.800, shock.","¿Qué germen agregás?"]]
-Mejoró y se desplomó: bacteria encima. ~ Mejora y recaída: sobreinfección
+Había mejorado y de golpe empeoró: a la gripe se le sumó una bacteria. ~ Mejora y recaída: sobreinfección
 Sangre, cavidades y leucopenia: estafilococo con toxina. ~ SARM con LPV: necrotizante
 Linezolid, que además frena la toxina. Oseltamivir igual. ~ Linezolid o vancomicina + clindamicina
 
@@ -121,39 +121,39 @@ Linezolid, que además frena la toxina. Oseltamivir igual. ~ Linezolid o vancomi
 La endocarditis es una infección de las válvulas del corazón. Las bacterias forman una masa sobre la válvula, que la destruye y suelta pedacitos que viajan por la sangre. ~ Endocarditis: bacterias en las válvulas
 Hay que sospecharla en alguien con fiebre y un soplo nuevo. Vemos cómo se confirma, quién la causa según el paciente, y cuándo se opera.
 == Sospechar | ["steps",["Fiebre + soplo","Tres hemocultivos ANTES","Ecocardiograma","Transesofágico","Duke"]]
-Tres hemocultivos antes del antibiótico. ~ 3 hemocultivos antes
+Se toman tres hemocultivos antes de empezar el antibiótico. ~ 3 hemocultivos antes
 Manchas en los dedos: Osler duele, Janeway no. ~ Osler: duele · Janeway: no
-Pericarditis no es típica. ~ No: pericarditis ~ FCM-UNA 2022
+La pericarditis no es típica de la endocarditis. ~ No: pericarditis ~ FCM-UNA 2022
 == Quién la causa | ["scale",[["bad","S. aureus","aguda, drogas, tricúspide"],["warn","Viridans","dientes, lenta"],["warn","S. bovis","COLONOSCOPIA"],["warn","Enterococo","orina, anciano"]]]
 Droga y nódulos en el pulmón: estafilococo en la tricúspide. ~ UDVP: S. aureus ~ Conarem 2026
-Bovis: buscá cáncer de colon. ~ S. bovis: colon ~ Conarem 2018
+Si el germen es el estreptococo bovis, hay que buscar un cáncer de colon. ~ S. bovis: colon ~ Conarem 2018
 == Operar | ["scale",[["bad","Hoy","rotura al pericardio, insuficiencia aguda"],["warn","Pronto","absceso, hongo, no cede"],["warn","Vegetación >10 mm","con embolia"]]]
 Rotura al saco pericárdico: el mismo día. ~ Mismo día ~ Conarem 2026
-P R que se alarga: absceso. ~ PR nuevo largo: absceso aórtico
+Si el P R del electro se alarga, hay un absceso cerca de la válvula aórtica. ~ PR nuevo largo: absceso aórtico
 Profilaxis solo en alto riesgo y encías: amoxicilina dos gramos. ~ Profilaxis: válvula protésica, endocarditis previa
 == Caso | ["caso",["🧠","Hombre de 40 años con fiebre, soplo y hemiparesia súbita. Lleva 2 horas. Hemocultivos en curso.","¿Alteplase?"]]
 Fiebre, soplo y derrame: embolia de una válvula infectada. ~ Embolia séptica ~ Conarem 2026
-Alteplase lo hace sangrar. ~ Alteplase: contraindicado en endocarditis
-Si es un vaso grande, trombectomía. ~ Trombectomía: opción
-Antibiótico, y no anticoagular. ~ Antibiótico; no anticoagular
+No se le da alteplase, porque el riesgo de que sangre es muy alto. ~ Alteplase: contraindicado en endocarditis
+Si está tapado un vaso grande, se puede hacer una trombectomía. ~ Trombectomía: opción
+El tratamiento es el antibiótico, y no se lo anticoagula. ~ Antibiótico; no anticoagular
 
 # 🦴 | Piel, hueso y articulación
 == De qué hablamos | ["steps", ["Piel", "Articulación y hueso", "Un caso para pensar"]]
 Las infecciones de la piel se clasifican por su profundidad, y cuanto más profundas, más urgentes. Después, la infección puede tomar una articulación o un hueso. ~ Piel, articulación y hueso del adulto
 Una articulación hinchada, roja y con fiebre se punza siempre, porque el pus la destruye en días. Vemos las pistas de cada una y su antibiótico.
 == Piel | ["scale",[["warn","Erisipela","borde neto, pierna"],["warn","Celulitis que vuelve","linfedema: estreptococo"],["bad","Ectima gangrenoso","neutropénico: Pseudomonas"]]]
-Placa roja de borde marcado: erisipela. ~ Erisipela ~ Conarem Sub 2024
-Linfedema: estreptococo. ~ Estreptococo ~ Conarem Sub 2023
-Mancha negra en un neutropénico: Pseudomonas. ~ Pseudomonas ~ Conarem 2018
+Una placa roja con el borde bien marcado es una erisipela. ~ Erisipela ~ Conarem Sub 2024
+En una pierna con linfedema, el germen típico es el estreptococo. ~ Estreptococo ~ Conarem Sub 2023
+Una mancha negra en un paciente sin neutrófilos es por Pseudomonas. ~ Pseudomonas ~ Conarem 2018
 Filaria, la causa más común de linfedema en el mundo. ~ Filariasis ~ Conarem 2025
 == Articulación y hueso | ["scale",[["bad","Séptica","rodilla, S. aureus: punzar y lavar"],["warn","Gonococo","joven, varias, pústulas"],["bad","Vértebra","dolor de espalda, fiebre a veces"]]]
-Rodilla, la más tomada. ~ Rodilla ~ Conarem 2021
-Vértebra: dolor de espalda. ~ Dorsalgia
-Estafilococo. ~ S. aureus ~ Conarem Sub 2025
-Años de fístula: puede volverse cáncer. ~ Crónica: malignización ~ Conarem 2018
+La articulación que más se infecta es la rodilla. ~ Rodilla ~ Conarem 2021
+Si se infecta una vértebra, el síntoma es el dolor de espalda. ~ Dorsalgia
+El germen más común es el estafilococo. ~ S. aureus ~ Conarem Sub 2025
+Una fístula que lleva años abierta puede transformarse en un cáncer. ~ Crónica: malignización ~ Conarem 2018
 == Caso | ["caso",["🔙","Diabético de 61 años. Dolor lumbar hace 5 semanas, VSG 110. Hoy, piernas débiles y no orina.","¿Reumatólogo la semana que viene?"]]
 Dolor, fiebre o V S G alta, y ahora déficit. ~ Absceso epidural espinal
-Resonancia de toda la columna, hoy. ~ RM urgente
+Necesita una resonancia de toda la columna hoy mismo. ~ RM urgente
 Vancomicina con ceftriaxona, y descomprimir. Si pasan dos días paralizado, no vuelve. ~ Antibiótico + cirugía <24 h
 
 # 💩 | Panza y orina
@@ -161,21 +161,21 @@ Vancomicina con ceftriaxona, y descomprimir. Si pasan dos días paralizado, no v
 En esta clase juntamos tres infecciones muy comunes del abdomen y la orina. En la intoxicación por comida, la pista es cuántas horas pasaron desde que comió. ~ Diarreas, peritonitis y orina
 En el cirrótico, la ascitis puede infectarse sola, y hay que punzarla. Y en la orina, lo importante es saber quién necesita tratamiento y quién no.
 == Por las horas | ["time",[["1–6 h","S. aureus: vómitos"],["8–16 h","C. perfringens"],[">16 h","Salmonella, Shigella, cólera"]]]
-Mayonesa y vómitos en horas: estafilococo. ~ S. aureus: 1–6 h ~ Conarem 2024
+Si comió mayonesa y vomita a las pocas horas, es la toxina del estafilococo. ~ S. aureus: 1–6 h ~ Conarem 2024
 Agua de arroz: cólera. Agua y sal, eso salva. ~ Cólera: rehidratación
-Shigella: poquito, con sangre y pujo. ~ Shigella: disentería, tenesmo
-Salmonella simple no lleva antibiótico. ~ Salmonella no tifoidea: sin antibiótico
+La Shigella da deposiciones chiquitas, con sangre, y muchas ganas de pujar. ~ Shigella: disentería, tenesmo
+La Salmonella común no necesita antibiótico en una persona sana. ~ Salmonella no tifoidea: sin antibiótico
 Clostridioides: la colonoscopia es la que menos ve. ~ C. difficile: colonoscopia, menor sensibilidad ~ Conarem 2023
 == Peritonitis espontánea | ["steps",["Cirrosis + ascitis","Fiebre o confusión","PUNZAR","≥250 neutrófilos","Cefotaxima + albúmina"]]
-Más de doscientos cincuenta. ~ PBE: ≥250 PMN ~ Conarem 2025
+Se confirma con más de doscientos cincuenta neutrófilos en el líquido. ~ PBE: ≥250 PMN ~ Conarem 2025
 Albúmina los días uno y tres, para cuidar el riñón. ~ Albúmina 1,5 y 1 g/kg
 == Orina | ["scale",[["ok","Cistitis","sin fiebre: nitrofurantoína, fosfomicina"],["bad","Pielonefritis","FIEBRE"],["bad","Obstruida","destapar hoy"]]]
 Lo que las separa es la fiebre. ~ Fiebre ~ Conarem 2025
-Fosfomicina: cistitis simple. ~ Fosfomicina ~ Conarem 2023
+Para una cistitis simple, una opción es la fosfomicina. ~ Fosfomicina ~ Conarem 2023
 == Caso | ["caso",["💨","Diabética de 60 años. Pielonefritis, shock. Tomografía: gas dentro del riñón y uréter dilatado.","¿Solo antibiótico?"]]
-Gas en el riñón: pielonefritis enfisematosa. ~ Pielonefritis enfisematosa
+Hay gas dentro del riñón: es una pielonefritis enfisematosa. ~ Pielonefritis enfisematosa
 Antibiótico, azúcar y drenaje por la piel. ~ Drenaje percutáneo + carbapenem
-Si no mejora, sacar el riñón. ~ Falla: nefrectomía
+Si no mejora con antibiótico y drenaje, hay que sacar el riñón. ~ Falla: nefrectomía
 
 # 🌹 | Transmisión sexual y sífilis
 == De qué hablamos | ["steps", ["Sífilis", "Otras", "VIH", "Un caso para pensar"]]
@@ -183,20 +183,20 @@ La sífilis se cura con penicilina, pero si no se trata pasa por varias etapas d
 Después vemos las otras infecciones de transmisión sexual, y el V I H: cómo se detecta y qué infecciones aparecen según las defensas.
 == Sífilis | ["time",[["Primaria","chancro"],["Secundaria","palmas, plantas, pelo a mechones"],["Latente","nada"],["Terciaria","aorta, cerebro"]]]
 Placas sin pelo en la nuca y manchas: secundaria. ~ Secundaria: alopecia en parches ~ Conarem 2019
-Temprana, una benzatínica. Tardía, tres. ~ Temprana: 1 · Tardía: 3 semanales ~ Conarem 2026
+La sífilis temprana se cura con una dosis de benzatínica. La tardía necesita tres. ~ Temprana: 1 · Tardía: 3 semanales ~ Conarem 2026
 Punción si V D R L de uno en treinta y dos o más. ~ LCR: VDRL ≥1/32 ~ Conarem 2019
 Hoy se pide sobre todo si hay síntomas del cerebro, ojo u oído. ~ 📝 Nota: indicación principal, síntomas neurológicos, oculares u óticos
 == Otras | ["scale",[["warn","Granuloma inguinal","roja, sangra, no duele: Klebsiella granulomatis"],["warn","Gonococo","ceftriaxona"],["ok","Tricomonas","solo nitroimidazoles"]]]
 Úlcera roja como carne, sin dolor: donovanosis. ~ Klebsiella granulomatis ~ Conarem 2020
-Azitromicina tres semanas o más. ~ Azitromicina ≥3 semanas
+Se trata con azitromicina durante tres semanas o más. ~ Azitromicina ≥3 semanas
 == VIH | ["scale",[["bad","<200","Pneumocystis"],["bad","<100","toxoplasma, criptococo"],["bad","<50","citomegalovirus, micobacteria"]]]
 Tratamiento a todos, con cualquier C D cuatro. ~ TAR a todos
 Empieza el tratamiento y empeora: es la defensa que volvió. ~ IRIS ~ Conarem 2026
-Pneumocystis: trimetoprima sulfa en dosis alta. ~ TMP-SMX ~ Conarem 2026
+La neumonía por Pneumocystis se trata con trimetoprima sulfa en dosis alta. ~ TMP-SMX ~ Conarem 2026
 Corticoide, si la presión de oxígeno es menor a setenta. ~ + prednisona si PaO₂ <70
 == Caso | ["caso",["🩹","Hombre que tuvo relaciones sin preservativo hace 20 horas con alguien con VIH sin tratamiento.","¿Le pedís el test y que vuelva en un mes?"]]
-Hay ventana: setenta y dos horas. ~ PEP: <72 h
-Tenofovir, lamivudina y dolutegravir, veintiocho días. ~ TDF/3TC + DTG × 28 días
+Todavía está a tiempo: la profilaxis sirve hasta las setenta y dos horas. ~ PEP: <72 h
+Se le dan tenofovir, lamivudina y dolutegravir durante veintiocho días. ~ TDF/3TC + DTG × 28 días
 Test hoy, a las seis semanas y a los tres meses. ~ Serología 0, 6 y 12 semanas
 Hepatitis B, sífilis, y hablar de la prevención de todos los días. ~ Ofrecer PrEP
 
@@ -205,20 +205,20 @@ Hepatitis B, sífilis, y hablar de la prevención de todos los días. ~ Ofrecer 
 La tuberculosis y la lepra las causan bacterias de la misma familia, que crecen muy lento. Por eso el tratamiento dura meses y lleva varios remedios juntos. ~ Dos bacterias parecidas, dos enfermedades lentas
 En la tuberculosis, lo que más preguntan es el efecto malo de cada remedio. En la lepra, cómo se diferencian sus dos formas, según las defensas del paciente.
 == Tuberculosis | ["steps",["Tos >2–3 semanas","Baciloscopía + GeneXpert","4 remedios 2 meses","2 remedios 4 meses","Contactos"]]
-Vuelve arriba y atrás. ~ Reactivación: apical y posterior ~ Conarem Sub 2023
+Cuando se reactiva, aparece en la parte de arriba y de atrás del pulmón. ~ Reactivación: apical y posterior ~ Conarem Sub 2023
 Con V I H contagia menos, porque hace menos cavernas. ~ VIH: menos infectante ~ Conarem Sub 2023
-Afuera del pulmón, ganglios. ~ Extrapulmonar con VIH: ganglionar ~ Conarem Sub 2025
+Fuera del pulmón, el lugar más común son los ganglios. ~ Extrapulmonar con VIH: ganglionar ~ Conarem Sub 2025
 Pleura: linfocitos, no neutrófilos. A D A alta. ~ Pleural: linfocitos, ADA >40 ~ Conarem 2021
-En el examen, embarazada: nueve meses. ~ Embarazo: 9 meses ~ Conarem 2019
+Para el examen, en la embarazada el tratamiento dura nueve meses. ~ Embarazo: 9 meses ~ Conarem 2019
 La O M S usa el esquema común de seis. ~ 📝 Nota: OMS, 2HRZE/4HR también en embarazo
 == Los efectos | ["scale",[["bad","Isoniazida","hígado, nervios: piridoxina"],["ok","Rifampicina","orina naranja, interacciones"],["warn","Pirazinamida","hígado, gota"],["bad","Etambutol","los colores"]]]
 Etambutol: ve mal el rojo y el verde. ~ Etambutol: neuritis óptica
 Antes de un anti T N F: P P D de cinco ya es positiva. ~ PPD ≥5: tratar y esperar ≥1 mes ~ Conarem Sub 2026
 == Lepra | ["scale",[["ok","Tuberculoide","pocas, no siente"],["bad","Lepromatosa","muchas, cara de león"],["warn","Reacción 1","roja, nervio: prednisona"],["warn","Reacción 2","nódulos, fiebre: talidomida"]]]
-Mancha que no siente: lepra. ~ Mancha anestésica
+Una mancha en la piel donde no se siente nada es lepra. ~ Mancha anestésica
 No se contagia de piel a piel. ~ No por contacto piel-piel ~ Conarem 2020
 Reacción uno: prednisona, porque puede perder el nervio. ~ Tipo 1: prednisona
-Reacción dos: talidomida, jamás en embarazo. ~ Tipo 2: talidomida
+La reacción tipo dos se trata con talidomida, que está prohibida en el embarazo. ~ Tipo 2: talidomida
 == Caso | ["caso",["🟡","Hombre en la 3.ª semana de tratamiento para TB. Náuseas, amarillo, TGP 420.","¿Seguís porque la TB es peor?"]]
 Con síntomas y tres veces lo normal, se para todo. ~ Suspender: >3× con síntomas o >5× sin
 Cuando baja, se devuelven de a uno: primero rifampicina. ~ Reintroducir: R → H → Z
@@ -230,20 +230,20 @@ Estas enfermedades tienen algo en común: la pista está en lo que hizo el pacie
 Varias son frecuentes en nuestra región. Vemos el dato que delata a cada una, y su tratamiento.
 == Leptospira | ["steps",["Agua con orina de rata","Fiebre, pantorrillas","Ojos rojos","Mejora y vuelve","Amarillo + riñón + sangra"]]
 Bilirrubina alta, creatinina alta, y plaquetas bajas. ~ Weil: ictericia + LRA + sangrado ~ Conarem 2024
-Leve: doxiciclina. ~ Doxiciclina ~ Conarem 2021
-Grave: penicilina, ceftriaxona o cefotaxima. ~ Grave: cefotaxima 1 g c/6 h × 7 d ~ Conarem Sub 2024
-Para prevenir, doxiciclina. ~ Profilaxis: doxiciclina ~ Conarem 2022
+Si es leve, se trata con doxiciclina. ~ Doxiciclina ~ Conarem 2021
+Si es grave, se usa penicilina, ceftriaxona o cefotaxima en la vena. ~ Grave: cefotaxima 1 g c/6 h × 7 d ~ Conarem Sub 2024
+También se puede prevenir con doxiciclina. ~ Profilaxis: doxiciclina ~ Conarem 2022
 == Brucella | ["cards",[["🧀","Queso sin pasteurizar"],["🌊","Fiebre que ondula"],["🦴","Espalda, sacroilíaca"],["🥚","Testículo"]]]
-Campo, fiebre ondulante y testículo hinchado. ~ Brucelosis ~ Conarem 2022 y FCM-UNA 2025
+Un hombre del campo, con fiebre que va y viene y un testículo hinchado, tiene brucelosis. ~ Brucelosis ~ Conarem 2022 y FCM-UNA 2025
 Doxiciclina con gentamicina o rifampicina, seis semanas. ~ Doxiciclina 6 sem + aminoglucósido
 == Chagas y leishmania | ["scale",[["bad","Chagas","vinchuca: corazón, esófago, colon"],["bad","Leishmania visceral","bazo enorme, todo bajo, fiebre"],["warn","Cutánea","úlcera sin dolor, borde alto"]]]
 Lo primero en el Chagas es el bloqueo de rama derecha. ~ Chagas: BRD + HBAI
-Benznidazol. ~ Benznidazol o nifurtimox
-Antimonio: electrocardiograma. ~ Antimonial: ECG ~ Conarem 2020
-Visceral: anfotericina liposomal. ~ Visceral: anfotericina liposomal
+El Chagas se trata con benznidazol. ~ Benznidazol o nifurtimox
+El antimonio puede alterar el corazón, así que se controla con electrocardiogramas. ~ Antimonial: ECG ~ Conarem 2020
+La forma visceral se trata con anfotericina liposomal. ~ Visceral: anfotericina liposomal
 == Paludismo y toxinas | ["scale",[["bad","Falciparum","coma: artesunato"],["warn","Vivax","primaquina, ver G6PD"],["bad","Tétanos","metronidazol + inmunoglobulina"],["bad","Botulismo","baja: antitoxina"]]]
 Parálisis que baja desde los ojos: botulismo. ~ Botulismo ~ Conarem 2022
-Tétanos: metronidazol. ~ Metronidazol ~ Conarem Sub 2026
+En el tétanos, el antibiótico es el metronidazol. ~ Metronidazol ~ Conarem Sub 2026
 == Caso | ["caso",["🌊","Hombre de 35 años después de una inundación. Fiebre, ojos rojos, pantorrillas. Hoy tose sangre, amarillo, creatinina 4, potasio 3,0.","¿Dengue?"]]
 Riñón mal con potasio BAJO: muy de leptospira. ~ LRA con hipopotasemia
 Sangra por el pulmón: es lo que más mata. ~ Hemorragia pulmonar
@@ -255,18 +255,18 @@ Los hongos graves atacan casi siempre a personas con las defensas bajas: diabét
 Cada hongo tiene un escenario típico. Después vemos qué infección esperar según los meses que pasaron de un trasplante, y un parásito que despierta con los corticoides.
 == Hongos | ["scale",[["bad","Aspergilo","neutropénico, halo: voriconazol"],["bad","Mucor","cetoacidosis, nariz negra: anfotericina + CIRUGÍA"],["warn","Candidemia","sacar el catéter, fondo de ojo"]]]
 Cetoacidosis y costra negra en la nariz: mucormicosis. ~ Mucormicosis rinocerebral
-Voriconazol no sirve para mucor. ~ Voriconazol: no cubre mucor
-Asmático con tapones marrones: aspergilosis alérgica. ~ ABPA: IgE >1.000, corticoide
+El voriconazol no sirve para la mucormicosis. ~ Voriconazol: no cubre mucor
+Un asmático que escupe tapones marrones tiene una aspergilosis alérgica. ~ ABPA: IgE >1.000, corticoide
 == Trasplante | ["time",[["<1 mes","las del hospital"],["1–6 meses","CMV, Pneumocystis"],[">6 meses","las de todos"]]]
-Del primero al cuarto mes: citomegalovirus. ~ CMV: 1–4 meses ~ Conarem 2023
-Ganciclovir. ~ Valganciclovir
-Sin bazo: neumococo. ~ Asplenia: neumococo ~ Conarem Sub 2025
+Entre el primer y el cuarto mes, la infección típica es el citomegalovirus. ~ CMV: 1–4 meses ~ Conarem 2023
+Se trata con ganciclovir. ~ Valganciclovir
+El que no tiene bazo corre peligro con el neumococo. ~ Asplenia: neumococo ~ Conarem Sub 2025
 == Gusanos | ["scale",[["warn","Pasan por el pulmón","áscaris, uncinaria, strongyloides"],["warn","Taenia solium","cerebro"]]]
-Ancylostoma pasa por el pulmón. ~ Ancylostoma ~ Conarem 2018
+El Ancylostoma pasa por el pulmón antes de llegar al intestino. ~ Ancylostoma ~ Conarem 2018
 == Caso | ["caso",["👃","Hombre de 48 años, pH 7,1, glucosa 480. Dolor en la cara, ojo hinchado, y una mancha negra en el paladar.","¿Sinusitis?"]]
-Negro es tejido muerto. ~ Escara negra: angioinvasión
+El color negro significa que ese tejido está muerto. ~ Escara negra: angioinvasión
 Quirófano hoy, a sacar todo lo muerto. ~ Desbridamiento urgente
-Anfotericina liposomal, y corregir la acidosis. ~ Anfotericina 5–10 mg/kg + corregir CAD
+Se le da anfotericina liposomal, y se corrige la acidosis. ~ Anfotericina 5–10 mg/kg + corregir CAD
 Cada doce horas de demora, empeora mucho. ~ No esperar el cultivo
 
 # 🔎 | Fiebre y manchas: no se te escape
@@ -275,13 +275,13 @@ Un paciente con fiebre y manchas puede tener algo sencillo, o algo que lo mata e
 Ahí no se espera ningún análisis: se trata. Vemos cómo reconocerlas, y al final la fiebre que dura semanas sin que se encuentre la causa.
 == Mancha violeta y fiebre | ["scale",[["bad","Meningococo","horas: antibiótico ya"],["bad","Dengue grave","choque"],["bad","Endocarditis","soplo"],["bad","PTT","sin infección"]]]
 Al principio puede ser rosada, y después se pone violeta. ~ Meningococo: inicia maculopapular ~ Conarem Sub 2024
-Antibiótico antes de cualquier estudio. ~ Antibiótico inmediato
+El antibiótico se da antes que cualquier estudio. ~ Antibiótico inmediato
 == Fiebre de origen desconocido | ["steps",["Preguntar todo de nuevo","Suspender fármacos","Cultivos, TAC","PET","No dar antibiótico a ciegas"]]
-Tuberculosis, endocarditis, abscesos, linfoma y arteritis. ~ Infección, inflamación, cáncer
+Las causas que más se buscan son tuberculosis, endocarditis, abscesos, linfoma y arteritis. ~ Infección, inflamación, cáncer
 Si está estable, no le tapes la fiebre con antibiótico o corticoide. ~ Estable: no tratar empíricamente
 == Caso | ["caso",["✈️","Mujer de 30 años, volvió hace 9 días de África. Fiebre 40, confusa, plaquetas 32.000, creatinina 2,5. Tomó mal la profilaxis.","¿Qué pedís en la primera hora?"]]
 Fiebre y viaje a zona endémica: paludismo hasta demostrar lo contrario. ~ Fiebre + viaje: gota gruesa
-Confusa y con riñón malo: grave. ~ Paludismo grave
+Está confusa y le falla el riñón: es un paludismo grave. ~ Paludismo grave
 Artesunato en vena, y mirar la glucosa. ~ Artesunato IV + glucemia
 Una gota gruesa negativa no alcanza: se repite tres veces. ~ Negativa: repetir ×3
 Con esto cerramos la semana treinta y tres. ¡La más larga, doc, y la terminaste!

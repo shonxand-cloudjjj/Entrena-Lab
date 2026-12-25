@@ -8,7 +8,7 @@ Orina concentrada y con poco sodio: el riñón está bien, le falta sangre. Es p
 Con el contraste, la creatinina sube a las veinticuatro a cuarenta y ocho horas. ~ Contraste: sube a las 24–48 h ~ Conarem 2021 y 2023
 == Crónica | ["cards",[["🫀","Pericarditis urémica: diálisis urgente"],["🖥️","Primer estudio: ecografía"],["🩸","Anemia: falta eritropoyetina"]]]
 La pericarditis urémica es indicación absoluta de diálisis. ~ Pericarditis urémica: diálisis urgente ~ Conarem 2022 y 2024
-La imagen inicial es la ecografía. ~ Ecografía: la más útil al inicio ~ Conarem 2021
+En la enfermedad crónica, el primer estudio de imagen es la ecografía. ~ Ecografía: la más útil al inicio ~ Conarem 2021
 En la hemodiálisis, lo agudo más frecuente es la hipotensión. ~ Hemodiálisis: hipotensión ~ Conarem Sub 2023 y 2025
 == El glomérulo | ["scale",[["bad","Nefrítico","hematuria, hipertensión, cilindros eritrocíticos"],["warn","Nefrótico","más de 3 g de proteínas, edema, lípidos altos"]]]
 Nefrítico es sangre y presión. Nefrótico es proteína y edema. ~ Nefrítico: hematuria + hipertensión ~ FCM-UNA 2025
@@ -55,7 +55,7 @@ El cursillo dice que sube la depuración. Es al revés: sube la creatinina y la 
 Más riesgo si ya tiene nefropatía, sobre todo diabética. ~ Riesgo: nefropatía diabética previa
 == Lisis tumoral | ["cards",[["⬆️","Potasio"],["⬆️","Fósforo"],["⬆️","Ácido úrico"],["⬇️","Calcio"]]]
 Empezó quimio por un linfoma y dejó de orinar: lisis tumoral. ~ Lisis tumoral: hiperpotasemia ~ Conarem 2020
-Todo sube, menos el calcio. ~ ↑K, ↑P, ↑ácido úrico, ↓Ca
+Al romperse las células tumorales suben el potasio, el fósforo y el ácido úrico. Lo único que baja es el calcio. ~ ↑K, ↑P, ↑ácido úrico, ↓Ca
 == Posrenal y anuria | ["scale",[["warn","Posrenal","próstata, vejiga neurógena, sonda tapada"],["bad","Anuria total de entrada","obstrucción completa u oclusión de arteria renal"]]]
 En la obstruida, el sedimento puede ser normal, o tener sangre y leucocitos. ~ Posrenal: sedimento normal, hematuria o piuria ~ FCM-UNA 2022
 Anuria completa desde el inicio es rara. Pensá en obstrucción total o en la arteria renal tapada. ~ Anuria inicial: arteria renal ocluida ~ Conarem 2024
@@ -105,10 +105,10 @@ A un riñón con daño crónico no lo podemos curar, pero sí podemos frenar la 
 Vemos qué remedios lo protegen, qué estudios se piden, cuándo se empieza la diálisis y qué tipos hay.
 == Frenar el daño | ["scale",[["ok","Ayudan","IECA o ARA-II, glifozinas, presión 130/80"],["bad","Evitar","AINE, metformina, meperidina, gadolinio si TFG <30"]]]
 Los I E C A bajan la presión dentro del glomérulo y frenan la caída. ~ IECA/ARA-II: menos proteinuria
-Nada de antiinflamatorios. ~ Sin AINE
+Hay que evitar los antiinflamatorios, porque le quitan sangre al riñón. ~ Sin AINE
 Gadolinio, no si el filtrado es menor a treinta. ~ Gadolinio: evitar en estadios 4–5
 == Ecografía y biopsia | ["scale",[["warn","Riñones chicos","crónica: no biopsiar"],["warn","Grandes a pesar de todo","diabetes, amiloidosis, VIH"]]]
-Primero, ecografía. Riñones chiquitos: es crónico. ~ Ecografía: estudio inicial ~ Conarem 2021
+El primer estudio es la ecografía. Si los riñones están chiquitos, el daño es crónico. ~ Ecografía: estudio inicial ~ Conarem 2021
 La excepción es la diabetes, que los agranda. ~ Diabetes, amiloide y VIH: tamaño normal o grande
 == Diálisis | ["scale",[["ok","Hemodiálisis","fístula: el acceso que más dura"],["ok","Peritoneal","complicación: peritonitis por estafilococo"]]]
 Se empieza con síntomas urémicos o filtrado menor a diez. ~ TFG <10, uremia o refractarios ~ Conarem Sub 2026
@@ -138,11 +138,11 @@ Microalbuminuria, de treinta a trescientos miligramos por día. ~ Micro: 30–30
 Es el primer signo del riñón diabético, y también avisa riesgo cardíaco. ~ Primer signo de nefropatía diabética
 == Los cilindros hablan | ["cards",[["🔴","Eritrocíticos: glomerulonefritis"],["⚪","Leucocitarios: intersticial, pielonefritis"],["🟤","Granulosos pardos: necrosis"],["🧈","Grasos: nefrótico"],["▫️","Hialinos: normal, prerrenal"]]]
 Un cilindro es un molde del túbulo. Lo que tiene adentro te dice qué se rompió. ~ Cilindro = origen renal
-Rojos, glomérulo. Blancos, intersticio. Pardos, túbulo. ~ Rojo: glomérulo · Blanco: intersticio · Pardo: túbulo
+Cilindros de glóbulos rojos indican daño del glomérulo. Los de blancos, del intersticio. Y los pardos, del túbulo. ~ Rojo: glomérulo · Blanco: intersticio · Pardo: túbulo
 == Por qué se hincha | ["steps",["Pierde albúmina","El líquido se va al tejido","El hígado fabrica de más","Suben los lípidos y los coagulantes"]]
 El hígado quiere compensar la albúmina y fabrica todo de más, también colesterol. ~ Hígado: ↑ lipoproteínas
 Además pierde antitrombina por la orina. Por eso hace trombos. ~ Pierde antitrombina III: trombosis
-Y pierde inmunoglobulinas: infecciones por neumococo. ~ Pierde IgG: infecciones
+También pierde anticuerpos por la orina, y por eso tiene infecciones por neumococo. ~ Pierde IgG: infecciones
 
 # 🔴 | Síndromes nefríticos
 == De qué hablamos | ["steps", ["Postestreptocócica", "IgA", "Lupus", "Pulmón y riñón", "Un caso para pensar", "El complemento"]]
@@ -150,7 +150,7 @@ En el síndrome nefrítico, el colador del riñón está inflamado. Por eso pasa
 Hay varias enfermedades que lo causan. Para separarlas sirven tres datos: la edad, si hubo una infección antes, y el complemento en la sangre.
 == Postestreptocócica | ["time",[["1–3 semanas","después de la faringitis"],["2–6 semanas","después de la piel"],["3–6 semanas","se resuelve en niños"]]]
 Niño con orina color coca cola, semanas después de una faringitis o de un impétigo. ~ 2–14 años; faringitis 1–3, piel 2–6 semanas
-C tres bajo, C cuatro normal. ~ C3 bajo, C4 normal
+En el laboratorio, el complemento C tres está bajo, y el C cuatro es normal. ~ C3 bajo, C4 normal
 == IgA | ["cards",[["🤧","Durante el resfrío"],["🔴","Hematuria"],["👨","Varón, 20–30 años"]]]
 Si orina sangre en los mismos días del resfrío, no semanas después, es I g A. ~ IgA: hematuria con la infección respiratoria
 Es de las más comunes del mundo, y suele ser benigna. ~ De las más comunes; suele ser benigna
@@ -176,9 +176,9 @@ En las crioglobulinas baja sobre todo el C cuatro. ~ Crioglobulinas: C4 bajo
 En el síndrome nefrótico, el colador no está inflamado, pero quedó flojo y deja pasar muchísima proteína. Al perder albúmina, el líquido se sale de los vasos, y el paciente se hincha. ~ Nefrótico: el glomérulo deja escapar proteínas
 La causa depende de la edad: en el niño es casi siempre una, y en el adulto hay que biopsiar.
 == En el niño | ["cards",[["👶","70–90 % del nefrótico infantil"],["🔬","Óptica normal"],["🦶","Podocitos sin pies"],["💊","Prednisona"]]]
-Niño hinchado con proteinuria: cambios mínimos. ~ Cambios mínimos: 70–90 % en niños
+Un niño hinchado con mucha proteína en la orina tiene, casi siempre, enfermedad de cambios mínimos. ~ Cambios mínimos: 70–90 % en niños
 Con el microscopio común no se ve nada. Con el electrónico, los pies de los podocitos borrados. ~ Electrónica: borramiento de podocitos
-Responde a corticoides. ~ Prednisona
+Se trata con prednisona, y responde muy bien. ~ Prednisona
 == En el adulto | ["scale",[["bad","Membranosa","anti-PLA2R en 70 %; la que más trombosa"],["warn","Focal y segmentaria","VIH: forma colapsante"],["warn","Diabética","la más común de enfermedad terminal"]]]
 Membranosa: el anticuerpo es contra el receptor de fosfolipasa A dos. ~ Anti-PLA2R tipo M: membranosa ~ Conarem 2020
 Y es la que más trombosis hace, sobre todo de la vena renal. ~ Trombosis de la vena renal
@@ -200,13 +200,13 @@ En el niño se biopsia si no responde, o si tiene menos de un año. ~ Biopsia en
 En esta clase juntamos dos grupos. El primero son enfermedades de herencia, en las que la membrana del filtro está mal fabricada. El segundo son enfermedades donde los vasos chiquitos del riñón se llenan de coágulos. ~ Defecto del filtro o coágulos en los vasos chicos
 En el segundo grupo bajan las plaquetas y se rompen los glóbulos rojos. Es una emergencia, y hay que saber separar las dos principales.
 == Membrana basal | ["scale",[["bad","Alport","hematuria + sordera + ojo; ligado a X"],["ok","Membrana delgada","solo hematuria, familiar y benigna"]]]
-Hematuria con sordera: Alport. ~ Alport: sordera, lenticono, colágeno IV
+Si hay sangre en la orina y además sordera, pensá en el síndrome de Alport. ~ Alport: sordera, lenticono, colágeno IV
 Hematuria sola, sin proteinuria ni hipertensión, en varios de la familia: membrana delgada. ~ Membrana fina: sin proteinuria ni hipertensión ~ Conarem 2022
 == Microangiopatías | ["scale",[["bad","SHU","niño, E. coli O157:H7, manda el riñón"],["bad","PTT","adulto, ADAMTS13, manda el cerebro"]]]
 Niño con diarrea con sangre que deja de orinar: síndrome hemolítico urémico. ~ SHU: E. coli O157:H7
 Adulto con síntomas neurológicos: púrpura trombótica. Se trata con plasmaféresis. ~ PTT: déficit de ADAMTS13; plasmaféresis
 == Infecciones | ["cards",[["Hepatitis B","membranosa"],["Hepatitis C","crioglobulinémica"],["Sífilis","membranosa"],["VIH","focal colapsante"]]]
-Cada infección tiene su lesión preferida. ~ Hep. B y sífilis: membranosa · Hep. C: crioglobulinas
+Cada infección suele dar un tipo de lesión distinto en el riñón, y eso lo preguntan. ~ Hep. B y sífilis: membranosa · Hep. C: crioglobulinas
 == Caso | ["caso",["👧","Niña de 4 años. Diarrea con sangre hace una semana; ahora pálida, con petequias y no orina. Esquistocitos.","¿Le das antibiótico?"]]
 Anemia, plaquetas bajas y riñón: la tríada del síndrome urémico hemolítico. ~ Anemia microangiopática + plaquetas bajas + IRA
 Antibiótico no, y antidiarreico tampoco: aumentan la toxina. ~ Sin antibióticos ni loperamida
@@ -224,14 +224,14 @@ Es importante reconocerla, porque si se suspende ese remedio a tiempo, el riñó
 Tomó un antibiótico, y a la semana tiene fiebre, manchas y la creatinina alta. ~ Aguda: reacción alérgica a un fármaco ~ FCM-UNA 2024
 En la orina hay leucocitos, cilindros leucocitarios y sangre. ~ Piuria, cilindros de leucocitos, hematuria ~ Conarem Sub 2023
 Los eosinófilos en orina ya no se recomiendan. ~ Eosinofiluria: ni sensible ni específica
-Primero se saca el fármaco. ~ Suspender el fármaco
+Lo primero, y lo más importante, es suspender el remedio que la causó. ~ Suspender el fármaco
 == Corticoides sí o sí | ["cards",[["💧","Sjögren"],["🫁","Sarcoidosis"],["🦋","Lupus"],["👁️","Con uveítis"],["🧬","IgG4"],["🔵","Granulomatosa"]]]
-Estas seis llevan corticoides de entrada. ~ Indicación absoluta de corticoides ~ Conarem Sub 2025
+Hay seis situaciones en las que los corticoides se dan desde el principio. ~ Indicación absoluta de corticoides ~ Conarem Sub 2025
 == Crónicas | ["scale",[["warn","Litio","diabetes insípida nefrógena: amilorida"],["warn","Analgésicos","riesgo de cáncer urotelial"],["warn","Reflujo","infecciones en la infancia, hipertensión"],["warn","Mieloma","cilindros de cadenas ligeras"]]]
 Toma litio y orina muchísimo: diabetes insípida nefrógena. ~ Litio: diabetes insípida nefrógena
 Anciano con falla renal sin explicación: pensá en mieloma. ~ Anciano sin causa clara: mieloma
 == Caso | ["caso",["💊","Mujer de 60 años con omeprazol hace 2 meses. Cansada, creatinina 2,8, leucocitos en orina y urocultivo negativo. Sin fiebre.","¿Puede ser el omeprazol?"]]
-Sí. Leucocitos sin bacterias: piuria estéril. ~ Piuria estéril: nefritis intersticial
+Sí: hay leucocitos en la orina pero no hay bacterias. Eso se llama piuria estéril. ~ Piuria estéril: nefritis intersticial
 Los protectores gástricos son una causa muy común hoy, y casi nunca dan fiebre ni manchas. ~ IBP: causa frecuente, sin la tríada clásica
 Se suspende. Si en una semana no mejora, corticoide. ~ Suspender; sin mejoría en 1 semana: corticoide
 == Glomérulo o túbulo | ["scale",[["bad","Glomérulo","mucha proteína, sangre, presión alta"],["warn","Túbulo e intersticio","poca proteína, orina mucho, acidosis"]]]
@@ -248,7 +248,7 @@ El de ácido úrico se forma con orina ácida: pH de cinco coma cinco o menos. ~
 == Estruvita | ["steps",["Proteus, Klebsiella, Providencia","Ureasa: pH mayor a 8","Crece rápido","Cálculo coraliforme"]]
 La estruvita es la piedra de la infección. ~ Bacterias con ureasa: Proteus, Klebsiella ~ Conarem Sub 2025
 == Qué hacer | ["kidney","stone"]
-Se confirma con tomografía sin contraste. ~ TC sin contraste
+El diagnóstico se confirma con una tomografía sin contraste, que muestra casi todas las piedras. ~ TC sin contraste
 Si mide menos de seis milímetros, suele salir solo. ~ >6 mm: difícil que pase solo
 Obstrucción más infección es urgencia: hay que drenar ya. ~ Obstrucción + infección: drenaje inmediato
 Y para que no vuelva, orinar dos litros por día. ~ Prevención: ≥2 L de orina al día

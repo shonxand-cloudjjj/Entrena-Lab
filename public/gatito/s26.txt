@@ -4,18 +4,18 @@
 ¡Hola! Hoy toca Pediatría: vías aéreas, hepatitis, V I H, dengue y covid.
 Dengue cae siempre. Vamos. ~ Pediatría: respiratorio e infecciones
 == Dengue | ["scale",[["ok","Sin alarma","casa, líquidos"],["warn","Con alarma","dolor de panza, vómitos: internar"],["bad","Grave","choque, sangrado, órgano"]]]
-Con signos de alarma se interna. ~ Con alarma: internar ~ Conarem 2024
+El niño con dengue que tiene signos de alarma se interna. ~ Con alarma: internar ~ Conarem 2024
 Grave es choque por plasma que se escapa. ~ Grave: extravasación ~ Conarem 2018 y 2023
 Leucocitos bajos no es signo de alarma. ~ Leucopenia: no es alarma ~ FCM-UNA 2024
 == Vía aérea | ["scale",[["warn","Crup","perro, estridor; signo de la aguja"],["bad","Epiglotitis","babea, sentado; pulgar"],["warn","Bronquiolitis","<2 años, silba; score de Tal"]]]
-Estridor en reposo: internar. ~ Crup: estridor en reposo ~ Conarem 2024
-Aguja en la placa: crup. ~ Signo de la aguja ~ Conarem 2019
+En el crup, si hace ruido al respirar estando quieto, se interna. ~ Crup: estridor en reposo ~ Conarem 2024
+En la placa del crup, la tráquea se ve afinada como la punta de una aguja. ~ Signo de la aguja ~ Conarem 2019
 Quejido: el problema está en el pulmón. ~ Quejido: parénquima ~ Conarem 2025
 == Oído | ["cards",[["👂","Tímpano rojo y abombado"],["💊","Amoxicilina 90 mg/kg/día"],["👀","Mayor de 2, leve: 48 h mirar"]]]
 Amoxicilina noventa, diez días en el chico. ~ Amoxicilina 90 mg/kg/día ~ Conarem Sub 2025
 == Neumonía | ["chest","derrame"]
-Neumatocele: estafilococo. ~ Neumatocele: S. aureus ~ Conarem 2022
-Neumococo sensible: ampicilina. ~ Neumococo: ampicilina ~ Conarem 2023
+Si en la placa hay bolsas de aire en el pulmón, pensá en estafilococo. ~ Neumatocele: S. aureus ~ Conarem 2022
+Si es un neumococo sensible, alcanza con ampicilina. ~ Neumococo: ampicilina ~ Conarem 2023
 == ¡Listo! | ["cards",[["🦟","8 clases cortas"],["🐾","Un tema a la vez"]]]
 Ese fue el resumen. Elegí una clase y la vemos despacio.
 
@@ -24,14 +24,14 @@ Ese fue el resumen. Elegí una clase y la vemos despacio.
 El resfrío común es un virus que inflama la nariz. Un niño puede tener entre seis y ocho por año, y se cura solo. ~ Resfrío y las dos cosas en que se complica
 A veces el moco tapa el oído o los senos de la cara, y ahí crecen bacterias: aparecen la otitis y la sinusitis. Vemos cuándo hace falta un antibiótico, y cuándo no.
 == Resfrío | ["cards",[["🦠","Rinovirus"],["📅","7–10 días"],["🍯","Miel: >1 año"],["🚫","Sin jarabes"]]]
-Mocos, sin fiebre, come bien: rinovirus. ~ Rinovirus ~ Conarem Sub 2025
+Un niño con mocos, sin fiebre y que come bien tiene un resfrío, casi siempre por rinovirus. ~ Rinovirus ~ Conarem Sub 2025
 Los jarabes con dextrometorfano no sirven, y pueden intoxicar. ~ Dextrometorfano: ineficaz y tóxico ~ Conarem 2020
-Miel no, antes del año: botulismo. ~ <1 año: no miel
-Se complica con otitis. ~ Complicación: otitis media
+La miel no se da antes del año, por el riesgo de botulismo. ~ <1 año: no miel
+La complicación más común del resfrío es la otitis media. ~ Complicación: otitis media
 == Otitis | ["scale",[["bad","Antibiótico","<6 meses, grave, los dos oídos <2 años, supura"],["ok","Mirar 48 h","mayor de 2, leve, un oído"]]]
 Rojo no alcanza: tiene que estar abombado. ~ Diagnóstico: tímpano abombado
 Mayor de dos y sin gravedad: analgésico y mirar. ~ >2 años leve: observar 48 h ~ Conarem 2019
-Neumococo, hemófilo y moraxella. ~ Neumococo, H. influenzae, Moraxella ~ FCM-UNA 2021
+Las tres bacterias que la causan son el neumococo, el Haemophilus y la Moraxella. ~ Neumococo, H. influenzae, Moraxella ~ FCM-UNA 2021
 Si no mejora en dos días: amoxicilina con clavulánico. ~ Falla: amoxicilina-clavulánico
 == Sinusitis | ["scale",[["warn","Diez días sin mejorar",""],["warn","Mejoró y empeoró",""],["bad","Fiebre alta + pus 3 días",""]]]
 Es lo que dura, no el color del moco. ~ >10 días, recaída, o grave
@@ -40,7 +40,7 @@ El cursillo dice que la aguda dura tres meses. Aguda es menos de treinta días. 
 == Caso | ["caso",["👁️","Niño de 7 años con sinusitis. Ojo hinchado, le duele al moverlo, está salido para afuera y ve doble.","¿Preseptal u orbitaria?"]]
 Duele al mover, sale y ve doble: ya está adentro de la órbita. ~ Celulitis orbitaria
 Preseptal: hinchado, pero el ojo se mueve bien. ~ Preseptal: motilidad normal
-Tomografía, antibiótico en vena y oculista. ~ TC + ceftriaxona + vancomicina
+Necesita una tomografía, antibiótico en la vena, y que lo vea un oftalmólogo. ~ TC + ceftriaxona + vancomicina
 
 # 🐶 | Garganta y laringe
 == De qué hablamos | ["steps", ["Garganta", "Crup", "Epiglotitis", "Traqueítis", "Un caso para pensar"]]
@@ -57,9 +57,9 @@ Estridor en reposo: adrenalina nebulizada, y mirarlo tres horas. ~ Adrenalina ne
 == Epiglotitis | ["cards",[["🤤","Babea"],["🧍","Sentado, cuello adelante"],["🌡️","Tóxico, sin tos"],["🚫","No le mires la garganta"]]]
 Babea, no traga, sentado como un trípode. ~ Trípode + sialorrea
 No lo acuestes ni le metas un bajalenguas. Al quirófano, a intubar. ~ Vía aérea en quirófano
-Pulgar en la placa de perfil. ~ Signo del pulgar
+En la placa de perfil, la epiglotis hinchada se ve como un pulgar. ~ Signo del pulgar
 == Traqueítis | ["scale",[["bad","Parecía crup","pero fiebre alta y no mejora con adrenalina"],["bad","S. aureus","pus que tapa: intubar"]]]
-Cinco a siete años, y tóxico. ~ Traqueítis: 5–7 años ~ Conarem 2019
+La traqueítis aparece entre los cinco y siete años, y el niño se ve muy enfermo. ~ Traqueítis: 5–7 años ~ Conarem 2019
 == Caso | ["caso",["🗣️","Niño de 4 años con fiebre. No quiere mover el cuello, babea, voz de papa caliente. No hay rigidez meníngea clásica.","¿Dónde buscás?"]]
 No mueve el cuello por dolor, y babea: absceso atrás de la garganta. ~ Absceso retrofaríngeo
 Placa de perfil: espacio delante de las vértebras muy ancho. ~ Rx: espacio prevertebral ancho
@@ -71,17 +71,17 @@ La bronquiolitis es una infección por virus de los bronquios más chiquitos, en
 Es la causa más común de internación del bebé en invierno. Vemos cómo se mide la gravedad, y por qué casi ningún remedio sirve.
 == Qué es | ["steps",["Virus sincitial","Moco y células muertas","Tapa bronquios de 1 mm","Aire que entra y no sale","Silba, se cansa"]]
 Es de mirar y escuchar. No hace falta placa. ~ Diagnóstico clínico ~ Conarem 2021
-Peor al tercer día. ~ Máximo riesgo: primeras 72 h
+El peor momento suele ser alrededor del tercer día. ~ Máximo riesgo: primeras 72 h
 == Score de Tal | ["bars",[["Leve",30,"≤5"],["Moderada",65,"6–8"],["Grave",100,"9–12"]]]
 Frecuencia, silbidos, tiraje y color o saturación. ~ Tal: FR, sibilancias, tiraje, cianosis
-Cuatro puntos: leve. ~ Tal 4: leve ~ Conarem 2026
+Con cuatro puntos en el score de Tal, la bronquiolitis es leve. ~ Tal 4: leve ~ Conarem 2026
 == Tratar | ["scale",[["ok","Sí","oxígeno, aspirar nariz, hidratar, alto flujo"],["bad","No","salbutamol, corticoide, antibiótico, kinesio"]]]
 Nada de rutina funciona. Aire, agua y paciencia. ~ Soporte: O₂, aspiración, hidratación
-Nirsevimab previene en el bebé. ~ Prevención: nirsevimab, vacuna materna
+Se puede prevenir con nirsevimab, que es un anticuerpo que se le da al bebé. ~ Prevención: nirsevimab, vacuna materna
 Internar: menor de tres meses, prematuro, apnea o no come. ~ Internar: <3 meses, apnea, no come
 == Caso | ["caso",["💤","Bebé de 5 semanas, prematuro de 33. Mocos hace un día. La mamá dice que dejó de respirar y se puso azul 20 segundos.","¿Está bien porque no silba?"]]
 En el muy chico, la apnea puede ser lo único. ~ Apnea: primer signo en <2 meses
-Internar con monitor. ~ Internar monitorizado
+Hay que internarlo, con un monitor que controle el oxígeno. ~ Internar monitorizado
 Cafeína y alto flujo ayudan. A veces necesita respirador. ~ CNAF; intubar si se repite
 
 # 🫁 | Neumonía y derrame
@@ -93,17 +93,17 @@ Respira rápido: es el signo que más vale. ~ Taquipnea: el más sensible
 En el examen, para el escolar marcaron neumococo, estreptococo B y estafilococo. ~ Escolar ~ Conarem 2024
 El estreptococo B es del recién nacido. En el escolar pensá en neumococo y mycoplasma. ~ 📝 Nota: escolar, neumococo y Mycoplasma
 == Tratar | ["scale",[["ok","Casa","amoxicilina 90 mg/kg"],["warn","Internado","ampicilina"],["warn","Muy grave","ceftriaxona + vancomicina"],["ok","Atípica","azitromicina"]]]
-Ampicilina en dosis alta para neumococo. ~ Ampicilina 300 mg/kg/día ~ Conarem 2023
+Para el neumococo se usa ampicilina en dosis alta. ~ Ampicilina 300 mg/kg/día ~ Conarem 2023
 == Derrame | ["chest","derrame"]
 Fiebre que sigue a los dos o tres días: buscá líquido. ~ No mejora a las 48–72 h: ecografía
 Pus, p H bajo o glucosa baja: tubo. ~ Empiema: tubo ± fibrinolítico
-Bolsas de aire: estafilococo. ~ Neumatocele ~ Conarem 2022
+Si aparecen bolsas de aire dentro del pulmón, el germen suele ser el estafilococo. ~ Neumatocele ~ Conarem 2022
 == Lobar congénito | ["cards",[["🎈","Un lóbulo se infla"],["⬅️","Superior izquierdo"],["🚫","No poner tubo"],["🔪","Lobectomía"]]]
 El más tomado es el superior izquierdo. ~ Enfisema lobar: LSI ~ Conarem 2020
 == Caso | ["caso",["😷","Niña de 9 años. Fiebre baja y tos seca hace 2 semanas, juega. Placa mucho peor que la nena. Hb bajó a 8, Coombs positivo.","¿Qué germen?"]]
 La placa está peor que la paciente: atípica. ~ «Neumonía caminante»: Mycoplasma
-Anemia con Coombs: aglutininas frías. ~ Crioaglutininas: hemólisis
-Azitromicina, y mantenerla abrigada. ~ Azitromicina + evitar frío
+Tiene anemia y la prueba de Coombs es positiva: el Mycoplasma le provocó aglutininas frías. ~ Crioaglutininas: hemólisis
+Se le da azitromicina, y hay que mantenerla abrigada, porque el frío rompe los glóbulos. ~ Azitromicina + evitar frío
 
 # 🦠 | Tuberculosis y VIH
 == De qué hablamos | ["steps", ["TB en el niño", "VIH", "Un caso para pensar"]]
@@ -118,12 +118,12 @@ Meningitis: base del cerebro, y un año de tratamiento. ~ Meníngea: 12 meses + 
 == VIH | ["time",[["Embarazo","tratamiento a la mamá"],["Parto","mayor riesgo; zidovudina"],["6 semanas","zidovudina al bebé"],["18 meses","recién ahí sirve el anticuerpo"]]]
 La mayoría se contagia en el parto. ~ Transmisión: parto
 Antes de los dieciocho meses, carga viral, no anticuerpos. ~ <18 meses: PCR
-No dar pecho. ~ Lactancia: no
+En nuestro medio, la madre con V I H no debe dar el pecho. ~ Lactancia: no
 Pneumocystis en el menor de un año con C D cuatro bajo. ~ P. jirovecii ~ Conarem Sub 2025
-Trimetoprima sulfa desde las seis semanas. ~ TMP-SMX desde las 4–6 semanas
+Al bebé expuesto se le da trimetoprima sulfa desde las seis semanas, más o menos. ~ TMP-SMX desde las 4–6 semanas
 == Caso | ["caso",["😮‍💨","Bebé de 4 meses. Respira a 80, satura 78, sin fiebre alta, placa en vidrio esmerilado. No sube de peso, candidiasis que vuelve.","¿Qué pedís?"]]
 Hipoxia enorme y cándida: Pneumocystis, y detrás, V I H. ~ P. jirovecii → VIH
-Trimetoprima sulfa con corticoide, sin esperar. ~ TMP-SMX + prednisona
+Se empieza trimetoprima sulfa con corticoide, sin esperar la confirmación. ~ TMP-SMX + prednisona
 P C R de V I H al bebé, y prueba a la mamá. ~ PCR VIH al bebé + madre
 
 # 🟡 | Hepatitis
@@ -131,19 +131,19 @@ P C R de V I H al bebé, y prueba a la mamá. ~ PCR VIH al bebé + madre
 La hepatitis es la inflamación del hígado, y en el niño la causa más común son los virus. La A es la más frecuente, y muchas veces pasa sin que nadie se dé cuenta. ~ Hepatitis viral en el niño
 La B importa porque, si el bebé se contagia al nacer, casi siempre se vuelve crónica. Vemos cómo leer sus análisis, y qué avisa que el hígado está fallando.
 == Las letras | ["scale",[["ok","A y E","por la boca, no quedan"],["bad","B","parto; el recién nacido queda crónico 90 %"],["bad","C","la que más se cronifica"]]]
-A: boca, nunca crónica. ~ VHA: solo aguda
+La hepatitis A se contagia por la boca, y nunca se vuelve crónica. ~ VHA: solo aguda
 Contagia hasta siete días después de ponerse amarillo. ~ VHA: hasta 7 días de ictericia ~ Conarem 2026
 Incubación en el examen: quince a diecinueve días. ~ Incubación A ~ Conarem 2022
 En los libros es de quince a cincuenta, con promedio de veintiocho. ~ 📝 Nota: 15–50 días, media 28
 Contacto en la guardería: vacuna, mejor que inmunoglobulina. ~ Posexposición: vacuna ~ Conarem 2021
 == Marcadores de B | ["scale",[["bad","HBsAg","la tiene"],["ok","Anti-HBs solo","vacunado"],["ok","Anti-HBs + anti-HBc","la pasó"],["bad","HBeAg","contagia mucho"]]]
-Vacunado: un solo anticuerpo. ~ Vacunado: solo anti-HBs
+El que está vacunado tiene un solo marcador positivo: el anticuerpo contra la superficie. ~ Vacunado: solo anti-HBs
 Mamá positiva: vacuna más inmunoglobulina en doce horas. ~ RN: vacuna + HBIG <12 h
 == Lo que avisa que falla | ["cards",[["🩸","TP largo"],["🧠","Confuso"],["🍬","Azúcar baja"],["⬇️","Transaminasas que caen de golpe"]]]
 Lo que mide el hígado es el tiempo de protrombina, no las transaminasas. ~ Función: TP/INR
 == Caso | ["caso",["⬇️","Niño con hepatitis A. TGP bajó de 3.000 a 400 en dos días. Duerme de día, INR 3,2, glucemia 45.","¿Mejora?"]]
 No. Bajaron porque ya no quedan células. ~ Caen enzimas + ↑ INR + encefalopatía: falla
-Falla hepática aguda. ~ Insuficiencia hepática aguda
+Está confuso y no coagula: es una falla hepática aguda. ~ Insuficiencia hepática aguda
 Glucosa, y a un centro con trasplante hoy. ~ Glucosa + traslado a centro de trasplante
 
 # 🦟 | Dengue
@@ -174,15 +174,15 @@ Si el hematocrito baja y sigue mal, está sangrando: sangre. ~ ↓ Hto + choque:
 En los niños, el covid casi siempre es leve, o ni siquiera da síntomas. Por eso no nos detenemos mucho en la fase aguda. ~ Covid: en el niño suele ser leve
 Lo que hay que conocer es lo que puede venir semanas después: un síndrome inflamatorio que toma varios órganos y se parece a la enfermedad de Kawasaki.
 == Lo común | ["cards",[["2–14","días de incubación"],["🤧","Leve casi siempre"],["🚫","No come"],["🫁","Le cuesta respirar"]]]
-De dos a catorce días. ~ Incubación: 2–14 días ~ Conarem 2025
+Los síntomas aparecen entre dos y catorce días después del contagio. ~ Incubación: 2–14 días ~ Conarem 2025
 Rechaza la comida o está seco: alarma. ~ Alarma: deshidratación, no come ~ Conarem 2023
-Dexametasona solo si necesita oxígeno. ~ Dexametasona: solo con O₂
+La dexametasona se usa solo si el niño necesita oxígeno. ~ Dexametasona: solo con O₂
 == Lo que viene después | ["steps",["2–6 semanas","Fiebre","Panza","Ojos rojos, manchas","Corazón, choque"]]
 Se parece a Kawasaki, pero es más grande, con panza y choque. ~ SIM-P: >5 años, GI, shock
-Inmunoglobulina con corticoide, y ecocardiograma. ~ IgIV + metilprednisolona
+Se trata con inmunoglobulina y corticoide, y se le hace un ecocardiograma. ~ IgIV + metilprednisolona
 Con dolor de pecho y covid: internar. ~ Internar en referencia ~ Conarem 2024
 == Caso | ["caso",["🫀","Niño de 10 años, tuvo covid hace un mes. Fiebre de 4 días, vómitos, ojos rojos, presión 75/40, fracción de eyección 38 %.","¿Le pasás 60 ml/kg?"]]
-Con ese corazón, no. ~ FE baja: bolos chicos de 5–10 ml/kg
-Adrenalina o milrinona temprano. ~ Inotrópico precoz
+Con un corazón que bombea tan poco, no se le puede dar mucho líquido de golpe. ~ FE baja: bolos chicos de 5–10 ml/kg
+Se empieza temprano con adrenalina o milrinona, para ayudar al corazón. ~ Inotrópico precoz
 Inmunoglobulina, corticoide, aspirina baja, y controlar coronarias. ~ IgIV + corticoide + AAS baja
 Con esto cerramos la semana veintiséis. ¡Muy bien, doc!

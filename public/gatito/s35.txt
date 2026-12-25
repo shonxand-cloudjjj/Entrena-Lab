@@ -4,15 +4,15 @@
 ¡Hola! Hoy toca Ginecología: los cánceres de la mujer.
 Vamos con lo que más toman. ~ Ginecología oncológica
 == Papiloma | ["scale",[["bad","16","el más oncogénico"],["ok","Bajo grado","se va solo"]]]
-Dieciséis, el que más cáncer hace. ~ HPV 16 ~ Conarem 2025 y Sub 2026
-Bajo grado suele irse sola. ~ LSIL: regresa ~ Conarem 2025
+El tipo dieciséis es el que causa más casos de cáncer. ~ HPV 16 ~ Conarem 2025 y Sub 2026
+La lesión de bajo grado suele desaparecer sola. ~ LSIL: regresa ~ Conarem 2025
 == Cuello | ["layers",["I: solo cuello","II: vagina alta o parametrio","III: pared, vagina baja o riñón","IV: vejiga, recto, lejos"]]
 Tres B: llega a la pared pélvica, o tapa el riñón. ~ IIIB: pared pélvica ~ Conarem 2025
 Uno A uno: alcanza con un cono. ~ IA1: conización ~ Conarem 2019
 == Vulva | ["cards",[["🎯","Ganglios: lo que más pronostica"],["🧭","Drena a la ingle"]]]
-Ganglios. ~ Ganglios ~ Conarem 2018 y Sub 2025
+En el cáncer de vulva, lo que más influye en el pronóstico son los ganglios. ~ Ganglios ~ Conarem 2018 y Sub 2025
 == Ovario | ["scale",[["bad","Riesgo","no tuvo hijos"],["ok","Ayuda","que no quede tumor"]]]
-Nuliparidad. ~ Nuliparidad ~ Conarem 2025
+No haber tenido hijos aumenta el riesgo de cáncer de ovario. ~ Nuliparidad ~ Conarem 2025
 Se saca todo lo que se pueda, para que la quimio funcione. ~ Citorreducción ~ Conarem 2025
 == ¡Listo! | ["cards",[["🎀","7 clases cortas"],["🐾","Un tema a la vez"]]]
 Ese fue el resumen. Elegí una clase y la vemos despacio.
@@ -22,25 +22,25 @@ Ese fue el resumen. Elegí una clase y la vemos despacio.
 El cáncer de cuello del útero lo causa el virus del papiloma, y tarda muchos años en aparecer. Antes pasa por lesiones que todavía no son cáncer y que se curan. ~ El cáncer de cuello avisa años antes
 Por eso es uno de los pocos cánceres que se puede evitar. Vemos cómo el virus daña la célula, cómo se clasifican esas lesiones, y qué se hace con cada resultado.
 == El virus | ["steps",["Se contagia por contacto","90 % se va en 2 años","16 o 18 que se queda","CIN 2–3","10–15 años: cáncer"]]
-Contacto directo, piel con piel. ~ Contacto directo ~ Conarem Sub 2023
+El virus se contagia por el contacto directo, piel con piel. ~ Contacto directo ~ Conarem Sub 2023
 La mayoría de las mujeres lo elimina sola. ~ 90 % aclara en 2 años
 Tabaco y defensas bajas lo ayudan a quedarse. ~ Persiste: tabaco, VIH
 Anticonceptivos por muchos años suben un poco el riesgo. ~ ACO prolongados: ↑ leve
-La vacuna da muchísima defensa. ~ Muy inmunogénica ~ Conarem 2020
+La vacuna genera muchísima más defensa que la infección natural. ~ Muy inmunogénica ~ Conarem 2020
 == Los grados | ["bars",[["CIN 1",12,"1 %"],["CIN 2",30,"5 %"],["CIN 3",60,">12 %"]]]
 C I N tres pasa a invasor en más del doce por ciento. ~ CIN 3: >12 % ~ Conarem 2024
 C I N uno se mira dos años antes de tocar. ~ CIN 1: tratar si persiste >2 años
 == La colposcopía | ["cards",[["⚪","Ácido acético: blanca"],["🟤","Lugol: no se pinta"],["🧩","Mosaico, puntos"],["🎯","Biopsia"]]]
 El vinagre junta la cromatina, y se ve blanco. ~ Acético: aglomera cromatina ~ Conarem 2022
-Vasos raros, como comas: ya invade. ~ Vasos atípicos: invasión
+Si en la colposcopia se ven vasos raros, con forma de comas, el cáncer ya invade. ~ Vasos atípicos: invasión
 == Tratar | ["scale",[["ok","CIN 2–3","asa o cono"],["warn","Joven que quiere hijos, CIN 2","se puede mirar"],["warn","Embarazada","esperar al parto"]]]
 El cono profundo puede acortar el cuello, y dar partos prematuros. ~ Cono: riesgo de parto prematuro
-Sigue el control por veinticinco años. ~ Seguimiento: 25 años
+Después del tratamiento, los controles siguen durante veinticinco años. ~ Seguimiento: 25 años
 == Vulva | ["scale",[["warn","Tipo usual","joven, virus, varias"],["bad","Diferenciado","mayor, liquen, una: peor"]]]
-Usual, verrugoso: joven. ~ VIN usual: jóvenes ~ Conarem 2020
+La lesión de tipo usual se ve como verrugas, y aparece en mujeres jóvenes. ~ VIN usual: jóvenes ~ Conarem 2020
 == Caso | ["caso",["🤰","Embarazada de 14 semanas. Papanicolaou de alto grado. Colposcopía: blanca densa, sin vasos atípicos. Biopsia: CIN 3.","¿Cono?"]]
-No hay invasión: se puede esperar. ~ CIN 3 en embarazo: diferir
-Nada de raspado del canal. ~ Legrado endocervical: contraindicado
+Como no hay invasión, se puede esperar a que termine el embarazo. ~ CIN 3 en embarazo: diferir
+No se le hace raspado del canal del cuello, porque está embarazada. ~ Legrado endocervical: contraindicado
 Colposcopía cada trimestre, y otra a las seis semanas del parto. ~ Control c/12 sem + 6 sem posparto
 Solo se hace cono si se sospecha que invade. ~ Cono: solo si sospecha invasión
 
@@ -51,24 +51,24 @@ Todo el tratamiento depende de hasta dónde llegó. Si está en el cuello, se pu
 == Cómo se ve | ["cards",[["🩸","Sangra después de relaciones"],["💧","Flujo feo"],["🦵","Pierna hinchada, espalda, riñón: avanzado"]]]
 Sangrado con las relaciones: mirá el cuello. ~ Sangrado poscoital
 Epidermoide, el más común. Es de mujeres más jóvenes. ~ Edad más joven ~ FCM-UNA 2023
-Si infiltra, suele ulcerarse. ~ Infiltrante: ulcerado ~ Conarem Sub 2025
+Cuando el tumor crece hacia adentro, suele ulcerarse. ~ Infiltrante: ulcerado ~ Conarem Sub 2025
 Si ves una lesión, biopsia. El Papanicolaou puede dar normal. ~ Lesión visible: biopsia
 == FIGO | ["scale",[["ok","I","solo cuello; IA1: ≤3 mm"],["warn","IIA","vagina de arriba"],["bad","IIB","parametrio"],["bad","III","pared, vagina baja, riñón, ganglios"],["bad","IV","vejiga, recto, lejos"]]]
-Uno: solo cuello. ~ I: cuello ~ FCM-UNA 2022
+En el estadio uno, el tumor está solamente en el cuello. ~ I: cuello ~ FCM-UNA 2022
 Toma vagina alta, sin parametrio: dos A. ~ IIA ~ Conarem 2021 y 2022
 Más de cuatro centímetros, dos A dos. ~ IIA2: >4 cm
 En la clasificación vieja, más de cuatro en el cuello era uno B dos. Hoy es uno B tres. ~ 📝 Nota: FIGO 2009 IB2 >4 cm = FIGO 2018 IB3 ~ Conarem 2020
 Para los ganglios, lo más exacto es sacarlos. ~ Linfadenectomía: la más precisa ~ Conarem Sub 2023
-Parametrio: resonancia. ~ Parametrio: RM
+Para ver si tomó el parametrio, el mejor estudio es la resonancia. ~ Parametrio: RM
 == Tratar | ["scale",[["ok","IA1","cono o histerectomía simple"],["ok","IB–IIA chico","radical + ganglios"],["bad","IIB o más","radio + cisplatino"]]]
-Desde el parametrio, no se opera. ~ ≥IIB: quimiorradiación
+Si ya llegó al parametrio, no se opera: se trata con radioterapia y quimioterapia. ~ ≥IIB: quimiorradiación
 Radical: los vasos se ligan en su origen. Simple: en el istmo. ~ Tipo III: origen · Simple: istmo ~ Conarem 2025 y Sub 2026
 Quiere hijos y es chico: se saca solo el cuello. ~ Traquelectomía radical
 Dos B: cuarenta y cuatro por ciento a cinco años, en el examen. ~ IIB: 44 % ~ Conarem 2025
 == Caso | ["caso",["🫘","Mujer de 45 años. Sangrado, tumor hasta la pared. Creatinina 7, los dos riñones dilatados, potasio 6,4.","¿Radioterapia mañana?"]]
-Tapa los uréteres: tres B. ~ Hidronefrosis: IIIB
+El tumor le está tapando los uréteres, y eso ya lo hace un estadio tres B. ~ Hidronefrosis: IIIB
 Primero el potasio, y destapar el riñón. ~ Corregir K + nefrostomía
-Sin riñón no puede recibir cisplatino. ~ Cisplatino: requiere función renal
+Con el riñón dañado no puede recibir cisplatino. ~ Cisplatino: requiere función renal
 Si sangra mucho: taponar, y radio de urgencia. ~ Sangrado: taponamiento + radioterapia hemostática
 
 # 🌿 | Vulva y vagina
@@ -77,42 +77,42 @@ El cáncer de vulva es poco frecuente, y le da sobre todo a mujeres mayores que 
 Vemos cómo se trata, otras lesiones de la vulva, y el cáncer de vagina, que la mayoría de las veces viene de otro lado.
 == Vulva | ["scale",[["warn","Joven","papiloma"],["warn","Mayor","liquen escleroso"],["bad","Pica años","y nadie miró"]]]
 Mayor que se rasca hace años: mirala y biopsiá. ~ Prurito crónico: biopsia
-Nace en la línea de Hart. ~ Línea de Hart ~ Conarem 2023
+Suele nacer en la línea de Hart, donde la piel se junta con la mucosa. ~ Línea de Hart ~ Conarem 2023
 Va a los ganglios de la ingle. ~ Drena: inguinales ~ Conarem 2024
-Fascia superficial del periné: Colles. ~ Colles ~ Conarem 2024
+La capa superficial del periné se llama fascia de Colles. ~ Colles ~ Conarem 2024
 == Tratar | ["steps",["Sacar con 1–2 cm sanos","Invade ≤1 mm: sin ganglios","Más, o >2 cm: ganglios","Centinela si <4 cm","Pierna hinchada"]]
 Un margen de uno a dos centímetros es buen pronóstico. ~ Margen 1–2 cm ~ Conarem Sub 2024
-Más de dos centímetros: ganglios inguinales. ~ >2 cm: linfadenectomía ~ Conarem 2022
-Linfedema, lo que queda. ~ Linfedema ~ Conarem 2020
+Si mide más de dos centímetros, hay que estudiar los ganglios de la ingle. ~ >2 cm: linfadenectomía ~ Conarem 2022
+La secuela más común es que se le hinchen las piernas, por el linfedema. ~ Linfedema ~ Conarem 2020
 == Paget y otros | ["scale",[["warn","Paget","eccema rojo; 10–20 % con adenocarcinoma"],["bad","Melanoma","el 2.º"],["bad","Sarcoma","va por sangre"]]]
-Paget: buscá otro cáncer atrás. ~ Paget: 10–20 % adenocarcinoma ~ Conarem Sub 2023
-Sarcoma: por la sangre. ~ Sarcoma: hematógena ~ Conarem Sub 2023
+La enfermedad de Paget puede acompañar a otro cáncer, así que hay que buscarlo. ~ Paget: 10–20 % adenocarcinoma ~ Conarem Sub 2023
+El sarcoma da metástasis por la sangre. ~ Sarcoma: hematógena ~ Conarem Sub 2023
 == Vagina | ["scale",[["bad","Epidermoide","el más común"],["warn","Células claras","mamá tomó dietilestilbestrol"],["bad","Botrioide","nena, racimo de uvas"]]]
 Lo más común es que venga de otro lado, del cuello. ~ Vaginal: más común secundario
-Primario: epidermoide. ~ Epidermoide ~ Conarem Sub 2023
-Tres: pared pélvica. ~ III: pared pélvica ~ Conarem Sub 2025
+El cáncer que nace en la propia vagina suele ser epidermoide. ~ Epidermoide ~ Conarem Sub 2023
+Si llega a la pared de la pelvis, es un estadio tres. ~ III: pared pélvica ~ Conarem Sub 2025
 En la niña, rabdomiosarcoma. En la adulta, leiomiosarcoma. ~ 📝 Nota: Conarem 2020 marcó ambos en dos versiones; depende de la edad
 == Caso | ["caso",["🍇","Nena de 3 años. Sangra, y asoman por la vagina unas bolitas como uvas.","¿Cuerpo extraño?"]]
 Es lo que hay que descartar primero, pero esto se ve. ~ Niña con sangrado: examinar bajo anestesia
-Racimo de uvas: sarcoma botrioide. ~ Rabdomiosarcoma botrioide
-Biopsia, quimio primero, y cirugía conservadora. ~ Quimioterapia → cirugía conservadora
+Parece un racimo de uvas y es una nena: es un sarcoma botrioide. ~ Rabdomiosarcoma botrioide
+Se hace la biopsia, se empieza con quimio, y después una cirugía que conserve lo más posible. ~ Quimioterapia → cirugía conservadora
 
 # 🧱 | Endometrio
 == De qué hablamos | ["steps", ["El riesgo", "Los dos tipos", "Diagnóstico y etapa", "Un caso para pensar"]]
 El endometrio es la capa interna del útero. El estrógeno lo hace crecer, y la progesterona lo frena. Si hay estrógeno solo, durante años, crece de más y puede volverse cáncer. ~ Endometrio: sangrado después de la menopausia
 La ventaja es que avisa temprano: una mujer que sangra después de la menopausia tiene que estudiarse siempre.
 == El riesgo | ["steps",["Grasa fabrica estrógeno","No ovula: sin progesterona","Crece sin freno","Hiperplasia","Atipia: 29 %"]]
-Estrógeno sin progesterona. ~ Estrógeno sin oposición
-Obesidad. ~ Obesidad ~ Conarem 2020
+El riesgo principal es recibir estrógeno durante años sin progesterona que lo frene. ~ Estrógeno sin oposición
+La obesidad aumenta el riesgo, porque la grasa fabrica estrógeno. ~ Obesidad ~ Conarem 2020
 Hiperplasia con atipia: veintinueve por ciento progresa. ~ Atípica: 29 % ~ Conarem Sub 2026
 Anticonceptivos un año protegen, por el progestágeno. ~ ACO ≥1 año: protege ~ Conarem 2022
-Tamoxifeno y Lynch suben. ~ ↑: tamoxifeno, Lynch
+También lo aumentan el tamoxifeno y el síndrome de Lynch. ~ ↑: tamoxifeno, Lynch
 == Los dos tipos | ["scale",[["ok","I","endometrioide; obesa; bueno"],["bad","II","seroso, claras; posmenopausia; malo"]]]
-Endometrioide, el más común. ~ Endometrioide ~ FCM-UNA 2022
+El tipo más común es el endometrioide. ~ Endometrioide ~ FCM-UNA 2022
 Células claras: menos del cinco por ciento. ~ Claras: <5 % ~ Conarem 2020
 == Diagnóstico y etapa | ["layers",["IA: menos de la mitad del músculo","IB: la mitad o más","II: cuello","III: anexos, vagina, ganglios","IV: vejiga, intestino, lejos"]]
-Sangra después de la menopausia: biopsia. ~ Sangrado posmenopáusico: biopsia
-Endometrio irregular en la ecografía: sospechoso. ~ Patrón heterogéneo: cáncer ~ Conarem 2024
+Toda mujer que sangra después de la menopausia necesita una biopsia. ~ Sangrado posmenopáusico: biopsia
+Si el endometrio se ve irregular en la ecografía, es sospechoso de cáncer. ~ Patrón heterogéneo: cáncer ~ Conarem 2024
 C A ciento veinticinco, el único marcador útil. ~ CA-125 ~ Conarem Sub 2024
 Cuanto más entra en el músculo, más viaja. ~ Invasión miometrial profunda
 Se opera casi siempre: útero, trompas y ovarios. ~ Histerectomía + anexectomía bilateral
@@ -120,8 +120,8 @@ Si vuelve, lo que importa es dónde. ~ Recaída: el sitio ~ Conarem Sub 2024
 == Caso | ["caso",["👩‍🍼","Mujer de 31 años, poliquística, IMC 38, quiere hijos. Biopsia: endometrioide grado 1. Resonancia sin invasión.","¿Hay que sacarle el útero?"]]
 Hay una opción para cuidadas elegidas: progestágeno. ~ Conservador: G1, sin invasión
 D I U hormonal o megestrol, bajar de peso, y biopsia cada tres meses. ~ DIU-LNG + biopsia c/3 meses
-Buscar Lynch. ~ Tamizar Lynch
-Cuando tenga sus hijos, histerectomía. ~ Completada paridad: histerectomía
+Como es joven, hay que buscar un síndrome de Lynch. ~ Tamizar Lynch
+Cuando ya tenga sus hijos, conviene sacarle el útero. ~ Completada paridad: histerectomía
 
 # 🥚 | Ovario epitelial
 == De qué hablamos | ["steps", ["Por qué no se detecta", "Riesgo", "Tratar", "Un caso para pensar"]]
@@ -129,21 +129,21 @@ El cáncer de ovario es el que más muertes causa entre los ginecológicos. El o
 Los síntomas son vagos, como hinchazón o llenarse rápido al comer. Vemos por qué no sirve buscarlo en todas, quién tiene más riesgo, y cómo se opera.
 == Por qué no se detecta | ["cards",[["🤰","Panza hinchada"],["🍽️","Se llena rápido"],["🚽","Orina seguido"],["📅","Todos los días, hace poco"]]]
 Hinchazón nueva todos los días en una mayor de cincuenta: ecografía. ~ Distensión nueva persistente: ecografía
-Tres de cada cuatro llegan tarde. ~ 75 %: estadio III–IV
-Muchos nacen en la trompa. ~ Origen: fimbria tubárica
+Tres de cada cuatro mujeres se diagnostican cuando ya está avanzado. ~ 75 %: estadio III–IV
+Hoy se sabe que muchos de estos tumores nacen en la trompa. ~ Origen: fimbria tubárica
 == Riesgo | ["scale",[["bad","Sube","sin hijos, BRCA, endometriosis"],["ok","Baja","pastilla, embarazos, sacar trompas"]]]
-Cuanto más ovula, más riesgo. ~ Nuliparidad ~ Conarem 2025
+Cuantas más veces ovula una mujer en su vida, más riesgo tiene. ~ Nuliparidad ~ Conarem 2025
 Seroso de alto grado: tipo dos. Endometrioide: tipo uno. ~ Seroso AG: II · Endometrioide: I ~ Conarem Sub 2026
 A toda mujer con este cáncer se le estudia el B R C A. ~ BRCA a todas
 Con B R C A uno, sacar ovarios entre treinta y cinco y cuarenta. ~ BRCA1: salpingooforectomía 35–40
 == Tratar | ["steps",["No punzar","Cirugía: sacar todo lo visible","Carboplatino + paclitaxel","Inhibidor de PARP si BRCA"]]
 Que no quede nada que se vea. ~ Citorreducción completa ~ Conarem 2025
 Sin líquido en la panza es mejor pronóstico. ~ Sin ascitis: favorable ~ Conarem Sub 2026
-Hipercalcémico: joven y muy letal. ~ Microcítico hipercalcémico: letal ~ Conarem Sub 2023
+El tumor de tipo hipercalcémico aparece en jóvenes, y es muy agresivo. ~ Microcítico hipercalcémico: letal ~ Conarem Sub 2023
 == Caso | ["caso",["💧","Mujer de 63 años. Ascitis, ovario sólido, CA-125 de 1.200, nódulos en todo el epiplón. Albúmina 2,3, casi no camina.","¿Cirugía grande ya?"]]
 Está débil, y no se va a poder sacar todo. ~ Mal estado + irresecable
 Biopsia del epiplón, y tres ciclos de quimio primero. ~ Neoadyuvancia × 3 ciclos
-Después cirugía, y tres ciclos más. ~ Cirugía de intervalo + 3 ciclos
+Después se opera, y se completan tres ciclos más de quimio. ~ Cirugía de intervalo + 3 ciclos
 
 # 🌀 | Ovario: jóvenes y hormonas
 == De qué hablamos | ["steps", ["Germinales", "De los cordones", "Los que vinieron de otro lado", "Un caso para pensar"]]
@@ -151,17 +151,17 @@ No todos los tumores del ovario son iguales. El más común nace de la superfici
 Unos nacen de los óvulos, y aparecen en chicas jóvenes. Otros fabrican hormonas, y por eso dan síntomas llamativos. Lo que los separa es la edad y los marcadores en sangre.
 == Germinales | ["scale",[["ok","Teratoma maduro","pelo, dientes; se tuerce"],["bad","Disgerminoma","LDH; se cura"],["bad","Seno endodérmico","alfafetoproteína"],["bad","Coriocarcinoma","hCG"],["bad","Teratoma inmaduro","tejido nervioso"]]]
 Joven con masa que crece rápido: marcadores. ~ LDH, AFP, hCG
-Inmaduro: neuroectodermo. ~ Inmaduro: neuroectodermo ~ Conarem Sub 2026
+El teratoma es inmaduro cuando tiene tejido nervioso embrionario. ~ Inmaduro: neuroectodermo ~ Conarem Sub 2026
 Se saca un solo ovario, y puede tener hijos. ~ Cirugía conservadora + BEP
 == De los cordones | ["scale",[["warn","Granulosa","estrógeno: regla en la nena, sangrado en la abuela; inhibina"],["warn","Sertoli-Leydig","andrógeno: voz grave"],["ok","Fibroma","líquido en panza y pulmón: Meigs"]]]
-Granulosa: inhibina, y mirá el endometrio. ~ Granulosa: inhibina B; biopsia endometrial
+El tumor de la granulosa fabrica inhibina y estrógeno, así que hay que estudiar también el endometrio. ~ Granulosa: inhibina B; biopsia endometrial
 Fibroma con ascitis y derrame: Meigs. Se va al sacarlo. ~ Meigs: benigno
 == Los que vinieron de otro lado | ["cards",[["💍","Krukenberg: estómago"],["↔️","Los dos ovarios"],["🔎","Endoscopía"]]]
 Los dos ovarios, con células en anillo: estómago. ~ Krukenberg: anillo de sello
 == Caso | ["caso",["🧠","Mujer de 22 años con un teratoma de 6 cm. Hace 2 semanas ve cosas, no duerme, mueve la boca, convulsiona. Resonancia normal.","¿Esquizofrenia?"]]
 Psicosis, movimientos y convulsión, con un teratoma. ~ Encefalitis anti-NMDA
 El teratoma tiene tejido nervioso, y el cuerpo fabrica anticuerpos. ~ Anticuerpos en LCR
-Sacar el teratoma, corticoide e inmunoglobulina. ~ Resecar + metilprednisolona + IgIV
+Hay que sacar el teratoma, y darle corticoides e inmunoglobulina. ~ Resecar + metilprednisolona + IgIV
 La mayoría se recupera, aunque tarda meses. ~ Buena recuperación en ≈75–80 %
 
 # 🎯 | Sarcomas del útero
@@ -169,9 +169,9 @@ La mayoría se recupera, aunque tarda meses. ~ Buena recuperación en ≈75–80
 El sarcoma uterino es un cáncer que nace del músculo o del tejido de sostén del útero, no de su capa interna. Es raro, pero muy agresivo. ~ Sarcoma: maligno del músculo del útero
 El problema es que se parece a un mioma, que es benigno y muy común. Vemos sus tipos, y qué datos te tienen que hacer sospechar.
 == Los tres | ["scale",[["bad","Leiomiosarcoma","sangre: pulmón"],["warn","Del estroma","gusanos en las venas"],["bad","Carcinosarcoma","mixto; se trata como endometrio"]]]
-Leiomiosarcoma: por la sangre, al pulmón. ~ Hematógena ~ Conarem 2022
+El leiomiosarcoma viaja por la sangre, y llega al pulmón. ~ Hematógena ~ Conarem 2022
 Estroma: parece un mioma en las venas. ~ Simula leiomiomatosis intravenosa ~ Conarem 2021
-Adenosarcoma: mixto. ~ Adenosarcoma: mixto ~ Conarem Sub 2026
+El adenosarcoma es mixto: tiene una parte benigna y otra maligna. ~ Adenosarcoma: mixto ~ Conarem Sub 2026
 == Sospechar | ["steps",["Mioma que crece después de la menopausia","Radioterapia vieja","Tamoxifeno","Sangra, duele"]]
 Después de la menopausia los miomas se achican. Si crece, cuidado. ~ Crece posmenopausia: sospechar
 No morcelar: lo desparramás por toda la panza. ~ No morcelar
@@ -179,5 +179,5 @@ Histerectomía entera. Los ganglios no hacen falta. ~ Histerectomía en bloque
 == Caso | ["caso",["📈","Mujer de 58 años. «Mioma» de 5 a 11 cm en un año, sangra. Le proponen sacarlo en pedacitos por laparoscopia.","¿Aceptás?"]]
 Creció después de la menopausia: puede ser un sarcoma. ~ Sospecha de leiomiosarcoma
 En pedacitos no: empeora la vida que le queda. ~ Morcelación: diseminación peritoneal
-Abierta, entero, y tomografía de tórax. ~ Histerectomía abierta + TC de tórax
+Se saca el útero entero, por cirugía abierta, y se pide una tomografía de tórax. ~ Histerectomía abierta + TC de tórax
 Con esto cerramos la semana treinta y cinco. ¡Ya casi, doc!

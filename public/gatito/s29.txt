@@ -7,13 +7,13 @@ Vamos con lo que más toman. ~ Medicina Interna: hemato-oncología
 Cara, lengua y cuello hinchados: vena cava. ~ Vena cava superior ~ Conarem 2022 y 2024
 La médula se comprime más en la columna torácica. ~ Compresión: torácica ~ Conarem 2023
 == Anemia | ["scale",[["warn","VCM 110","falta B12"],["warn","Zona endémica","paludismo"],["warn","Médula con grasa","aplasia"]]]
-Glóbulos grandes: cobalamina. ~ VCM alto: B12 ~ Conarem 2022
-Pancitopenia con médula grasa: aplasia. ~ Aplasia medular ~ Conarem 2020
+Si los glóbulos rojos son grandes, pensá en falta de vitamina B doce. ~ VCM alto: B12 ~ Conarem 2022
+Si bajan todas las células y la médula está llena de grasa, es una aplasia. ~ Aplasia medular ~ Conarem 2020
 == Plaquetas | ["scale",[["bad","Esquistocitos + ADAMTS13 <10 %","plasmaféresis"],["bad","5–10 días de heparina","trombocitopenia por heparina"]]]
 A D A M T S trece bajo: plasmaféresis hoy. ~ PTT: plasmaféresis ~ Conarem 2019 y 2026
-Heparina: cinco a diez días. ~ TIH: 5–10 días ~ Conarem Sub 2024
+Las plaquetas que bajan por la heparina lo hacen entre cinco y diez días después de empezarla. ~ TIH: 5–10 días ~ Conarem Sub 2024
 == Médula | ["cards",[["T315I","ponatinib"],["Hto <45","policitemia"],["del(17p)","mieloma malo"]]]
-Mutación T tres quince I: ponatinib. ~ LMC T315I: ponatinib ~ Conarem 2026
+Si la leucemia mieloide crónica tiene la mutación T tres quince I, se usa ponatinib. ~ LMC T315I: ponatinib ~ Conarem 2026
 Policitemia: hematocrito menor a cuarenta y cinco. ~ PV: <45 % varón, <42 % mujer ~ Conarem 2026
 == ¡Listo! | ["cards",[["🩸","9 clases cortas"],["🐾","Un tema a la vez"]]]
 Ese fue el resumen. Elegí una clase y la vemos despacio.
@@ -25,21 +25,21 @@ Vemos cuatro situaciones: la vena cava aplastada, la médula comprimida, la fieb
 == Vena cava superior | ["cards",[["😶","Cara y brazos hinchados"],["🌅","Peor a la mañana"],["🫁","Pulmón, linfoma"],["🩻","TC con contraste"]]]
 Peor al agacharse, con venas en el pecho. ~ Vena cava superior ~ Conarem 2022 y 2024
 Casi siempre hay tiempo para la biopsia. Solo el estridor o el edema cerebral no esperan. ~ Biopsia antes, salvo estridor o edema cerebral
-Stent alivia más rápido. ~ Grave: stent
+Si el cuadro es grave, un stent en la vena alivia más rápido que otros tratamientos. ~ Grave: stent
 == Médula comprimida | ["steps",["Dolor que despierta","Piernas flojas","No siente","No orina: tarde","Dexametasona + RM + cirugía o radio"]]
 Dolor de espalda en alguien con cáncer: resonancia. ~ Dolor + cáncer: RM de toda la columna
-Torácica, la más tomada. ~ Columna torácica ~ Conarem 2023
-Dexametasona antes de la imagen. ~ Dexametasona inmediata
+La columna torácica es la que se afecta con más frecuencia. ~ Columna torácica ~ Conarem 2023
+Se da dexametasona enseguida, incluso antes de la resonancia. ~ Dexametasona inmediata
 == Neutropenia febril | ["scale",[["bad","<500 neutrófilos + 38,3","antibiótico en 60 min"],["warn","Sin pus","no hay con qué fabricarlo"]]]
 Celulitis sin pus, y neumonía sin nada en la placa. ~ Neutropénico: sin pus ni infiltrado ~ Conarem 2022
-Cefepime o piperacilina tazobactam. ~ Cefepime o pip-tazo
-Al cuarto día con fiebre: antifúngico. ~ 4–7 días: antifúngico
+Se empieza con cefepime, o con piperacilina tazobactam. ~ Cefepime o pip-tazo
+Si sigue con fiebre después de cuatro a siete días, se agrega un antifúngico. ~ 4–7 días: antifúngico
 == Paraneoplásicos | ["scale",[["bad","Microcítico","sodio bajo, Cushing, Lambert-Eaton"],["bad","Epidermoide","calcio alto"],["warn","Riñón","policitemia"]]]
 El tumor manda señales a distancia, sea benigno o maligno. ~ Tumor benigno o maligno ~ Conarem 2023
 == Caso | ["caso",["💥","Hombre con linfoma, 24 h de quimio. Calambres, potasio 7,1, fósforo 9, calcio 6,2, úrico 15, no orina.","¿Qué le das primero?"]]
-Se reventaron las células: lisis tumoral. ~ Lisis tumoral
+Con la quimio se rompieron muchas células de golpe: es una lisis tumoral. ~ Lisis tumoral
 El potasio primero: calcio, insulina con glucosa. ~ Gluconato de calcio + insulina-glucosa
-Rasburicasa. Diálisis si no orina. ~ Rasburicasa; diálisis
+Se da rasburicasa para bajar el ácido úrico, y si no orina, diálisis. ~ Rasburicasa; diálisis
 Alopurinol previene, pero no baja lo que ya está. ~ Alopurinol: solo previene
 
 # 🧲 | Falta hierro o hay inflamación
@@ -49,20 +49,20 @@ La ferritina, que mide el depósito, es la que las separa. Vemos cómo leer esos
 == Los números | ["scale",[["warn","Falta hierro","ferritina BAJA, transferrina alta"],["warn","Inflamación","ferritina alta, transferrina baja"],["ok","Talasemia","ferritina normal, VCM muy bajo"]]]
 Hierro bajo, ferritina baja y saturación baja. ~ Ferropenia ~ FCM-UNA 2025
 En el hombre, es sangrado del intestino hasta demostrar lo contrario. ~ Varón: buscar sangrado digestivo
-Eritropoyetina gasta mucho hierro. ~ ↑ demanda: eritropoyetina ~ Conarem 2020
+Al dar eritropoyetina, la médula trabaja más y gasta mucho hierro. ~ ↑ demanda: eritropoyetina ~ Conarem 2020
 La falta de hierro sube las plaquetas. ~ Trombocitosis: ferropenia ~ Conarem 2019
 == Inflamación | ["steps",["Interleucina 6","Hepcidina sube","El hierro queda encerrado","Hay, pero no se usa"]]
-La hepcidina cierra la puerta. ~ Hepcidina: atrapa el hierro
-Artritis reumatoide: normocítica. ~ AR: normocítica normocrómica ~ Conarem 2022 y 2024
+La hepcidina es la hormona que sube con la inflamación, y deja el hierro encerrado. ~ Hepcidina: atrapa el hierro
+La artritis reumatoide da una anemia con glóbulos de tamaño normal. ~ AR: normocítica normocrómica ~ Conarem 2022 y 2024
 La capacidad de fijación está baja o normal, no alta. ~ 📝 Nota: en inflamación la TIBC es normal o BAJA
 == Tratar | ["scale",[["ok","Boca","día por medio se absorbe mejor"],["warn","Vena","no tolera, no absorbe, Crohn, riñón"]]]
 Un comprimido día por medio, en ayunas. ~ Hierro oral en días alternos
-Seguir hasta llenar la ferritina. ~ 3–6 meses
+El hierro se sigue dando unos meses más, hasta que se llena el depósito. ~ 3–6 meses
 == Caso | ["caso",["💊","Mujer de 48 años con anemia ferropénica. Tomó hierro 3 meses y no subió. No sangra. Diarrea de vez en cuando.","¿Más dosis?"]]
 Si lo toma y no sube, no lo absorbe. ~ No responde: malabsorción
-Celíaca: anti transglutaminasa. ~ Anti-transglutaminasa IgA
-También Helicobacter, gastritis atrófica y omeprazol. ~ H. pylori, gastritis atrófica, IBP
-Mientras, hierro en vena. ~ Hierro IV
+Si no mejora con hierro por boca, buscá una celíaca con el anticuerpo anti transglutaminasa. ~ Anti-transglutaminasa IgA
+Pensá también en Helicobacter, en una gastritis atrófica, y en si toma omeprazol. ~ H. pylori, gastritis atrófica, IBP
+Mientras se estudia, se le da el hierro por la vena. ~ Hierro IV
 
 # 🎈 | B12 y hemólisis
 == De qué hablamos | ["steps", ["B12 y folato", "Hemólisis", "Un caso para pensar"]]
@@ -70,38 +70,38 @@ Cuando faltan vitamina B doce o folato, la célula no puede dividirse bien, y lo
 Después vemos las anemias en que los glóbulos se fabrican bien, pero se rompen antes de tiempo. Eso es hemólisis, y hay que saber si el culpable es un anticuerpo.
 == B12 y folato | ["scale",[["bad","B12","vegano, anemia perniciosa, metformina; NERVIOS"],["warn","Folato","alcohol, embarazo; sin nervios"]]]
 V C M de ciento diez con hormigueo: B doce. ~ B12: neurológico ~ Conarem 2022
-Neutrófilos con muchos lóbulos. ~ Hipersegmentados
+En la sangre se ven neutrófilos con el núcleo partido en muchos lóbulos. ~ Hipersegmentados
 Ácido metilmalónico alto: es B doce, no folato. ~ Metilmalónico ↑: B12
 == Hemólisis | ["steps",["Sube LDH","Sube bilirrubina indirecta","Baja haptoglobina","Suben reticulocitos","Coombs"]]
-La haptoglobina baja, nunca sube. ~ Haptoglobina ↓ ~ FCM-UNA 2023
-En zona endémica, paludismo. ~ Infecciosa: paludismo ~ Conarem 2025
+En la hemólisis, la haptoglobina siempre baja. ~ Haptoglobina ↓ ~ FCM-UNA 2023
+Si vive o viajó a una zona donde hay paludismo, buscalo. ~ Infecciosa: paludismo ~ Conarem 2025
 Caliente es I g G: lupus, metildopa, corticoide. Fría es I g M: mycoplasma, abrigo. ~ Caliente: IgG, corticoide · Fría: IgM, abrigo
 == Caso | ["caso",["🟡","Mujer de 35 años. Pálida, amarilla, bazo. Hb 5,1, Coombs IgG positivo. El banco dice que ninguna sangre es compatible.","¿No la transfundís?"]]
 El anticuerpo ataca a todas. No va a haber una compatible perfecta. ~ Autoanticuerpo: todas incompatibles
 Si corre peligro, se le pasa la menos incompatible, despacio. ~ Riesgo vital: transfundir la menos incompatible
-Prednisona. Si no responde, rituximab. ~ Prednisona 1 mg/kg → rituximab
+Se empieza con prednisona, y si no responde, rituximab. ~ Prednisona 1 mg/kg → rituximab
 
 # 🏭 | La médula: fallas y excesos
 == De qué hablamos | ["steps", ["Aplasia", "Policitemia", "Leucemias", "Un caso para pensar"]]
 La médula ósea es la fábrica de la sangre, y está adentro de los huesos. Puede fallar de tres maneras: puede vaciarse, puede fabricar de más, o puede llenarse de células malignas. ~ Médula: fabrica de menos, de más, o mal
 Vemos un ejemplo de cada una: la aplasia, la policitemia y las leucemias. Para las leucemias, lo importante es la edad y qué célula se ve.
 == Aplasia | ["cards",[["⬇️","Todo bajo"],["🧈","Médula con grasa"],["🚫","Sin bazo grande"],["🔁","Trasplante o inmunosupresor"]]]
-Todo bajo, y médula de grasa. ~ Pancitopenia + médula adiposa ~ Conarem 2020
-Menor de cuarenta y grave: trasplante. ~ <40 años grave: trasplante ~ FCM-UNA 2025
+En la aplasia bajan las tres series, y la médula está reemplazada por grasa. ~ Pancitopenia + médula adiposa ~ Conarem 2020
+Si es grave y el paciente tiene menos de cuarenta años, se le hace un trasplante de médula. ~ <40 años grave: trasplante ~ FCM-UNA 2025
 No le pases sangre de familiares, por si se trasplanta. ~ Evitar sangre de familiares
 == Policitemia | ["steps",["JAK2","Hematocrito alto, EPO baja","Pica después del baño","Trombos","Sangría + aspirina"]]
 Hematocrito a menos de cuarenta y cinco. ~ Meta <45 % / <42 % ~ Conarem 2026
 Eritropoyetina baja: es de la médula. Alta: es del pulmón o del riñón. ~ EPO baja: primaria · Alta: secundaria
 Hierro alto en la policitemia, decía el examen. Con sangrías, en realidad, baja. ~ 📝 Nota: Conarem 2018 la marca; las sangrías causan ferropenia
-Dedos rojos que arden: eritromelalgia. Aspirina. ~ Eritromelalgia: trombocitosis, AAS
+Si los dedos se ponen rojos y arden, es eritromelalgia, y se alivia con aspirina. ~ Eritromelalgia: trombocitosis, AAS
 == Leucemias | ["scale",[["bad","LMA","cansancio, fiebre, sangra; bastones de Auer"],["warn","LMC","Filadelfia, bazo; imatinib"],["ok","LLC","anciano, linfocitos; mirar"]]]
-Lo primero es el cansancio. ~ LMA: fatiga ~ Conarem Sub 2023
-Mieloide crónica: bazo grande, e imatinib. ~ LMC: BCR-ABL, esplenomegalia
+El primer síntoma de la leucemia aguda suele ser el cansancio. ~ LMA: fatiga ~ Conarem Sub 2023
+La mieloide crónica da un bazo muy grande, y se trata con imatinib. ~ LMC: BCR-ABL, esplenomegalia
 Plaquetas bajas es mal pronóstico, no bueno. ~ Trombocitopenia: mal pronóstico ~ FCM-UNA 2024
 Si muta a T tres quince I, ponatinib. ~ T315I: ponatinib ~ Conarem 2026
 == Caso | ["caso",["🩸","Mujer de 30 años. Sangra encías y nariz. Blastos con bastones de Auer, fibrinógeno 70, dímero D altísimo.","¿Esperás la genética?"]]
-Leucemia con coagulación intravascular: promielocítica. ~ LMA promielocítica: t(15;17)
-Tretinoína hoy, solo con la sospecha. ~ ATRA inmediato
+Una leucemia aguda con coagulación descontrolada es la promielocítica. ~ LMA promielocítica: t(15;17)
+La tretinoína se empieza hoy, con la sola sospecha, porque la hemorragia puede matarlo. ~ ATRA inmediato
 Plaquetas y fibrinógeno. Se cura nueve de cada diez, si no sangra antes. ~ Curación 90 %; muerte precoz por hemorragia
 
 # 🦴 | Mieloma
@@ -114,14 +114,14 @@ Pico monoclonal, y más de diez por ciento de plasmáticas. ~ ≥10 % de plasmá
 Más de una lesión en la resonancia ya es mieloma activo, aunque la radiografía sea normal. ~ >1 lesión focal en RM: activo ~ Conarem Sub 2026
 == Pronóstico | ["scale",[["bad","del(17p), t(4;14)","alto riesgo"],["bad","β2-microglobulina","alta: peor"],["ok","Albúmina","alta: mejor"]]]
 Beta dos microglobulina: lo que más pronostica. ~ β2-microglobulina ~ Conarem Sub 2024
-Deleción diecisiete p, mala. ~ del(17p) ~ Conarem Sub 2026
+La deleción diecisiete p indica mal pronóstico. ~ del(17p) ~ Conarem Sub 2026
 El riñón se daña por el calcio alto, según el examen. ~ Riñón: hipercalcemia ~ Conarem 2018
 Y por las cadenas livianas, que tapan los túbulos. Hoy es la respuesta más aceptada. ~ 📝 Nota: riñón de mieloma por cadenas ligeras
 == Caso | ["caso",["🫘","Hombre de 67 años con dolor lumbar. Creatinina 5, calcio 12,9, Hb 8. La tira dice proteína ± y el cociente da 6 g.","¿Por qué no coincide?"]]
 La tira solo ve albúmina. Las cadenas livianas no las ve. ~ Tira: albúmina · Cociente: todas
-Es riñón de mieloma. ~ Nefropatía por cilindros
+El riñón se dañó por las proteínas del mieloma, que tapan los túbulos. ~ Nefropatía por cilindros
 Líquido, bortezomib con dexametasona, y nada de antiinflamatorios. ~ Hidratar + bortezomib-dexametasona; no AINE
-Contraste, con mucho cuidado. ~ Evitar contraste
+En este paciente hay que evitar el contraste, que empeora el riñón. ~ Evitar contraste
 
 # 🧱 | Plaquetas
 == De qué hablamos | ["steps", ["Von Willebrand", "Trombótica", "Por heparina", "Un caso para pensar"]]
@@ -129,16 +129,16 @@ Cuando un vaso se rompe, las plaquetas se pegan a la pared y forman el primer ta
 Si falta el pegamento, la persona sangra. Y hay dos enfermedades en que las plaquetas bajan porque se gastan haciendo coágulos: ahí el problema no es sangrar, sino tapar vasos.
 == Von Willebrand | ["cards",[["🩹","Moretones, reglas"],["👨‍👩‍👧","Familia"],["💉","Desmopresina"],["🧲","Pega la plaqueta"]]]
 Es el que pega la plaqueta a la pared. ~ Defecto de adhesión ~ Conarem Sub 2024
-Muela en el tipo uno: desmopresina. ~ Tipo 1: desmopresina ~ Conarem 2021
+Antes de sacarle una muela a alguien con el tipo uno, se le da desmopresina. ~ Tipo 1: desmopresina ~ Conarem 2021
 En el dos B no, porque baja las plaquetas. ~ Tipo 2B: desmopresina contraindicada
 == Trombótica | ["steps",["Falta ADAMTS13","Von Willebrand gigante","Tapones de plaquetas","Rompe glóbulos: esquistocitos","Cerebro, riñón, fiebre"]]
 Anemia con esquistocitos y plaquetas bajas: ya podés empezar. ~ PTT: MAHA + trombocitopenia
-Plasmaféresis. ~ Plasmaféresis ~ Conarem 2019 y 2026
-Plaquetas no: es echar leña. ~ No transfundir plaquetas
+El tratamiento que salva es la plasmaféresis. ~ Plasmaféresis ~ Conarem 2019 y 2026
+No se transfunden plaquetas, porque formarían más coágulos. ~ No transfundir plaquetas
 La coagulación está normal. En la C I D, no. ~ PTT: TP y TTPa normales
 == Por heparina | ["steps",["Día 5 a 10","Plaquetas caen 50 %","Y hace TROMBOS","Cortar toda heparina","Argatrobán o fondaparinux"]]
-Baja las plaquetas, y coagula. ~ TIH: trombosis
-Cinco a diez días. ~ 5–10 días ~ Conarem Sub 2024
+La heparina puede bajar las plaquetas, y al mismo tiempo causar trombosis. ~ TIH: trombosis
+Aparece entre los cinco y los diez días de empezar la heparina. ~ 5–10 días ~ Conarem Sub 2024
 Warfarina recién cuando pasen de ciento cincuenta mil. ~ Warfarina: plaquetas >150.000
 == Caso | ["caso",["🦵","Operada de cadera, día 8 con enoxaparina. Plaquetas de 260 a 90 mil, y una trombosis nueva en la pierna.","¿Subís la enoxaparina?"]]
 Al contrario. La heparina es la culpable. ~ Suspender toda heparina
@@ -159,11 +159,11 @@ Heparina sódica se controla con T T P A. ~ HNF: TTPa ~ Conarem 2018
 Dabigatrán da acidez al diez por ciento. ~ Dabigatrán: dispepsia ~ Conarem 2020
 Warfarina en los primeros días puede necrosar la piel. ~ Warfarina: necrosis, días 2–5 ~ Conarem 2019
 Pasa porque la proteína C cae antes. Por eso se arranca con heparina. ~ ↓ proteína C: superponer heparina 5 días
-Válvula mecánica: solo warfarina. ~ Válvula mecánica: warfarina
+Con una válvula mecánica, el único anticoagulante por boca es la warfarina. ~ Válvula mecánica: warfarina
 == Caso | ["caso",["🩹","Hombre de 70 años sin antecedentes. Hematomas enormes sin golpe. TTPa 85, no corrige con plasma normal. TP y plaquetas normales.","¿Hemofilia a los 70?"]]
-No corrige: hay un inhibidor. ~ Mezcla no corrige: inhibidor
+Al mezclar con plasma normal no se corrige: hay un anticuerpo que bloquea al factor. ~ Mezcla no corrige: inhibidor
 Fabricó anticuerpos contra el factor ocho: hemofilia adquirida. ~ Hemofilia A adquirida
-Buscá cáncer, lupus o embarazo reciente. ~ Asociada: cáncer, autoinmune, posparto
+Buscá qué lo provocó: un cáncer, un lupus o un embarazo reciente. ~ Asociada: cáncer, autoinmune, posparto
 Factor siete activado para frenar, y corticoide con ciclofosfamida. ~ Factor VIIa + inmunosupresión
 
 # 💉 | Transfusión
@@ -171,12 +171,12 @@ Factor siete activado para frenar, y corticoide con ciclofosfamida. ~ Factor VII
 La transfusión salva vidas, pero también tiene riesgos. Por eso hoy se transfunde menos que antes, y solo cuando hace falta. ~ Transfundir: con un motivo, no por un número
 Vemos desde qué hemoglobina se indica, las reacciones que pueden aparecer mientras pasa la bolsa, y qué se hace en una hemorragia masiva.
 == Cuándo | ["bars",[["Estable",70,"Hb <7"],["Corazón",80,"<8"],["Plaquetas",10,"<10.000"],["Plaquetas + punción",50,"<50.000"]]]
-Siete, y ocho con corazón enfermo. ~ Hb <7; cardiópata <8
-Una bolsa sube un gramo. ~ 1 unidad: +1 g/dl
+Se transfunde con hemoglobina menor a siete, o menor a ocho si está enfermo del corazón. ~ Hb <7; cardiópata <8
+Cada bolsa de glóbulos sube la hemoglobina cerca de un gramo. ~ 1 unidad: +1 g/dl
 A positivo y no hay: grupo cero. ~ No hay A: grupo O ~ FCM-UNA 2023
 Cero negativo da glóbulos a todos. A B da plasma a todos. ~ O−: GR universal · AB: plasma universal
 == Lo que puede salir mal | ["scale",[["bad","Hemolítica","minutos: fiebre, dolor lumbar, orina roja"],["warn","Febril","la más común; sube 1 grado"],["bad","TRALI","pulmón <6 h, presión BAJA"],["bad","TACO","pulmón, presión ALTA"],["bad","Anafilaxia","déficit de IgA"]]]
-Ante todo: parar. ~ 1.º detener la transfusión
+Ante cualquier reacción, lo primero es parar la transfusión. ~ 1.º detener la transfusión
 Los dos ahogan. T R A L I con presión baja, y T A C O con presión alta. ~ TRALI: hipotensión · TACO: HTA, BNP alto
 Con I E C A puede bajar la presión. ~ IECA: hipotensión ~ Conarem 2023
 == Masiva | ["cards",[["1:1:1","glóbulos, plasma, plaquetas"],["🧂","Calcio baja: citrato"],["🧊","Frío"],["🍌","Potasio sube"]]]
@@ -197,7 +197,7 @@ Ovario y páncreas: no hay tamizaje para la población general. ~ Ovario, páncr
 == Trampas | ["scale",[["warn","Anticipación","lo encontrás antes, pero vive lo mismo"],["warn","Duración","encontrás los lentos"],["warn","Sobrediagnóstico","nunca lo hubiera matado"]]]
 Que viva «más años desde el diagnóstico» no prueba que sirva. ~ Lo que vale: baja la mortalidad
 == Caso | ["caso",["🚬","Hombre de 66 años, fumó un paquete diario 35 años, dejó hace 8. Pide una radiografía de tórax por las dudas.","¿Se la pedís?"]]
-La radiografía no baja la mortalidad. ~ Rx: no sirve como tamizaje
+La radiografía de tórax no sirve para esto, porque no baja la mortalidad. ~ Rx: no sirve como tamizaje
 Cumple para tomografía de baja dosis, cada año, hasta los ochenta. ~ TC anual: 50–80, ≥20 paq-año, dejó <15 años
-Avisale que muchos nódulos son nada. ~ Falsos positivos frecuentes
+Hay que avisarle que muchos de los nódulos que se encuentran no son cáncer. ~ Falsos positivos frecuentes
 Con esto cerramos la semana veintinueve. ¡Sangre fría, doc!
