@@ -4114,5 +4114,6 @@ fetch('fuentes.json').then(r=>r.json()).then(d=>{FU=d;if(B.length&&/^#(examen|re
 fetch('bank.json').then(r=>r.json()).then(d=>{B=d.filter(q=>!q.x);B.forEach(q=>BYID[q.id]=q);CF.y1=MAXY();render()}).catch(()=>{$('#app').innerHTML='<p class="empty">No se pudo cargar el banco de preguntas. Recargá la página.</p>'});
 }
 </script>
+<script src="gatito.js"></script>
 </body>
 </html>
