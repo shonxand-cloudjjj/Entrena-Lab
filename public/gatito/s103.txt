@@ -1,11 +1,11 @@
 # R | Pediatría: lo que más sale
-== ¡Hola! | ["steps", ["Vacunas: 100 %", "Crecimiento y desarrollo: 89 %", "Emergencias y reanimación pediátrica: 89 %", "Diarrea crónica: 89 %", "Diarrea aguda: 78 %", "Parasitosis: 78 %"]]
+== ¡Hola! | ["steps", ["Vacunas: 100 %", "Crecimiento y desarrollo: 89 %", "Emergencias y reanimación pediátrica: 89 %", "Diarrea crónica: 89 %", "Nutrición en Pediatría: 78 %", "Diarrea aguda: 78 %"]]
 ¡Hola! Hoy vemos los 12 temas de Pediatría que más se repiten en la CONAREM. ~ 12 temas
-El porcentaje dice en cuántos años salió cada tema, de 2018 a 2026. Cien por ciento quiere decir que salió todos los años. ~ 100 % = todos los años
+Se cuentan los exámenes de 2018 a 2026, los de la CONAREM y los de la CONAREM Sub. El porcentaje dice en cuántos de esos años salió cada tema. Cien por ciento quiere decir que salió todos los años. ~ Exámenes de 2018 a 2026 · 100 % = todos los años
 Es una guía de lo que ya pasó: ayuda a elegir qué estudiar primero, pero no asegura qué van a tomar este año. ~ Guía, no garantía
-== El ranking | ["rank", [["Vacunas", "100", "100 %"], ["Crecimiento y desarrollo", "89", "89 %"], ["Emergencias y reanimación pediátrica", "89", "89 %"], ["Diarrea crónica", "89", "89 %"], ["Diarrea aguda", "78", "78 %"], ["Parasitosis", "78", "78 %"]]]
+== El ranking | ["rank", [["Vacunas", "100", "100 %"], ["Crecimiento y desarrollo", "89", "89 %"], ["Emergencias y reanimación pediátrica", "89", "89 %"], ["Diarrea crónica", "89", "89 %"], ["Nutrición en Pediatría", "78", "78 %"], ["Diarrea aguda", "78", "78 %"]]]
 El único que salió todos los años es Vacunas. ~ Primero esto
-== También salen seguido | ["rank", [["Enfermedades glomerulares", "78", "78 %"], ["Nutrición en Pediatría", "67", "67 %"], ["Recién nacido sano normal", "67", "67 %"], ["Cardiopatías congénitas no cianóticas", "67", "67 %"], ["Enfermedades exantemáticas", "67", "67 %"], ["Déficits y exceso de micronutrientes", "67", "67 %"]]]
+== También salen seguido | ["rank", [["Recién nacido sano normal", "78", "78 %"], ["Parasitosis", "78", "78 %"], ["Enfermedades glomerulares", "78", "78 %"], ["Cardiopatías congénitas no cianóticas", "78", "78 %"], ["Enfermedades exantemáticas", "67", "67 %"], ["Déficits y exceso de micronutrientes", "67", "67 %"]]]
 Estos vienen después: también salieron muchas veces. ~ Del 7 al 12
 == ¡Listo! | ["steps", ["Mirá la clase del tema", "Pensá la respuesta antes de escucharla", "Hacé las preguntas en la app"]]
 Ahora elegí un tema y lo vemos en detalle. ~ 12 clases
@@ -15,9 +15,10 @@ Ahora elegí un tema y lo vemos en detalle. ~ 12 clases
 Hoy vemos Vacunas, de Pediatría. Salió en todos los exámenes de 2018 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
 Para ubicarnos, esto dice el cursillo. Vacunas: la inmunización es una de las medidas preventivas más beneficiosas y rentables de las que disponemos, es el proceso de inducir inmunidad contra una enfermedad específica.
 == Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
-Salió los nueve años seguidos, sin faltar ninguno. ~ 9 de 9 años
+Salió los nueve años, de 2018 a 2026, sin faltar ninguno. ~ 9 de 9 años
+De esos, en 2026 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2026
 Y antes también lo habían tomado en 2011, 2012, 2013 y 2017. ~ Antes: 2011, 2012, 2013 y 2017
-En tu banco hay 48 preguntas de la CONAREM sobre este tema. ~ 48 preguntas para practicar
+En tu banco hay 48 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 48 preguntas para practicar
 == Qué preguntan más | ["steps", ["Esquema regular de vacunación, Paraguay : Recién nacido", "Vacunas en situaciones especiales", "Vacuna contra la varicela", "Vacuna contra la fiebre amarilla", "Inmunización activa"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Esquema regular de vacunación, Paraguay : Recién nacido
 == Los hitos | ["time",[["2 meses","sonríe"],["4","sostiene la cabeza"],["6–7","se sienta, gira"],["9","pinza, gatea, extraña"],["12","camina, papá mamá"],["24","2–3 palabras, corre"]]]
@@ -69,7 +70,7 @@ Hoy vemos Crecimiento y desarrollo, de Pediatría. Salió en el 89 % de los año
 == Cuándo salió | ["anios", [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
 De los últimos nueve años salió en 8: 2019, 2020, 2021, 2022, 2023, 2024, 2025 y 2026. ~ 8 de 9 años
 Y antes también lo habían tomado en 2012 y 2017. ~ Antes: 2012 y 2017
-En tu banco hay 48 preguntas de la CONAREM sobre este tema. ~ 48 preguntas para practicar
+En tu banco hay 48 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 48 preguntas para practicar
 == Qué preguntan más | ["steps", ["La edad preescolar", "6 meses", "12 meses", "24 meses", "2 meses"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: La edad preescolar
 == Cuándo se van | ["time",[["2–3 meses","prensión palmar"],["4 meses","tónico cervical asimétrico"]]]
@@ -126,7 +127,7 @@ Para ubicarnos, esto dice el cursillo. Emergencias y reanimación pediátrica: l
 == Cuándo salió | ["anios", [2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026]]
 De los últimos nueve años salió en 8: 2018, 2019, 2021, 2022, 2023, 2024, 2025 y 2026. ~ 8 de 9 años
 Y antes también lo habían tomado en 2012, 2013 y 2017. ~ Antes: 2012, 2013 y 2017
-En tu banco hay 44 preguntas de la CONAREM sobre este tema. ~ 44 preguntas para practicar
+En tu banco hay 44 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 44 preguntas para practicar
 == Qué preguntan más | ["steps", ["RCP de alta calidad", "Reconocimiento y tratamiento del shock", "Indicación de intubación endotraqueal", "Parada cardiaca", "Valoración primaria"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: RCP de alta calidad
 == Oxígeno | ["scale",[["ok","Cánula","hasta 4 L: 24–40 %"],["ok","Venturi","exacto"],["warn","Con reservorio","10–15 L: 90 %"],["bad","Bolsa y máscara","no respira bien"]]]
@@ -181,8 +182,9 @@ El cursillo lo explica así. La ventilación con un dispositivo de mascarilla-v�
 Hoy vemos Diarrea crónica, de Pediatría. Salió en el 89 % de los años, de 2018 a 2026. ~ Salió: 89 % de los años
 == Cuándo salió | ["anios", [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
 De los últimos nueve años salió en 8: 2019, 2020, 2021, 2022, 2023, 2024, 2025 y 2026. ~ 8 de 9 años
+De esos, en 2023, 2024 y 2025 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2023, 2024 y 2025
 Y antes también lo habían tomado en 2017. ~ Antes: 2017
-En tu banco hay 15 preguntas de la CONAREM sobre este tema. ~ 15 preguntas para practicar
+En tu banco hay 15 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 15 preguntas para practicar
 == Qué preguntan más | ["steps", ["Enfermedad celíaca", "Diarrea crónica", "Malabsorción de carbohidratos", "Etiología", "Evaluación de los pacientes"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Enfermedad celíaca
 == Lactosa | ["cards",[["💥","Diarrea explosiva y ácida"],["pH <5","en heces"],["💨","Hidrógeno en el aliento"]]]
@@ -226,14 +228,71 @@ El cursillo lo explica así. Colitis Ulcerosa: La presentación típica de la co
 La respuesta es: Enfermedad celíaca. ~ Enfermedad celíaca ~ Conarem 2024
 El cursillo lo explica así. Los primeros estudios diagnósticos de un niño con diarrea deben incluir siempre una valoración con calprotectina y lactoferrina fecal, así como pruebas serológicas para enfermedad celíaca.
 
+# 🍼 | Nutrición en Pediatría
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Técnica", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Nutrición en Pediatría, de Pediatría. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
+Para ubicarnos, esto dice el cursillo. Nutrición en Pediatría: la nutrición de los primeros años desempeña una función importante en el origen de enfermedades de la edad adulta, como la diabetes mellitus tipo 2, la hipertensión, la obesidad y el síndrome metabólico.
+== Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2023, 2025, 2026]]
+De los últimos nueve años salió en 7: 2018, 2019, 2020, 2021, 2023, 2025 y 2026. ~ 7 de 9 años
+Y antes también lo habían tomado en 2011, 2012, 2013 y 2017. ~ Antes: 2011, 2012, 2013 y 2017
+En tu banco hay 37 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 37 preguntas para practicar
+== Qué preguntan más | ["steps", ["Lactancia materna", "Alimentación complementaria", "Alimentación de niños pequeños y preescolares", "Composición del calostro", "Leches artificiales de soja"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Lactancia materna
+== Técnica | ["cards",[["🕐","A demanda: 8–12 veces al día"],["👄","Boca bien abierta"],["📐","Oído, hombro y cadera en línea"],["🤱","El bebé va al pecho"]]]
+A demanda quiere decir según las señales de hambre del bebé. ~ A demanda: según señales de hambre ~ Conarem 2026
+Cuerpo pegado, nariz al pezón, y oído, hombro y cadera en la misma línea. ~ Oído, hombro y cadera alineados ~ FCM-UNA 2023
+Buen agarre: la boca bien abierta. ~ Buen agarre: boca bien abierta ~ Conarem Sub 2025
+¿Cómo sé que alcanza? Gana de veinte a treinta gramos por día después del décimo día. ~ Mejor indicador: gana 20–30 g/día ~ Conarem Sub 2026
+== Cómo funciona | ["steps",["El bebé succiona","Prolactina: produce la leche","Oxitocina: la hace salir","Mama llena: se frena la producción"]]
+El principal estímulo es la succión, o la extracción. Cuanto más mama, más leche hay. ~ Estímulo principal: succión o extracción ~ Conarem 2026
+Prolactina produce. Oxitocina expulsa. ~ Prolactina: produce · Oxitocina: salida ~ FCM-UNA 2025
+== Cómo empezar | ["steps",["Una vez al día, 1–2 cucharadas","Puré en el centro de la lengua","Carne desde el principio, con puré","Agua desde que empieza a comer"]]
+Se empieza una vez al día, con una o dos cucharadas. ~ Al inicio: una vez al día ~ Conarem 2026
+El puré va al centro de la lengua, así no lo escupe. ~ En el centro de la lengua ~ Conarem 2026
+Y desde ese momento, agua. ~ Agua: desde la alimentación complementaria ~ Conarem 2023
+== Después del año | ["cards",[["🎲","Conducta errática"],["🥛","2–2½ tazas de lácteos, de 2 a 8 años"],["🍽️","3 comidas y 2 meriendas"],["🍼","Fuera el biberón: 12–15 meses"]]]
+En el segundo año come de forma errática: un día todo, otro día nada. ~ Segundo año: conducta errática ~ FCM-UNA 2021
+De dos a ocho años, dos a dos tazas y media de lácteos por día. ~ Lácteos 2–8 años: 2–2½ tazas ~ Conarem 2026
+Verduras de todos los colores, y sin pantallas en la mesa. ~ Verduras cocidas de todos los colores ~ Conarem 2026
+== Lo que tomaron: lactancia materna | ["anios", [2026]]
+Lactancia materna: la lactancia a demanda o guiada por el bebé es aquella en la cual el recién nacido se alimenta según las señales de hambre. ~ Lo tomaron en el examen ~ Conarem 2026
+La succión del recién nacido estimula las terminaciones nerviosas del pezón y la areola, enviando la orden al cerebro de la madre, que responde liberando las hormonas prolactina y oxitocina. ~ Lo tomaron en el examen ~ FCM-UNA 2023
+Cuanto más mama el bebé (o cuanto más se extrae la leche la madre) estas hormonas se liberan en mayor cantidad y hay mayor producción de leche. ~ Lo tomaron en el examen ~ Conarem 2026
+La extracción de la leche materna se recomienda para estimular la bajada de leche en los primeros días tras el parto, para el confort de la mama, para mantener o aumentar la producción de la leche, también en caso de internación del recién nacido que no pueda ser amamantado.
+== Lo que tomaron: alimentación complementaria | ["anios", [2023, 2026]]
+Alimentación complementaria: la alimentación complementaria es necesaria a partir del sexto mes del bebé porque la leche materna sola ya no aporta la totalidad de los nutrientes necesarios. ~ Lo tomaron en el examen ~ FCM-UNA 2024, FCM-UNA 2025
+En la primera semana en la que se comienza a alimentarlos, el puré debe ser colocado en el centro de la lengua, para que el bebé no lo escupa, porque saca la lengua instintivamente, como lo hace para succionar. ~ Lo tomaron en el examen ~ Conarem 2026
+Se debe administrar agua al bebé desde el momento que recibe la alimentación complementaria y ofrecer mayor cantidad en épocas muy calurosas. ~ Lo tomaron en el examen ~ Conarem 2023
+Al inicio, es común que la niña o el niño rechace algunos alimentos porque tienen texturas y sabores diferentes a lo que consumen, lo cual se conoce como “neofobia”. ~ Lo tomaron en el examen ~ FCM-UNA 2022
+== Lo que tomaron: alimentación de niños pequeños y preescolares | ["anios", [2026]]
+Alimentación de niños pequeños y preescolares: la conducta alimentaria es errática, los niños consumen una variedad limitada de alimentos y con frecuencia solo les gusta un alimento concreto durante un periodo de tiempo y después lo rechazan. ~ Lo tomaron en el examen ~ FCM-UNA 2021
+En el segundo año de vida, la autoalimentación se convierte en una norma y permite que el niño limite su ingesta.
+Se debe ofrecer verduras cocinadas de todos los colores en las comidas (espinaca, acelga, zanahoria, zapallo, zapallito, tomate, cebolla, locote y otras). ~ Lo tomaron en el examen ~ Conarem 2026
+Las cantidades diarias recomendadas de productos lácteos en niños de 2 a 8 años es de 2 a 2 ½ tazas. ~ Lo tomaron en el examen ~ Conarem 2026
+== Lo que tomaron: composición del calostro | ["anios", [2025]]
+Composición del calostro: el calostro o primera leche dura los primeros cinco días post parto y se caracteriza por ser espeso amarillento. ~ Lo tomaron en el examen ~ FCM-UNA 2024
+Se produce en poca cantidad (2 a 20 mL por día), lo que se ajusta al tamaño del estómago del bebé.
+El calostro facilita el tránsito intestinal en el recién nacido ayudando a eliminar el meconio. ~ Lo tomaron en el examen ~ FCM-UNA 2024, Conarem 2025
+Luego cambian las características del calostro a leche de transición, entre los 5 a 10 días, y posteriormente a leche madura.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2026.", "La lactancia a demanda o guiada por el bebé es aquella en la cual el bebé se alimenta:"]]
+La respuesta es: Según las señales de hambre del recién nacido. ~ Según las señales de hambre del recién nacido ~ Conarem 2026
+El cursillo lo explica así. La lactancia a demanda o guiada por el bebé es aquella en la cual el recién nacido se alimenta según las señales de hambre.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2026.", "Indique las cantidades recomendadas de leche en niños de 2 a 8 años:"]]
+La respuesta es: 2-2½ tazas. ~ 2-2½ tazas ~ Conarem 2026
+El cursillo lo explica así. Las cantidades diarias recomendadas de productos lácteos en niños de 2 a 8 años es de 2 a 2 ½ tazas.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2025.", "RN de término sano, con 50 horas de vida, alimentado con lactancia materna exclusiva, sin signos de hemólisis y bilirrubinemia total de 14 mg/dl. Consigne la medida terapéutica más adecuada:"]]
+La respuesta es: Lactancia materna exclusiva, 8-10 tomas al día. ~ Lactancia materna exclusiva, 8-10 tomas al día ~ Conarem 2025
+El cursillo lo explica así. Se recomienda que los lactantes sean alimentados exclusivamente con leche materna durante 6 meses, y continuar tras la introducción de la alimentación complementaria durante 1 año o más.
+
 # 💧 | Diarrea aguda
 == De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Lo que viene después", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
 Hoy vemos Diarrea aguda, de Pediatría. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
 Para ubicarnos, esto dice el cursillo. Diarrea aguda: la diarrea aguda se define como la de presentación súbita >10 ml/kg/día en lactantes y >200 g/24 horas en niños más mayores, de <14 días de duración.
 == Cuándo salió | ["anios", [2018, 2020, 2022, 2023, 2024, 2025, 2026]]
 De los últimos nueve años salió en 7: 2018, 2020, 2022, 2023, 2024, 2025 y 2026. ~ 7 de 9 años
+De esos, en 2024 y 2025 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2024 y 2025
 Y antes también lo habían tomado en 2012 y 2013. ~ Antes: 2012 y 2013
-En tu banco hay 23 preguntas de la CONAREM sobre este tema. ~ 23 preguntas para practicar
+En tu banco hay 23 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 23 preguntas para practicar
 == Qué preguntan más | ["steps", ["Diarrea aguda", "Diarrea bacteriana", "Reposición de las pérdidas durante el mantenimiento", "Método del peso corporal para el cálculo del volumen diario", "Tratamiento de rehidratación con líquidos de la diarrea"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Diarrea aguda
 == Lo que viene después | ["cards",[["🫘","E. coli Shiga: SHU"],["🦵","C. jejuni: Guillain-Barré"],["🩹","Yersinia: falsa apendicitis"]]]
@@ -279,13 +338,63 @@ El cursillo lo explica así. Se ha identificado a C. jejuni como el desencadenan
 La respuesta es: Rotavirus. ~ Rotavirus ~ Conarem 2020
 El cursillo lo explica así. Etiología de la GEA: los rotavirus son la causa más frecuente de GEA en los niños a nivel mundial.
 
+# 👶 | Recién nacido sano normal
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Colores de la piel", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Recién nacido sano normal, de Pediatría. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
+== Cuándo salió | ["anios", [2019, 2020, 2022, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 7: 2019, 2020, 2022, 2023, 2024, 2025 y 2026. ~ 7 de 9 años
+Y antes también lo habían tomado en 2011, 2012 y 2017. ~ Antes: 2011, 2012 y 2017
+En tu banco hay 21 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 21 preguntas para practicar
+== Qué preguntan más | ["steps", ["Piel", "Cráneo", "Recién nacido sano normal", "Valoración del RN según su edad gestacional (EG)", "Corazón"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Piel
+== Colores de la piel | ["baby",{"k":"acro","l":[["acrocianosis",70,60,122,112],["cuerpo rosado",330,190,236,150]]}]
+Manos y pies azules con el cuerpo rosado es acrocianosis: es circulación periférica lenta, no te asustes. ~ Acrocianosis: inestabilidad vasomotora, común
+Con el frío, la piel se pone moteada: cutis marmorata. Es normal. ~ Moteado por frío: normal ~ Conarem 2025
+Mitad roja y mitad pálida es el arlequín: raro, pasajero e inofensivo. ~ Arlequín: transitorio e inocuo
+En el prematuro extremo la piel es gelatinosa y translúcida. ~ Piel gelatinosa y translúcida: prematuro extremo ~ Conarem 2024
+== Granitos que no preocupan | ["cards",[["🔴","Eritema tóxico: eosinófilos, 50 % de los de término"],["⚪","Milia: queratina retenida"],["🦷","Perlas de Epstein: milia en la boca"],["🟤","Melanosis pustulosa: neutrófilos"]]]
+El eritema tóxico asusta por el nombre, pero es benigno. Aparece en los primeros tres días y se va solo en una semana. ~ Eritema tóxico: benigno, autolimitado, eosinófilos
+La trampa: no es infeccioso. ~ No es de causa infecciosa ~ FCM-UNA 2022 y Conarem 2026
+La melanosis pustulosa tiene neutrófilos, y la milia es queratina retenida. ~ Melanosis pustulosa: neutrófilos · Milia: queratina
+== Fontanelas | ["skull","font"]
+Palpá las suturas y las dos fontanelas. La anterior mide unos veinte milímetros, más o menos diez. ~ Fontanela anterior: 20 ± 10 mm
+Si es muy grande: acondroplasia, hidrocefalia, rubéola congénita, raquitismo, osteogénesis imperfecta o trisomías. ~ Grande: acondroplasia, hidrocefalia, rubéola, trisomías ~ Conarem 2020
+Si es muy chica: microcefalia, craneosinostosis o hipertiroidismo congénito. ~ Chica: microcefalia, craneosinostosis, hipertiroidismo
+Y una tercera fontanela sugiere trisomía veintiuno. ~ Tercera fontanela: trisomía 21
+== Los reflejos | ["cards",[["👄","Búsqueda: gira y abre la boca"],["✊","Prensión: cierra la mano"],["🤺","Tónico cervical: esgrimista"],["👁️","Glabelar: parpadea"],["🍼","Succión"],["🦶","Marcha automática"]]]
+Estos reflejos son normales en el recién nacido. El glabelar también: que esté presente no es signo de daño. ~ Glabelar presente: normal ~ Conarem 2025
+La succión ya es fuerte y coordinada con la deglución desde las treinta y cuatro semanas. ~ Succión sincronizada: 34 semanas ~ FCM-UNA 2026
+== Lo que tomaron: piel | ["anios", [2024, 2026]]
+Piel: el moteado se observa en la cutis marmorata, que se caracteriza por el moteado reticular del tronco y las extremidades y se asocia a la hipotermia.
+La palidez puede ser debida a asfixia, anemia, shock o edema.
+La piel de los recién nacidos prematuros es fina y delicada y suele ser de un color rojo oscuro, en los prematuros extremos la piel es casi gelatinosa y translúcida. ~ Lo tomaron en el examen ~ Conarem 2024
+Es una erupción benigna, autolimitada, evanescente y presente en alrededor del 50% de los recién nacidos a término, los lactantes pretérmino se ven menos afectados. ~ Lo tomaron en el examen ~ FCM-UNA 2022, Conarem 2026
+== Lo que tomaron: cráneo | ["anios", [2020]]
+Cráneo: se debe valorar el perímetro cefálico en una gráfica de crecimiento para identificar una cabeza excesivamente pequeña (microcefalia) o excesivamente grande (macrocefalia).
+La fusión prematura de las suturas (sinostosis craneal) provoca un reborde duro inamovible sobre la sutura y un cráneo con forma anómala.
+La persistencia de unas fontanelas anterior (20 ± 10 mm) y posterior excesivamente grandes se ha relacionado con distintos trastornos como acondroplasia, rubéola congénita, hidrocefalia, crecimiento intrauterino retardado, osteogénesis imperfecta, prematuridad, trisomías 13, 18 y 21, raquitismo. ~ Lo tomaron en el examen ~ Conarem 2020
+La hemorragia subgaleal (especialmente asociada a un trastorno hemorrágico) requiere un reconocimiento rápido porque una hemorragia extensa puede provocar un shock hipovolémico.
+== Lo que tomaron: recién nacido sano normal | ["steps", ["Recién nacido sano normal"]]
+Recién nacido sano normal: el meconio (las primeras heces negras y espesas del lactante) suele expulsarse en las primeras 12 horas tras el nacimiento; el 99% de los niños nacidos a término y el 95% de los prematuros expulsan meconio en las 48 horas siguientes al nacimiento.
+La exploración física suele ser suficiente para el diagnóstico del ano imperforado si la abertura anal está ausente o en una posición ectópica.
+En las niñas con ano imperforado se debe comprobar que los orificios de la uretra y de la vagina están separados.
+== Lo que tomaron: corazón | ["anios", [2020]]
+Corazón: La auscultación es la principal técnica de examen para la evaluación cardiaca.
+Los niños prematuros suelen tener una frecuencia cardiaca en reposo mayor, de hasta 160 lpm. ~ Lo tomaron en el examen ~ Conarem 2020
+Los soplos transitorios suelen indicar el cierre del conducto arterioso.
+Los niños con una SatO2 <95% deberían derivarse para su evaluación y realización de un ecocardiograma.
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2024.", "Usted está evaluando a un recién nacido en la sala de partos y se percata que su piel es casi gelatinosa y translúcida; esto se debe a que:"]]
+La respuesta es: El recién nacido es prematuro extremo. ~ El recién nacido es prematuro extremo ~ Conarem 2024
+El cursillo lo explica así. La piel de los recién nacidos prematuros es fina y delicada y suele ser de un color rojo oscuro, en los prematuros extremos la piel es casi gelatinosa y translúcida.
+
 # 🪱 | Parasitosis
 == De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Ascaris", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
 Hoy vemos Parasitosis, de Pediatría. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
 == Cuándo salió | ["anios", [2020, 2021, 2022, 2023, 2024, 2025, 2026]]
 De los últimos nueve años salió en 7: 2020, 2021, 2022, 2023, 2024, 2025 y 2026. ~ 7 de 9 años
+De esos, en 2025 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2025
 Y antes también lo habían tomado en 2012 y 2013. ~ Antes: 2012 y 2013
-En tu banco hay 19 preguntas de la CONAREM sobre este tema. ~ 19 preguntas para practicar
+En tu banco hay 19 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 19 preguntas para practicar
 == Qué preguntan más | ["steps", ["Tratamiento", "Amebiasis", "Enterobiasis", "Estrongiloidiasis", "Escabiosis"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Tratamiento
 == Ascaris | ["steps",["Traga los huevos","La larva pasa por el pulmón","Vuelve y crece en el intestino","Muchos: se hace un ovillo"]]
@@ -344,8 +453,9 @@ Hoy vemos Enfermedades glomerulares, de Pediatría. Salió en el 78 % de los añ
 Para ubicarnos, esto dice el cursillo. Nefropatía por IgA (Berger): es la enfermedad glomerular crónica más frecuente en los niños.
 == Cuándo salió | ["anios", [2019, 2020, 2022, 2023, 2024, 2025, 2026]]
 De los últimos nueve años salió en 7: 2019, 2020, 2022, 2023, 2024, 2025 y 2026. ~ 7 de 9 años
+De esos, en 2025 y 2026 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2025 y 2026
 Y antes también lo habían tomado en 2011 y 2012. ~ Antes: 2011 y 2012
-En tu banco hay 15 preguntas de la CONAREM sobre este tema. ~ 15 preguntas para practicar
+En tu banco hay 15 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 15 preguntas para practicar
 == Qué preguntan más | ["steps", ["Glomerulonefritis aguda postestreptocócica (GNAPE)", "Enfermedades glomerulares", "Nefropatía por IgA (Berger)", "Glomerulonefritis membranoproliferativa (GNMP)"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Glomerulonefritis aguda postestreptocócica (GNAPE)
 == Qué pasó | ["steps",["Garganta o piel con estreptococo","1–2 semanas (piel: 3–6)","Complejos en el glomérulo","Se inflama y se tapa","Orina oscura, presión, edema"]]
@@ -379,111 +489,15 @@ La GNMP tipo I es la más frecuente, se debe al atrapamiento subendotelial de in
 La respuesta es: Glomerulonefritis aguda. ~ Glomerulonefritis aguda ~ Conarem 2019
 El cursillo lo explica así. Glomerulonefritis aguda postestreptocócica (GNAPE): constituye un ejemplo clásico de síndrome nefrítico agudo, caracterizado por la instauración repentina de hematuria macroscópica, edema, HTA e insuficiencia renal.
 
-# 🍼 | Nutrición en Pediatría
-== De qué hablamos | ["steps", ["Qué preguntan más", "Técnica", "Cómo funciona", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
-Hoy vemos Nutrición en Pediatría, de Pediatría. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
-Para ubicarnos, esto dice el cursillo. Nutrición en Pediatría: la nutrición de los primeros años desempeña una función importante en el origen de enfermedades de la edad adulta, como la diabetes mellitus tipo 2, la hipertensión, la obesidad y el síndrome metabólico.
-== Qué preguntan más | ["steps", ["Lactancia materna", "Alimentación complementaria", "Alimentación de niños pequeños y preescolares", "Composición del calostro", "Leches artificiales de soja"]]
-Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Lactancia materna
-== Técnica | ["cards",[["🕐","A demanda: 8–12 veces al día"],["👄","Boca bien abierta"],["📐","Oído, hombro y cadera en línea"],["🤱","El bebé va al pecho"]]]
-A demanda quiere decir según las señales de hambre del bebé. ~ A demanda: según señales de hambre ~ Conarem 2026
-Cuerpo pegado, nariz al pezón, y oído, hombro y cadera en la misma línea. ~ Oído, hombro y cadera alineados ~ FCM-UNA 2023
-Buen agarre: la boca bien abierta. ~ Buen agarre: boca bien abierta ~ Conarem Sub 2025
-¿Cómo sé que alcanza? Gana de veinte a treinta gramos por día después del décimo día. ~ Mejor indicador: gana 20–30 g/día ~ Conarem Sub 2026
-== Cómo funciona | ["steps",["El bebé succiona","Prolactina: produce la leche","Oxitocina: la hace salir","Mama llena: se frena la producción"]]
-El principal estímulo es la succión, o la extracción. Cuanto más mama, más leche hay. ~ Estímulo principal: succión o extracción ~ Conarem 2026
-Prolactina produce. Oxitocina expulsa. ~ Prolactina: produce · Oxitocina: salida ~ FCM-UNA 2025
-== Cómo empezar | ["steps",["Una vez al día, 1–2 cucharadas","Puré en el centro de la lengua","Carne desde el principio, con puré","Agua desde que empieza a comer"]]
-Se empieza una vez al día, con una o dos cucharadas. ~ Al inicio: una vez al día ~ Conarem 2026
-El puré va al centro de la lengua, así no lo escupe. ~ En el centro de la lengua ~ Conarem 2026
-Y desde ese momento, agua. ~ Agua: desde la alimentación complementaria ~ Conarem 2023
-== Después del año | ["cards",[["🎲","Conducta errática"],["🥛","2–2½ tazas de lácteos, de 2 a 8 años"],["🍽️","3 comidas y 2 meriendas"],["🍼","Fuera el biberón: 12–15 meses"]]]
-En el segundo año come de forma errática: un día todo, otro día nada. ~ Segundo año: conducta errática ~ FCM-UNA 2021
-De dos a ocho años, dos a dos tazas y media de lácteos por día. ~ Lácteos 2–8 años: 2–2½ tazas ~ Conarem 2026
-Verduras de todos los colores, y sin pantallas en la mesa. ~ Verduras cocidas de todos los colores ~ Conarem 2026
-== Lo que tomaron: lactancia materna | ["anios", [2026]]
-Lactancia materna: la lactancia a demanda o guiada por el bebé es aquella en la cual el recién nacido se alimenta según las señales de hambre. ~ Lo tomaron en el examen ~ Conarem 2026
-La succión del recién nacido estimula las terminaciones nerviosas del pezón y la areola, enviando la orden al cerebro de la madre, que responde liberando las hormonas prolactina y oxitocina. ~ Lo tomaron en el examen ~ FCM-UNA 2023
-Cuanto más mama el bebé (o cuanto más se extrae la leche la madre) estas hormonas se liberan en mayor cantidad y hay mayor producción de leche. ~ Lo tomaron en el examen ~ Conarem 2026
-La extracción de la leche materna se recomienda para estimular la bajada de leche en los primeros días tras el parto, para el confort de la mama, para mantener o aumentar la producción de la leche, también en caso de internación del recién nacido que no pueda ser amamantado.
-== Lo que tomaron: alimentación complementaria | ["anios", [2023, 2026]]
-Alimentación complementaria: la alimentación complementaria es necesaria a partir del sexto mes del bebé porque la leche materna sola ya no aporta la totalidad de los nutrientes necesarios. ~ Lo tomaron en el examen ~ FCM-UNA 2024, FCM-UNA 2025
-En la primera semana en la que se comienza a alimentarlos, el puré debe ser colocado en el centro de la lengua, para que el bebé no lo escupa, porque saca la lengua instintivamente, como lo hace para succionar. ~ Lo tomaron en el examen ~ Conarem 2026
-Se debe administrar agua al bebé desde el momento que recibe la alimentación complementaria y ofrecer mayor cantidad en épocas muy calurosas. ~ Lo tomaron en el examen ~ Conarem 2023
-Al inicio, es común que la niña o el niño rechace algunos alimentos porque tienen texturas y sabores diferentes a lo que consumen, lo cual se conoce como “neofobia”. ~ Lo tomaron en el examen ~ FCM-UNA 2022
-== Lo que tomaron: alimentación de niños pequeños y preescolares | ["anios", [2026]]
-Alimentación de niños pequeños y preescolares: la conducta alimentaria es errática, los niños consumen una variedad limitada de alimentos y con frecuencia solo les gusta un alimento concreto durante un periodo de tiempo y después lo rechazan. ~ Lo tomaron en el examen ~ FCM-UNA 2021
-En el segundo año de vida, la autoalimentación se convierte en una norma y permite que el niño limite su ingesta.
-Se debe ofrecer verduras cocinadas de todos los colores en las comidas (espinaca, acelga, zanahoria, zapallo, zapallito, tomate, cebolla, locote y otras). ~ Lo tomaron en el examen ~ Conarem 2026
-Las cantidades diarias recomendadas de productos lácteos en niños de 2 a 8 años es de 2 a 2 ½ tazas. ~ Lo tomaron en el examen ~ Conarem 2026
-== Lo que tomaron: composición del calostro | ["anios", [2025]]
-Composición del calostro: el calostro o primera leche dura los primeros cinco días post parto y se caracteriza por ser espeso amarillento. ~ Lo tomaron en el examen ~ FCM-UNA 2024
-Se produce en poca cantidad (2 a 20 mL por día), lo que se ajusta al tamaño del estómago del bebé.
-El calostro facilita el tránsito intestinal en el recién nacido ayudando a eliminar el meconio. ~ Lo tomaron en el examen ~ FCM-UNA 2024, Conarem 2025
-Luego cambian las características del calostro a leche de transición, entre los 5 a 10 días, y posteriormente a leche madura.
-== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2026.", "La lactancia a demanda o guiada por el bebé es aquella en la cual el bebé se alimenta:"]]
-La respuesta es: Según las señales de hambre del recién nacido. ~ Según las señales de hambre del recién nacido ~ Conarem 2026
-El cursillo lo explica así. La lactancia a demanda o guiada por el bebé es aquella en la cual el recién nacido se alimenta según las señales de hambre.
-== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2026.", "Indique las cantidades recomendadas de leche en niños de 2 a 8 años:"]]
-La respuesta es: 2-2½ tazas. ~ 2-2½ tazas ~ Conarem 2026
-El cursillo lo explica así. Las cantidades diarias recomendadas de productos lácteos en niños de 2 a 8 años es de 2 a 2 ½ tazas.
-== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2025.", "RN de término sano, con 50 horas de vida, alimentado con lactancia materna exclusiva, sin signos de hemólisis y bilirrubinemia total de 14 mg/dl. Consigne la medida terapéutica más adecuada:"]]
-La respuesta es: Lactancia materna exclusiva, 8-10 tomas al día. ~ Lactancia materna exclusiva, 8-10 tomas al día ~ Conarem 2025
-El cursillo lo explica así. Se recomienda que los lactantes sean alimentados exclusivamente con leche materna durante 6 meses, y continuar tras la introducción de la alimentación complementaria durante 1 año o más.
-
-# 👶 | Recién nacido sano normal
-== De qué hablamos | ["steps", ["Qué preguntan más", "Colores de la piel", "Granitos que no preocupan", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
-Hoy vemos Recién nacido sano normal, de Pediatría. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
-== Qué preguntan más | ["steps", ["Piel", "Cráneo", "Recién nacido sano normal", "Valoración del RN según su edad gestacional (EG)", "Corazón"]]
-Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Piel
-== Colores de la piel | ["baby",{"k":"acro","l":[["acrocianosis",70,60,122,112],["cuerpo rosado",330,190,236,150]]}]
-Manos y pies azules con el cuerpo rosado es acrocianosis: es circulación periférica lenta, no te asustes. ~ Acrocianosis: inestabilidad vasomotora, común
-Con el frío, la piel se pone moteada: cutis marmorata. Es normal. ~ Moteado por frío: normal ~ Conarem 2025
-Mitad roja y mitad pálida es el arlequín: raro, pasajero e inofensivo. ~ Arlequín: transitorio e inocuo
-En el prematuro extremo la piel es gelatinosa y translúcida. ~ Piel gelatinosa y translúcida: prematuro extremo ~ Conarem 2024
-== Granitos que no preocupan | ["cards",[["🔴","Eritema tóxico: eosinófilos, 50 % de los de término"],["⚪","Milia: queratina retenida"],["🦷","Perlas de Epstein: milia en la boca"],["🟤","Melanosis pustulosa: neutrófilos"]]]
-El eritema tóxico asusta por el nombre, pero es benigno. Aparece en los primeros tres días y se va solo en una semana. ~ Eritema tóxico: benigno, autolimitado, eosinófilos
-La trampa: no es infeccioso. ~ No es de causa infecciosa ~ FCM-UNA 2022 y Conarem 2026
-La melanosis pustulosa tiene neutrófilos, y la milia es queratina retenida. ~ Melanosis pustulosa: neutrófilos · Milia: queratina
-== Fontanelas | ["skull","font"]
-Palpá las suturas y las dos fontanelas. La anterior mide unos veinte milímetros, más o menos diez. ~ Fontanela anterior: 20 ± 10 mm
-Si es muy grande: acondroplasia, hidrocefalia, rubéola congénita, raquitismo, osteogénesis imperfecta o trisomías. ~ Grande: acondroplasia, hidrocefalia, rubéola, trisomías ~ Conarem 2020
-Si es muy chica: microcefalia, craneosinostosis o hipertiroidismo congénito. ~ Chica: microcefalia, craneosinostosis, hipertiroidismo
-Y una tercera fontanela sugiere trisomía veintiuno. ~ Tercera fontanela: trisomía 21
-== Los reflejos | ["cards",[["👄","Búsqueda: gira y abre la boca"],["✊","Prensión: cierra la mano"],["🤺","Tónico cervical: esgrimista"],["👁️","Glabelar: parpadea"],["🍼","Succión"],["🦶","Marcha automática"]]]
-Estos reflejos son normales en el recién nacido. El glabelar también: que esté presente no es signo de daño. ~ Glabelar presente: normal ~ Conarem 2025
-La succión ya es fuerte y coordinada con la deglución desde las treinta y cuatro semanas. ~ Succión sincronizada: 34 semanas ~ FCM-UNA 2026
-== Lo que tomaron: piel | ["anios", [2024, 2026]]
-Piel: el moteado se observa en la cutis marmorata, que se caracteriza por el moteado reticular del tronco y las extremidades y se asocia a la hipotermia.
-La palidez puede ser debida a asfixia, anemia, shock o edema.
-La piel de los recién nacidos prematuros es fina y delicada y suele ser de un color rojo oscuro, en los prematuros extremos la piel es casi gelatinosa y translúcida. ~ Lo tomaron en el examen ~ Conarem 2024
-Es una erupción benigna, autolimitada, evanescente y presente en alrededor del 50% de los recién nacidos a término, los lactantes pretérmino se ven menos afectados. ~ Lo tomaron en el examen ~ FCM-UNA 2022, Conarem 2026
-== Lo que tomaron: cráneo | ["anios", [2020]]
-Cráneo: se debe valorar el perímetro cefálico en una gráfica de crecimiento para identificar una cabeza excesivamente pequeña (microcefalia) o excesivamente grande (macrocefalia).
-La fusión prematura de las suturas (sinostosis craneal) provoca un reborde duro inamovible sobre la sutura y un cráneo con forma anómala.
-La persistencia de unas fontanelas anterior (20 ± 10 mm) y posterior excesivamente grandes se ha relacionado con distintos trastornos como acondroplasia, rubéola congénita, hidrocefalia, crecimiento intrauterino retardado, osteogénesis imperfecta, prematuridad, trisomías 13, 18 y 21, raquitismo. ~ Lo tomaron en el examen ~ Conarem 2020
-La hemorragia subgaleal (especialmente asociada a un trastorno hemorrágico) requiere un reconocimiento rápido porque una hemorragia extensa puede provocar un shock hipovolémico.
-== Lo que tomaron: recién nacido sano normal | ["steps", ["Recién nacido sano normal"]]
-Recién nacido sano normal: el meconio (las primeras heces negras y espesas del lactante) suele expulsarse en las primeras 12 horas tras el nacimiento; el 99% de los niños nacidos a término y el 95% de los prematuros expulsan meconio en las 48 horas siguientes al nacimiento.
-La exploración física suele ser suficiente para el diagnóstico del ano imperforado si la abertura anal está ausente o en una posición ectópica.
-En las niñas con ano imperforado se debe comprobar que los orificios de la uretra y de la vagina están separados.
-== Lo que tomaron: corazón | ["anios", [2020]]
-Corazón: La auscultación es la principal técnica de examen para la evaluación cardiaca.
-Los niños prematuros suelen tener una frecuencia cardiaca en reposo mayor, de hasta 160 lpm. ~ Lo tomaron en el examen ~ Conarem 2020
-Los soplos transitorios suelen indicar el cierre del conducto arterioso.
-Los niños con una SatO2 <95% deberían derivarse para su evaluación y realización de un ecocardiograma.
-== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2024.", "Usted está evaluando a un recién nacido en la sala de partos y se percata que su piel es casi gelatinosa y translúcida; esto se debe a que:"]]
-La respuesta es: El recién nacido es prematuro extremo. ~ El recién nacido es prematuro extremo ~ Conarem 2024
-El cursillo lo explica así. La piel de los recién nacidos prematuros es fina y delicada y suele ser de un color rojo oscuro, en los prematuros extremos la piel es casi gelatinosa y translúcida.
-
 # 💙 | Cardiopatías congénitas no cianóticas
 == De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "CIA", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
-Hoy vemos Cardiopatías congénitas no cianóticas, de Pediatría. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+Hoy vemos Cardiopatías congénitas no cianóticas, de Pediatría. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
 Para ubicarnos, esto dice el cursillo. Cardiopatías congénitas no cianóticas: las cardiopatías más frecuentes son aquellas que producen una sobrecarga de volumen, y dentro de ellas, las más frecuentes son los cortocircuitos de izquierda a derecha.
-== Cuándo salió | ["anios", [2018, 2020, 2021, 2022, 2023, 2025]]
-De los últimos nueve años salió en 6: 2018, 2020, 2021, 2022, 2023 y 2025. ~ 6 de 9 años
+== Cuándo salió | ["anios", [2018, 2020, 2021, 2022, 2023, 2025, 2026]]
+De los últimos nueve años salió en 7: 2018, 2020, 2021, 2022, 2023, 2025 y 2026. ~ 7 de 9 años
+De esos, en 2023 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2023
 Y antes también lo habían tomado en 2011 y 2017. ~ Antes: 2011 y 2017
-En tu banco hay 14 preguntas de la CONAREM sobre este tema. ~ 14 preguntas para practicar
+En tu banco hay 14 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 14 preguntas para practicar
 == Qué preguntan más | ["steps", ["Cardiopatías congénitas no cianóticas", "Defecto tipo ostium secundum", "Conducto arterioso persistente", "Comunicación interauricular", "Estenosis de la válvula pulmonar con tabique interventricula"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Cardiopatías congénitas no cianóticas
 == CIA | ["cong","cia"]
@@ -534,8 +548,9 @@ Hoy vemos Enfermedades exantemáticas, de Pediatría. Salió en el 67 % de los a
 Para ubicarnos, esto dice el cursillo. Sarampión: se caracteriza por fiebre alta, enantema, tos, coriza, conjuntivitis y un exantema marcado.
 == Cuándo salió | ["anios", [2018, 2019, 2023, 2024, 2025, 2026]]
 De los últimos nueve años salió en 6: 2018, 2019, 2023, 2024, 2025 y 2026. ~ 6 de 9 años
+De esos, en 2024 y 2025 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2024 y 2025
 Y antes también lo habían tomado en 2017. ~ Antes: 2017
-En tu banco hay 11 preguntas de la CONAREM sobre este tema. ~ 11 preguntas para practicar
+En tu banco hay 11 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 11 preguntas para practicar
 == Qué preguntan más | ["steps", ["Sarampión", "Escarlatina", "Virus de Epstein-Barr (VEB)", "Roséola (sexta enfermedad o exantema súbito)"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Sarampión
 == Las clásicas | ["scale",[["bad","Sarampión","tos, ojos, Koplik; baja de la cara"],["ok","Rubéola","leve, ganglios de la nuca"],["warn","Escarlatina","lija, pliegues, se pela"],["ok","Quinta","cachetada; parvovirus"],["ok","Sexta","fiebre 3 días, después manchas"]]]
@@ -572,8 +587,9 @@ Hoy vemos Déficits y exceso de micronutrientes, de Pediatría. Salió en el 67 
 Para ubicarnos, esto dice el cursillo. Déficit: Los signos más característicos y específicos son las lesiones oculares.
 == Cuándo salió | ["anios", [2018, 2019, 2020, 2023, 2024, 2025]]
 De los últimos nueve años salió en 6: 2018, 2019, 2020, 2023, 2024 y 2025. ~ 6 de 9 años
+De esos, en 2025 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2025
 Y antes también lo habían tomado en 2017. ~ Antes: 2017
-En tu banco hay 10 preguntas de la CONAREM sobre este tema. ~ 10 preguntas para practicar
+En tu banco hay 10 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 10 preguntas para practicar
 == Qué preguntan más | ["steps", ["Zinc", "Biotina (B )", "Déficit de micronutrientes minerales", "Vitamina A", "Vitamina D"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Zinc
 == Dar y no pasarse | ["scale",[["ok","Menor de 1 año","400 UI por día"],["warn","Leche materna","trae poca"],["bad","Exceso","calcio alto: vómitos, poliuria, cálculos"]]]

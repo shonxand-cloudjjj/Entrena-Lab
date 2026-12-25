@@ -1,13 +1,13 @@
 # R | Ginecología y Obstetricia: lo que más sale
-== ¡Hola! | ["steps", ["Anatomía materna: 100 %", "Infecciones ginecológicas: 89 %", "Síndrome de ovarios poliquísticos e hiperandrogenismo: 89 %", "Cáncer cervicouterino: 89 %", "Endometriosis: 78 %", "Incontinencia urinaria: 78 %"]]
+== ¡Hola! | ["steps", ["Anatomía materna: 100 %", "Infecciones ginecológicas: 89 %", "Sangrado uterino anormal: 89 %", "Síndrome de ovarios poliquísticos e hiperandrogenismo: 89 %", "Cáncer cervicouterino: 89 %", "Endometriosis: 78 %"]]
 ¡Hola! Hoy vemos los 20 temas de Ginecología y Obstetricia que más se repiten en la CONAREM. ~ 20 temas
-El porcentaje dice en cuántos años salió cada tema, de 2018 a 2026. Cien por ciento quiere decir que salió todos los años. ~ 100 % = todos los años
+Se cuentan los exámenes de 2018 a 2026, los de la CONAREM y los de la CONAREM Sub. El porcentaje dice en cuántos de esos años salió cada tema. Cien por ciento quiere decir que salió todos los años. ~ Exámenes de 2018 a 2026 · 100 % = todos los años
 Es una guía de lo que ya pasó: ayuda a elegir qué estudiar primero, pero no asegura qué van a tomar este año. ~ Guía, no garantía
-== El ranking | ["rank", [["Anatomía materna", "100", "100 %"], ["Infecciones ginecológicas", "89", "89 %"], ["Síndrome de ovarios poliquísticos e hiperandrogenismo", "89", "89 %"], ["Cáncer cervicouterino", "89", "89 %"], ["Endometriosis", "78", "78 %"], ["Incontinencia urinaria", "78", "78 %"]]]
+== El ranking | ["rank", [["Anatomía materna", "100", "100 %"], ["Infecciones ginecológicas", "89", "89 %"], ["Sangrado uterino anormal", "89", "89 %"], ["Síndrome de ovarios poliquísticos e hiperandrogenismo", "89", "89 %"], ["Cáncer cervicouterino", "89", "89 %"], ["Endometriosis", "78", "78 %"]]]
 El único que salió todos los años es Anatomía materna. ~ Primero esto
-== También salen seguido | ["rank", [["Pérdida del embarazo en el primer y segundo trimestre", "78", "78 %"], ["Menopausia y la mujer madura", "78", "78 %"], ["Amenorrea", "78", "78 %"], ["Cáncer endometrial", "78", "78 %"], ["Cáncer vulvar", "78", "78 %"]]]
+== También salen seguido | ["rank", [["Enfermedad trofoblástica gestacional", "78", "78 %"], ["Incontinencia urinaria", "78", "78 %"], ["Pérdida del embarazo en el primer y segundo trimestre", "78", "78 %"], ["Menopausia y la mujer madura", "78", "78 %"], ["Amenorrea", "78", "78 %"]]]
 Estos vienen después: también salieron muchas veces. ~ Del 7 al 11
-== Y además | ["rank", [["Emergencia obstétrica", "67", "67 %"], ["Sangrado uterino anormal", "67", "67 %"], ["Enfermedad trofoblástica gestacional", "67", "67 %"], ["Implantación y desarrollo placentario", "67", "67 %"], ["Fisiología materna", "67", "67 %"]]]
+== Y además | ["rank", [["Cáncer endometrial", "78", "78 %"], ["Cáncer vulvar", "78", "78 %"], ["Emergencia obstétrica", "67", "67 %"], ["Implantación y desarrollo placentario", "67", "67 %"], ["Fisiología materna", "67", "67 %"]]]
 Y estos completan la lista. ~ Del 12 al 16
 == Los últimos | ["rank", [["Embarazo ectópico", "67", "67 %"], ["Hemorragia posparto", "67", "67 %"], ["Dolor pélvico", "67", "67 %"], ["Lesiones preinvasivas del tracto anogenital inferior", "67", "67 %"]]]
 Y estos completan la lista. ~ Del 17 al 20
@@ -18,9 +18,10 @@ Ahora elegí un tema y lo vemos en detalle. ~ 20 clases
 == De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Músculos", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
 Hoy vemos Anatomía materna, de Ginecología y Obstetricia. Salió en todos los exámenes de 2018 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
 == Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
-Salió los nueve años seguidos, sin faltar ninguno. ~ 9 de 9 años
+Salió los nueve años, de 2018 a 2026, sin faltar ninguno. ~ 9 de 9 años
+De esos, en 2022 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2022
 Y antes también lo habían tomado en 2006, 2007, 2010 y 2013. ~ Antes: 2006, 2007, 2010 y 2013
-En tu banco hay 22 preguntas de la CONAREM sobre este tema. ~ 22 preguntas para practicar
+En tu banco hay 22 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 22 preguntas para practicar
 == Qué preguntan más | ["steps", ["Irrigación sanguínea pélvica", "Diafragma Pélvico", "Ligamentos", "Ovarios", "Trompas de Falopio"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Irrigación sanguínea pélvica
 == Músculos | ["cards",[["Elevador del ano","pubococcígeo, puborrectal, iliococcígeo"],["+ Coccígeo","= diafragma pélvico"],["Esfínter urogenital","uretral, uretrovaginal, compresor"]]]
@@ -76,7 +77,7 @@ Para ubicarnos, esto dice el cursillo. Flora vaginal normal: la flora vaginal no
 == Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2023, 2024, 2025, 2026]]
 De los últimos nueve años salió en 8: 2018, 2019, 2020, 2021, 2023, 2024, 2025 y 2026. ~ 8 de 9 años
 Y antes también lo habían tomado en 2007, 2008, 2009 y 2013. ~ Antes: 2007, 2008, 2009 y 2013
-En tu banco hay 28 preguntas de la CONAREM sobre este tema. ~ 28 preguntas para practicar
+En tu banco hay 28 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 28 preguntas para practicar
 == Qué preguntan más | ["steps", ["Linfogranuloma venéreo", "Vaginosis bacteriana", "Infección por el virus del herpes simple", "Sífilis", "Tricomonosis"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Linfogranuloma venéreo
 == Tratar | ["scale",[["ok","Vaginosis","metronidazol 500 c/12 h × 7 días"],["ok","Tricomonas","metronidazol; tratar a la pareja"],["ok","Cándida","fluconazol 150 mg única"]]]
@@ -126,13 +127,70 @@ El cursillo lo explica así. Después de la terapia, las pruebas se repiten a lo
 La respuesta es: 6 meses. ~ 6 meses ~ Conarem 2021
 El cursillo lo explica así. Las evidencias publicadas han mostrado que se ha detectado el virus de Zika en el semen hasta 6 meses después de la aparición de los síntomas.
 
+# 🩸 | Sangrado uterino anormal
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Tratar", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Sangrado uterino anormal, de Ginecología y Obstetricia. Salió en el 89 % de los años, de 2018 a 2026. ~ Salió: 89 % de los años
+== Cuándo salió | ["anios", [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 8: 2019, 2020, 2021, 2022, 2023, 2024, 2025 y 2026. ~ 8 de 9 años
+De esos, en 2025 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2025
+Y antes también lo habían tomado en 2006, 2009 y 2013. ~ Antes: 2006, 2009 y 2013
+En tu banco hay 24 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 24 preguntas para practicar
+== Qué preguntan más | ["steps", ["Diagnóstico", "Sangrado uterino anormal", "Leiomiomas (miomas)", "Contraindicaciones para la ablación endometrial", "Etiología"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Diagnóstico
+== Tratar | ["scale",[["ok","Tranexámico","solo los días de regla"],["ok","DIU hormonal","el mejor médico"],["ok","Ablación","no si quiere hijos o hiperplasia"]]]
+Tranexámico tapa los sitios de lisina del plasminógeno. ~ Tranexámico ~ Conarem 2019
+La ablación del endometrio no se hace si hay hiperplasia, porque podría esconder un cáncer. ~ Ablación: no en hiperplasia ~ Conarem 2021
+== PALM-COEIN | ["scale",[["warn","Se ve","Pólipo, Adenomiosis, Leiomioma, Maligno"],["warn","No se ve","Coagulación, Ovulación, Endometrio, Iatrogenia"]]]
+Lo que se ve en la imagen, y lo que no. ~ PALM: estructural · COEIN: no
+El sangrado que aparece entre una regla y otra se llama metrorragia. ~ Intermenstrual: metrorragia ~ FCM-UNA 2021
+Se considera abundante cuando se pierden más de ochenta mililitros. ~ Abundante: >80 ml
+== FIGO | ["mioma",{}]
+Cero, uno y dos: adentro de la cavidad. Son los que sangran. ~ 0–2: submucosos, sangran
+Tres toca el endometrio, pero es todo intramural. ~ 3: contacto con el endometrio ~ Conarem 2026
+Los tipos cinco a siete crecen hacia afuera, y molestan porque aprietan otros órganos. ~ 5–7: subserosos, comprimen
+Cada mioma nace de una sola célula, y son independientes. ~ Monoclonales e independientes ~ Conarem 2023
+== Quién y qué hacer | ["scale",[["warn","Riesgo","obesidad, no tuvo hijos, raza negra"],["ok","Protege","hijos, anticonceptivos"],["ok","Submucoso","histeroscopia"],["ok","Quiere hijos","miomectomía"],["ok","No quiere","histerectomía, embolización"]]]
+Las mujeres con más peso tienen más miomas. ~ IMC alto ~ FCM-UNA 2021
+Si el mioma no da síntomas, solo se controla. ~ Asintomático: observar
+Análogos de GnRH antes de operar, para achicar. ~ GnRH preoperatorio: 3 meses
+== Lo que tomaron: diagnóstico | ["steps", ["Diagnóstico"]]
+Sangrado uterino anormal. Diagnóstico: el objetivo diagnóstico es la exclusión de embarazo o cáncer.
+En mujeres posmenopáusicas con sangrado uterino anormal, la necesidad de excluir cáncer se intensifica y por lo general está indicada una biopsia endometrial.
+La ecografía transvaginal permite la valoración del endometrio, miometrio, superficies del útero y los anexos.
+En las posmenopáusicas con sangrado uterino anormal, el grosor del endometrio se ha correlacionado con el riesgo de cáncer endometrial, en ellas, un grosor endometrial >4 mm por lo general requiere evaluación adicional por medio de una ecografía con infusión de solución salina, histeroscopia o biopsia endometrial.
+== Lo que tomaron: sangrado uterino anormal | ["anios", [2020]]
+Sangrado uterino anormal: en circunstancias normales, las mujeres menstrúan cada 28 ± 7 días.
+El sangrado prolongado dura >8 días por cada periodo menstrual.
+Sangrado intermenstrual define el sangrado, por lo general breve, que ocurre entre menstruaciones bastante normales; este término reemplaza a metrorragia. ~ Lo tomaron en el examen ~ FCM-UNA 2021
+El sangrado por supresión se refiere al sangrado predecible que se produce por una declinación súbita de la concentración de progesterona. ~ Lo tomaron en el examen ~ Conarem 2020
+== Lo que tomaron: leiomiomas (miomas) | ["anios", [2023]]
+Leiomiomas (miomas): son neoplasias benignas de músculo liso que generalmente se originan a partir del miometrio.
+Cada leiomioma se deriva de un solo miocito progenitor; después de su génesis, son tumores sensibles a estrógeno y progesterona. ~ Lo tomaron en el examen ~ Conarem 2023
+La progesterona se considera el mitógeno crucial para el crecimiento y desarrollo del leiomioma uterino y, a su vez, el estrógeno funciona para regular en dirección ascendente y mantener los receptores de progesterona. ~ Lo tomaron en el examen ~ Conarem Sub 2025
+Los ejemplos son menarquia temprana, obesidad y síndrome de ovario poliquístico. ~ Lo tomaron en el examen ~ FCM-UNA 2021
+== Lo que tomaron: etiología | ["anios", [2019]]
+Sangrado uterino anormal. Etiología: el sangrado uterino verdadero por lo general se produce por exposición aumentada a estrógeno endógeno o exógeno.
+Se sospecha un cuerpo extraño cuando se desarrolla en niñas sin signos de pubertad o sin hallazgos locales. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+Después de la adolescencia, aumentan las tasas de hemorragia por embarazo y ETS. Durante la perimenopausia, como ocurre con las niñas perimenárquicas, el sangrado uterino anovulatorio por disfunción del eje hipotálamo-hipófisis-ovárico es un hallazgo más frecuente. ~ Lo tomaron en el examen ~ Conarem 2019
+Con el envejecimiento aumentan los riesgos de crecimiento neoplásico benigno y maligno.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2025.", "¿Cuál es el factor mitógeno más decisivo para la proliferación de leiomiomas:"]]
+La respuesta es: Progesterona. ~ Progesterona ~ Conarem 2025
+El cursillo lo explica así. La progesterona se considera el mitógeno crucial para el crecimiento y desarrollo del leiomioma uterino y, a su vez, el estrógeno funciona para regular en dirección ascendente y mantener los receptores de progesterona.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2024.", "En una ecografía transvaginal, si se encuentran cambios estructurales anormales en el endometrio, caracterizado por un patrón estructural heterogéneo, se sugiere:"]]
+La respuesta es: Cáncer endometrial. ~ Cáncer endometrial ~ Conarem 2024
+El cursillo lo explica así. En las posmenopáusicas con sangrado uterino anormal, el grosor del endometrio se ha correlacionado con el riesgo de cáncer endometrial, en ellas, un grosor endometrial >4 mm por lo general requiere evaluación adicional por medio de una ecografía con infusión de solución salina, histeroscopia o biopsia endometrial.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2019.", "Las hemorragias uterinas en la perimenopausia y en la adolescencia son determinadas por:"]]
+La respuesta es: Disfunción del eje hipotálamo-hipófisis-ovario. ~ Disfunción del eje hipotálamo-hipófisis-ovario ~ Conarem 2019
+El cursillo lo explica así. Después de la adolescencia, aumentan las tasas de hemorragia por embarazo y ETS. Durante la perimenopausia, como ocurre con las niñas perimenárquicas, el sangrado uterino anovulatorio por disfunción del eje hipotálamo-hipófisis-ovárico es un hallazgo más frecuente.
+
 # 🥚 | Síndrome de ovarios poliquísticos e hiperandrogenismo
 == De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "¿Tiene mamas? ¿Tiene útero?", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
 Hoy vemos Síndrome de ovarios poliquísticos e hiperandrogenismo, de Ginecología y Obstetricia. Salió en el 89 % de los años, de 2018 a 2026. ~ Salió: 89 % de los años
 == Cuándo salió | ["anios", [2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026]]
 De los últimos nueve años salió en 8: 2018, 2019, 2021, 2022, 2023, 2024, 2025 y 2026. ~ 8 de 9 años
+De esos, en 2025 y 2026 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2025 y 2026
 Y antes también lo habían tomado en 2007, 2009, 2010 y 2012. ~ Antes: 2007, 2009, 2010 y 2012
-En tu banco hay 20 preguntas de la CONAREM sobre este tema. ~ 20 preguntas para practicar
+En tu banco hay 20 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 20 preguntas para practicar
 == Qué preguntan más | ["steps", ["Fisiopatología", "Signos y síntomas", "Síndrome de ovarios poliquísticos e hiperandrogenismo", "Útero bicorne", "Anomalías de la diferenciación sexual con cariotipo 46,XY"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Fisiopatología
 == ¿Tiene mamas? ¿Tiene útero? | ["scale",[["bad","Mamas no, útero sí","Turner, Kallmann"],["warn","Mamas sí, útero no","Rokitansky o insensibilidad"],["warn","Las dos sí","himen, poliquístico"]]]
@@ -186,7 +244,8 @@ Hoy vemos Cáncer cervicouterino, de Ginecología y Obstetricia. Salió en el 89
 Para ubicarnos, esto dice el cursillo. Cáncer cervicouterino: es la enfermedad ginecológica neoplásica más común en todo el mundo.
 == Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2025, 2026]]
 De los últimos nueve años salió en 8: 2018, 2019, 2020, 2021, 2022, 2023, 2025 y 2026. ~ 8 de 9 años
-En tu banco hay 14 preguntas de la CONAREM sobre este tema. ~ 14 preguntas para practicar
+De esos, en 2023 y 2026 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2023 y 2026
+En tu banco hay 14 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 14 preguntas para practicar
 == Qué preguntan más | ["steps", ["Etapas clínicas del cáncer cervicouterino", "Fisiopatología", "Cáncer cervicouterino", "Histerectomía tipo 1, histerectomía extrafascial o histerect", "Tratamiento de la enfermedad primaria en etapa temprana"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Etapas clínicas del cáncer cervicouterino
 == FIGO | ["scale",[["ok","I","solo cuello; IA1: ≤3 mm"],["warn","IIA","vagina de arriba"],["bad","IIB","parametrio"],["bad","III","pared, vagina baja, riñón, ganglios"],["bad","IV","vejiga, recto, lejos"]]]
@@ -239,7 +298,7 @@ Para ubicarnos, esto dice el cursillo. Endometriosis: es una afección ginecoló
 == Cuándo salió | ["anios", [2019, 2020, 2021, 2022, 2023, 2025, 2026]]
 De los últimos nueve años salió en 7: 2019, 2020, 2021, 2022, 2023, 2025 y 2026. ~ 7 de 9 años
 Y antes también lo habían tomado en 2012. ~ Antes: 2012
-En tu banco hay 22 preguntas de la CONAREM sobre este tema. ~ 22 preguntas para practicar
+En tu banco hay 22 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 22 preguntas para practicar
 == Qué preguntan más | ["steps", ["Fisiopatología", "Valoración diagnóstica", "Adenomiosis", "Tratamiento", "Endometriosis"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Fisiopatología
 == Cómo llega | ["steps",["La regla va también para atrás","Las células se pegan","Las defensas no limpian","Se fabrican su estrógeno","Inflaman y duelen"]]
@@ -280,13 +339,65 @@ El cursillo lo explica así. En algunos casos de endometriosis por infiltrantes 
 La respuesta es: Se suprime la expresión del receptor α estrogénico, lo cual disminuye la inducción del receptor de progesterona. ~ Se suprime la expresión del receptor α estrogénico, lo cual disminuye la inducción del receptor de progesterona ~ Conarem 2023
 El cursillo lo explica así. De modo específico, la excreción patológica excesiva del receptor β estrogénico en la endometriosis suprime la expresión del receptor de tal hormona, α lo cual disminuye la inducción del receptor de progesterona en las células endometriosicas.
 
+# 🍇 | Enfermedad trofoblástica gestacional
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Completa o parcial", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Enfermedad trofoblástica gestacional, de Ginecología y Obstetricia. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
+== Cuándo salió | ["anios", [2020, 2021, 2022, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 7: 2020, 2021, 2022, 2023, 2024, 2025 y 2026. ~ 7 de 9 años
+Y antes también lo habían tomado en 2007, 2008 y 2009. ~ Antes: 2007, 2008 y 2009
+En tu banco hay 20 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 20 preguntas para practicar
+== Qué preguntan más | ["steps", ["Mola hidatiforme", "Tratamiento", "Enfermedad trofoblástica gestacional", "Coriocarcinoma gestacional", "Diagnóstico"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Mola hidatiforme
+== Completa o parcial | ["scale",[["bad","Completa","46,XX, todo paterno, sin embrión, hCG altísima"],["warn","Parcial","69,XXX o XXY, con algo de tejido fetal"]]]
+Completa: diploide, todo del padre, sin bebé. ~ Completa: 46,XX, sin embrión ~ Conarem 2020, 2025 y 2026
+La mola parcial es triploide: tiene sesenta y nueve cromosomas en vez de cuarenta y seis. ~ Parcial: triploide, 69 ~ Conarem 2025
+== Tratar y seguir | ["steps",["Radiografía de tórax","Aspiración y legrado","Anti-D si es Rh negativo","β-hCG hasta que sea indetectable","Y cada mes, 6 meses más"]]
+Se vacía con aspiración. La quimio preventiva no es de rutina. ~ Aspiración; sin quimio profiláctica
+Después de vaciarla, se mide la h C G varias veces hasta que desaparezca. ~ Seguimiento: β-hCG seriada ~ Conarem 2026
+Ya negativa, una vez por mes, seis meses, y sin embarazarse. ~ Cada 30 días por 6 meses ~ Conarem 2024
+== Cómo se ve | ["mola",{}]
+Útero más grande de lo que toca, sangrado, muchos vómitos, y a veces preeclampsia temprana. ~ Útero grande, sangrado, hiperémesis
+En la ecografía, el útero se ve lleno de puntitos blancos, como copos de nieve. ~ Eco: copos o tormenta de nieve ~ Conarem 2021
+Al microscopio, vellosidades hinchadas y trofoblasto que prolifera. ~ Micro: vellosidades edematosas ~ Conarem 2021
+== Cómo se forma | ["scale",[["bad","Completa","óvulo vacío + espermatozoide que se duplica"],["warn","Parcial","óvulo normal + dos espermatozoides"]]]
+La completa es toda del papá, porque el óvulo vino vacío. ~ Completa: androgénesis
+La parcial tiene un juego de la mamá y dos del papá. ~ Parcial: 1 materno + 2 paternos
+La completa se hace maligna más seguido: quince a veinte por ciento. La parcial, menos de cinco. ~ Riesgo de NTG: completa 15–20 % · Parcial 1–5 %
+== Lo que tomaron: mola hidatiforme | ["anios", [2020, 2021, 2025, 2026]]
+Mola hidatiforme: una mola completa tiene vellosidades coriónicas anormales que presentan como una masa de vesículas claras que varían en tamaño y forman racimos que cuelgan de delgados pedículos. ~ Lo tomaron en el examen ~ Conarem 2021 y 2025
+Por lo general, son 46,XX y son resultado de androgénesis, es decir, ambos juegos de cromosomas son paternos. ~ Lo tomaron en el examen ~ Conarem 2020, 2025 y 2026
+Las molas parciales poseen un cariotipo triploide, que puede ser 69,XXX, 69,XXX, o, de manera mucho menos frecuente, 69,XYY. Éstas están compuestas de dos juegos haploides de cromosomas paternos que se aportaron mediante dispermia y de un juego haploide materno. ~ Lo tomaron en el examen ~ Conarem 2025
+El embarazo molar sin tratamiento casi siempre provoca sangrado uterino; las náuseas y vómitos pueden ser importantes.
+== Lo que tomaron: tratamiento | ["anios", [2024, 2026]]
+Enfermedad trofoblástica gestacional. Tratamiento: la evaluación preoperatoria intenta identificar posibles complicaciones como la preeclampsia, el hipertiroidismo, la anemia, la enfermedad metastásica y los desequilibrios hidroelectrolíticos por hiperemesis y.
+La vigilancia después del tratamiento se efectúa mediante medición seriada de la β-hCG para detectar proliferación trofoblástica persistente o renovada. ~ Lo tomaron en el examen ~ Conarem 2026
+Una vez que la β-hCG es indetectable, su desaparición se confirma al medir la concentración cada mes durante 6 meses más. ~ Lo tomaron en el examen ~ Conarem 2024
+Después de estos 6 meses, se interrumpe el monitoreo y se permite el embarazo.
+== Lo que tomaron: enfermedad trofoblástica gestacional | ["steps", ["Enfermedad trofoblástica gestacional"]]
+Enfermedad trofoblástica gestacional: abarca un grupo de tumores caracterizados por una proliferación anormal del trofoblasto.
+El trofoblasto produce gonadotropina coriónica humana, por lo que la medición de esta hormona peptídica en el suero es esencial para el diagnóstico, el tratamiento y la vigilancia.
+Se dividen en mola hidatiforme (mola hidatiforme completa benigna, mola hidatiforme parcial, mola invasora maligna) que se caracteriza por poseer vellosidades, y en neoplasias malignas trofoblásticas no molares (coriocarcinoma, tumor trofoblástico del sitio placentario y tumor trofoblástico epitelioide), que carecen de vellosidades.
+Las formas malignas de la enfermedad trofoblástica gestacional se denominan neoplasias trofoblásticas gestacionales e incluyen a la mola invasiva, el coriocarcinoma, el tumor trofoblástico del sitio placentario y el tumor trofoblástico epitelioide.
+== Lo que tomaron: Coriocarcinoma gestacional | ["anios", [2023]]
+Coriocarcinoma gestacional: es la variedad más común de neoplasia trofoblástica después de un embarazo de término o un aborto y solo una tercera parte ocurre tras un embarazo molar. ~ Lo tomaron en el examen ~ Conarem 2023
+Invade al miometrio y vasos sanguíneos para producir hemorragia y necrosis.
+Casi siempre emite metástasis desde las primeras etapas y se disemina por vía hematógena, más frecuentemente a pulmones y vagina.
+Se acompañan a menudo de quistes de la teca luteínica.
+== Pregunta de examen 1 | ["caso", ["📝", "Se evalúa a una paciente con diagnóstico de enfermedad trofoblástica gestacional. La biopsia revela proliferación trofoblástica extensa, atipia trofoblástica pronunciada y ausencia de embrión.", "¿Cuál es el diagnóstico más probable?"]]
+La respuesta es: Mola hidatiforme completa. ~ Mola hidatiforme completa ~ Conarem 2025
+El cursillo lo explica así. La neoplasia trofoblástica gestacional es más frecuente después de una mola hidatidiforme completa.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2023.", "Constituye la variedad más común de neoplasia trofoblástica después de un embarazo de término o un aborto:"]]
+La respuesta es: Coriocarcinoma gestacional. ~ Coriocarcinoma gestacional ~ Conarem 2023
+El cursillo lo explica así. Coriocarcinoma gestacional: es la variedad más común de neoplasia trofoblástica después de un embarazo de término o un aborto y solo una tercera parte ocurre tras un embarazo molar.
+
 # 💧 | Incontinencia urinaria
 == De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Tratar", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
 Hoy vemos Incontinencia urinaria, de Ginecología y Obstetricia. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
 Para ubicarnos, esto dice el cursillo. Incontinencia urinaria: la incontinencia urinaria se define como la salida involuntaria de orina.
 == Cuándo salió | ["anios", [2019, 2021, 2022, 2023, 2024, 2025, 2026]]
 De los últimos nueve años salió en 7: 2019, 2021, 2022, 2023, 2024, 2025 y 2026. ~ 7 de 9 años
-En tu banco hay 15 preguntas de la CONAREM sobre este tema. ~ 15 preguntas para practicar
+De esos, en 2025 y 2026 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2025 y 2026
+En tu banco hay 15 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 15 preguntas para practicar
 == Qué preguntan más | ["steps", ["Tratamiento de la incontinencia urinaria de esfuerzo", "Teorías de la continencia: 3.1 Incontinencia de esfuerzo de", "Fármacos que pueden contribuir a la incontinencia", "Factores de riesgo", "Tratamiento de la incontinencia urinaria de urgencia"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Tratamiento de la incontinencia urinaria de esfuerzo
 == Tratar | ["scale",[["ok","Todas","Kegel, bajar de peso"],["ok","Esfuerzo","cabestrillo en uretra media"],["ok","Urgencia","horarios, mirabegrón, oxibutinina, bótox"]]]
@@ -341,8 +452,9 @@ Hoy vemos Pérdida del embarazo en el primer y segundo trimestre, de Ginecologí
 Para ubicarnos, esto dice el cursillo. Nomenclatura: se define aborto como la pérdida o interrupcion del embarazo con un feto de <20 semanas de gestacion o con un peso <500 g.
 == Cuándo salió | ["anios", [2019, 2021, 2022, 2023, 2024, 2025, 2026]]
 De los últimos nueve años salió en 7: 2019, 2021, 2022, 2023, 2024, 2025 y 2026. ~ 7 de 9 años
+De esos, en 2023 y 2025 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2023 y 2025
 Y antes también lo habían tomado en 2008, 2009 y 2013. ~ Antes: 2008, 2009 y 2013
-En tu banco hay 14 preguntas de la CONAREM sobre este tema. ~ 14 preguntas para practicar
+En tu banco hay 14 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 14 preguntas para practicar
 == Qué preguntan más | ["steps", ["Aborto diferido", "Factores", "Aborto retenido", "Aborto espontáneo en el primer trimestre", "Aborto inducido"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Aborto diferido
 == Mirá el cuello | ["scale",[["ok","Amenaza","cerrado, sangra, está vivo"],["warn","Incompleto","abierto, quedaron restos"],["ok","Completo","ya cerró, endometrio fino"],["bad","Retenido","cerrado, no hay vida"]]]
@@ -385,8 +497,9 @@ El cursillo lo explica así. Aborto diferido: puede ser necesaria la maduración
 Hoy vemos Menopausia y la mujer madura, de Ginecología y Obstetricia. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
 == Cuándo salió | ["anios", [2019, 2021, 2022, 2023, 2024, 2025, 2026]]
 De los últimos nueve años salió en 7: 2019, 2021, 2022, 2023, 2024, 2025 y 2026. ~ 7 de 9 años
+De esos, en 2024 y 2026 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2024 y 2026
 Y antes también lo habían tomado en 2009. ~ Antes: 2009
-En tu banco hay 14 preguntas de la CONAREM sobre este tema. ~ 14 preguntas para practicar
+En tu banco hay 14 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 14 preguntas para practicar
 == Qué preguntan más | ["steps", ["Termorregulación central", "Menopausia y la mujer madura", "Factores de riesgo para desarrollar osteoporosis: Factores d", "Valoración", "Endometrio"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Termorregulación central
 == Insuficiencia ovárica | ["cards",[["<40","años"],["🔥","Sofocos"],["🧬","Turner, X frágil"],["💊","Hormonas hasta los 50"]]]
@@ -429,7 +542,8 @@ Hoy vemos Amenorrea, de Ginecología y Obstetricia. Salió en el 78 % de los añ
 Para ubicarnos, esto dice el cursillo. Amenorrea: la amenorrea se ha definido clásicamente como primaria (sin menstruación previa) o secundaria (interrupción de la menstruación).
 == Cuándo salió | ["anios", [2018, 2019, 2021, 2022, 2023, 2025, 2026]]
 De los últimos nueve años salió en 7: 2018, 2019, 2021, 2022, 2023, 2025 y 2026. ~ 7 de 9 años
-En tu banco hay 13 preguntas de la CONAREM sobre este tema. ~ 13 preguntas para practicar
+De esos, en 2023, 2025 y 2026 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2023, 2025 y 2026
+En tu banco hay 13 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 13 preguntas para practicar
 == Qué preguntan más | ["steps", ["Amenorrea", "Causas de hipogonadismo hipogonadotrópico : Trastornos hipot", "Valoración", "Trastornos anatómicos", "Hipogonadismo hipogonadotrópico"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Amenorrea
 == El camino | ["steps",["β-hCG","TSH y prolactina","FSH","Alta: ovario","Baja: hipófisis o hipotálamo","Normal: útero, poliquístico"]]
@@ -471,9 +585,13 @@ La respuesta es: Una disfunción primaria de los ovarios. ~ Una disfunción prim
 El cursillo lo explica así. La disminución de la función ovárica (hipogonadismo) puede ser consecuencia de la falta de estimulación por gonadotropinas (hipogonadismo hipogonadotrópico) o por insuficiencia primaria del ovario (hipergonadismo hipogonadotrópico).
 
 # 🎗️ | Cáncer endometrial
-== De qué hablamos | ["steps", ["Qué preguntan más", "El riesgo", "Diagnóstico y etapa", "Lo que tomaron, textual", "Preguntas de examen"]]
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "El riesgo", "Diagnóstico y etapa", "Lo que tomaron, textual", "Preguntas de examen"]]
 Hoy vemos Cáncer endometrial, de Ginecología y Obstetricia. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
 Para ubicarnos, esto dice el cursillo. Hiperplasia endometrial: la hiperplasia endometrial es el único precursor directo conocido de enfermedad invasora.
+== Cuándo salió | ["anios", [2020, 2021, 2022, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 7: 2020, 2021, 2022, 2023, 2024, 2025 y 2026. ~ 7 de 9 años
+De esos, en 2025 y 2026 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2025 y 2026
+En tu banco hay 13 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 13 preguntas para practicar
 == Qué preguntan más | ["steps", ["Hiperplasia endometrial", "Cáncer endometrial", "Diagnóstico", "Carcinoma endometrial tipo II", "Subtipos histológicos"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Hiperplasia endometrial
 == El riesgo | ["steps",["Grasa fabrica estrógeno","No ovula: sin progesterona","Crece sin freno","Hiperplasia","Atipia: 29 %"]]
@@ -521,7 +639,8 @@ El cursillo lo explica así. En la ecografía, los cambios endometriales quísti
 Hoy vemos Cáncer vulvar, de Ginecología y Obstetricia. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
 == Cuándo salió | ["anios", [2018, 2020, 2021, 2022, 2023, 2024, 2025]]
 De los últimos nueve años salió en 7: 2018, 2020, 2021, 2022, 2023, 2024 y 2025. ~ 7 de 9 años
-En tu banco hay 9 preguntas de la CONAREM sobre este tema. ~ 9 preguntas para practicar
+De esos, en 2025 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2025
+En tu banco hay 9 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 9 preguntas para practicar
 == Qué preguntan más | ["steps", ["Cáncer vulvar", "Estadificación y pronóstico", "Tratamiento", "Enfermedad de Paget de la vulva"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Cáncer vulvar
 == Tratar | ["steps",["Sacar con 1–2 cm sanos","Invade ≤1 mm: sin ganglios","Más, o >2 cm: ganglios","Centinela si <4 cm","Pierna hinchada"]]
@@ -563,7 +682,7 @@ El cursillo lo explica así. Las neoplasias escamosas surgen de manera predomina
 Hoy vemos Emergencia obstétrica, de Ginecología y Obstetricia. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
 == Cuándo salió | ["anios", [2020, 2021, 2023, 2024, 2025, 2026]]
 De los últimos nueve años salió en 6: 2020, 2021, 2023, 2024, 2025 y 2026. ~ 6 de 9 años
-En tu banco hay 29 preguntas de la CONAREM sobre este tema. ~ 29 preguntas para practicar
+En tu banco hay 29 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 29 preguntas para practicar
 == Qué preguntan más | ["steps", ["Hemorragia grave o shock hipovolémico", "Compresión abdominal de la aorta (CAA)", "Colocación del TANN", "Funciones de los miembros del equipo de emergencia: Asistent", "Shock moderado"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Hemorragia grave o shock hipovolémico
 == Histerectomía | ["scale",[["ok","Tipo I","extrafascial: enfermedad benigna"],["warn","Tipo II","uterina a la altura del uréter"],["bad","Tipo III","uterina en su origen: radical"]]]
@@ -608,111 +727,13 @@ El cursillo lo explica así. Si el acceso IV resulta imposible en un espacio de 
 La respuesta es: En casos refractarios al manejo. ~ En casos refractarios al manejo ~ Conarem 2026
 El cursillo lo explica así. En casos refractarios al manejo se procede a recolocación de pinzas y se pasa a la paciente a histerectomía obstétrica.
 
-# 🩸 | Sangrado uterino anormal
-== De qué hablamos | ["steps", ["Qué preguntan más", "Tratar", "PALM-COEIN", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
-Hoy vemos Sangrado uterino anormal, de Ginecología y Obstetricia. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
-== Qué preguntan más | ["steps", ["Diagnóstico", "Sangrado uterino anormal", "Leiomiomas (miomas)", "Contraindicaciones para la ablación endometrial", "Etiología"]]
-Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Diagnóstico
-== Tratar | ["scale",[["ok","Tranexámico","solo los días de regla"],["ok","DIU hormonal","el mejor médico"],["ok","Ablación","no si quiere hijos o hiperplasia"]]]
-Tranexámico tapa los sitios de lisina del plasminógeno. ~ Tranexámico ~ Conarem 2019
-La ablación del endometrio no se hace si hay hiperplasia, porque podría esconder un cáncer. ~ Ablación: no en hiperplasia ~ Conarem 2021
-== PALM-COEIN | ["scale",[["warn","Se ve","Pólipo, Adenomiosis, Leiomioma, Maligno"],["warn","No se ve","Coagulación, Ovulación, Endometrio, Iatrogenia"]]]
-Lo que se ve en la imagen, y lo que no. ~ PALM: estructural · COEIN: no
-El sangrado que aparece entre una regla y otra se llama metrorragia. ~ Intermenstrual: metrorragia ~ FCM-UNA 2021
-Se considera abundante cuando se pierden más de ochenta mililitros. ~ Abundante: >80 ml
-== FIGO | ["mioma",{}]
-Cero, uno y dos: adentro de la cavidad. Son los que sangran. ~ 0–2: submucosos, sangran
-Tres toca el endometrio, pero es todo intramural. ~ 3: contacto con el endometrio ~ Conarem 2026
-Los tipos cinco a siete crecen hacia afuera, y molestan porque aprietan otros órganos. ~ 5–7: subserosos, comprimen
-Cada mioma nace de una sola célula, y son independientes. ~ Monoclonales e independientes ~ Conarem 2023
-== Quién y qué hacer | ["scale",[["warn","Riesgo","obesidad, no tuvo hijos, raza negra"],["ok","Protege","hijos, anticonceptivos"],["ok","Submucoso","histeroscopia"],["ok","Quiere hijos","miomectomía"],["ok","No quiere","histerectomía, embolización"]]]
-Las mujeres con más peso tienen más miomas. ~ IMC alto ~ FCM-UNA 2021
-Si el mioma no da síntomas, solo se controla. ~ Asintomático: observar
-Análogos de GnRH antes de operar, para achicar. ~ GnRH preoperatorio: 3 meses
-== Lo que tomaron: diagnóstico | ["steps", ["Diagnóstico"]]
-Sangrado uterino anormal. Diagnóstico: el objetivo diagnóstico es la exclusión de embarazo o cáncer.
-En mujeres posmenopáusicas con sangrado uterino anormal, la necesidad de excluir cáncer se intensifica y por lo general está indicada una biopsia endometrial.
-La ecografía transvaginal permite la valoración del endometrio, miometrio, superficies del útero y los anexos.
-En las posmenopáusicas con sangrado uterino anormal, el grosor del endometrio se ha correlacionado con el riesgo de cáncer endometrial, en ellas, un grosor endometrial >4 mm por lo general requiere evaluación adicional por medio de una ecografía con infusión de solución salina, histeroscopia o biopsia endometrial.
-== Lo que tomaron: sangrado uterino anormal | ["anios", [2020]]
-Sangrado uterino anormal: en circunstancias normales, las mujeres menstrúan cada 28 ± 7 días.
-El sangrado prolongado dura >8 días por cada periodo menstrual.
-Sangrado intermenstrual define el sangrado, por lo general breve, que ocurre entre menstruaciones bastante normales; este término reemplaza a metrorragia. ~ Lo tomaron en el examen ~ FCM-UNA 2021
-El sangrado por supresión se refiere al sangrado predecible que se produce por una declinación súbita de la concentración de progesterona. ~ Lo tomaron en el examen ~ Conarem 2020
-== Lo que tomaron: leiomiomas (miomas) | ["anios", [2023]]
-Leiomiomas (miomas): son neoplasias benignas de músculo liso que generalmente se originan a partir del miometrio.
-Cada leiomioma se deriva de un solo miocito progenitor; después de su génesis, son tumores sensibles a estrógeno y progesterona. ~ Lo tomaron en el examen ~ Conarem 2023
-La progesterona se considera el mitógeno crucial para el crecimiento y desarrollo del leiomioma uterino y, a su vez, el estrógeno funciona para regular en dirección ascendente y mantener los receptores de progesterona. ~ Lo tomaron en el examen ~ Conarem Sub 2025
-Los ejemplos son menarquia temprana, obesidad y síndrome de ovario poliquístico. ~ Lo tomaron en el examen ~ FCM-UNA 2021
-== Lo que tomaron: etiología | ["anios", [2019]]
-Sangrado uterino anormal. Etiología: el sangrado uterino verdadero por lo general se produce por exposición aumentada a estrógeno endógeno o exógeno.
-Se sospecha un cuerpo extraño cuando se desarrolla en niñas sin signos de pubertad o sin hallazgos locales. ~ Lo tomaron en el examen ~ Conarem Sub 2026
-Después de la adolescencia, aumentan las tasas de hemorragia por embarazo y ETS. Durante la perimenopausia, como ocurre con las niñas perimenárquicas, el sangrado uterino anovulatorio por disfunción del eje hipotálamo-hipófisis-ovárico es un hallazgo más frecuente. ~ Lo tomaron en el examen ~ Conarem 2019
-Con el envejecimiento aumentan los riesgos de crecimiento neoplásico benigno y maligno.
-== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2025.", "¿Cuál es el factor mitógeno más decisivo para la proliferación de leiomiomas:"]]
-La respuesta es: Progesterona. ~ Progesterona ~ Conarem 2025
-El cursillo lo explica así. La progesterona se considera el mitógeno crucial para el crecimiento y desarrollo del leiomioma uterino y, a su vez, el estrógeno funciona para regular en dirección ascendente y mantener los receptores de progesterona.
-== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2024.", "En una ecografía transvaginal, si se encuentran cambios estructurales anormales en el endometrio, caracterizado por un patrón estructural heterogéneo, se sugiere:"]]
-La respuesta es: Cáncer endometrial. ~ Cáncer endometrial ~ Conarem 2024
-El cursillo lo explica así. En las posmenopáusicas con sangrado uterino anormal, el grosor del endometrio se ha correlacionado con el riesgo de cáncer endometrial, en ellas, un grosor endometrial >4 mm por lo general requiere evaluación adicional por medio de una ecografía con infusión de solución salina, histeroscopia o biopsia endometrial.
-== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2019.", "Las hemorragias uterinas en la perimenopausia y en la adolescencia son determinadas por:"]]
-La respuesta es: Disfunción del eje hipotálamo-hipófisis-ovario. ~ Disfunción del eje hipotálamo-hipófisis-ovario ~ Conarem 2019
-El cursillo lo explica así. Después de la adolescencia, aumentan las tasas de hemorragia por embarazo y ETS. Durante la perimenopausia, como ocurre con las niñas perimenárquicas, el sangrado uterino anovulatorio por disfunción del eje hipotálamo-hipófisis-ovárico es un hallazgo más frecuente.
-
-# 🍇 | Enfermedad trofoblástica gestacional
-== De qué hablamos | ["steps", ["Qué preguntan más", "Completa o parcial", "Tratar y seguir", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
-Hoy vemos Enfermedad trofoblástica gestacional, de Ginecología y Obstetricia. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
-== Qué preguntan más | ["steps", ["Mola hidatiforme", "Tratamiento", "Enfermedad trofoblástica gestacional", "Coriocarcinoma gestacional", "Diagnóstico"]]
-Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Mola hidatiforme
-== Completa o parcial | ["scale",[["bad","Completa","46,XX, todo paterno, sin embrión, hCG altísima"],["warn","Parcial","69,XXX o XXY, con algo de tejido fetal"]]]
-Completa: diploide, todo del padre, sin bebé. ~ Completa: 46,XX, sin embrión ~ Conarem 2020, 2025 y 2026
-La mola parcial es triploide: tiene sesenta y nueve cromosomas en vez de cuarenta y seis. ~ Parcial: triploide, 69 ~ Conarem 2025
-== Tratar y seguir | ["steps",["Radiografía de tórax","Aspiración y legrado","Anti-D si es Rh negativo","β-hCG hasta que sea indetectable","Y cada mes, 6 meses más"]]
-Se vacía con aspiración. La quimio preventiva no es de rutina. ~ Aspiración; sin quimio profiláctica
-Después de vaciarla, se mide la h C G varias veces hasta que desaparezca. ~ Seguimiento: β-hCG seriada ~ Conarem 2026
-Ya negativa, una vez por mes, seis meses, y sin embarazarse. ~ Cada 30 días por 6 meses ~ Conarem 2024
-== Cómo se ve | ["mola",{}]
-Útero más grande de lo que toca, sangrado, muchos vómitos, y a veces preeclampsia temprana. ~ Útero grande, sangrado, hiperémesis
-En la ecografía, el útero se ve lleno de puntitos blancos, como copos de nieve. ~ Eco: copos o tormenta de nieve ~ Conarem 2021
-Al microscopio, vellosidades hinchadas y trofoblasto que prolifera. ~ Micro: vellosidades edematosas ~ Conarem 2021
-== Cómo se forma | ["scale",[["bad","Completa","óvulo vacío + espermatozoide que se duplica"],["warn","Parcial","óvulo normal + dos espermatozoides"]]]
-La completa es toda del papá, porque el óvulo vino vacío. ~ Completa: androgénesis
-La parcial tiene un juego de la mamá y dos del papá. ~ Parcial: 1 materno + 2 paternos
-La completa se hace maligna más seguido: quince a veinte por ciento. La parcial, menos de cinco. ~ Riesgo de NTG: completa 15–20 % · Parcial 1–5 %
-== Lo que tomaron: mola hidatiforme | ["anios", [2020, 2021, 2025, 2026]]
-Mola hidatiforme: una mola completa tiene vellosidades coriónicas anormales que presentan como una masa de vesículas claras que varían en tamaño y forman racimos que cuelgan de delgados pedículos. ~ Lo tomaron en el examen ~ Conarem 2021 y 2025
-Por lo general, son 46,XX y son resultado de androgénesis, es decir, ambos juegos de cromosomas son paternos. ~ Lo tomaron en el examen ~ Conarem 2020, 2025 y 2026
-Las molas parciales poseen un cariotipo triploide, que puede ser 69,XXX, 69,XXX, o, de manera mucho menos frecuente, 69,XYY. Éstas están compuestas de dos juegos haploides de cromosomas paternos que se aportaron mediante dispermia y de un juego haploide materno. ~ Lo tomaron en el examen ~ Conarem 2025
-El embarazo molar sin tratamiento casi siempre provoca sangrado uterino; las náuseas y vómitos pueden ser importantes.
-== Lo que tomaron: tratamiento | ["anios", [2024, 2026]]
-Enfermedad trofoblástica gestacional. Tratamiento: la evaluación preoperatoria intenta identificar posibles complicaciones como la preeclampsia, el hipertiroidismo, la anemia, la enfermedad metastásica y los desequilibrios hidroelectrolíticos por hiperemesis y.
-La vigilancia después del tratamiento se efectúa mediante medición seriada de la β-hCG para detectar proliferación trofoblástica persistente o renovada. ~ Lo tomaron en el examen ~ Conarem 2026
-Una vez que la β-hCG es indetectable, su desaparición se confirma al medir la concentración cada mes durante 6 meses más. ~ Lo tomaron en el examen ~ Conarem 2024
-Después de estos 6 meses, se interrumpe el monitoreo y se permite el embarazo.
-== Lo que tomaron: enfermedad trofoblástica gestacional | ["steps", ["Enfermedad trofoblástica gestacional"]]
-Enfermedad trofoblástica gestacional: abarca un grupo de tumores caracterizados por una proliferación anormal del trofoblasto.
-El trofoblasto produce gonadotropina coriónica humana, por lo que la medición de esta hormona peptídica en el suero es esencial para el diagnóstico, el tratamiento y la vigilancia.
-Se dividen en mola hidatiforme (mola hidatiforme completa benigna, mola hidatiforme parcial, mola invasora maligna) que se caracteriza por poseer vellosidades, y en neoplasias malignas trofoblásticas no molares (coriocarcinoma, tumor trofoblástico del sitio placentario y tumor trofoblástico epitelioide), que carecen de vellosidades.
-Las formas malignas de la enfermedad trofoblástica gestacional se denominan neoplasias trofoblásticas gestacionales e incluyen a la mola invasiva, el coriocarcinoma, el tumor trofoblástico del sitio placentario y el tumor trofoblástico epitelioide.
-== Lo que tomaron: Coriocarcinoma gestacional | ["anios", [2023]]
-Coriocarcinoma gestacional: es la variedad más común de neoplasia trofoblástica después de un embarazo de término o un aborto y solo una tercera parte ocurre tras un embarazo molar. ~ Lo tomaron en el examen ~ Conarem 2023
-Invade al miometrio y vasos sanguíneos para producir hemorragia y necrosis.
-Casi siempre emite metástasis desde las primeras etapas y se disemina por vía hematógena, más frecuentemente a pulmones y vagina.
-Se acompañan a menudo de quistes de la teca luteínica.
-== Pregunta de examen 1 | ["caso", ["📝", "Se evalúa a una paciente con diagnóstico de enfermedad trofoblástica gestacional. La biopsia revela proliferación trofoblástica extensa, atipia trofoblástica pronunciada y ausencia de embrión.", "¿Cuál es el diagnóstico más probable?"]]
-La respuesta es: Mola hidatiforme completa. ~ Mola hidatiforme completa ~ Conarem 2025
-El cursillo lo explica así. La neoplasia trofoblástica gestacional es más frecuente después de una mola hidatidiforme completa.
-== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2023.", "Constituye la variedad más común de neoplasia trofoblástica después de un embarazo de término o un aborto:"]]
-La respuesta es: Coriocarcinoma gestacional. ~ Coriocarcinoma gestacional ~ Conarem 2023
-El cursillo lo explica así. Coriocarcinoma gestacional: es la variedad más común de neoplasia trofoblástica después de un embarazo de término o un aborto y solo una tercera parte ocurre tras un embarazo molar.
-
 # 🌱 | Implantación y desarrollo placentario
 == De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "El blastocisto", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
 Hoy vemos Implantación y desarrollo placentario, de Ginecología y Obstetricia. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
 == Cuándo salió | ["anios", [2019, 2020, 2021, 2023, 2024, 2025]]
 De los últimos nueve años salió en 6: 2019, 2020, 2021, 2023, 2024 y 2025. ~ 6 de 9 años
 Y antes también lo habían tomado en 2008, 2009, 2010, 2012 y 2013. ~ Antes: 2008, 2009, 2010, 2012 y 2013
-En tu banco hay 18 preguntas de la CONAREM sobre este tema. ~ 18 preguntas para practicar
+En tu banco hay 18 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 18 preguntas para practicar
 == Qué preguntan más | ["steps", ["Amnios", "Implantación y desarrollo placentario", "Blastocisto", "Ciclo ovárico-endometrial", "Fecundación"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Amnios
 == El blastocisto | ["blasto",{}]
@@ -762,8 +783,9 @@ El cursillo lo explica así. Amnios: al término, el amnios es una membrana resi
 Hoy vemos Fisiología materna, de Ginecología y Obstetricia. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
 == Cuándo salió | ["anios", [2019, 2020, 2021, 2022, 2025, 2026]]
 De los últimos nueve años salió en 6: 2019, 2020, 2021, 2022, 2025 y 2026. ~ 6 de 9 años
+De esos, en 2022 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2022
 Y antes también lo habían tomado en 2009 y 2012. ~ Antes: 2009 y 2012
-En tu banco hay 16 preguntas de la CONAREM sobre este tema. ~ 16 preguntas para practicar
+En tu banco hay 16 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 16 preguntas para practicar
 == Qué preguntan más | ["steps", ["Coagulación y fibrinolisis", "Leptina", "Otras adipocitoquinas", "Volumen sanguíneo", "Aparato urinario"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Coagulación y fibrinolisis
 == Las hormonas de la grasa | ["scale",[["ok","Leptina","tejido adiposo; pico en el 2.º trimestre"],["ok","Adiponectina","sensibiliza a la insulina"],["warn","Grelina","estómago: hambre"]]]
@@ -814,8 +836,9 @@ El cursillo lo explica así. Las causas de la hiperlipidemia son la resistencia 
 Hoy vemos Embarazo ectópico, de Ginecología y Obstetricia. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
 == Cuándo salió | ["anios", [2018, 2019, 2021, 2023, 2025, 2026]]
 De los últimos nueve años salió en 6: 2018, 2019, 2021, 2023, 2025 y 2026. ~ 6 de 9 años
+De esos, en 2023 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2023
 Y antes también lo habían tomado en 2006 y 2008. ~ Antes: 2006 y 2008
-En tu banco hay 16 preguntas de la CONAREM sobre este tema. ~ 16 preguntas para practicar
+En tu banco hay 16 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 16 preguntas para practicar
 == Qué preguntan más | ["steps", ["Embarazo tubárico", "Médico", "Diagnóstico", "Embarazo ectópico", "Embarazo ovárico"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Embarazo tubárico
 == Tratamiento | ["scale",[["ok","Metotrexato","estable, masa chica, sin latido, β baja"],["warn","Laparoscopia","estable y necesita cirugía"],["bad","Laparotomía","inestable"]]]
@@ -864,7 +887,7 @@ Para ubicarnos, esto dice el cursillo. Hemorragia posparto (HPP): es la pérdida
 == Cuándo salió | ["anios", [2019, 2020, 2021, 2024, 2025, 2026]]
 De los últimos nueve años salió en 6: 2019, 2020, 2021, 2024, 2025 y 2026. ~ 6 de 9 años
 Y antes también lo habían tomado en 2009, 2012 y 2013. ~ Antes: 2009, 2012 y 2013
-En tu banco hay 12 preguntas de la CONAREM sobre este tema. ~ 12 preguntas para practicar
+En tu banco hay 12 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 12 preguntas para practicar
 == Qué preguntan más | ["steps", ["Hemorragia posparto", "Prevención de la hemorragia postparto", "Rotura uterina", "Tratamiento de la hemorragia postparto por atonía uterina"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Hemorragia posparto
 == Prevenir | ["steps",["Oxitocina 10 UI IM","Tracción controlada del cordón","Masaje del útero"]]
@@ -900,8 +923,9 @@ El cursillo lo explica así. - Considere la terapia transfusional si hemoglobina
 Hoy vemos Dolor pélvico, de Ginecología y Obstetricia. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
 == Cuándo salió | ["anios", [2019, 2021, 2023, 2024, 2025, 2026]]
 De los últimos nueve años salió en 6: 2019, 2021, 2023, 2024, 2025 y 2026. ~ 6 de 9 años
+De esos, en 2023, 2025 y 2026 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2023, 2025 y 2026
 Y antes también lo habían tomado en 2007 y 2012. ~ Antes: 2007 y 2012
-En tu banco hay 11 preguntas de la CONAREM sobre este tema. ~ 11 preguntas para practicar
+En tu banco hay 11 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 11 preguntas para practicar
 == Qué preguntan más | ["steps", ["Síndrome de congestión pélvica", "Síndrome de remanente ovárico y de retención ovárica", "Dismenorrea", "Etiología urológica", "Dispareunia"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Síndrome de congestión pélvica
 == Otros | ["scale",[["ok","Dismenorrea primaria","joven, primer día; ibuprofeno"],["warn","Al entrar","vulvitis"],["warn","Profunda","endometriosis"],["warn","Vejiga dolorosa","duele al llenarse"]]]
@@ -949,7 +973,8 @@ Hoy vemos Lesiones preinvasivas del tracto anogenital inferior, de Ginecología 
 Para ubicarnos, esto dice el cursillo. Lesiones preinvasivas del tracto anogenital inferior: el término neoplasia intraepitelial se refiere a lesiones epiteliales epidermoides que son precursoras potenciales del cáncer invasivo.
 == Cuándo salió | ["anios", [2020, 2022, 2023, 2024, 2025, 2026]]
 De los últimos nueve años salió en 6: 2020, 2022, 2023, 2024, 2025 y 2026. ~ 6 de 9 años
-En tu banco hay 8 preguntas de la CONAREM sobre este tema. ~ 8 preguntas para practicar
+De esos, en 2023 y 2026 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2023 y 2026
+En tu banco hay 8 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 8 preguntas para practicar
 == Qué preguntan más | ["steps", ["Virus del papiloma humano", "Vacunas", "Lesión intraepitelial escamosa de alto grado vulvar", "Colposcopia", "Lesiones preinvasivas del tracto anogenital inferior"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Virus del papiloma humano
 == El virus | ["steps",["Se contagia por contacto","90 % se va en 2 años","16 o 18 que se queda","CIN 2–3","10–15 años: cáncer"]]

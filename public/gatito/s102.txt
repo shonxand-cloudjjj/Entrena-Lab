@@ -1,13 +1,13 @@
 # R | Cirugía: lo que más sale
 == ¡Hola! | ["steps", ["Colon, recto y ano: 100 %", "Esófago y hernia diafragmática: 100 %", "Páncreas: 100 %", "Vesícula biliar y sistema biliar extrahepático: 100 %", "Traumatismos: 100 %", "Hígado: 100 %"]]
 ¡Hola! Hoy vemos los 14 temas de Cirugía que más se repiten en la CONAREM. ~ 14 temas
-El porcentaje dice en cuántos años salió cada tema, de 2018 a 2026. Cien por ciento quiere decir que salió todos los años. ~ 100 % = todos los años
+Se cuentan los exámenes de 2018 a 2026, los de la CONAREM y los de la CONAREM Sub. El porcentaje dice en cuántos de esos años salió cada tema. Cien por ciento quiere decir que salió todos los años. ~ Exámenes de 2018 a 2026 · 100 % = todos los años
 Es una guía de lo que ya pasó: ayuda a elegir qué estudiar primero, pero no asegura qué van a tomar este año. ~ Guía, no garantía
 == El ranking | ["rank", [["Colon, recto y ano", "100", "100 %"], ["Esófago y hernia diafragmática", "100", "100 %"], ["Páncreas", "100", "100 %"], ["Vesícula biliar y sistema biliar extrahepático", "100", "100 %"], ["Traumatismos", "100", "100 %"], ["Hígado", "100", "100 %"]]]
 Salieron todos los años: Colon, recto y ano, Esófago y hernia diafragmática, Páncreas, Vesícula biliar y sistema biliar extrahepático, Traumatismos, Hígado y Tráquea, pared torácica, pulmón, mediastino y pleura. ~ Primero esto
-== También salen seguido | ["rank", [["Tráquea, pared torácica, pulmón, mediastino y pleura", "100", "100 %"], ["Estómago", "78", "78 %"], ["Enfermedades arteriales", "78", "78 %"], ["Infecciones quirúrgicas", "78", "78 %"]]]
+== También salen seguido | ["rank", [["Tráquea, pared torácica, pulmón, mediastino y pleura", "100", "100 %"], ["Infecciones quirúrgicas", "89", "89 %"], ["Estómago", "78", "78 %"], ["Enfermedades arteriales", "78", "78 %"]]]
 Estos vienen después: también salieron muchas veces. ~ Del 7 al 10
-== Y además | ["rank", [["Intestino delgado", "67", "67 %"], ["Mama", "67", "67 %"], ["Quemaduras", "67", "67 %"], ["Enfermedad venosa y linfática", "67", "67 %"]]]
+== Y además | ["rank", [["Mama", "78", "78 %"], ["Intestino delgado", "67", "67 %"], ["Quemaduras", "67", "67 %"], ["Enfermedad venosa y linfática", "67", "67 %"]]]
 Y estos completan la lista. ~ Del 11 al 14
 == ¡Listo! | ["steps", ["Mirá la clase del tema", "Pensá la respuesta antes de escucharla", "Hacé las preguntas en la app"]]
 Ahora elegí un tema y lo vemos en detalle. ~ 14 clases
@@ -17,9 +17,9 @@ Ahora elegí un tema y lo vemos en detalle. ~ 14 clases
 Hoy vemos Colon, recto y ano, de Cirugía. Salió en todos los exámenes de 2018 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
 Para ubicarnos, esto dice el cursillo. Colon, recto y ano: La prueba de sangre oculta en materia fecal se ha utilizado como prueba de detección de neoplasias de colon en individuos asintomáticos con riesgo promedio.
 == Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
-Salió los nueve años seguidos, sin faltar ninguno. ~ 9 de 9 años
+Salió los nueve años, de 2018 a 2026, sin faltar ninguno. ~ 9 de 9 años
 Y antes también lo habían tomado en 2011 y 2013. ~ Antes: 2011 y 2013
-En tu banco hay 65 preguntas de la CONAREM sobre este tema. ~ 65 preguntas para practicar
+En tu banco hay 65 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 65 preguntas para practicar
 == Qué preguntan más | ["steps", ["Enfermedad diverticular", "Consideraciones quirúrgicas", "Hemorroides", "Síndrome de Lynch (cáncer de colon hereditario no polipósico", "Seudoobstrucción colónica (síndrome de Ogilvie)"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Enfermedad diverticular
 == Qué se saca | ["colon","ap"]
@@ -79,9 +79,9 @@ El cursillo lo explica así. Tratamiento no quirúrgico: Salicilatos: La sulfasa
 Hoy vemos Esófago y hernia diafragmática, de Cirugía. Salió en todos los exámenes de 2018 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
 Para ubicarnos, esto dice el cursillo. Esófago y hernia diafragmática: la enfermedad por reflujo gastroesofágico (ERGE) es el trastorno más común del tubo digestivo por el que los pacientes buscan tratamiento médico.
 == Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
-Salió los nueve años seguidos, sin faltar ninguno. ~ 9 de 9 años
+Salió los nueve años, de 2018 a 2026, sin faltar ninguno. ~ 9 de 9 años
 Y antes también lo habían tomado en 2011 y 2013. ~ Antes: 2011 y 2013
-En tu banco hay 54 preguntas de la CONAREM sobre este tema. ~ 54 preguntas para practicar
+En tu banco hay 54 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 54 preguntas para practicar
 == Qué preguntan más | ["steps", ["Carcinoma de esófago", "Enfermedad por reflujo gastroesofágico", "Acalasia", "Valoración de la función esofágica", "Hernia mixta o combinada deslizante por rodamiento, tipo III"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Carcinoma de esófago
 == Por qué sube el ácido | ["esto","hiato"]
@@ -135,8 +135,8 @@ El cursillo lo explica así. Constituye una alteración manométrica que se dete
 Hoy vemos Páncreas, de Cirugía. Salió en todos los exámenes de 2018 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
 Para ubicarnos, esto dice el cursillo. Páncreas: el páncreas es un órgano retroperitoneal situado en una posición oblicua hacia arriba, desde la arcada duodenal hasta el hilio esplénico.
 == Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
-Salió los nueve años seguidos, sin faltar ninguno. ~ 9 de 9 años
-En tu banco hay 48 preguntas de la CONAREM sobre este tema. ~ 48 preguntas para practicar
+Salió los nueve años, de 2018 a 2026, sin faltar ninguno. ~ 9 de 9 años
+En tu banco hay 48 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 48 preguntas para practicar
 == Qué preguntan más | ["steps", ["Pancreatitis aguda", "Neoplasias del páncreas endocrino", "Neoplasias del páncreas exocrino", "Categorías de gravedad de la pancreatitis aguda : Pancreatit", "Hallazgos que contraindican la resección"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Pancreatitis aguda
 == Qué tan grave | ["scale",[["ok","Leve","sin falla ni complicación"],["warn","Moderada","falla <48 h o complicación"],["bad","Grave","falla >48 h"]]]
@@ -195,9 +195,9 @@ El cursillo lo explica así. Las enzimas producidas por el páncreas exocrino so
 == De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Se parece", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
 Hoy vemos Vesícula biliar y sistema biliar extrahepático, de Cirugía. Salió en todos los exámenes de 2018 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
 == Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
-Salió los nueve años seguidos, sin faltar ninguno. ~ 9 de 9 años
+Salió los nueve años, de 2018 a 2026, sin faltar ninguno. ~ 9 de 9 años
 Y antes también lo habían tomado en 2011 y 2013. ~ Antes: 2011 y 2013
-En tu banco hay 46 preguntas de la CONAREM sobre este tema. ~ 46 preguntas para practicar
+En tu banco hay 46 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 46 preguntas para practicar
 == Qué preguntan más | ["steps", ["Colecistitis aguda", "Carcinoma de la vesícula biliar", "Quistes (biliares) del colédoco", "Coledocolitiasis", "Colangitis esclerosante primaria"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Colecistitis aguda
 == Se parece | ["scale",[["warn","Fitz-Hugh-Curtis","joven, flujo, hígado normal"],["bad","Sin piedras","en terapia, ayuno: grave"]]]
@@ -250,9 +250,9 @@ El cursillo lo explica así. La primaria se asocia en casi dos tercios de los in
 Hoy vemos Traumatismos, de Cirugía. Salió en todos los exámenes de 2018 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
 Para ubicarnos, esto dice el cursillo. Traumatismos: el traumatismo es la alteración celular debida al intercambio de energía del entorno que supera la resistencia del cuerpo, y que se complica con la muerte celular por isquemia o reperfusión.
 == Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
-Salió los nueve años seguidos, sin faltar ninguno. ~ 9 de 9 años
+Salió los nueve años, de 2018 a 2026, sin faltar ninguno. ~ 9 de 9 años
 Y antes también lo habían tomado en 2011 y 2013. ~ Antes: 2011 y 2013
-En tu banco hay 45 preguntas de la CONAREM sobre este tema. ~ 45 preguntas para practicar
+En tu banco hay 45 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 45 preguntas para practicar
 == Qué preguntan más | ["steps", ["Abdomen", "Traumatismos", "Hígado", "Hipotensión persistente", "Síndrome compartimental abdominal"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Abdomen
 == Batiente | ["cards",[["3+","costillas seguidas"],["2+","lugares cada una"],["🔄","Movimiento paradójico"]]]
@@ -306,9 +306,10 @@ El cursillo lo explica así. La valoración primaria relacionada con la circulac
 Hoy vemos Hígado, de Cirugía. Salió en todos los exámenes de 2018 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
 Para ubicarnos, esto dice el cursillo. Hígado: el hígado es el órgano más grande del cuerpo con un peso aproximado de 1.500 g.
 == Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
-Salió los nueve años seguidos, sin faltar ninguno. ~ 9 de 9 años
+Salió los nueve años, de 2018 a 2026, sin faltar ninguno. ~ 9 de 9 años
+De esos, en 2024 y 2026 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2024 y 2026
 Y antes también lo habían tomado en 2011 y 2013. ~ Antes: 2011 y 2013
-En tu banco hay 35 preguntas de la CONAREM sobre este tema. ~ 35 preguntas para practicar
+En tu banco hay 35 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 35 preguntas para practicar
 == Qué preguntan más | ["steps", ["Sistema de calificación de Child-Turcotte-Pugh", "Lesiones hepáticas benignas", "Absceso hepático piógeno", "Colangiocarcinoma", "Opciones terapéuticas para el cáncer hepático"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Sistema de calificación de Child-Turcotte-Pugh
 == Child-Pugh | ["cards",[["🟡","Bilirrubina"],["🥚","Albúmina"],["🩸","INR"],["💧","Ascitis"],["🧠","Encefalopatía"]]]
@@ -365,9 +366,10 @@ El cursillo lo explica así. Absceso hepático piógeno: es el absceso hepático
 Hoy vemos Tráquea, pared torácica, pulmón, mediastino y pleura, de Cirugía. Salió en todos los exámenes de 2018 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
 Para ubicarnos, esto dice el cursillo. Tráquea, pared torácica, pulmón, mediastino y pleura: el cáncer pulmonar es la principal causa de muerte por cáncer.
 == Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
-Salió los nueve años seguidos, sin faltar ninguno. ~ 9 de 9 años
+Salió los nueve años, de 2018 a 2026, sin faltar ninguno. ~ 9 de 9 años
+De esos, en 2023 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2023
 Y antes también lo habían tomado en 2011. ~ Antes: 2011
-En tu banco hay 31 preguntas de la CONAREM sobre este tema. ~ 31 preguntas para practicar
+En tu banco hay 31 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 31 preguntas para practicar
 == Qué preguntan más | ["steps", ["Signos y síntomas relacionados con cáncer pulmonar primario", "Nódulo pulmonar solitario", "Neoplasias mediastínicas", "Lesión traqueal", "Derrame pleural"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Signos y síntomas relacionados con cáncer pulmonar primario
 == El nódulo | ["scale",[["ok","Tranquilo","calcio central, liso, 2 años igual"],["bad","Sospechoso","espículas, >2 cm, crece, fumador"]]]
@@ -419,13 +421,59 @@ El cursillo lo explica así. Tumores mesenquimatosos: 7%, todos los compartimien
 La respuesta es: La mayor parte está causada por broncoaspiración. ~ La mayor parte está causada por broncoaspiración ~ Conarem 2024
 El cursillo lo explica así. La mayor parte de los abscesos pulmonares son infecciones por bacterias supurativas como consecuencia de broncoaspiración, y suelen ser polimicrobianos.
 
+# 🦠 | Infecciones quirúrgicas
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "SIRS", "Factores de riesgo", "Y 2 temas más", "Lo que tomaron, textual"]]
+Hoy vemos Infecciones quirúrgicas, de Cirugía. Salió en el 89 % de los años, de 2018 a 2026. ~ Salió: 89 % de los años
+Para ubicarnos, esto dice el cursillo. Infecciones quirúrgicas: la infección se define por la identificación de microorganismos en el tejido o torrente sanguíneo.
+== Cuándo salió | ["anios", [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 8: 2019, 2020, 2021, 2022, 2023, 2024, 2025 y 2026. ~ 8 de 9 años
+Y antes también lo habían tomado en 2013. ~ Antes: 2013
+En tu banco hay 18 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 18 preguntas para practicar
+== Qué preguntan más | ["steps", ["Infecciones de piel y tejidos blandos", "Infecciones quirúrgicas", "B) Heridas limpias/contaminadas (clase II)", "Infecciones intraabdominales", "Variables inflamatorias"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Infecciones de piel y tejidos blandos
+== SIRS | ["cards",[["🌡️",">38,3 °C o <36 °C"],["💓",">90 lpm"],["🔬","Leucocitos >12.000 o <4.000"],["🧪","PCR o procalcitonina >2 DE"]]]
+Es la respuesta inflamatoria: fiebre o hipotermia, taquicardia, taquipnea, y leucocitos altos o bajos. ~ Temperatura, FC >90, taquipnea, leucocitos
+La procalcitonina de más de dos desviaciones también cuenta. ~ Procalcitonina >2 DE ~ Conarem 2020
+La trombocitopenia es una variable de disfunción de órganos. ~ Trombocitopenia: disfunción orgánica ~ Conarem 2022
+Septicemia, en la definición clásica: infección más S I R S. ~ Clásica: infección + SIRS ~ Conarem 2022
+== Factores de riesgo | ["cards",[["🧑","Paciente: diabetes, obesidad, tabaco, desnutrición"],["🔪","Local: hipoxia, hipotermia, cirugía larga"],["🦠","Microbio: toxinas, resistencia, internación larga"]]]
+Te preguntan de qué grupo es cada factor. Hipoxia e hipotermia son locales. ~ Locales: hipoxia, hipotermia, cirugía larga ~ Conarem 2019
+Diabetes, obesidad y tabaco son del paciente. ~ Del paciente: diabetes, obesidad, tabaquismo
+Y afeitar antes de operar aumenta el riesgo. ~ Tonsurado preoperatorio: aumenta el riesgo ~ FCM-UNA 2021
+== La que no espera | ["layers",["Piel: puede verse casi normal","Subcutáneo: líquido grisáceo","Fascia: necrosis que avanza","Músculo"]]
+La infección necrosante es una carrera. La pista: dolor desproporcionado. ~ Dolor desproporcionado
+Otras pistas: líquido gris, vesículas o crepitación. ~ Líquido grisáceo, vesículas, crepitación
+Va a quirófano ya, con antibióticos de amplio espectro y penicilina G. Sin eso muere casi siempre. ~ Cirugía inmediata + amplio espectro + penicilina G
+Afecta más las extremidades, el periné y el tronco. ~ Más frecuente: extremidades ~ Conarem 2023
+La perfusión de la fascia es clave: si llega poca sangre, avanza. ~ Mala perfusión de la fascia: factor importante ~ Conarem Sub 2023
+== Mordedura humana | ["cards",[["Eikenella corrodens","la típica"],["Sí","estafilococo, estreptococo, bacteroides"],["No","Clostridium tetani"]]]
+En la mordedura humana hay bacterias de la piel y de la boca. La famosa es la Eikenella. ~ Eikenella corrodens
+La que no va en la lista es Clostridium tetani. ~ No coloniza: Clostridium tetani ~ Conarem 2025
+== Lo que tomaron: infecciones de piel y tejidos blandos | ["anios", [2023, 2025]]
+Infecciones de piel y tejidos blandos: los enfermos con frecuencia desarrollan estado de choque septicémico sin una causa obvia.
+Se afectan más a menudo las extremidades, el perineo, el tronco y el dorso. ~ Lo tomaron en el examen ~ Conarem 2023
+Alrededor del 50% se trata de infecciones polimicrobianas y el resto se debe a un organismo aislado (S. pyogenes, P. aeruginosa o Clostridium perfringens).
+Éstas consisten en microorganismos aerobios grampositivos Staphylococcus aureus, Staphylococcus epidermidis, y especies del género Streptococcus, así como anaerobios que comprenden especies del género Peptococcus, especies de Peptostreptococcus, especies de Bacteroides y Eikenella corrodens (anaerobio facultativo). ~ Lo tomaron en el examen ~ Conarem 2025
+== Lo que tomaron: infecciones quirúrgicas | ["anios", [2022]]
+Infecciones quirúrgicas: en personas sanas con defensas intactas las infecciones se acompañan de manifestaciones locales (rubor, calor, dolor) y sistémicas (temperatura elevada, aumento del recuento leucocitario, taquicardia o taquipnea).
+Las manifestaciones sistémicas citadas conforman el SIRS. La septicemia se define como una infección documentada o sospechada con algunos de los síntomas del SIRS. ~ Lo tomaron en el examen ~ Conarem 2022
+La disfunción del órgano se cuantifica por un aumento mayor o igual a 2 puntos en la Evaluación Secuencial del Fallo Orgánico (SOFA, Sequential Organ Failure Assisment).
+Las definiciones de Sepsis-3 consideran que el término sepsis grave es redundante, ya que según esta definición toda sepsis implica disfunción orgánica.
+== Lo que tomaron: B) Heridas limpias/contaminadas (clase II) | ["anios", [2021]]
+B) Heridas limpias/contaminadas (clase II): ejemplos: colecistectomía, cirugía electiva de tubo digestivo no colónica, con índices de infección esperados 2.1%-9.5%; cirugía colorrectal, con índice de infección esperado de 4%-14%. ~ Lo tomaron en el examen ~ Conarem 2021
+== Lo que tomaron: infecciones intraabdominales | ["anios", [2026]]
+Infecciones intraabdominales: el tratamiento consiste en antibioticoterapia por 14-21 días.
+La peritonitis bacteriana secundaria es debida a la contaminación de la cavidad peritoneal por perforación o inflamación e infección graves de un órgano intraabdominal (apendicitis, perforación de cualquier parte del tubo digestivo, diverticulitis).
+El control efectivo del origen y la terapia con antibióticos se asocian con bajas tasas de fracaso y una tasa de mortalidad de aproximadamente 5 a 6%. ~ Lo tomaron en el examen ~ Conarem 2026
+Los pacientes en quienes fracasa el tratamiento habitual desarrollan un absceso intraabdominal, fuga de una anastomosis gastrointestinal que conduce a peritonitis posoperatoria o peritonitis terciaria (persistente).
+
 # 🍽️ | Estómago
 == De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Johnson", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
 Hoy vemos Estómago, de Cirugía. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
 == Cuándo salió | ["anios", [2019, 2020, 2021, 2022, 2023, 2024, 2026]]
 De los últimos nueve años salió en 7: 2019, 2020, 2021, 2022, 2023, 2024 y 2026. ~ 7 de 9 años
 Y antes también lo habían tomado en 2011 y 2013. ~ Antes: 2011 y 2013
-En tu banco hay 33 preguntas de la CONAREM sobre este tema. ~ 33 preguntas para practicar
+En tu banco hay 33 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 33 preguntas para practicar
 == Qué preguntan más | ["steps", ["Adenocarcinoma", "Síndrome de vaciamiento gástrico rápido (dumping)", "Secreción de ácido", "Tumores carcinoides", "Síndrome de Roux"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Adenocarcinoma
 == Johnson | ["scale",[["ok","I","curvatura menor: ácido bajo"],["warn","II","gástrica + duodenal: ácido alto"],["warn","III","prepilórica: ácido alto"],["ok","IV","alta, cerca del cardias: bajo"],["warn","V","por AINE, cualquier lado"]]]
@@ -478,7 +526,7 @@ Para ubicarnos, esto dice el cursillo. Enfermedades arteriales: el síndrome dol
 == Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2023, 2024, 2026]]
 De los últimos nueve años salió en 7: 2018, 2019, 2020, 2021, 2023, 2024 y 2026. ~ 7 de 9 años
 Y antes también lo habían tomado en 2013. ~ Antes: 2013
-En tu banco hay 23 preguntas de la CONAREM sobre este tema. ~ 23 preguntas para practicar
+En tu banco hay 23 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 23 preguntas para practicar
 == Qué preguntan más | ["steps", ["Aneurismas de la aorta abdominal (AAA)", "Reparación del AAA", "Clasificación de Rutherford", "Arteriopatía carotídea", "Principios básicos del tratamiento endovascular"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Aneurismas de la aorta abdominal (AAA)
 == Carótida | ["scale",[["bad","Con síntomas y 70–99 %","endarterectomía en 2 semanas"],["warn","Sin síntomas y >60 %","algunos se benefician"],["ok","100 %","no se opera"]]]
@@ -529,96 +577,15 @@ El cursillo lo explica así. Los pacientes con isquemia mesentérica crónica ta
 La respuesta es: Grado I Categoría 3. ~ Grado I Categoría 3 ~ Conarem 2021
 El cursillo lo explica así. Grado I, categoría 3: claudicación grave.
 
-# 🦠 | Infecciones quirúrgicas
-== De qué hablamos | ["steps", ["Qué preguntan más", "SIRS", "Factores de riesgo", "La que no espera", "Mordedura humana", "Lo que tomaron, textual"]]
-Hoy vemos Infecciones quirúrgicas, de Cirugía. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
-Para ubicarnos, esto dice el cursillo. Infecciones quirúrgicas: la infección se define por la identificación de microorganismos en el tejido o torrente sanguíneo.
-== Qué preguntan más | ["steps", ["Infecciones de piel y tejidos blandos", "Infecciones quirúrgicas", "B) Heridas limpias/contaminadas (clase II)", "Infecciones intraabdominales", "Variables inflamatorias"]]
-Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Infecciones de piel y tejidos blandos
-== SIRS | ["cards",[["🌡️",">38,3 °C o <36 °C"],["💓",">90 lpm"],["🔬","Leucocitos >12.000 o <4.000"],["🧪","PCR o procalcitonina >2 DE"]]]
-Es la respuesta inflamatoria: fiebre o hipotermia, taquicardia, taquipnea, y leucocitos altos o bajos. ~ Temperatura, FC >90, taquipnea, leucocitos
-La procalcitonina de más de dos desviaciones también cuenta. ~ Procalcitonina >2 DE ~ Conarem 2020
-La trombocitopenia es una variable de disfunción de órganos. ~ Trombocitopenia: disfunción orgánica ~ Conarem 2022
-Septicemia, en la definición clásica: infección más S I R S. ~ Clásica: infección + SIRS ~ Conarem 2022
-== Factores de riesgo | ["cards",[["🧑","Paciente: diabetes, obesidad, tabaco, desnutrición"],["🔪","Local: hipoxia, hipotermia, cirugía larga"],["🦠","Microbio: toxinas, resistencia, internación larga"]]]
-Te preguntan de qué grupo es cada factor. Hipoxia e hipotermia son locales. ~ Locales: hipoxia, hipotermia, cirugía larga ~ Conarem 2019
-Diabetes, obesidad y tabaco son del paciente. ~ Del paciente: diabetes, obesidad, tabaquismo
-Y afeitar antes de operar aumenta el riesgo. ~ Tonsurado preoperatorio: aumenta el riesgo ~ FCM-UNA 2021
-== La que no espera | ["layers",["Piel: puede verse casi normal","Subcutáneo: líquido grisáceo","Fascia: necrosis que avanza","Músculo"]]
-La infección necrosante es una carrera. La pista: dolor desproporcionado. ~ Dolor desproporcionado
-Otras pistas: líquido gris, vesículas o crepitación. ~ Líquido grisáceo, vesículas, crepitación
-Va a quirófano ya, con antibióticos de amplio espectro y penicilina G. Sin eso muere casi siempre. ~ Cirugía inmediata + amplio espectro + penicilina G
-Afecta más las extremidades, el periné y el tronco. ~ Más frecuente: extremidades ~ Conarem 2023
-La perfusión de la fascia es clave: si llega poca sangre, avanza. ~ Mala perfusión de la fascia: factor importante ~ Conarem Sub 2023
-== Mordedura humana | ["cards",[["Eikenella corrodens","la típica"],["Sí","estafilococo, estreptococo, bacteroides"],["No","Clostridium tetani"]]]
-En la mordedura humana hay bacterias de la piel y de la boca. La famosa es la Eikenella. ~ Eikenella corrodens
-La que no va en la lista es Clostridium tetani. ~ No coloniza: Clostridium tetani ~ Conarem 2025
-== Lo que tomaron: infecciones de piel y tejidos blandos | ["anios", [2023, 2025]]
-Infecciones de piel y tejidos blandos: los enfermos con frecuencia desarrollan estado de choque septicémico sin una causa obvia.
-Se afectan más a menudo las extremidades, el perineo, el tronco y el dorso. ~ Lo tomaron en el examen ~ Conarem 2023
-Alrededor del 50% se trata de infecciones polimicrobianas y el resto se debe a un organismo aislado (S. pyogenes, P. aeruginosa o Clostridium perfringens).
-Éstas consisten en microorganismos aerobios grampositivos Staphylococcus aureus, Staphylococcus epidermidis, y especies del género Streptococcus, así como anaerobios que comprenden especies del género Peptococcus, especies de Peptostreptococcus, especies de Bacteroides y Eikenella corrodens (anaerobio facultativo). ~ Lo tomaron en el examen ~ Conarem 2025
-== Lo que tomaron: infecciones quirúrgicas | ["anios", [2022]]
-Infecciones quirúrgicas: en personas sanas con defensas intactas las infecciones se acompañan de manifestaciones locales (rubor, calor, dolor) y sistémicas (temperatura elevada, aumento del recuento leucocitario, taquicardia o taquipnea).
-Las manifestaciones sistémicas citadas conforman el SIRS. La septicemia se define como una infección documentada o sospechada con algunos de los síntomas del SIRS. ~ Lo tomaron en el examen ~ Conarem 2022
-La disfunción del órgano se cuantifica por un aumento mayor o igual a 2 puntos en la Evaluación Secuencial del Fallo Orgánico (SOFA, Sequential Organ Failure Assisment).
-Las definiciones de Sepsis-3 consideran que el término sepsis grave es redundante, ya que según esta definición toda sepsis implica disfunción orgánica.
-== Lo que tomaron: B) Heridas limpias/contaminadas (clase II) | ["anios", [2021]]
-B) Heridas limpias/contaminadas (clase II): ejemplos: colecistectomía, cirugía electiva de tubo digestivo no colónica, con índices de infección esperados 2.1%-9.5%; cirugía colorrectal, con índice de infección esperado de 4%-14%. ~ Lo tomaron en el examen ~ Conarem 2021
-== Lo que tomaron: infecciones intraabdominales | ["anios", [2026]]
-Infecciones intraabdominales: el tratamiento consiste en antibioticoterapia por 14-21 días.
-La peritonitis bacteriana secundaria es debida a la contaminación de la cavidad peritoneal por perforación o inflamación e infección graves de un órgano intraabdominal (apendicitis, perforación de cualquier parte del tubo digestivo, diverticulitis).
-El control efectivo del origen y la terapia con antibióticos se asocian con bajas tasas de fracaso y una tasa de mortalidad de aproximadamente 5 a 6%. ~ Lo tomaron en el examen ~ Conarem 2026
-Los pacientes en quienes fracasa el tratamiento habitual desarrollan un absceso intraabdominal, fuga de una anastomosis gastrointestinal que conduce a peritonitis posoperatoria o peritonitis terciaria (persistente).
-
-# 🌀 | Intestino delgado
-== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Meckel", "Lo que tomaron, textual", "Preguntas de examen"]]
-Hoy vemos Intestino delgado, de Cirugía. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
-Para ubicarnos, esto dice el cursillo. Obstrucción del intestino delgado: es el trastorno quirúrgico que se encuentra con mayor frecuencia en esta parte del cuerpo.
-== Cuándo salió | ["anios", [2021, 2022, 2023, 2024, 2025, 2026]]
-De los últimos nueve años salió en 6: 2021, 2022, 2023, 2024, 2025 y 2026. ~ 6 de 9 años
-Y antes también lo habían tomado en 2013. ~ Antes: 2013
-En tu banco hay 20 preguntas de la CONAREM sobre este tema. ~ 20 preguntas para practicar
-== Qué preguntan más | ["steps", ["Enfermedad de Crohn", "Divertículo de Meckel", "Neoplasias del intestino delgado", "Intestino delgado", "Obstrucción del intestino delgado"]]
-Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Enfermedad de Crohn
-== Meckel | ["cards",[["2 %","de la gente"],["2 pies","de la válvula (60 cm)"],["2 años","edad típica"],["2","mucosas: gástrica y pancreática"]]]
-Está a dos pies de la válvula, que son unos sesenta centímetros. Dos centímetros es la trampa. ~ A 60 cm, no 2 cm ~ Conarem 2025
-En el niño sangra sin dolor. En el adulto obstruye. ~ Niño: sangrado indoloro · Adulto: obstrucción
-Tiene todas las capas de la pared, por eso es un divertículo verdadero. ~ Divertículo verdadero
-== Lo que tomaron: enfermedad de Crohn | ["anios", [2021]]
-Enfermedad de Crohn: la operación se reserva para sujetos cuya enfermedad no responde al tratamiento médico o manifiesta complicaciones. ~ Lo tomaron en el examen ~ Conarem Sub 2024
-Aunque la cirugía para la enfermedad de Crohn generalmente se planifica, un escenario poco común, pero no raro, es el descubrimiento intraquirúrgico de la inflamación limitada al íleon terminal durante las operaciones realizadas para una supuesta apendicitis.
-Ambas condiciones deben ser tratadas médicamente; por lo general no se indica la resección del íleon.
-El procedimiento usual de elección es la resección intestinal segmentaria de las regiones con enfermedad evidente a simple vista, seguida de anastomosis primaria. ~ Lo tomaron en el examen ~ Conarem Sub 2026
-== Lo que tomaron: divertículo de Meckel | ["anios", [2025]]
-Divertículo de Meckel: los divertículos de Meckel se denominan divertículos verdaderos porque sus paredes contienen todas las capas que se encuentran en el intestino delgado normal.
-Casi 60% de los divertículos de Meckel tienen mucosa heterotópica, >60% consiste en mucosa gástrica. ~ Lo tomaron en el examen ~ Conarem 2025
-Una regla mnemotécnica útil, aunque general, que describe los divertículos de Meckel es la “regla de los dos”: 2% de prevalencia, predominancia masculina 2:1, localización a 2 pies (60 cm) proximales de la válvula ileocecal en adultos y la mitad de los que presentan síntomas son menores de 2 años de edad. ~ Lo tomaron en el examen ~ Conarem 2025
-El tratamiento quirúrgico de los divertículos de Meckel sintomáticos consiste en una diverticulectomía con extirpación de las bandas que unen el divertículo a la pared del abdomen o el mesenterio intestinal.
-== Lo que tomaron: neoplasias del intestino delgado | ["anios", [2025]]
-Neoplasias del intestino delgado: los adenomas son las neoplasias benignas más comunes del intestino delgado. ~ Lo tomaron en el examen ~ Conarem Sub 2023
-Los adenocarcinomas y adenomas por lo general se encuentran en el duodeno, excepto en pacientes con enfermedad de Crohn, en quienes la mayor parte se sitúa en el íleon.
-Es posible observar a los tumores que se ubican en el duodeno y tomarles una biopsia mediante una EGD. Si es posible, se realiza resección quirúrgica o extirpación endoscópica de las neoplasias benignas que causan síntomas.
-Los GIST tienen mayor predisposición a acompañarse de una hemorragia manifiesta que las otras neoplasias malignas del intestino delgado. ~ Lo tomaron en el examen ~ Conarem 2025
-== Lo que tomaron: intestino delgado | ["anios", [2024]]
-Intestino delgado: el intestino delgado es el principal sitio de la digestión y absorción de nutrientes.
-Es el reservorio más grande del cuerpo que contiene células inmunitariamente activas y productoras de hormonas y, por lo tanto, se conceptualiza como el órgano más grande de los sistemas inmunitario y endocrino.
-Casi toda la irrigación del duodeno proviene de ramas de las arterias celíaca y mesentérica superior; la irrigación de la porción distal del duodeno, del yeyuno y del íleon proviene de la arteria mesentérica superior. ~ Lo tomaron en el examen ~ Conarem 2024
-La vena mesentérica superior se encarga del drenaje venoso.
-== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2025.", "La mucosa heterotópica más frecuente del divertículo de Meckel es:"]]
-La respuesta es: Gástrica. ~ Gástrica ~ Conarem 2025
-El cursillo lo explica así. Casi 60% de los divertículos de Meckel tienen mucosa heterotópica, >60% consiste en mucosa gástrica.
-== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2025.", "Los tumores del estroma gastrointestinal (GIST) de intestino delgado, a diferencia de las otras neoplasias malignas, tiene mayor predisposición a acompañarse de:"]]
-La respuesta es: Hemorragia. ~ Hemorragia ~ Conarem 2025
-El cursillo lo explica así. Los GIST tienen mayor predisposición a acompañarse de una hemorragia manifiesta que las otras neoplasias malignas del intestino delgado.
-== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2024.", "La irrigación del intestino delgado proviene de:"]]
-La respuesta es: Arteria celíaca (tronco celíaco) y mesentérica superior. ~ Arteria celíaca (tronco celíaco) y mesentérica superior ~ Conarem 2024
-El cursillo lo explica así. Casi toda la irrigación del duodeno proviene de ramas de las arterias celíaca y mesentérica superior; la irrigación de la porción distal del duodeno, del yeyuno y del íleon proviene de la arteria mesentérica superior.
-
 # 🎀 | Mama
-== De qué hablamos | ["steps", ["Qué preguntan más", "Riesgo según la biopsia", "Lo que sale del pezón", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
-Hoy vemos Mama, de Cirugía. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Riesgo según la biopsia", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Mama, de Cirugía. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
 Para ubicarnos, esto dice el cursillo. Mama: El cáncer de mama es el cáncer más frecuente en las mujeres entre 20 y 59 años.
+== Cuándo salió | ["anios", [2020, 2021, 2022, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 7: 2020, 2021, 2022, 2023, 2024, 2025 y 2026. ~ 7 de 9 años
+De esos, en 2024 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2024
+Y antes también lo habían tomado en 2013. ~ Antes: 2013
+En tu banco hay 18 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 18 preguntas para practicar
 == Qué preguntan más | ["steps", ["Patología de trastornos proliferativos sin atipia", "Carcinoma de mama invasivo", "A) Carcinoma lobular in situ", "Enfermedad de Mondor", "Aberraciones del desarrollo normal e involución"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Patología de trastornos proliferativos sin atipia
 == Riesgo según la biopsia | ["bars",[["No proliferativa",12,"× 1"],["Proliferativa sin atipia",30,"× 1,5–2"],["Con atipia",65,"× 4"],["Atipia + familia",100,"× 9"]]]
@@ -664,13 +631,58 @@ El cursillo lo explica así. Las personas con diagnóstico de hiperplasia ductal
 La respuesta es: Adenosis esclerosante. ~ Adenosis esclerosante ~ Conarem 2024
 El cursillo lo explica así. Patología de trastornos proliferativos sin atipia: incluyen adenosis esclerosante, cicatrices radiales, lesiones esclerosantes complejas, hiperplasia epitelial ductal y papilomas intraductales.
 
+# 🌀 | Intestino delgado
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Meckel", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Intestino delgado, de Cirugía. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+Para ubicarnos, esto dice el cursillo. Obstrucción del intestino delgado: es el trastorno quirúrgico que se encuentra con mayor frecuencia en esta parte del cuerpo.
+== Cuándo salió | ["anios", [2021, 2022, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 6: 2021, 2022, 2023, 2024, 2025 y 2026. ~ 6 de 9 años
+De esos, en 2026 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2026
+Y antes también lo habían tomado en 2013. ~ Antes: 2013
+En tu banco hay 20 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 20 preguntas para practicar
+== Qué preguntan más | ["steps", ["Enfermedad de Crohn", "Divertículo de Meckel", "Neoplasias del intestino delgado", "Intestino delgado", "Obstrucción del intestino delgado"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Enfermedad de Crohn
+== Meckel | ["cards",[["2 %","de la gente"],["2 pies","de la válvula (60 cm)"],["2 años","edad típica"],["2","mucosas: gástrica y pancreática"]]]
+Está a dos pies de la válvula, que son unos sesenta centímetros. Dos centímetros es la trampa. ~ A 60 cm, no 2 cm ~ Conarem 2025
+En el niño sangra sin dolor. En el adulto obstruye. ~ Niño: sangrado indoloro · Adulto: obstrucción
+Tiene todas las capas de la pared, por eso es un divertículo verdadero. ~ Divertículo verdadero
+== Lo que tomaron: enfermedad de Crohn | ["anios", [2021]]
+Enfermedad de Crohn: la operación se reserva para sujetos cuya enfermedad no responde al tratamiento médico o manifiesta complicaciones. ~ Lo tomaron en el examen ~ Conarem Sub 2024
+Aunque la cirugía para la enfermedad de Crohn generalmente se planifica, un escenario poco común, pero no raro, es el descubrimiento intraquirúrgico de la inflamación limitada al íleon terminal durante las operaciones realizadas para una supuesta apendicitis.
+Ambas condiciones deben ser tratadas médicamente; por lo general no se indica la resección del íleon.
+El procedimiento usual de elección es la resección intestinal segmentaria de las regiones con enfermedad evidente a simple vista, seguida de anastomosis primaria. ~ Lo tomaron en el examen ~ Conarem Sub 2026
+== Lo que tomaron: divertículo de Meckel | ["anios", [2025]]
+Divertículo de Meckel: los divertículos de Meckel se denominan divertículos verdaderos porque sus paredes contienen todas las capas que se encuentran en el intestino delgado normal.
+Casi 60% de los divertículos de Meckel tienen mucosa heterotópica, >60% consiste en mucosa gástrica. ~ Lo tomaron en el examen ~ Conarem 2025
+Una regla mnemotécnica útil, aunque general, que describe los divertículos de Meckel es la “regla de los dos”: 2% de prevalencia, predominancia masculina 2:1, localización a 2 pies (60 cm) proximales de la válvula ileocecal en adultos y la mitad de los que presentan síntomas son menores de 2 años de edad. ~ Lo tomaron en el examen ~ Conarem 2025
+El tratamiento quirúrgico de los divertículos de Meckel sintomáticos consiste en una diverticulectomía con extirpación de las bandas que unen el divertículo a la pared del abdomen o el mesenterio intestinal.
+== Lo que tomaron: neoplasias del intestino delgado | ["anios", [2025]]
+Neoplasias del intestino delgado: los adenomas son las neoplasias benignas más comunes del intestino delgado. ~ Lo tomaron en el examen ~ Conarem Sub 2023
+Los adenocarcinomas y adenomas por lo general se encuentran en el duodeno, excepto en pacientes con enfermedad de Crohn, en quienes la mayor parte se sitúa en el íleon.
+Es posible observar a los tumores que se ubican en el duodeno y tomarles una biopsia mediante una EGD. Si es posible, se realiza resección quirúrgica o extirpación endoscópica de las neoplasias benignas que causan síntomas.
+Los GIST tienen mayor predisposición a acompañarse de una hemorragia manifiesta que las otras neoplasias malignas del intestino delgado. ~ Lo tomaron en el examen ~ Conarem 2025
+== Lo que tomaron: intestino delgado | ["anios", [2024]]
+Intestino delgado: el intestino delgado es el principal sitio de la digestión y absorción de nutrientes.
+Es el reservorio más grande del cuerpo que contiene células inmunitariamente activas y productoras de hormonas y, por lo tanto, se conceptualiza como el órgano más grande de los sistemas inmunitario y endocrino.
+Casi toda la irrigación del duodeno proviene de ramas de las arterias celíaca y mesentérica superior; la irrigación de la porción distal del duodeno, del yeyuno y del íleon proviene de la arteria mesentérica superior. ~ Lo tomaron en el examen ~ Conarem 2024
+La vena mesentérica superior se encarga del drenaje venoso.
+== Pregunta de examen 1 | ["caso", ["📝", "Salió en Conarem 2025.", "La mucosa heterotópica más frecuente del divertículo de Meckel es:"]]
+La respuesta es: Gástrica. ~ Gástrica ~ Conarem 2025
+El cursillo lo explica así. Casi 60% de los divertículos de Meckel tienen mucosa heterotópica, >60% consiste en mucosa gástrica.
+== Pregunta de examen 2 | ["caso", ["📝", "Salió en Conarem 2025.", "Los tumores del estroma gastrointestinal (GIST) de intestino delgado, a diferencia de las otras neoplasias malignas, tiene mayor predisposición a acompañarse de:"]]
+La respuesta es: Hemorragia. ~ Hemorragia ~ Conarem 2025
+El cursillo lo explica así. Los GIST tienen mayor predisposición a acompañarse de una hemorragia manifiesta que las otras neoplasias malignas del intestino delgado.
+== Pregunta de examen 3 | ["caso", ["📝", "Salió en Conarem 2024.", "La irrigación del intestino delgado proviene de:"]]
+La respuesta es: Arteria celíaca (tronco celíaco) y mesentérica superior. ~ Arteria celíaca (tronco celíaco) y mesentérica superior ~ Conarem 2024
+El cursillo lo explica así. Casi toda la irrigación del duodeno proviene de ramas de las arterias celíaca y mesentérica superior; la irrigación de la porción distal del duodeno, del yeyuno y del íleon proviene de la arteria mesentérica superior.
+
 # 🔥 | Quemaduras
 == De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Los tipos", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
 Hoy vemos Quemaduras, de Cirugía. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
 Para ubicarnos, esto dice el cursillo. Quemaduras. Valoración inicial del paciente quemado: una situación potencialmente letal es el edema rápido y grave de la vía respiratoria causado por la lesión térmica directa por inhalación por humo.
 == Cuándo salió | ["anios", [2019, 2021, 2022, 2023, 2025, 2026]]
 De los últimos nueve años salió en 6: 2019, 2021, 2022, 2023, 2025 y 2026. ~ 6 de 9 años
-En tu banco hay 13 preguntas de la CONAREM sobre este tema. ~ 13 preguntas para practicar
+En tu banco hay 13 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 13 preguntas para practicar
 == Qué preguntan más | ["steps", ["Clasificación de las quemaduras", "Valoración inicial del paciente quemado", "Profundidad de la quemadura", "Reanimación", "Complicaciones"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Clasificación de las quemaduras
 == Los tipos | ["scale",[["bad","Flama","la que más interna y mata"],["warn","Eléctrica","arritmias, rabdomiólisis: ECG"],["warn","Ácido","coagulación"],["bad","Álcali","licuefacción: más profunda"]]]
@@ -718,8 +730,13 @@ La respuesta es: Tercer grado. ~ Tercer grado ~ Conarem 2021
 El cursillo lo explica así. Profundidad de la quemadura: las quemaduras se clasifican como superficiales (primer grado), de espesor parcial (segundo grado), de espesor total (tercer grado) y que afectan a tejidos blandos subyacentes (cuarto grado).
 
 # 🦵 | Enfermedad venosa y linfática
-== De qué hablamos | ["steps", ["Qué preguntan más", "Lo que tomaron, textual", "Preguntas de examen"]]
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Lo que tomaron, textual", "Preguntas de examen"]]
 Hoy vemos Enfermedad venosa y linfática, de Cirugía. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+== Cuándo salió | ["anios", [2018, 2021, 2022, 2024, 2025, 2026]]
+De los últimos nueve años salió en 6: 2018, 2021, 2022, 2024, 2025 y 2026. ~ 6 de 9 años
+De esos, en 2024, 2025 y 2026 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2024, 2025 y 2026
+Y antes también lo habían tomado en 2011 y 2013. ~ Antes: 2011 y 2013
+En tu banco hay 4 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 4 preguntas para practicar
 == Qué preguntan más | ["steps", ["Valoración del sistema venoso", "Tromboembolia venosa (TEV)", "Enfermedad venosa y linfática"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Valoración del sistema venoso
 == Lo que tomaron: valoración del sistema venoso | ["anios", [2018, 2021]]

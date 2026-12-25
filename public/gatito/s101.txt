@@ -1,17 +1,17 @@
 # R | Medicina Interna: lo que más sale
-== ¡Hola! | ["steps", ["Diabetes mellitus: 100 %", "Trastornos de la glándula tiroides: 78 %", "Trastornos de la corteza suprarrenal: 78 %", "Cardiopatía isquémica: 78 %", "Taquiarritmias supraventriculares: 78 %", "Asma: 78 %"]]
+== ¡Hola! | ["steps", ["Diabetes mellitus: 100 %", "Trastornos de la glándula tiroides: 89 %", "Trastornos de la corteza suprarrenal: 78 %", "Cardiopatía isquémica: 78 %", "Taquiarritmias supraventriculares: 78 %", "Asma: 78 %"]]
 ¡Hola! Hoy vemos los 13 temas de Medicina Interna que más se repiten en la CONAREM. ~ 13 temas
-El porcentaje dice en cuántos años salió cada tema, de 2018 a 2026. Cien por ciento quiere decir que salió todos los años. ~ 100 % = todos los años
+Se cuentan los exámenes de 2018 a 2026, los de la CONAREM y los de la CONAREM Sub. El porcentaje dice en cuántos de esos años salió cada tema. Cien por ciento quiere decir que salió todos los años. ~ Exámenes de 2018 a 2026 · 100 % = todos los años
 Es una guía de lo que ya pasó: ayuda a elegir qué estudiar primero, pero no asegura qué van a tomar este año. ~ Guía, no garantía
-== El ranking | ["rank", [["Diabetes mellitus", "100", "100 %"], ["Trastornos de la glándula tiroides", "78", "78 %"], ["Trastornos de la corteza suprarrenal", "78", "78 %"], ["Cardiopatía isquémica", "78", "78 %"], ["Taquiarritmias supraventriculares", "78", "78 %"], ["Asma", "78", "78 %"]]]
+== El ranking | ["rank", [["Diabetes mellitus", "100", "100 %"], ["Trastornos de la glándula tiroides", "89", "89 %"], ["Trastornos de la corteza suprarrenal", "78", "78 %"], ["Cardiopatía isquémica", "78", "78 %"], ["Taquiarritmias supraventriculares", "78", "78 %"], ["Asma", "78", "78 %"]]]
 El único que salió todos los años es Diabetes mellitus. ~ Primero esto
-== También salen seguido | ["rank", [["Nefrología: glomerulopatías", "67", "67 %"], ["Convulsiones y epilepsia", "67", "67 %"], ["Electrocardiograma", "67", "67 %"], ["Úlcera péptica", "67", "67 %"]]]
+== También salen seguido | ["rank", [["Nefrología: nefropatía crónica", "78", "78 %"], ["Nefrología: glomerulopatías", "67", "67 %"], ["Convulsiones y epilepsia", "67", "67 %"], ["Electrocardiograma", "67", "67 %"]]]
 Estos vienen después: también salieron muchas veces. ~ Del 7 al 10
-== Y además | ["rank", [["Enfermedad de Alzheimer y otras demencias", "67", "67 %"], ["Nefrología: lesión aguda renal", "44", "44 %"], ["Nefrología: nefropatía crónica", "44", "44 %"]]]
+== Y además | ["rank", [["Úlcera péptica", "67", "67 %"], ["Nefrología: lesión aguda renal", "67", "67 %"], ["Enfermedad de Alzheimer y otras demencias", "67", "67 %"]]]
 Y estos completan la lista. ~ Del 11 al 13
-== Y nefrología | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]]
-Algún tema de nefrología salió en 8 de los últimos nueve años. ~ Nefrología: 8 de 9 años
-Pero va cambiando cuál: por separado, ningún tema llega al cien por ciento. El que más se repite es glomerulopatías. ~ Glomerulopatías: 67 %
+== Y nefrología | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
+Nefrología también salió los nueve años: siempre toman algún tema. ~ Nefrología: 9 de 9 años
+Lo que cambia es cuál. Por separado, el que más se repite es la nefropatía crónica, y después vienen glomerulopatías y lesión renal aguda. ~ Nefropatía crónica: 78 %
 == ¡Listo! | ["steps", ["Mirá la clase del tema", "Pensá la respuesta antes de escucharla", "Hacé las preguntas en la app"]]
 Ahora elegí un tema y lo vemos en detalle. ~ 13 clases
 
@@ -20,9 +20,10 @@ Ahora elegí un tema y lo vemos en detalle. ~ 13 clases
 Hoy vemos Diabetes mellitus, de Medicina Interna. Salió en todos los exámenes de 2018 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
 Para ubicarnos, esto dice el cursillo. Diabetes mellitus (DM): grupo de trastornos metabólicos frecuentes que comparten el fenotipo de la hiperglucemia.
 == Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
-Salió los nueve años seguidos, sin faltar ninguno. ~ 9 de 9 años
+Salió los nueve años, de 2018 a 2026, sin faltar ninguno. ~ 9 de 9 años
+De esos, en 2023 y 2026 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2023 y 2026
 Y antes también lo habían tomado en 2007, 2009 y 2010. ~ Antes: 2007, 2009 y 2010
-En tu banco hay 29 preguntas de la CONAREM sobre este tema. ~ 29 preguntas para practicar
+En tu banco hay 29 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 29 preguntas para practicar
 == Qué preguntan más | ["steps", ["Tratamiento de la DM2", "Elección del tratamiento inicial de la DM2", "Diabetes mellitus", "Complicaciones de la DM", "Cetoacidosis diabética (CAD)"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Tratamiento de la DM2
 == Las pastillas | ["scale",[["ok","Metformina","menos azúcar del hígado; no con TFG <30"],["ok","SGLT2","corazón, riñón, peso"],["ok","GLP-1","peso; náuseas"],["warn","Sulfonilureas","hipoglucemia"],["warn","Pioglitazona","peso, edema, fracturas"]]]
@@ -69,8 +70,13 @@ La respuesta es: Polineuropatía sensitiva y sensitivo-motora distal simétrica.
 El cursillo lo explica así. La forma más común de neuropatía diabética es la polineuropatía distal simétrica, ocurre con mayor frecuencia con pérdida sensitiva distal y dolor, de forma típica se presenta durante el reposo y empeora por las noches.
 
 # 🦋 | Trastornos de la glándula tiroides
-== De qué hablamos | ["steps", ["Qué preguntan más", "Cómo se ve", "Graves", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
-Hoy vemos Trastornos de la glándula tiroides, de Medicina Interna. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Cómo se ve", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Trastornos de la glándula tiroides, de Medicina Interna. Salió en el 89 % de los años, de 2018 a 2026. ~ Salió: 89 % de los años
+== Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 8: 2018, 2019, 2020, 2021, 2023, 2024, 2025 y 2026. ~ 8 de 9 años
+De esos, en 2024 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2024
+Y antes también lo habían tomado en 2005, 2006, 2007, 2008, 2010, 2012 y 2013. ~ Antes: 2005, 2006, 2007, 2008, 2010, 2012 y 2013
+En tu banco hay 32 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 32 preguntas para practicar
 == Qué preguntan más | ["steps", ["Enfermedad de Graves", "Trastornos de la glándula tiroides", "Tratamiento del hipotiroidismo", "Hipotiroidismo", "Causas importantes de tirotoxicosis: Hipertiroidismo primari"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Enfermedad de Graves
 == Cómo se ve | ["tiro","hipo"]
@@ -122,7 +128,7 @@ Hoy vemos Trastornos de la corteza suprarrenal, de Medicina Interna. Salió en e
 == Cuándo salió | ["anios", [2018, 2019, 2021, 2022, 2023, 2025, 2026]]
 De los últimos nueve años salió en 7: 2018, 2019, 2021, 2022, 2023, 2025 y 2026. ~ 7 de 9 años
 Y antes también lo habían tomado en 2005, 2008, 2009, 2010, 2011 y 2013. ~ Antes: 2005, 2008, 2009, 2010, 2011 y 2013
-En tu banco hay 29 preguntas de la CONAREM sobre este tema. ~ 29 preguntas para practicar
+En tu banco hay 29 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 29 preguntas para practicar
 == Qué preguntan más | ["steps", ["Insuficiencia suprarrenal", "Síndrome de Cushing", "Exceso de mineralocorticoides", "Diagnóstico", "Tratamiento"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Insuficiencia suprarrenal
 == Paso a paso | ["steps",["Confirmar: dexametasona 1 mg a la noche","A la mañana, el cortisol sigue alto","Medir ACTH","Baja: suprarrenal → tomografía","Alta: hipófisis o ectópico → resonancia"]]
@@ -174,8 +180,9 @@ Hoy vemos Cardiopatía isquémica, de Medicina Interna. Salió en el 78 % de los
 Para ubicarnos, esto dice el cursillo. Cardiopatía isquémica (CI): es un trastorno en el cual parte del miocardio recibe una cantidad insuficiente de sangre y oxígeno.
 == Cuándo salió | ["anios", [2018, 2021, 2022, 2023, 2024, 2025, 2026]]
 De los últimos nueve años salió en 7: 2018, 2021, 2022, 2023, 2024, 2025 y 2026. ~ 7 de 9 años
+De esos, en 2026 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2026
 Y antes también lo habían tomado en 2008, 2009 y 2010. ~ Antes: 2008, 2009 y 2010
-En tu banco hay 20 preguntas de la CONAREM sobre este tema. ~ 20 preguntas para practicar
+En tu banco hay 20 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 20 preguntas para practicar
 == Qué preguntan más | ["steps", ["Control del dolor", "Arteriografía coronaria", "Fibrinolisis", "Síndrome coronario agudo sin elevación del segmento ST (SCAS", "Antiplaquetarios"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Control del dolor
 == Estudios | ["steps",["Prueba de esfuerzo: la más usada","Eco o perfusión de esfuerzo: más sensibles","AngioTC coronaria: la más sensible, para descartar"]]
@@ -223,9 +230,14 @@ La respuesta es: 162 mg. ~ 162 mg ~ Conarem 2023
 El cursillo lo explica así. Antiplaquetarios: el tratamiento inicial comprende al AAS en una dosis mínima de 162 mg de un preparado de acción rápida (VO sin cubierta entérica, o IV).
 
 # 💓 | Taquiarritmias supraventriculares
-== De qué hablamos | ["steps", ["Qué preguntan más", "Sinusal", "Vía accesoria", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Sinusal", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
 Hoy vemos Taquiarritmias supraventriculares, de Medicina Interna. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
 Para ubicarnos, esto dice el cursillo. Taquiarritmias supraventriculares: se originan por la conducción a través de la aurícula o nódulo AV a los ventrículos.
+== Cuándo salió | ["anios", [2020, 2021, 2022, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 7: 2020, 2021, 2022, 2023, 2024, 2025 y 2026. ~ 7 de 9 años
+De esos, en 2021 y 2023 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2021 y 2023
+Y antes también lo habían tomado en 2012 y 2013. ~ Antes: 2012 y 2013
+En tu banco hay 13 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 13 preguntas para practicar
 == Qué preguntan más | ["steps", ["Taquicardia sinusal no fisiológica", "F) Prevención de apoplejía", "Vías accesorias y Síndrome de Wolff-Parkinson-White", "Tratamiento de las TPSV", "Taquiarritmias supraventriculares"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Taquicardia sinusal no fisiológica
 == Sinusal | ["cards",[["🏃","Fisiológica: ejercicio, estrés"],["🛋️","Inapropiada: en reposo"],["🧍","Postural: al ponerse de pie"]]]
@@ -275,8 +287,9 @@ Hoy vemos Asma, de Medicina Interna. Salió en el 78 % de los años, de 2018 a 2
 Para ubicarnos, esto dice el cursillo. Asma: es una enfermedad caracterizada por la obstrucción episódica e hiperreactividad de las vías respiratorias, casi siempre acompañadas de inflamación de las vías respiratorias.
 == Cuándo salió | ["anios", [2019, 2020, 2022, 2023, 2024, 2025, 2026]]
 De los últimos nueve años salió en 7: 2019, 2020, 2022, 2023, 2024, 2025 y 2026. ~ 7 de 9 años
+De esos, en 2025 y 2026 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2025 y 2026
 Y antes también lo habían tomado en 2012. ~ Antes: 2012
-En tu banco hay 13 preguntas de la CONAREM sobre este tema. ~ 13 preguntas para practicar
+En tu banco hay 13 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 13 preguntas para practicar
 == Qué preguntan más | ["steps", ["Procesos infecciosos", "Asma", "Ejercicio y aire frío/seco", "Agonistas β", "Objetivos del tratamiento del asma"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Procesos infecciosos
 == Qué es | ["flow","rev"]
@@ -321,13 +334,49 @@ El cursillo lo explica así. Los corticoides sistémicos pueden utilizarse si ex
 La respuesta es: Ascaris. ~ Ascaris ~ Conarem 2022
 El cursillo lo explica así. El síndrome de Loffler comprende infiltrados pulmonares transitorios con eosinofilia que surgen debido al paso de helmintos por los pulmones, generalmente larvas de Ascaris.
 
+# 🫘 | Nefrología: nefropatía crónica
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Los estadios", "Ecografía y biopsia", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Nefrología: nefropatía crónica, de Medicina Interna. Salió en el 78 % de los años, de 2018 a 2026. ~ Salió: 78 % de los años
+== Cuándo salió | ["anios", [2018, 2019, 2021, 2022, 2024, 2025, 2026]]
+De los últimos nueve años salió en 7: 2018, 2019, 2021, 2022, 2024, 2025 y 2026. ~ 7 de 9 años
+De esos, en 2026 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2026
+Y antes también lo habían tomado en 2011 y 2013. ~ Antes: 2011 y 2013
+En tu banco hay 7 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 7 preguntas para practicar
+== Qué preguntan más | ["steps", ["Manifestaciones clínicas y de laboratorio", "Valoración diagnóstica", "Nefrología: nefropatía crónica"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Manifestaciones clínicas y de laboratorio
+== Los estadios | ["bars",[["1",100,"≥90"],["2",75,"60–89"],["3",45,"30–59"],["4",22,"15–29"],["5",10,"<15"]]]
+Se clasifica por el filtrado glomerular. En el uno y el dos no hay síntomas. ~ Estadio 2: 60–89 ml/min ~ Conarem 2011
+La causa más frecuente es la diabetes. ~ Primera causa: nefropatía diabética
+Para seguirla, relación albúmina creatinina en la primera orina. ~ Albúmina/creatinina en la primera orina
+== Ecografía y biopsia | ["scale",[["warn","Riñones chicos","crónica: no biopsiar"],["warn","Grandes a pesar de todo","diabetes, amiloidosis, VIH"]]]
+El primer estudio es la ecografía. Si los riñones están chiquitos, el daño es crónico. ~ Ecografía: estudio inicial ~ Conarem 2021
+La excepción es la diabetes, que los agranda. ~ Diabetes, amiloide y VIH: tamaño normal o grande
+== Lo que tomaron: manifestaciones clínicas y de laboratorio | ["steps", ["La hipertensión es una de las complicaciones más frecuentes de la ERC", "Los IECA y ARA-II disminuyen el ritmo de deterioro de la función renal"]]
+Nefropatía crónica. Manifestaciones clínicas y de laboratorio: las concentraciones reducidas de calcitriol contribuyen al hiperparatiroidismo, porque causan hipocalcemia y también por un efecto directo en la transcripción del gen de la PTH. Estos cambios empiezan a ocurrir cuando la GFR desciende a <60 mL/min. ~ Lo tomaron en el examen ~ FCM-UNA 2025
+La osteopatía adinámica se caracteriza por disminución en el volumen y la mineralización ósea; algunas complicaciones relacionadas son la mayor incidencia de fracturas y dolor óseo, y una mayor calcificación de vasos y miocardio. ~ Lo tomaron en el examen ~ Conarem 2025
+La pericarditis urémica es indicación absoluta para iniciar urgentemente la diálisis o para intensificarla en pacientes que están sometidos a ella. ~ Lo tomaron en el examen ~ Conarem 2022 y 2024
+La causa primaria de la anemia es la producción insuficiente de eritropoyetina (EPO) por los riñones afectados. ~ Lo tomaron en el examen ~ Conarem sub 2026
+== Lo que tomaron: valoración diagnóstica | ["anios", [2021]]
+Nefropatía crónica. Valoración diagnóstica: el paciente no muestra signos ni síntomas manifiestos de nefropatía hasta que aparece la insuficiencia renal.
+El estudio de imagen más útil es la ecografía. ~ Lo tomaron en el examen ~ Conarem 2021
+La detección de riñones pequeños refuerza el diagnóstico de ERC crónica, con excepción de la nefropatía diabética que aumenta el tamaño de los riñones (también la amiloidosis y la nefropatía por VIH).
+Si ambos riñones son pequeños, no conviene obtener material de biopsia.
+== Lo que tomaron: Nefrología: nefropatía crónica | ["steps", ["Nefrología: nefropatía crónica"]]
+Nefropatía crónica: las nefropatías crónicas o enfermedad renal crónica (ERC) incluyen diferentes procesos fisiopatológicos que se acompañan de anomalías de la función renal y deterioro progresivo de la tasa de filtrado glomerular (TFG).
+El término nefropatía en etapa terminal denota una etapa de la ERC en la que la acumulación de toxinas, líquido y electrolitos conduce a la muerte, a menos que se eliminen con diálisis o trasplante.
+La causa más frecuente de ERC es la nefropatía diabética, casi siempre secundaria a diabetes mellitus tipo 2.
+Los pacientes con diagnóstico reciente de ERC a menudo también padecen hipertensión.
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2022.", "Es indicación absoluta para iniciar diálisis urgente o intensificar la diálisis en pacientes ya tratados con este procedimiento:"]]
+La respuesta es: Pericarditis urémica. ~ Pericarditis urémica ~ Conarem 2022
+El cursillo lo explica así. La pericarditis urémica es indicación absoluta para iniciar urgentemente la diálisis o para intensificarla en pacientes que están sometidos a ella.
+
 # 🫘 | Nefrología: glomerulopatías
 == De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Los dos síndromes", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
 Hoy vemos Nefrología: glomerulopatías, de Medicina Interna. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
 == Cuándo salió | ["anios", [2019, 2020, 2021, 2022, 2024, 2025]]
 De los últimos nueve años salió en 6: 2019, 2020, 2021, 2022, 2024 y 2025. ~ 6 de 9 años
 Y antes también lo habían tomado en 2005, 2006, 2007, 2008, 2010, 2011 y 2013. ~ Antes: 2005, 2006, 2007, 2008, 2010, 2011 y 2013
-En tu banco hay 22 preguntas de la CONAREM sobre este tema. ~ 22 preguntas para practicar
+En tu banco hay 22 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 22 preguntas para practicar
 == Qué preguntan más | ["steps", ["Glomerulonefritis por anticuerpos anti membrana basal del gl", "Nefrología: glomerulopatías", "Enfermedad por adelgazamiento de la membrana basal", "Nefropatía diabética"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Glomerulonefritis por anticuerpos anti membrana basal del gl
 == Los dos síndromes | ["scale",[["bad","Nefrítico","1–2 g de proteínas, hematuria, hipertensión, creatinina alta"],["warn","Nefrótico",">3 g de proteínas, albúmina baja, edema, colesterol alto"]]]
@@ -378,8 +427,9 @@ Hoy vemos Convulsiones y epilepsia, de Medicina Interna. Salió en el 67 % de lo
 Para ubicarnos, esto dice el cursillo. Convulsiones y epilepsia: una convulsión es un episodio paroxístico producido por descargas anormales, excesivas o actividad neuronal sincrónica en el cerebro.
 == Cuándo salió | ["anios", [2018, 2020, 2021, 2023, 2024, 2025]]
 De los últimos nueve años salió en 6: 2018, 2020, 2021, 2023, 2024 y 2025. ~ 6 de 9 años
+De esos, en 2023 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2023
 Y antes también lo habían tomado en 2013. ~ Antes: 2013
-En tu banco hay 17 preguntas de la CONAREM sobre este tema. ~ 17 preguntas para practicar
+En tu banco hay 17 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 17 preguntas para practicar
 == Qué preguntan más | ["steps", ["Tratamiento", "Convulsiones generalizadas", "Características clínicas de una convulsión tónico-clónica ge", "Diagnóstico diferencial de las convulsiones", "Status epiléptico"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Tratamiento
 == El fármaco según la persona | ["scale", [["ok", "Varios remedios", "levetiracetam"], ["bad", "Quiere embarazo", "no valproico"], ["warn", "Cálculos renales", "no topiramato"]]]
@@ -430,8 +480,9 @@ El cursillo lo explica así. La lamotrigina, el ácido valproico y el levetirace
 Hoy vemos Electrocardiograma, de Medicina Interna. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
 == Cuándo salió | ["anios", [2020, 2021, 2023, 2024, 2025, 2026]]
 De los últimos nueve años salió en 6: 2020, 2021, 2023, 2024, 2025 y 2026. ~ 6 de 9 años
+De esos, en 2024 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2024
 Y antes también lo habían tomado en 2006, 2007, 2008, 2009 y 2012. ~ Antes: 2006, 2007, 2008, 2009 y 2012
-En tu banco hay 14 preguntas de la CONAREM sobre este tema. ~ 14 preguntas para practicar
+En tu banco hay 14 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 14 preguntas para practicar
 == Qué preguntan más | ["steps", ["Factores metabólicos y farmacológicos", "Electrocardiograma", "Bloqueos", "Isquemia e infarto"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Factores metabólicos y farmacológicos
 == Potasio bajo | ["ecg","lok"]
@@ -482,8 +533,9 @@ El cursillo lo explica así. La prolongación del QRS a veces obedece a la preex
 Hoy vemos Úlcera péptica, de Medicina Interna. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
 == Cuándo salió | ["anios", [2019, 2020, 2021, 2023, 2024, 2025]]
 De los últimos nueve años salió en 6: 2019, 2020, 2021, 2023, 2024 y 2025. ~ 6 de 9 años
+De esos, en 2024 y 2025 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2024 y 2025
 Y antes también lo habían tomado en 2006, 2007, 2009 y 2010. ~ Antes: 2006, 2007, 2009 y 2010
-En tu banco hay 13 preguntas de la CONAREM sobre este tema. ~ 13 preguntas para practicar
+En tu banco hay 13 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 13 preguntas para practicar
 == Qué preguntan más | ["steps", ["Úlcera péptica", "Tratamiento", "Síndrome de Zollinger-Ellison", "Gastritis"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Úlcera péptica
 == Helicobacter | ["cards",[["💨","Urea en aliento: control"],["💩","Antígeno en heces: control"],["🧫","Cultivo: lento y caro"],["🩸","Serología: no sirve de control"]]]
@@ -529,50 +581,14 @@ El cursillo lo explica así. Síndrome de Zollinger-Ellison: se define por diát
 La respuesta es: Cultivo. ~ Cultivo ~ Conarem 2023
 El cursillo lo explica así. El cultivo de la bacteria es una técnica lenta, costosa y que depende de la experiencia, pero permite conocer la sensibilidad a los antimicrobianos.
 
-# 🧠 | Enfermedad de Alzheimer y otras demencias
-== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Quién es quién", "Lo que tomaron, textual", "Preguntas de examen"]]
-Hoy vemos Enfermedad de Alzheimer y otras demencias, de Medicina Interna. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
-== Cuándo salió | ["anios", [2018, 2020, 2021, 2022, 2023, 2024]]
-De los últimos nueve años salió en 6: 2018, 2020, 2021, 2022, 2023 y 2024. ~ 6 de 9 años
-En tu banco hay 11 preguntas de la CONAREM sobre este tema. ~ 11 preguntas para practicar
-== Qué preguntan más | ["steps", ["Demencia frontotemporal", "Enfermedad de Alzheimer (EA)", "Otras causas de demencia", "Demencia vascular"]]
-Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Demencia frontotemporal
-== Quién es quién | ["scale",[["warn","Alzheimer","memoria reciente; hipocampo"],["warn","Vascular","escalones, infartos"],["warn","Lewy","ve cosas, parkinson, fluctúa"],["warn","Frontotemporal","apático, desinhibido, come de más"]]]
-Al principio, la imagen del Alzheimer puede ser normal. ~ Alzheimer precoz: imagen normal ~ Conarem 2021
-Si la causa son muchos infartos chiquitos, la demencia es vascular. ~ Vascular ~ Conarem 2020
-Apatía, desinhibición, comer de más y manías: frontotemporal. ~ Frontotemporal ~ Conarem 2022 y 2023
-El electroencefalograma no sirve para diagnosticar el Alzheimer. ~ EEG: no característico ~ Conarem Sub 2023
-== Lo que tomaron: demencia frontotemporal | ["anios", [2018, 2022, 2023]]
-Demencia frontotemporal: se refiere a un grupo de síndromes clínicos vinculados por la degeneración lobular frontotemporal subyacente.
-Comienza en el quinto a séptimo decenios de vida y es casi tan prevalente como la enfermedad de Alzheimer en este grupo de edad.
-La variante conductual es el síndrome de demencia frontotemporal más frecuente, la disfunción social y emocional se manifiesta como apatía, desinhibición, compulsividad, pérdida de la empatía e ingestión excesiva de alimento, muchas veces acompañados de deficiencias en el control ejecutivo. ~ Lo tomaron en el examen ~ Conarem 2018; Conarem 2022 y 2023
-La marca distintiva patológica macroscópica es la atrofia focal de la corteza frontal, insular o temporal.
-== Lo que tomaron: enfermedad de Alzheimer (EA) | ["anios", [2021]]
-Enfermedad de Alzheimer (EA): es la causa más frecuente de demencia en el anciano. ~ Es la causa más frecuente de demencia en el anciano
-En la etapa temprana de la EA deben descartarse otras causas de demencia.
-Los estudios de neuroimagen estructural como la TC y la RMN no muestran un patrón único específico en la EA y pueden ser normales en la fase temprana de la enfermedad. ~ Lo tomaron en el examen ~ Conarem 2021
-La diabetes aumenta tres veces el riesgo de EA. El donepezilo, la rivastigmina, la galantamina y la memantina están aprobados para el tratamiento.
-== Lo que tomaron: otras causas de demencia | ["anios", [2024]]
-Otras causas de demencia: la enfermedad de Creutzfeldt-Jakob es un trastorno de progresión rápida que se acompaña de demencia, signos corticales focales, rigidez y mioclono, lo que causa la muerte en menos de un año después de los primeros síntomas.
-La deficiencia de tiamina (vit B1) causa encefalopatía de Wernicke. ~ La deficiencia de tiamina (vit B1) causa encefalopatía de Wernicke
-El cuadro clínico es el de un paciente desnutrido, con frecuencia alcohólico, con confusión, ataxia y diplopía. ~ Lo tomaron en el examen ~ Conarem 2024
-La deficiencia de tiamina prolongada puede ocasionar el síndrome de Korsakoff, donde el paciente es incapaz de recordar nueva información a pesar de que la memoria inmediata, la capacidad de atención y el nivel de conciencia sean normales.
-== Lo que tomaron: demencia vascular | ["anios", [2020]]
-Demencia vascular: el daño cognitivo vascular y la demencia vascular se refieren a los déficits cognitivos y al comportamiento en un espectro de gravedad que se relaciona con la enfermedad vascular cerebral. ~ Lo tomaron en el examen ~ Conarem 2020
-La edad se mantiene como el factor de riesgo más importante para la enfermedad cerebrovascular y el accidente vascular cerebral.
-Los marcadores de enfermedad de pequeño vaso en las neuroimágenes, como zonas hiperintensas en la sustancia blanca de supuesto origen vascular, microhemorragias, microinfartos corticales y aumento de espacios de Virchow-Robin elevan el riesgo de demencia.
-Un infarto con situación estratégica en el tálamo, ganglios basales o giro angular también puede producir disfunción cognitiva marcada y demencia.
-== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2023.", "En la demencia frontotemporal, los trastornos neuropsiquiátricos característicos son:"]]
-La respuesta es: Apatía, comer en exceso, desinhibición, compulsividad. ~ Apatía, comer en exceso, desinhibición, compulsividad ~ Conarem 2023
-El cursillo lo explica así. La variante conductual es el síndrome de demencia frontotemporal más frecuente, la disfunción social y emocional se manifiesta como apatía, desinhibición, compulsividad, pérdida de la empatía e ingestión excesiva de alimento, muchas veces acompañados de deficiencias en el control ejecutivo.
-
 # 🫘 | Nefrología: lesión aguda renal
 == De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Las tres causas", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
-Hoy vemos Nefrología: lesión aguda renal, de Medicina Interna. Salió en el 44 % de los años, de 2018 a 2026. ~ Salió: 44 % de los años
-== Cuándo salió | ["anios", [2020, 2021, 2023, 2024]]
-De los últimos nueve años salió en 4: 2020, 2021, 2023 y 2024. ~ 4 de 9 años
+Hoy vemos Nefrología: lesión aguda renal, de Medicina Interna. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+== Cuándo salió | ["anios", [2019, 2020, 2021, 2023, 2024, 2025]]
+De los últimos nueve años salió en 6: 2019, 2020, 2021, 2023, 2024 y 2025. ~ 6 de 9 años
+De esos, en 2025 salió solo en la CONAREM Sub. ~ Solo en la Sub: 2025
 Y antes también lo habían tomado en 2006, 2009 y 2013. ~ Antes: 2006, 2009 y 2013
-En tu banco hay 12 preguntas de la CONAREM sobre este tema. ~ 12 preguntas para practicar
+En tu banco hay 12 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 12 preguntas para practicar
 == Qué preguntan más | ["steps", ["Valoración diagnóstica", "IRA intrínseca", "Nefrología: lesión aguda renal", "Azoemia prerrenal"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Valoración diagnóstica
 == Las tres causas | ["kidney","ira"]
@@ -612,38 +628,40 @@ Los datos de laboratorio en la IRA prerrenal son: proporción BUN/creatinina >20
 La respuesta es: Oclusión de las arterias renales. ~ Oclusión de las arterias renales ~ Conarem 2024
 El cursillo lo explica así. La anuria completa en el comienzo de la evolución de IRA es poco común, excepto en las situaciones siguientes: obstrucción completa de vías urinarias, oclusión de arteria renal, choque séptico sobreagudo, isquemia grave a menudo con necrosis cortical, o glomerulonefritis proliferativa grave o vasculitis.
 
-# 🫘 | Nefrología: nefropatía crónica
-== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Los estadios", "Ecografía y biopsia", "Lo que tomaron, textual", "Preguntas de examen"]]
-Hoy vemos Nefrología: nefropatía crónica, de Medicina Interna. Salió en el 44 % de los años, de 2018 a 2026. ~ Salió: 44 % de los años
-== Cuándo salió | ["anios", [2018, 2021, 2022, 2025]]
-De los últimos nueve años salió en 4: 2018, 2021, 2022 y 2025. ~ 4 de 9 años
-Y antes también lo habían tomado en 2011 y 2013. ~ Antes: 2011 y 2013
-En tu banco hay 7 preguntas de la CONAREM sobre este tema. ~ 7 preguntas para practicar
-== Qué preguntan más | ["steps", ["Manifestaciones clínicas y de laboratorio", "Valoración diagnóstica", "Nefrología: nefropatía crónica"]]
-Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Manifestaciones clínicas y de laboratorio
-== Los estadios | ["bars",[["1",100,"≥90"],["2",75,"60–89"],["3",45,"30–59"],["4",22,"15–29"],["5",10,"<15"]]]
-Se clasifica por el filtrado glomerular. En el uno y el dos no hay síntomas. ~ Estadio 2: 60–89 ml/min ~ Conarem 2011
-La causa más frecuente es la diabetes. ~ Primera causa: nefropatía diabética
-Para seguirla, relación albúmina creatinina en la primera orina. ~ Albúmina/creatinina en la primera orina
-== Ecografía y biopsia | ["scale",[["warn","Riñones chicos","crónica: no biopsiar"],["warn","Grandes a pesar de todo","diabetes, amiloidosis, VIH"]]]
-El primer estudio es la ecografía. Si los riñones están chiquitos, el daño es crónico. ~ Ecografía: estudio inicial ~ Conarem 2021
-La excepción es la diabetes, que los agranda. ~ Diabetes, amiloide y VIH: tamaño normal o grande
-== Lo que tomaron: manifestaciones clínicas y de laboratorio | ["steps", ["La hipertensión es una de las complicaciones más frecuentes de la ERC", "Los IECA y ARA-II disminuyen el ritmo de deterioro de la función renal"]]
-Nefropatía crónica. Manifestaciones clínicas y de laboratorio: las concentraciones reducidas de calcitriol contribuyen al hiperparatiroidismo, porque causan hipocalcemia y también por un efecto directo en la transcripción del gen de la PTH. Estos cambios empiezan a ocurrir cuando la GFR desciende a <60 mL/min. ~ Lo tomaron en el examen ~ FCM-UNA 2025
-La osteopatía adinámica se caracteriza por disminución en el volumen y la mineralización ósea; algunas complicaciones relacionadas son la mayor incidencia de fracturas y dolor óseo, y una mayor calcificación de vasos y miocardio. ~ Lo tomaron en el examen ~ Conarem 2025
-La pericarditis urémica es indicación absoluta para iniciar urgentemente la diálisis o para intensificarla en pacientes que están sometidos a ella. ~ Lo tomaron en el examen ~ Conarem 2022 y 2024
-La causa primaria de la anemia es la producción insuficiente de eritropoyetina (EPO) por los riñones afectados. ~ Lo tomaron en el examen ~ Conarem sub 2026
-== Lo que tomaron: valoración diagnóstica | ["anios", [2021]]
-Nefropatía crónica. Valoración diagnóstica: el paciente no muestra signos ni síntomas manifiestos de nefropatía hasta que aparece la insuficiencia renal.
-El estudio de imagen más útil es la ecografía. ~ Lo tomaron en el examen ~ Conarem 2021
-La detección de riñones pequeños refuerza el diagnóstico de ERC crónica, con excepción de la nefropatía diabética que aumenta el tamaño de los riñones (también la amiloidosis y la nefropatía por VIH).
-Si ambos riñones son pequeños, no conviene obtener material de biopsia.
-== Lo que tomaron: Nefrología: nefropatía crónica | ["steps", ["Nefrología: nefropatía crónica"]]
-Nefropatía crónica: las nefropatías crónicas o enfermedad renal crónica (ERC) incluyen diferentes procesos fisiopatológicos que se acompañan de anomalías de la función renal y deterioro progresivo de la tasa de filtrado glomerular (TFG).
-El término nefropatía en etapa terminal denota una etapa de la ERC en la que la acumulación de toxinas, líquido y electrolitos conduce a la muerte, a menos que se eliminen con diálisis o trasplante.
-La causa más frecuente de ERC es la nefropatía diabética, casi siempre secundaria a diabetes mellitus tipo 2.
-Los pacientes con diagnóstico reciente de ERC a menudo también padecen hipertensión.
-== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2022.", "Es indicación absoluta para iniciar diálisis urgente o intensificar la diálisis en pacientes ya tratados con este procedimiento:"]]
-La respuesta es: Pericarditis urémica. ~ Pericarditis urémica ~ Conarem 2022
-El cursillo lo explica así. La pericarditis urémica es indicación absoluta para iniciar urgentemente la diálisis o para intensificarla en pacientes que están sometidos a ella.
+# 🧠 | Enfermedad de Alzheimer y otras demencias
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Quién es quién", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Enfermedad de Alzheimer y otras demencias, de Medicina Interna. Salió en el 67 % de los años, de 2018 a 2026. ~ Salió: 67 % de los años
+== Cuándo salió | ["anios", [2018, 2020, 2021, 2022, 2023, 2024]]
+De los últimos nueve años salió en 6: 2018, 2020, 2021, 2022, 2023 y 2024. ~ 6 de 9 años
+En tu banco hay 11 preguntas de la CONAREM sobre este tema, contando todos los años. ~ 11 preguntas para practicar
+== Qué preguntan más | ["steps", ["Demencia frontotemporal", "Enfermedad de Alzheimer (EA)", "Otras causas de demencia", "Demencia vascular"]]
+Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Demencia frontotemporal
+== Quién es quién | ["scale",[["warn","Alzheimer","memoria reciente; hipocampo"],["warn","Vascular","escalones, infartos"],["warn","Lewy","ve cosas, parkinson, fluctúa"],["warn","Frontotemporal","apático, desinhibido, come de más"]]]
+Al principio, la imagen del Alzheimer puede ser normal. ~ Alzheimer precoz: imagen normal ~ Conarem 2021
+Si la causa son muchos infartos chiquitos, la demencia es vascular. ~ Vascular ~ Conarem 2020
+Apatía, desinhibición, comer de más y manías: frontotemporal. ~ Frontotemporal ~ Conarem 2022 y 2023
+El electroencefalograma no sirve para diagnosticar el Alzheimer. ~ EEG: no característico ~ Conarem Sub 2023
+== Lo que tomaron: demencia frontotemporal | ["anios", [2018, 2022, 2023]]
+Demencia frontotemporal: se refiere a un grupo de síndromes clínicos vinculados por la degeneración lobular frontotemporal subyacente.
+Comienza en el quinto a séptimo decenios de vida y es casi tan prevalente como la enfermedad de Alzheimer en este grupo de edad.
+La variante conductual es el síndrome de demencia frontotemporal más frecuente, la disfunción social y emocional se manifiesta como apatía, desinhibición, compulsividad, pérdida de la empatía e ingestión excesiva de alimento, muchas veces acompañados de deficiencias en el control ejecutivo. ~ Lo tomaron en el examen ~ Conarem 2018; Conarem 2022 y 2023
+La marca distintiva patológica macroscópica es la atrofia focal de la corteza frontal, insular o temporal.
+== Lo que tomaron: enfermedad de Alzheimer (EA) | ["anios", [2021]]
+Enfermedad de Alzheimer (EA): es la causa más frecuente de demencia en el anciano. ~ Es la causa más frecuente de demencia en el anciano
+En la etapa temprana de la EA deben descartarse otras causas de demencia.
+Los estudios de neuroimagen estructural como la TC y la RMN no muestran un patrón único específico en la EA y pueden ser normales en la fase temprana de la enfermedad. ~ Lo tomaron en el examen ~ Conarem 2021
+La diabetes aumenta tres veces el riesgo de EA. El donepezilo, la rivastigmina, la galantamina y la memantina están aprobados para el tratamiento.
+== Lo que tomaron: otras causas de demencia | ["anios", [2024]]
+Otras causas de demencia: la enfermedad de Creutzfeldt-Jakob es un trastorno de progresión rápida que se acompaña de demencia, signos corticales focales, rigidez y mioclono, lo que causa la muerte en menos de un año después de los primeros síntomas.
+La deficiencia de tiamina (vit B1) causa encefalopatía de Wernicke. ~ La deficiencia de tiamina (vit B1) causa encefalopatía de Wernicke
+El cuadro clínico es el de un paciente desnutrido, con frecuencia alcohólico, con confusión, ataxia y diplopía. ~ Lo tomaron en el examen ~ Conarem 2024
+La deficiencia de tiamina prolongada puede ocasionar el síndrome de Korsakoff, donde el paciente es incapaz de recordar nueva información a pesar de que la memoria inmediata, la capacidad de atención y el nivel de conciencia sean normales.
+== Lo que tomaron: demencia vascular | ["anios", [2020]]
+Demencia vascular: el daño cognitivo vascular y la demencia vascular se refieren a los déficits cognitivos y al comportamiento en un espectro de gravedad que se relaciona con la enfermedad vascular cerebral. ~ Lo tomaron en el examen ~ Conarem 2020
+La edad se mantiene como el factor de riesgo más importante para la enfermedad cerebrovascular y el accidente vascular cerebral.
+Los marcadores de enfermedad de pequeño vaso en las neuroimágenes, como zonas hiperintensas en la sustancia blanca de supuesto origen vascular, microhemorragias, microinfartos corticales y aumento de espacios de Virchow-Robin elevan el riesgo de demencia.
+Un infarto con situación estratégica en el tálamo, ganglios basales o giro angular también puede producir disfunción cognitiva marcada y demencia.
+== Pregunta de examen | ["caso", ["📝", "Salió en Conarem 2023.", "En la demencia frontotemporal, los trastornos neuropsiquiátricos característicos son:"]]
+La respuesta es: Apatía, comer en exceso, desinhibición, compulsividad. ~ Apatía, comer en exceso, desinhibición, compulsividad ~ Conarem 2023
+El cursillo lo explica así. La variante conductual es el síndrome de demencia frontotemporal más frecuente, la disfunción social y emocional se manifiesta como apatía, desinhibición, compulsividad, pérdida de la empatía e ingestión excesiva de alimento, muchas veces acompañados de deficiencias en el control ejecutivo.
 Con esto cerramos lo que más sale en Medicina Interna. ¡Muy bien!

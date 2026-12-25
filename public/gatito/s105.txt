@@ -1,16 +1,18 @@
 # R | Salud Pública: lo que más sale
-== ¡Hola! | ["steps", ["Sistema Nacional de Salud, Ley 1032 y Política Nacional: 100 %", "Atención primaria, USF y redes integradas: 100 %", "Estadísticas vitales y epidemiología: 100 %", "Promoción de la salud: 86 %", "Salud materna, niñez y adolescencia: 86 %"]]
+== ¡Hola! | ["steps", ["Sistema Nacional de Salud, Ley 1032 y Política Nacional: 100 %", "Atención primaria, USF y redes integradas: 100 %", "Estadísticas vitales y epidemiología: 100 %", "Promoción de la salud: 89 %", "Salud materna, niñez y adolescencia: 89 %"]]
 ¡Hola! Hoy vemos los 5 temas de Salud Pública que más se repiten en la CONAREM. ~ 5 temas
-El porcentaje dice en cuántos años salió cada tema, de 2020 a 2026. Cien por ciento quiere decir que salió todos los años. ~ 100 % = todos los años
+Se cuentan los exámenes de 2018 a 2026, los de la CONAREM y los de la CONAREM Sub. El porcentaje dice en cuántos de esos años salió cada tema. Cien por ciento quiere decir que salió todos los años. ~ Exámenes de 2018 a 2026 · 100 % = todos los años
 Es una guía de lo que ya pasó: ayuda a elegir qué estudiar primero, pero no asegura qué van a tomar este año. ~ Guía, no garantía
-== El ranking | ["rank", [["Sistema Nacional de Salud, Ley 1032 y Política Nacional", "100", "100 %"], ["Atención primaria, USF y redes integradas", "100", "100 %"], ["Estadísticas vitales y epidemiología", "100", "100 %"], ["Promoción de la salud", "86", "86 %"], ["Salud materna, niñez y adolescencia", "86", "86 %"]]]
+== El ranking | ["rank", [["Sistema Nacional de Salud, Ley 1032 y Política Nacional", "100", "100 %"], ["Atención primaria, USF y redes integradas", "100", "100 %"], ["Estadísticas vitales y epidemiología", "100", "100 %"], ["Promoción de la salud", "89", "89 %"], ["Salud materna, niñez y adolescencia", "89", "89 %"]]]
 Salieron todos los años: Sistema Nacional de Salud, Ley 1032 y Política Nacional, Atención primaria, USF y redes integradas y Estadísticas vitales y epidemiología. ~ Primero esto
 == ¡Listo! | ["steps", ["Mirá la clase del tema", "Pensá la respuesta antes de escucharla", "Hacé las preguntas en la app"]]
 Ahora elegí un tema y lo vemos en detalle. ~ 5 clases
 
 # 🏛️ | Sistema Nacional de Salud, Ley 1032 y Política Nacional
-== De qué hablamos | ["steps", ["Qué preguntan más", "Palabras que se confunden", "Ley 1032 del 96", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
-Hoy vemos Sistema Nacional de Salud, Ley 1032 y Política Nacional, de Salud Pública. Salió en todos los exámenes de 2020 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Palabras que se confunden", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Sistema Nacional de Salud, Ley 1032 y Política Nacional, de Salud Pública. Salió en todos los exámenes de 2018 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
+== Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
+Salió los nueve años, de 2018 a 2026, sin faltar ninguno. ~ 9 de 9 años
 == Qué preguntan más | ["steps", ["Sistema Nacional de Salud (SNS)", "Política Nacional de Salud 2015–2030", "Habitantes por km2", "Valores : Derecho a la salud", "Funciones y el rol que cumplen los actores institucionales s"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Sistema Nacional de Salud (SNS)
 == Palabras que se confunden | ["scale",[["ok","Equidad","sin diferencias INJUSTAS"],["ok","Solidaridad","trabajar juntos por el bien común"],["ok","Acceso universal","sin barreras"],["ok","Cobertura","el sistema tiene CAPACIDAD"]]]
@@ -61,8 +63,10 @@ La respuesta es: Porcentaje de madres con 4 o más controles prenatales. ~ Porce
 El cursillo lo explica así. Porcentaje de madres con 4 o más controles prenatales: Número de nacidos vivos de madres con 4 o más consultas de atención prenatal, en relación al número total de Nacidos Vivos de madres residentes en determinado espacio geográfico, en el año considerado.
 
 # 🏘️ | Atención primaria, USF y redes integradas
-== De qué hablamos | ["steps", ["Qué preguntan más", "Valores, principios y elementos", "Alma-Ata", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
-Hoy vemos Atención primaria, USF y redes integradas, de Salud Pública. Salió en todos los exámenes de 2020 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Valores, principios y elementos", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Atención primaria, USF y redes integradas, de Salud Pública. Salió en todos los exámenes de 2018 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
+== Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
+Salió los nueve años, de 2018 a 2026, sin faltar ninguno. ~ 9 de 9 años
 == Qué preguntan más | ["steps", ["Fundamentos y evolución de la APS", "Atención primaria, USF y redes integradas", "Unidad de Salud de la Familia Estándar", "Principios"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Fundamentos y evolución de la APS
 == Valores, principios y elementos | ["scale",[["ok","Valores: 3","derecho, equidad, solidaridad"],["ok","Principios: 7","participación, justicia social, sostenibilidad, intersectorialidad…"],["ok","Elementos","primer contacto, cobertura, equipo"]]]
@@ -105,9 +109,11 @@ La respuesta es: Comunitaria. ~ Comunitaria ~ Conarem 2024
 El cursillo lo explica así. Está basada en el trabajo en equipo; integrado por profesionales de la salud y diferentes actores de la comunidad.
 
 # 📊 | Estadísticas vitales y epidemiología
-== De qué hablamos | ["steps", ["Qué preguntan más", "Certificado de defunción", "El tiempo", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
-Hoy vemos Estadísticas vitales y epidemiología, de Salud Pública. Salió en todos los exámenes de 2020 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Certificado de defunción", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Estadísticas vitales y epidemiología, de Salud Pública. Salió en todos los exámenes de 2018 a 2026: por eso figura con el cien por ciento. ~ Salió: 100 % de los años
 Para ubicarnos, esto dice el cursillo. Estadísticas vitales y Epidemiología Básica: Es el estudio de la frecuencia y distribución de los eventos de salud y de sus determinantes en las poblaciones humanas, y la aplicación de este estudio en la prevención y control de los problemas de salud. ~ Lo tomaron en el examen ~ Conarem 2026
+== Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]]
+Salió los nueve años, de 2018 a 2026, sin faltar ninguno. ~ 9 de 9 años
 == Qué preguntan más | ["steps", ["Propósito de las estadísticas vitales", "Conducta humana", "Estructura de la población", ") Causa directa", "Estadísticas vitales y epidemiología"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Propósito de las estadísticas vitales
 == Certificado de defunción | ["layers",["a) lo último que pasó: causa inmediata","b) lo que lo provocó","c) y eso, por qué","Última línea: CAUSA BÁSICA"]]
@@ -150,8 +156,10 @@ La respuesta es: Envejecimiento poblacional. ~ Envejecimiento poblacional ~ Cona
 El cursillo lo explica así. A partir del censo 2002, se observan cambios en la estructura, puesto que la base se torna más reducida y la cúspide se ensancha, lo que indica el inicio de un proceso de envejecimiento de la población, como resultado de menores tasas de natalidad y mortalidad respectivamente.
 
 # 📣 | Promoción de la salud
-== De qué hablamos | ["steps", ["Qué preguntan más", "Las cuatro categorías", "Ottawa, 1986", "Comunicar", "Lo que tomaron, textual", "Preguntas de examen"]]
-Hoy vemos Promoción de la salud, de Salud Pública. Salió en el 86 % de los años, de 2020 a 2026. ~ Salió: 86 % de los años
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Las cuatro categorías", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Promoción de la salud, de Salud Pública. Salió en el 89 % de los años, de 2018 a 2026. ~ Salió: 89 % de los años
+== Cuándo salió | ["anios", [2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026]]
+De los últimos nueve años salió en 8: 2018, 2019, 2021, 2022, 2023, 2024, 2025 y 2026. ~ 8 de 9 años
 == Qué preguntan más | ["steps", ["Actuar como mediador", "Carta de Ottawa", "Prerrequisitos para la Salud", "Promoción de la salud", "Diferencias entre Promoción de la Salud y Prevención de la E"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Actuar como mediador
 == Las cuatro categorías | ["cards",[["🌳","Ambientales: agua, aire, suelo"],["👥","Socioeconómicos y culturales"],["🏥","Servicios de salud"],["🧬","Biológicos"]]]
@@ -186,8 +194,10 @@ La respuesta es: La promoción de la salud. ~ La promoción de la salud ~ Conare
 El cursillo lo explica así. La reorientación de los servicios sanitarios: El sector sanitario debe jugar un papel cada vez mayor en la promoción de la salud de forma tal que trascienda la mera responsabilidad de proporcionar servicios clínicos y médicos.
 
 # 🤰 | Salud materna, niñez y adolescencia
-== De qué hablamos | ["steps", ["Qué preguntan más", "Anticoncepción y derechos", "Control prenatal", "Y 2 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
-Hoy vemos Salud materna, niñez y adolescencia, de Salud Pública. Salió en el 86 % de los años, de 2020 a 2026. ~ Salió: 86 % de los años
+== De qué hablamos | ["steps", ["En qué años salió", "Qué preguntan más", "Anticoncepción y derechos", "Y 3 temas más", "Lo que tomaron, textual", "Preguntas de examen"]]
+Hoy vemos Salud materna, niñez y adolescencia, de Salud Pública. Salió en el 89 % de los años, de 2018 a 2026. ~ Salió: 89 % de los años
+== Cuándo salió | ["anios", [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]]
+De los últimos nueve años salió en 8: 2018, 2019, 2020, 2021, 2022, 2023, 2024 y 2025. ~ 8 de 9 años
 == Qué preguntan más | ["steps", ["Consentimiento informado", "Pesquisa de anticuerpos irregulares (PAI)", "Tdpa", "Elementos clave en la elección informada", "Atención prenatal eficiente"]]
 Estos son los puntos que más repiten, ordenados de más a menos. ~ Lo primero: Consentimiento informado
 == Anticoncepción y derechos | ["scale",[["ok","1","sin límites"],["ok","2","beneficio mayor que riesgo"],["warn","3","riesgo mayor que beneficio"],["bad","4","riesgo inaceptable"]]]
