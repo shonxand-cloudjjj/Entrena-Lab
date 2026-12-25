@@ -1,6 +1,7 @@
 /* Videos: el Doctor Meow (gatito) o el Dogtor (perrito) explican la semana, con voz. Los guiones están en gatito/s<semana>.txt */
 (()=>{
-const WEEKS=[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36];// semanas que ya tienen guion
+const WEEKS=[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,41];// semanas que ya tienen guion (41 = Salud Pública)
+const NOM=w=>w===41?'Salud Pública':'Semana '+w;
 const $=(s,r=document)=>r.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const lsGet=(k,d)=>{try{return localStorage.getItem(k)||d}catch(e){return d}},lsSet=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
 const seen=()=>{try{return JSON.parse(lsGet('conarem-gatito','{}'))}catch(e){return {}}};
@@ -454,8 +455,8 @@ const sc=()=>C[ci].sc[si];
 const NUM={uno:1,dos:2,tres:3,cuatro:4,cinco:5,seis:6};
 const cap=t=>t.replace(/\bh C G\b/g,'hCG').replace(/\bI g ([AGME])\b/g,'Ig$1').replace(/\bT H uno\b/g,'Th1').replace(/\bT H dos\b/g,'Th2').replace(/\b([A-Z]) (?=[A-Z]\b)/g,'$1').replace(/\ba ve efe\b/g,'aVF').replace(/\ba ve ele\b/g,'aVL').replace(/\bve (uno|dos|tres|cuatro|cinco|seis)\b/gi,(m,n)=>'V'+NUM[n]).replace(/punto jota/g,'punto J');
 function menu(){hush();play=false;keepOn(false);const s=seen(),R=C[0];
-  box.innerHTML=`<div class="gt-top"><b>Semana ${W} con el ${pet().n}</b><button class="gt-ic" data-g="close" aria-label="Cerrar">${IC.x}</button></div><div class="gt-main"><div class="gt-menu"><div class="gt-hero"><div class="gt-cat">${pet().svg}</div><div><h2>¿Qué vemos hoy?</h2><p class="mute">Mirá primero el resumen y después las clases que más te cuesten. Se escucha con la voz de tu aparato: subí el volumen.</p></div></div>
-  ${quien()}${vozPanel()}${plegar('semanas',`📅 Cambiar de semana <span class="mute small">Semana ${W}</span>`,`<div class="gt-wk" role="group" aria-label="Elegir semana">${WEEKS.map(w=>`<button data-w="${w}" aria-pressed="${w===W}">Semana ${w}</button>`).join('')}</div>`)}
+  box.innerHTML=`<div class="gt-top"><b>${NOM(W)} con el ${pet().n}</b><button class="gt-ic" data-g="close" aria-label="Cerrar">${IC.x}</button></div><div class="gt-main"><div class="gt-menu"><div class="gt-hero"><div class="gt-cat">${pet().svg}</div><div><h2>¿Qué vemos hoy?</h2><p class="mute">Mirá primero el resumen y después las clases que más te cuesten. Se escucha con la voz de tu aparato: subí el volumen.</p></div></div>
+  ${quien()}${vozPanel()}${plegar('semanas',`📅 Cambiar de semana <span class="mute small">${NOM(W)}</span>`,`<div class="gt-wk" role="group" aria-label="Elegir semana">${WEEKS.map(w=>`<button data-w="${w}" aria-pressed="${w===W}">${NOM(w)}</button>`).join('')}</div>`)}
   <button class="gt-res" data-c="0"><b>▶ Resumen de la semana ${s[W+'-0']?'✓':''}</b><span>En un par de minutos, con lo que más toman</span></button>
   <details class="gt-dt" open style="margin-top:18px"><summary>📚 Clases por tema <span class="mute small">${C.length-1}</span></summary><div class="gt-list">${C.slice(1).map((c,i)=>{const w=c.sc.reduce((a,x)=>a+x.l.reduce((b,y)=>b+y.say.split(' ').length,0),0);return `<button data-c="${i+1}"><em>${c.e}</em><span><b>${esc(c.t)}</b><small>${Math.max(1,Math.round(w/135))} min${s[W+'-'+(i+1)]?' · ✓ vista':''}</small></span></button>`}).join('')}</div></details></div></div>`;
   $('[data-c]',box).focus({preventScroll:true})}
@@ -494,11 +495,11 @@ document.addEventListener('keydown',e=>{if(!box.classList.contains('on'))return;
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&play&&box.classList.contains('on')){play=false;hush();keepOn(false);ctl()}});
 
 /* ---------- Apartado Videos ---------- */
-const MAT=w=>[['🔪','Cirugía'],['🫀','Medicina Interna'],['👶','Pediatría'],['🤰','Ginecobstetricia']][w%4];
+const MAT=w=>[['🔪','Cirugía'],['🫀','Medicina Interna'],['👶','Pediatría'],['🤰','Ginecobstetricia'],['🏥','Salud Pública']][w===41||w==='sp'?4:w%4];
 const semana=w=>{const s=seen(),c=TX[w],n=c?c.length-1:0,v=c?c.slice(1).filter((x,i)=>s[w+'-'+(i+1)]).length:0;
-  return plegar('s'+w,`Semana ${w} <span class="mute small">${n?`${n} clases${v?` · viste ${v}`:''}`:''}</span>`,`<div class="prog"><i style="width:${n?v/n*100:0}%"></i></div><div class="gt-wk"><button class="gt-go" data-vid="${w}|0">▶ Resumen${s[w+'-0']?' ✓':''}</button><button data-vid="${w}">Abrir la semana</button></div>${c?`<div class="gt-cl">${c.slice(1).map((x,i)=>`<button data-vid="${w}|${i+1}">${x.e} ${esc(x.t)}${s[w+'-'+(i+1)]?' ✓':''}</button>`).join('')}</div>`:''}`,'gt-sm')};
+  return plegar('s'+w,`${NOM(w)} <span class="mute small">${n?`${n} clases${v?` · viste ${v}`:''}`:''}</span>`,`<div class="prog"><i style="width:${n?v/n*100:0}%"></i></div><div class="gt-wk"><button class="gt-go" data-vid="${w}|0">▶ Resumen${s[w+'-0']?' ✓':''}</button><button data-vid="${w}">${w===41?'Abrir':'Abrir la semana'}</button></div>${c?`<div class="gt-cl">${c.slice(1).map((x,i)=>`<button data-vid="${w}|${i+1}">${x.e} ${esc(x.t)}${s[w+'-'+(i+1)]?' ✓':''}</button>`).join('')}</div>`:''}`,'gt-sm')};
 window.videosPage=()=>`<h1>🎬 Videos</h1><p class="mute" style="max-width:64ch">Clases animadas con voz, con lo que ya salió en los exámenes. Tocá cada título para abrirlo o cerrarlo.</p><div class="gt-wk"><button data-opall="1" style="font:inherit;font-weight:700;color:inherit;cursor:pointer">Desplegar todo</button><button data-opall="0" style="font:inherit;font-weight:700;color:inherit;cursor:pointer">Plegar todo</button></div>${quien()}${vozPanel()}
-  ${[1,2,3,0].map(m=>{const W=WEEKS.filter(w=>w%4===m);if(!W.length)return '';const[e,n]=MAT(m);return plegar('m'+m,`${e} ${n} <span class="mute small">${W.length} semanas</span>`,W.map(semana).join(''))}).join('')}`;
+  ${[1,2,3,0,'sp'].map(m=>{const W=WEEKS.filter(w=>m==='sp'?w===41:w!==41&&w%4===m);if(!W.length)return '';const[e,n]=MAT(m);return plegar('m'+m,`${e} ${n} <span class="mute small">${m==='sp'?'2026-2027':W.length+' semanas'}</span>`,W.map(semana).join(''))}).join('')}`;
 function repaint(){if(location.hash==='#videos'){const a=$('#app');if(a)a.innerHTML=window.videosPage()}}
 const preload=()=>{if(location.hash==='#videos'&&WEEKS.some(w=>!TX[w]))Promise.all(WEEKS.map(w=>load(w).catch(()=>{}))).then(repaint)};
 document.addEventListener('click',e=>{const oa=e.target.closest('[data-opall]');if(oa){document.querySelectorAll('#app .gt-dt,#app .gt-sm,#app .gt-vz').forEach(d=>d.open=oa.dataset.opall==='1');return}if(e.target.closest('#app')&&vozClick(e,repaint))return;const p=e.target.closest('#app [data-pet]');if(p){setPet(p.dataset.pet);repaint();$(`#app [data-pet="${PET}"]`)?.focus({preventScroll:true});return}
@@ -508,9 +509,9 @@ window.addEventListener('hashchange',()=>{if(!box.classList.contains('on')&&box.
 
 /* ---------- Entradas desde Repaso ---------- */
 function entry(){if(location.hash!=='#repaso')return;const app=$('#app');if(!app||app.querySelector('.gt-entry'))return;const h=app.querySelector('h1');if(!h)return;
-  const m=h.textContent.match(/^\D*Semana (\d+)\b/i),list=/Repaso antes/i.test(h.textContent),w=m?+m[1]:0;if(!list&&!WEEKS.includes(w))return;
+  const m=h.textContent.match(/^\D*Semana (\d+)\b/i),list=/Repaso antes/i.test(h.textContent),w=m?+m[1]:/^\D*Salud Pública \(2026/i.test(h.textContent)?41:0;if(!list&&!WEEKS.includes(w))return;
   const after=list&&h.nextElementSibling?h.nextElementSibling:h;
-  after.insertAdjacentHTML('afterend',list?`<a class="card gt-entry" href="#videos" style="text-decoration:none"><span class="gt-cat">${pet().svg}</span><span><b>🎬 Videos de cada semana</b><br><span class="mute small">El Doctor Meow o el Dogtor te explican, con voz y dibujos: semanas ${WEEKS[0]} a ${WEEKS[WEEKS.length-1]}</span></span></a>`:`<button class="card gt-entry" data-gatito="${w}"><span class="gt-cat">${pet().svg}</span><span><b>El ${pet().n} te explica la semana ${w}</b><br><span class="mute small">Clases animadas con voz: un resumen corto y clases cortas, tema por tema</span></span></button>`)}
+  after.insertAdjacentHTML('afterend',list?`<a class="card gt-entry" href="#videos" style="text-decoration:none"><span class="gt-cat">${pet().svg}</span><span><b>🎬 Videos de cada semana</b><br><span class="mute small">El Doctor Meow o el Dogtor te explican, con voz y dibujos: semanas 1 a 36 y Salud Pública</span></span></a>`:`<button class="card gt-entry" data-gatito="${w}"><span class="gt-cat">${pet().svg}</span><span><b>El ${pet().n} te explica ${w===41?'Salud Pública':'la semana '+w}</b><br><span class="mute small">Clases animadas con voz: un resumen corto y clases cortas, tema por tema</span></span></button>`)}
 document.addEventListener('click',e=>{const t=e.target.closest('[data-gatito]');if(t)start(+t.dataset.gatito)});
 const app=$('#app');if(app)new MutationObserver(entry).observe(app,{childList:true});entry();
 window.addEventListener('hashchange',()=>setTimeout(entry,50));
