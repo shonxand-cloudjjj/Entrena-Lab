@@ -328,6 +328,7 @@ Si se pierde más del cuarenta por ciento del ventrículo izquierdo, hay shock c
 == Los números | ["scale",[["ok","Normal","<120 y <80"],["warn","Elevada","120–129 y <80"],["warn","Etapa 1","130–139 o 80–89"],["bad","Etapa 2","≥140 o ≥90"]]]
 Aprendete la tabla. Normal es menos de ciento veinte ochenta. ~ Normal: <120 y <80
 Elevada, de ciento veinte a ciento veintinueve, con la diastólica todavía normal. ~ Elevada: 120–129 y <80
+Ojo: el PDF del cursillo dice hasta ciento treinta y nueve, pero es un error, porque la etapa uno ya empieza en ciento treinta. ~ 📝 Nota: el PDF dice 120–139; lo correcto es 120–129
 Etapa uno desde ciento treinta u ochenta, y etapa dos desde ciento cuarenta o noventa. ~ Etapa 1: 130–139 o 80–89 · Etapa 2: ≥140 o ≥90
 == El daño | ["cards",[["🫀","Causa más común de muerte"],["🧠","Principal riesgo de apoplejía"],["🫘","Microalbuminuria: aviso temprano"]]]
 El hipertenso se muere sobre todo del corazón, y la hipertensión es el factor que más pesa en la apoplejía. ~ Muerte: cardiopatía · Mayor factor de riesgo de apoplejía
