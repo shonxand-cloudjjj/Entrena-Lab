@@ -29,6 +29,17 @@ El color te dice la altura. Verde quiere decir que está más abajo de la segund
 Recién nacido con vómito verde el primer día y sin panza hinchada: atresia duodenal. ~ Bilioso el 1.er día, sin distensión
 La placa muestra la doble burbuja. ~ Rx: doble burbuja
 En el yeyuno o íleon sí hay distensión y muchos niveles. ~ Yeyunoileal: distensión y niveles
+== Caso | ["caso",["🍼","Varón de 5 semanas, primer hijo. Vomita leche en chorro después de cada toma y llora de hambre. Cloro 88, bicarbonato 34, potasio 3.","¿Lo operás hoy?"]]
+Es un píloro. Pero la cirugía no es la urgencia. ~ No es una urgencia quirúrgica
+Primero corregir líquido, cloro y potasio. Con esa alcalosis, la anestesia puede hacerle una apnea. ~ Corregir la alcalosis antes de anestesiar
+Salino con glucosa y potasio, y cuando el cloro está bien, piloromiotomía. ~ Salino + KCl → piloromiotomía
+== Signos que preguntan | ["cards",[["🫒","Oliva palpable"],["〰️","Ondas de peristalsis"],["🧵","Cordón"],["🚂","Doble carril"],["📏","Músculo ≥3–4 mm"]]]
+La oliva se palpa arriba y a la derecha, cuando vomita y afloja la panza. ~ Oliva pilórica
+En la ecografía, músculo de más de tres o cuatro milímetros, y canal de más de quince. ~ Eco: músculo >3–4 mm, canal >15 mm
+La eritromicina en las primeras semanas de vida lo favorece. ~ Eritromicina neonatal: factor de riesgo
+== El vómito verde | ["scale",[["bad","Malrotación con vólvulo","verde + mal estado: cirugía ya"],["warn","Atresia duodenal","doble burbuja; Down en 1 de cada 3"],["warn","Hirschsprung","no elimina meconio en 48 h"]]]
+Vómito verde en un recién nacido es vólvulo hasta demostrar lo contrario. ~ Bilioso neonatal: descartar vólvulo
+Doble burbuja: buscá síndrome de Down y cardiopatía. ~ Atresia duodenal: asociada a trisomía 21
 
 # 🌀 | Invaginación
 == El cuadro | ["gut","invag"]
@@ -39,6 +50,15 @@ Entre crisis puede quedar letárgico. Ese dato engaña mucho. ~ Letargo despropo
 La tríada completa está en menos de un tercio. No la esperes. ~ Tríada completa: <30 %
 El diagnóstico es por ecografía: imagen en diana. ~ Ecografía: sensibilidad 98–100 %
 Reducirla es urgente, porque el intestino se infarta. ~ Reducción urgente
+== Caso | ["caso",["👶","Niña de 9 meses. Llora fuerte cada 15 minutos, encoge las piernas y después queda dormida. Una deposición con moco y sangre.","¿Cuál es el paso?"]]
+Crisis cada quince minutos, y entre una y otra parece apagada. ~ Paroxismos + letargo
+Ecografía. Si está estable y sin peritonitis, enema con aire o con salino: la desinvagina. ~ Enema neumático o hidrostático
+Si hay aire libre, peritonitis o está en shock, va directo a cirugía. ~ Peritonitis, neumoperitoneo o shock: cirugía
+Después del enema se observa, porque uno de cada diez repite. ~ Recurre ≈10 %
+== Por qué pasa | ["steps",["Un virus agranda los ganglios","El íleon los arrastra","Entra en el colon","Se cierran las venas, se hincha","Sangra y se infarta"]]
+La mayoría no tiene causa anatómica: es un ganglio inflamado por un virus. ~ 90 % idiopática: hiperplasia linfoide
+En mayores de dos años, buscá una causa: Meckel, pólipo, linfoma. ~ >2 años: buscar punto guía
+La forma típica es la ileocólica. ~ Más frecuente: ileocólica
 
 # 🦠 | Diarrea aguda: ¿quién fue?
 == ¿Cuánto dura? | ["time",[["Hasta 14 días","aguda"],["7–13 días","prolongada"],["14 días o más","persistente"],["4 semanas","crónica"]]]
@@ -51,6 +71,16 @@ Los parásitos duran más. ~ Parásitos: 2 semanas o más ~ FCM-UNA 2025
 Campylobacter jejuni dispara el Guillain Barré. ~ Guillain-Barré: C. jejuni ~ Conarem 2022
 La E. coli con toxina Shiga, el síndrome urémico hemolítico, entre dos y catorce días después. ~ SHU: 5–10 % de E. coli Shiga
 Por eso el antibiótico no es de rutina: puede empeorar. ~ Antibiótico: limitado ~ FCM-UNA 2023
+== Dos formas de hacer diarrea | ["scale",[["ok","No inflamatoria","agua, mucho volumen, sin fiebre alta: virus, cólera"],["bad","Inflamatoria","poco, con sangre, moco y pujo: Shigella"]]]
+Mucha agua, viene del intestino delgado. Poquito, con sangre y pujo, del colon. ~ Delgado: acuosa · Colon: sangre y tenesmo
+El rotavirus rompe la punta de las vellosidades, y por eso después no tolera la lactosa. ~ Rotavirus: daña vellosidades, intolerancia transitoria
+== Caso | ["caso",["🌡️","Niño de 4 años con fiebre de 40, diarrea con sangre y una convulsión.","¿Qué germen?"]]
+Fiebre alta, sangre y convulsión: Shigella. ~ Shigella: puede dar convulsiones
+A esta sí se le da antibiótico. ~ Shigella: tratar con antibiótico
+También se trata el cólera, los parásitos, y la Salmonella en menores de tres meses o inmunodeprimidos. ~ Tratar: Shigella, cólera, parásitos, Salmonella en <3 meses
+== Pistas por la comida | ["cards",[["🍚","Arroz: Bacillus cereus"],["🥛","Crema: estafilococo, en horas"],["🍗","Pollo: Campylobacter, Salmonella"],["🍔","Hamburguesa: E. coli Shiga"],["💊","Antibiótico: C. difficile"]]]
+Si vomita a las pocas horas de comer, es toxina ya formada. ~ <6 h: toxina preformada
+Diarrea después de antibióticos: Clostridium difficile. ~ Posantibiótico: C. difficile
 
 # 🏠 | Planes A, B y C
 == ¿Cómo está? | ["scale",[["ok","Sin deshidratación","plan A"],["warn","Algo: irritable, ojos hundidos, sediento","plan B"],["bad","Grave: letárgico, no puede beber, pliegue >2 s","plan C"]]]
@@ -70,6 +100,18 @@ El desnutrido grave va más lento, y por boca si está consciente: cinco mililit
 El zinc va en mayores de seis meses, por diez a catorce días. ~ Zinc: menos duración y gravedad ~ Conarem Sub 2023
 Loperamida, no en menores de seis años. ~ Loperamida: no en <6 años ~ Conarem Sub 2025
 Para prevenir: pecho exclusivo, vacuna de rotavirus y lavado de manos. El zinc es tratamiento. ~ Previenen: pecho, vacuna, higiene ~ FCM-UNA 2026
+== Caso | ["caso",["🩺","Niña de 12 kilos con diarrea. Irritable, ojos hundidos, toma con muchas ganas, pliegue lento.","¿Qué plan y cuánto?"]]
+Irritable, ojos hundidos, sedienta: algo de deshidratación. Plan B. ~ Plan B
+Doce por setenta y cinco: novecientos mililitros en cuatro horas. ~ 12 × 75 = 900 ml en 4 h
+Cucharita o sorbos. Si vomita, esperar diez minutos y seguir más despacio. ~ Vomita: esperar 10 min y seguir
+A las cuatro horas se vuelve a clasificar, y se decide A, B o C. ~ Reclasificar a las 4 h
+== Por qué funciona el suero | ["steps",["La glucosa entra con el sodio","El agua los sigue","Funciona aunque haya toxina","Mucha azúcar hace lo contrario"]]
+El transportador de sodio y glucosa sigue funcionando aunque el intestino esté enfermo. ~ Cotransporte sodio–glucosa intacto
+Gaseosas y jugos tienen demasiada azúcar: empeoran la diarrea. ~ Evitar gaseosas y jugos
+El suero de la O M S tiene setenta y cinco de sodio y setenta y cinco de glucosa. ~ SRO: Na 75, glucosa 75, 245 mOsm/l
+== Signos de peligro | ["cards",[["🥤","No puede beber"],["🤮","Vomita todo"],["⚡","Convulsiones"],["😴","Letárgico o inconsciente"]]]
+Cualquiera de estos cuatro, en cualquier niño de dos meses a cinco años, es referencia urgente. ~ AIEPI: 4 signos generales de peligro
+Volver enseguida si hay sangre, fiebre o bebe mal. ~ Volver: sangre, fiebre, bebe mal
 
 # 🧮 | Cuentas de líquidos
 == Holliday | ["steps",["Primeros 10 kg: 100 ml por kilo","De 11 a 20: 50 ml por kilo","Más de 20: 20 ml por kilo"]]
@@ -77,6 +119,14 @@ Cien, cincuenta y veinte. Por kilo y por día. ~ 100 – 50 – 20 ml/kg/día
 Trece kilos: mil, más tres por cincuenta. Mil ciento cincuenta. ~ 13 kg: 1.150 ml ~ Conarem 2018
 Ocho kilos sin deshidratación: ochocientos, más suero oral por cada deposición. ~ 8 kg: 800 ml + SRO por deposición ~ Conarem 2023
 El objetivo es evitar deshidratación, desorden de sales, cetosis y perder proteína. ~ Objetivo del mantenimiento ~ Conarem Sub 2026
+== Practicá | ["caso",["🧮","Niño de 26 kilos, en ayunas para una cirugía.","¿Cuánto líquido por día y por hora?"]]
+Primeros diez: mil. Los otros diez: quinientos. Quedan seis por veinte: ciento veinte. ~ 1.000 + 500 + 120
+Mil seiscientos veinte por día. Dividido veinticuatro, sesenta y ocho por hora. ~ 1.620 ml/día ≈ 68 ml/h
+La regla por hora es cuatro, dos, uno. Te da sesenta y seis. ~ Por hora: 4 – 2 – 1
+== Qué suero | ["scale",[["ok","Isotónico con glucosa","de elección en el internado"],["bad","Hipotónico","hiponatremia y edema cerebral"],["warn","Potasio","solo cuando ya orinó"]]]
+El niño enfermo tiene la hormona antidiurética alta. Si le das suero flojo, baja el sodio. ~ Internado: ADH alta, usar isotónico
+Con fiebre necesita más: doce por ciento por cada grado. ~ Fiebre: +12 % por °C
+Se le agrega potasio recién cuando orina. ~ Potasio: después de confirmar diuresis
 
 # ⏳ | Diarrea crónica
 == Osmótica o secretora | ["scale",[["ok","Osmótica","mejora con el ayuno: algo no se absorbió"],["warn","Secretora","sigue igual en ayunas, mucho volumen"]]]
@@ -93,6 +143,13 @@ El test de hidrógeno en el aliento dice qué azúcar es. ~ Test de hidrógeno: 
 == Colitis ulcerosa | ["gut","cu"]
 Diez años, un año con sangre, moco y pujo, y crece bien: colitis ulcerosa. ~ Sangre + moco + tenesmo: colitis ulcerosa ~ Conarem Sub 2026
 Antes de tratar, buscá Clostridium difficile y parásitos. ~ Descartar C. difficile y parásitos ~ Conarem Sub 2026
+== Caso | ["caso",["🥤","Niño de 3 años, 4 deposiciones blandas por día con restos de verduras, de día. Percentil 60 de peso. Toma un litro de jugo.","¿Qué estudio pedís?"]]
+Ninguno. Crece bien, y las hace de día. ~ Crece bien: diarrea funcional
+Es la diarrea del niño pequeño. Menos jugo, más grasa y fibra. ~ Menos jugo y sorbitol
+Alarma sería perder peso, sangre, fiebre o que lo despierte de noche. ~ Alarma: sangre, fiebre, nocturna, baja de peso
+== Pensá por edad | ["time",[["Primeros días","congénitas, alergia"],["Hasta 2 años","postenteritis, leche de vaca, celíaca, fibrosis quística"],["2 a 5","funcional, celíaca, Giardia"],["Escolar","inflamatoria, irritable"]]]
+Diarrea crónica, tos y sudor salado: fibrosis quística. Test del sudor. ~ Grasa + tos: test del sudor
+Esteatorrea con pancitos que flotan: páncreas o celíaca. ~ Esteatorrea: páncreas o mucosa
 
 # 🌾 | Enfermedad celíaca
 == El cuadro | ["cards",[["📉","No crece"],["🎈","Panza hinchada"],["💩","Diarrea crónica"],["🩸","Anemia ferropénica"]]]
@@ -105,6 +162,13 @@ Si está diez veces más alto, con antiendomisio y HLA positivos, se confirma si
 El antiendomisio es el más específico. ~ Antiendomisio: el más sensible y específico ~ Conarem 2019
 == Tratamiento | ["cards",[["🚫","Sin gluten, de por vida"],["📉","Los anticuerpos bajan"]]]
 Dieta sin gluten para siempre. Los anticuerpos bajan, y sirven para ver si la cumple. ~ Anti-TG2 baja con la dieta ~ Conarem Sub 2025
+== Caso | ["caso",["🌾","Niña de 2 años. No sube de peso desde que come fideos. Panza grande, nalgas flacas, irritable, Hb 8,5 que no responde a hierro.","¿Qué pedís y qué NO hacés?"]]
+Empezó con el trigo. Anti transglutaminasa I g A, con I g A total. ~ Anti-TG2 IgA + IgA total
+Lo que no hay que hacer es sacar el gluten antes de estudiarla: todo se vuelve negativo. ~ No retirar el gluten antes de los estudios
+La biopsia muestra vellosidades aplanadas y criptas largas. ~ Atrofia vellosa + hiperplasia de criptas
+== A quién buscarla aunque esté bien | ["cards",[["🍬","Diabetes tipo 1"],["🦋","Tiroiditis"],["🧬","Down y Turner"],["👨‍👩‍👧","Familiar de 1.er grado"],["🧪","Déficit de IgA"]]]
+En estos grupos se pide aunque no tengan síntomas. ~ Tamizar grupos de riesgo
+Y en baja talla sin explicación, también. ~ Baja talla inexplicada
 
 # 🥜 | Alergias
 == Anafilaxia | ["steps",["Adrenalina IM ya","Repetir cada 5–15 minutos","Oxígeno, líquidos, salbutamol","Observar al menos 4 horas"]]
@@ -119,6 +183,15 @@ Si además tiene asma, el riesgo es mayor. ~ Asma: factor de riesgo
 Leche y huevo suelen pasar. Maní y mariscos, casi nunca. ~ Leche y huevo se superan
 Hoy se recomienda dar huevo temprano, no retrasarlo. ~ Introducir el huevo temprano ~ Conarem Sub 2026
 Bebé sano, con hilitos de sangre en las heces: proctocolitis alérgica. ~ Sano + hebras de sangre: proctocolitis
+== Caso | ["caso",["🥜","Niño de 20 kilos comió maní. Ronchas, voz ronca, sibilancias, presión 70/40.","¿Dosis, dónde, y qué más?"]]
+Cero coma dos miligramos de adrenalina, intramuscular, en el muslo. ~ 20 kg × 0,01 = 0,2 mg = 0,2 ml de 1:1.000
+Acostado y con las piernas arriba. Sentarlo de golpe puede matarlo. ~ Decúbito, piernas elevadas
+Salino, veinte por kilo, oxígeno y salbutamol. ~ Salino 20 ml/kg + O₂ + salbutamol
+El antihistamínico y el corticoide van después. No reemplazan a la adrenalina. ~ Antihistamínico y corticoide: secundarios
+== IgE o no IgE | ["scale",[["bad","Mediada por IgE","minutos: urticaria, vómito, anafilaxia"],["warn","No mediada","horas: vómitos, diarrea, sangre en heces"]]]
+En minutos y con ronchas: I g E. Ahí sirve el prick. ~ Inmediata: prick o IgE específica
+A las horas y digestiva: no I g E. Se prueba sacando el alimento y volviéndolo a dar. ~ Tardía: exclusión y provocación
+Si toma pecho, la mamá deja la leche de vaca, no el pecho. ~ APLV con pecho: dieta materna sin lácteos
 
 # 🏜️ | Deshidratación
 == El grado | ["bars",[["Leve",5,"<5 % lactante, <3 % niño"],["Moderada",10,"5–10 %, 3–6 %"],["Grave",14,">10 %, >6 %"]]]
@@ -129,6 +202,13 @@ Después de los dos años la fontanela ya no sirve: está cerrada. ~ 3 años: fo
 Bolo de veinte por kilo, en veinte minutos. ~ 20 ml/kg de cristaloide isotónico
 La hipernatrémica es la más peligrosa. Líquido isotónico y despacio. ~ Hipernatrémica: líquidos isotónicos ~ FCM-UNA 2021
 Si el sodio baja muy rápido, se hincha el cerebro. ~ Descenso rápido: edema cerebral
+== Caso | ["caso",["🏜️","Lactante de 8 meses, 8 kilos. Letárgico, ojos muy hundidos, llanto sin lágrimas, relleno de 5 segundos, pulso débil.","¿Cuánto perdió y qué le das?"]]
+Más de diez por ciento: grave. Le faltan unos ochocientos mililitros. ~ >10 %: ≈800 ml
+Ciento sesenta de salino en veinte minutos, y se repite mirando el pulso y el relleno. ~ 20 ml/kg = 160 ml, repetir
+Si no conseguís vena en minutos, intraósea. ~ Sin vena: intraósea
+== El sodio cambia el cuadro | ["scale",[["warn","Hiponatrémica","se ve peor de lo que es: shock antes"],["bad","Hipernatrémica","se ve mejor de lo que es: piel pastosa, irritable"],["ok","Isonatrémica","la más común"]]]
+Con el sodio alto, el agua sale de la célula y mantiene la presión. Engaña. ~ Hipernatrémica: subestima la gravedad
+Con el sodio bajo, el agua entra a la célula y el volumen se cae antes. ~ Hiponatrémica: shock precoz
 
 # 🧂 | Sodio
 == Alto y bajo | ["scale",[["bad","Más de 145","irritable, letárgico; hemorragia cerebral"],["bad","Menos de 135","náuseas, convulsión, herniación"]]]
@@ -142,6 +222,14 @@ Guarda agua sin necesidad. La sangre queda diluida y la orina concentrada. ~ Sue
 No puede haber diuréticos, ni falla renal, tiroidea o suprarrenal. ~ Excluir renal, tiroides, suprarrenal, diuréticos
 Y un consejo: antes de los seis meses, el bebé no toma agua. ~ <6 meses: no dar agua
 Hay un error en el cursillo: donde dice hipernatremia hipervolémica, es hiponatremia. ~ 📝 Nota: dice «hipernatremia hipervolémica»; es hiponatremia
+== Caso | ["caso",["⚡","Lactante de 4 meses. Le dan té y agua porque hace calor. Convulsiona. Sodio 116.","¿Qué hacés?"]]
+Convulsión por sodio bajo. El anticonvulsivante solo no alcanza. ~ Responde mal a anticonvulsivantes
+Salino al tres por ciento, tres a cinco mililitros por kilo. ~ Salino 3 %: 3–5 ml/kg
+Subirlo cinco puntos ya corta la convulsión. Después, despacio. ~ Basta subir ≈5 mEq/l
+Menos de diez a doce por día, para no dañar la protuberancia. ~ Máximo 10–12 mEq/l en 24 h
+== SIADH o cerebro perdedor | ["scale",[["warn","SIADH","volumen normal, orina poco: restringir"],["bad","Perdedor de sal","seco, orina mucho: dar salino"]]]
+Los dos vienen de una meningitis o un golpe en la cabeza, y los dos orinan sodio. ~ Ambos: Na urinario alto
+La diferencia es el volumen. Si está seco, no le restrinjas agua. ~ Seco: pérdida cerebral de sal
 
 # ⚡ | Potasio
 == Alto | ["ecg","hik"]
@@ -153,6 +241,15 @@ Sacarlo del cuerpo: diuréticos de asa o diálisis. ~ Eliminar: furosemida, diá
 Desnutrido con diarrea, flojito, panza distendida y no orina: potasio bajo. ~ Hipotonía, íleo, globo vesical ~ Conarem 2018
 Onda T plana y onda U. ~ T plana + onda U
 Intravenoso, cero coma cinco a uno por kilo, en una hora. ~ KCl IV: 0,5–1 mEq/kg en 1 h ~ Conarem 2019
+== Caso | ["caso",["💓","Niño con insuficiencia renal. Potasio 7,8, QRS ancho.","¿Orden de las medidas?"]]
+Primero el corazón: gluconato de calcio lento. ~ 1.º gluconato de calcio
+Después, meterlo a la célula: insulina con glucosa y salbutamol nebulizado. ~ 2.º insulina + glucosa, salbutamol
+Y al final sacarlo: diálisis, porque el riñón no funciona. ~ 3.º diálisis
+Todo en minutos. No esperes a repetir el laboratorio si el electro está alterado. ~ ECG alterado: tratar ya
+== Potasio y ácido | ["steps",["Diarrea: bajo + acidosis","Vómito: bajo + alcalosis","Diuréticos: bajo + alcalosis","Bartter: bajo + alcalosis + presión normal","Cetoacidosis: parece alto, pero falta"]]
+En la cetoacidosis el número engaña: hay poco potasio, pero está afuera de la célula. ~ CAD: déficit real aunque el suero sea alto
+Cuando das insulina, se desploma. Hay que reponer. ~ Con insulina baja: reponer
+Y si no sube con nada, falta magnesio. ~ No sube: medir magnesio
 
 # ⚖️ | Ácido y base
 == Las cuatro | ["scale",[["bad","Acidosis metabólica","diarrea: la más común en niños"],["warn","Alcalosis metabólica","vómitos y diuréticos"],["bad","Acidosis respiratoria","bronquiolitis grave, opiáceos"],["warn","Alcalosis respiratoria","ansiedad, fiebre, hipoxia"]]]
@@ -161,4 +258,13 @@ Los diuréticos de asa y tiazídicos dan alcalosis metabólica. ~ Diuréticos: a
 == Pistas | ["cards",[["Cl⁻","en orina: separa las alcalosis"],["3–4 días","tarda el riñón"],["pH <7,2","el corazón se debilita"]]]
 El pulmón compensa rápido. El riñón tarda tres o cuatro días. ~ Compensación renal: 3–4 días
 En la alcalosis, pedí cloro en orina. Si está bajo, responde al volumen. ~ Cloro urinario bajo: responde a volumen
+== Leer los gases | ["steps",["pH: ¿ácido o alcalino?","CO₂: ¿va en contra o a favor?","Bicarbonato","Anión gap","¿Compensa como debe?"]]
+Miralo siempre en el mismo orden. El p H te dice quién ganó. ~ 1.º pH
+Si el dióxido de carbono explica el p H, es respiratorio. Si lo explica el bicarbonato, metabólico. ~ CO₂: respiratorio · HCO₃: metabólico
+En la acidosis metabólica, el dióxido de carbono esperado es bicarbonato por uno coma cinco, más ocho. ~ Winter: PaCO₂ = 1,5 × HCO₃ + 8 (±2)
+== Caso | ["caso",["🧪","Niño con diarrea. pH 7,22, HCO₃ 11, PaCO₂ 25, Na 138, Cl 116.","¿Qué trastorno es?"]]
+P H bajo con bicarbonato bajo: acidosis metabólica.
+Anión gap: ciento treinta y ocho menos ciento dieciséis, menos once. Once: normal. ~ Gap = 138 − 116 − 11 = 11
+Winter da veinticuatro y medio. Tiene veinticinco: compensa bien. ~ Esperado 24,5: compensación adecuada
+Gap normal con cloro alto: es la diarrea. Si fuera alto, pensá en lactato o cetonas. ~ Hiperclorémica: diarrea
 Con esto cerramos la semana diez. ¡Vas volando, doc!

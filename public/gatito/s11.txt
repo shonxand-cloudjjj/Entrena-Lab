@@ -32,6 +32,14 @@ Fármacos: I E C A, A R A dos y antiinflamatorios. ~ IECA, ARA-II y AINE ~ Conar
 El cursillo pone a los antiinflamatorios como bloqueadores del sistema renina. No lo son, pero igual bajan el líquido, y es la respuesta que tomaron. ~ 📝 Nota: los AINE no bloquean el SRA; reducen el líquido por otra vía
 Antes de las veintidós semanas, lo que preocupa es el pulmón. ~ <20–22 semanas: hipoplasia pulmonar
 La placenta insuficiente también lo baja, con el bebé que no crece. ~ Restricción del crecimiento ~ FCM-UNA 2022
+== Caso | ["caso",["🤰","32 semanas. Altura uterina de 38 centímetros, le cuesta respirar. ILA 34.","¿Qué estudiás?"]]
+Treinta y cuatro es polihidramnios moderado. ~ 30–34,9: moderado
+Glucosa, ecografía detallada buscando estómago y cuello, y anticuerpos. ~ Glucosa + eco detallada + Coombs indirecto
+Si no se ve el estómago del bebé, pensá en atresia de esófago. ~ Sin burbuja gástrica: atresia esofágica
+Si no puede respirar, se saca líquido con una aguja. ~ Síntomas graves: amniorreducción
+== Por qué el pulmón necesita líquido | ["steps",["El bebé respira líquido","Eso estira el pulmón","Sin líquido no crece","Nace con hipoplasia"]]
+Sin líquido el pulmón no se estira, y no crece. ~ Oligohidramnios temprano: hipoplasia pulmonar
+Además la cara se aplasta y los pies se tuercen: secuencia de Potter. ~ Potter: agenesia renal bilateral
 
 # 📈 | Bienestar fetal
 == Prueba sin esfuerzo | ["cards",[["2 o más","aceleraciones en 20 min"],["😴","No reactiva: puede dormir"],["90 min","sin reactividad: malo"]]]
@@ -48,6 +56,16 @@ Ocho puntos pero con poco líquido no es tranquilizador. ~ 8 con líquido bajo: 
 == Doppler | ["scale",[["warn","Arteria uterina","riesgo de insuficiencia placentaria"],["bad","Cerebral media","anemia fetal"],["bad","Conducto venoso","falla cardíaca"]]]
 La uterina, en la primera mitad, avisa el riesgo de insuficiencia placentaria. ~ Uterina: riesgo uteroplacentario ~ Conarem 2019 y 2020
 La cerebral media es para la anemia. ~ Cerebral media: anemia fetal
+== El orden en que se apaga | ["steps",["Primero: reactividad cardíaca","Después: respiración","Después: movimientos","Último: tono"]]
+Cuando falta oxígeno, el bebé apaga primero lo más nuevo. Lo último es el tono. ~ Hipoxia: se pierde primero la reactividad
+Por eso un bebé sin tono está muy mal. ~ Sin tono: hipoxia avanzada
+El líquido es otra cosa: habla de semanas, no de minutos. ~ Líquido: marcador crónico
+== Caso | ["caso",["📉","35 semanas con hipertensión. No reactiva, sin respiración, se mueve, buen tono, bolsillo de 1,5 cm.","¿Puntaje y conducta?"]]
+Movimiento dos, tono dos, y lo demás cero: cuatro. ~ Movimiento 2 + tono 2 = 4
+Tiene más de treinta y dos semanas: se termina el embarazo. ~ 4/10 y ≥32 semanas: finalizar
+== Doppler umbilical | ["scale",[["ok","Diástole presente","placenta que alcanza"],["warn","Diástole ausente","placenta muy enferma"],["bad","Diástole invertida","el bebé está por morir"]]]
+En la arteria umbilical miramos si hay flujo en la diástole. ~ Umbilical: resistencia placentaria
+Ausente es malo. Invertido es peor. ~ Ausente → invertido: gravedad creciente
 
 # 🧬 | Diagnóstico prenatal
 == Primer trimestre | ["time",[["11–14 semanas","translucidez nucal + hCG + PAPP-A"],["15–20 semanas","prueba cuádruple"],["Desde las 10","ADN fetal: el mejor tamizaje"]]]
@@ -62,6 +80,15 @@ Alta: algo abierto por donde se escapa. ~ Alta: tubo neural, pared abdominal
 Baja: síndrome de Down, y también obesidad materna. ~ Baja: obesidad ~ Conarem 2024
 == La edad | ["cards",[["📏","Corona-rabadilla"],["5–7 días","de margen antes de 14 semanas"],["7–10 días","hasta las 22"]]]
 Para fechar, la longitud corona rabadilla es lo mejor. ~ Corona-rabadilla: la más exacta
+== Caso | ["caso",["🧬","Mujer de 38 años, 12 semanas. Nuca de 3,8 mm, hCG alta, PAPP-A baja.","¿Ya es Down?"]]
+No. Esto es tamizaje: dice que el riesgo es alto, no que lo tenga. ~ Tamizaje ≠ diagnóstico
+Para confirmar: vellosidades coriales, entre las diez y trece semanas. ~ Biopsia de vellosidades: 10–13 semanas
+O amniocentesis, desde las quince. ~ Amniocentesis: ≥15 semanas
+Antes de las diez, las vellosidades pueden dañar los miembros. ~ Vellosidades <10 semanas: defectos de miembros
+== El patrón | ["scale",[["warn","Trisomía 21","AFP ↓, hCG ↑, estriol ↓, inhibina ↑"],["bad","Trisomía 18","todo ↓"],["bad","Tubo neural","AFP ↑"]]]
+Truco: en el Down suben las que empiezan con hache e i: h C G e inhibina. ~ Down: suben hCG e inhibina
+En la dieciocho baja todo. ~ Edwards: todo bajo
+El hipertelorismo, en el examen, fue trisomía dieciocho. ~ Hipertelorismo: trisomía 18 ~ Conarem 2026
 
 # 🩸 | Aborto: los tipos
 == La definición | ["cards",[["<20","semanas"],["<500 g","de peso"],["80 %","antes de las 12 semanas"]]]
@@ -76,6 +103,13 @@ Retenido o diferido: no hay vida, y el cuerpo no se enteró. ~ Retenido: cuello 
 Embrión de siete milímetros o más sin latido, o saco de veinticinco sin embrión. ~ ≥7 mm sin latido o saco ≥25 mm vacío
 En el examen de dos mil veintidós, la opción más cercana era diez milímetros. ~ En el examen marcaron 10 mm ~ Conarem 2022
 Si hay dudas, dos ecografías con siete días de diferencia. ~ Sin latido en 2 ecos, 7 días ~ FCM-UNA 2026
+== Caso | ["caso",["🩸","9 semanas. Sangrado y cólicos. Cuello abierto dos centímetros, con tejido. FC 84, presión 110/70.","¿Qué tipo es?"]]
+Cuello abierto y tejido saliendo: incompleto. ~ Cuello abierto + tejido: incompleto
+Está estable: puede elegir esperar, misoprostol o aspiración. ~ Estable: expectante, misoprostol o AMEU
+Si el cuello estuviera abierto y nada salió todavía, sería inevitable. ~ Abierto sin expulsión: inevitable
+== Todas las veces | ["steps",["¿Está estable?","¿Cuello abierto o cerrado?","Ecografía: ¿hay latido, restos?","Grupo sanguíneo: anti-D","Descartar ectópico"]]
+Sangrado en el primer trimestre es ectópico hasta que veas el embarazo en el útero. ~ Primero descartar ectópico
+Y si es Rh negativo, anti D. ~ Rh negativo: anti-D
 
 # 🏥 | Aborto: qué se hace
 == Vaciar | ["scale",[["ok","Menos de 13 semanas","aspiración manual, AMEU"],["warn","13 a 22 semanas","legrado, después de la expulsión"]]]
@@ -90,6 +124,17 @@ Siempre buscá síndrome antifosfolípido. ~ Buscar antifosfolípido
 == Cuello que se abre solo | ["cards",[["🤫","Dilatación sin dolor"],["2.º","trimestre"],["🪡","Cerclaje: 12–14 semanas"],["37","semanas: se retira"]]]
 Se dilata sin dolor en el segundo trimestre: insuficiencia cervical. ~ Dilatación indolora, 2.º trimestre
 Cerclaje entre las doce y catorce, y se retira a las treinta y siete. ~ Cerclaje 12–14; retirar a las 37
+== Caso | ["caso",["🌡️","Aborto hace 4 días en un lugar inseguro. Fiebre de 39, útero doloroso, flujo con mal olor, presión 85/50.","¿Primero antibiótico o primero evacuar?"]]
+Las dos cosas, sin demora: es un shock séptico. ~ Aborto séptico + choque
+Cultivos, líquidos, clindamicina con gentamicina y ampicilina, y evacuar en cuanto esté cubierta. ~ Clindamicina + gentamicina ± ampicilina
+Si el útero está perforado, o tiene gas, histerectomía. ~ Perforación o Clostridium: histerectomía
+== Antifosfolípido | ["steps",["3 pérdidas tempranas o 1 después de las 10 semanas","Anticuerpos dos veces, 12 semanas aparte","Aspirina + heparina en el embarazo"]]
+Un solo análisis positivo no alcanza. Se repite a las doce semanas. ~ Confirmar a las 12 semanas
+En el embarazo, aspirina en dosis baja más heparina. ~ AAS + heparina
+Nunca warfarina en el embarazo. ~ Warfarina: teratogénica
+== Cuidados después | ["cards",[["🩸","Anti-D"],["💊","Anticoncepción desde el mismo día"],["🫂","Contención"],["⚠️","Volver si hay fiebre o sangrado"]]]
+Puede volver a embarazarse en dos semanas. Hablá de anticoncepción antes del alta. ~ Ovula a las 2 semanas
+Y escuchala. Muchas lo viven como un duelo. ~ Ofrecer apoyo emocional
 
 # 📍 | Embarazo ectópico
 == Dónde | ["ecto",{}]
@@ -107,6 +152,17 @@ La beta se controla los días cuatro y siete. Tiene que bajar más de quince por
 La salpingostomía es para conservar la fertilidad. ~ Salpingostomía: desea fertilidad ~ Conarem Sub 2023
 == Los raros | ["scale",[["bad","Intersticial","rompe tarde: 8–16 semanas, sangra mucho"],["warn","Ovárico","criterios de Spiegelberg"],["warn","Cervical","metotrexato"],["warn","Cicatriz de cesárea","cada vez más común"]]]
 Ovárico: criterios de Spiegelberg. ~ Ovárico: Spiegelberg ~ Conarem 2026
+== Caso | ["caso",["💥","7 semanas de atraso. Dolor de golpe, se desmaya. Presión 80/40, abdomen duro, prueba positiva.","¿Pedís beta cuantitativa?"]]
+No. Está inestable: es un ectópico roto hasta demostrar lo contrario. ~ Inestable: quirófano, sin esperar β
+Dos vías, sangre y laparotomía. Si hay ecografía al lado, líquido libre lo confirma. ~ Vías + sangre + laparotomía
+Se saca la trompa: salpingectomía. ~ Rota: salpingectomía
+== La zona discriminatoria | ["steps",["β-hCG >1.500–3.500","Transvaginal: se tiene que ver el saco","Útero vacío: sospechar ectópico","Menos de eso: repetir en 48 h"]]
+Con la beta alta, el saco tiene que verse. Si no está, buscalo afuera. ~ Zona discriminatoria: 1.500–3.500 mUI/ml
+Si la beta es baja, no te apures: repetí en cuarenta y ocho horas. ~ β baja: repetir a las 48 h
+== Quién no recibe metotrexato | ["cards",[["💥","Rota o inestable"],["💓","Con latido"],["🫀","Hígado o riñón enfermo"],["🤱","Da el pecho"],["🩸","Plaquetas o blancos bajos"]]]
+Antes: hemograma, hígado y riñón. ~ Previo: hemograma, función hepática y renal
+Y durante: nada de ácido fólico, alcohol ni antiinflamatorios. ~ Evitar folato, alcohol, AINE y sexo
+El dolor leve a los pocos días es esperable. Un dolor fuerte, hay que descartar rotura. ~ Dolor intenso: descartar rotura
 
 # 🍇 | Mola
 == Completa o parcial | ["scale",[["bad","Completa","46,XX, todo paterno, sin embrión, hCG altísima"],["warn","Parcial","69,XXX o XXY, con algo de tejido fetal"]]]
@@ -120,6 +176,15 @@ Al microscopio, vellosidades hinchadas y trofoblasto que prolifera. ~ Micro: vel
 Se vacía con aspiración. La quimio preventiva no es de rutina. ~ Aspiración; sin quimio profiláctica
 La beta se sigue seriada. ~ Seguimiento: β-hCG seriada ~ Conarem 2026
 Ya negativa, una vez por mes, seis meses, y sin embarazarse. ~ Cada 30 días por 6 meses ~ Conarem 2024
+== Cómo se forma | ["scale",[["bad","Completa","óvulo vacío + espermatozoide que se duplica"],["warn","Parcial","óvulo normal + dos espermatozoides"]]]
+La completa es toda del papá, porque el óvulo vino vacío. ~ Completa: androgénesis
+La parcial tiene un juego de la mamá y dos del papá. ~ Parcial: 1 materno + 2 paternos
+La completa se hace maligna más seguido: quince a veinte por ciento. La parcial, menos de cinco. ~ Riesgo de NTG: completa 15–20 % · Parcial 1–5 %
+== Caso | ["caso",["🍇","Mujer de 17 años, 12 semanas. Vómitos, sangrado, útero de 18 semanas, presión 150/100, hCG 280.000.","¿Qué es y qué la complica?"]]
+Preeclampsia antes de las veinte semanas: pensá en mola. ~ Preeclampsia <20 semanas: mola
+La h C G se parece a la T S H: puede estar hipertiroidea. Mirá la tiroides antes de la anestesia. ~ hCG alta: hipertiroidismo
+Los ovarios pueden tener quistes tecaluteínicos. Se van solos. ~ Quistes tecaluteínicos: regresan
+Después de evacuar, anticoncepción segura. Si se embaraza, ya no podés leer la beta. ~ Anticoncepción durante el control
 
 # 🎗️ | Neoplasia trofoblástica
 == Cuándo sospechar | ["cards",[["🩸","Sangra después del parto o aborto"],["📈","β-hCG que no baja"],["🫁","Pulmón: la metástasis más común"]]]
@@ -131,4 +196,11 @@ Los dos raros no responden a quimio: histerectomía. ~ Sitio placentario y epite
 == Tratamiento | ["scale",[["ok","Bajo riesgo","un solo fármaco: metotrexato"],["bad","Alto riesgo","poliquimioterapia: 90 % se cura"]]]
 Es de los cánceres que mejor se curan con quimio. ~ Curación cercana al 90 %
 Después, un año de controles y de anticoncepción. ~ 1 año de β-hCG y anticoncepción
+== Cuándo la beta avisa | ["cards",[["➡️","Meseta: 4 valores en 3 semanas"],["📈","Sube 10 % en 3 valores, 2 semanas"],["🔬","Histología de coriocarcinoma"],["6 meses","sigue positiva"]]]
+Se queda plana, sube, o no se va: es neoplasia. ~ Meseta o ascenso: neoplasia
+== Caso | ["caso",["🫁","Mujer de 28 años, parto normal hace 4 meses. Sangrado que no para, tos con sangre, nódulos en el pulmón.","¿Qué análisis te lo resuelve?"]]
+Mujer joven con nódulos en el pulmón: pedí una beta h C G. ~ Metástasis + edad fértil: pedir β-hCG
+Está altísima: coriocarcinoma. ~ Coriocarcinoma
+No biopsies la vagina ni el pulmón: sangran muchísimo. ~ No biopsiar: hemorragia
+Aun con metástasis, se cura con quimio. ~ Alto riesgo: poliquimioterapia, ≈90 %
 Con esto cerramos la semana once. ¡Muy bien, doc!

@@ -34,6 +34,13 @@ El extravelloso ensancha las arterias espirales en dos oleadas: antes de la sema
 == La decidua | ["cards",[["Basal","debajo del embrión: va a la placenta"],["Capsular","lo cubre"],["Parietal","el resto del útero"]]]
 La decidua es el endometrio transformado. Basal abajo, capsular encima, parietal el resto. ~ Basal, capsular y parietal
 La zona basal queda después del parto y regenera el endometrio. ~ Zona basal: regenera el endometrio
+== Por qué importa | ["steps",["El trofoblasto invade","Ensancha las arterias espirales","Llega mucha sangre sin presión","Si falla: preeclampsia y bebé chico"]]
+Esa invasión convierte arterias finitas en caños anchos. ~ Remodela las arterias espirales
+Si queda a medias, el embarazo sigue, pero con poca sangre. Ahí nace la preeclampsia. ~ Invasión incompleta: preeclampsia, restricción
+Y si invade de más, porque falta la decidua, es el acretismo. ~ Falta decidua: placenta acreta
+== Pregunta de examen | ["caso",["🥚","¿Qué estructura se implanta, en qué día y en qué lugar?","Tres datos en una frase"]]
+Blastocisto, día seis o siete, en la pared posterior y superior del útero. ~ Blastocisto · día 6–7 · posterosuperior
+Si se implanta muy abajo, es placenta previa. Si se queda en la trompa, ectópico. ~ Abajo: previa · Trompa: ectópico
 
 # 🧪 | Hormonas de la placenta
 == hCG | ["bars",[["4 semanas",12,"sube"],["9 semanas",100,"pico"],["16 semanas",18,"baja"],["Término",20,"estable"]]]
@@ -48,6 +55,14 @@ Si sube lento, pensá en ectópico o en un aborto. ~ Baja: ectópico, embarazo f
 Hasta la semana siete manda el cuerpo lúteo. Después, la placenta. ~ Cambio luteoplacentario: semana 7–8
 La progesterona sale del colesterol de la madre. ~ Progesterona: del colesterol materno
 La inhibina B es la que frena la F S H en la fase folicular. ~ Inhibina B: frena la FSH ~ Conarem 2021
+== Caso | ["caso",["🧪","Mujer con 5 semanas de atraso. Beta hCG hoy 1.200. A los dos días, 1.350.","¿Va bien?"]]
+En dos días tendría que haber subido mucho más. Casi se duplica.
+Subió muy poco: puede ser ectópico o un embarazo que no evoluciona. ~ Sube poco: ectópico o no evolutivo
+La beta sola no te dice cuál de los dos. Necesitás la ecografía. ~ Definir con ecografía transvaginal
+== Quién trabaja y cuándo | ["time",[["Hasta la semana 7","cuerpo lúteo"],["Semana 7–10","se reparten"],["Después","la placenta sola"]]]
+Si sacás el ovario con el cuerpo lúteo antes de la semana siete, se pierde el embarazo. ~ Ooforectomía <7 semanas: aborto
+Después de la diez, la placenta ya se arregla sola. ~ >10 semanas: placenta autónoma
+Para los estrógenos, la placenta necesita precursores de la suprarrenal del bebé. ~ Estrógenos: precursor suprarrenal fetal
 
 # 🩸 | Placenta y membranas
 == Cómo es | ["cards",[["470 g","peso al término"],["22 cm","diámetro"],["⅙","del peso del bebé"]]]
@@ -60,6 +75,12 @@ También mueve agua y solutos. ~ Homeostasis del líquido amniótico ~ Conarem 2
 Un hematoma grande detrás de la placenta es un desprendimiento. ~ Retroplacentario grande: desprendimiento
 El corioangioma es benigno, pero si pasa los cuatro centímetros roba sangre. ~ Corioangioma >4 cm: insuficiencia cardíaca
 El cáncer que más hace metástasis en la placenta es el melanoma. ~ Metástasis: melanoma
+== Formas raras | ["scale",[["warn","Bilobulada","dos partes iguales"],["bad","Succenturiada","un lóbulo aparte: se puede quedar adentro"],["warn","Membranácea","cubre todo: hemorragia"],["warn","Circunvalada","sangrado, parto prematuro"]]]
+La que hay que recordar es la del lóbulo suelto. ~ Succenturiada: retención y hemorragia
+Por eso después del parto siempre se revisa si la placenta salió completa. ~ Revisar la placenta tras el parto
+== Por qué el amnios | ["layers",["Epitelio amniótico","Capa compacta: colágeno I y III. La fuerza","Corion","Decidua"]]
+La resistencia no la da el corion, que es más grueso. La da el colágeno del amnios. ~ Colágeno intersticial del amnios ~ Conarem 2023
+Si ese colágeno se degrada antes de tiempo, se rompe la bolsa. ~ Degradación: rotura prematura
 
 # 🪢 | Cordón umbilical
 == Los vasos | ["cord",{}]
@@ -75,6 +96,13 @@ Se busca en la eco del segundo trimestre, y se programa cesárea. ~ Eco del 2.º
 == Nudos y circulares | ["scale",[["bad","Nudo verdadero","riesgo de muerte 4 a 10 veces mayor"],["ok","Nudo falso","sin importancia"],["ok","Circular de cuello","común: puede ir a parto vaginal"]]]
 La circular de cuello es común, y no obliga a cesárea. ~ Circular: parto vaginal posible
 El nudo verdadero sí es peligroso. ~ Nudo verdadero: riesgo 4–10 veces
+== Caso | ["caso",["🩸","Se rompe la bolsa, sale líquido con sangre, y enseguida el latido fetal cae a 70. La mamá está perfecta.","¿Quién sangra?"]]
+La mamá está bien y el bebé no: la sangre es del bebé.
+Vasa previa. Cesárea en minutos. ~ Rotura + sangrado + bradicardia fetal: vasa previa
+En el desprendimiento, en cambio, duele y el útero está duro. En la previa sangra la madre, sin dolor. ~ Previa: sangra la madre, sin dolor
+== Muy corto o muy largo | ["scale",[["warn","Corto","bebé que se mueve poco"],["warn","Largo","nudos, circulares, prolapso"],["bad","Una arteria","riñón, corazón, crecimiento"]]]
+Al contar los vasos en la ecografía, si falta una arteria buscás riñón y corazón. ~ Arteria única: riñón y corazón
+La gelatina de Wharton protege los vasos para que no se aplasten. ~ Gelatina de Wharton: protege
 
 # 🌱 | El embrión
 == El período crítico | ["time",[["Semanas 1–2","cigoto y blastocisto"],["Semanas 3–8","embrión: órganos"],["Desde la 9","feto: crece y madura"]]]
@@ -85,6 +113,12 @@ El embrión crece un milímetro por día. ~ 1 mm por día ~ FCM-UNA 2026
 El corazón empieza a dividirse a mediados de la cuarta semana. ~ Corazón: mitad de la 4.ª semana ~ Conarem 2019
 El tubo neural se cierra a los cuarenta días de la última regla. Muchas todavía no saben que están embarazadas. ~ Tubo neural: cierra al día 40
 Por eso el ácido fólico va antes de embarazarse. ~ Ácido fólico: antes de concebir
+== Qué daña y cuándo | ["time",[["Semanas 1–2","todo o nada"],["Semanas 3–8","malformaciones mayores"],["Desde la 9","crecimiento y función"]]]
+En las dos primeras semanas es todo o nada: o se pierde o sigue normal. ~ 1–2 semanas: todo o nada
+De la tres a la ocho se forman los órganos: es lo más peligroso para un fármaco. ~ 3–8 semanas: teratogenia
+Después el cerebro y los dientes siguen siendo sensibles. ~ Fetal: cerebro, crecimiento
+== Las tres capas | ["layers",["Ectodermo: piel y sistema nervioso","Mesodermo: corazón, hueso, riñón, sangre","Endodermo: digestivo y pulmón"]]
+Afuera, piel y nervios. En el medio, lo que se mueve y la sangre. Adentro, tubo digestivo y pulmón. ~ Ecto: piel y SNC · Meso: corazón y riñón · Endo: digestivo y pulmón
 
 # 👶 | El feto
 == Mes a mes | ["time",[["12 semanas","orina, se mueve, sexo visible"],["20","mitad del embarazo"],["22–25","oye"],["26","abre los ojos"],["28","90 % sobrevive sin secuelas"]]]
@@ -100,6 +134,14 @@ Está hecho sobre todo de lecitina. ~ Surfactante: lecitina
 == Defensas y digestivo | ["cards",[["IgG","de la madre: últimas 4 semanas"],["IgM","propia: si está alta, infección"],["IgA","del calostro"],["🌊","No traga: polihidramnios"]]]
 La I g G viene de la madre. La I g M no cruza: si está alta, la hizo el bebé porque se infectó. ~ IgM alta: infección congénita
 Si no puede tragar, se junta líquido. ~ Falla de deglución: polihidramnios
+== La circulación al revés | ["steps",["Placenta: vena umbilical con oxígeno","Conducto venoso: esquiva el hígado","Foramen oval: pasa a la izquierda","Ductus: esquiva el pulmón","Arterias umbilicales: vuelve"]]
+El bebé no usa los pulmones, así que la sangre los esquiva. ~ Tres atajos: venoso, oval, ductus
+Al nacer entra aire, baja la resistencia del pulmón y se cierran los atajos. ~ Al nacer: se cierran foramen y ductus
+Si no baja, queda la hipertensión pulmonar persistente. ~ No baja: hipertensión pulmonar persistente
+== Caso | ["caso",["🫁","Amenaza de parto a las 28 semanas.","¿Qué le das al pulmón del bebé?"]]
+A esa edad casi no hay surfactante.
+Corticoide a la mamá: betametasona, para que los neumocitos dos lo fabriquen antes. ~ Betametasona: acelera neumocitos II
+Necesita unas veinticuatro horas para el mejor efecto. ~ Efecto máximo: tras 24 h
 
 # 📋 | Antes del embarazo
 == Enfermedades | ["scale",[["bad","Diabetes","HbA1c <7 %; suspender IECA"],["bad","Epilepsia","evitar valproato; 4 mg de ácido fólico"],["warn","Fenilcetonuria","normalizar 3 meses antes"]]]
@@ -114,6 +156,12 @@ Las de virus vivos, no. Hay que esperar un mes antes de embarazarse. ~ Virus viv
 Si se la dieron sin saber, no es motivo para interrumpir. ~ Vacunación inadvertida: no interrumpir
 == Edad | ["scale",[["warn","Adolescente","anemia, preeclampsia, parto prematuro"],["bad","35 o más","más mortalidad materna"]]]
 Los dos extremos tienen riesgo. ~ Adolescentes: anemia y preeclampsia · ≥35: más mortalidad
+== Caso | ["caso",["💊","Mujer de 27 años con diabetes tipo 2, HbA1c 9,5 % y enalapril. Quiere embarazarse ya.","¿Qué le decís?"]]
+Que espere un poco. Con esa glicosilada el riesgo de malformación es alto. ~ HbA1c alta: malformaciones
+Bajar a menos de siete, cambiar el enalapril y empezar ácido fólico. ~ HbA1c <7 %, cambiar IECA, ácido fólico
+Y revisar ojos y riñón antes. ~ Fondo de ojo y función renal
+== Repasá la lista | ["steps",["Enfermedades controladas","Fármacos: IECA, valproato, isotretinoína, warfarina","Vacunas: rubéola, varicela, hepatitis B","Ácido fólico","Tabaco, alcohol y peso"]]
+La mitad de los embarazos no son planeados. Por eso se pregunta siempre. ~ Preguntar en toda mujer en edad fértil
 
 # 🤰 | Diagnóstico del embarazo
 == Las señales | ["cards",[["🩸","Amenorrea: 10 días de atraso"],["🧪","hCG: 8–9 días tras ovular"],["🤰","Movimientos: 16–20 semanas"]]]
@@ -128,6 +176,13 @@ Lo más confiable es la ecografía del primer trimestre. ~ Más exacta: eco del 
 Trimestres: hasta las catorce, hasta las veintiocho, y hasta las cuarenta y dos. ~ Trimestres: 14, 28 y 42 semanas
 == Las palabras | ["cards",[["Nuligesta","nunca embarazada"],["Nulípara","nunca pasó las 20 semanas"],["Primípara","un parto de 20 semanas o más"],["Grávida","está o estuvo"]]]
 Nulípara no es que nunca se embarazó. Es que ninguno pasó las veinte semanas. ~ Nulípara: ningún embarazo >20 semanas
+== Caso | ["caso",["📅","Última regla: 10 de marzo.","¿Fecha probable de parto?"]]
+Diez más siete, diecisiete. Marzo menos tres meses, diciembre.
+Diecisiete de diciembre. ~ FUM 10/3 → FPP 17/12
+Si la ecografía temprana da más de siete días de diferencia, se cambia por la de la ecografía. ~ Diferencia >7 días en 1.er trimestre: usar eco
+== Presunción, probable, certeza | ["scale",[["warn","Presunción","náuseas, atraso, mamas"],["warn","Probable","prueba positiva, útero grande"],["ok","Certeza","latido, ecografía, movimientos palpados"]]]
+La prueba positiva no es certeza: una mola también la da. ~ hCG +: probable, no certeza
+Certeza es ver u oír al bebé. ~ Certeza: latido o ecografía
 
 # 🩺 | El control prenatal
 == Cada cuánto | ["time",[["Hasta la 28","cada 4 semanas"],["28 a 36","cada 2 semanas"],["Desde la 36","cada semana"]]]
@@ -145,6 +200,13 @@ La D es liposoluble. ~ Vitamina D: liposoluble ~ Conarem 2020
 == Vacunas | ["cards",[["Tdap","27 a 36 semanas, en cada embarazo"],["Influenza","cualquier trimestre"],["Rubéola","después del parto"]]]
 Tdap en cada embarazo, para pasarle anticuerpos al bebé. ~ Tdap: 27–36 semanas ~ FCM-UNA 2022
 Influenza en cualquier trimestre. ~ Influenza: cualquier trimestre ~ FCM-UNA 2022
+== Caso | ["caso",["🩺","Primera consulta, 10 semanas. Se siente bien. Urocultivo con 100.000 colonias, sin síntomas.","¿Tratás?"]]
+Sí. En la embarazada siempre. ~ Bacteriuria asintomática: tratar
+Si no, uno de cada cuatro termina en pielonefritis. ~ Sin tratar: 25 % pielonefritis
+Y se repite el cultivo para confirmar que curó. ~ Urocultivo de control
+== En cada control | ["cards",[["⚖️","Peso"],["🩸","Presión"],["📏","Altura uterina"],["💓","Latidos"],["🤸","Movimientos"],["🦶","Edema, proteínas"]]]
+La presión en cada visita, porque la preeclampsia no avisa. ~ Presión en cada control
+Entre las veinte y treinta y cuatro semanas, la altura en centímetros coincide con las semanas. ~ Altura uterina en cm ≈ semanas (20–34)
 
 # 🚶‍♀️ | Preguntas de todos los días
 == Ejercicio | ["scale",[["ok","150 minutos por semana","intensidad moderada"],["bad","Contraindicado","cardiopatía importante, placenta previa, preeclampsia, bolsa rota"]]]
@@ -158,4 +220,11 @@ El tabaco duplica la placenta previa, el desprendimiento y la rotura de membrana
 Del alcohol, nada. ~ Alcohol: cero
 Y al dentista sí se va: la periodontitis se asocia a parto prematuro. ~ Dentista: permitido, incluso con radiografías
 Si come tierra o hielo, es pica: buscá falta de hierro. ~ Pica: buscar ferropenia
+== Caso | ["caso",["🤢","Embarazada de 9 semanas que vomita todo. Bajó 5 kilos, está seca y tiene cetonas en orina.","¿Es normal?"]]
+No. Es hiperémesis: baja de peso, deshidratación y cetosis. ~ Hiperémesis: pérdida >5 %, cetosis
+Internar, suero y tiamina antes de la glucosa, para proteger el cerebro. ~ Tiamina antes de la glucosa: evita Wernicke
+Y una ecografía: puede ser mola o gemelos. ~ Descartar mola y gemelar
+== Preguntas típicas | ["scale",[["ok","Sí","trabajar, viajar, relaciones, dentista, tinte"],["warn","Con cuidado","café hasta 200 mg, pescado grande"],["bad","No","alcohol, tabaco, alcohol «solo un poco»"]]]
+El avión se permite hasta las treinta y seis semanas, moviendo las piernas. ~ Viajes: hasta las 36 semanas
+El cinturón de seguridad va por debajo de la panza, no por encima. ~ Cinturón: por debajo del abdomen
 Con esto cerramos la semana siete. ¡Excelente, doc!

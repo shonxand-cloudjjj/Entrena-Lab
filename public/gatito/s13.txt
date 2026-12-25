@@ -29,6 +29,15 @@ Con volumen normal, la causa más común es el S I A D H. ~ Euvolémica: SIADH ~
 El S I A D H viene del pulmón, del cerebro, de un tumor de células pequeñas o de antidepresivos. ~ Pulmón, SNC, microcítico, ISRS
 == Corregir | ["scale",[["bad","Aguda con síntomas","salino al 3 %"],["warn","Crónica","despacio: riesgo de desmielinización"],["warn","Sodio alto","en 48 h: riesgo de edema cerebral"]]]
 Si convulsiona, salino al tres por ciento. Si es crónica, despacio. ~ Aguda: salino 3 % · Crónica: lento
+== Caso | ["caso",["🧠","Mujer de 70 años con sertralina e hidroclorotiazida. Confusa hace una semana. Sodio 114, no convulsiona.","¿Rápido o despacio?"]]
+Lleva una semana, el cerebro ya se adaptó. Despacio. ~ >48 h: crónica, corregir lento
+No más de ocho a diez por día. ~ Máximo 8–10 mEq/l en 24 h
+Y se suspenden los dos: la tiazida y el antidepresivo bajan el sodio. ~ Suspender tiazida e ISRS
+Si convulsionara, cien mililitros de salino al tres por ciento, aunque fuera crónica. ~ Convulsión: 100 ml de salino 3 %
+== Tres preguntas | ["steps",["¿Osmolaridad baja? Si es alta: glucosa","¿Orina diluida? <100: toma demasiada agua","¿Sodio en orina? <20: seco · >30: SIADH o diuréticos"]]
+Con eso resolvés casi cualquier hiponatremia. ~ Osmolaridad → orina → Na urinario
+Con glucosa muy alta el sodio parece bajo: corregí uno coma seis por cada cien. ~ Glucosa: +1,6 a 2,4 por cada 100 mg/dl
+Y siempre pedí T S H y cortisol antes de decir S I A D H. ~ SIADH: descartar tiroides y suprarrenal
 
 # ⚡ | Potasio
 == Alto | ["ecg","hik"]
@@ -42,6 +51,17 @@ Lo más eficaz para sacarlo es la hemodiálisis. ~ Más eficaz: hemodiálisis
 Diarrea o diuréticos. T plana, S T bajo y onda U. ~ T plana, ST bajo, onda U
 Si no corrige, falta magnesio. ~ No responde: corregir magnesio
 Y aumenta la toxicidad de la digoxina. ~ Predispone a toxicidad por digoxina
+== Caso | ["caso",["💓","Hombre con diálisis que faltó dos sesiones. Débil. Potasio 7,9, QRS ancho, sin onda P.","¿Orden?"]]
+El electro manda. Gluconato de calcio, ahora. ~ 1.º calcio: actúa en minutos
+Se mira el monitor. Si el Q R S no se angosta en cinco minutos, se repite. ~ Repetir a los 5 min
+Insulina diez unidades con glucosa, y salbutamol. Duran unas horas. ~ Insulina + glucosa: 4–6 h
+Y a diálisis, porque el potasio sigue adentro. ~ Hemodiálisis: elimina
+== Por qué el calcio | ["steps",["El potasio alto deja la célula casi disparada","El calcio sube el umbral","Vuelve la distancia normal","No baja el potasio"]]
+El calcio no saca potasio. Solo le pone un casco al corazón. ~ Estabiliza la membrana
+Si el paciente toma digoxina, se pasa más lento. ~ Con digoxina: infusión lenta
+== Bajo, según la presión | ["scale",[["bad","Presión alta","hiperaldosteronismo: aldosterona/renina"],["warn","Presión normal + alcalosis","vómito, diuréticos, Bartter, Gitelman"],["warn","Acidosis","diarrea, tubular renal"]]]
+Joven con hipertensión y potasio bajo: hiperaldosteronismo primario. ~ HTA + hipopotasemia: aldosterona/renina
+Cloro en orina bajo, vómitos. Alto, diuréticos. ~ Cl urinario bajo: vómitos · Alto: diuréticos
 
 # 🦴 | Calcio
 == Alto y bajo | ["scale",[["bad","Alto","estreñimiento, poliuria, letargo; QT corto"],["bad","Bajo","hormigueo, espasmos; QT largo"]]]
@@ -53,6 +73,14 @@ Nunca pienses en Q T largo con calcio alto: es corto. ~ Hipercalcemia: QT corto 
 Chvostek es golpear la cara. Trousseau es inflar el manguito. ~ Chvostek y Trousseau
 La causa típica es haber operado la tiroides. ~ Con PTH baja: poscirugía de tiroides
 Con P T H alta: falta de vitamina D, pancreatitis o rabdomiólisis. ~ Con PTH alta: rabdomiólisis ~ Conarem 2024
+== Caso | ["caso",["🦴","Mujer de 66 años con cáncer de mama. Confusa, constipada, orina mucho. Calcio 15,2.","¿Qué le das primero?"]]
+Primero agua: está sequísima, porque el calcio la hace orinar. ~ 1.º salino IV abundante
+Calcitonina, que actúa en horas. Ácido zoledrónico, que actúa en días. ~ Calcitonina: horas · Zoledrónico: 2–4 días
+Diuréticos no de entrada, solo si se sobrecarga. ~ Furosemida: solo con sobrecarga
+== PTH: la pregunta clave | ["scale",[["warn","Calcio alto + PTH alta","hiperparatiroidismo primario"],["bad","Calcio alto + PTH baja","cáncer, vitamina D, sarcoidosis"],["warn","Calcio bajo + PTH alta","vitamina D, riñón, pancreatitis"],["warn","Calcio bajo + PTH baja","operación de tiroides, magnesio bajo"]]]
+Con el calcio alterado, pedí siempre P T H. ~ Pedir PTH siempre
+Si el calcio está alto, la P T H debería dormir. Si está despierta, ella es la culpable. ~ PTH no suprimida: paratiroides
+Y corregí por la albúmina: cero coma ocho por cada gramo que falta. ~ Ca corregido: +0,8 por cada g de albúmina <4
 
 # ⚖️ | Ácido y base
 == Metabólicas | ["scale",[["bad","Anión gap alto","lactato, cetonas, tóxicos, riñón"],["warn","Anión gap normal","diarrea, acidosis tubular"],["warn","Alcalosis","vómitos y diuréticos"]]]
@@ -62,6 +90,16 @@ Internado por insuficiencia cardíaca y con alcalosis: son los diuréticos. ~ Al
 == Respiratorias | ["scale",[["bad","Acidosis","respira poco: opiáceos, EPOC"],["warn","Alcalosis","respira mucho: ansiedad, salicilatos, sepsis"]]]
 En el paciente crítico, lo más frecuente es la alcalosis respiratoria. ~ Crítico: alcalosis respiratoria
 Fármaco clásico: los salicilatos. ~ Fármaco: salicilatos
+== Caso | ["caso",["🧪","Joven con vómitos. pH 7,18, HCO₃ 9, PaCO₂ 22, Na 132, Cl 92, glucosa 480.","¿Qué tiene?"]]
+Anión gap: ciento treinta y dos menos noventa y dos menos nueve. Treinta y uno. ~ Gap 31: alto
+Con esa glucosa, cetoacidosis diabética. ~ Cetoacidosis diabética
+Winter: veintiuno y medio. Tiene veintidós: compensa bien. ~ Esperado 21,5: compensación correcta
+Salino, insulina, y potasio en cuanto baje de cinco. ~ Salino → insulina → potasio
+Antes de la insulina, mirá el potasio. Si es menor a tres coma tres, primero reponé. ~ K <3,3: reponer antes de la insulina
+== Gap alto: los tóxicos | ["cards",[["🍷","Metanol: ceguera"],["🧊","Etilenglicol: cristales, riñón"],["💊","Salicilatos: mixto"],["🫙","Fomepizol o etanol"]]]
+Acidosis con gap alto y ceguera: metanol. ~ Metanol: visión borrosa
+Con cristales de oxalato y falla renal: etilenglicol. ~ Etilenglicol: oxalato, IRA
+Los salicilatos hacen dos cosas a la vez: alcalosis respiratoria y acidosis metabólica. ~ Salicilatos: alcalosis resp. + acidosis metab.
 
 # 🍽️ | Esófago
 == Disfagia | ["scale",[["warn","Sólidos y líquidos","motor: acalasia"],["bad","Solo sólidos, y progresa","tumor o estenosis"],["warn","Sólidos, a veces","anillo de Schatzki"]]]
@@ -78,6 +116,15 @@ Con displasia de alto grado, tratamiento endoscópico: ablación o resección de
 Tumor benigno: leiomioma. ~ Benigno más frecuente: leiomioma ~ Conarem 2022
 Anomalía congénita: atresia esofágica. ~ Congénita más común: atresia ~ FCM-UNA 2024 y Conarem Sub 2024
 Dolor al tragar con sida: Candida, herpes o C M V. ~ Odinofagia + CD4 <100: infecciosa
+== Caso | ["caso",["🍖","Hombre de 62 años, reflujo de años. Hace 3 meses no pasa la carne, ahora ni el puré. Bajó 9 kilos.","¿Primer estudio?"]]
+Progresiva, a sólidos, con pérdida de peso: cáncer hasta demostrar lo contrario. ~ Disfagia progresiva + baja de peso: endoscopia
+Endoscopia con biopsia. ~ Endoscopia con biopsia
+Con reflujo, adenocarcinoma del tercio inferior. Con tabaco y alcohol, epidermoide del medio. ~ Reflujo: adenocarcinoma distal · Tabaco: epidermoide
+Después, tomografía y ecoendoscopia para estadificar. ~ Estadificar: TC, PET, ecoendoscopia
+== Reflujo: cuándo mirar | ["scale",[["ok","Típico y joven","protector 8 semanas, sin endoscopia"],["bad","Alarma","disfagia, sangrado, anemia, baja de peso"],["warn","Varón >50, años de reflujo","buscar Barrett"]]]
+Pirosis típica: tratá directo. ~ Prueba con IBP
+Con alarma, endoscopia primero. ~ Alarma: endoscopia
+Mallory Weiss es un rasguño. Boerhaave es que se rompió todo: dolor y aire en el cuello. ~ Boerhaave: rotura completa, enfisema subcutáneo
 
 # 🔥 | Úlcera y Helicobacter
 == Duodenal o gástrica | ["scale",[["ok","Duodenal","duele en ayunas y de noche, calma al comer"],["bad","Gástrica","duele al comer; biopsia siempre"]]]
@@ -93,6 +140,16 @@ Usados mucho tiempo, más neumonía de la comunidad. ~ IBP prolongado: neumonía
 En el examen, el más potente fue dexlansoprazol. ~ Más potente: dexlansoprazol ~ Conarem 2021
 == Úlceras raras | ["scale",[["bad","Zollinger-Ellison","gastrinoma, MEN 1"],["warn","Gastritis A","autoinmune, cuerpo, anemia perniciosa"],["warn","Gastritis B","H. pylori, antro"]]]
 Muchas úlceras que no curan: gastrinoma. ~ Zollinger-Ellison: gastrinoma ~ Conarem Sub 2024
+== Caso | ["caso",["🩸","Hombre de 58 años con ibuprofeno diario. Vómito con sangre, presión 90/60, FC 115.","¿Qué va primero?"]]
+Primero, volumen y sangre. No la endoscopia. ~ 1.º estabilizar
+Protector en vena, y endoscopia en las primeras veinticuatro horas. ~ IBP IV + endoscopia <24 h
+Si sangra a chorro o se ve el vaso, se trata ahí: clip o calor con adrenalina. ~ Forrest Ia–IIa: tratamiento endoscópico
+Y biopsia para Helicobacter, porque si no lo tratás, vuelve. ~ Buscar y erradicar H. pylori
+== Erradicar | ["steps",["IBP + claritromicina + amoxicilina, 14 días","Con resistencia: cuádruple con bismuto","4 semanas después: aliento o heces","Suspender el IBP 2 semanas antes"]]
+Si no parás el protector dos semanas antes, la prueba sale falsamente negativa. ~ IBP: falso negativo
+La triple es con amoxicilina y claritromicina. Si es alérgico, metronidazol. ~ Alergia a penicilina: metronidazol
+== Complicaciones | ["scale",[["bad","Sangra","la más común"],["bad","Se perfora","dolor de golpe, abdomen en tabla, aire libre"],["warn","Se tapa","vómito de comida vieja, alcalosis"]]]
+Dolor de puñalada y abdomen en tabla: placa de pie. Aire bajo el diafragma, cirugía. ~ Neumoperitoneo: cirugía
 
 # 🌾 | Malabsorción
 == Celíaca del adulto | ["cards",[["🔬","Biopsia: necesaria"],["🧬","Sin DQ2 ni DQ8: descartada"],["🖐️","Dermatitis herpetiforme"],["🎗️","Riesgo: linfoma"]]]
@@ -102,6 +159,15 @@ Si no responde a la dieta, puede ser esprúe colágeno. ~ Complicación: esprúe
 == Las otras | ["scale",[["warn","Sobrecrecimiento bacteriano","B12 baja, folato alto"],["bad","Whipple","macrófagos PAS +, artralgias, SNC"],["warn","Intestino corto","cálculos de oxalato"]]]
 Bacterias de más: diarrea, esteatorrea y anemia macrocítica. ~ Sobrecrecimiento: anemia macrocítica ~ Conarem 2020
 Whipple: diarrea, dolor articular y macrófagos P A S positivos. ~ Whipple: PAS positivos
+== Dónde se absorbe | ["scale",[["ok","Duodeno","hierro, calcio, folato"],["ok","Yeyuno","azúcares, proteínas, grasas"],["ok","Íleon terminal","B12 y sales biliares"]]]
+Según qué falta, sabés dónde está el problema. ~ Déficit → localización
+Falta B doce: íleon terminal, estómago o bacterias. ~ B12: íleon, gástrica atrófica, bacterias
+Falta hierro: duodeno, o sea celíaca. ~ Hierro: duodeno, celíaca
+== Caso | ["caso",["🥖","Mujer de 34 años con anemia ferropénica que no mejora con hierro. Sin diarrea. Osteopenia y dos abortos.","¿Qué buscás?"]]
+Celíaca sin diarrea. En el adulto es de lo más común. ~ Adulto: a menudo sin diarrea
+Anti transglutaminasa, y biopsia del duodeno comiendo gluten. ~ Anti-tTG + biopsia sin dejar el gluten
+Si no fueran celíacas las serologías, HLA negativo la descarta. ~ HLA-DQ2/DQ8 negativo: excluye
+Si después de años bien vuelve a perder peso, pensá en linfoma. ~ Recae con dieta estricta: linfoma
 
 # 🌀 | Crohn, colitis ulcerosa e intestino irritable
 == Colitis ulcerosa | ["gut","cu"]
@@ -119,6 +185,15 @@ Diez años de colitis y displasia grave: colectomía. ~ Colectomía electiva ~ C
 == Intestino irritable | ["scale",[["ok","Irritable","mejora al defecar, sin alarma"],["bad","Alarma","sangre, baja de peso, de noche"]]]
 Lo más constante es el cambio en el hábito intestinal. ~ Más constante: alteración del hábito ~ Conarem 2021
 La calprotectina lo separa de la enfermedad inflamatoria. ~ Calprotectina normal
+== Caso | ["caso",["🌡️","Mujer de 26 años con colitis ulcerosa. 12 deposiciones con sangre, fiebre, FC 125, abdomen distendido. Placa: colon transverso de 8 cm.","¿Qué es?"]]
+Más de seis centímetros y toxicidad: megacolon tóxico. ~ Colon >6 cm + toxicidad
+Ayuno, corticoide en vena, antibiótico, y al cirujano desde ya. ~ Corticoide IV + antibiótico + cirujano
+Nada de opiáceos, antidiarreicos ni colonoscopia. ~ Prohibido: opiáceos, loperamida, colonoscopia
+Si en dos o tres días no mejora, colectomía. ~ Sin respuesta en 48–72 h: colectomía
+== El cigarrillo y otras diferencias | ["scale",[["warn","Colitis ulcerosa","fumar la protege; p-ANCA; se cura operando"],["warn","Crohn","fumar la empeora; ASCA; operar no cura"]]]
+La colitis se cura si sacás el colon. El Crohn vuelve en otra parte. ~ CU: colectomía cura · Crohn: recurre
+Por eso en el Crohn se corta lo mínimo. ~ Crohn: resección mínima
+Antes de un anti T N F: tuberculosis y hepatitis B. ~ Antes de anti-TNF: PPD/IGRA y HBsAg
 
 # 🦠 | Hepatitis virales
 == Quién es quién | ["scale",[["ok","A y E","por agua y alimentos; no se hacen crónicas"],["bad","B","sexo, sangre, parto; es ADN"],["bad","C","sangre; casi siempre crónica"],["warn","D","necesita a la B"]]]
@@ -133,6 +208,18 @@ Solo anti superficie: vacunado. ~ Vacuna: solo anti-HBs
 La B se trata con tenofovir. ~ Hepatitis B crónica: tenofovir ~ Conarem Sub 2025
 En la C, lo que mejor indica la gravedad es la biopsia. ~ Hepatitis C: histología ~ Conarem 2022
 El cursillo dice interferón con ribavirina para la C. Hoy se usan antivirales directos, que curan más del noventa y cinco por ciento. ~ 📝 Nota: hoy, antivirales de acción directa; interferón ya no es la base
+== Caso | ["caso",["🧪","HBsAg positivo, anti-HBc total positivo, IgM negativo, HBeAg negativo, anti-HBe positivo, ADN bajo, transaminasas normales.","¿Qué le decís?"]]
+I g M negativo: no es de ahora, es crónica. ~ IgM anti-HBc −: crónica
+Sin antígeno e y con poco A D N: infección crónica de baja actividad. ~ Portador con baja replicación
+No necesita tratamiento hoy, pero sí control cada seis meses y ecografía según el riesgo. ~ Control cada 6 meses
+Vacunar a la familia y a la pareja. ~ Vacunar convivientes
+== La ventana | ["cards",[["HBsAg −","ya se fue"],["Anti-HBs −","todavía no llegó"],["IgM anti-HBc +","lo único que avisa"]]]
+Hay unas semanas en que parece todo negativo. Solo la I g M del core lo delata. ~ Período de ventana: IgM anti-HBc
+Por eso siempre se pide junto. ~ Pedir HBsAg + IgM anti-HBc
+== Me pinché | ["steps",["Lavar con agua y jabón","¿La fuente tiene B, C o VIH?","B: vacuna ± inmunoglobulina en 24 h","VIH: profilaxis antes de 72 h","C: controlar, no hay profilaxis"]]
+Riesgo por pinchazo: B treinta por ciento, C tres, V I H cero coma tres. ~ B 30 % · C 3 % · VIH 0,3 %
+Si estás vacunado y con anticuerpos, la B no te preocupa. ~ Anti-HBs ≥10: protegido
+En la embarazada, la E es la más peligrosa. ~ Hepatitis E: grave en el embarazo
 
 # ☠️ | Tóxicos, autoinmune y Gilbert
 == Dos formas de dañar | ["scale",[["bad","Directa","depende de la dosis: paracetamol, tetracloruro"],["warn","Idiosincrásica","impredecible: amoxicilina-clavulánico"]]]
@@ -145,6 +232,18 @@ Es la primera causa de falla hepática aguda. Antídoto: acetilcisteína. ~ Ant�
 Autoinmune tipo uno: mujer con anticuerpos antinucleares. ~ Autoinmune tipo 1: mujeres ~ Conarem Sub 2024
 Gilbert: se pone amarillo en ayunas. El fenobarbital lo normaliza. ~ Gilbert: fenobarbital normaliza ~ Conarem 2018
 Budd Chiari es de los vasos. ~ Vascular: Budd-Chiari ~ Conarem 2023
+== Caso | ["caso",["💊","Chica de 19 años, tomó 40 comprimidos de paracetamol hace 6 horas. Está bien, solo náuseas.","¿La mandás a casa?"]]
+Nunca. El primer día parecen estar bien. El hígado se rompe al segundo o tercero. ~ Primeras 24 h: casi asintomática
+Medir el nivel a partir de las cuatro horas y mirar el nomograma. ~ Nivel ≥4 h: Rumack-Matthew
+Acetilcisteína ya. Antes de las ocho horas protege casi siempre. ~ N-acetilcisteína: ideal <8 h
+Y evaluación de salud mental antes del alta. ~ Evaluación psiquiátrica
+== Mirá el patrón | ["scale",[["bad","Hepatocelular","ALT muy alta: virus, paracetamol, isquemia"],["warn","Colestásico","FA y GGT altas: obstrucción, fármacos"],["ok","Solo bilirrubina indirecta","Gilbert o hemólisis"]]]
+Transaminasas en miles: virus, paracetamol o isquemia. ~ >1.000: virus, tóxico, isquemia
+Fosfatasa alta: ecografía, para ver si hay obstrucción. ~ FA alta: ecografía
+En el Gilbert todo lo demás es normal. No necesita tratamiento. ~ Gilbert: tranquilizar
+== Wilson y hierro | ["scale",[["warn","Wilson","joven, hígado + temblor, anillo, ceruloplasmina baja"],["warn","Hemocromatosis","varón, diabetes, piel bronce, ferritina alta"]]]
+Joven con hígado enfermo y movimientos raros: Wilson. ~ Wilson: Kayser-Fleischer, penicilamina
+Diabético bronceado con artritis: hemocromatosis. Se trata con sangrías. ~ Hemocromatosis: HFE, flebotomías
 
 # 🍺 | Alcohol y cirrosis
 == Alcohol | ["steps",["Hígado graso: >90 %","Hepatitis alcohólica","Cirrosis"]]
@@ -166,6 +265,20 @@ Lactulosa más rifaximina. ~ Lactulosa + rifaximina ~ Conarem 2025
 El antibiótico con menos efectos es la rifaximina. ~ Rifaximina ~ Conarem Sub 2024
 == Las biliares | ["scale",[["warn","Biliar primaria","mujer, prurito, antimitocondriales: ursodesoxicólico"],["warn","Esclerosante primaria","con colitis ulcerosa: trasplante"]]]
 Mujer con picazón y antimitocondriales: biliar primaria. ~ AMA 90 %: biliar primaria
+== Caso | ["caso",["🩸","Cirrótico que vomita sangre fresca. Presión 85/50, confuso, ascitis.","Ordená las medidas"]]
+Vía aérea primero: está confuso y vomita sangre. ~ 1.º proteger vía aérea
+Sangre, pero sin pasarse: hemoglobina entre siete y ocho. Si la subís mucho, sangra más. ~ Transfusión restrictiva: Hb 7–8
+Terlipresina u octreótido y ceftriaxona, antes de la endoscopia. ~ Vasoconstrictor + ceftriaxona → endoscopia
+Ligadura en menos de doce horas. Si falla, balón y T I P S. ~ Ligadura <12 h; falla: TIPS
+== Estudiar la ascitis | ["cards",[["≥1,1","gradiente: hipertensión portal"],["<1,1","cáncer, tuberculosis, páncreas"],["250","neutrófilos: PBE"],["ADA","tuberculosis"]]]
+Restá: albúmina de sangre menos la del líquido. Uno coma uno o más, es portal. ~ GASA ≥1,1: hipertensión portal
+Si sacás más de cinco litros, reponé albúmina: ocho gramos por litro. ~ >5 L: albúmina 6–8 g por litro
+Con peritonitis espontánea, también albúmina: protege el riñón. ~ PBE: cefotaxima + albúmina
+Tratamiento de la ascitis: menos sal, espironolactona y furosemida. ~ Espironolactona 100 : furosemida 40
+== Child, para acordarse | ["cards",[["🟡","Bilirrubina"],["🥚","Albúmina"],["🩸","INR"],["💧","Ascitis"],["🧠","Encefalopatía"]]]
+Cinco datos, de uno a tres puntos. ~ A: 5–6 · B: 7–9 · C: 10–15
+B es de siete a nueve. ~ Child B: 7–9 ~ Conarem Sub 2023
+Qué dispara la encefalopatía: sangrado, infección, constipación, sedantes o potasio bajo. ~ Buscar siempre el desencadenante
 
 # 🔥 | Pancreatitis
 == Aguda | ["scale",[["warn","Causas","1.º cálculos, 2.º alcohol"],["ok","Diagnóstico","dolor + lipasa ×3"],["bad","Grave","falla de órgano >48 h"]]]
@@ -176,4 +289,17 @@ Sin antibiótico preventivo. Nutrición por boca o sonda, temprano. ~ Enteral pr
 Dolor, grasa en las heces, baja de peso y diabetes. ~ Dolor, esteatorrea, diabetes
 La prueba más sensible y específica es la estimulación con secretina. ~ Estimulación con secretina ~ Conarem 2021
 Se tratan con enzimas pancreáticas. ~ Enzimas pancreáticas
+== Caso | ["caso",["🔥","Mujer de 45 años con cálculos. Dolor en cinturón, lipasa 2.400, fiebre de 39, bilirrubina 6, colédoco dilatado.","¿CPRE?"]]
+Sí. Pancreatitis con colangitis: hay que destapar en menos de veinticuatro horas. ~ Colangitis: CPRE <24 h
+Si no hay colangitis ni obstrucción, la C P R E no va de entrada. ~ Sin colangitis: no CPRE urgente
+Y la vesícula se saca en la misma internación, para que no se repita. ~ Leve biliar: colecistectomía en la misma internación
+== Los primeros dos días | ["steps",["Ringer lactato, según respuesta","Analgesia, opiáceos si hace falta","Comer apenas tolere","TC recién a las 72 h si no mejora"]]
+El líquido temprano es lo que más ayuda. Pero sin ahogarlo. ~ Hidratación temprana y moderada
+Que coma pronto protege el intestino. ~ Alimentación precoz
+La tomografía del primer día todavía no muestra la necrosis. ~ Necrosis: visible después de 72 h
+Buscá cálculos con ecografía, y mirá triglicéridos y calcio. ~ Eco + triglicéridos + calcio
+== Gravedad y colecciones | ["scale",[["warn","Antes de 4 semanas","líquido o necrosis sin pared"],["warn","Después de 4 semanas","pseudoquiste o necrosis encapsulada"],["bad","Gas adentro","necrosis infectada: antibiótico y drenar"]]]
+El pseudoquiste aparece después de las cuatro semanas. ~ Pseudoquiste: >4 semanas
+Se drena solo si duele, obstruye o se infecta. ~ Drenar si da síntomas
+Hematocrito que sube y urea que sube: mala señal. ~ Hto >44 % o BUN en ascenso: gravedad
 Con esto cerramos la semana trece. ¡Tremendo trabajo, doc!

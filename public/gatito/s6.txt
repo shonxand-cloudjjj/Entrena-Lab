@@ -28,6 +28,13 @@ Es la causa más frecuente de muerte después del primer mes. El pico es entre u
 Riesgos: boca abajo, compartir la cama, tabaco, ropa blanda y mucho calor. ~ Prono, colecho, tabaco, calor ~ Conarem 2022 y 2026
 Protegen el pecho y el chupete. ~ Protegen: lactancia y chupete
 Consejo al alta: boca arriba, colchón firme, misma pieza pero su propia cuna. ~ Boca arriba, firme, cuna propia ~ Conarem 2022
+== Por qué pasa | ["cards",[["🧠","Tronco inmaduro"],["📅","Edad crítica: 1–4 meses"],["🛏️","Un factor de afuera"]]]
+Se junta un bebé vulnerable, una edad crítica y un factor externo. ~ Modelo del triple riesgo
+Boca abajo vuelve a respirar su propio aire y no se despierta. Por eso boca arriba baja tanto las muertes. ~ Boca abajo: reinhala su propio aire
+Y no aumenta el riesgo de ahogarse con el vómito. ~ Boca arriba no aumenta la aspiración
+== Qué decirle a la familia | ["steps",["Boca arriba, siempre","Colchón firme, sin almohadas ni peluches","En la misma pieza, en su cuna","Sin humo de cigarrillo","No abrigar de más"]]
+Una frase para cada mamá: boca arriba, solo, en su cuna. ~ Boca arriba · solo · en su cuna
+Si toma el pecho y usa chupete, mejor todavía. ~ Pecho y chupete protegen
 
 # 😮‍💨 | Apnea del prematuro
 == ¿Pausa o apnea? | ["scale",[["ok","Respiración periódica","pausas de 5–10 s, sin cambios: normal"],["bad","Apnea","20 s o más, o menos con cianosis o bradicardia"]]]
@@ -39,6 +46,12 @@ En un bebé de término, la apnea siempre se estudia. ~ En término: siempre est
 == Tratamiento | ["steps",["Leve: estímulo táctil","Repetida: cafeína","Se resuelve cerca de las 37 semanas"]]
 Si se repite, cafeína: dura más y tiene menos efectos que la teofilina. ~ Cafeína: metilxantina de elección
 Si aparece después de la segunda semana en un prematuro que estaba bien, buscá infección u otra causa. ~ Nueva tras 2 semanas: buscar causa grave
+== Caso | ["caso",["🐣","Prematuro de 29 semanas, 5 días de vida. Pausas de 25 segundos con bradicardia, varias por día. El resto normal.","¿Qué hacés?"]]
+Más de veinte segundos y baja el pulso: es apnea de verdad.
+A esa edad, y con el resto normal, es del prematuro: cafeína y monitor. ~ Apnea del prematuro: cafeína
+Si fuera de término, o apareciera de golpe en la tercera semana, sería sepsis hasta demostrar lo contrario. ~ Término o tardía: descartar sepsis
+== Buscá otra causa | ["cards",[["🦠","Sepsis, meningitis"],["🧠","Hemorragia, convulsión"],["🍬","Hipoglucemia"],["🩸","Anemia"],["🌡️","Temperatura"]]]
+La apnea es un síntoma. Antes de culpar a la prematurez, repasá esta lista. ~ Descartar infección, SNC, metabólico, anemia
 
 # 🫁 | Dificultad respiratoria
 == Membrana hialina | ["cards",[["🧴","Falta surfactante"],["📷","Vidrio esmerilado"],["🌳","Broncograma aéreo"],["⬇️","Volumen bajo"]]]
@@ -55,6 +68,13 @@ Mejora rápido y con poco oxígeno. ~ Mejora con O₂ <40 %; es de exclusión
 == Aspiración de meconio | ["cards",[["📅","Término o postérmino"],["🐝","Infiltrados parcheados"],["🎈","Pulmón inflado"],["⚠️","Hipertensión pulmonar"]]]
 Bebé de cuarenta semanas, con líquido verde, y dificultad respiratoria. ~ 40 semanas + meconio + infiltrados parcheados ~ Conarem Sub 2024
 Puede dar neumotórax e hipertensión pulmonar persistente. ~ Riesgo: neumotórax, hipertensión pulmonar
+== Compará | ["scale",[["bad","Membrana hialina","prematuro, pulmón chico, vidrio esmerilado"],["ok","Taquipnea transitoria","cesárea, líquido en cisuras, mejora en 72 h"],["bad","Meconio","postérmino, pulmón inflado, parches"],["bad","Neumonía","bolsa rota, fiebre; se parece a la hialina"]]]
+Mirá la edad gestacional y el volumen del pulmón. Con eso ya acertás casi siempre. ~ Edad gestacional + volumen pulmonar
+Hialina, pulmón chico. Meconio, pulmón inflado. ~ Hialina: chico · Meconio: inflado
+== Caso | ["caso",["👶","Recién nacido de 32 semanas con quejido y tiraje a los 10 minutos. Placa en vidrio esmerilado, con CPAP necesita cada vez más oxígeno.","¿Qué sigue?"]]
+Treinta y dos semanas y vidrio esmerilado: membrana hialina.
+Ya tiene C P A P y no alcanza: surfactante por la tráquea. ~ CPAP insuficiente: surfactante ~ Conarem 2024
+Y como la neumonía por estreptococo se ve igual, se cubre con antibiótico hasta tener cultivos. ~ Cubrir con antibiótico hasta descartar
 
 # 🧠 | Falta de oxígeno al nacer
 == Los estadios | ["scale",[["ok","1","hiperalerta, tono normal: evoluciona bien"],["warn","2","letárgico, hipotónico, en flexión: variable"],["bad","3","coma, flácido, descerebrado: grave"]]]
@@ -65,6 +85,13 @@ La resonancia es la imagen más sensible. ~ Imagen más sensible: resonancia
 == Enfriar | ["steps",["Empezar antes de las 6 horas","33–34 °C","Durante 72 horas","Recalentar lento: <0,5 °C por hora"]]
 La hipotermia protege el cerebro, pero hay que empezar antes de las seis horas. ~ Hipotermia: <6 h, 33–34 °C, 72 h
 Para las convulsiones, fenobarbital. ~ Convulsiones: fenobarbital
+== Por qué hay que apurarse | ["time",[["Primeros minutos","falta energía, se hinchan las células"],["1–6 horas","ventana: parece mejorar"],["6–72 horas","segunda ola de muerte neuronal"]]]
+El daño viene en dos olas. La segunda empieza después de unas horas. ~ Falla energética primaria y secundaria
+El frío frena esa segunda ola. Por eso hay solo seis horas para empezar. ~ Ventana terapéutica: 6 h
+== Caso | ["caso",["🥶","Término, desprendimiento de placenta, Apgar 2 y 4, pH 6,95. A las 2 horas: letárgico, flácido, en flexión, pupilas chicas.","¿Estadio y conducta?"]]
+Letárgico, hipotónico y con flexión: estadio dos. ~ Estadio 2
+Tiene dos horas de vida, así que está a tiempo: hipotermia. ~ <6 h: hipotermia 33–34 °C, 72 h
+Si convulsiona, fenobarbital. ~ Convulsiones: fenobarbital
 
 # 🐣 | Prematuridad
 == Las categorías | ["time",[["34–36 semanas","tardío o leve"],["30–33","moderado"],["26–29","extremo"],["22–25","muy extremo"]]]
@@ -78,6 +105,13 @@ El que creció poco tiene la sangre más espesa: hiperviscosidad. ~ PEG o CIR: h
 == Seguimiento | ["steps",["Fondo de ojo: <1.500 g o <30 semanas","Audición antes del alta","Edad corregida: hasta 24 meses si <32 semanas","Hasta 12 meses si 32–36"]]
 Para evaluar el desarrollo usá la edad corregida. ~ Corregir: 24 meses si <32 semanas; 12 si 32–36 ~ Conarem Sub 2025
 La leche materna baja la enterocolitis y la retinopatía. ~ Leche materna: protege
+== Caso | ["caso",["👀","Prematuro de 28 semanas, ahora con 6 meses de vida. No se sienta y la mamá está preocupada.","¿Está retrasado?"]]
+Hacé la cuenta: nació doce semanas antes, o sea tres meses.
+Su edad corregida es tres meses. Que no se siente es normal. ~ Edad corregida = edad − semanas que faltaron
+Se corrige hasta los dos años en los de menos de treinta y dos semanas. ~ <32 semanas: corregir hasta 24 meses
+== Qué controlar | ["cards",[["👁️","Retina"],["👂","Audición"],["🧠","Ecografía cerebral"],["🩸","Anemia: hierro"],["🫁","Palivizumab: VSR"]]]
+La retinopatía viene por vasos que crecen mal con el oxígeno. Por eso se dosifica. ~ Retinopatía: oxígeno en exceso
+Hierro, vitaminas y prevención del virus sincitial. ~ Hierro, vitaminas, palivizumab
 
 # 🦠 | Infecciones del recién nacido
 == Sepsis | ["scale",[["bad","Temprana","antes de las 72 h: del parto"],["warn","Tardía","después de las 72 h: del ambiente"]]]
@@ -99,6 +133,13 @@ El tratamiento es penicilina G cristalina intravenosa, diez días. ~ Penicilina 
 Prematuro con panza hinchada y sangre en las heces. ~ Distensión + sangre en heces
 Aire en la pared del intestino, neumatosis, confirma. ~ Neumatosis intestinal: diagnóstica
 Si hay aire libre, se perforó: cirugía. ~ Neumoperitoneo: única indicación absoluta de cirugía
+== Caso | ["caso",["🌡️","Recién nacido de término, 20 horas. Bolsa rota 24 horas, madre con fiebre. No quiere comer y está hipotónico.","¿Esperás el hemograma?"]]
+Tiene síntomas. Con síntomas no se espera. ~ Sintomático: tratar ya
+Hemocultivo, punción lumbar si está estable, y ampicilina con gentamicina. ~ Hemocultivo ± PL → ampicilina + gentamicina
+Si pasa las setenta y dos horas y está internado, pensá en estafilococo: vancomicina. ~ Tardía: cubrir estafilococo
+== Por qué esos dos | ["scale",[["ok","Ampicilina","Listeria y estreptococo B"],["ok","Gentamicina","E. coli; hace sinergia"],["warn","Cefotaxima","pasa bien a la meninge"]]]
+Cada uno cubre algo. La cefalosporina no cubre Listeria, por eso la ampicilina siempre queda. ~ Listeria: solo ampicilina
+La ceftriaxona se evita: desplaza la bilirrubina. ~ Ceftriaxona: evitar en el recién nacido
 
 # 🟡 | Ictericia
 == ¿Desde cuándo? | ["time",[["Primeras 24 h","nunca fisiológica: hemólisis, sepsis"],["Día 2–7","fisiológica"],["Después del día 7","leche materna, hipotiroidismo"],["Más de 2 semanas","atresia biliar"]]]
@@ -117,6 +158,15 @@ Ictericia larga, hernia umbilical, lengua grande y estreñimiento: hipotiroidism
 La indirecta entra al cerebro, casi siempre cuando pasa de veinte. ~ Indirecta >20 mg/dl: ganglios basales
 Se trata con fototerapia. Si falla, o hay signos neurológicos, exanguinotransfusión. ~ Fototerapia; si falla, exanguinotransfusión
 La fototerapia está prohibida en la porfiria. ~ Fototerapia: contraindicada en porfiria
+== Caso | ["caso",["🟡","Cinco horas de vida, amarillo hasta el ombligo. Mamá O positivo, primer embarazo.","¿Qué pedís?"]]
+Cinco horas: es patológico, sin discusión.
+Bilirrubina total y directa, hemograma, grupo y Coombs. ~ Bilirrubinas, hemograma, grupo, Coombs ~ Conarem 2023
+Madre O y primer hijo: lo más probable es A B O. ~ Madre O, primer hijo: ABO
+Y fototerapia mientras llegan los resultados. ~ Fototerapia precoz
+== Por qué se ponen amarillos | ["steps",["Más glóbulos rojos y viven menos","Hígado con poca enzima","Intestino que la reabsorbe","Sube la indirecta"]]
+El recién nacido rompe muchos glóbulos rojos, y su hígado todavía es lento. ~ Más producción, menos conjugación
+Si come poco, no hace caca, y la bilirrubina vuelve a la sangre. ~ Poca ingesta: circulación enterohepática
+La fototerapia la cambia de forma, para que salga sin pasar por el hígado. ~ Luz azul: isómeros solubles
 
 # 🩸 | Hemólisis y policitemia
 == Rh | ["steps",["Madre Rh negativo, bebé Rh positivo","Se sensibiliza en el parto","El siguiente bebé sufre la hemólisis","Se previene con anti-D"]]
@@ -129,6 +179,13 @@ La más frecuente es la A B O: madre O, bebé A o B. Es más suave. ~ ABO: más 
 Demasiados glóbulos rojos: hematocrito de sesenta y cinco o más. ~ Hto ≥65 % o Hb ≥22
 La sangre se espesa, y da hipoglucemia, ictericia y plaquetas bajas. ~ Hiperviscosidad, hipoglucemia, trombocitopenia
 Con síntomas y más de setenta, exanguinotransfusión parcial. ~ Hto ≥70–75 % con síntomas: exanguino parcial
+== Caso | ["caso",["🤰","Mujer O negativo, 28 semanas, Coombs indirecto negativo. Marido positivo.","¿Qué hacés?"]]
+Todavía no está sensibilizada, y eso hay que cuidar.
+Anti D a las veintiocho semanas, y otra después del parto si el bebé es positivo. ~ Anti-D: 28 semanas y <72 h del parto
+Si el Coombs ya fuera positivo, la anti D no sirve: se controla la anemia del bebé con Doppler. ~ Coombs +: ya sensibilizada; Doppler cerebral media
+== Rh y ABO | ["scale",[["bad","Rh","desde el segundo hijo, puede dar hidrops"],["ok","ABO","desde el primero, leve, casi solo ictericia"]]]
+En A B O la madre ya tiene los anticuerpos de antes. Por eso puede tocar al primero. ~ ABO: puede afectar al primer hijo
+En Rh los fabrica recién después del primer contacto. ~ Rh: necesita sensibilización previa
 
 # 🚨 | Reanimación
 == El minuto de oro | ["steps",["Calor, secar, estimular, posición de olfateo","Aspirar solo si hay secreciones","Evaluar respiración y frecuencia","Ventilar antes de los 60 segundos"]]
@@ -145,6 +202,14 @@ Si no responde, adrenalina por la vena umbilical. ~ Adrenalina: vena umbilical, 
 == Casos especiales | ["cards",[["💩","Meconio: igual que a todos"],["🫁","Hernia diafragmática: intubar ya"],["🎗️","Gastrosquisis: sin membrana"],["🎈","Onfalocele: con membrana"]]]
 Con meconio, ya no se intuba para aspirar. Se hace lo mismo que con todos. ~ Meconio: pasos iniciales iguales ~ Conarem 2021
 En la hernia diafragmática no uses máscara: intubá de una vez. ~ Hernia diafragmática: intubar y sonda gástrica
+== Caso | ["caso",["🚨","Recién nacido de término, con meconio. No llora, flácido, FC 80.","¿Aspirás la tráquea?"]]
+No. Eso ya no se hace de rutina.
+Calor, posición, secar y estimular. Si sigue así, presión positiva antes del minuto. ~ Pasos iniciales → VPP antes de 60 s
+Lo que sube el pulso es que entre aire. El corazón está bien, le falta oxígeno. ~ Lo clave es ventilar
+Mirás el tórax: si no se mueve, corregís con MR SOPA. ~ Si el tórax no se mueve: MR SOPA
+== Los números | ["cards",[["40–60","ventilaciones por minuto"],["3:1","compresión y ventilación"],["90 + 30","por minuto"],["0,01–0,03","mg/kg adrenalina IV"]]]
+Tres compresiones, una ventilación. En total, ciento veinte eventos por minuto. ~ 90 compresiones + 30 ventilaciones
+Adrenalina, solo después de ventilar y comprimir bien. ~ Adrenalina: después de 60 s de compresiones
 
 # 🍬 | Azúcar, calcio y magnesio
 == Hipoglucemia | ["cards",[["🤰","Hijo de madre diabética"],["🤲","Temblor, apatía, cianosis"],["⚡","Convulsiones"]]]
@@ -158,4 +223,11 @@ Después va la infusión. Ojo: el cursillo escribe seis a ocho miligramos por ki
 == Calcio y magnesio | ["ecg","loca"]
 El calcio bajo da irritabilidad y convulsiones, con el Q T largo. ~ Hipocalcemia: QT largo, convulsiones
 El magnesio bajo es del hijo de madre diabética, y suele venir con el calcio bajo. ~ Hipomagnesemia: madre diabética
+== Caso | ["caso",["🍬","Hijo de madre diabética, 4.300 gramos, 1 hora de vida. Tiembla y tuvo una convulsión. Glucemia 22.","¿Pecho o vena?"]]
+Está convulsionando: vena.
+Dos mililitros por kilo de glucosa al diez. Son unos ocho o nueve mililitros. ~ 4,3 kg × 2 ml = 8,6 ml de D10
+Y enseguida la infusión, porque si no, rebota. ~ Bolo + infusión continua
+Si estuviera asintomático, pecho y control en treinta minutos. ~ Sin síntomas: pecho y control
+== Qué más mirar | ["cards",[["🫀","Corazón grueso"],["🩸","Policitemia"],["🟡","Ictericia"],["🦴","Calcio y magnesio"],["🫁","Membrana hialina"]]]
+El hijo de madre diabética tiene más de un problema. Si tiembla con glucosa normal, pedí calcio y magnesio. ~ Tiembla con glucosa normal: Ca y Mg
 Con esto cerramos la semana seis. ¡Muy bien, doc!

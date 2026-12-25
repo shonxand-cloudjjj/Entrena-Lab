@@ -27,6 +27,13 @@ La razón más común para intubar es el estado mental alterado. ~ Indicación m
 == Cómo | ["steps",["Orotraqueal: la más usada","Si falla: cricotiroidotomía","Menor de 11 años: traqueostomía","Fractura de laringe: traqueostomía"]]
 Lo normal es orotraqueal. Si no se puede, cricotiroidotomía. ~ Falla la orotraqueal: cricotiroidotomía
 En menores de once años no, por el riesgo de estenosis. ~ <11 años o laringe rota: traqueostomía
+== Caso | ["caso",["🔥","Rescatado de un incendio. Habla ronco, tiene hollín en la nariz y las cejas quemadas. Satura 97 %.","¿Esperás?"]]
+Satura bien y habla. La tentación es esperar.
+Pero la garganta se está hinchando, y en una hora no vas a poder intubar. ~ Ronquera + hollín: intubar temprano
+En la vía aérea, la pregunta no es solo cómo está. Es cómo va a estar. ~ Anticipar la evolución
+== Cómo saber que entró | ["cards",[["📈","CO₂ al final de la espiración"],["👂","Se oye en los dos lados"],["🫁","Se mueve el tórax"],["📷","Placa: posición"]]]
+La capnografía es la mejor prueba de que el tubo está en la tráquea. ~ Capnografía: confirma la intubación
+Si se oye solo a la derecha, el tubo entró de más. Retiralo un poco. ~ Solo derecha: intubación selectiva
 
 # 🫁 | B: el tórax
 == Lo que mata | ["cards",[["🎈","Neumotórax a tensión"],["🕳️","Neumotórax abierto"],["🦴","Tórax batiente"],["💨","Fuga masiva de aire"]]]
@@ -40,6 +47,14 @@ Por la herida entra aire. Tapala con un apósito pegado en tres lados, que funci
 Si pegás los cuatro, lo convertís en uno a tensión. ~ Cerrado del todo: riesgo de tensión
 == Batiente | ["cards",[["3+","costillas seguidas"],["2+","lugares cada una"],["🔄","Movimiento paradójico"]]]
 Tres o más costillas seguidas, rotas en dos lugares. Un pedazo flota y se mueve al revés. ~ Evidente si respira espontáneamente ~ Conarem Sub 2026
+== Caso | ["caso",["🏍️","Choque en moto. FR 36, presión 70/40, yugulares llenas, lado izquierdo sin ruidos y que suena a tambor.","¿Qué es?"]]
+Sin ruidos y timpánico: hay aire. Con hipotensión: está a tensión.
+Descomprimir ya. ~ Timpánico + hipotensión: a tensión
+Si sonara apagado, sería sangre: hemotórax. Esa es la diferencia. ~ Timpánico: aire · Mate: sangre
+Y si las yugulares estuvieran planas, faltaría volumen. ~ Yugulares planas: hipovolemia
+== Costillas rotas | ["scale",[["warn","Dolor","respira poco: neumonía"],["ok","Lo mejor","analgesia, epidural o bloqueo"],["bad","1.ª y 2.ª costilla","golpe enorme: mirar la aorta"]]]
+En el tórax batiente, lo que mata no es el pedazo suelto. Es la contusión del pulmón que hay debajo. ~ Batiente: contusión pulmonar asociada
+El tratamiento es calmar el dolor y ayudar a respirar. ~ Analgesia y ventilación
 
 # 🩸 | C: la circulación
 == El pulso habla | ["bars",[["Radial",80,"80 mmHg"],["Femoral",70,"70 mmHg"],["Carotídeo",60,"60 mmHg"]]]
@@ -56,6 +71,14 @@ La pelvis es la que más esconde. ~ Pelvis compleja: 1.500–2.000 ml o más ~ F
 La meta es la perfusión de los tejidos, no un número de presión. ~ Objetivo: perfusión hística ~ Conarem 2023
 Si no hay vía, aguja intraósea. ~ Sin acceso: vía intraósea
 Se transfunde con hemoglobina menor a siete. ~ Transfundir: Hb <7
+== Caso | ["caso",["🚗","Choque frontal. FC 130, presión 85/60, confuso, piel fría. Tórax limpio, FAST negativo, pelvis inestable.","¿Clase y dónde sangra?"]]
+Pulso de ciento treinta, hipotenso y confundido: clase tres. ~ Clase III: 1.500–2.000 ml
+Tórax y abdomen negativos: es la pelvis. ~ FAST negativo + pelvis inestable: retroperitoneo
+Faja pélvica, sangre, y angioembolización o empaquetar. ~ Faja pélvica + sangre + embolizar
+== Reanimar con sangre | ["scale",[["ok","1 : 1 : 1","glóbulos, plasma, plaquetas"],["ok","Tranexámico","en las primeras 3 horas"],["bad","Mucho suero","diluye, enfría y no coagula"]]]
+Hoy se usa poco suero y sangre temprano. ~ Transfusión balanceada 1:1:1
+El suero de más empeora la tríada letal. ~ Exceso de cristaloide: empeora la coagulopatía
+Hasta frenar el sangrado se acepta una sistólica de unos noventa, salvo si hay trauma de cráneo. ~ Hipotensión permisiva: no en TCE
 
 # 💔 | Hemotórax, taponamiento y toracotomía
 == Hemotórax masivo | ["chest","hemo"]
@@ -69,6 +92,13 @@ Sacar quince o veinte mililitros ya lo mejora por un rato. ~ Pericardiocentesis:
 == Toracotomía en urgencias | ["time",[["Tórax penetrante","menos de 15 min de RCP"],["Trauma cerrado","menos de 10 min"],["Cuello o miembro","menos de 5 min"]]]
 En el paro por trauma, mirá cuánto lleva de reanimación: quince, diez y cinco minutos. ~ Penetrante <15 · Cerrado <10 · Cuello/miembro <5 ~ Conarem 2024 y 2026
 También si sigue en sesenta o menos de sistólica por taponamiento o hemorragia. ~ O PAS ≤60 persistente
+== Caso | ["caso",["🔪","Puñalada al lado del esternón. Presión 75/50, yugulares llenas, ruidos que casi no se oyen, pulmones normales.","¿Tensión o taponamiento?"]]
+Los dos dan yugulares llenas e hipotensión. Mirá los pulmones.
+Se oyen bien, así que no es neumotórax. Es taponamiento. ~ Pulmones normales: taponamiento
+F A S T para confirmar, y cirugía. La punción solo gana tiempo. ~ FAST → toracotomía; punción: puente
+== Por qué tan poca sangre | ["steps",["El pericardio no estira de golpe","100–150 ml ya aprietan","El corazón no se llena","Cae el gasto"]]
+En agudo, un vasito de sangre alcanza. En crónico puede haber un litro sin síntomas. ~ Agudo: 100–150 ml bastan
+Por eso darle volumen ayuda un rato: empuja el llenado. ~ Volumen: medida temporal
 
 # 🧠 | Cabeza y columna
 == Glasgow | ["scale",[["ok","13–15","leve"],["warn","9–12","moderado"],["bad","8 o menos","grave: intubar"]]]
@@ -84,6 +114,15 @@ Lo peor para ese cerebro es la hipotensión y la falta de oxígeno. ~ Evitar hip
 Hipotenso con pulso lento: shock neurógeno. ~ Hipotensión + bradicardia: neurógeno
 Brown Séquard: del lado de la lesión pierde fuerza, y del otro, dolor y temperatura. ~ Brown-Séquard: hemisección
 En la médula ya no se dan corticoides. ~ Corticoides: no recomendados
+== Glasgow, punto por punto | ["cards",[["👁️ 4","Ojos: solo, voz, dolor, nada"],["🗣️ 5","Habla: orientado a nada"],["💪 6","Motor: obedece a nada"]]]
+Ojos cuatro, verbal cinco, motor seis. El mínimo es tres, no cero. ~ O4 + V5 + M6; mínimo 3
+Lo que más pesa es el motor. ~ Motor: el que mejor predice
+Flexión anormal es decorticación, tres puntos. Extensión es descerebración, dos. ~ Decorticación 3 · Descerebración 2
+== Caso | ["caso",["🏏","Golpe en la sien. Se desmayó, despertó bien, y a la hora está somnoliento, con la pupila derecha grande.","¿Qué es?"]]
+Desmayo, intervalo lúcido y después empeora: epidural. ~ Intervalo lúcido: epidural
+Se rompió la arteria meníngea media. En la tomografía es un lente. ~ Meníngea media; TC: lente biconvexa
+La pupila grande avisa herniación, del mismo lado. Quirófano ya. ~ Midriasis ipsilateral: herniación uncal
+El subdural es de venas, en media luna, típico del anciano. ~ Subdural: venas puente, semiluna
 
 # 🔪 | Abdomen
 == Trauma cerrado | ["steps",["FAST","Inestable y positivo: laparotomía","Estable y positivo: tomografía","Inestable y negativo: aspirado peritoneal"]]
@@ -105,12 +144,27 @@ La tríada letal: frío, ácido y sin coagular. Ahí se opera poco, y se vuelve 
 == Compartimental abdominal | ["scale",[["warn",">20 mmHg","hipertensión intraabdominal"],["bad",">25–30 + falla de órgano","síndrome, según el texto"]]]
 La presión dentro del abdomen aplasta todo: sube la presión de la vía aérea y deja de orinar. ~ Oliguria y presión alta en la vía aérea
 Se mide por la vejiga. En el examen, el corte fue veinte. ~ Corte del examen: 20 mmHg ~ Conarem 2018 y 2019
+== Caso | ["caso",["🚙","Choque. Dolor en hipocondrio izquierdo y hombro izquierdo. Presión 118/76, FC 88. FAST positivo.","¿Lo operás?"]]
+F A S T positivo, pero está estable. Esa palabra cambia todo. ~ FAST + y estable: TC
+Tomografía. El dolor de hombro es el bazo que irrita el diafragma. ~ Signo de Kehr: bazo
+Si el grado es bajo y sigue estable, se observa. ~ Estable y grado bajo: no operar
+== Por qué parar de operar | ["steps",["Frenar la hemorragia","Frenar la contaminación","Empaquetar y dejar abierto","Terapia: calentar, corregir, sangre","Volver en 24–48 h"]]
+En control de daños no se arregla todo. Se salva la vida, y lo prolijo va después. ~ Cirugía abreviada → UTI → reoperar
+Frío, ácido y sin coagular, cada minuto en quirófano suma muerte. ~ Tríada letal: salir rápido
 
 # 🦴 | Pelvis, riñón y vejiga
 == Uretra | ["cards",[["🩸","Sangre en el meato"],["🟣","Hematoma perineal"],["⬆️","Próstata alta"]]]
 Sangre en el meato: sospechá la uretra, y no pases la sonda a ciegas. ~ Sangre en el meato: lesión de uretra
 == Vejiga y riñón | ["scale",[["bad","Vejiga intraperitoneal","cirugía"],["ok","Vejiga extraperitoneal","sonda 2 semanas"],["ok","Riñón, trauma cerrado","90 % sin operar"]]]
 Si la vejiga se rompe hacia el peritoneo, se opera. Si es afuera, alcanza con la sonda. ~ Intraperitoneal: cirugía · Extraperitoneal: sonda
+== Caso | ["caso",["🚻","Fractura de pelvis. Sangre en el meato y no puede orinar.","¿Sonda?"]]
+No. Si la uretra está cortada a medias, la sonda la termina de cortar.
+Primero uretrografía retrógrada. Si está rota, talla suprapúbica. ~ Uretrografía → sonda suprapúbica
+Vejiga: cistografía. Riñón: tomografía con contraste. ~ Vejiga: cistografía · Riñón: TC
+== Pelvis que sangra | ["steps",["Faja a la altura de los trocánteres","Sangre","FAST: ¿abdomen también?","Embolizar o empaquetar"]]
+La faja va en los trocánteres, no en la cintura. Cierra el libro y baja el sangrado. ~ Faja en los trocánteres mayores
+La mayoría sangra de venas. Si es de arteria, embolización. ~ Arterial: angioembolización
+Fractura abierta de pelvis o con recto lastimado: la mortalidad se dispara. ~ Abierta: tacto rectal y vaginal
 
 # 🔥 | Quemaduras: evaluar
 == La regla de los 9 | ["body","nueves"]
@@ -125,6 +179,14 @@ La causa más común de internación es la flama. ~ Flama: principal causa de in
 Ácido, necrosis por coagulación. Álcali, por licuefacción. ~ Ácido: coagulación ~ Conarem 2026
 La excepción es el ácido fluorhídrico, que también licúa. ~ Fluorhídrico: licuefacción
 Lavado con agua treinta minutos. El polvo se cepilla primero. ~ Irrigar ≥30 min; polvo: retirarlo en seco
+== Caso | ["caso",["🔥","Hombre de 70 kilos. Quemadura de segundo grado en todo el brazo derecho y toda la cara anterior del tronco.","¿Qué superficie?"]]
+Brazo, nueve. Tronco adelante, dieciocho. ~ 9 + 18
+Veintisiete por ciento. Más de diez, así que lleva líquidos y va a un centro de quemados. ~ 27 %: líquidos y centro de quemados
+En el niño la cabeza vale más, y las piernas menos. ~ Niño: cabeza 18 %, piernas menos
+La palma del paciente, con los dedos, es uno por ciento. ~ Palma con dedos: 1 %
+== A quién derivar | ["cards",[["10 %","o más, de segundo"],["3.º","cualquier tercero"],["✋","Cara, manos, pies, genitales"],["⚡","Eléctrica o química"],["😮‍💨","Inhalación"]]]
+Cara, manos, pies, genitales y articulaciones van siempre a un centro. ~ Zonas especiales: derivar
+Eléctrica: afuera se ve poco, adentro hay mucho. Pedí electrocardiograma y C P K. ~ Eléctrica: ECG, CPK, orina oscura
 
 # 💧 | Quemaduras: tratar
 == Los líquidos | ["steps",["3–4 ml × kg × % quemado","Ringer lactato","Mitad en las primeras 8 horas","Mitad en las 16 siguientes"]]
@@ -142,6 +204,14 @@ Tópico, sulfadiazina de plata. ~ Sulfadiazina de plata
 Si le das mucho líquido, puede hacer compartimental: sube la presión en la vía aérea. ~ Presión alta en la vía aérea ~ Conarem 2023
 Tiene mucho riesgo de infección por el catéter. ~ Infección del torrente sanguíneo ~ Conarem Sub 2023
 La quemadura que rodea un brazo aprieta como torniquete: escarotomía. ~ Circunferencial: escarotomía
+== Caso | ["caso",["🧮","70 kilos, 30 % quemado, a las 10 de la mañana. Llega a las 12.","¿Cuánto líquido y a qué ritmo?"]]
+Cuatro por setenta por treinta: ocho mil cuatrocientos mililitros en el día. ~ 4 × 70 × 30 = 8.400 ml
+La mitad, cuatro mil doscientos, tiene que entrar antes de las seis de la tarde. ~ 4.200 ml hasta las 18 h
+Ya pasaron dos horas, así que quedan seis: setecientos por hora. ~ 4.200 ÷ 6 = 700 ml/h
+Después se ajusta por la orina. La fórmula es solo el arranque. ~ Ajustar por diuresis
+== Por qué se hincha | ["steps",["Los capilares pierden líquido","Se va al tejido","Baja el volumen en sangre","24–48 h: se cierran"]]
+El quemado grande pierde plasma hacia los tejidos, incluso sanos. ~ Aumenta la permeabilidad capilar
+Por eso las primeras veinticuatro horas son de cristaloide. ~ Primer día: Ringer lactato
 
 # 🩹 | Cicatrización: las fases
 == Quién llega y cuándo | ["heal",{}]
@@ -156,6 +226,13 @@ La cicatriz madura en seis a doce meses, y nunca queda tan fuerte como antes. ~ 
 == Cómo cierra | ["cards",[["1.ª","suturada y limpia"],["2.ª","abierta: granula y se contrae"],["3.ª","cierre tardío"]]]
 La que contrae la herida es el miofibroblasto. ~ Contracción: miofibroblastos
 Primera intención es suturada. Segunda, abierta. Tercera, se cierra unos días después. ~ 1.ª suturada · 2.ª abierta · 3.ª diferida
+== Caso | ["caso",["🩹","Herida operatoria en el día 5. Está roja en el borde, sin pus, y al abrirla sangra fácil.","¿Qué célula manda ahí?"]]
+Día cinco: ya pasaron neutrófilos y macrófagos. Mandan los fibroblastos. ~ Día 5: fibroblastos, proliferación
+Fabrican colágeno tres y vasos nuevos: por eso es roja y sangra fácil. Es tejido de granulación. ~ Granulación: vasos nuevos + colágeno III
+== Cuánta fuerza tiene | ["bars",[["1 semana",10,"5–10 %"],["6 semanas",60,"mitad o más"],["1 año",80,"80 % como máximo"]]]
+En la primera semana la herida no tiene casi fuerza: la sostiene la sutura. ~ 1.ª semana: depende de la sutura
+Nunca llega al cien por ciento. Con suerte, al ochenta. ~ Máximo: ≈80 % de la piel sana
+Por eso no se levanta peso por unas seis semanas. ~ Sin esfuerzos: 6 semanas
 
 # 🧵 | Qué la frena
 == Los factores | ["cards",[["🍬","Diabetes"],["💊","Corticoides"],["🍽️","Desnutrición"],["🦠","Infección"],["🫁","Falta de oxígeno"],["☢️","Radiación"]]]
@@ -169,6 +246,13 @@ La hipertrófica respeta el borde. El queloide lo invade. ~ Hipertrófica: dentr
 == Adherencias | ["cards",[["🥇","Causa n.º 1 de obstrucción delgada"],["💧","No secar los tejidos"],["🔬","Laparoscopia: menos"]]]
 Son la causa más común de obstrucción del intestino delgado. ~ Adherencias: 1.ª causa de obstrucción delgada
 Se previenen tratando bien los tejidos: sin dejar que se sequen y sin isquemia. ~ Evitar desecación e isquemia ~ Conarem 2023
+== Caso | ["caso",["💊","Toma prednisona hace años y necesita una cirugía de abdomen.","¿Con qué ayudás a la herida?"]]
+El corticoide frena la inflamación, y sin inflamación no arranca la reparación. ~ Corticoide: frena la fase inflamatoria
+La vitamina A contrarresta ese efecto. ~ Vitamina A: revierte el efecto
+Y controlá la glucemia, la nutrición y el cigarrillo. ~ Glucemia, nutrición, no fumar
+== Queloide | ["cards",[["👂","Oreja"],["🫁","Esternón"],["💪","Hombro"],["✂️","Cortarlo solo: vuelve"]]]
+Sale en oreja, esternón y hombros, y más en piel oscura. ~ Oreja, preesternal, deltoides
+Si solo lo cortás, vuelve casi siempre. Se agrega corticoide dentro de la lesión o radioterapia. ~ Escisión sola: recurre 45–100 %
 
 # 🦶 | Heridas crónicas
 == Más de 3 meses | ["cards",[["3 meses","sin cerrar: crónica"],["🎗️","Marjolin: se hizo cáncer"],["🔬","Biopsia del borde"]]]
@@ -182,4 +266,9 @@ La del diabético es sobre todo por neuropatía. ~ Diabética: neuropatía 60–
 Etapa uno: roja, y no palidece al apretar. ~ I: eritema que no palidece
 La tres toma todo el espesor sin pasar la fascia. La cuatro llega a músculo y hueso. ~ III: hasta la fascia · IV: músculo y hueso
 Se trata sacando la presión, limpiando y nutriendo. ~ Aliviar presión, desbridar, nutrir
+== Caso | ["caso",["🦶","Diabético con una úlcera en la planta, bajo el primer metatarsiano. No le duele. Pulsos presentes.","¿Qué tipo es?"]]
+En la planta, donde apoya, y sin dolor: neuropática. ~ Plantar e indolora: neuropática
+Sacar la presión con un yeso o bota, limpiar, y buscar osteomielitis. ~ Descarga + desbridar + descartar osteomielitis
+Si tocás hueso con un estilete, casi seguro está infectado. ~ Toca hueso: osteomielitis probable
+Si no tuviera pulsos, primero hay que revascularizar. ~ Sin pulsos: revascularizar primero
 Con esto cerramos la semana ocho. ¡Sos crack, doc!

@@ -43,6 +43,11 @@ La base del tratamiento es anticoagular. Con warfarina, I N R de dos a tres. ~ B
 La masiva es la única que lleva trombolíticos. ~ Trombólisis: inestabilidad hemodinámica ~ Conarem Sub 2025
 En la masiva, poco líquido: unos quinientos mililitros. Más de eso ahoga al ventrículo derecho. ~ Líquidos con cautela: 500 mL
 El filtro de vena cava es para el que sangra, o el que repite a pesar de estar anticoagulado. ~ Filtro: sangrado activo o recurrencia pese a anticoagular
+== Caso | ["caso",["🏥","Mujer de 60 años, 5 días después de una prótesis de cadera. Disnea de golpe, FC 118, saturación 89 %, presión 80/50.","¿Qué hacés?"]]
+Pensalo un segundo. Operada, quieta, disnea súbita, y encima hipotensa.
+Es una embolia masiva: la presión baja lo dice todo. ~ TEP con hipotensión: masiva
+Oxígeno, heparina y trombolíticos, si no hay una contraindicación. ~ Heparina + trombólisis
+Si la presión hubiera estado normal, solo anticoagulás, y mirás el ventrículo derecho con ecografía y troponina. ~ Presión normal: anticoagular y evaluar el VD
 
 # 🫀 | Hipertensión pulmonar
 == El número nuevo | ["scale",[["ok","Antes","25 mmHg o más"],["bad","Ahora","más de 20 mmHg"]]]
@@ -53,6 +58,14 @@ Son cinco grupos. El cuatro es importante porque se puede operar y hasta curar. 
 == Diagnóstico | ["steps",["Sospecha: disnea y fatiga","Ecocardiograma: tamizaje","Cateterismo derecho: confirma"]]
 Se busca con ecocardiograma, y se confirma con cateterismo derecho. ~ Eco: tamizaje · Cateterismo derecho: referencia
 Sin tratamiento, se muere de insuficiencia cardíaca derecha. ~ Muerte: falla cardíaca derecha
+== Por qué mata | ["steps",["Sube la resistencia en el pulmón","El ventrículo derecho se engrosa","Después se dilata y falla","Edema, hígado grande, síncope"]]
+El ventrículo derecho está hecho para empujar suave. Si le ponés una pared delante, primero se engrosa y después se rinde. ~ VD: hipertrofia → dilatación → falla
+Por eso los signos son de lado derecho: yugulares, hígado y edema. ~ Yugulares, hepatomegalia, edema
+Y un síncope con el esfuerzo es señal de gravedad. ~ Síncope de esfuerzo: grave
+== Caso | ["caso",["👩","Mujer de 32 años con disnea que avanza hace un año. Pulmones limpios, segundo ruido pulmonar fuerte.","¿Cómo seguís?"]]
+Pulmones limpios y segundo ruido fuerte: pensá en la arteria pulmonar.
+Primero ecocardiograma. Si sugiere presión alta, cateterismo derecho para confirmar. ~ Eco → cateterismo derecho
+Y no te olvides de la gammagrafía, para buscar coágulos crónicos: es la forma que se puede operar. ~ Gammagrafía V/Q: descartar grupo 4
 
 # 📉 | Obstructivo o restrictivo
 == Las curvas | ["flow","all"]
@@ -66,6 +79,13 @@ Tres motivos para no llenarse: pulmón duro, músculo débil o caja que no se mu
 La sarcoidosis es del parénquima. ~ Sarcoidosis: restrictiva parenquimatosa ~ Conarem 2024
 La difusión de monóxido de carbono te ayuda: si está baja, el problema es el parénquima. ~ DLCO baja: parénquima
 La obstrucción grave junta dióxido de carbono: hipercapnia. ~ Obstrucción grave: hipercapnia ~ FCM-UNA 2023
+== Leer una espirometría | ["steps",["Mirá FEV1/FVC","Bajo: obstructivo","Normal o alto con FVC baja: sospechar restrictivo","Confirmar con capacidad pulmonar total","DLCO: ¿es el pulmón o la caja?"]]
+Siempre en ese orden. Primero el cociente, porque te dice si el aire sale lento. ~ 1.º el cociente
+Si el cociente está bien pero entra poco aire, sospechá restrictivo, y pedí volúmenes para confirmar. ~ Restrictivo: se confirma con CPT <80 %
+La difusión separa: baja en fibrosis, normal si el problema es el músculo o la columna. ~ DLCO baja: fibrosis · Normal: músculo o caja
+== Caso | ["caso",["👨‍🦳","Fumador de 65 años. FEV1/FVC 0,55, no mejora con salbutamol, DLCO baja.","¿Qué patrón es?"]]
+Cociente bajo: obstructivo. No es reversible, así que asma no parece. ~ 0,55: obstructivo no reversible
+Y la difusión baja dice que se perdieron alvéolos: enfisema. ~ DLCO baja en obstructivo: enfisema
 
 # 🌬️ | Asma
 == Qué es | ["flow","rev"]
@@ -100,6 +120,13 @@ El síndrome hipereosinófilo es más de varones, y daña el corazón. ~ Hipereo
 == Löffler | ["cards",[["🪱","Ascaris: el clásico"],["🦠","Anquilostomas"],["🔄","Strongyloides"],["🚫","Fasciola: no"]]]
 Infiltrados que van y vienen, con eosinofilia, porque una larva pasa por el pulmón: Ascaris. ~ Löffler: Ascaris ~ Conarem 2022
 La Fasciola no lo causa. Esa era la trampa. ~ Fasciola: no ~ FCM-UNA 2023
+== Caso | ["caso",["🌾","Granjero de 45 años. Cada vez que mueve heno, a la noche tiene fiebre, tos y disnea. El domingo está bien.","¿Qué es?"]]
+La pista es el reloj: aparece a las horas, y mejora cuando se aleja.
+Neumonitis por hipersensibilidad: pulmón de granjero. ~ Pulmón de granjero: actinomicetos, Aspergillus
+No es alergia inmediata, por eso no hay eosinófilos. En el lavado hay linfocitos. ~ Linfocitos, no eosinófilos
+== No los confundas | ["scale",[["ok","Aguda","varón joven, no recae, sangre puede ser normal"],["warn","Crónica","mujer con asma, periférica, recae"],["bad","Churg-Strauss","asma + nervio + riñón, ANCA"],["bad","Hipereosinófilo","corazón, sin asma ni ANCA"]]]
+Si solo está el pulmón: aguda o crónica. Si hay otros órganos, mirá el asma. ~ Solo pulmón: neumonía eosinófila
+Con asma y mononeuritis, poliangeítis. Sin asma y con daño del corazón, hipereosinófilo. ~ Asma + mononeuritis: Churg-Strauss
 
 # ⛏️ | Pulmón y trabajo
 == Asbesto | ["cards",[["🏗️","Placas pleurales: hubo exposición"],["🎗️","Cáncer de pulmón: el más frecuente"],["80 %","de los mesoteliomas"]]]
@@ -113,6 +140,13 @@ Y tiene más riesgo de tuberculosis. Buscala. ~ Más riesgo de tuberculosis
 == Las otras | ["scale",[["warn","Carbón","con artritis reumatoide: Caplan"],["warn","Berilio","igual a la sarcoidosis; prueba de linfocitos"]]]
 Neumoconiosis del carbón más artritis reumatoide es síndrome de Caplan. ~ Carbón + artritis reumatoide: Caplan
 El berilio imita a la sarcoidosis. ~ Berilio: imita a la sarcoidosis
+== Caso | ["caso",["⛏️","Trabajó 20 años en una cantera. Nódulos en lóbulos superiores y ganglios con calcio en cáscara de huevo. Ahora tiene fiebre y baja de peso.","¿Qué buscás?"]]
+Cantera y nódulos arriba: ya sabés que es silicosis.
+Pero la fiebre y la baja de peso no son de la silicosis. Buscá tuberculosis. ~ Silicosis + fiebre: tuberculosis
+El sílice daña al macrófago, que es justo el que controla al bacilo. Y el tratamiento es más largo. ~ Macrófago dañado; tratamiento prolongado
+== Arriba o abajo | ["scale",[["warn","Lóbulos superiores","silicosis, carbón, tuberculosis"],["warn","Lóbulos inferiores","asbestosis, fibrosis idiopática"]]]
+Un truco: lo que pica piedra o carbón va arriba. El asbesto va abajo. ~ Sílice y carbón: arriba · Asbesto: abajo
+Y el que fuma y tuvo asbesto multiplica el riesgo de cáncer de pulmón. ~ Asbesto + tabaco: cáncer
 
 # 🕳️ | Bronquiectasias
 == Un bronquio roto | ["cards",[["🔁","Infección, moco, más infección"],["🤧","Tos con mucho esputo"],["🥁","Dedos en palillo de tambor"]]]
@@ -124,6 +158,14 @@ En la tomografía, el bronquio es una vez y media más grande que el vaso de al 
 Si es en un solo lugar, hacé broncoscopia: puede haber un tumor o un cuerpo extraño. ~ Focal: broncoscopia ~ Conarem Sub 2023
 == Tratamiento | ["steps",["Antibiótico 7–14 días en la crisis","Cubrir Haemophilus y Pseudomonas","Sacar las secreciones: fisioterapia"]]
 Antibiótico contra Haemophilus y Pseudomonas, y sacar el moco. ~ H. influenzae y P. aeruginosa: 7–14 días
+== Por qué se dilata | ["cards",[["🦠","Infección vieja: tuberculosis, neumonía"],["🧬","Fibrosis quística"],["🌀","Cilios que no mueven"],["🍄","Aspergilosis alérgica: central"]]]
+Cualquier cosa que no deje limpiar el bronquio termina igual. ~ Falla la limpieza mucociliar
+Difusa en un joven: fibrosis quística o cilios inmóviles. ~ Difusa y joven: fibrosis quística
+Central, con asma y I g E alta: aspergilosis alérgica. ~ Central + IgE alta: aspergilosis alérgica
+== Caso | ["caso",["😷","Mujer de 50 años con tos y medio vaso de esputo cada mañana, hace años. Tres antibióticos este año.","¿Qué pedís?"]]
+Mucho esputo todos los días y varias infecciones: bronquiectasias.
+Tomografía para confirmar, cultivo de esputo para elegir el antibiótico, y después la causa. ~ TC + cultivo de esputo + causa
+Si crece Pseudomonas, el pronóstico es peor. ~ Pseudomonas: peor evolución
 
 # 🚬 | EPOC
 == Qué se rompe | ["cards",[["🎈","Enfisema: alvéolos destruidos"],["🤧","Bronquitis crónica: tos y flema"],["〰️","Vía aérea chica: estrecha"]]]
@@ -143,6 +185,14 @@ Los broncodilatadores alivian. El corticoide inhalado reduce las exacerbaciones.
 Más de la mitad son por bacterias: neumococo, Haemophilus y Moraxella. ~ Neumococo, Haemophilus, Moraxella
 La ventilación no invasiva baja la mortalidad y evita intubar. ~ VNI: menos mortalidad e intubación
 El que ya tuvo una, va a tener otra: es el mejor predictor. ~ Mejor predictor: exacerbación previa
+== Caso | ["caso",["🚬","Hombre de 68 años con EPOC. Más disnea y esputo verde hace 3 días. Satura 84 %, somnoliento, pH 7,28, PaCO₂ 65.","¿Qué hacés?"]]
+Es una exacerbación, pero mirá el p H: está reteniendo dióxido de carbono.
+Oxígeno controlado, no a full. Buscá cerca de noventa por ciento. ~ O₂ controlado: saturación cerca de 90 %
+Salbutamol con ipratropio, corticoide y antibiótico, por el esputo verde. ~ SABA + ipratropio + corticoide + antibiótico
+Y con ese p H, ventilación no invasiva: es lo que evita intubar. ~ Acidosis respiratoria: VNI
+== Los dos tipos | ["scale",[["warn","Más enfisema","flaco, sopla, tórax en tonel"],["warn","Más bronquitis","tos y flema, azulado, edema"]]]
+Son dos extremos. La mayoría tiene un poco de cada uno. ~ Espectro: enfisema y bronquitis
+Lo que siempre hay que hacer es dejar el cigarrillo y vacunar contra la gripe. ~ Dejar de fumar + vacuna antigripal
 
 # 🐝 | Enfermedad intersticial
 == Sospecha | ["steps",["Disnea progresiva y tos seca","Tomografía de alta resolución","Causa conocida o desconocida"]]
@@ -154,6 +204,13 @@ Los inmunosupresores acá empeoran. ~ Inmunosupresores: empeoran
 == Con enfermedad del tejido conectivo | ["scale",[["warn","Esclerosis sistémica","50 % en la forma difusa"],["warn","Artritis reumatoide","varón fumador, patrón de panal"],["warn","Dermatomiositis","anticuerpos antisintetasa"]]]
 Debilidad en hombros y caderas, que no puede levantarse de la silla: miositis. Buscá el pulmón. ~ Miositis: buscar enfermedad intersticial ~ Conarem Sub 2026
 La inespecífica tiene mejor pronóstico, y esa sí responde a corticoides. ~ NINE: buen pronóstico, corticoides
+== Caso | ["caso",["👴","Varón de 70 años, exfumador, con disnea y tos seca hace un año. Crepitantes como velcro en las bases y dedos en palillo.","¿Diagnóstico?"]]
+Velcro en las bases, dedos en palillo y mayor de sesenta: fibrosis pulmonar idiopática.
+Tomografía de alta resolución. Si hay panal de abeja basal y subpleural, no necesitás biopsia. ~ Patrón típico: sin biopsia
+Antifibrótico, oxígeno, rehabilitación, y pensar temprano en el trasplante. ~ Antifibrótico + derivar a trasplante
+== Tres intersticiales | ["scale",[["bad","Idiopática","panal, bases, no responde a corticoide"],["ok","Inespecífica","vidrio esmerilado, colágeno, sí responde"],["warn","Sarcoidosis","ganglios hiliares, granulomas"]]]
+Panal y mayor: idiopática. Vidrio esmerilado en mujer con enfermedad del colágeno: inespecífica. ~ Panal: FPI · Vidrio esmerilado: NINE
+Joven con ganglios en los dos hilios: sarcoidosis. ~ Adenopatía hiliar bilateral: sarcoidosis
 
 # 💧 | Derrame pleural
 == ¿Trasudado o exudado? | ["scale",[["ok","Trasudado","insuficiencia cardíaca izquierda, cirrosis"],["bad","Exudado","neumonía, cáncer, embolia, tuberculosis"]]]
@@ -169,6 +226,10 @@ Ojo: el cursillo dice albúmina mayor a tres coma uno. Ese número es de proteí
 Hemotórax: el hematocrito del líquido pasa la mitad del de la sangre. ~ Hemotórax: hematocrito >50 % del periférico ~ Conarem 2020
 Quilotórax: líquido lechoso, por rotura del conducto torácico, casi siempre por cirugía. ~ Quilotórax: triglicéridos >110
 Por cáncer: pulmón, mama y linfoma. En la mujer, pensá en mama. ~ Neoplásico en mujer: mama ~ Conarem 2020
+== Caso | ["caso",["🌡️","Neumonía hace 6 días, sigue con fiebre. Punción pleural: pH 7,10, glucosa 35, pus.","¿Alcanza con antibiótico?"]]
+No alcanza. Hay pus, p H bajo y glucosa baja: es un empiema.
+Tubo de drenaje, además del antibiótico. ~ Empiema: tubo de drenaje
+La glucosa está baja porque las bacterias y los neutrófilos se la comen, y el ácido baja el p H. ~ Glucosa y pH bajos: infección activa
 
 # 🎈 | Neumotórax
 == Espontáneo | ["chest","neumo"]
@@ -178,6 +239,13 @@ El secundario casi siempre es por E P O C, y ese lleva tubo. ~ Secundario: EPOC,
 == A tensión | ["chest","tension"]
 Es una emergencia: el aire entra y no sale, y empuja el mediastino al otro lado. ~ Sin ruidos + mediastino desviado al otro lado
 No esperes la placa. Aguja y después tubo. ~ Descomprimir ya: aguja y luego tubo
+== Caso | ["caso",["🫁","Paciente con respirador. De golpe sube la presión de la vía aérea, cae la tensión y no se oye el lado derecho.","¿Qué hacés primero?"]]
+¿Pedís placa? No. Esto es clínico, y se muere en minutos.
+Descomprimís del lado derecho y después ponés el tubo. ~ Respirador + hipotensión + silencio: descomprimir
+El corazón no se llena porque las venas quedaron aplastadas. Por eso cae la presión. ~ Aplasta las cavas: baja el retorno venoso
+== Chico o grande | ["scale",[["ok","Primario chico y sin síntomas","oxígeno y observar"],["warn","Primario grande","aspirar"],["bad","Secundario o recurrente","tubo; pleurodesis o toracoscopia"]]]
+El oxígeno acelera la reabsorción del aire. ~ Oxígeno: reabsorbe más rápido
+Y si vuelve, se pega la pleura con toracoscopia. ~ Recurrente: toracoscopia y abrasión
 
 # 😴 | Apnea del sueño
 == Sospecha | ["cards",[["😤","Ronca"],["😴","Se duerme de día"],["⚖️","Obesidad"],["💊","Presión que no baja"]]]
@@ -189,4 +257,10 @@ Se confirma con polisomnografía. Con síntomas, desde cinco por hora. Sin sínt
 == Tratamiento | ["cards",[["💨","CPAP"],["⚖️","Bajar de peso"],["🔪","Cirugía: segunda opción"]]]
 El C P A P es lo más eficaz. ~ CPAP: el más eficaz ~ Conarem Sub 2026
 Obesidad extrema con dióxido de carbono alto estando despierto: ya hay hipoventilación. ~ Hipercapnia en vigilia: hipoventilación por obesidad ~ Conarem Sub 2026
+== Qué le hace al cuerpo | ["steps",["Se cierra la garganta","Baja el oxígeno","Se despierta sin darse cuenta","Descarga de adrenalina","Hipertensión, arritmias, ACV"]]
+Cada pausa es como un susto. Si son treinta por hora, toda la noche es un susto. ~ Descarga simpática en cada episodio
+Por eso da hipertensión resistente, fibrilación auricular y accidente cerebrovascular. ~ HTA resistente, FA, ACV, diabetes
+== Caso | ["caso",["😴","Varón de 48 años, IMC 36, ronca, se durmió manejando. Toma tres antihipertensivos y sigue en 160/100.","¿Qué pedís?"]]
+Ronca, se duerme y la presión no baja con tres fármacos.
+Polisomnografía. Si se confirma, C P A P, bajar de peso, y que no maneje con sueño. ~ Polisomnografía → CPAP + bajar de peso
 Con esto cerramos la semana cinco. ¡Respirá, que vas muy bien, doc!

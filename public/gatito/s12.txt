@@ -25,6 +25,14 @@ Y el primer ganglio al que llega es el centinela. ~ Ganglio centinela: primer dr
 == Las causas | ["cards",[["🚬","60–90 %: ambiente"],["🦠","15 %: virus"],["☀️","Sol: piel"],["🧫","H. pylori: estómago"],["🌽","Aflatoxina: hígado"],["🏗️","Asbesto: mesotelioma"]]]
 La mayoría es por el ambiente. Los virus causan quince de cada cien. ~ Ambiente 60–90 %; virus 15 %
 Heridas, inflamación y radiación también. ~ Radiación: el físico mejor conocido
+== Paso a paso | ["steps",["Una célula muta","Se divide más que las otras","Suma otras mutaciones","In situ","Rompe la membrana","Viaja y anida"]]
+No es una mutación, son varias. Por eso el cáncer es más común en los viejos. ~ Hacen falta ≥4–5 mutaciones
+En el colon se ve clarísimo: pólipo chico, pólipo grande, cáncer. Tarda unos diez años. ~ Adenoma → carcinoma: ≈10 años
+Esa es la ventana para la colonoscopia. ~ Ventana para detectar
+== Por dónde se va | ["scale",[["warn","Carcinomas","primero por linfáticos"],["bad","Sarcomas","por sangre: pulmón"],["warn","Ovario","por el peritoneo"]]]
+Los carcinomas van a ganglios. Los sarcomas, por sangre al pulmón. ~ Carcinoma: linfática · Sarcoma: hematógena
+Del colon, al hígado, por la vena porta. ~ Colon: hígado por la porta
+De mama y próstata, al hueso. ~ Mama y próstata: hueso
 
 # 👨‍👩‍👧 | Cáncer que se hereda
 == ¿Cuándo sospechar? | ["cards",[["👶","Muy joven"],["↔️","En los dos lados"],["🔢","Varios tumores"],["👨","Mama en un varón"],["👨‍👩‍👧","Repetido en la familia"]]]
@@ -35,6 +43,13 @@ A P C sin operar termina en cáncer de colon. ~ APC: poliposis adenomatosa famil
 == Lynch y RET | ["scale",[["bad","Lynch 1","colon temprano, cerca de los 44"],["bad","Lynch 2","colon + endometrio, uréter, ovario"],["bad","MEN 2A","medular + feocromocitoma + paratiroides"],["bad","MEN 2B","medular + marfanoide + neuromas"]]]
 Lynch: colon sin poliposis, con inestabilidad de microsatélites. ~ Lynch: inestabilidad de microsatélites
 R E T: carcinoma medular de tiroides. Está en las dos, la A y la B. ~ RET: carcinoma medular, MEN 2A y 2B ~ Conarem 2018
+== Caso | ["caso",["🧬","Mujer de 31 años con cáncer de mama. Su mamá tuvo mama a los 38, su tía ovario a los 45.","¿Qué le pedís?"]]
+Joven, y mama con ovario en la familia: B R C A. ~ Mama joven + ovario familiar: BRCA
+Si es positivo, resonancia desde los veinticinco, y hablar de cirugía preventiva. ~ BRCA +: RM anual, cirugía profiláctica
+Los ovarios se sacan entre los treinta y cinco y cuarenta, cuando ya tuvo hijos. ~ Ooforectomía: 35–40 años
+== Cuándo operar antes | ["scale",[["bad","APC","colectomía en la adolescencia o juventud"],["bad","RET (MEN 2)","sacar la tiroides en la niñez"],["warn","BRCA","mama y ovarios, a elección"],["warn","Lynch","colonoscopia cada 1–2 años desde los 20–25"]]]
+En estos síndromes se opera antes de que aparezca. ~ Cirugía profiláctica
+En el M E N dos, primero descartá feocromocitoma. Si no, la anestesia lo mata. ~ MEN 2: feocromocitoma primero
 
 # 🔎 | Biopsia, TNM y marcadores
 == La biopsia | ["scale",[["ok","Aguja fina","rápida, pero no muestra la arquitectura"],["warn","Incisional","saca un pedazo: lesiones grandes"],["ok","Escisional","saca todo con margen"]]]
@@ -48,6 +63,17 @@ Mama avanzada: C A quince tres. ~ CA 15-3 ~ Conarem Sub 2025
 Alfafetoproteína en tumores germinales: saco vitelino. ~ AFP: tumor del saco vitelino ~ Conarem 2020
 == Nódulo pulmonar | ["chest","normal"]
 La mayoría aparece por casualidad en una placa. ~ Nódulo solitario: hallazgo incidental ~ Conarem Sub 2024
+== Caso | ["caso",["📈","Operado de cáncer de colon hace 1 año. El CEA era 3, ahora 14. Se siente bien.","¿Qué hacés?"]]
+El C E A sube antes que los síntomas: volvió. ~ CEA en ascenso: recurrencia
+Tomografía de tórax, abdomen y pelvis, y colonoscopia. ~ TC + colonoscopia
+Buscá en el hígado. Si es una sola metástasis, se puede operar y curar. ~ Metástasis hepática única: resecable
+== Sirve para una cosa u otra | ["cards",[["🔍","Buscar en sanos: casi ninguno"],["🎯","Ayudar al diagnóstico: AFP, hCG"],["📉","Ver si responde"],["🔁","Ver si vuelve"]]]
+Un marcador normal no descarta, y uno alto no confirma. ~ Ni descarta ni confirma
+Alfafetoproteína mayor a cuatrocientos en un cirrótico con nódulo: hepatocarcinoma. ~ AFP >400 + cirrosis + nódulo: hepatocarcinoma
+El C A ciento veinticinco sube en ovario, pero también en endometriosis y en la menstruación. ~ CA 125: ovario, inespecífico
+== Biopsiar bien | ["steps",["Que quede en la línea de la cirugía","En miembros: incisión a lo largo","Sarcoma: aguja gruesa","Melanoma: sacar todo con margen fino"]]
+El trayecto de la biopsia tiene que salir después con la pieza. Pensalo antes. ~ Trayecto incluido en la resección
+Melanoma: nunca lo raspes, porque perdés la profundidad. ~ Melanoma: escisional, mide el Breslow
 
 # 💊 | Tratar el cáncer
 == Las piezas | ["scale",[["ok","Cirugía y radio","control local"],["ok","Quimio, hormonas, inmuno","control a distancia"],["warn","Neoadyuvante","antes de operar"],["warn","Adyuvante","después de operar"]]]
@@ -59,6 +85,14 @@ Pegan donde las células se dividen rápido: médula, mucosas y pelo. ~ Tóxicos
 == Prevenir | ["cards",[["💊","Tamoxifeno: mama"],["💉","Vacuna de hepatitis B"],["🔪","Cirugía profiláctica: APC, BRCA"]]]
 Tamoxifeno en mujeres de alto riesgo. ~ Tamoxifeno: quimioprevención de mama
 Radioterapia después de operar: esperar tres o cuatro semanas. ~ Radio posoperatoria: 3–4 semanas
+== Toxicidad con nombre | ["cards",[["🫀","Doxorrubicina: corazón"],["🫁","Bleomicina: pulmón"],["🫘","Cisplatino: riñón y oído"],["🖐️","Vincristina: nervios"],["🩸","Ciclofosfamida: vejiga"]]]
+Cada uno tiene su órgano. Eso sí cae. ~ Un órgano por fármaco
+Doxorrubicina, corazón. Bleomicina, pulmón. Cisplatino, riñón. ~ Doxo: corazón · Bleo: pulmón · Cis: riñón
+Ciclofosfamida: cistitis con sangre. Se previene con mesna. ~ Ciclofosfamida: mesna
+== Caso | ["caso",["🌡️","Diez días después de la quimio. Fiebre de 38,5. Neutrófilos 300.","¿Esperás los cultivos?"]]
+Neutropenia febril. Es una urgencia, aunque se lo vea bien. ~ <500 neutrófilos + fiebre: urgencia
+Cultivos y antibiótico contra Pseudomonas en la primera hora. ~ Antipseudomonas en <1 h
+Piperacilina tazobactam o cefepima. ~ Pip-tazo o cefepima
 
 # 🛡️ | Rechazo
 == El reloj | ["time",[["Minutos a horas","hiperagudo"],["Días a semanas","agudo: el más común"],["Después, lento","crónico: fibrosis"]]]
@@ -70,6 +104,15 @@ Lo que mata al injerto es la coagulación intravascular. ~ Evento final: coagula
 El agudo mezcla células y anticuerpos. ~ Agudo: celular + humoral ~ Conarem 2020
 == Las palabras | ["cards",[["Auto","de vos mismo"],["Alo","de otra persona"],["Xeno","de otra especie"],["Ortotópico","mismo lugar"],["Heterotópico","otro lugar"]]]
 Alotrasplante es entre personas. El hígado va en su lugar, y el riñón en otro. ~ Hígado: ortotópico · Riñón: heterotópico
+== Caso | ["caso",["🫘","Trasplante renal hace 3 semanas. Baja la orina y sube la creatinina. Tacrolimus en nivel normal, eco sin obstrucción.","¿Qué sospechás?"]]
+Tres semanas: por el tiempo, rechazo agudo. ~ Semanas: agudo
+Antes descartaste lo otro: obstrucción, vasos y tóxico por tacrolimus. ~ Descartar obstrucción, vascular, toxicidad
+Biopsia para confirmar, y pulsos de corticoide. ~ Biopsia → metilprednisolona
+Si es por anticuerpos, plasmaféresis e inmunoglobulina. ~ Humoral: plasmaféresis + IgIV
+== Cómo evitarlo | ["steps",["Grupo ABO compatible","HLA lo más parecido posible","Prueba cruzada negativa","Inmunosupresión de por vida"]]
+La prueba cruzada mezcla suero del receptor con células del donante. Si reacciona, no se trasplanta. ~ Prueba cruzada +: contraindica
+Eso hizo casi desaparecer el hiperagudo. ~ Previene el hiperagudo
+Injerto contra huésped es al revés: las células del donante atacan. Típico de médula ósea. ~ Injerto contra huésped: médula ósea
 
 # 💊 | Inmunosupresores e infecciones
 == Cada uno con su problema | ["scale",[["warn","Tacrolimus","diabetes nueva, riñón"],["warn","Ciclosporina","riñón, potasio alto"],["warn","Micofenolato","diarrea; teratógeno"],["warn","Azatioprina","médula; cuidado con alopurinol"],["warn","Sirolimus","triglicéridos"]]]
@@ -81,6 +124,14 @@ Al principio, las quirúrgicas: E. coli y Enterococcus en el abdomen. ~ Temprana
 Trimetoprima sulfa previene Pneumocystis. ~ TMP-SMX: previene Pneumocystis
 == Los cánceres | ["cards",[["🧴","Piel no melanoma"],["🩸","Linfoma: Epstein-Barr"],["🟣","Kaposi"]]]
 Con tanta inmunosupresión aparecen cáncer de piel, linfoma y Kaposi. ~ Piel, linfoma no Hodgkin, Kaposi
+== Caso | ["caso",["🤒","Trasplantado de riñón hace 3 meses. Fiebre, blancos bajos, diarrea y transaminasas altas.","¿Qué virus?"]]
+Entre el primer y el sexto mes, el rey es el citomegalovirus. ~ 1–6 meses: CMV
+Fiebre con leucopenia, y un órgano tomado. ~ Fiebre + leucopenia: CMV
+Ganciclovir. Y se previene con valganciclovir. ~ Ganciclovir; profilaxis: valganciclovir
+== Interacciones | ["scale",[["bad","Suben el tacrolimus","claritromicina, azoles, diltiazem, pomelo"],["bad","Lo bajan","rifampicina, fenitoína, hierba de San Juan"]]]
+Antes de darle un antibiótico a un trasplantado, pensá en el citocromo. ~ CYP3A4: revisar interacciones
+Un azol lo intoxica. La rifampicina lo hace rechazar. ~ Azoles: toxicidad · Rifampicina: rechazo
+Y ninguna vacuna de virus vivos. ~ Sin vacunas vivas
 
 # 🫘 | Órgano por órgano
 == Riñón | ["scale",[["ok","Dónde","fosa ilíaca derecha"],["bad","No","infección activa, cáncer activo, drogas"],["ok","Sí se puede","VIH controlado, CD4 >200; hepatitis crónica"]]]
@@ -93,6 +144,14 @@ La complicación vascular es la de la arteria hepática, con mortalidad de cincu
 == Los otros | ["cards",[["🫀","Corazón: isquémica; mata la coronariopatía"],["🫁","Pulmón: bronquiolitis obliterante"],["🍬","Páncreas: cura la diabetes tipo 1"],["🌀","Intestino: el que más se rechaza"]]]
 El intestino es el que más se rechaza, porque tiene mucho tejido linfoide. ~ Mayor rechazo: intestino
 En el pulmón, el rechazo crónico es la bronquiolitis obliterante. ~ Pulmón: bronquiolitis obliterante
+== A quién le toca el hígado | ["cards",[["MELD","bilirrubina, INR, creatinina, sodio"],["≥15","entrar en lista"],["Milán","1 tumor ≤5 cm o 3 ≤3 cm"]]]
+Se ordena por gravedad, con el M E L D. ~ MELD: prioriza la lista
+Con hepatocarcinoma se usan los criterios de Milán. ~ Milán: 1 ≤5 cm o hasta 3 ≤3 cm
+Paracetamol con falla grave: criterios del King's College. ~ Falla aguda: King's College
+== Muerte encefálica | ["steps",["Coma con causa conocida","Sin fármacos ni frío","Sin reflejos de tronco","Prueba de apnea positiva"]]
+Primero hay que descartar sedantes e hipotermia. ~ Excluir sedantes, hipotermia
+Prueba de apnea: sin respirador, sube el dióxido de carbono y no respira. ~ Apnea: PaCO₂ ≥60 sin esfuerzo
+Los reflejos de la médula pueden estar, y no la descartan. ~ Reflejos medulares: no la excluyen
 
 # ✅ | Seguridad del paciente
 == Las palabras del examen | ["scale",[["ok","Cuasi error","casi pasa, no lesionó"],["warn","Evento adverso","lesión por el tratamiento, no por la enfermedad"],["bad","Negligencia","por debajo del estándar"],["bad","Centinela","muerte o daño grave inesperado"]]]
@@ -103,6 +162,13 @@ Antes de cortar se confirma el antibiótico profiláctico. ~ Pausa antes de la i
 == Nunca debería pasar | ["cards",[["🧽","Dejar una compresa"],["↔️","Operar el lado equivocado"],["🩸","Sangre incompatible"]]]
 Lo que más se olvida son las compresas. Más riesgo en urgencias y en obesos. ~ Más olvidado: compresas de abdomen
 El lado equivocado casi siempre es por mala comunicación. ~ Sitio equivocado: >70 % comunicación
+== Caso | ["caso",["💉","La enfermera estaba por pasar una ampicilina a un alérgico. Se dio cuenta al leer la pulsera. No llegó a ponerla.","¿Qué fue?"]]
+No llegó al paciente y no hubo daño: cuasi error. ~ Cuasi error ~ Conarem 2025
+¿Se anota igual? Sí. Es el aviso gratis antes de la tragedia. ~ Reportar siempre: oportunidad de mejora
+== Queso suizo | ["steps",["Cansancio","Orden verbal mal escuchada","Nadie revisó la lista","Los agujeros se alinean","Daño"]]
+Casi nunca es culpa de uno solo. Son varias fallas que se alinean. ~ Modelo del queso suizo
+Por eso se arregla el sistema, no se busca al culpable. ~ Enfoque en el sistema
+Repetir en voz alta la orden evita muchos errores. ~ Comunicación en circuito cerrado
 
 # ⚠️ | Complicaciones que tenés que conocer
 == Procedimientos | ["scale",[["warn","Vía central","neumotórax: placa siempre"],["bad","Traqueostomía","fístula con el tronco braquiocefálico"],["bad","Endoscopia","perforación"],["warn","Contraste","hidratar antes y después"]]]
@@ -115,4 +181,15 @@ Transfundir con hemoglobina menor a siete. ~ Transfusión: Hb <7
 == Temperatura | ["scale",[["bad","Hipertermia maligna","succinilcolina o gases: dantroleno"],["warn","Menos de 35 °C","arritmias"]]]
 Sube la fiebre de golpe en la anestesia, con rigidez: dantroleno. ~ Hipertermia maligna: dantroleno
 El cursillo tiene un error: dice que la hiponatremia es por falta de líquidos. Esa es la hipernatremia. ~ 📝 Nota: poco líquido: hipernatremia · Sobrecarga: hiponatremia
+== Fiebre después de operar | ["time",[["Día 1–2","pulmón: atelectasia"],["Día 3–5","orina: sonda"],["Día 5–7","herida"],["Día 5–10","trombosis, absceso, fuga"],["Cualquier día","fármacos, catéter"]]]
+El día te orienta. Pulmón, orina, herida, piernas. ~ Pulmón → orina → herida → venas
+Si es en las primeras horas, con herida horrible: estreptococo o Clostridium. ~ <24–48 h: estreptococo o Clostridium
+== Caso | ["caso",["🫃","Colectomía hace 6 días. FC 125, fiebre, dolor que aumenta, íleo que no se va.","¿Antibiótico y esperar?"]]
+Taquicardia que no se explica en el día seis: la anastomosis se abrió. ~ Taquicardia inexplicada: fuga anastomótica
+Tomografía con contraste. Si está inestable, quirófano. ~ TC con contraste; inestable: reoperar
+Absceso solo y estable: drenaje con aguja. ~ Absceso: drenaje percutáneo
+== Realimentación | ["steps",["Desnutrido grave","Le das glucosa","La insulina mete fósforo a la célula","Fósforo muy bajo","No respira, arritmias"]]
+Si hace días que no come, no arranques a full. ~ Empezar bajo, subir de a poco
+Lo que cae es el fósforo, y también potasio y magnesio. ~ ↓Fósforo, ↓K, ↓Mg
+Y tiamina antes de la glucosa. ~ Tiamina primero
 Con esto cerramos la semana doce. ¡Una menos, doc!
