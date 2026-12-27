@@ -1186,6 +1186,7 @@ select{max-width:100%;min-width:0}.row:has(>select){flex-wrap:wrap}.row>select{f
 .htl{list-style:none;margin:0;padding:0}.htl li{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;padding:7px 0;border-top:1px dashed rgba(0,0,0,.12)}.htl li:first-child{border-top:0}.hpill{display:inline-block;min-width:92px;text-align:center;font-weight:800;font-size:13px;padding:3px 8px;border-radius:999px;background:var(--soft,#f3e8ec);color:var(--acc,#8a1538);white-space:nowrap}
 @media(max-width:420px){.hpill{min-width:78px;font-size:12px}}
 
+.exd{clear:both;margin-top:8px;border-top:1px solid var(--line)}.exd>summary{cursor:pointer;font-weight:700;padding:11px 0}.exd .srcbox>b:first-child{display:none}
 .exl{white-space:pre-line;display:block;margin-top:4px}
 
 .tbl{display:grid;gap:2px}.tbrow{display:grid;grid-template-columns:26px minmax(0,1fr) 40px auto;gap:8px;align-items:center;padding:7px 0;border-top:1px dashed rgba(0,0,0,.12)}.tbrow:first-child{border-top:0}
@@ -1356,7 +1357,7 @@ function examView(){
   let fb='';
   if(show){
     if(k<0)fb=`<div class="fb">Esta pregunta no tiene respuesta oficial en tus archivos. Si sabés cuál es, guardala: <span class="row" style="margin-top:8px">${it.order.map((oi,j)=>`<button class="chip" data-setkey="${oi}">${L[j]}</button>`).join('')}</span></div>`;
-    else fb=`<div class="fb"><div style="float:right;margin:-4px -4px 4px 8px">${spkBtn('spkx','Escuchar')}</div><b style="color:${it.pick===k?'var(--ok)':'var(--bad)'}">${it.pick===k?'Correcta.':'Incorrecta.'}</b> La respuesta es la ${L[it.order.indexOf(k)]}.${it.pick!==k?rvBox(q):''}${q.ex?`<br><span class="small">${q.exsrc?'Explicación ('+esc(q.exsrc)+')':q.y?'Notas del archivo':'Explicación'}: <span class="exl">${esc(q.ex)}</span></span>`:''}${!q.ex&&q.px?`<div class="pxn">· Posible explicación (${esc(q.pxs)}, verificala): ${esc(q.px)}</div>`:''}${q.nt?`<br><span class="small mute">${esc(q.nt)}</span>`:''}${srcBox(q,it.pick!==k)}</div>`;
+    else fb=`<div class="fb"><div style="float:right;margin:-4px -4px 4px 8px">${spkBtn('spkx','Escuchar')}</div><b style="color:${it.pick===k?'var(--ok)':'var(--bad)'}">${it.pick===k?'Correcta.':'Incorrecta.'}</b> La respuesta es la ${L[it.order.indexOf(k)]}.${it.pick!==k?rvBox(q):''}${exPleg(q)}${(s=>s&&`<details class="exd" data-fk="ex:src" ${peOpen('ex:src',0)?'open':''}><summary>📖 De dónde sale la respuesta</summary>${s}</details>`)(srcBox(q,it.pick!==k))}</div>`;
   }
   return `<div class="top"><div><h2 style="margin:0">${esc(EX.title)}</h2><span class="mute small">${EX.mode==='simulacro'?'Simulacro: se corrige al final':EX.mode==='estudio'?'Rendir y repasar: si fallás, te muestra la respuesta y qué repasar':'Práctica: se corrige al responder'}</span>${EX.mode==='simulacro'&&!EX.fin?' <button class="chip small" id="corrnow">✔️ Corregir al instante</button>':EX.mode==='practica'&&!EX.fin?' <button class="chip small" id="corrend">Corregir al final</button>':''}</div>
    <div class="row"><span class="mute small">${EX.qlim?'Te quedan':'Esta pregunta'} <b id="qclock">${EX.qlim?fmt(EX.qlim):'0:00'}</b></span><span class="clock" id="clock" title="${EX.nolim?'Tiempo que llevás':'Tiempo que queda'}">${EX.nolim?fmt(EX.total-EX.left):fmt(Math.max(0,EX.left))}</span><button class="btn" id="expause" title="Pausar: el reloj se detiene y queda guardado">⏸ Pausar</button><button class="btn" id="end">Terminar</button></div></div>
@@ -1395,6 +1396,9 @@ function reviewItem(q,pick,num,extra){const k=ans(q);
   return `<div class="item" id="it${q.id}">${extra||''}<div class="meta">${num?num+'. ':''}${esc(SHORT[q.s])} · ${origin(q)}${k>=0&&pick>=0?(pick===k?' · <b style="color:var(--ok)">correcta</b>':' · <b style="color:var(--bad)">incorrecta</b>'):pick===-2?'':pick<0&&k>=0?' · <b style="color:var(--bad)">sin responder</b>':''}${k<0?' · <span class="tag">sin clave</span>':''}</div>
   <div style="margin-bottom:6px">${esc(q.q)}</div>${q.o.map((o,i)=>`<div class="small" style="padding:2px 0;${i===k?'color:var(--ok);font-weight:700':i===pick?'color:var(--bad);text-decoration:line-through':''}">${L[i]}. ${esc(o)}</div>`).join('')}${sugNote(q,null,true)}${q.ex&&pick!==-3?`<details class="small mute" style="margin-top:6px"><summary>Ver explicación</summary><span class="exl">${esc(q.ex)}</span>${q.ref?' · '+esc(q.ref):''}</details>`:q.px&&pick!==-3?`<details class="small mute" style="margin-top:6px"><summary>Ver posible explicación</summary>${esc(q.px)} <i>(${esc(q.pxs)}, verificala)</i></details>`:''}${k>=0&&pick!==-3&&!q.memo&&hasSrc(q)?`<details class="small" style="margin-top:6px"><summary>📖 De dónde sale</summary>${srcBox(q)}</details>`:''}</div>`}
 function rvTitle(q){if(!q.rv||!RI)return '';const w=RI.find(x=>x.wk===q.rv[0]);return w?`${WKL(w.wk)} · ${w.h[q.rv[1]]||''}`:''}
+// Explicación plegable: recuerda si la última vez la dejaste abierta o cerrada
+function exPleg(q){const c=q.ex?`<span class="exl">${esc(q.ex)}</span>`:q.px?`<div class="pxn">Posible explicación (${esc(q.pxs)}, verificala): ${esc(q.px)}</div>`:'',n=q.nt?`<div class="small mute">${esc(q.nt)}</div>`:'';
+  return c||n?`<details class="exd" data-fk="ex:txt" ${peOpen('ex:txt',0)?'open':''}><summary>💡 ${q.ex&&q.exsrc?'Explicación ('+esc(q.exsrc)+')':q.ex&&q.y||!c?'Notas del archivo':'Explicación'}</summary><div class="small">${c}${n}</div></details>`:''}
 function rvBox(q){
   const t=rvTitle(q),tags=q.t&&q.t.length?q.t.map(x=>`<span class="tag">${esc(x)}</span>`).join(' '):'';
   if(!t&&!tags)return '';
@@ -2522,7 +2526,7 @@ function jugar(){
   const q=G.q,k=ans(q),done=G.pick>=0||G.timeout;
   return `<h1>Jugar</h1>${hud}<div class="qbox"><div class="meta"><span class="tag hot">${esc(G.cur.l)}</span> · <span class="subj s-${esc(q.s.split(' ')[0])}">${esc(SHORT[q.s])}</span> · ${q.memo?'Para memorizar':origin(q)} ${done||!TM.game?'':`· ⏱️ <b id="gclock">${fmt(G.left)}</b>`}</div>
    <p class="qtext">${esc(q.q)}</p>${G.order.map((oi,j)=>{let c='opt';if(done){if(oi===k)c='opt ok';else if(G.pick===oi)c='opt no'}return `<button class="${c}" data-gans="${oi}" ${done?'disabled':''}><span class="bub">${L[j]}</span><span>${esc(q.o[oi])}</span></button>`}).join('')}
-   ${done?`<div class="fb"><b style="color:${G.pick===k?'var(--ok)':'var(--bad)'}">${G.timeout?'Se acabó el tiempo.':G.pick===k?'¡Correcta! +'+G.last:'Incorrecta.'}</b> La respuesta es la ${L[G.order.indexOf(k)]}.${q.ex?`<br><span class="small"><span class="exl">${esc(q.ex)}</span></span>`:q.px?`<div class="pxn">· Posible explicación (${esc(q.pxs)}, verificala): ${esc(q.px)}</div>`:''}</div>
+   ${done?`<div class="fb"><b style="color:${G.pick===k?'var(--ok)':'var(--bad)'}">${G.timeout?'Se acabó el tiempo.':G.pick===k?'¡Correcta! +'+G.last:'Incorrecta.'}</b> La respuesta es la ${L[G.order.indexOf(k)]}.${exPleg(q)}</div>
    ${q.memo?'':srcBox(q)}<div class="nav2"><span></span><button class="btn pri" id="gnext">${G.lives?'Seguir girando':'Ver resultado'}</button></div>`:''}</div>`;
 }
 function gNewQ(o){let q;
