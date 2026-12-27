@@ -108,3 +108,80 @@ window.masAfter=function(h){const app=document.getElementById('app');if(!app)ret
   pide()};
 if(['anios','fcm','gineco','plan','memorizar','cronograma','tests','estudio','apartados'].includes(location.hash.slice(1))){if(EL.B.length)render()}else masAfter(document.getElementById('app')?.dataset.page);
 })();
+/* ================= Respuesta marcada en el material ================= */
+(()=>{
+const css=document.createElement('style');css.textContent=`.hlpq{background:#ffd23f;color:#1a1200;border-radius:4px;padding:1px 2px;font-weight:700;box-decoration-break:clone;-webkit-box-decoration-break:clone}.hlpt{display:inline-block;margin:0 0 8px;padding:4px 10px;border-radius:999px;background:#1f1630;color:#fff;font-size:13px;font-weight:700}`;document.head.appendChild(css);
+const nz=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+/* busca la frase dentro del párrafo (sin mirar espacios, acentos ni signos) y la pinta */
+window.marcaResp=function(e,h){if(e.querySelector('.hlpq'))return;const T=[];const w=document.createTreeWalker(e,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode())T.push(n);
+  const C=[];T.forEach(t=>{for(let i=0;i<t.data.length;i++){const c=nz(t.data[i]);if(/^[a-z0-9]/.test(c))C.push([c[0],t,i])}});
+  const S=C.map(x=>x[0]).join(''),Q=nz(h.q.replace(/…$/,'')).replace(/[^a-z0-9]/g,'');if(Q.length<8)return;
+  let a=S.indexOf(Q),b=a+Q.length-1;
+  if(a<0){const p=S.indexOf(Q.slice(0,28)),u=S.indexOf(Q.slice(-28),Math.max(0,p));if(p>=0){a=p;b=u>=p&&u-p<Q.length*1.6?u+27:Math.min(S.length-1,p+Q.length-1)}else if(u>=0){b=u+27;a=Math.max(0,b-Q.length+1)}else return}
+  const desde=C[a],hasta=C[b];let on=false,first=null;
+  T.forEach(t=>{const s=t===desde[1],f=t===hasta[1];if(s)on=true;if(on&&t.data.length){const i=s?desde[2]:0;let j=f?hasta[2]+1:t.data.length;if(f)while(j<t.data.length&&/[.,;:)%]/.test(t.data[j]))j++;if(j>i&&t.data.slice(i,j).trim()){let m=t;if(i)m=m.splitText(i);if(j-i<m.data.length)m.splitText(j-i);const k=document.createElement('span');k.className='hlpq';m.replaceWith(k);k.appendChild(m);first=first||k}}if(f)on=false});
+  if(first){first.id='hlpq';const l=document.createElement('span');l.className='hlpt';l.textContent=h.c===1?'📍 Lo más relacionado con la pregunta':'📍 Acá aparece la respuesta';e.prepend(l,document.createElement('br'))}};
+
+/* ================= Caras del corazón ================= */
+const {esc,shuffle,peOpen}=EL;
+const GEN='Dato general de ECG: el cursillo no lo trae.';
+const CARAS=[
+ {k:'inf',n:'Cara inferior (diafragmática)',e:'⬇️',up:['DII','DIII','aVF'],art:'Coronaria derecha (a veces la circunfleja)',c:['La isquemia de la cara inferior induce cambios en DII, DIII y aVF','Conarem 2021'],x:'Conviene mirar V4R: el infarto inferior puede sumar el ventrículo derecho.'},
+ {k:'ant',n:'Pared anterior completa (anterior extenso)',e:'🔥',up:['V1','V2','V3','V4','V5','V6','DI','aVL'],art:'Descendente anterior',c:['La isquemia transmural aguda de pared anterior produce elevación del ST o aumento de la positividad de ondas T en precordiales V1-V6, DI y aVL',''],x:'Se divide en septal, anterior, lateral baja y lateral alta.'},
+ {k:'sep',n:'Cara septal',e:'🧱',up:['V1','V2'],art:'Descendente anterior',f:'Medicina Interna 2010: si el infarto es solo septal, la onda Q se ve en V1-V2.'},
+ {k:'med',n:'Cara anterior',e:'🎯',up:['V3','V4'],art:'Descendente anterior',g:1},
+ {k:'lab',n:'Cara lateral baja',e:'👉',up:['V5','V6'],art:'Circunfleja (o la descendente anterior)',g:1},
+ {k:'laa',n:'Cara lateral alta',e:'↗️',up:['DI','aVL'],art:'Circunfleja (o la primera diagonal)',g:1},
+ {k:'pos',n:'Pared posterior',e:'🪞',up:[],dn:['V1','V2','V3'],art:'Circunfleja (o la coronaria derecha)',c:['La isquemia de la pared posterior produce depresiones especulares del ST en V1-V3',''],x:'Se ve en espejo: el ST baja en vez de subir. Se confirma con V7, V8 y V9.'},
+ {k:'vd',n:'Ventrículo derecho',e:'◀️',up:['V4R'],art:'Coronaria derecha',c:['La isquemia del ventrículo derecho produce elevación del ST en precordiales derechas','Conarem 2026'],c2:'El tratamiento consiste en la expansión de volumen para conservar en niveles apropiados la precarga del ventrículo derecho (Conarem Sub 2026).',x:'Suele acompañar al infarto inferior.'}];
+const CK=Object.fromEntries(CARAS.map(c=>[c.k,c])),D12=['DI','aVR','V1','V4','DII','aVL','V2','V5','DIII','aVF','V3','V6'];
+const ders=c=>(c.up.length?c.up:c.dn).join(', ').replace(/, ([^,]*)$/,' y $1');
+const dcorta=c=>c.k==='ant'?'V1 a V6, DI y aVL':c.k==='pos'?'V1 a V3, con el ST descendido':c.k==='vd'?'V4R (precordiales derechas)':ders(c);
+const css2=document.createElement('style');css2.textContent=`
+.ecg12{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin:12px 0;padding:6px;border-radius:12px;background:#fff5f5;border:1px solid #f1b9b9;color:#1a1a1a}
+.ecg12 .de{position:relative;padding:18px 2px 2px;border-radius:8px;border:2px solid transparent;background:transparent;min-width:0;font:inherit;color:inherit;margin:0;opacity:1}.ecg12 .de b{position:absolute;left:5px;top:2px;font-size:13px}.ecg12 .de svg{display:block;width:100%;height:auto;max-width:none;margin:0}
+.ecg12 .de.on{background:#ffe08a;border-color:#c8102e}.ecg12 .de.dn{background:#cfe3ff;border-color:#1f5fbf}.ecg12 .de .inv{transform:scaleY(-1)}
+.coraz{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:14px;align-items:center}.coraz svg.cz{width:100%;max-width:230px;height:auto;margin:auto;display:block}
+.cz .r{fill:#f3c9c9;stroke:#fff;stroke-width:2.5;cursor:pointer;transition:fill .15s}.cz .r.on{fill:#d3172f}.cz text{font:700 12px system-ui,sans-serif;fill:#3a0d12;pointer-events:none;text-anchor:middle}.cz text.on{fill:#fff}
+@media(max-width:560px){.coraz{grid-template-columns:1fr}}
+.czt dt{font-weight:700;margin-top:8px}.czt dd{margin:2px 0 0}`;document.head.appendChild(css2);
+const ecg12=(c,luz,extra)=>{const L=extra||c&&c.k==='vd'?[...D12,'V4R']:D12;return `<div class="ecg12" role="img" aria-label="Esquema de ECG de 12 derivaciones">${L.map(d=>{const u=c&&(c.up.includes(d)||c.k==='vd'&&['DII','DIII','aVF'].includes(d)&&!luz),b=c&&c.dn&&c.dn.includes(d);return `<div class="de ${luz&&u?'on':luz&&b?'dn':''}"><b>${d}</b><div class="${d==='aVR'?'inv':''}">${ecgSvg(u?'stemi':b?'stdep':'normal')}</div></div>`}).join('')}</div>`};
+/* esquema propio: corazón visto de frente, con las paredes separadas */
+const dib=k=>{const on=x=>{const g={ant:['sep','med','lab','laa']}[k]||[k];return g.includes(x)?'on':''},TX=[],R=(x,d,tx,ty,t)=>{TX.push(`<text class="${on(x)}" x="${tx}" y="${ty}">${t}</text>`);return `<path data-cz="${x}" class="r ${on(x)}" d="${d}"/>`};
+  return `<svg class="cz" viewBox="0 0 240 250" role="img" aria-label="Esquema del corazón: ${esc(CK[k].n)}"><path d="M92,52 Q88,18 112,12 M112,50 Q112,22 140,16 M138,50 Q150,26 168,30" fill="none" stroke="#b9606a" stroke-width="13" stroke-linecap="round"/>
+  ${R('pos','M150,48 Q214,40 226,104 Q230,138 214,160 L196,150 Q206,96 150,62 Z',214,92,'Post.')}
+  ${R('vd','M96,56 Q34,52 28,112 Q26,158 74,190 L104,204 L96,128 Z',62,124,'V. der.')}
+  ${R('sep','M98,56 L124,56 L130,130 L112,204 L104,204 L98,128 Z',112,100,'Septal')}
+  ${R('med','M126,56 L152,64 L158,132 L142,210 L114,204 L132,130 Z',143,172,'Ant.')}
+  ${R('laa','M154,64 Q188,72 196,112 L160,118 Z',174,100,'Lat. a.')}
+  ${R('lab','M160,121 L197,115 Q200,150 176,180 L150,190 Z',177,152,'Lat. b.')}
+  ${R('inf','M72,192 L112,208 L144,213 L178,183 Q160,236 132,240 Q100,236 72,192 Z',128,229,'Inferior')}${TX.join('')}</svg>`};
+let CSEL='inf';
+const ficha=c=>`<dl class="czt" style="margin:0"><dt>📍 Derivaciones</dt><dd>${dcorta(c)}</dd><dt>🩸 Arteria</dt><dd>${esc(c.art)} <span class="mute small">(dato general)</span></dd></dl>`;
+const mapa=()=>{const c=CK[CSEL];return `<div class="row" style="gap:6px;margin:0 0 12px">${CARAS.map(x=>`<button class="chip small" data-cz="${x.k}" aria-pressed="${x.k===CSEL}">${x.e} ${esc(x.n.replace(/^Cara |^Pared | \(.*\)/g,'').replace(/^./,m=>m.toUpperCase()))}</button>`).join('')}</div><div class="coraz">${dib(CSEL)}<div><h3 style="margin:0 0 4px">${esc(c.n)}</h3>${ficha(c)}</div></div>${ecg12(c,1)}<p class="small mute" style="margin:0">Amarillo: el ST sube. Celeste: el ST baja. Son dibujos simplificados para aprender dónde mirar.</p>`};
+window.corazonPage=function(){const ex=reales();return `<h1>🫀 Caras del corazón</h1><p class="mute" style="max-width:66ch">Qué cara está afectada según las derivaciones del ECG. Tocá una cara en el dibujo o en los botones.</p>
+  <div class="mbar"><button class="chip small" data-mall="0">📁 Plegar todo</button><button class="chip small" data-mall="1">📂 Desplegar</button></div>
+  <details class="card cpcfg" data-fk="cz:mapa" ${peOpen('cz:mapa',1)?'open':''}><summary><b>🗺️ Mapa del corazón y su ECG</b></summary><div id="czmapa" style="margin-top:12px">${mapa()}</div></details>
+  <details class="card cpcfg" data-fk="cz:test" ${peOpen('cz:test',1)?'open':''}><summary><b>✍️ Tests para practicar</b></summary><div class="row" style="gap:8px;margin-top:12px"><button class="btn pri" data-czt="ecg">Mirar el ECG y decir la cara</button><button class="btn" data-czt="todo">Test completo</button><button class="btn" data-czt="real">Preguntas de examen (${ex.length})</button></div><p class="small mute" style="margin:10px 0 0">Los dos primeros los arma la app con esta tabla. Las de examen son preguntas reales de tu banco.</p></details>
+  <details class="card cpcfg" data-fk="cz:caras" ${peOpen('cz:caras',1)?'open':''}><summary><b>📋 Cada cara, una por una</b> <span class="mute small">· ${CARAS.length}</span></summary>${CARAS.map(c=>`<details class="tst" data-fk="cz:${c.k}" ${peOpen('cz:'+c.k,0)?'open':''}><summary><span><b>${c.e} ${esc(c.n)}</b><br><span class="mute small">${dcorta(c)}</span></span></summary>${ficha(c)}${c.c?`<p style="margin-top:12px">📖 «${esc(c.c[0])}».${c.c[1]?` <span class="exa">⭐ ${c.c[1]}</span>`:''}</p>`:''}${c.c2?`<p>📖 «${esc(c.c2.replace(/ \(Conarem.*$/,''))}». <span class="exa">⭐ Conarem Sub 2026</span></p>`:''}${c.f?`<p style="margin-top:12px"><span class="exa">⭐ ${esc(c.f)}</span></p>`:''}${c.x?`<p class="small">💡 ${esc(c.x)} <span class="mute">(dato general)</span></p>`:''}${c.g?`<p class="small" style="margin-top:12px">📝 ${GEN}</p>`:''}</details>`).join('')}</details>
+  <details class="card cpcfg" data-fk="cz:curs" ${peOpen('cz:curs',0)?'open':''}><summary><b>📖 Lo que dice el cursillo</b></summary><p style="margin-top:12px">Semana 1: «El paciente que presenta elevación del ST de 2 mm, como mínimo, en dos derivaciones precordiales contiguas y de 1 mm en dos derivaciones adyacentes de las extremidades, es elegible para reperfusión».</p><div class="row" style="gap:6px;padding-bottom:8px"><button class="chip small" data-src="1|1|4">📖 Isquemia e infarto en el ECG</button><button class="chip small" data-src="1|9|43">📖 Infarto del ventrículo derecho</button></div></details>
+  <p class="small mute">📝 El cursillo nombra la cara inferior, la pared anterior, la posterior y el ventrículo derecho. La división en septal, anterior y lateral, y las arterias, son datos generales de ECG y están avisados.</p>`};
+const REAL=[1407,782,3156,40,3194,3200];const reales=()=>REAL.map(i=>EL.B.find(q=>q.id===i)).filter(Boolean);
+function arma(q,ok,mal,ex,extra){const o=shuffle([ok,...shuffle([...new Set(mal)].filter(x=>x!==ok)).slice(0,3)]);return {id:'cz'+Math.random().toString(36).slice(2),memo:1,s:'Medicina Interna',q,o,a:o.indexOf(ok),ex,t:[],...extra}}
+const porque=c=>`${c.n}: ${dcorta(c)}. Arteria: ${c.art}.${c.c?' Cursillo, Semana 1.':c.f?' Salió en Medicina Interna 2010.':' '+GEN}`;
+const pEcg=()=>CARAS.map(c=>arma('Mirá el ECG. ¿Qué parte del corazón está afectada?',c.n,CARAS.map(x=>x.n),porque(c),{cz:c.k}));
+const pTxt=()=>CARAS.flatMap(c=>[arma(`¿En qué derivaciones se ve el infarto de ${c.n.replace(/^./,m=>m.toLowerCase())}?`,dcorta(c),CARAS.map(dcorta),porque(c)),
+  arma(c.k==='pos'?'Un ECG muestra el ST descendido en V1, V2 y V3, como imagen en espejo. ¿Qué cara está afectada?':`Un paciente con dolor de pecho tiene el ST elevado en ${dcorta(c)}. ¿Qué cara está afectada?`,c.n,CARAS.map(x=>x.n),porque(c))]).concat([
+  arma('¿Qué arteria suele estar tapada en el infarto de cara inferior?','Coronaria derecha',['Descendente anterior','Tronco de la coronaria izquierda','Primera diagonal'],porque(CK.inf)),
+  arma('¿Qué arteria suele estar tapada en el infarto anterior extenso?','Descendente anterior',['Coronaria derecha','Circunfleja','Descendente posterior'],porque(CK.ant)),
+  arma('Infarto inferior con sospecha de compromiso del ventrículo derecho. ¿Qué derivación conviene mirar?','V4R',['V6','aVL','V2'],'El cursillo dice que en el infarto del ventrículo derecho sube el ST en las precordiales derechas, en particular V4 derecha.'),
+  arma('¿Cuál es el tratamiento del infarto del ventrículo derecho según el cursillo?','Expansión de volumen',['Restricción de líquidos','Diuréticos en dosis altas','Nitratos'],CK.vd.c2)]);
+document.addEventListener('click',e=>{const z=e.target.closest('[data-cz]');if(z){CSEL=z.dataset.cz;const m=document.getElementById('czmapa');if(m)m.innerHTML=mapa();return}
+  const b=e.target.closest('[data-czt]');if(!b)return;const t=b.dataset.czt;
+  if(t==='real')start(reales(),'practica',72,'Caras del corazón · preguntas de examen',true);
+  else start(shuffle(t==='ecg'?pEcg():[...pEcg(),...pTxt()]),'practica',72,t==='ecg'?'Caras del corazón · mirar el ECG':'Caras del corazón · test completo',true)});
+const antes=window.masAfter;window.masAfter=function(h){antes(h);const app=document.getElementById('app');
+  if(h==='examen'&&EL.EX){const it=EL.EX.qs[EL.EX.i],k=it&&it.q.cz;if(k){const q=app.querySelector('.qtext');if(q&&!app.querySelector('.ecg12'))q.insertAdjacentHTML('afterend',ecg12(CK[k],it.done&&EL.EX.mode!=='simulacro',1))}}
+  if((h==='estudio'||h==='apartados')&&!app.querySelector('.czcard')){const g=app.querySelector('.tscard');if(g)g.insertAdjacentHTML('afterend','<a class="card daycard czcard" href="#corazon"><span><b>🫀 Caras del corazón</b><br><span class="mute small">Qué cara está afectada según el ECG: derivaciones, arterias y tests para practicar.</span></span><span class="btn" style="pointer-events:none">Abrir</span></a>')}};
+if(EL.B.length&&['corazon','estudio','apartados'].includes(location.hash.slice(1)))render();
+})();
