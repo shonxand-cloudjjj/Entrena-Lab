@@ -187,7 +187,7 @@ if(EL.B.length&&['corazon','estudio','apartados'].includes(location.hash.slice(1
 })();
 /* ================= Parar a mitad de un examen y ver cuánto sacaste ================= */
 (()=>{
-const {esc,SHORT,ans}=EL,mm=s=>{s=Math.max(0,Math.round(s));const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=String(s%60).padStart(2,'0');return h?`${h}:${String(m).padStart(2,'0')}:${x}`:`${m}:${x}`};
+const {esc,SHORT,ans,shuffle}=EL,mm=s=>{s=Math.max(0,Math.round(s));const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=String(s%60).padStart(2,'0');return h?`${h}:${String(m).padStart(2,'0')}:${x}`:`${m}:${x}`};
 const hechas=X=>X.qs.filter(x=>x.pick>=0);
 /* devuelve true si mostró la nota; false si respondiste todas o ninguna */
 window.finParcial=function(){const X=EL.EX;if(!X||X.fin)return false;const R=hechas(X),n=X.qs.length;if(!R.length||R.length===n)return false;
@@ -197,13 +197,31 @@ window.finParcial=function(){const X=EL.EX;if(!X||X.fin)return false;const R=hec
   ov.innerHTML=`<div class="card" role="dialog" aria-modal="true" aria-label="Tu nota hasta acá" style="max-height:88vh;overflow-y:auto"><p class="mute small" style="margin:0">${esc(X.title)}</p><div style="font-size:52px;line-height:1.1;font-weight:800;margin:6px 0">${pct}%</div>
    <p style="margin:0 0 4px"><b>${ok} correctas de ${g.length}</b> que respondiste hasta acá</p><p class="mute small" style="margin:0 0 12px">${g.length-ok} incorrecta${g.length-ok===1?'':'s'} · te faltan ${n-R.length} de ${n} · llevás ${mm(X.total-X.left)}. Las que faltan no cuentan.</p>
    ${Object.keys(by).length>1?`<div class="small" style="text-align:left;margin:0 0 14px">${Object.entries(by).map(([s,[a,t]])=>`<div class="row" style="justify-content:space-between;border-top:1px solid var(--line);padding:6px 0"><span>${esc(SHORT[s]||s)}</span><b>${a} de ${t} · ${Math.round(a/t*100)}%</b></div>`).join('')}</div>`:''}
-   <div class="row" style="justify-content:center;gap:10px"><button class="btn pri" id="exgo">▶ Seguir rindiendo</button><button class="btn" id="excorte">🏁 Terminar acá y corregir</button><button class="btn" id="exleave">Salir y seguir después</button></div></div>`;return true};
+   <div class="row" style="justify-content:center;gap:10px"><button class="btn pri" id="exgo">▶ Seguir rindiendo</button>${g.length-ok?`<button class="btn" id="exprimero">🔁 Primero repetir las que fallé (${g.length-ok}) y después seguir</button>`:''}<button class="btn" id="excorte">🏁 Terminar acá y corregir</button><button class="btn" id="exleave">Salir y seguir después</button></div></div>`;return true};
 document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;
   if(t.id==='exnota'){if(!finParcial())flash('Todavía no respondiste ninguna pregunta.');return}
-  if(t.id==='excorte'){const X=EL.EX;if(!X||X.fin)return;X.resto=X.qs.filter(x=>x.pick<0).map(x=>x.q);X.qs=hechas(X);X.i=0;X.paused=false;X.qStart=Date.now();finish();return}
-  if(t.id==='exresto'){const X=EL.EX;if(X&&X.resto)start(X.resto,X.mode,72,X.title.replace(/ · las que faltaban$/,'')+' · las que faltaban',true)}});
-const antes=window.masAfter;window.masAfter=function(h){antes(h);const X=EL.EX;
-  if(h==='resultado'&&X&&X.resto&&X.resto.length){const p=document.querySelector('#app h1+p');if(p&&!document.getElementById('exresto'))p.insertAdjacentHTML('afterend',`<div class="card" style="margin:12px 0"><b>Paraste antes de terminar</b><p class="small" style="margin:4px 0 10px">La nota es solo de las ${X.qs.length} que respondiste. Quedaron ${X.resto.length} sin hacer.</p><button class="btn" id="exresto">▶ Rendir las ${X.resto.length} que faltan</button></div>`)}};
+  if(t.id==='excorte'){corta();return}
+  if(t.id==='exprimero'){if(!EL.EX||EL.EX.fin){exResume();document.getElementById('expov')?.remove()}if(corta())repite();return}
+  if(t.id==='pdmal'){repite();return}
+  if(t.id==='pdresto'){const P=leeP();if(P)start(P.r.map(deq).filter(Boolean),P.m,72,P.t+' · las que faltaban',true);return}
+  if(t.id==='pdfuera'){guardaP(null);document.querySelectorAll('.pdcard').forEach(x=>x.remove())}});
+/* lo que quedó sin hacer y lo que fallaste al parar: se guarda para seguir otro día */
+const PK='conarem-pend',leeP=()=>{try{return JSON.parse(localStorage.getItem(PK)||'null')}catch(e){return null}},guardaP=P=>{try{P&&P.r.length?localStorage.setItem(PK,JSON.stringify(P)):localStorage.removeItem(PK)}catch(e){}};
+let IX=null;const enB=id=>{if(!IX||IX.n!==EL.B.length){IX=new Map(EL.B.map(q=>[q.id,q]));IX.n=EL.B.length}return IX.get(id)},deq=x=>x&&typeof x==='object'?x:enB(x),aid=q=>enB(q.id)===q?q.id:q,cl=x=>typeof x==='object'?x.id:x;
+const raiz=t=>t.replace(/( · (las que faltaban|las que fallé|sin hacer|fácil|medio|difícil|\d+ a \d+))+$/,'');
+const mal=x=>ans(x.q)>=0&&x.pick!==ans(x.q);
+function corta(){const X=EL.EX;if(!X||X.fin)return false;const P={t:raiz(X.title),m:X.mode,r:X.qs.filter(x=>x.pick<0).map(x=>aid(x.q)),f:[]},v=leeP();
+  if(v&&v.t===P.t){const ya=new Set(X.qs.map(x=>x.q.id));P.r.push(...v.r.filter(x=>!ya.has(cl(x))));P.f=v.f}
+  X.qs=hechas(X);X.i=0;X.paused=false;X.qStart=Date.now();guardaP(P);finish();return true}
+function repite(){const P=leeP(),L=P?P.f.map(deq).filter(Boolean):[];if(!L.length){flash('¡No tenés ninguna fallada para repetir!');return}start(shuffle(L),P.m,72,P.t+' · las que fallé',true)}
+/* al corregir: lo respondido sale de «lo que falta» y las falladas se actualizan */
+function anota(X){if(X.pd)return;X.pd=1;const P=leeP();if(!P||raiz(X.title)!==P.t)return;const R=new Map(X.qs.filter(x=>x.pick>=0).map(x=>[x.q.id,x]));
+  P.r=P.r.filter(x=>!R.has(cl(x)));P.f=P.f.filter(x=>!R.has(cl(x)));R.forEach(x=>{if(mal(x))P.f.push(aid(x.q))});guardaP(P)}
+const tarjeta=(P,fin)=>`<div class="card pdcard" style="margin:12px 0"><b>${fin?'Todavía te quedan':'Te quedaron'} ${P.r.length} sin hacer</b><p class="small" style="margin:4px 0 10px">${esc(P.t)}. ${P.f.length?`Podés repetir primero las ${P.f.length} que fallaste y después seguir con las que faltan.`:'No tenés falladas pendientes: ya podés seguir con las que faltan.'}</p><div class="row" style="gap:8px">${P.f.length?`<button class="btn pri" id="pdmal">🔁 Primero repetir las que fallé (${P.f.length})</button>`:''}<button class="btn ${P.f.length?'':'pri'}" id="pdresto">▶ Seguir con las ${P.r.length} que faltan</button>${fin?'':'<button class="btn" id="pdfuera">Descartar</button>'}</div></div>`;
+const antes=window.masAfter;window.masAfter=function(h){antes(h);const X=EL.EX,app=document.getElementById('app');
+  if(h==='resultado'&&X&&X.fin){anota(X);const P=leeP(),p=app.querySelector('h1+p');if(P&&p&&raiz(X.title)===P.t&&!app.querySelector('.pdcard'))p.insertAdjacentHTML('afterend',tarjeta(P,1))}
+  if((h==='inicio'||h==='practicar')&&EL.B.length){const P=leeP(),D=exLoad();if(P&&!app.querySelector('.pdcard')&&!(D&&raiz(D.title||'')===P.t))app.insertAdjacentHTML('afterbegin',tarjeta(P,0));
+    const c=app.querySelector('.excard'),d=c&&exLoad();if(d&&!c.querySelector('#exprimero')){const f=d.qs.filter(x=>{const q=x.q||enB(x.id);return q&&x.p>=0&&ans(q)>=0&&x.p!==ans(q)}).length;if(f&&d.qs.some(x=>x.p<0))c.querySelector('#exresume')?.insertAdjacentHTML('afterend',`<button class="btn" id="exprimero">🔁 Primero repetir las que fallé (${f})</button>`)}}};
 })();
 /* ================= Nivel de las preguntas: fácil, medio, difícil ================= */
 (()=>{
@@ -247,4 +265,24 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-nvs],[data
 const antes=window.masAfter;window.masAfter=function(h){antes(h);const app=document.getElementById('app');
   if((h==='estudio'||h==='practicar'||h==='apartados')&&!app.querySelector('.nvcard')){const c='<a class="card daycard nvcard" href="#niveles"><span><b>🎚️ Practicar por nivel</b><br><span class="mute small">Preguntas fáciles, medias y difíciles: para repasar o rendir.</span></span><span class="btn" style="pointer-events:none">Abrir</span></a>',g=app.querySelector('.czcard')||app.querySelector('h1');if(g)g.insertAdjacentHTML('afterend',c)}};
 if(EL.B.length&&['niveles','estudio','apartados','practicar'].includes(location.hash.slice(1)))render();
+})();
+
+/* ================= Qué repasar y resultado: todo desplegable ================= */
+(()=>{
+const {esc,ans,peOpen}=EL,css=document.createElement('style');
+css.textContent='.rspl{margin:12px 0}.rspl>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;min-height:36px}.rspl>summary::-webkit-details-marker{display:none}.rspl>summary::after{content:"▾";margin-left:auto;font-size:18px;transition:transform .15s}.rspl:not([open])>summary::after{transform:rotate(-90deg)}.rspl[open]>summary{margin-bottom:10px}.rspl .tst .tst{border-style:dashed}.rspl .tst .item{border:0;box-shadow:none;padding:0 0 12px;margin:0;background:none}.exd .rvbox{border:0;padding:0;margin:0}.exd .rvbox>b:first-child{display:none}';document.head.appendChild(css);
+const det=(k,def,cls,t)=>{const d=document.createElement('details');d.className=cls;d.dataset.fk=k;d.open=peOpen(k,def);const s=document.createElement('summary');s.innerHTML=t;d.appendChild(s);return d};
+const antes=window.masAfter;window.masAfter=function(h){antes(h);const app=document.getElementById('app'),X=EL.EX;
+  if(h==='examen')app.querySelectorAll('.fb>.rvbox').forEach(b=>{const d=det('ex:rv',0,'exd','📌 Qué repasar');b.before(d);d.appendChild(b)});
+  if(h!=='resultado'||!X||app.querySelector('.rspl'))return;
+  const M=new Map();X.qs.forEach(it=>{if(ans(it.q)>=0&&it.pick!==ans(it.q)&&it.q.rv){const t=rvTitle(it.q);if(!M.has(t))M.set(t,[]);M.get(t).push(it)}});
+  [...app.querySelectorAll('.card')].filter(c=>c.querySelector(':scope>h3')).forEach(c=>{const h3=c.querySelector(':scope>h3'),t=h3.textContent.trim(),rep=t==='Qué repasar';
+    const d=det('rs:'+t,1,'card rspl',`<b style="font-size:1.1em">${{'Hoja de respuestas':'📝','Por materia':'📊','Qué repasar':'📌'}[t]||''} ${esc(t)}</b>${rep?` <span class="mute small">${M.size} tema${M.size===1?'':'s'}</span>`:''}`);h3.remove();
+    if(rep){const p=c.querySelector('p');if(p)d.appendChild(p);const F=[...c.querySelectorAll(':scope>.row')],T=[...M].sort((a,b)=>b[1].length-a[1].length);
+      T.forEach(([ti,L])=>{const f=F.find(r=>r.textContent.includes(ti)),b=f&&f.querySelector('button'),q=L[0].q,x=det('rst:'+ti,0,'tst',`<span><b>${esc(ti)}</b><br><span class="mute small">${L.length} fallada${L.length===1?'':'s'}</span></span>`);
+        delete x.dataset.fk;x.open=false;const w=document.createElement('div');w.innerHTML=`<div class="row" style="margin:0 0 10px">${b?b.outerHTML:`<button class="chip small" data-rv="${q.rv[0]}|${q.rv[1]}">Ver el material</button>`}</div>${L.map(it=>`<details class="tst"><summary><span>${esc(it.q.q)}</span></summary>${reviewItem(it.q,it.pick).replace(/ id="it[^"]*"/,'')}</details>`).join('')}`;x.appendChild(w);d.appendChild(x)})}
+    else while(c.firstChild)d.appendChild(c.firstChild);
+    d.style.cssText=c.style.cssText;c.replaceWith(d)});
+  const R=[...app.querySelectorAll('h2')].find(e=>e.textContent.trim()==='Revisión'),L=R&&R.nextElementSibling;
+  if(L&&L.classList.contains('list')){const d=det('rs:rev',1,'card rspl',`<b style="font-size:1.1em">🔎 Revisión de cada pregunta</b> <span class="mute small">${L.children.length}</span>`);R.before(d);R.remove();d.appendChild(L);d.style.marginTop='18px'}};
 })();
