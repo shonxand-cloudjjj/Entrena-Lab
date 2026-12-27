@@ -205,3 +205,46 @@ document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)r
 const antes=window.masAfter;window.masAfter=function(h){antes(h);const X=EL.EX;
   if(h==='resultado'&&X&&X.resto&&X.resto.length){const p=document.querySelector('#app h1+p');if(p&&!document.getElementById('exresto'))p.insertAdjacentHTML('afterend',`<div class="card" style="margin:12px 0"><b>Paraste antes de terminar</b><p class="small" style="margin:4px 0 10px">La nota es solo de las ${X.qs.length} que respondiste. Quedaron ${X.resto.length} sin hacer.</p><button class="btn" id="exresto">▶ Rendir las ${X.resto.length} que faltan</button></div>`)}};
 })();
+/* ================= Nivel de las preguntas: fácil, medio, difícil ================= */
+(()=>{
+const {esc,SHORT,ans,shuffle,peOpen,WKL}=EL,NV=[null,['Fácil','🟢','#0b7a4b','#d9f5e6'],['Medio','🟡','#8a5a00','#fff0c2'],['Difícil','🔴','#b3132b','#ffdfe3']];
+const css=document.createElement('style');css.textContent=`.nvt{display:inline-block;padding:1px 9px;border-radius:999px;font-size:12px;font-weight:700;white-space:nowrap}${[1,2,3].map(i=>`.nvt.n${i}{background:${NV[i][3]};color:${NV[i][2]}}.nvc.n${i}{border-left:8px solid ${NV[i][2]}}`).join('')}.nvc .prog{margin:8px 0}.nvc .tst .item{border:0;box-shadow:none;padding:0 0 12px;margin:0;background:none}`;document.head.appendChild(css);
+/* nivel estimado (bank.json) corregido por cómo te fue a vos */
+window.nivel=q=>{if(!q||!q.nv)return 0;const h=(EL.ST.hist||{})[q.id];let n=q.nv;if(h){if(h[1]>=2&&h[2]===0)n++;else if(h[0]>=3&&h[2]===1)n--}return Math.min(3,Math.max(1,n))};
+window.nivTag=q=>{const n=nivel(q);return n?` <span class="nvt n${n}">${NV[n][1]} ${NV[n][0]}</span>`:''};
+const hecha=q=>!!(EL.ST.hist||{})[q.id];
+/* filtros de la ventana previa: nivel y «quitar las que ya hice» */
+window.preFil=(v,h)=>{const P=EL.PRE;P.todas=P.todas||P.qs;P.t0=P.t0||P.title;if(v!==undefined)P.nv=+v;if(h!==undefined)P.nh=h;
+  P.qs=P.todas.filter(q=>(!P.nv||nivel(q)===P.nv)&&(P.nh==='no'?!hecha(q):P.nh==='mal'?hecha(q)&&EL.ST.hist[q.id][2]===0:true));
+  P.title=P.t0+(P.nv?' · '+NV[P.nv][0].toLowerCase():'')+(P.nh==='no'?' · sin hacer':P.nh==='mal'?' · las que fallé':'');P.n=P.qs.length;P.r=null;preDlg()};
+window.nivPre=P=>{const T=P.todas||P.qs;if(T.length<2||T.some(q=>q.memo))return '';const N0=T.filter(q=>!P.nv||nivel(q)===P.nv),H=T.filter(q=>P.nh==='no'?!hecha(q):P.nh==='mal'?hecha(q)&&EL.ST.hist[q.id][2]===0:true),c=[0,0,0,0];H.forEach(q=>c[nivel(q)]++);
+  const h=N0.filter(hecha).length,f=N0.filter(q=>hecha(q)&&EL.ST.hist[q.id][2]===0).length,ch=(k,l,n,p='')=>`<button class="chip" data-prenh="${k}" aria-pressed="${(P.nh||'')===k}" ${n?'':'disabled'}>${l} (${p}${n})</button>`;
+  return `${h?`<p class="small mute" style="margin:14px 0 6px;font-weight:700">✅ Ya hiciste ${h} de ${N0.length}</p><div class="row" style="gap:6px">${ch('','Todas',N0.length)}${ch('no','🧹 Quitar las que ya hice',N0.length-h,'quedan ')}${ch('mal','❌ Solo las que fallé',f)}</div>${h===N0.length?'<p class="small" style="margin:6px 0 0">🎉 Ya hiciste todas las de este test.</p>':''}`:''}
+  ${c[0]<H.length||P.nv?`<p class="small mute" style="margin:14px 0 6px;font-weight:700">🎚️ Nivel</p><div class="row" style="gap:6px"><button class="chip" data-prenv="0" aria-pressed="${!P.nv}">Todos (${H.length})</button>${[1,2,3].map(n=>`<button class="chip" data-prenv="${n}" aria-pressed="${P.nv===n}" ${c[n]?'':'disabled'}>${NV[n][1]} ${NV[n][0]} (${c[n]})</button>`).join('')}</div>`:''}`};
+/* apartado */
+const F={s:'',w:0,v:0,n:15};
+const base=()=>EL.B.filter(q=>q.nv&&ans(q)>=0&&(!F.s||q.s===F.s)&&(!F.w||(q.rv?q.rv[0]:q.wk)===F.w));
+const lista=n=>base().filter(q=>nivel(q)===n);
+const tit=n=>`${n?'Nivel '+NV[n][0].toLowerCase():'De fácil a difícil'}${F.s?' · '+SHORT[F.s]:''}${F.w?' · '+WKL(F.w):''}`;
+const cont=()=>{const H=EL.ST.hist||{},W=[...new Set(EL.B.filter(q=>q.nv&&(!F.s||q.s===F.s)).map(q=>q.rv?q.rv[0]:q.wk).filter(Boolean))].sort((a,b)=>a-b);if(F.w&&!W.includes(F.w))F.w=0;
+  return `<div class="row" style="gap:6px;margin:12px 0 8px"><button class="chip small" data-nvs="" aria-pressed="${!F.s}">Todas las materias</button>${Object.keys(SHORT).map(s=>`<button class="chip small" data-nvs="${esc(s)}" aria-pressed="${F.s===s}">${esc(SHORT[s])}</button>`).join('')}</div>
+  <label class="small row" style="gap:8px;margin:0 0 14px">Semana del cursillo: <select id="nvw"><option value="0">Todas</option>${W.map(w=>`<option value="${w}" ${F.w===w?'selected':''}>${esc(WKL(w))}</option>`).join('')}</select></label>
+  ${[1,2,3].map(n=>{const L=lista(n);let h=0,ok=0,v=0;L.forEach(q=>{const x=H[q.id];if(x){v++;ok+=x[0];h+=x[0]+x[1]}});return `<details class="card cpcfg nvc n${n}" data-fk="nv:${n}" ${peOpen('nv:'+n,1)?'open':''}><summary><b>${NV[n][1]} ${NV[n][0]}</b> <span class="mute small">· ${L.length} pregunta${L.length===1?'':'s'}</span></summary>
+    <div class="prog"><i style="width:${L.length?v/L.length*100:0}%"></i></div><p class="small mute" style="margin:0 0 10px">Ya hiciste ${v} de ${L.length}${h?` · acertás el ${Math.round(ok/h*100)}%`:''}</p>
+    <div class="row" style="gap:8px"><button class="btn pri" data-nvt="${n}" ${L.length?'':'disabled'}>✍️ Hacer test</button><button class="btn" data-nvr="${n}" ${L.length?'':'disabled'}>${F.v===n?'Cerrar repaso':'📖 Repasar con respuestas'}</button></div>
+    ${F.v===n?`<div id="nvrep" style="margin-top:14px">${L.slice(0,F.n).map(q=>`<details class="tst"><summary><span>${esc(q.q)}</span></summary>${reviewItem(q,-2)}</details>`).join('')}${L.length>F.n?`<button class="btn" data-nvm="1">Ver más (quedan ${L.length-F.n})</button>`:''}</div>`:''}</details>`}).join('')}
+  <div class="card"><b>📈 De fácil a difícil</b><p class="small mute" style="margin:4px 0 10px">Un test de 30 preguntas que empieza suave y se va complicando.</p><button class="btn" data-nvt="0">Empezar</button></div>`};
+window.nivelesPage=function(){if(!EL.B.length)return '<p class="empty">Cargando…</p>';return `<h1>🎚️ Practicar por nivel</h1><p class="mute" style="max-width:66ch">Repasá o rendí según qué tan difícil es la pregunta.</p>
+  <div id="nvbox">${cont()}</div>
+  <details class="card cpcfg" data-fk="nv:info" ${peOpen('nv:info',0)?'open':''}><summary><b>ℹ️ Cómo se decide el nivel</b></summary><p class="small" style="margin-top:10px">Ni la CONAREM ni el cursillo publican el nivel de cada pregunta: lo estima la app. Mira si es un caso clínico largo, si pide «excepto» o «incorrecto», si hay que saber un número exacto, si las opciones son largas y si la respuesta está textual en el cursillo.</p><p class="small">También se ajusta con vos: si fallás una pregunta dos veces o más y la última fue error, sube un nivel. Si la acertaste tres veces o más, baja uno.</p></details>`};
+const pinta=()=>{const b=document.getElementById('nvbox');if(b)b.innerHTML=cont()};
+document.addEventListener('change',e=>{if(e.target.id==='nvw'){F.w=+e.target.value;F.v=0;pinta()}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-nvs],[data-nvt],[data-nvr],[data-nvm]');if(!b)return;const d=b.dataset;
+  if(d.nvs!==undefined){F.s=d.nvs;F.v=0;pinta();return}
+  if(d.nvm){F.n+=15;pinta();return}
+  if(d.nvr){const n=+d.nvr;F.v=F.v===n?0:n;F.n=15;pinta();return}
+  if(d.nvt!==undefined){const n=+d.nvt;if(n)start(shuffle(lista(n)),'practica',72,tit(n));else start([1,2,3].flatMap(k=>shuffle(lista(k)).slice(0,10)),'practica',72,tit(0),true)}});
+const antes=window.masAfter;window.masAfter=function(h){antes(h);const app=document.getElementById('app');
+  if((h==='estudio'||h==='practicar'||h==='apartados')&&!app.querySelector('.nvcard')){const c='<a class="card daycard nvcard" href="#niveles"><span><b>🎚️ Practicar por nivel</b><br><span class="mute small">Preguntas fáciles, medias y difíciles: para repasar o rendir.</span></span><span class="btn" style="pointer-events:none">Abrir</span></a>',g=app.querySelector('.czcard')||app.querySelector('h1');if(g)g.insertAdjacentHTML('afterend',c)}};
+if(EL.B.length&&['niveles','estudio','apartados','practicar'].includes(location.hash.slice(1)))render();
+})();
