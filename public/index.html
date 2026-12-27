@@ -2609,6 +2609,19 @@ const CPK='conarem-cplan',CPD='conarem-cpdone';
 let CP=(()=>{try{return JSON.parse(localStorage.getItem(CPK)||'null')}catch(e){return null}})();
 let CPDONE=(()=>{try{return JSON.parse(localStorage.getItem(CPD)||'{}')}catch(e){return {}}})();
 let CPV=null,CPOPEN=null,CPCFG=null;
+// Una tarea está hecha si se tildó ella o el tema entero
+const cpOk=t=>!!(CPDONE[t.id]||t.part&&t.x&&CPDONE['t'+t.x.k]);
+const cpHechos=()=>Object.keys(CPDONE).filter(k=>/^t\d+\|\d+$/.test(k)).map(k=>k.slice(1));
+// El plan queda fijo: lo que se tilda sigue en su día. Solo al volver a generar se saca lo que ya estaba hecho (CP.base)
+function cpBase(){if(!CP.base){const L=clGet();CP.base=cpHechos().filter(k=>{const v=L['t'+k];return v&&v.d<CP.d0});cpSave()}return new Set(CP.base)}
+// Tareas hechas que ya no figuran en el plan actual: igual se suman
+function cpExtra(P){const ids=new Set(P.days.flatMap(D=>D.T).flatMap(t=>t.part&&t.x?[t.id,'t'+t.x.k]:[t.id])),L=clGet();return Object.keys(CPDONE).filter(id=>!ids.has(id)&&!(/~\d+$/.test(id)&&(ids.has(id.split('~')[0])||CPDONE[id.split('~')[0]]))&&(L[id]||/^t\d+\|\d+$/.test(id)))}
+// Vuelve a dibujar sin moverte: deja abierto lo que estaba abierto y el mismo renglón a la misma altura
+function quedate(b){const K=d=>d.id||d.dataset.fk||'',A={},y=b.getBoundingClientRect().top,at=['cpx','evx','cpwk'].find(k=>b.dataset[k]!==undefined),v=b.dataset[at],z=(b.closest('.cpday,.cpya')||{}).id||'';
+  document.querySelectorAll('#app details').forEach(d=>{const k=K(d);if(k)A[k]=d.open});render();
+  document.querySelectorAll('#app details').forEach(d=>{const k=K(d);if(k in A)d.open=A[k]});
+  const q=`[data-${at}="${CSS.escape(v)}"]`,n=(b.classList.contains('chip')&&document.querySelector('.chip'+q))||(z&&document.getElementById(z)||document).querySelector(q)||document.querySelector(q);
+  if(n&&n.getClientRects().length){window.scrollBy({top:n.getBoundingClientRect().top-y,behavior:'instant'});n.focus({preventScroll:true})}}
 const cpSave=()=>{try{localStorage.setItem(CPK,JSON.stringify(CP));localStorage.setItem(CPD,JSON.stringify(CPDONE))}catch(e){}};
 const dI=s=>new Date(s+'T00:00'),dS=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const DOW=['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'],DOWS=['Do','Lu','Ma','Mi','Ju','Vi','Sá'],MES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
@@ -2629,7 +2642,7 @@ function cpBuild(){
   const secs=[];cpWeeks().forEach(W=>W.h.forEach((t,i)=>{const k=W.wk+'|'+i,ch=(PLN[W.wk]||[])[i]||3000,nq=secQs(W.wk,i).length;
     secs.push({k,w:W.wk,i,t,s:W.s,n:rk[k]||0,r:Math.max(8,ch/rs),p:nq?Math.min(30,Math.max(6,nq*1.2)):0,nq})}));
   let spl=0;const SPL=[[[2,7,21],[3,14],[7]],[[3,14],[7],[]],[[7],[],[]]];const SPI=x=>!sp?[]:SPL[spl][x.n>=2?0:x.n===1?1:2];const SPM=6;
-  const todo=secs.filter(x=>!CPDONE['t'+x.k]);
+  const base=cpBase(),todo=secs.filter(x=>!base.has(x.k));
   const sum=()=>todo.filter(x=>!x.drop).reduce((a,x)=>a+x.r+x.p+SPI(x).length*SPM*.8,0);
   let need=sum(),avail=Math.max(1,MD.slice(0,P1).reduce((a,m,i)=>a+(rev.has(i)?0:m),0)),mode='ok';
   if(need>avail&&sp){spl=1;need=sum()}
@@ -2672,7 +2685,7 @@ function cpRange(tt,P){const ts=tt.filter(t=>t.ty==='tema');if(!ts.length)return
   return runs.map(([a,b])=>a===b?nm(a):`${nm(a)} → ${nm(b)}`).join(' y ')}
 function cpPlan(){if(!CPV)CPV=cpBuild();return CPV}
 function cpTask(t,start){
-  const ok=!!CPDONE[t.id],x=t.x,wk=x?`${WKL(x.w)} · ${esc(SHORT[x.s]||x.s)}`:'';
+  const ok=cpOk(t),x=t.x,wk=x?`${WKL(x.w)} · ${esc(SHORT[x.s]||x.s)}`:'';
   const tm=t.m?`<span class="cptime">${hm(start)}–${hm(start+t.m)}</span>`:'';
   let ti='',sub='',btn='';
   if(t.ty==='tema'){ti=`📘 ${esc(x.t)}${t.part?` <span class="mute">(parte ${t.part})</span>`:''}`;sub=`${wk}${x.n?` · ⭐ salió en ${x.n} preguntas`:''} · ${x.fast?'lectura rápida (solo lo resaltado)':'leer'}${x.nq?` y practicar ${x.nq} preguntas`:''}`;btn=`<span class="row" style="gap:6px"><button class="chip small" data-tbgo="${x.w}|${x.i}">Leer</button>${x.nq?`<button class="chip small" data-cpq="${x.w}|${x.i}">Practicar</button>`:''}${RI&&(RI.find(W=>W.wk===x.w)||{h:[]}).h.length-1===x.i&&(!t.part||t.last)?`<button class="chip small" data-wtest="${x.w}">📝 Test de toda la semana</button>`:''}${RI&&(RI.find(W=>W.wk===x.w)||{h:[]}).h.length-1===x.i&&(!t.part||t.last)?(EVW(x.w)?`<a class="chip small" href="${EVW(x.w)}" target="_blank" rel="noopener" style="text-decoration:none">📝 Evaluación semana ${x.w}</a>`:x.w===41?EVX.map(e=>`<a class="chip small" href="https://forms.gle/${e.u}" target="_blank" rel="noopener" style="text-decoration:none">📝 ${e.t} SP</a>`).join(''):''):''}</span>`}
@@ -2689,14 +2702,14 @@ function cpTask(t,start){
 const CPTY={lee:['📚','Lectura','#3b82f6'],rev:['🧪','Repaso','#f59e0b'],sim:['⏱️','Simulacros','#ef4444'],rep:['🔁','Repaso extra','#8b5cf6'],fin:['🍀','Último día','#10b981']};
 function cpDay(D,open,alt){const rg=CPV?cpRange(D.T,CPV):'';let cur=hmIn((CP.dt&&CP.dt[D.date])||CP.t0),acc=0,rows='';
   D.T.forEach(t=>{rows+=cpTask(t,cur);cur+=t.m;acc+=t.m;if(acc>=50&&t.m){rows+=`<div class="cpbreak">☕ ${hm(cur)}–${hm(cur+10)} · Descanso</div>`;cur+=10;acc=0}});
-  const nd=D.T.filter(t=>CPDONE[t.id]).length,tot=D.T.length,T=CPTY[D.ty],td=D.date===today();
-  return `<details class="cpday ${td?'today':''}" id="${alt?'cph-':'cpd-'}${D.date}" data-fk="cp:${D.date}" ${open?'open':''}><summary><span class="cpdot" style="background:${T[2]}"></span><b>${td&&!alt?'📌 Hoy · ':''}${fmtD(D.date)}</b> <span class="mute small">· ${T[0]} ${T[1]} · ${nd}/${tot}${nd===tot&&tot?' ✅':''}</span>${rg?`<span class="cprg small">📚 ${rg}</span>`:''}</summary><div class="cpin">${rows}</div></details>`}
+  const nd=D.T.filter(cpOk).length,tot=D.T.length,T=CPTY[D.ty],td=D.date===today();
+  return `<details class="cpday ${td?'today':''}" id="${alt?'cph-':'cpd-'}${D.date}" data-fk="${alt?'cph:':'cp:'}${D.date}" ${open?'open':''}><summary><span class="cpdot" style="background:${T[2]}"></span><b>${td&&!alt?'📌 Hoy · ':''}${fmtD(D.date)}</b> <span class="mute small">· ${T[0]} ${T[1]} · ${nd}/${tot}${nd===tot&&tot?' ✅':''}</span>${rg?`<span class="cprg small">📚 ${rg}</span>`:''}</summary><div class="cpin">${rows}</div></details>`}
 function cpCal(P){const map={};P.days.forEach(D=>map[D.date]=D);const s=dI(CP.d0),e=dI(CP.d1);let html='';
   for(let m=new Date(s.getFullYear(),s.getMonth(),1);m<=e;m.setMonth(m.getMonth()+1)){
     const y=m.getFullYear(),mo=m.getMonth(),first=(new Date(y,mo,1).getDay()+6)%7,nd=new Date(y,mo+1,0).getDate();
     let cells='<span></span>'.repeat(first);
     for(let d=1;d<=nd;d++){const ds=dS(new Date(y,mo,d)),D=map[ds];let st='',cl='cpc';
-      if(ds===CP.d1){cl+=' ex';st=''}else if(D){const T=CPTY[D.ty];st=`style="background:${T[2]}22;border-color:${T[2]}"`;if(D.T.length&&D.T.every(t=>CPDONE[t.id]))cl+=' done'}
+      if(ds===CP.d1){cl+=' ex';st=''}else if(D){const T=CPTY[D.ty];st=`style="background:${T[2]}22;border-color:${T[2]}"`;if(D.T.length&&D.T.every(cpOk))cl+=' done'}
       else if(ds>=CP.d0&&ds<CP.d1)cl+=' off';else cl+=' out';
       if(ds===today())cl+=' tod';
       cells+=D||ds===CP.d1?`<button class="${cl}" ${st} data-cpday="${ds}">${ds===CP.d1?'🎯':d}</button>`:`<span class="${cl}">${d}</span>`}
@@ -2724,30 +2737,45 @@ function cronograma(){
   if(!CP)return head+`<div class="card" style="margin-top:14px">${form}</div>`;
   const P=cpPlan();if(!P)return head+'<p class="empty">Cargando…</p>';
   if(P.err)return head+`<p class="empty">${P.err}</p><details class="card cpcfg" open><summary><b>⚙️ Cambiar fechas y horas</b></summary>${form}</details>`;
-  const all=P.days.flatMap(D=>D.T),done=all.filter(t=>CPDONE[t.id]).length,td=today();
-  const late=P.days.filter(D=>D.date<td).flatMap(D=>D.T).filter(t=>!CPDONE[t.id]&&t.ty!=='sleep').length;
+  const all=P.days.flatMap(D=>D.T),EXT=cpExtra(P),done=all.filter(cpOk).length+EXT.length,totT=all.length+EXT.length,td=today();
+  const late=P.days.filter(D=>D.date<td).flatMap(D=>D.T).filter(t=>!cpOk(t)&&t.ty!=='sleep').length;
   const left=Math.ceil((dI(CP.d1)-dI(td))/864e5),tot=P.tot;
   const note={justo:'⚠️ El tiempo es justo: los temas que casi no salen quedaron como lectura rápida (solo lo resaltado).',muyjusto:`⚠️ El tiempo no alcanza para todo el cursillo: se priorizó lo que más sale y ${P.dropN} temas que casi no salen quedaron afuera. Si podés, sumá horas o empezá antes.`,holgado:'👍 Te sobra tiempo: se agregó más práctica en cada tema y más repasos.',ok:'👍 El tiempo alcanza para leer y practicar todo el cursillo.'}[P.mode];
   const tD=P.days.find(D=>D.date===td),nx=tD||P.days.find(D=>D.date>td);
   const weeks=[];P.days.forEach(D=>{const d=dI(D.date),mon=new Date(d);mon.setDate(d.getDate()-(d.getDay()+6)%7);const k=dS(mon);let w=weeks.find(x=>x.k===k);if(!w)weeks.push(w={k,D:[]});w.D.push(D)});
   return head+`
-  <div class="card" style="margin:14px 0"><div class="row" style="justify-content:space-between;gap:8px"><b>${done} de ${all.length} tareas hechas</b><span>${left>0?`Faltan <b>${left}</b> días para el examen`:left===0?'¡Hoy es el examen! 🍀':'El examen ya pasó'}</span></div>
-   <div class="prog" style="margin-top:10px"><i style="width:${all.length?done/all.length*100:0}%"></i></div>
+  <div class="card" style="margin:14px 0"><div class="row" style="justify-content:space-between;gap:8px"><b>${done} de ${totT} tareas hechas</b><span>${left>0?`Faltan <b>${left}</b> días para el examen`:left===0?'¡Hoy es el examen! 🍀':'El examen ya pasó'}</span></div>
+   <div class="prog" style="margin-top:10px"><i style="width:${totT?done/totT*100:0}%"></i></div>
    <p class="small mute" style="margin:10px 0 0">${P.N} días de estudio · ${CP.hd?'horas según el día':CP.h+' h por día'} · ${durS(tot)} en total · ${P.todoN} temas por leer${P.sp?` · 🧠 ${P.spN} repasos espaciados`:''}</p>${P.sp&&P.spl?`<p class="small" style="margin:6px 0 0">🧠 Como el tiempo es justo, el repaso espaciado se hizo más corto${P.spl===2?' (solo una vuelta a los temas que más salen)':' (menos vueltas a los temas que casi no salen)'}.</p>`:''}<p class="small" style="margin:6px 0 0">${note}</p>
    ${late?`<div class="cplate"><span>⏳ Tenés <b>${late}</b> tarea${late===1?'':'s'} atrasada${late===1?'':'s'}.</span><button class="btn small" id="cpre">🔄 Reorganizar desde hoy</button></div>`:''}</div>
+  ${cpYa()}
   ${nx?`<h2>${tD?'📌 Hoy':'⏭️ Próximo día de estudio'}</h2>${cpDay(nx,true,1)}`:''}
  <details class="card cpcfg" data-fk="cp:cw" ${peOpen('cp:cw',0)?'open':''}><summary><b>📚 Cuándo estudiás cada semana del cursillo</b></summary><div class="cpcw">${(()=>{const m={};P.days.forEach(D=>D.T.forEach(t=>{if(t.ty==='tema'){const w=t.x.w;(m[w]=m[w]||{a:D.date,b:D.date,n:new Set(),s:t.x.s}).b=D.date;m[w].n.add(t.x.k)}}));
-    return cpWeeks().map(W=>{const x=m[W.wk],f=d=>`${dI(d).getDate()} ${MES[dI(d).getMonth()].slice(0,3)}`;return `<div class="cpcwr"><b>${WKL(W.wk)}</b><span class="mute small">${esc(SHORT[W.s]||W.s)}</span><span class="small">${x?(x.a===x.b?f(x.a):f(x.a)+' – '+f(x.b))+(x.n.size<W.h.length?` · ${x.n.size} de ${W.h.length} temas`:''):'<span class="mute">quedó afuera por tiempo</span>'}</span>${x?`<button class="chip small" data-cpday="${x.a}">Ver día</button>`:''}</div>`}).join('')})()}</div></details>
+    return cpWeeks().map(W=>{const x=m[W.wk],f=d=>`${dI(d).getDate()} ${MES[dI(d).getMonth()].slice(0,3)}`;return `<div class="cpcwr"><b>${WKL(W.wk)}</b><span class="mute small">${esc(SHORT[W.s]||W.s)}</span><span class="small">${x?(x.a===x.b?f(x.a):f(x.a)+' – '+f(x.b))+(x.n.size<W.h.length?` · ${x.n.size} de ${W.h.length} temas`:''):cpWkN(W)?'':'<span class="mute">quedó afuera por tiempo</span>'}${cpWkN(W)===W.h.length?' ✅ ya leída':cpWkN(W)?` · ${cpWkN(W)} de ${W.h.length} leídos`:''}</span>${x?`<button class="chip small" data-cpday="${x.a}">Ver día</button>`:''}</div>`}).join('')})()}</div></details>
   <details class="card cpcfg" data-fk="cp:cal" ${peOpen('cp:cal',0)?'open':''}><summary><b>🗓️ Ver en calendario</b></summary>${cpCal(P)}</details>
   <details class="card cpcfg" data-fk="cp:all" ${peOpen('cp:all',0)||CPOPEN?'open':''}><summary><b>📋 Todos los días, semana por semana</b></summary><p class="small mute" style="margin:8px 0 0">Ojo: estas son las semanas del calendario de tu plan (${weeks.length}). Dentro de ellas entran las semanas 1 a 36 del cursillo y Salud Pública (2026-2027).</p>
    <div class="row" style="gap:6px;margin:8px 0"><button class="chip small" data-cpexp="1">Desplegar todo</button><button class="chip small" data-cpexp="0">Plegar todo</button></div>
-   ${weeks.map((w,j)=>{const a=w.D[0].date,b=w.D[w.D.length-1].date,tt=w.D.flatMap(D=>D.T),dn=tt.filter(t=>CPDONE[t.id]).length,cur=w.D.some(D=>D.date===td);
+   ${weeks.map((w,j)=>{const a=w.D[0].date,b=w.D[w.D.length-1].date,tt=w.D.flatMap(D=>D.T),dn=tt.filter(cpOk).length,cur=w.D.some(D=>D.date===td);
      const rg=cpRange(tt,P),cwS=rg?`<span class="cprg">📚 Abarca del cursillo: <b>${rg}</b></span>`:`<span class="cprg">${tt.some(t=>t.ty==='sim')?'⏱️ Semana de simulacros y repaso final':'🔁 Semana de repaso'}</span>`;
-     return `<details class="cpwk" data-fk="cpw:${w.k}" ${peOpen('cpw:'+w.k,cur?1:0)||CPOPEN&&w.D.some(D=>D.date===CPOPEN)?'open':''}><summary><b>📆 Semana ${j+1} del plan</b> <span class="mute small">· ${dI(a).getDate()} ${MES[dI(a).getMonth()].slice(0,3)} – ${dI(b).getDate()} ${MES[dI(b).getMonth()].slice(0,3)} · ${dn}/${tt.length}${dn===tt.length&&tt.length?' ✅':''}</span>${cwS}</summary>${w.D.map(D=>cpDay(D,D.date===CPOPEN)).join('')}</details>`}).join('')}
+     return `<details class="cpwk" data-fk="cpw:${w.k}" ${peOpen('cpw:'+w.k,cur?1:0)||CPOPEN&&w.D.some(D=>D.date===CPOPEN)?'open':''}><summary><b>📆 Semana ${j+1} del plan</b> <span class="mute small">· ${dI(a).getDate()} ${MES[dI(a).getMonth()].slice(0,3)} – ${dI(b).getDate()} ${MES[dI(b).getMonth()].slice(0,3)} · ${dn}/${tt.length}${dn===tt.length&&tt.length?' ✅':''}</span>${cwS}</summary>${w.D.map(D=>cpDay(D,D.date===CPOPEN||peOpen('cp:'+D.date,0))).join('')}</details>`}).join('')}
   </details>
   <details class="card cpcfg" data-fk="cp:cfg" ${peOpen('cp:cfg',0)?'open':''}><summary><b>⚙️ Cambiar fechas y horas</b></summary>${form}</details>
   <p class="small mute">Cómo está armado: primero se lee y practica cada tema en el orden del cursillo; cada 7 días hay un día de repaso con test y tarjetas; los últimos días son simulacros, Turbos y lo que más sale; el día antes del examen es liviano. Cada 50 minutos hay un descanso de 10.</p>`;
 }
+// ✅ Todo lo que ya tildaste, del más nuevo al más viejo
+const cpWkN=W=>W.h.filter((_,i)=>CPDONE['t'+W.wk+'|'+i]).length;
+function cpYa(){const WS=cpWeeks(),full=WS.filter(W=>cpWkN(W)===W.h.length),L=clGet(),F={};Object.keys(CPDONE).forEach(id=>{const m=id.match(/^t(\d+)\|(\d+)$/),v=L[id];if(!v&&!m)return;if(m&&full.some(w=>w.wk===+m[1]))return;if(!v&&Object.keys(L).some(k=>k.startsWith(id+'~')&&CPDONE[k]))return;
+    const W=m&&RI.find(w=>w.wk===+m[1]);if(!v&&!W)return;const ti=v&&v.ti||'📘 '+esc(W.h[+m[2]]||'Tema'),w=(id.match(/^t(\d+)\|/)||[])[1],k=v&&v.at||'';(F[k]=F[k]||[]).push(`<div class="cptask ok"><button class="cpchk" data-cpx="${esc(id)}" aria-pressed="true" aria-label="Quitar de lo realizado">✓</button><span class="sbody"><b>${ti}</b>${w?`<br><span class="mute small">${WKL(+w)}</span>`:''}</span></div>`)});
+  const ks=Object.keys(F).sort().reverse(),n=ks.reduce((a,k)=>a+F[k].length,0);
+  return `<details class="card cpcfg cpya" id="cpya" data-fk="cp:ya" ${peOpen('cp:ya',1)?'open':''}><summary><b>✅ Actividades ya realizadas</b> <span class="mute small">· ${full.length?`${full.length} semana${full.length===1?'':'s'} completa${full.length===1?'':'s'}${n?' · ':''}`:''}${n||!full.length?`${n} tarea${n===1?'':'s'}${full.length?' más':''}`:''}</span></summary>
+   ${full.map(W=>`<div class="cptask ok"><button class="cpchk" data-cpwk="${W.wk}" aria-pressed="true" aria-label="Quitar la semana de lo realizado">✓</button><span class="sbody"><b>📚 ${WKL(W.wk)}: leída completa</b><br><span class="mute small">${esc(SHORT[W.s]||W.s)} · ${W.h.length} temas</span></span></div>`).join('')}
+   <details class="cpspl" id="cpmk" data-fk="cp:mk" style="margin:10px 0" ${peOpen('cp:mk',0)?'open':''}><summary><b>➕ Marcar una semana entera como leída</b></summary><p class="small mute" style="margin:6px 0">Tocá las semanas del cursillo que ya leíste, por el libro o por acá.</p><div class="row" style="gap:6px">${WS.map(W=>{const k=cpWkN(W),f=k===W.h.length;return `<button class="chip small ${f?'on':''}" data-cpwk="${W.wk}" aria-pressed="${f}">${f?'✓ ':''}${WKL(W.wk)}${k&&!f?` · ${k}/${W.h.length}`:''}</button>`}).join('')}</div></details>
+   ${n?ks.map(k=>`<p class="small" style="margin:12px 0 4px"><b>${k?(k===today()?'Hoy · ':'')+fmtD(k):'Antes'}</b> <span class="mute">· ${F[k].length}</span></p>${F[k].join('')}`).join(''):full.length?'':'<p class="small mute">Todavía no tildaste nada. Lo que marques en el plan se va sumando acá.</p>'}</details>`}
+// Marcar o quitar una semana entera del cursillo
+document.addEventListener('click',e=>{const b=e.target.closest('[data-cpwk]');if(!b)return;const W=RI.find(x=>x.wk===+b.dataset.cpwk),L=clGet(),on=cpWkN(W)<W.h.length;
+  if(!on&&!confirm(`¿Quitar ${WKL(W.wk)} de lo que ya leíste?`))return;
+  W.h.forEach((t,i)=>{const id='t'+W.wk+'|'+i;if(on){if(!CPDONE[id]){CPDONE[id]=1;L[id]={d:'',ti:'📘 '+esc(t),at:today()}}}else{delete CPDONE[id];delete L[id];[CPDONE,L].forEach(o=>Object.keys(o).forEach(k=>{if(k.startsWith(id+'~'))delete o[k]}))}});
+  clSet(L);cpSave();quedate(b);flash(on?`${WKL(W.wk)}: leída completa ✅`:`${WKL(W.wk)}: quitada`)});
 function cpRead(){const off=[...document.querySelectorAll('[data-cpoff].on')].map(b=>+b.dataset.cpoff);return {d0:$('#cpd0').value,d1:$('#cpd1').value,h:+$('#cph').value,t0:$('#cpt0').value||'08:00',off,skip:(CPCFG||CP||{}).skip||[],sp:!document.querySelector('[data-cpsp]')||document.querySelector('[data-cpsp]').classList.contains('on'),rs:+((document.querySelector('[data-cprs].on')||{}).dataset||{}).cprs||700,hd:document.querySelector('#cphd-1')?Object.fromEntries([0,1,2,3,4,5,6].map(d=>[d,+document.querySelector('#cphd-'+d).value||0])):null}}
 document.addEventListener('input',e=>{if(e.target.id==='cph'){const v=$('#cphv');if(v)v.textContent=e.target.value}});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-cpsp],[data-cprs],[data-cphdt],#cpska,[data-cpskr],#cpgen,#cpre,[data-cpoff],[data-cpx],[data-cpq],[data-cpw],[data-cpsim],[data-cpday],[data-cpexp]');if(!b)return;const d=b.dataset;
@@ -2758,16 +2786,17 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-cpsp],[dat
   if(b.id==='cpska'){const v=$('#cpsk').value;if(!v)return;const c=cpRead();if(!c.skip.includes(v))c.skip=[...c.skip,v];CPCFG=c;render();return}
   if(d.cpskr){const c=cpRead();c.skip=c.skip.filter(x=>x!==d.cpskr);CPCFG=c;render();return}
   if(b.id==='cpgen'){const c=cpRead();if(!c.d0||!c.d1){toast('Elegí la fecha de inicio y la del examen.');return}if(c.d1<=c.d0){toast('La fecha del examen tiene que ser después del inicio.');return}
-    CP=c;CPCFG=null;CPV=null;try{localStorage.setItem('conarem-exam',c.d1)}catch(e){}cpSave();render();window.scrollTo(0,0);return}
-  if(b.id==='cpre'){CP.d0=today();CPV=null;cpSave();render();return}
-  if(d.cpx){const id=d.cpx;if(CPDONE[id])delete CPDONE[id];else CPDONE[id]=1;
+    c.base=cpHechos();CP=c;CPCFG=null;CPV=null;try{localStorage.setItem('conarem-exam',c.d1)}catch(e){}cpSave();render();window.scrollTo(0,0);return}
+  if(b.id==='cpre'){CP.d0=today();CP.base=cpHechos();CPV=null;cpSave();render();return}
+  if(d.cpx){const id=d.cpx,en=id.split('~')[0],pt=id!==en&&CPV?CPV.days.flatMap(D=>D.T).filter(t=>t.id.startsWith(en+'~')):[];
+    if(CPDONE[id]||pt.length&&CPDONE[en]){pt.forEach(t=>{if(CPDONE[en])CPDONE[t.id]=1});delete CPDONE[id];if(id===en)Object.keys(CPDONE).forEach(k=>{if(k.startsWith(en+'~'))delete CPDONE[k]})}else CPDONE[id]=1;
     const m=id.match(/^(t[\d|]+)~\d+$/);if(m&&CPV){const ps=CPV.days.flatMap(D=>D.T).filter(t=>t.id.startsWith(m[1]+'~'));if(ps.every(t=>CPDONE[t.id]))CPDONE[m[1]]=1;else delete CPDONE[m[1]]}
-    cpSave();render();return}
+    cpSave();quedate(b);return}
   if(d.cpq){const[w,i]=d.cpq.split('|').map(Number);const I=RI.find(x=>x.wk===w);start(secQs(w,i),'practica',72,I?I.h[i]:'Semana '+w);return}
   if(d.cpw){const ks=new Set(d.cpw.split(','));start(shuffle(B.filter(q=>ans(q)>=0&&((q.rv&&ks.has(q.rv[0]+'|'+q.rv[1]))||ks.has(q.wk+'|'+q.sec)))).slice(0,40),'practica',72,'Test de repaso de la semana',true);return}
   if(d.cpsim){start(shuffle(B.filter(q=>ans(q)>=0&&!q.x)).slice(0,+d.cpsim),'simulacro',72,`Simulacro de ${d.cpsim} preguntas`,true);return}
   if(d.cpexp!==undefined){document.querySelectorAll('.cpwk,.cpday').forEach(x=>x.open=d.cpexp==='1');return}
-  if(d.cpday){CPOPEN=d.cpday;const a=document.querySelector('details[data-fk="cp:all"]');render();setTimeout(()=>{const el=document.getElementById('cpd-'+d.cpday);if(el){el.open=true;el.closest('.cpwk')&&(el.closest('.cpwk').open=true);el.closest('[data-fk="cp:all"]').open=true;el.scrollIntoView({behavior:'smooth',block:'start'})}},60);return}
+  if(d.cpday){CPOPEN=d.cpday;const a=document.querySelector('details[data-fk="cp:all"]');render();setTimeout(()=>{const el=document.getElementById('cpd-'+d.cpday);if(el){el.open=true;el.closest('.cpwk')&&(el.closest('.cpwk').open=true);el.closest('[data-fk="cp:all"]').open=true;el.scrollIntoView({behavior:'smooth',block:'start'})}CPOPEN=null},60);return}
 });
 
 const EVX=[{t:'Primer Cuestionario',u:'qkduPVamHXSpSRh36'},{t:'Segundo Cuestionario',u:'yHasEXV34gmCVXob6'}];
@@ -2788,7 +2817,7 @@ function evaluaciones(){
   ${MAT.map(([m,e])=>{const L=ws.filter(W=>W.s===m);if(!L.length)return '';const d=L.filter(W=>EVD[W.wk]).length;return `<details class="card cpcfg" data-fk="ev:${m}" ${peOpen('ev:'+m,0)?'open':''}><summary><b>${e} ${esc(SHORT[m]||m)}</b> <span class="mute small">· ${d}/${L.length}${d===L.length?' ✅':''}</span></summary>${L.map(row).join('')}</details>`}).join('')}
   <details class="card cpcfg" data-fk="ev:sp" ${peOpen('ev:sp',0)?'open':''}><summary><b>🏥 Salud Pública</b> <span class="mute small">· ${spD}/${EVX.length}${spD===EVX.length?' ✅':''}</span></summary>${EVX.map(spRow).join('')}</details>
   <details class="card cpcfg" data-fk="ev:todas" ${peOpen('ev:todas',0)?'open':''}><summary><b>🗂️ Todas en orden</b> <span class="mute small">· ${dn}/${tot}</span></summary>${ws.map(row).join('')}${EVX.map(spRow).join('')}${EVI.map(ciRow).join('')}</details>`}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-evx]');if(!b)return;const w=b.dataset.evx;if(EVD[w])delete EVD[w];else EVD[w]=1;try{localStorage.setItem('conarem-evdone',JSON.stringify(EVD))}catch(x){}render()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-evx]');if(!b)return;const w=b.dataset.evx;if(EVD[w])delete EVD[w];else EVD[w]=1;try{localStorage.setItem('conarem-evdone',JSON.stringify(EVD))}catch(x){}quedate(b)});
 
 /* ---------- 🆕 Salud Pública 2026-2027: acceso directo ---------- */
 function spCard(){const qs=B.filter(q=>q.wk===41);if(!qs.length)return '';const c26=qs.filter(q=>(q.cy||[]).includes(2026)).length;
@@ -4004,7 +4033,7 @@ const CLK='conarem-cplog';
 function clGet(){try{return JSON.parse(localStorage.getItem(CLK)||'{}')}catch(e){return{}}}
 function clSet(o){try{localStorage.setItem(CLK,JSON.stringify(o))}catch(e){}}
 document.addEventListener('click',e=>{const b=e.target.closest('.cpchk[data-cpx]');if(!b)return;const id=b.dataset.cpx,L=clGet();
-  if(CPDONE[id]){delete L[id]}else{const day=b.closest('.cpday'),row=b.closest('.cptask');const d=day?day.id.replace(/^cp[dh]-/,''):today();
+  if(b.getAttribute('aria-pressed')==='true'){delete L[id];Object.keys(L).forEach(k=>{if(k.startsWith(id+'~'))delete L[k]})}else{const day=b.closest('.cpday'),row=b.closest('.cptask');const d=day?day.id.replace(/^cp[dh]-/,''):today();
     L[id]={d,ti:(row?.querySelector('.sbody b')?.innerHTML||'').slice(0,300),at:today()}}
   clSet(L)},true);
 function clRead(){const out={n:0,tot:0,wk:[]};if(!RI)return out;const has41=RI.some(W=>W.wk===41);
@@ -4016,7 +4045,7 @@ function clAfter(h){const app=document.getElementById('app');if(!app)return;
       const html=old.map(([id,v])=>`<div class="cptask ok cpold"><span class="cpchk" aria-hidden="true" style="display:inline-grid;place-items:center">✓</span><span class="sbody"><b>${v.ti||'Tarea hecha'}</b><br><span class="mute small">Ya hecha · quedó guardada aunque cambiaste el plan</span></span></div>`).join('');
       const last=[...day.querySelectorAll('.cptask')].pop();if(last)last.insertAdjacentHTML('afterend',html);else{const s=day.querySelector('summary');s&&s.insertAdjacentHTML('afterend',html)}});
     const r=clRead();if(r.n&&!app.querySelector('.clsum')){const c=[...app.querySelectorAll('.card')].find(x=>/tareas hechas/.test(x.textContent));
-      if(c){const p=document.createElement('p');p.className='small clsum';p.style.margin='10px 0 0';p.innerHTML=`📚 En total ya leíste <b>${r.n} de ${r.tot} temas</b> del cursillo${r.wk.length?` · semanas completas: ${r.wk.map(w=>esc(WKL(w))).join(', ')}`:''}. Lo que ya marcaste no se pierde al cambiar las fechas: esos temas solo dejan de aparecer en los días que vienen.`;c.appendChild(p)}}}
+      if(c){const p=document.createElement('p');p.className='small clsum';p.style.margin='10px 0 0';p.innerHTML=`📚 En total ya leíste <b>${r.n} de ${r.tot} temas</b> del cursillo${r.wk.length?` · semanas completas: ${r.wk.map(w=>esc(WKL(w))).join(', ')}`:''}. Lo que ya marcaste no se pierde al cambiar las fechas: queda en «Actividades ya realizadas».`;c.appendChild(p)}}}
   if(h==='progreso'&&!app.querySelector('.clcard')){const r=clRead();const tgt=app.querySelector('.ixquick')||app.querySelector('h1');if(!tgt)return;
     tgt.insertAdjacentHTML('afterend',`<details class="card clcard" style="margin:0 0 14px" ${r.n?'open':''}><summary><b>📚 Lectura del cursillo</b> <span class="mute small">· ${r.n} de ${r.tot} temas</span></summary>
      <div class="prog" style="margin:10px 0"><i style="width:${r.tot?r.n/r.tot*100:0}%"></i></div>
