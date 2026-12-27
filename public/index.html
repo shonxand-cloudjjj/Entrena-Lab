@@ -1366,7 +1366,7 @@ function examView(){
     else fb=`<div class="fb"><div style="float:right;margin:-4px -4px 4px 8px">${spkBtn('spkx','Escuchar')}</div><b style="color:${it.pick===k?'var(--ok)':'var(--bad)'}">${it.pick===k?'Correcta.':'Incorrecta.'}</b> La respuesta es la ${L[it.order.indexOf(k)]}.${it.pick!==k?rvBox(q):''}${exPleg(q)}${(s=>s&&`<details class="exd" data-fk="ex:src" ${peOpen('ex:src',0)?'open':''}><summary>📖 De dónde sale la respuesta</summary>${s}</details>`)(srcBox(q,it.pick!==k))}</div>`;
   }
   return `<div class="top"><div><h2 style="margin:0">${esc(EX.title)}</h2><span class="mute small">${EX.mode==='simulacro'?'Simulacro: se corrige al final':EX.mode==='estudio'?'Rendir y repasar: si fallás, te muestra la respuesta y qué repasar':'Práctica: se corrige al responder'}</span>${EX.mode==='simulacro'&&!EX.fin?' <button class="chip small" id="corrnow">✔️ Corregir al instante</button>':EX.mode==='practica'&&!EX.fin?' <button class="chip small" id="corrend">Corregir al final</button>':''}</div>
-   <div class="row"><span class="mute small">${EX.qlim?'Te quedan':'Esta pregunta'} <b id="qclock">${EX.qlim?fmt(EX.qlim):'0:00'}</b></span><span class="clock" id="clock" title="${EX.nolim?'Tiempo que llevás':'Tiempo que queda'}">${EX.nolim?fmt(EX.total-EX.left):fmt(Math.max(0,EX.left))}</span><button class="btn" id="expause" title="Pausar: el reloj se detiene y queda guardado">⏸ Pausar</button><button class="btn" id="end">Terminar</button></div></div>
+   <div class="row"><span class="mute small">${EX.qlim?'Te quedan':'Esta pregunta'} <b id="qclock">${EX.qlim?fmt(EX.qlim):'0:00'}</b></span><span class="clock" id="clock" title="${EX.nolim?'Tiempo que llevás':'Tiempo que queda'}">${EX.nolim?fmt(EX.total-EX.left):fmt(Math.max(0,EX.left))}</span><button class="btn" id="expause" title="Pausar: el reloj se detiene y queda guardado">⏸ Pausar</button><button class="btn" id="end" title="Parar y ver cuánto sacaste">Parar y ver mi nota</button></div></div>
   <div class="prog"><i style="width:${answered/EX.qs.length*100}%"></i></div>
   <div class="qbox"><div class="meta">Pregunta ${EX.i+1} de ${EX.qs.length} · <span class="subj s-${esc(q.s.split(' ')[0])}">${esc(SHORT[q.s])}</span> · ${origin(q)}
    ${spkBtn('spkq','Escuchar')} <button class="chip small" id="flag" aria-pressed="${!!ST.flags[q.id]}" style="min-height:36px;margin-left:8px">${ST.flags[q.id]?'Marcada':'Marcar para repasar'}</button></div>
@@ -2083,7 +2083,7 @@ document.addEventListener('click',e=>{
     celebrate(10)}
   if(t.id==='next'){stamp();if(EX.i<EX.qs.length-1){EX.i++;render()}else{const left=EX.qs.filter(x=>x.pick<0).length;left?ask(`Te quedan ${left} sin responder. ¿Terminar igual?`,finish):finish()}return}
   if(d.go!==undefined){stamp();EX.i=+d.go;render();return}
-  if(t.id==='end'){ask('¿Terminar el examen y ver el resultado?',finish);return}
+  if(t.id==='end'){if(window.finParcial&&finParcial())return;ask('¿Terminar el examen y ver el resultado?',finish);return}
 });
 document.addEventListener('change',e=>{const id=e.target.id;
   if(id==='y0'||id==='y1'){CF[id]=+e.target.value;updAvail()}
@@ -3459,7 +3459,7 @@ function exOverlay(){let ov=document.getElementById('expov');if(!ov){ov=document
   const n=EX.qs.length,a=EX.qs.filter(x=>x.pick>=0).length;
   ov.innerHTML=`<div class="card" role="dialog" aria-modal="true" aria-label="Examen en pausa"><div style="font-size:42px;line-height:1">⏸</div><h2 style="margin:8px 0 4px">En pausa</h2>
    <p class="mute small" style="margin:0 0 4px">${esc(EX.title)}</p><p class="small" style="margin:0 0 14px">Pregunta ${EX.i+1} de ${n} · respondiste ${a} · ${EX.nolim?'llevás '+fmt(EX.total-EX.left):'te quedan '+fmt(Math.max(0,EX.left))}<br><span class="mute">El reloj está detenido. Queda guardado aunque cierres la app.</span></p>
-   <div class="row" style="justify-content:center;gap:10px"><button class="btn pri" id="exgo">▶ Seguir</button><button class="btn" id="exleave">Salir y seguir después</button></div></div>`}
+   <div class="row" style="justify-content:center;gap:10px"><button class="btn pri" id="exgo">▶ Seguir</button><button class="btn" id="exnota">📊 Ver cuánto saqué hasta acá</button><button class="btn" id="exleave">Salir y seguir después</button></div></div>`}
 function exCard(){const d=exLoad();if(!d||!d.qs||!d.qs.length)return '';if(EX&&!EX.fin&&!EX.paused&&location.hash==='#examen')return '';
   const n=d.qs.length,a=d.qs.filter(x=>x.p>=0).length,ago=Math.round((Date.now()-d.when)/60000);
   const cuando=ago<1?'recién':ago<60?`hace ${ago} min`:ago<1440?`hace ${Math.round(ago/60)} h`:`hace ${Math.round(ago/1440)} día${Math.round(ago/1440)===1?'':'s'}`;

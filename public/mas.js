@@ -185,3 +185,23 @@ const antes=window.masAfter;window.masAfter=function(h){antes(h);const app=docum
   if((h==='estudio'||h==='apartados')&&!app.querySelector('.czcard')){const g=app.querySelector('.tscard');if(g)g.insertAdjacentHTML('afterend','<a class="card daycard czcard" href="#corazon"><span><b>🫀 Caras del corazón</b><br><span class="mute small">Qué cara está afectada según el ECG: derivaciones, arterias y tests para practicar.</span></span><span class="btn" style="pointer-events:none">Abrir</span></a>')}};
 if(EL.B.length&&['corazon','estudio','apartados'].includes(location.hash.slice(1)))render();
 })();
+/* ================= Parar a mitad de un examen y ver cuánto sacaste ================= */
+(()=>{
+const {esc,SHORT,ans}=EL,mm=s=>{s=Math.max(0,Math.round(s));const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=String(s%60).padStart(2,'0');return h?`${h}:${String(m).padStart(2,'0')}:${x}`:`${m}:${x}`};
+const hechas=X=>X.qs.filter(x=>x.pick>=0);
+/* devuelve true si mostró la nota; false si respondiste todas o ninguna */
+window.finParcial=function(){const X=EL.EX;if(!X||X.fin)return false;const R=hechas(X),n=X.qs.length;if(!R.length||R.length===n)return false;
+  if(!X.paused)exPause(false);const g=R.filter(x=>ans(x.q)>=0),ok=g.filter(x=>x.pick===ans(x.q)).length,pct=g.length?Math.round(ok/g.length*100):0,by={};
+  g.forEach(x=>{const b=by[x.q.s]||(by[x.q.s]=[0,0]);b[1]++;if(x.pick===ans(x.q))b[0]++});
+  let ov=document.getElementById('expov');if(!ov){ov=document.createElement('div');ov.id='expov';document.body.appendChild(ov)}
+  ov.innerHTML=`<div class="card" role="dialog" aria-modal="true" aria-label="Tu nota hasta acá" style="max-height:88vh;overflow-y:auto"><p class="mute small" style="margin:0">${esc(X.title)}</p><div style="font-size:52px;line-height:1.1;font-weight:800;margin:6px 0">${pct}%</div>
+   <p style="margin:0 0 4px"><b>${ok} correctas de ${g.length}</b> que respondiste hasta acá</p><p class="mute small" style="margin:0 0 12px">${g.length-ok} incorrecta${g.length-ok===1?'':'s'} · te faltan ${n-R.length} de ${n} · llevás ${mm(X.total-X.left)}. Las que faltan no cuentan.</p>
+   ${Object.keys(by).length>1?`<div class="small" style="text-align:left;margin:0 0 14px">${Object.entries(by).map(([s,[a,t]])=>`<div class="row" style="justify-content:space-between;border-top:1px solid var(--line);padding:6px 0"><span>${esc(SHORT[s]||s)}</span><b>${a} de ${t} · ${Math.round(a/t*100)}%</b></div>`).join('')}</div>`:''}
+   <div class="row" style="justify-content:center;gap:10px"><button class="btn pri" id="exgo">▶ Seguir rindiendo</button><button class="btn" id="excorte">🏁 Terminar acá y corregir</button><button class="btn" id="exleave">Salir y seguir después</button></div></div>`;return true};
+document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;
+  if(t.id==='exnota'){if(!finParcial())flash('Todavía no respondiste ninguna pregunta.');return}
+  if(t.id==='excorte'){const X=EL.EX;if(!X||X.fin)return;X.resto=X.qs.filter(x=>x.pick<0).map(x=>x.q);X.qs=hechas(X);X.i=0;X.paused=false;X.qStart=Date.now();finish();return}
+  if(t.id==='exresto'){const X=EL.EX;if(X&&X.resto)start(X.resto,X.mode,72,X.title.replace(/ · las que faltaban$/,'')+' · las que faltaban',true)}});
+const antes=window.masAfter;window.masAfter=function(h){antes(h);const X=EL.EX;
+  if(h==='resultado'&&X&&X.resto&&X.resto.length){const p=document.querySelector('#app h1+p');if(p&&!document.getElementById('exresto'))p.insertAdjacentHTML('afterend',`<div class="card" style="margin:12px 0"><b>Paraste antes de terminar</b><p class="small" style="margin:4px 0 10px">La nota es solo de las ${X.qs.length} que respondiste. Quedaron ${X.resto.length} sin hacer.</p><button class="btn" id="exresto">▶ Rendir las ${X.resto.length} que faltan</button></div>`)}};
+})();
