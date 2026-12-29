@@ -390,6 +390,11 @@ function form(f){const n=de(f.k).length,d=!!EL.EVD[f.m],v=VER[f.k];
   ${v?`<div class="evq">${de(f.k).map(q=>`<details class="tst"><summary><span>${q.n}. ${esc(q.q)}</span></summary>${reviewItem(q,-2)}</details>`).join('')}</div>`:''}</details>`}
 const FO=()=>{const G='https://forms.gle/',W=(EL.RI||[]).filter(w=>EL.EVW(w.wk)).sort((a,b)=>a.wk-b.wk).map(w=>({k:String(w.wk),m:w.wk,w:w.wk,s:w.s,t:'Semana '+w.wk,d:w.h.slice(0,3).join(' · ')+(w.h.length>3?' …':''),u:EL.EVW(w.wk)}));
   return{W,S:EL.EVX.map((x,i)=>({k:'sp'+(i+1),m:'sp'+i,w:41,t:x.t,d:'Salud Pública',u:G+x.u})),C:EL.EVI.map(x=>({k:x.k,m:x.k,t:x.t,d:x.d,u:G+x.u,sb:x.k==='ci1'?['Medicina Interna','Pediatría']:['Ginecología y Obstetricia','Cirugía']}))}};
+// Los compendios de este año, también en Simulacros y en Para el examen
+const nuevo=(id,L,ti,q,mz)=>{if(!EL.B.length)return '';const n=L.reduce((a,f)=>a+de(f.k).length,0);return `<details class="card cpcfg" data-fk="ev:${id}" ${EL.peOpen('ev:'+id,0)?'open':''} style="margin:0 0 12px"><summary><b>${ti} ${AN}</b> <span class="tag hot">🆕 este año</span> <span class="mute small">· ${L.length} ${q} · ${n} preguntas</span></summary><div class="row" style="margin:4px 0 10px"><button class="chip small" data-evgo="${L.map(f=>f.k).join(',')}|practica||${mz}">🔀 Practicar los dos mezclados (${n})</button></div>${L.map(form).join('')}</details>`};
+window.intNuevo=()=>nuevo('intn',FO().C,'🔥 Compendios intensivos','compendios','Compendios intensivos');
+window.spNuevo=()=>nuevo('spn',FO().S,'🏥 Cuestionarios de Salud Pública','cuestionarios','Salud Pública');
+document.addEventListener('click',e=>{const b=e.target.closest('[data-spw]');if(!b)return;const w=+b.dataset.spw;start(EL.B.filter(q=>q.wk===w&&EL.ans(q)>=0),'practica',72,'Salud Pública · cursillo '+(w===40?'2025-2026':AN),true)});
 window.evalPage=()=>{
   if(!EL.RI||!EL.B.length)return evaluaciones();
   const {W,S,C}=FO(),T=[...W,...S,...C],dn=T.filter(f=>EL.EVD[f.m]).length,tq=EL.B.filter(q=>q.ev).length;
@@ -403,5 +408,5 @@ document.addEventListener('click',e=>{const v=e.target.closest('[data-evver]');
   if(v){const k=v.dataset.evver;VER[k]=!VER[k];const y=scrollY;render();scrollTo(0,y);return}
   const b=e.target.closest('[data-evgo]');if(!b)return;const [ks,m,s,ti]=b.dataset.evgo.split('|'),K=ks.split(','),L=K.flatMap(de).filter(q=>!s||q.s===s);
   start(L,m,72,K.length>1?`${ti} · Evaluaciones ${AN}`:evNom(ks)+(s?' · '+(EL.SHORT[s]||s):''),K.length<2)});
-if(EL.B.length&&location.hash==='#evaluaciones')render();
+if(EL.B.length&&/^#(evaluaciones|simulacros|paraexamen)$/.test(location.hash))render();
 })();
