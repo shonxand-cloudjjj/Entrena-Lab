@@ -376,3 +376,32 @@ function pon(){const app=document.getElementById('app'),d=A&&destino();ver();if(
 new MutationObserver(()=>{if(!document.querySelector('#app>.volv'))pon()}).observe(document.getElementById('app'),{childList:true});
 if(EL.B.length)render();
 })();
+/* ---------- 📅 Evaluaciones de este año: todos los formularios del cursillo, para practicar acá ---------- */
+(()=>{
+const {esc}=EL,AN='2026-2027',MAT=[['Medicina Interna','🫀'],['Pediatría','👶'],['Ginecología y Obstetricia','🤰'],['Cirugía','🔪']],VER={};
+window.evNom=k=>(({sp1:'Salud Pública · Primer Cuestionario',sp2:'Salud Pública · Segundo Cuestionario',ci1:'Primer compendio intensivo',ci2:'Segundo compendio intensivo'})[k]||'Evaluación Semana '+k)+' · '+AN;
+const de=k=>EL.B.filter(q=>q.ev===k).sort((a,b)=>a.n-b.n);
+const st=document.createElement('style');st.textContent='.evf>summary .tag{margin-left:4px}.evf .evb{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 12px}.evf .evq{margin:0 0 12px}.evf.ok{border-color:#10b981}';document.head.appendChild(st);
+const ult=k=>{const t=evNom(k),x=(EL.ST.sess||[]).filter(s=>s.title===t).slice(-1)[0];return x?` · tu último: ${x.ok}/${x.n}`:''};
+function form(f){const n=de(f.k).length,d=!!EL.EVD[f.m],v=VER[f.k];
+  return `<details class="tst evf ${d?'ok':''}" data-fk="evf:${f.k}" ${EL.peOpen('evf:'+f.k,0)?'open':''}><summary><span><b>${f.t}</b>${d?' ✅':''}<br><span class="mute small">${esc(f.d)} · ${n} preguntas${ult(f.k)}</span></span></summary>
+  <div class="evb"><button class="btn pri" data-evgo="${f.k}|practica">✍️ Practicar (${n})</button><button class="btn" data-evgo="${f.k}|simulacro">⏱️ Como examen</button>${f.sb?f.sb.map(s=>`<button class="chip small" data-evgo="${f.k}|practica|${esc(s)}">Solo ${esc(EL.SHORT[s]||s)}</button>`).join(''):''}</div>
+  <div class="evb"><button class="chip small" data-evver="${f.k}">${v?'Ocultar preguntas y respuestas':'👁️ Ver preguntas y respuestas'}</button>${f.w?`<button class="chip small" data-tbgo="${f.w}|0">📖 Leer el tema</button>`:''}<a class="chip small" href="${f.u}" target="_blank" rel="noopener" style="text-decoration:none">📝 Formulario original</a><button class="chip small" data-evx="${f.m}" aria-pressed="${d}">${d?'✅ Hecha':'Marcar como hecha'}</button></div>
+  ${v?`<div class="evq">${de(f.k).map(q=>`<details class="tst"><summary><span>${q.n}. ${esc(q.q)}</span></summary>${reviewItem(q,-2)}</details>`).join('')}</div>`:''}</details>`}
+const FO=()=>{const G='https://forms.gle/',W=(EL.RI||[]).filter(w=>EL.EVW(w.wk)).sort((a,b)=>a.wk-b.wk).map(w=>({k:String(w.wk),m:w.wk,w:w.wk,s:w.s,t:'Semana '+w.wk,d:w.h.slice(0,3).join(' · ')+(w.h.length>3?' …':''),u:EL.EVW(w.wk)}));
+  return{W,S:EL.EVX.map((x,i)=>({k:'sp'+(i+1),m:'sp'+i,w:41,t:x.t,d:'Salud Pública',u:G+x.u})),C:EL.EVI.map(x=>({k:x.k,m:x.k,t:x.t,d:x.d,u:G+x.u,sb:x.k==='ci1'?['Medicina Interna','Pediatría']:['Ginecología y Obstetricia','Cirugía']}))}};
+window.evalPage=()=>{
+  if(!EL.RI||!EL.B.length)return evaluaciones();
+  const {W,S,C}=FO(),T=[...W,...S,...C],dn=T.filter(f=>EL.EVD[f.m]).length,tq=EL.B.filter(q=>q.ev).length;
+  const gr=(id,ti,L,ab)=>{const d=L.filter(f=>EL.EVD[f.m]).length,n=L.reduce((a,f)=>a+de(f.k).length,0);return `<details class="card cpcfg" data-fk="ev:${id}" ${EL.peOpen('ev:'+id,ab)?'open':''}><summary><b>${ti}</b> <span class="mute small">· ${L.length} formularios · ${n} preguntas · ${d}/${L.length} hechos${d===L.length?' ✅':''}</span></summary><div class="row" style="margin:4px 0 10px"><button class="chip small" data-evgo="${L.map(f=>f.k).join(',')}|practica||${esc(ti)}">🔀 Practicar todas mezcladas (${n})</button></div>${L.map(form).join('')}</details>`};
+  return `<h1>📅 Evaluaciones de este año (${AN})</h1><p class="mute" style="max-width:64ch">Todos los formularios del Cursillo de Apo de este año, con sus ${tq.toLocaleString('es')} preguntas para practicar acá, sin entrar a Google. Tocá una materia y después la semana.</p>
+  <details class="card cpcfg" data-fk="ev:nota" ${EL.peOpen('ev:nota',0)?'open':''}><summary><b>📝 Sobre las respuestas</b></summary><p class="small" style="margin:4px 0 8px">Los formularios no muestran la respuesta oficial. Las respuestas las busqué en el material del cursillo: cuando está, te muestra la parte exacta. Las que no encontré escritas ahí llevan una nota 📝 y es la que creo correcta.</p></details>
+  <div class="card" style="margin:12px 0"><b>${dn} de ${T.length} hechos</b><div class="prog" style="margin-top:8px"><i style="width:${T.length?dn/T.length*100:0}%"></i></div></div>
+  ${MAT.map(([m,e])=>gr(m,`${e} ${EL.SHORT[m]||m}`,W.filter(f=>f.s===m),0)).join('')}
+  ${gr('sp','🏥 Salud Pública',S,0)}${gr('ci','🔥 Compendios intensivos',C,0)}`};
+document.addEventListener('click',e=>{const v=e.target.closest('[data-evver]');
+  if(v){const k=v.dataset.evver;VER[k]=!VER[k];const y=scrollY;render();scrollTo(0,y);return}
+  const b=e.target.closest('[data-evgo]');if(!b)return;const [ks,m,s,ti]=b.dataset.evgo.split('|'),K=ks.split(','),L=K.flatMap(de).filter(q=>!s||q.s===s);
+  start(L,m,72,K.length>1?`${ti} · Evaluaciones ${AN}`:evNom(ks)+(s?' · '+(EL.SHORT[s]||s):''),K.length<2)});
+if(EL.B.length&&location.hash==='#evaluaciones')render();
+})();
