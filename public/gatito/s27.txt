@@ -66,8 +66,8 @@ Le arde y no se ve nada. ~ Vulvodinia: multifactorial ~ Conarem Sub 2024
 La prueba es tocar con un hisopo: a la paciente le duele con solo apoyarlo. ~ Prueba del hisopo
 == Vulvodinia | ["lectura", [["Dolor vulvar de al menos 3 meses de duración, sin una causa identificable clara, que puede tener factores asociados potenciales.", ""], ["A diferencia de la vulvodinia, el dolor vulvar persistente es atribuible a una enfermedad específica.", ""], ["La causa subyacente de la vulvodinia es multifactorial, los factores potenciales relacionados son otros síndromes dolorosos, influencia genética, factores hormonales, inflamación, disfunción musculoesquelética, mecanismos neurológicos, elementos psicosociales y defectos estructurales.", "Conarem Sub 2024"], ["Es un diagnóstico de exclusión.", ""], ["Se categoriza como espontánea (no provocada), desencadenada por presión física (provocada) o mixta.", ""]]]
 == Vulvodinia (sigue) | ["lectura", [["Las dos clases principales de fármacos por vía oral que son útiles en la vulvodinia son los antidepresivos y anticonvulsivos.", ""], ["Los antidepresivos tricíclicos se utilizan ampliamente para vulvodinia.", ""], ["Las enfermas que no mejoran con los tricíclicos pueden ser tratadas con el anticonvulsivo gabapentina.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "La variante más manifiesta del liquen plano y la más difícil de tratar en la vulva, corresponde a:"]]
-La respuesta es: Liquen plano erosivo. ~ Liquen plano erosivo ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "La variante más manifiesta del liquen plano y la más difícil de tratar en la vulva, corresponde a:"]]
+La respuesta es: Liquen plano erosivo. ~ Liquen plano erosivo ~ Cursillo
 El cursillo lo explica así. El liquen plano erosivo de la vulva se trata con pomadas de corticosteroides tópicos ultrapotentes como el propionato de clobetasol a 0.05%.
 
 # 🩸 | Sangrado anormal
@@ -113,8 +113,8 @@ Se considera abundante cuando se pierden más de ochenta mililitros. ~ Abundante
 Tranexámico tapa los sitios de lisina del plasminógeno. ~ Tranexámico ~ Conarem 2019
 La ablación del endometrio no se hace si hay hiperplasia, porque podría esconder un cáncer. ~ Ablación: no en hiperplasia ~ Conarem 2021
 == Contraindicaciones para la ablación endometrial | ["lectura", [["Embarazo, infección pélvica aguda, hiperplasia endometrial neoplasia intraepitelial endometrial o cáncer del tracto genital, deseo de preservar la fecundidad, posmenopáusicas, expectativa de amenorrea, cavidad endometrial grande o deformada, dispositivo intrauterino colocado, intervención quirúrgica uterina previa (cesárea clásica, miomectomía transmural).", "Conarem 2021"]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "El fármaco antifibrinolítico que bloquea de manera reversible los sitios de unión de lisina en el plasminógeno, empleado en la hemorragia uterina anormal por disfunción endometrial, es conocida como:"]]
-La respuesta es: Ac. Tranexámico. ~ Ac. Tranexámico ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "El fármaco antifibrinolítico que bloquea de manera reversible los sitios de unión de lisina en el plasminógeno, empleado en la hemorragia uterina anormal por disfunción endometrial, es conocida como:"]]
+La respuesta es: Ac. Tranexámico. ~ Ac. Tranexámico ~ Cursillo
 El cursillo lo explica así. El ácido tranexámico es un fármaco antifibrinolítico que bloquea de manera reversible los sitios de unión a lisina sobre el plasminógeno.
 
 # 🥎 | Miomas y endometrio

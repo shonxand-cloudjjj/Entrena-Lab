@@ -129,8 +129,8 @@ Y el diámetro que ofrece la cara es el submentobregmático. ~ Cara: submentobre
 Las cuatro maniobras buscan, en orden: el fondo, la espalda, la presentación y cuánto bajó. ~ Fondo → dorso → presentación → descenso
 Con la primera maniobra se palpa el fondo del útero. ~ 1.ª maniobra: fondo uterino ~ FCM-UNA 2022
 == Trabajo de parto normal: diagnóstico | ["lectura", [["La exploración abdominal se puede realizar de forma sistemática mediante el empleo de las cuatro maniobras descritas por Leopold.", ""], ["La primera maniobra valora el fondo uterino, permite identificar la situación y presentación fetales.", "FCM-UNA 2022"], ["La segunda maniobra ayuda a definir la posición de la parte de presentación.", ""], ["La tercera maniobra ayuda a confirmar la presentación fetal, el pulgar y los dedos de una mano sujetan la parte inferior del abdomen materno justo por encima de la sínfisis del pubis, si la parte de presentación no está encajada se identifica una masa móvil, casi siempre la cabeza.", ""], ["La cuarta maniobra ayuda a conocer el grado de descenso.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "¿Cuál es la maniobra que sirve para la altura del útero, palpando el fondo uterino?"]]
-La respuesta es: 1ª maniobra de Leopold. ~ 1ª maniobra de Leopold ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "¿Cuál es la maniobra que sirve para la altura del útero, palpando el fondo uterino?"]]
+La respuesta es: 1ª maniobra de Leopold. ~ 1ª maniobra de Leopold ~ Cursillo
 
 # 🔄 | Los movimientos
 == De qué hablamos | ["steps", ["Entenderlo a fondo", "Siete movimientos", "Entrar de costado", "Asinclitismo", "El bebé moldeado", "Una pregunta de examen"]]

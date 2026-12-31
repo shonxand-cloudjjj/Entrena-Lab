@@ -268,8 +268,8 @@ La torsión es cuando el útero gira más de ciento ochenta grados. ~ Torsión u
 == Retroflexión | ["lectura", [["Angulación del fondo uterino hacia atrás en el plano sagital.", ""], ["Un fondo uterino en retroflexión, en crecimiento, ocasionalmente quedará retenido en el hueco del sacro.", ""], ["Los síntomas incluyen presión pélvica o dolor más la disfunción o retención miccional.", ""], ["La inserción de un pesario blando durante unas semanas suele prevenir la recurrencia.", ""]]]
 == Saculación | ["lectura", [["Dilatación del segmento uterino distal por atrapamiento uterino persistente.", ""], ["La ecografía y la resonancia magnética ayudan a definir la anatomía.", ""], ["Para evitar la rotura uterina, es necesaria la cesárea cuando la saculación es notable.", ""]]]
 == Torsión | ["lectura", [["Durante el embarazo, el útero normalmente rota suavemente hacia el lado derecho materno.", ""], ["La rotación >180°crea torsión y la mayoría de los casos se derivan de leiomiomas uterinos, anomalías de los conductos de Müller, mala presentación fetal, adherencias pélvicas o laxitud de la pared abdominal o de los ligamentos uterinos.", ""], ["Por lo general se encuentra al momento de la cesárea y el útero con torsión grave debe ser reducido a su posición anatómica antes de la histerotomía.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "En los defectos del clítoris, la duplicación del mismo, también conocida como clítoris bífido, casi siempre se acompaña de:"]]
-La respuesta es: Extrofia vesical. ~ Extrofia vesical ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "En los defectos del clítoris, la duplicación del mismo, también conocida como clítoris bífido, casi siempre se acompaña de:"]]
+La respuesta es: Extrofia vesical. ~ Extrofia vesical ~ Cursillo
 El cursillo lo explica así. Una es la duplicación clítoris o clítoris bífido, que generalmente se desarrolla en asociación con extrofia vesical o epispadias.
 
 # 🤰 | Embarazo: útero, mamas y piel
@@ -315,8 +315,8 @@ La línea nigra es en el abdomen. ~ Línea nigra: línea alba oscura
 Las arañitas y las palmas rojas son por estrógenos, y se van. ~ Telangiectasias y eritema palmar: estrógenos
 == Hiperpigmentación | ["lectura", [["Se desarrolla hasta en 90% de las gestantes, es más acentuada en mujeres con tez oscura.", ""], ["La línea alba adquiere una pigmentación parda negruzca (la línea nigra).", ""], ["Pueden aparecer placas pardas irregulares de tamaño variable en cara y cuello (cloasmas o melasmas).", "FCM-UNA 2021"], ["La pigmentación de las areolas y la piel genital se intensifica.", ""], ["Los cambios pigmentarios desaparecen o retroceden de forma considerable después del parto.", ""], ["Los anticonceptivos orales pueden causar alteraciones similares.", ""]]]
 == Cambios vasculares | ["lectura", [["Son comunes las telangiectasias en cara, cuello, parte superior del pecho y brazos.", ""], ["Consisten en pequeñas pápulas rojas en la piel.", ""], ["También puede aparecer eritema palmar.", ""], ["Ambas afecciones carecen de significado clínico y desaparecen poco después del parto.", ""], ["Probablemente se deban a la hiperestrogenemia.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "El cloasma gravídico se refiere a las manchas e hiperpigmentación de la/las:"]]
-La respuesta es: Cara. ~ Cara ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "El cloasma gravídico se refiere a las manchas e hiperpigmentación de la/las:"]]
+La respuesta es: Cara. ~ Cara ~ Cursillo
 
 # ⚖️ | Embarazo: metabolismo
 == De qué hablamos | ["steps", ["Entenderlo a fondo", "Peso y agua", "El azúcar", "Las grasas", "Las hormonas de la grasa", "Una pregunta de examen"]]
@@ -459,8 +459,8 @@ La fosfatasa alcalina se duplica, y es normal. ~ Fosfatasa alcalina: ×2, normal
 Las transaminasas no suben. Si están altas, buscá una causa. ~ AST y ALT: algo más bajas
 == Hígado | ["lectura", [["El tamaño hepático no aumenta durante el embarazo, pero el flujo sanguíneo venoso portal y arterial hepático se incrementa.", ""], ["Los resultados de pruebas de laboratorio de la función hepática se pueden alterar.", ""], ["La actividad de la FA total se duplica, las concentraciones séricas de AST, ALT, GGT y bilirrubina son ligeramente más bajas.", ""], ["La concentración de albúmina sérica disminuye, pero los niveles totales de albúmina corporal aumentan debido al incremento del volumen plasmático.", ""]]]
 == Esícula biliar | ["lectura", [["Su volumen se expande casi 50% durante el embarazo, su 9.2 V contractilidad se reduce durante el embarazo.", ""], ["La progesterona afecta la contracción vesicular porque inhibe la estimulación del músculo liso, que sumado al vaciamiento disminuido, la estasis y el aumento en la saturación biliar de colesterol, contribuyen a la mayor prevalencia de cálculos de colesterol en multíparas.", ""], ["Es conocida la propensión del embarazo de causar colestasis intrahepática por retención de sales biliares.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "Los cambios anatómicos del riñón durante el embarazo incluyen:"]]
-La respuesta es: Hidronefrosis. ~ Hidronefrosis ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "Los cambios anatómicos del riñón durante el embarazo incluyen:"]]
+La respuesta es: Hidronefrosis. ~ Hidronefrosis ~ Cursillo
 
 # 🦋 | Embarazo: hormonas
 == De qué hablamos | ["steps", ["Entenderlo a fondo", "Hipófisis", "Tiroides", "Calcio y suprarrenal", "Lo demás"]]

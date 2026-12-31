@@ -369,8 +369,8 @@ Se trata toda la familia, y se repite a las dos semanas. ~ Albendazol a todos; r
 == Enterobiasis (sigue) | ["lectura", [["El examen microscópico de un celofán adhesivo presionado contra la región perianal a primera hora de la mañana suele demostrar la presencia de huevos.", ""], ["El tratamiento de elección es una dosis de albendazol.", ""]]]
 == Estrongiloidiasis | ["lectura", [["Está causada por el nematodo Strongyloides stercoralis.", ""], ["Los humanos suelen infectarse por el contacto de la piel con tierra contaminada con larvas infecciosas.", "Conarem 2026"], ["Los síntomas se correlacionan con los tres grados de la infección: invasión de la piel, migración de las larvas a través de los pulmones y parasitación del intestino delgado por gusanos adultos.", ""], ["La larva currens es la manifestación de una reacción alérgica a las larvas filariformes que migran por la piel, donde dejan tractos urticariales, tortuosos y pruriginosos.", ""]]]
 == Estrongiloidiasis (sigue) | ["lectura", [["La estrongiloidiasis gastrointestinal se caracteriza por indigestión, dolor abdominal, vómitos, diarrea, esteatorrea, enteropatía con pérdida de proteínas, desnutrición y pérdida de peso.", ""], ["Se diagnostica con un examen de heces.", ""], ["La ivermectina es el fármaco de elección en la estrongiloidiasis no complicada.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "Con la presencia de tractos serpiginosos, eritematosos y elevados, que en ocasiones forman ampollas en la piel, pruriginosos, sin otros síntomas acompañantes, puede diagnosticarse:"]]
-La respuesta es: Larva migrans. ~ Larva migrans ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "Con la presencia de tractos serpiginosos, eritematosos y elevados, que en ocasiones forman ampollas en la piel, pruriginosos, sin otros síntomas acompañantes, puede diagnosticarse:"]]
+La respuesta es: Larva migrans. ~ Larva migrans ~ Cursillo
 
 # 🔬 | Protozoos y tejidos
 == De qué hablamos | ["steps", ["Entenderlo a fondo", "Ameba y Giardia", "Toxocara", "Taenia solium", "Una pregunta de examen"]]

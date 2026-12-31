@@ -1260,7 +1260,7 @@ const years=()=>[...new Set(B.flatMap(q=>tags(q).map(t=>t.y)))].sort((a,b)=>b-a)
 const conY=q=>(tags(q).find(t=>t.k==='CONAREM')||{}).y||0;
 const EVL={"1":"EobLtjDfUUte9z7YA","2":"unou7MT4avN7Skn3A","3":"jUBYVF5pTqqsDGgv9","4":"KSuwXvDB38cmHTFc9","5":"tHS2B5UqPLUob3VQ8","6":"PCUCy7XBSFPjV8mn8","7":"Z77jrDnvEps5ANU96","8":"3Ey6hStBzYpXfz4F8","9":"4Wj4nVkgH3esrY6x7","10":"tTu3SdNxomC3unyr5","11":"WRELkdL6ZWFky8eU7","12":"RtrwJ4h6zpWshLQL6","13":"jLp8EKDpeKLjTExK8","14":"EgVsSY6Z7Re2kHtw9","15":"RCC2ga3vjEs1R1ZV8","16":"TPQgkAHxbqKmpqPA6","17":"r2bQsHhQ7PvNV1bM6","18":"dHbUcf92tou8Bgfj8","19":"5SjoGJjck1uk71KAA","20":"nyWqsmssibCw8trr5","21":"EG5NvuMJN1PZmcCJ9","22":"kGjJHH1AqdTcvmSXA","23":"kFY9fNqwcCg4kEfm7","24":"doFqJPDc9MLJRFiu5","25":"JNaRPe1eLkys1wfv8","26":"wp1KEuNWcjLShQxy7","27":"f3RPEZgBSk3U9Fuv9","28":"N1sK6doM6eSVVUvDA","29":"vxAvQGHEKVDicJ2Z9","30":"jzLQK8kxKrSj8hbYA","31":"M63LNqfqAmjVLocF8","32":"WLBFX3EQc1FGJZZa6","33":"AZADiaEvuD2hSDY39","34":"9C9atAYtDmZHKZxr9","35":"uTspo1U8n7HVLjv79","36":"R4kKDfjGRHDZ7UZWA"};const EVW=w=>EVL[w]?'https://forms.gle/'+EVL[w]:'';const WED=w=>(+w===40?' (2025)':'');const WKL=w=>+w===41?'Salud Pública (2026-2027)':'Semana '+w+WED(w);const WKS=w=>+w===41?'SP 2026':'S'+w;
 const weeks=()=>[...new Set(B.filter(q=>q.wk).map(q=>q.wk))].sort((a,b)=>a-b);
-const origin=q=>origin0(q)+(window.nivTag?nivTag(q):''),origin0=q=>q.memo?'Para memorizar':q.y?`CONAREM ${q.y}${q.b?' · '+esc(q.b):''}`:q.ev?`${window.evNom?evNom(q.ev):esc(q.src)} · pregunta ${q.n}`:q.sim?`${esc(q.src)} · pregunta ${q.n}${/FCM/.test(q.src)?' <span class="tag">no es CONAREM</span>':''}`:`Cursillo de Apo · ${WKL(q.wk)}${(q.yr||[]).map(t=>t.k==='EU FCM-UNA'?` <span class="tag">EU FCM-UNA ${t.y} · no es CONAREM</span>`:` <span class="tag hot">${esc(t.k)} ${t.y}</span>`).join('')}`;
+const origin=q=>origin0(q)+(window.nivTag?nivTag(q):''),origin0=q=>q.memo?'Para memorizar':q.y?`CONAREM ${q.y}${q.b?' · '+esc(q.b):''}`:q.ev?`${window.evNom?evNom(q.ev):esc(q.src)} · pregunta ${q.n}`:q.sim?`${esc(q.src)} · pregunta ${q.n}${/FCM/.test(q.src)?' <span class="tag">no es CONAREM</span>':''}`:`Cursillo · ${WKL(q.wk)}${(q.yr||[]).map(t=>t.k==='EU FCM-UNA'?` <span class="tag">EU FCM-UNA ${t.y} · no es CONAREM</span>`:` <span class="tag hot">${esc(t.k)} ${t.y}</span>`).join('')}`;
 const MAXY=()=>Math.max(...B.map(q=>q.y));const MINY=()=>Math.min(...years());
 
 /* ---------- filtros de práctica ---------- */
@@ -1275,7 +1275,7 @@ function home(){
     ['est','Rendir y repasar','20 preguntas: si fallás, te muestra la respuesta y qué tema repasar'],
   ];
   return `<h1>¡A PRACTICAR!<span class="h1fire" aria-hidden="true"><svg viewBox="4 0 24 40" width="19" height="31"><path d="M16 1 C18 9 27 13 27 25 A11 11 0 0 1 5 25 C5 18 9 15 11 10 C12 15 14 17 16 17 C15 12 14 6 16 1Z" fill="url(#fg1)" stroke="#7a2200" stroke-width="1.2" stroke-linejoin="round"/><path d="M16 21 C18 25 22 26 22 30 A6 6 0 0 1 10 30 C10 27 12 26 13 23 C14 25 15 25 16 21Z" fill="url(#fg2)"/></svg></span></h1>
-  <p class="mute" style="max-width:62ch">${B.filter(q=>q.y).length.toLocaleString('es')} preguntas de exámenes CONAREM 2005–${MAXY()} y ${B.filter(q=>!q.y&&!q.sim).length.toLocaleString('es')} del Cursillo de Apo, más ${B.filter(q=>q.sim).length.toLocaleString('es')} de simulacros y turbos: ${withKey.toLocaleString('es')} con respuesta. Elegí un simulacro o armá tu propia práctica.</p>
+  <p class="mute" style="max-width:62ch">${B.filter(q=>q.y).length.toLocaleString('es')} preguntas de exámenes CONAREM 2005–${MAXY()} y ${B.filter(q=>!q.y&&!q.sim).length.toLocaleString('es')} del cursillo, más ${B.filter(q=>q.sim).length.toLocaleString('es')} de simulacros y turbos: ${withKey.toLocaleString('es')} con respuesta. Elegí un simulacro o armá tu propia práctica.</p>
   <div style="margin:18px 0 0">${dayCard()}</div>
   <div class="grid" style="margin:18px 0 22px">${presets.map(p=>`<button class="card preset" data-preset="${p[0]}"><b>${p[1]}</b><span class="mute small">${p[2]}</span></button>`).join('')}</div>
   <div class="grid">
@@ -1284,7 +1284,7 @@ function home(){
     <select id="yearSub" aria-label="Materia"><option value="">Todas las materias</option>${SUBJ.map(s=>`<option>${esc(s)}</option>`).join('')}</select>
     <button class="btn pri" id="goYear">Empezar</button></div></div>
    ${peHome()}
-   <div class="card"><h3>Cursillo de Apo por semana</h3><p class="mute small">Los tests de cada semana, con la explicación de cada respuesta.</p>
+   <div class="card"><h3>Cursillo por semana</h3><p class="mute small">Los tests de cada semana, con la explicación de cada respuesta.</p>
     <div class="row"><select id="wkSel" aria-label="Semana">${weeks().map(w=>{const q=B.find(x=>x.wk===w);return `<option value="${w}">${WKL(w)} · ${esc(SHORT[q.s])}</option>`}).join('')}</select>
     <button class="btn pri" id="goWk">Practicar</button></div></div>
    <div class="card" style="padding:6px 14px">${apChips('practica',20,'h:ap','Apartados especiales')}</div>
@@ -1299,7 +1299,7 @@ function practicar(){
   <label class="f">Modo</label><div class="row">
    ${[['practica','Práctica (corrige al instante)'],['estudio','Rendir y repasar (frena si fallás)'],['simulacro','Simulacro (corrige al final)']].map(m=>`<button class="chip" data-mode="${m[0]}" aria-pressed="${CF.mode===m[0]}">${m[1]}</button>`).join('')}</div>
   <label class="f">Fuente</label><div class="row">
-   <button class="chip" id="srcEx" aria-pressed="${CF.srcEx}">Exámenes CONAREM</button><button class="chip" id="srcApo" aria-pressed="${CF.srcApo}">Cursillo de Apo</button><button class="chip" id="srcSim" aria-pressed="${CF.srcSim}">Simulacros y Turbos</button>
+   <button class="chip" id="srcEx" aria-pressed="${CF.srcEx}">Exámenes CONAREM</button><button class="chip" id="srcApo" aria-pressed="${CF.srcApo}">Cursillo</button><button class="chip" id="srcSim" aria-pressed="${CF.srcSim}">Simulacros y Turbos</button>
    <select id="wkF" aria-label="Semana del cursillo"><option value="0">Todas las semanas</option>${weeks().map(w=>`<option value="${w}" ${w===CF.wk?'selected':''}>${WKL(w)}</option>`).join('')}</select>
    <button class="chip" id="onlyCon" aria-pressed="${CF.onlyCon}">Solo lo que ya salió en CONAREM</button></div>
   <label class="f">Materias</label><div class="row">${SUBJ.map(s=>`<button class="chip" data-subj="${esc(s)}" aria-pressed="${CF.subj.has(s)}">${SHORT[s]}</button>`).join('')}</div>
@@ -1450,7 +1450,7 @@ function repaso(){
     return `<div class="card wk ${open?'open':''}" style="padding:0">
      <button class="wkhead" data-rx="${w.wk}" aria-expanded="${open}"><span><b>${WKL(w.wk)}</b>${RMODE==='orden'?` <span class="mute small">· ${SHORT[w.s]}</span>`:''}<br><span class="mute small">${w.h.length} temas · ${n} preguntas${rd?` · leíste ${rd}`:''}</span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
      ${open?`<div class="wkbody">${w.h.map((h,i)=>`<button class="wktopic ${ST.read&&ST.read[w.wk+'-'+i]?'done':''}" data-goto="${w.wk}|${i}">${esc(h)}</button>`).join('')}<button class="btn pri" data-rw="${w.wk}" style="margin-top:8px;width:100%">Entrar a la semana ${w.wk}</button></div>`:''}</div>`};
-  return `<h1>Repaso antes del examen</h1><p class="mute" style="max-width:64ch">Leé el material de una semana del Cursillo de Apo, tema por tema, y después hacé el test de ese tema o de la semana entera. Lo que el cursillo marca como clave aparece resaltado.</p>${lrCard()}
+  return `<h1>Repaso antes del examen</h1><p class="mute" style="max-width:64ch">Leé el material de una semana del cursillo, tema por tema, y después hacé el test de ese tema o de la semana entera. Lo que el cursillo marca como clave aparece resaltado.</p>${lrCard()}
   <div class="grid" style="margin:16px 0 6px"><a class="card preset" href="#evaluaciones" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:4px"><b>📅 Evaluaciones de este año (2026-2027)</b><span class="mute small">Todos los formularios del cursillo, con sus 1.320 preguntas para practicar acá</span></a><a class="card preset" href="#esquema" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:4px"><b>💉 Esquema de vacunación Paraguay</b><span class="mute small">El esquema regular 2026 del Ministerio de Salud, para repasar por edad.</span></a><a class="card preset" href="#apartados" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:4px"><b>🔬 Apartados especiales</b><span class="mute small">ECG, metabólicos, electrolitos, dengue, farmacología, microbiología, anatomía y Pediatría: leer el cursillo y practicar.</span></a><a class="card preset" href="#hitos" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:4px"><b>👶 Hitos del desarrollo por edad</b><span class="mute small">Tu tabla de crecimiento y desarrollo, mes a mes, con test de «¿a qué edad?».</span></a><a class="card preset" href="#gineco" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:4px"><b>Ruta de Ginecología</b><span class="mute small">Todos los temas de Gineco, de lo más fácil a lo más complicado: leer, memorizar y test.</span></a><a class="card preset" href="#memorizar" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:4px"><b>Para memorizar</b><span class="mute small">Signos, tríadas, clasificaciones, analogías y mnemotecnias, con tarjetas y test.</span></a></div>
   <div class="row" style="margin:14px 0"><button class="chip" data-rmode="orden" aria-pressed="${RMODE==='orden'}">Todas las semanas</button><button class="chip" data-rmode="materia" aria-pressed="${RMODE==='materia'}">Por materia</button><button class="chip" data-rmode="salio" aria-pressed="${RMODE==='salio'}">Lo que ya salió y lo resaltado</button><button class="chip" data-rmode="rapido" aria-pressed="${RMODE==='rapido'}">⚡ Repaso rápido: signos, tríadas, analogías…</button><button class="chip" data-rmode="mic" aria-pressed="${RMODE==='mic'}">🦠 Microbiología</button><button class="chip" data-rmode="ana" aria-pressed="${RMODE==='ana'}">🦴 Anatomía</button><button class="chip" data-rmode="ped" aria-pressed="${RMODE==='ped'}">👶 Pediatría: vacunas, crecimiento y desarrollo, TEP</button></div>${RMODE==='orden'||RMODE==='materia'?`<div class="row" style="gap:8px;margin:-4px 0 12px"><button class="chip small" id="rxall">Desplegar todas las semanas</button><button class="chip small" id="rxnone">Plegar todas</button></div>`:''}
   ${['mic','ana','ped'].includes(RMODE)?(AX.add(RMODE),`<div style="margin-top:14px">${apCard(RMODE)}</div>`):RMODE==='rapido'?memorizar(true):RMODE==='salio'?salioView():RMODE==='orden'?`<div class="grid">${RI.slice().sort((a,b)=>a.wk-b.wk).map(wcard).join('')}</div>`
@@ -1464,7 +1464,7 @@ function salioView(){
   const chip=(k,v,l,on)=>`<button class="chip small" style="min-height:38px;padding:5px 11px;font-size:14px" data-sf="${k}|${esc(v)}" aria-pressed="${on}">${l}</button>`;
   const byS=SUBJ.map(sb=>[sb,f.filter(i=>i.s===sb)]).filter(x=>x[1].length);
   const tagC=c=>`<span class="tag ${/FCM/.test(c)?'':'hot'}">${esc(c)}</span>`;
-  return `<p class="mute" style="max-width:66ch">Todo lo de las semanas del Cursillo de Apo en un solo lugar: lo que el cursillo marca con la cita del examen donde <b>ya salió</b> (en violeta en el PDF) y las frases <mark style="background:light-dark(#fbe3ee,#4a1d30);color:inherit;font-weight:700;padding:1px 3px;border-radius:3px">resaltadas en fucsia</mark>.</p>
+  return `<p class="mute" style="max-width:66ch">Todo lo de las semanas del cursillo en un solo lugar: lo que el cursillo marca con la cita del examen donde <b>ya salió</b> (en violeta en el PDF) y las frases <mark style="background:light-dark(#fbe3ee,#4a1d30);color:inherit;font-weight:700;padding:1px 3px;border-radius:3px">resaltadas en fucsia</mark>.</p>
   <div class="card" style="margin:12px 0 18px"><div class="row" style="gap:6px;margin-bottom:8px">${chip('ya','','Ya salió en un examen',SF.ya)}${chip('fu','','Resaltado en fucsia',SF.fu)}</div>
    <div class="row" style="gap:6px;margin-bottom:8px"><span class="small mute">Examen:</span>${['CONAREM','CONAREM Sub','FCM-UNA'].map(e=>chip('ex',e,e,SF.ex===e)).join('')}</div>
    <div class="row" style="gap:6px;margin-bottom:8px"><span class="small mute">Año:</span>${yrs.map(y=>chip('y',y,y,SF.y===y)).join('')}</div>
@@ -1509,7 +1509,7 @@ function simPage(kind){
      <div class="row"><button class="btn pri" data-sim="${esc(src)}||simulacro">Simulacro completo</button><button class="btn" data-sim="${esc(src)}||practica">Practicar</button></div></div>`};
   const sel=srcs.filter(x=>kind==='turbo'?/Turbo CONAREM/.test(x):kind==='sim'?/Simulacro/.test(x):/FCM/.test(x));
   if(kind==='fcm')return sel.map(card).join('');
-  const intro=kind==='turbo'?'Los Turbos CONAREM del Cursillo Intensivo, cada uno en su orden original. La respuesta y el comentario vienen del cursillo.':'Los Simulacros Intensivos 2026, cada uno en su orden original (respuestas sugeridas, salvo las que tenían corrección del Cursillo Intensivo), y los tests de cada semana del Cursillo de Apo.';
+  const intro=kind==='turbo'?'Los Turbos CONAREM del Cursillo Intensivo, cada uno en su orden original. La respuesta y el comentario vienen del cursillo.':'Los Simulacros Intensivos 2026, cada uno en su orden original (respuestas sugeridas, salvo las que tenían corrección del Cursillo Intensivo), y los tests de cada semana del cursillo.';
   if(kind==='turbo')return `<h1>Turbos CONAREM</h1><p class="mute" style="max-width:66ch">${intro}</p><div class="grid" style="margin-top:18px">${sel.map(card).join('')}</div>`;
   const turbosAll=srcs.filter(x=>/Turbo CONAREM/.test(x));
   const wkCard=`<div class="card"><h3>Por semana</h3><p class="mute small">Los tests de cada semana, con la explicación de cada respuesta.</p>
@@ -1526,8 +1526,8 @@ function simPage(kind){
   ${window.spNuevo?spNuevo():''}
   <div class="row" style="gap:6px">${[41,40].map(w=>[w,B.filter(q=>q.wk===w&&ans(q)>=0).length]).filter(x=>x[1]).map(([w,n])=>`<button class="chip small" data-spw="${w}">✍️ Preguntas del cursillo ${w===40?'2025-2026 (año anterior)':'2026-2027 (este año)'} · ${n}</button>`).join('')}</div>
   <p class="small mute" style="margin:8px 0 0">De las del año anterior solo quedan las que no se repiten: las demás ya están en las de este año.</p>
-  <h2 id="cur-sec" style="margin-top:30px">Cursillo</h2><p class="mute" style="max-width:66ch">Los tests de cada semana del Cursillo de Apo, por semana o todo mezclado.</p>
-  <div class="card wk ${APOX?'open':''}" style="padding:0;margin-top:16px"><button class="wkhead" data-apox="1" aria-expanded="${APOX}"><span><b style="font-size:19px">Cursillo de Apo</b><br><span class="mute small">Tests de las ${weeks().length} semanas · ${B.filter(q=>q.wk&&ans(q)>=0).length} preguntas · por semana o todo mezclado</span></span><svg class="chev" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
+  <h2 id="cur-sec" style="margin-top:30px">Cursillo</h2><p class="mute" style="max-width:66ch">Los tests de cada semana del cursillo, por semana o todo mezclado.</p>
+  <div class="card wk ${APOX?'open':''}" style="padding:0;margin-top:16px"><button class="wkhead" data-apox="1" aria-expanded="${APOX}"><span><b style="font-size:19px">Cursillo</b><br><span class="mute small">Tests de las ${weeks().length} semanas · ${B.filter(q=>q.wk&&ans(q)>=0).length} preguntas · por semana o todo mezclado</span></span><svg class="chev" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
   ${APOX?`<div style="padding:0 16px 16px"><div class="grid">${wkCard}
    <div class="card"><h3>Todo mezclado</h3><p class="mute small">Preguntas al azar de todos los tests del cursillo.</p>
     <div class="row" style="gap:6px;margin-bottom:10px"><button class="chip small" data-apos="" aria-pressed="${!APOS}">Todas las materias</button>${['Cirugía','Medicina Interna','Ginecología y Obstetricia','Pediatría'].map(sb=>`<button class="chip small" data-apos="${esc(sb)}" aria-pressed="${APOS===sb}">${SHORT[sb]}</button>`).join('')}</div>
@@ -1545,10 +1545,10 @@ function simPage(kind){
 function fcmPage(){return `<h1>FCM-UNA <span class="tag" style="font-size:14px;vertical-align:middle">no es CONAREM</span></h1>${fcmBody()}`}
 function fcmBody(){
   const eu=B.filter(q=>euTags(q).length),euY=[...new Set(eu.flatMap(q=>euTags(q).map(t=>t.y)))].sort((a,b)=>b-a);
-  return `<p class="mute" style="max-width:66ch">Todo lo del examen de la FCM-UNA, aparte de la CONAREM: el Turbo FCM-UNA del Cursillo Intensivo y las preguntas del Cursillo de Apo que salieron en el examen EU de la FCM-UNA.</p>
+  return `<p class="mute" style="max-width:66ch">Todo lo del examen de la FCM-UNA, aparte de la CONAREM: el Turbo FCM-UNA del Cursillo Intensivo y las preguntas del cursillo que salieron en el examen EU de la FCM-UNA.</p>
   <h2 style="margin-top:22px">Turbo FCM-UNA</h2><div class="grid">${simPage('fcm')}</div>
   <h2 style="margin-top:26px">Examen EU FCM-UNA por año</h2><div class="grid">${euY.map(y=>{const qs=eu.filter(q=>euTags(q).some(t=>t.y===y));
-    return `<div class="card"><h3>EU FCM-UNA ${y}</h3><p class="mute small">${qs.length} preguntas del Cursillo de Apo</p>
+    return `<div class="card"><h3>EU FCM-UNA ${y}</h3><p class="mute small">${qs.length} preguntas del cursillo</p>
      <div class="row" style="margin-bottom:12px;gap:6px">${chipsBy(qs,'EU FCM-UNA|'+y)}</div>
      <div class="row"><button class="btn pri" data-yr="EU FCM-UNA|${y}||simulacro">Simulacro</button><button class="btn" data-yr="EU FCM-UNA|${y}||practica">Practicar</button></div></div>`}).join('')}
    <div class="card"><h3>Todo el EU FCM-UNA</h3><p class="mute small">${eu.length} preguntas de todos los años</p>
@@ -1570,16 +1570,16 @@ function noYearCard(){
   const euY=[...new Set(eu.flatMap(q=>euTags(q).map(t=>t.y)))].sort((a,b)=>b-a);
   return `<h2 id="sin-anio" style="margin-top:30px">Otras preguntas (no son de la CONAREM)</h2><div class="grid">
   ${eu.length?`<div class="card"><h3>Examen EU FCM-UNA</h3><p class="mute small">${eu.length} preguntas. Ahora están en la sección Simulacros.</p><a class="btn pri" href="#simulacros" style="text-decoration:none;display:inline-flex;align-items:center">Ir a Simulacros</a></div>`:''}
-  ${ny.length?`<div class="card"><h3>Preguntas sin año</h3><p class="mute small">${ny.length} preguntas del Cursillo de Apo que no dicen de qué examen salieron.</p>
+  ${ny.length?`<div class="card"><h3>Preguntas sin año</h3><p class="mute small">${ny.length} preguntas del cursillo que no dicen de qué examen salieron.</p>
    <div class="row" style="margin-bottom:12px;gap:6px">${chipsBy(ny,'SINANIO|0')}</div>
    <div class="row"><button class="btn pri" data-yr="SINANIO|0||simulacro">Simulacro</button><button class="btn" data-yr="SINANIO|0||practica">Practicar</button></div></div>`:''}</div>`;
 }
 function anios(){
-  return `<h1>Preguntas por año</h1><p class="mute" style="max-width:66ch">Cada examen con sus preguntas, más las del Cursillo de Apo que dicen de qué año son. Las del cursillo que repiten una pregunta que ya está en el examen no se cuentan dos veces. Las del examen EU FCM-UNA y las que no tienen año están al final, en <a href="#sin-anio" style="color:var(--brand)">Otras preguntas</a>.</p>
+  return `<h1>Preguntas por año</h1><p class="mute" style="max-width:66ch">Cada examen con sus preguntas, más las del cursillo que dicen de qué año son. Las del cursillo que repiten una pregunta que ya está en el examen no se cuentan dos veces. Las del examen EU FCM-UNA y las que no tienen año están al final, en <a href="#sin-anio" style="color:var(--brand)">Otras preguntas</a>.</p>
   ${years().map(y=>`<h2 style="margin-top:26px">${y}</h2><div class="grid">${KORD.filter(k=>B.some(q=>hasTag(q,k,y))).map(k=>{
     const qs=B.filter(q=>hasTag(q,k,y)),ex=qs.filter(q=>q.y).length,ap=qs.length-ex;
     const by=SUBJ.map(sb=>[sb,qs.filter(q=>q.s===sb).length]).filter(x=>x[1]);
-    return `<div class="card"><h3>${esc(KDESC[k])} ${y}</h3><p class="mute small">${qs.length} preguntas${ex&&ap?` · ${ex} del examen y ${ap} del cursillo`:ap?' · todas del Cursillo de Apo':''}</p>
+    return `<div class="card"><h3>${esc(KDESC[k])} ${y}</h3><p class="mute small">${qs.length} preguntas${ex&&ap?` · ${ex} del examen y ${ap} del cursillo`:ap?' · todas del cursillo':''}</p>
      <div class="row" style="margin-bottom:12px;gap:6px">${by.map(([sb,n])=>`<button class="chip small" style="min-height:38px;padding:5px 11px;font-size:14px" data-yr="${esc(k)}|${y}|${esc(sb)}|practica">${SHORT[sb]} <span class="mute">${n}</span></button>`).join('')}</div>
      <div class="row"><button class="btn pri" data-yr="${esc(k)}|${y}||simulacro">Simulacro completo</button><button class="btn" data-yr="${esc(k)}|${y}||practica">Practicar</button></div></div>`}).join('')}</div>`).join('')}${noYearCard()}<div class="card" style="margin-top:20px;padding:6px 14px">${apChips('practica',20,'a:ap','Apartados especiales (de todos los años)')}</div>`;
 }
@@ -1605,7 +1605,7 @@ function banco(){
   return `<h1>Banco de preguntas</h1><div class="row" style="margin-bottom:12px"><input type="search" id="bq" placeholder="Buscar palabra: ej. preeclampsia" value="${esc(BQ)}" style="flex:1 1 260px">
   <select id="bs" aria-label="Materia"><option value="">Todas las materias</option>${SUBJ.map(s=>`<option ${s===BS?'selected':''}>${esc(s)}</option>`).join('')}</select>
   <select id="bap" aria-label="Apartado"><option value="">Todos los apartados</option>${PACKS.map(p=>`<option value="${p.id}" ${BAP===p.id?'selected':''}>${PICON[p.id]||'🔬'} ${esc(apShort(p))}</option>`).join('')}</select>
-   <select id="by" aria-label="Año"><option value="">Todas las fuentes</option><option value="apo" ${BY==='apo'?'selected':''}>Cursillo de Apo</option><option value="sim" ${BY==='sim'?'selected':''}>Simulacros y Turbos</option>${years().map(y=>`<option ${y==BY?'selected':''}>${y}</option>`).join('')}</select></div>
+   <select id="by" aria-label="Año"><option value="">Todas las fuentes</option><option value="apo" ${BY==='apo'?'selected':''}>Cursillo</option><option value="sim" ${BY==='sim'?'selected':''}>Simulacros y Turbos</option>${years().map(y=>`<option ${y==BY?'selected':''}>${y}</option>`).join('')}</select></div>
   ${(BKLIST=r,readBar(r))}
   <p class="mute small">${r.length} preguntas${r.length>80?' · se muestran las primeras 80':''}</p><div class="list">${r.slice(0,80).map(q=>reviewItem(q,-2,0,`<button class="chip small bkspk ${RD.on&&RD.list[RD.i]===q?'on':''}" data-spkb="${q.id}" style="min-height:36px;padding:4px 12px;font-size:13px">🔊 Escuchar</button>`)).join('')||'<p class="empty">Nada coincide con la búsqueda.</p>'}</div>`;
 }
@@ -1691,7 +1691,7 @@ function peHome(){const P=peParts(true);
 function paraExamen(){const P=peParts(true);
   const sec=(id,t,intro,body)=>`<section class="card pesec"><details class="pedet top" id="${id}"><summary><span class="pet">${t}</span></summary><div class="pein">${intro?`<p class="small mute">${intro}</p>`:''}${body}</div></details></section>`;
   return `<h1>🎯 Para el examen</h1>
-  <p class="mute" style="max-width:68ch">Lo que más se repitió en la CONAREM de 2018 a 2026, sacado de tus exámenes y de las marcas del Cursillo de Apo. Es una guía de prioridades, no una garantía. Tocá cada parte para desplegarla.</p>
+  <p class="mute" style="max-width:68ch">Lo que más se repitió en la CONAREM de 2018 a 2026, sacado de tus exámenes y de las marcas del cursillo. Es una guía de prioridades, no una garantía. Tocá cada parte para desplegarla.</p>
   <div class="petoc"><button data-pego="pe-sos">✨ Sí o sí</button><button data-pego="pe-rec">📅 Semanas recomendadas</button><button data-pego="pe-rep">🔁 Preguntas repetidas</button><button data-pego="pe-top">⭐ Tarjetas clave</button><a class="chip" href="#evaluaciones" style="text-decoration:none">📝 Evaluaciones del cursillo</a><button data-pego="pe-tb">🚀 Turbos e Intensivo</button><button data-pego="pe-ap">🔬 Apartados</button></div>
   ${sec('pe-sos','✨ Lo que sí o sí tenés que saber',PEINTRO.sos,P.sos)}
   ${sec('pe-top','⭐ Tarjetas de memoria: lo más importante','Lo que más probablemente se pregunte: las preguntas que ya se repitieron en varios años de la CONAREM y los signos, tríadas, clasificaciones y mnemotecnias que más aparecieron en los exámenes.',`<div class="row" style="gap:8px"><button class="btn pri" data-topgo="cards">🃏 Ver las tarjetas</button><button class="btn" data-topgo="test">🧠 Test de 20</button><button class="btn" data-topgo="list">📋 Ver en lista</button></div>`)}
@@ -1741,7 +1741,7 @@ function peFoldHome(){const app=$('#app');if(!app)return;
   if(pre&&!pre.dataset.fold){const w=document.createElement('div');w.className='card pehome';pre.parentNode.insertBefore(w,pre);w.appendChild(pre);pre.style.margin='4px 0 0';pre.dataset.fold=1;
     peFold(w,'presets','⚡ Prácticas rápidas','Práctica rápida, repasar errores, rendir y repasar',true)}
   app.querySelectorAll('.grid > .card:not(.preset):not(.pehome)').forEach(c=>{const h=c.querySelector(':scope > h3');if(!h)return;
-    const t=h.textContent.trim();h.remove();c.classList.add('pehome');const em={'Examen completo de un año':'📝','Cursillo de Apo por semana':'📚','Tu avance':'📈'}[t]||'📌';peFold(c,'c:'+t,em+' '+esc(t),'',false)});
+    const t=h.textContent.trim();h.remove();c.classList.add('pehome');const em={'Examen completo de un año':'📝','Cursillo por semana':'📚','Tu avance':'📈'}[t]||'📌';peFold(c,'c:'+t,em+' '+esc(t),'',false)});
   const pe=app.querySelector('.pehome > details.pedet.top:not(.hfold)');
   if(pe){pe.open='pe' in PEFOLD?PEFOLD.pe:false;pe.addEventListener('toggle',()=>{PEFOLD.pe=pe.open;peFoldSave()})}
 }
@@ -2043,7 +2043,7 @@ document.addEventListener('click',e=>{
   if(d.turx){TURX=!TURX;render();return}
   if(d.apox){APOX=!APOX;render();return}
   if(d.apos!==undefined){APOS=d.apos;render();return}
-  if(d.apomix){const pool=shuffle(B.filter(q=>q.wk&&ans(q)>=0&&(!APOS||q.s===APOS)));start(d.apomix==='all'?pool:pool.slice(0,+d.apomix),'practica',72,`Cursillo de Apo · mezclado${APOS?' · '+SHORT[APOS]:''}`,true);return}
+  if(d.apomix){const pool=shuffle(B.filter(q=>q.wk&&ans(q)>=0&&(!APOS||q.s===APOS)));start(d.apomix==='all'?pool:pool.slice(0,+d.apomix),'practica',72,`Cursillo · mezclado${APOS?' · '+SHORT[APOS]:''}`,true);return}
   if(d.fcmx){FCMX=!FCMX;render();if(FCMX)document.getElementById('fcm-sec')?.scrollIntoView({behavior:'smooth'});return}
   if(d.rx){const w=+d.rx;RX.has(w)?RX.delete(w):RX.add(w);render();return}
   if(d.rmode){RMODE=d.rmode;render();return}
@@ -2056,9 +2056,9 @@ document.addEventListener('click',e=>{
   if(t.id==='onlymark'){ONLYMARK=!ONLYMARK;render();return}
   if(t.id==='rtsec'){start(B.filter(q=>q.wk===RW.wk&&q.sec===RS&&ans(q)>=0),'practica',72,`Repaso · ${WKL(RW.wk)} · ${RW.secs[RS].h}`,true);return}
   if(t.id==='rtwk'){start(B.filter(q=>q.wk===RW.wk&&ans(q)>=0),'practica',72,`Repaso · ${WKL(RW.wk)}`,true);return}
-  if(t.id==='goWk2s'||t.id==='goWk2p'){const w=+$('#wkSel2').value;start(B.filter(q=>q.wk===w&&ans(q)>=0),t.id==='goWk2s'?'simulacro':'practica',72,`Cursillo de Apo · ${WKL(w)}`,true);return}
+  if(t.id==='goWk2s'||t.id==='goWk2p'){const w=+$('#wkSel2').value;start(B.filter(q=>q.wk===w&&ans(q)>=0),t.id==='goWk2s'?'simulacro':'practica',72,`Cursillo · ${WKL(w)}`,true);return}
   if(d.jump){e.preventDefault();document.getElementById(d.jump)?.scrollIntoView({behavior:'smooth'});return}
-  if(t.id==='goWk'){const w=+$('#wkSel').value;start(B.filter(q=>q.wk===w&&ans(q)>=0),'practica',72,`Cursillo de Apo · ${WKL(w)}`,true);return}
+  if(t.id==='goWk'){const w=+$('#wkSel').value;start(B.filter(q=>q.wk===w&&ans(q)>=0),'practica',72,`Cursillo · ${WKL(w)}`,true);return}
   if(t.id==='srcEx'||t.id==='srcApo'||t.id==='srcSim'||t.id==='onlyCon'){CF[t.id]=!CF[t.id];render();return}
   if(d.mode){CF.mode=d.mode;render();return}
   if(d.subj){CF.subj.has(d.subj)?CF.subj.delete(d.subj):CF.subj.add(d.subj);CF.topics.clear();render();return}
@@ -2312,7 +2312,7 @@ function qrDlg(){const ys=years(),n=qrPool().length;
   <p class="small mute" style="margin:0 0 4px;font-weight:700">Materias</p><div class="row" style="gap:6px"><button class="chip" data-qs="*" aria-pressed="${QR.subj.size===SUBJ.length}">Todas</button>${SUBJ.map(s=>`<button class="chip" data-qs="${esc(s)}" aria-pressed="${QR.subj.has(s)&&QR.subj.size<SUBJ.length}">${SHORT[s]}</button>`).join('')}</div>
   <p class="small mute" style="margin:12px 0 4px;font-weight:700">Año</p><div class="row" style="gap:6px"><button class="chip" data-qy="all" aria-pressed="${QR.yr==='all'}">Todos (también sin año)</button><button class="chip" data-qy="rng" aria-pressed="${QR.yr==='rng'}">Elegir años</button>
    ${QR.yr==='rng'?`<span class="row" style="gap:6px">de <select id="qy0">${ys.slice().reverse().map(y=>`<option ${y===QR.y0?'selected':''}>${y}</option>`).join('')}</select> a <select id="qy1">${ys.map(y=>`<option ${y===QR.y1?'selected':''}>${y}</option>`).join('')}</select></span>`:''}</div>
-  <p class="small mute" style="margin:12px 0 4px;font-weight:700">De dónde</p><div class="row" style="gap:6px">${[['all','Todo junto'],['con','Exámenes CONAREM'],['apo','Cursillo de Apo'],['sim','Simulacros y turbos']].map(([k,l])=>`<button class="chip" data-qsrc="${k}" aria-pressed="${QR.src===k}">${l}</button>`).join('')}</div>
+  <p class="small mute" style="margin:12px 0 4px;font-weight:700">De dónde</p><div class="row" style="gap:6px">${[['all','Todo junto'],['con','Exámenes CONAREM'],['apo','Cursillo'],['sim','Simulacros y turbos']].map(([k,l])=>`<button class="chip" data-qsrc="${k}" aria-pressed="${QR.src===k}">${l}</button>`).join('')}</div>
   <p class="small mute" style="margin:12px 0 4px;font-weight:700">Cuántas y cómo</p><div class="row" style="gap:6px">${[10,20,30,50].map(k=>`<button class="chip" data-qn="${k}" aria-pressed="${QR.n===k}">${k}</button>`).join('')}<span style="width:8px"></span>${[['practica','Práctica'],['estudio','Rendir y repasar'],['simulacro','Simulacro']].map(([k,l])=>`<button class="chip" data-qm="${k}" aria-pressed="${QR.mode===k}">${l}</button>`).join('')}</div>
   <p class="small" style="margin:14px 0 0"><b>${n}</b> preguntas disponibles</p>
   <div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn" id="qrclose">Cerrar</button><button class="btn" id="qrall">Todo al azar</button><button class="btn pri" id="qrgo" ${n?'':'disabled'}>Empezar</button></div>`}
@@ -2526,7 +2526,7 @@ function jugar(){
    ${GKINDS.map(([k,l])=>{const os=gOpts().filter(o=>o.kind===k);return `<details class="pedet gfold" data-fk="g:k:${k}" ${peOpen('g:k:'+k,k==='pe')?'open':''}><summary>${l} <span class="small mute">(${os.filter(o=>GON.has(o.k)).length} elegidas)</span></summary><div class="pein"><div class="row" style="gap:6px">${os.map(o=>`<button class="chip small" data-gon="${esc(o.k)}" aria-pressed="${GON.has(o.k)}">${esc(o.l)}</button>`).join('')}</div></div></details>`}).join('')}
    <details class="pedet gfold" data-fk="g:filtro" ${peOpen('g:filtro')?'open':''}><summary>🔎 Filtro para todas las preguntas <span class="small mute">(opcional)</span></summary><div class="pein">
    <div class="row" style="gap:8px"><select id="gfs" aria-label="Materia"><option value="">Cualquier materia</option>${SUBJ.map(s=>`<option ${GF.s===s?'selected':''}>${esc(s)}</option>`).join('')}</select>
-   <select id="gfsrc" aria-label="De dónde">${[['all','De todo'],['con','Solo exámenes CONAREM'],['apo','Solo Cursillo de Apo'],['sim','Solo simulacros y turbos']].map(([k,l])=>`<option value="${k}" ${GF.src===k?'selected':''}>${l}</option>`).join('')}</select></div>
+   <select id="gfsrc" aria-label="De dónde">${[['all','De todo'],['con','Solo exámenes CONAREM'],['apo','Solo Cursillo'],['sim','Solo simulacros y turbos']].map(([k,l])=>`<option value="${k}" ${GF.src===k?'selected':''}>${l}</option>`).join('')}</select></div>
    <div class="row" style="gap:8px;margin-top:8px"><span class="small">Años:</span><select id="gfy0" aria-label="Desde"><option value="0">desde cualquiera</option>${years().slice().reverse().map(y=>`<option ${GF.y0===y?'selected':''}>${y}</option>`).join('')}</select>
    <select id="gfy1" aria-label="Hasta"><option value="0">hasta cualquiera</option>${years().map(y=>`<option ${GF.y1===y?'selected':''}>${y}</option>`).join('')}</select>
    <button class="chip small" id="gdef">Volver a lo de siempre</button></div></div></details></div>`;
@@ -2824,7 +2824,7 @@ function evaluaciones(){
   const spRow=(x,i)=>`<div class="evrow ${EVD['sp'+i]?'ok':''}"><button class="cpchk" data-evx="sp${i}" aria-pressed="${!!EVD['sp'+i]}" aria-label="Marcar como hecha">${EVD['sp'+i]?'✓':''}</button><span class="sbody"><b>${x.t}</b><br><span class="mute small">Salud Pública (2026-2027)</span></span><span class="row" style="gap:6px"><a class="chip small" href="https://forms.gle/${x.u}" target="_blank" rel="noopener" style="text-decoration:none">📝 Hacer</a><button class="chip small" data-tbgo="41|0">📖 Leer</button></span></div>`;
   const ciRow=x=>`<div class="evrow ${EVD[x.k]?'ok':''}"><button class="cpchk" data-evx="${x.k}" aria-pressed="${!!EVD[x.k]}" aria-label="Marcar como hecha">${EVD[x.k]?'✓':''}</button><span class="sbody"><b>${x.t}</b><br><span class="mute small">${x.d}</span></span><span class="row" style="gap:6px"><a class="chip small" href="https://forms.gle/${x.u}" target="_blank" rel="noopener" style="text-decoration:none">📝 Hacer</a></span></div>`;
   const ciD=EVI.filter(x=>EVD[x.k]).length,spD=EVX.filter((x,i)=>EVD['sp'+i]).length,tot=ws.length+EVX.length+EVI.length,dn=done+spD+ciD;
-  return `<h1>📝 Evaluaciones semanales del cursillo</h1><p class="mute" style="max-width:64ch">Las evaluaciones oficiales del Cursillo de Apo: una por semana (1 a 36), los cuestionarios de Salud Pública y los compendios intensivos. Se abren en Google Forms (necesitan internet). Marcá ✓ las que ya hiciste.</p>
+  return `<h1>📝 Evaluaciones semanales del cursillo</h1><p class="mute" style="max-width:64ch">Las evaluaciones oficiales del cursillo: una por semana (1 a 36), los cuestionarios de Salud Pública y los compendios intensivos. Se abren en Google Forms (necesitan internet). Marcá ✓ las que ya hiciste.</p>
   <div class="card" style="margin:12px 0"><b>${dn} de ${tot} hechas</b><div class="prog" style="margin-top:8px"><i style="width:${tot?dn/tot*100:0}%"></i></div></div>
   <details class="card cpcfg" data-fk="ev:ci" ${peOpen('ev:ci',1)?'open':''}><summary><b>🔥 Compendios intensivos</b> <span class="mute small">· ${ciD}/${EVI.length}${ciD===EVI.length?' ✅':''}</span></summary>${EVI.map(ciRow).join('')}</details>
   ${MAT.map(([m,e])=>{const L=ws.filter(W=>W.s===m);if(!L.length)return '';const d=L.filter(W=>EVD[W.wk]).length;return `<details class="card cpcfg" data-fk="ev:${m}" ${peOpen('ev:'+m,0)?'open':''}><summary><b>${e} ${esc(SHORT[m]||m)}</b> <span class="mute small">· ${d}/${L.length}${d===L.length?' ✅':''}</span></summary>${L.map(row).join('')}</details>`}).join('')}
@@ -2844,7 +2844,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-spgo]');if
 /* ---------- Estudio (centro) ---------- */
 function estudio(){return `<h1>Estudio</h1><p class="mute" style="max-width:62ch">Todo lo que te ayuda a estudiar con orden, además de practicar.</p>
   <div style="margin:16px 0">${dayCard()}</div>
-  <a class="card daycard" href="https://cursillodeapoe.netlify.app" target="_blank" rel="noopener" style="margin-bottom:12px"><span><b>🧮 APOe: ¿qué plazas podrías elegir?</b><br><span class="mute small">Calculadora del Cursillo de Apo: poné tu POE y compará con los cortes de años anteriores (se abre aparte, necesita internet)</span></span><span class="btn" style="pointer-events:none">Abrir</span></a>
+  <a class="card daycard" href="https://cursillodeapoe.netlify.app" target="_blank" rel="noopener" style="margin-bottom:12px"><span><b>🧮 APOe: ¿qué plazas podrías elegir?</b><br><span class="mute small">Calculadora del cursillo: poné tu POE y compará con los cortes de años anteriores (se abre aparte, necesita internet)</span></span><span class="btn" style="pointer-events:none">Abrir</span></a>
   <a class="card daycard" href="#evaluaciones" style="margin-bottom:12px"><span><b>📅 Evaluaciones de este año (2026-2027)</b><br><span class="mute small">Todos los formularios del cursillo, con sus 1.320 preguntas para practicar acá</span></span><span class="btn" style="pointer-events:none">Ver</span></a>
   <a class="card daycard" href="#cronograma" style="margin-bottom:16px"><span><b>📅 Plan de estudio hasta el examen</b><br><span class="mute small">${CP?`Tu plan hasta el ${fmtD(CP.d1).toLowerCase()}. Tocá para ver qué te toca hoy.`:'Poné la fecha de inicio, la del examen y tus horas por día: la app arma tus días y horarios.'}</span></span><span class="btn pri" style="pointer-events:none">${CP?'Ver':'Crear'}</span></a>
   <div class="grid">
@@ -3039,7 +3039,7 @@ function srcBox(q,skipRv){if(!q||q.memo||ans(q)<0)return '';const f=FU&&FU[q.id]
   const showT=t&&!(skipRv&&q.rv&&!f);
   return `<div class="srcbox"><b>📖 De dónde sale la respuesta correcta</b>${lej?'<div class="small">La parte del cursillo más relacionada con esta pregunta:</div>':''}
    ${f?`<div class="srcq">“${esc(f[3])}”</div>`:''}
-   <div class="small">${showT?`<b>Cursillo de Apo:</b> ${esc(t)}`:''}${q.ref?`${showT?'<br>':''}<b>Referencia:</b> ${esc(q.ref)}`:''}</div>
+   <div class="small">${showT?`<b>Cursillo:</b> ${esc(t)}`:''}${q.ref?`${showT?'<br>':''}<b>Referencia:</b> ${esc(q.ref)}`:''}</div>
    ${rv?`<button class="chip small" data-src="${f?f[0]+'|'+f[1]+'|'+f[2]:rv[0]+'|'+rv[1]+'|-1'}" data-srq="${q.id}" style="min-height:36px;padding:4px 12px;font-size:13px">${f?'Ver esa parte en el material':'Abrir ese tema del material'}</button>`:''}
    ${f&&!lej?'<div class="small mute" style="margin-top:6px">Frase del material del cursillo que coincide con la respuesta (buscada automáticamente; si no cuadra, abrí el tema).</div>':''}</div>`}
 

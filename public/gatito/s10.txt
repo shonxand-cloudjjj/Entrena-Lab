@@ -128,8 +128,8 @@ Si la diarrea aparece después de tomar antibióticos, pensá en Clostridium dif
 == Diarrea aguda (sigue) | ["lectura", [["Varios factores justifican limitar el uso de antibióticos en la diarrea aguda: en primer lugar, la mayoría de los episodios de GEA son autolimitados en niños por lo demás sanos;", ""], ["en segundo lugar, la prevalencia creciente de la resistencia a los antibióticos ha suscitado un uso restringido de estos fármacos;", ""]]]
 == Diarrea aguda (sigue) | ["lectura", [["en tercer lugar, los antibióticos pueden empeorar el pronóstico, porque algunos estudios han demostrado que el tratamiento antibiótico de la infección por E. coli productor de toxina Shiga aumenta el riesgo de síndrome urémico hemolítico y prolonga la excreción de Salmonella no tifoidea, sin mejorar el resultado clínico.", "FCM-UNA 2023"], ["Por tanto, los antibióticos se usan sobre todo para tratar las infecciones graves, evitar las complicaciones en huéspedes de alto riesgo, o limitar la diseminación de la infección.", ""], ["Se debería realizar la confirmación microbiológica de la etiología y un antibiograma antes del tratamiento.", ""]]]
 == Diarrea aguda (sigue) | ["lectura", [["El tratamiento de la infección por C. difficile requiere una consideración especial.", ""], ["La suspensión del antibiótico responsable, si es posible, es el primer paso.", ""], ["Se debería instaurar un tratamiento antibiótico dirigido contra C. difficile si los síntomas son graves o persistentes.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "La diarrea por rotavirus se caracteriza por:"]]
-La respuesta es: Presentan expulsión frecuente de heces acuosas no sanguinolentas. ~ Presentan expulsión frecuente de heces acuosas no sanguinolentas ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "La diarrea por rotavirus se caracteriza por:"]]
+La respuesta es: Presentan expulsión frecuente de heces acuosas no sanguinolentas. ~ Presentan expulsión frecuente de heces acuosas no sanguinolentas ~ Cursillo
 El cursillo lo explica así. Diarrea viral: los síntomas de GEA por rotavirus suelen comenzar con vómitos seguidos por la expulsión de heces acuosas no sanguinolentas, asociados a fiebre en la mitad de los casos.
 
 # 🏠 | Planes A, B y C
@@ -244,8 +244,8 @@ En mayores de dos años: infecciones, celíaca e intolerancia a la lactosa. ~ >2
 En países ricos, la infecciosa crónica suele ser por rotavirus. ~ Países industrializados: rotavirus ~ Conarem 2020
 Si crece y pesa bien, casi siempre es funcional. ~ Peso normal: funcional
 == Más frecuentes en niños mayores de 2 años | ["lectura", [["Infecciones, síndrome postenteritis, enfermedad celíaca, enfermedad inflamatoria intestinal, intolerancia a la lactosa sobre todo postinfecciosa.", ""], ["Las inmunodeficiencias y los trastornos de la motilidad son causas raras en esta edad, los trastornos diarreicos congénitos son improbables.", "FCM-UNA 2022"]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "Seleccione la causa más frecuente de diarrea crónica en niños mayores de 2 años:"]]
-La respuesta es: Infecciones, enfermedad celíaca, intolerancia a la lactosa. ~ Infecciones, enfermedad celíaca, intolerancia a la lactosa ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "Seleccione la causa más frecuente de diarrea crónica en niños mayores de 2 años:"]]
+La respuesta es: Infecciones, enfermedad celíaca, intolerancia a la lactosa. ~ Infecciones, enfermedad celíaca, intolerancia a la lactosa ~ Cursillo
 El cursillo lo explica así. Más frecuentes en niños mayores de 2 años: infecciones, síndrome postenteritis, enfermedad celíaca, enfermedad inflamatoria intestinal, intolerancia a la lactosa sobre todo postinfecciosa.
 
 # 🌾 | Enfermedad celíaca
@@ -275,8 +275,8 @@ Y en baja talla sin explicación, también. ~ Baja talla inexplicada
 == Enfermedad celíaca (sigue) | ["lectura", [["El planteamiento inicial en los pacientes sintomáticos consiste en comprobar la existencia de anticuerpos IgA anti-TG2 y la cantidad de IgA sérica total para descartar un déficit de IgA.", "Conarem Sub 2026"], ["En pacientes con deficiencia selectiva de IgA, se recomienda analizar los anticuerpos IgG anti-TG2.", ""], ["Los pacientes con valores de anticuerpos anti-TG2 <10 veces el límite superior de la normalidad deben someterse a una endoscopia alta con múltiples biopsias.", ""], ["En los pacientes con valores positivos de anticuerpos anti-TG2 ≥10 veces el límite superior de la normalidad, deben realizarse pruebas de HLA y anticuerpos antiendomisio.", ""]]]
 == Enfermedad celíaca (sigue) | ["lectura", [["Si el paciente es positivo para anticuerpos antiendomisio y positivo para la prueba HLA-DQ2 o DQ8, se confirma el diagnóstico. Se recomiendan mediciones periódicas de los niveles de anticuerpos TG2 para documentar la reducción de los títulos de anticuerpos como prueba indirecta de la adherencia a una dieta sin gluten, aunque son insensibles a ligeras transgresiones dietéticas y pueden tardar hasta 2-3 años en normalizarse.", "Conarem Sub 2025"]]]
 == Enfermedad celíaca (sigue) | ["lectura", [["Los niveles de anticuerpos TG2 pueden comprobarse cada 1-2 años después de que se normalicen, o antes El único tratamiento es el seguimiento estricto de por vida de una dieta sin gluten.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "En la enfermedad celíaca, ¿Cuál es la prueba de diagnóstico más sensible y específica?"]]
-La respuesta es: Anticuerpos antiendomisio. ~ Anticuerpos antiendomisio ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "En la enfermedad celíaca, ¿Cuál es la prueba de diagnóstico más sensible y específica?"]]
+La respuesta es: Anticuerpos antiendomisio. ~ Anticuerpos antiendomisio ~ Cursillo
 El cursillo lo explica así. Los anticuerpos específicos abarcan a autoanticuerpos anti-TG2 (transglutaminasa), anticuerpos antiendomisio y anticuerpos frente a formas desaminadas de péptidos de gliadina.
 
 # 🥜 | Alergias
@@ -320,8 +320,8 @@ Si toma pecho, la mamá deja la leche de vaca, no el pecho. ~ APLV con pecho: di
 == Trastornos alérgicos: manifestaciones digestivas (sigue) | ["lectura", [["Más del 50% de los pacientes con este trastorno son atópicos; sin embargo, solo en una minoría de los pacientes se han encontrado reacciones mediadas por IgE frente a alimentos.", ""]]]
 == Trastornos alérgicos: manifestaciones cutáneas | ["lectura", [["La dermatitis atópica es una forma de eczema que generalmente comienza al principio de la lactancia y se caracteriza por prurito, una evolución crónica con recaídas y su asociación al asma y a la rinitis alérgica.", ""], ["Al menos el 30% de los niños con dermatitis atópica de moderada a grave tiene alergia alimentaria.", ""], ["La urticaria y el angioedema agudos se encuentran entre los síntomas más frecuentes de las reacciones alérgicas a alimentos.", ""], ["El inicio de los síntomas puede ser muy rápido, apenas minutos después de la ingestión del alérgeno responsable.", ""]]]
 == Trastornos alérgicos: manifestaciones cutáneas (sigue) | ["lectura", [["Los alimentos más frecuentemente incriminados en los niños son el huevo, la leche, los cacahuetes y los frutos secos, aunque cada vez son más frecuentes las reacciones a diferentes semillas (sésamo, semillas de amapola) y frutas (kiwi).", ""], ["La dermatitis perioral es a menudo una dermatitis de contacto causada por sustancias que se encuentran en la pasta de dientes, los chicles, las barras de labios o medicamentos.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "En la prevención de la alergia alimentaria actualmente se recomienda:"]]
-La respuesta es: Introducir precozmente el huevo en la dieta de los lactantes. ~ Introducir precozmente el huevo en la dieta de los lactantes ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "En la prevención de la alergia alimentaria actualmente se recomienda:"]]
+La respuesta es: Introducir precozmente el huevo en la dieta de los lactantes. ~ Introducir precozmente el huevo en la dieta de los lactantes ~ Cursillo
 El cursillo lo explica así. Los análisis de varios estudios sobre la introducción precoz han demostrado que la introducción precoz del huevo puede estar asociada a una reducción de la alergia al huevo, mientras que la revisión de los datos de otros alimentos alergénicos no es concluyente.
 
 # 🏜️ | Deshidratación
@@ -356,8 +356,8 @@ La hipernatrémica es la más peligrosa. Líquido isotónico y despacio. ~ Hiper
 Si el sodio baja muy rápido, se hincha el cerebro. ~ Descenso rápido: edema cerebral
 == Deshidratación hipernatrémica | ["lectura", [["Es la forma más peligrosa de deshidratación.", ""], ["Los niños se encuentran letárgicos pero irritables.", ""], ["Para minimizar el riesgo de edema cerebral durante la corrección, la concentración de sodio no debería disminuir más de 10 mEq/l cada 24 h, pueden necesitar 2-4 días para corregirse.", ""], ["La reanimación de la deshidratación hipernatrémica requiere la restauración del volumen intravascular con suero fisiológico.", "FCM-UNA 2021"], ["No se debe usar Ringer Lactato porque es más hipotónico que el fisiológico y puede hacer disminuir demasiado rápido la concentración sérica de sodio.", ""], ["Para evitar el edema cerebral, el déficit debe corregirse lentamente.", ""]]]
 == Deshidratación hipernatrémica (sigue) | ["lectura", [["La combinación de suero glucosado al 5% con suero fisiológico suele ser una buena solución inicial para la corrección.", ""], ["Las convulsiones y la disminución del nivel de conciencia son la manifestación más frecuente del edema cerebral secundario a un descenso excesivamente rápido de la concentración sérica de sodio.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "En el niño con deshidratación hipernatrémica la corrección debe hacerse con:"]]
-La respuesta es: Líquidos isotónicos. ~ Líquidos isotónicos ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "En el niño con deshidratación hipernatrémica la corrección debe hacerse con:"]]
+La respuesta es: Líquidos isotónicos. ~ Líquidos isotónicos ~ Cursillo
 
 # 🧂 | Sodio
 == De qué hablamos | ["steps", ["Entenderlo a fondo", "Alto y bajo", "Corregir", "SIADH", "SIADH o cerebro perdedor"]]
@@ -473,8 +473,8 @@ En la alcalosis, pedí cloro en orina. Si está bajo, responde al volumen. ~ Clo
 == Alcalosis respiratoria (sigue) | ["lectura", [["La hiperventilación puede ser secundaria a una enfermedad subyacente que cause dolor, estrés o ansiedad.", ""], ["En la hiperventilación psicógena o en las crisis de ansiedad no hay ninguna enfermedad que explique la hiperventilación, puede ocurrir en un niño que ha tenido una experiencia emocional estresante.", ""], ["La alcalosis respiratoria es bastante común en niños sometidos a ventilación mecánica porque el centro respiratorio no controla la ventilación.", ""]]]
 == Trastornos ácido-básicos: manifestaciones clínicas | ["lectura", [["La alcalosis respiratoria crónica es generalmente asintomática.", ""], ["La aguda puede producir opresión torácica, palpitaciones, mareo, entumecimiento perioral y parestesias en las extremidades.", ""], ["Las manifestaciones menos comunes son tetania, convulsiones, calambres musculares y síncope.", ""]]]
 == Trastornos ácido-básicos: tratamiento | ["lectura", [["El tratamiento se centra en la enfermedad subyacente.", ""], ["En los casos de hiperventilación secundaria a ansiedad se deben hacer esfuerzos por tranquilizar al niño.", ""], ["Durante un episodio agudo de hiperventilación psicógena, la respiración en una bolsa de papel aumenta la PCO del paciente.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "Los niños que reciben diuréticos de asa o tiazídicos pueden desarrollar:"]]
-La respuesta es: Alcalosis metabólica. ~ Alcalosis metabólica ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "Los niños que reciben diuréticos de asa o tiazídicos pueden desarrollar:"]]
+La respuesta es: Alcalosis metabólica. ~ Alcalosis metabólica ~ Cursillo
 El cursillo lo explica así. Alcalosis metabólica: en niños suele ser secundaria a vómitos o al uso de diuréticos (de asa o tiazídicos).
 Con esto cerramos la semana diez. ¡Vas volando, doc!
 

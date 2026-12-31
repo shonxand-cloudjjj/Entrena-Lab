@@ -161,8 +161,8 @@ El cuello tiene que estar neutro. En hiperextensión, la medida sale mal. ~ Hipe
 Tres milímetros o más: buscar malformaciones, sobre todo del corazón. ~ ≥3 mm: riesgo de anomalías
 == Translucidez nucal | ["lectura", [["Esto representa el grosor máximo de la región traslúcida subcutánea entre la piel y el tejido blando que cubre la espina fetal en la parte posterior del cuello.", ""], ["La traslucidez nucal se mide en el plano sagital entre las 11 y 14 semanas de gestación a partir de criterios precisos.", "Conarem 2025"], ["Cuando la medida de la translucidez nucal está aumentada, el riesgo de aneuploidía fetal y varias anomalías estructurales, en particular defectos cardiacos, aumenta en forma significativa; es un componente de la detección de aneuploidía en el primer trimestre.", ""]]]
 == Translucidez nucal (sigue) | ["lectura", [["El cálculo del riesgo de aneuploidía depende de la longitud corona-rabadilla.", ""], ["Sin embargo, una medida mayor o igual a 3 mm se relaciona con un mayor riesgo de anormalidades estructurales o genéticas fetales y es indicación para un examen anatómico fetal detallado.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "Durante las pruebas de detección de las aneuploidía fetal se realiza una medición de la translucencia nucal por ecografía, indique a las cuántas semanas se debe realizar:"]]
-La respuesta es: 11 a 14 semanas. ~ 11 a 14 semanas ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "Durante las pruebas de detección de las aneuploidía fetal se realiza una medición de la translucencia nucal por ecografía, indique a las cuántas semanas se debe realizar:"]]
+La respuesta es: 11 a 14 semanas. ~ 11 a 14 semanas ~ Cursillo
 
 # 🩸 | Aborto: los tipos
 == De qué hablamos | ["steps", ["Entenderlo a fondo", "La definición", "Mirá el cuello", "Confirmar que no hay vida", "Todas las veces", "Una pregunta de examen"]]
@@ -203,8 +203,8 @@ En el examen de dos mil veintidós, la opción más cercana era diez milímetros
 Si hay dudas, dos ecografías con siete días de diferencia. ~ Sin latido en 2 ecos, 7 días ~ FCM-UNA 2026
 == Aborto retenido | ["lectura", [["Se refiere a los productos de la concepcion de un producto no viable que se han retenido durante dias o semanas en un utero con orificio cercicouterino cerrado.", "Conarem 2021"], ["El diagnóstico es imprescindible antes de la intervención y evita la interrupción de un embarazo intrauterino potencialmente viable.", ""], ["Las herramientas principales son la ecografía transvaginal y las concentraciones de β-hCG. La ausencia de embrión en un saco con un diámetro medio del saco >25 mm significa embrión no viable.", "Conarem 2022"]]]
 == Aborto retenido (sigue) | ["lectura", [["También se utiliza un valor umbral de la longitud coronilla-rabadilla mayor o igual a 7 mm más la ausencia de actividad cardiaca para diagnosticar que el embrión no es viable.", ""], ["Con la muerte embrionaria o fetal confirmada, las opciones incluyen la observación expectante, la cirugía o el tratamiento farmacológico.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "La degeneración hidrópica molar a menudo se debe a:"]]
-La respuesta es: Triploidia. ~ Triploidia ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "La degeneración hidrópica molar a menudo se debe a:"]]
+La respuesta es: Triploidia. ~ Triploidia ~ Cursillo
 
 # 🏥 | Aborto: qué se hace
 == De qué hablamos | ["steps", ["Entenderlo a fondo", "Vaciar", "Séptico", "Se repite", "Y 3 temas más", "Una pregunta de examen"]]
@@ -311,8 +311,8 @@ El dolor leve a los pocos días es esperable. Un dolor fuerte, hay que descartar
 El embarazo en el ovario se confirma con los criterios de Spiegelberg. ~ Ovárico: Spiegelberg ~ Conarem 2026
 == Embarazo ovárico | ["lectura", [["Es raro y se diagnostica cuando se cumplen cuatro criterios clínicos descritos por Spiegelberg: 1) la trompa ipsilateral está intacta y se distingue del ovario; 2) el embarazo ectópico ocupa el ovario;", ""], ["3) el embarazo ectópico se conecta al útero mediante el ligamento uteroovárico; y 4) puede demostrarse tejido ovárico en el examen histológico entre el tejido placentario.", "Conarem 2026"], ["Los síntomas y signos son semejantes a los del embarazo ectópico tubárico.", ""], ["La ruptura en una etapa temprana es la consecuencia habitual.", ""]]]
 == Embarazo ovárico (sigue) | ["lectura", [["Los factores de riesgo son similares a los de embarazos tubáricos, pero el fracaso de la tecnologías de reproducción asistida o de dispositivos intrauterinos son prominentes.", ""], ["El tratamiento típico es quirúrgico.", ""], ["Las lesiones pequeñas pueden tratarse mediante resección ovárica en cuña o cistectomía, mientras que las lesiones más grandes requieren ooforectomía.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "El procedimiento quirúrgico preferido para el tratamiento del embarazo ectópico tubárico en una mujer hemodinámicamente estable es:"]]
-La respuesta es: Laparoscopia. ~ Laparoscopia ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "El procedimiento quirúrgico preferido para el tratamiento del embarazo ectópico tubárico en una mujer hemodinámicamente estable es:"]]
+La respuesta es: Laparoscopia. ~ Laparoscopia ~ Cursillo
 El cursillo lo explica así. Tratamiento quirúrgico: la laparoscopia es el tratamiento quirúrgico de elección, a menos que haya inestabilidad hemodinámica.
 
 # 🍇 | Mola

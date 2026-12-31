@@ -213,8 +213,8 @@ Nefrítico: orina oscura, presión alta y cara hinchada. ~ Nefrítico: hipertens
 Nefrótico: pierde más de tres gramos de proteína por día. ~ Nefrótico: >3 g/24 h, edema, trombosis ~ FCM-UNA 2022
 == Síndromes clínicos | ["lectura", [["Se conoce como síndrome nefrítico agudo al que genera proteinuria de 1-2 g/24 h, hematuria con cilindros eritrocíticos, piuria, hipertensión, retención de líquidos e incremento en la concentración de creatinina sérica, acompañado de disminución de la filtración glomerular.", "FCM-UNA 2025"], ["Si la inflamación de los glomérulos evoluciona lentamente, la concentración de la creatinina sérica aumentará en el curso de muchas semanas, pero si lo hace de forma rápida, la nefritis aguda se denomina glomerulonefritis rápidamente progresiva (glomerulonefritis semilunar es el equivalente patológico).", ""], ["Si la persona muestra en un inicio hemorragia pulmonar, se diagnostica síndrome pulmonar-renal.", ""]]]
 == Síndromes clínicos (sigue) | ["lectura", [["El síndrome nefrótico comprende el comienzo de proteinuria importante (>3 g/24 h), hipertensión, hipercolesterolemia, hipoalbuminemia, edema/anasarca y hematuria microscópica.", "FCM-UNA 2022"], ["Excepto la endocarditis bacteriana subaguda, el paludismo y la esquistosomiasis son las causas más frecuentes de glomerulonefritis asociada a infecciones a nivel mundial, y le siguen por frecuencia VIH y hepatitis B y C crónicas.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "En el síndrome nefrítico, ¿qué hallazgos se espera encontrar en el sedimento urinario?"]]
-La respuesta es: Cilindros eritrocitarios. ~ Cilindros eritrocitarios ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "En el síndrome nefrítico, ¿qué hallazgos se espera encontrar en el sedimento urinario?"]]
+La respuesta es: Cilindros eritrocitarios. ~ Cilindros eritrocitarios ~ Cursillo
 El cursillo lo explica así. Síndromes clínicos: se conoce como síndrome nefrítico agudo al que genera proteinuria de 1-2 g/24 h, hematuria con cilindros eritrocíticos, piuria, hipertensión, retención de líquidos e incremento en la concentración de creatinina sérica, acompañado de disminución de la filtración glomerular.
 
 # 🔴 | Síndromes nefríticos
@@ -413,8 +413,8 @@ El dolor baja junto con la piedra. ~ El dolor migra con el cálculo
 == Estruvita | ["steps",["Proteus, Klebsiella, Providencia","Ureasa: pH mayor a 8","Crece rápido","Cálculo coraliforme"]]
 La estruvita es la piedra de la infección. ~ Bacterias con ureasa: Proteus, Klebsiella ~ Conarem Sub 2025
 == Cálculos de estruvita | ["lectura", [["También conocidos como cálculos por infección o cálculos de triple fosfato, se forman sólo cuando ocurre infección de las vías urinarias altas con bacterias productoras de ureasa, como Proteus mirabilis, Klebsiella pneumoniae o bacterias del género Providencia.", "Conarem sub 2025"], ["La ureasa producida por estas bacterias causa hidrólisis de la urea y elevación del pH urinario a cifras suprafisiológicas (>8.0).", ""], ["Éstos cálculos pueden crecer con rapidez y ocupar la pelvis renal (cálculos coraliformes).", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "En la nefrolitiasis, al hablar de tipos específicos de cálculos, el formado solo cuando ocurre infección de las vías urinarias altas con bacterias productoras de ureasa, es de:"]]
-La respuesta es: Estruvita. ~ Estruvita ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "En la nefrolitiasis, al hablar de tipos específicos de cálculos, el formado solo cuando ocurre infección de las vías urinarias altas con bacterias productoras de ureasa, es de:"]]
+La respuesta es: Estruvita. ~ Estruvita ~ Cursillo
 El cursillo lo explica así. Cálculos de estruvita: también conocidos como cálculos por infección o cálculos de triple fosfato, se forman sólo cuando ocurre infección de las vías urinarias altas con bacterias productoras de ureasa, como Proteus mirabilis, Klebsiella pneumoniae o bacterias del género Providencia.
 Con esto cerramos la semana nueve. ¡Tomate un vaso de agua, doc!
 

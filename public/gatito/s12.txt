@@ -140,8 +140,8 @@ Un marcador normal no descarta, y uno alto no confirma. ~ Ni descarta ni confirm
 Alfafetoproteína mayor a cuatrocientos en un cirrótico con nódulo: hepatocarcinoma. ~ AFP >400 + cirrosis + nódulo: hepatocarcinoma
 == Marcadores tumorales | ["lectura", [["Son sustancias que pueden detectarse en cantidades más altas de las normales en el suero, orina o tejidos de pacientes con ciertos tipos de cáncer, productos de las células cancerosas mismas o del cuerpo como respuesta al cáncer.", ""], ["El término marcador pronóstico generalmente se usa para describir marcadores que predicen la supervivencia sin la enfermedad, la supervivencia específica de la enfermedad y la supervivencia general, mientras que el término marcador predictivo a menudo se utiliza en el contexto de la predicción de respuesta a ciertas terapias.", ""]]]
 == Marcadores tumorales (sigue) | ["lectura", [["Es posible que los niveles de marcador tumoral no se eleven en todos los pacientes con cáncer.", ""], ["Las concentraciones del marcador tumoral pueden elevarse en trastornos benignos.", ""], ["Muchos marcadores tumorales no son específicos de un tipo determinado de cáncer y se elevan con más de un tipo de neoplasia.", ""], ["Los marcadores séricos pueden permitir el diagnóstico temprano de un nuevo cáncer o pueden usarse para seguir la respuesta del cáncer a la terapia o monitorizar la recurrencia.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "El origen primario del tumor que más frecuentemente da metástasis al epiplón, es:"]]
-La respuesta es: Ovario. ~ Ovario ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "El origen primario del tumor que más frecuentemente da metástasis al epiplón, es:"]]
+La respuesta es: Ovario. ~ Ovario ~ Cursillo
 El cursillo lo explica así. Alfa-fetoproteína (AFP): sus niveles disminuyen poco después del nacimiento, su concentración alta sugiere la presencia de cáncer hepático primario o un tumor de células germinales en el ovario o testículo; en raras pasiones en cáncer gástrico.
 
 # 💊 | Tratar el cáncer

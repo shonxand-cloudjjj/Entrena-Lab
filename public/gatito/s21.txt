@@ -178,8 +178,8 @@ En la uno, lo primero que aparece es el calcio alto. ~ MEN 1: hiperparatiroidism
 Medular: antes de operar, buscá el feocromocitoma. ~ Medular: descartar feocromocitoma antes
 == Neoplasias endocrinas múltiples (MEN) | ["lectura", [["Se caracteriza por la tríada de tumores que atacan paratiroides, islotes de Langerhans y adenohipófisis.", "Conarem Sub 2026"], ["El hiperparatiroidismo primario afecta alrededor de 90% de los pacientes y es el signo más común de MEN 1.", ""], ["Los gastrinomas comprenden >50% de todos los tumores neuroendocrinos de páncreas en MEN 1.", ""]]]
 == Neoplasias endocrinas múltiples (MEN) | ["lectura", [["Se caracteriza por la coexistencia de carcinoma medular de tiroides, feocromocitomas y tumores paratiroideos.", ""], ["Todas las variantes de MEN 2 provienen de mutaciones del protooncogén RET. La MEN 2A es la variante más frecuente.", ""], ["El carcinoma medular de tiroides es el componente más común de MEN 2A y MEN 2B y surge prácticamente en todas las personas afectadas.", ""], ["En el caso de MEN 2A, el carcinoma tiroideo medular se acompaña de feocromocitoma en la mitad de los pacientes.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "Paciente con nódulo tiroideo sólido, duro, con niveles elevados de calcitonina en sangre. Antecedentes familiares de cáncer de tiroides. Su sospecha diagnóstica sería de:"]]
-La respuesta es: Cáncer medular de tiroides. ~ Cáncer medular de tiroides ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "Paciente con nódulo tiroideo sólido, duro, con niveles elevados de calcitonina en sangre. Antecedentes familiares de cáncer de tiroides. Su sospecha diagnóstica sería de:"]]
+La respuesta es: Cáncer medular de tiroides. ~ Cáncer medular de tiroides ~ Cursillo
 El cursillo lo explica así. El cáncer medular de tiroides puede ser esporádico o familiar (MEN 2A, MEN 2B y cáncer medular de tiroides familiar sin otras características de MEN).
 
 # 🌙 | Cushing y aldosterona

@@ -290,8 +290,8 @@ Presión de reposo: cuarenta a ochenta, del interno. ~ Reposo: 40–80 mmHg ~ Co
 == Quiste pilonidal | ["lectura", [["Es un seno o absceso que contiene cabello y se presenta en la hendidura interglútea, pueden infectarse y presentarse de forma aguda como un absceso en la región sacrococcígea.", ""], ["La recurrencia es frecuente.", ""]]]
 == Traumatismo | ["lectura", [["La lesión colorrectal es frecuente después de un traumatismo penetrante en el abdomen y se asocia con una alta mortalidad.", ""], ["Se considera la reparación primaria en pacientes con estabilidad hemodinámica, pocas lesiones adicionales y contaminación mínima si el colon parece estar sano.", ""], ["Las contraindicaciones para la reparación primaria incluyen choque, lesión a más de otros dos órganos, daño vascular mesentérico y contaminación fecal extensa.", ""], ["Una demora de más de 6 horas entre la ocurrencia de la lesión y la realización de la operación es una contraindicación relativa.", ""]]]
 == Traumatismo (sigue) | ["lectura", [["La perforación es la complicación con mayor frecuencia después de la colonoscopia diagnóstica o terapéutica, esta complicación es rara (<1%).", ""], ["La causa más frecuente de lesión del esfínter anal es el traumatismo obstétrico durante el parto vaginal.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "Un absceso isquiorrectal puede dar en consecuencia una fístula:"]]
-La respuesta es: Transesfinteriana. ~ Transesfinteriana ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "Un absceso isquiorrectal puede dar en consecuencia una fístula:"]]
+La respuesta es: Transesfinteriana. ~ Transesfinteriana ~ Cursillo
 El cursillo lo explica así. La fístula transesfintérica resulta de un absceso isquiorrectal y se extiende a través de los esfínteres internos y externos; el tratamiento depende de su ubicación en el complejo del esfínter, las fístulas que incluyen menos de 30% de los músculos del esfínter a menudo se pueden tratar con esfinterotomía.
 
 # 📍 | Apéndice

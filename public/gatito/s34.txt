@@ -54,8 +54,8 @@ En la escala rápida de conciencia, la letra D quiere decir que solo responde al
 SAMPLE: la L es última comida, y la E, eventos. ~ L: última ingesta · E: eventos ~ Conarem 2021 y Sub 2024
 Un lactante: cien a ciento cincuenta latidos. ~ 2 meses: 100–150 lpm ~ FCM-UNA 2022
 == Emergencias y reanimación pediátrica: valoración secundaria | ["lectura", [["Los componentes consisten en una anamnesis y una exploración física dirigidas.", ""], ["La anamnesis debe enfocarse hacia la información que pudiera explicar la disfunción cardiorrespiratoria o neurológica y debería recabarse siguiendo el acrónimo SAMPLE: Signos/síntomas, Alergias, Medicamentos, antecedentes médicos Previos, hora de la última (Last) ingesta y Eventos que condujeron a la situación.", "Conarem 2021 y Conarem Sub 2024"]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "En relación a la Ventilación con presión positiva mediante mascarilla-válvula-bolsa reservorio, podemos afirmar que:"]]
-La respuesta es: Es más segura cuando el reanimador carece de suficiente experiencia en intubación. ~ Es más segura cuando el reanimador carece de suficiente experiencia en intubación ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "En relación a la Ventilación con presión positiva mediante mascarilla-válvula-bolsa reservorio, podemos afirmar que:"]]
+La respuesta es: Es más segura cuando el reanimador carece de suficiente experiencia en intubación. ~ Es más segura cuando el reanimador carece de suficiente experiencia en intubación ~ Cursillo
 El cursillo lo explica así. La ventilación con un dispositivo de mascarilla-válvula-bolsa reservorio puede ser tan eficaz como la intubación endotraqueal y más segura cuando el reanimador carece de suficiente experiencia en la técnica de intubación.
 
 # 🫀 | Reanimación

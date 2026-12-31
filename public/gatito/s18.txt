@@ -58,8 +58,8 @@ Salbutamol cada veinte minutos en la primera hora, oxígeno y corticoide. ~ Salb
 Si no silba más pero está peor, no mejoró: no entra aire. ~ Tórax silente: paro inminente
 Sulfato de magnesio en la que no cede. ~ Refractaria: magnesio IV
 == Exacerbaciones | ["lectura", [["Las complicaciones que pueden aparecer durante una exacerbación grave son las atelectasias y fugas de aire en el tórax.", ""], ["Una exacerbación grave de asma que no mejora con el tratamiento estándar se denomina estado asmático.", ""], ["Las indicaciones de una exacerbación grave son falta de aliento, disnea, retracciones, uso de músculos accesorios, taquipnea o cianosis con respiración trabajosa, cambios en el estado mental, tórax silente con poco intercambio de aire y limitación intensa del flujo aéreo.", ""], ["En la mayoría de casos las exacerbaciones mejorarán con tratamientos broncodilatadores frecuentes y un ciclo de corticoides sistémicos.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "Paciente de 8 años con síntomas diurnos diarios, requerimiento de B2 agonista de acción corta diario, con limitación en su actividad normal y que precisa corticoides sistémicos por exacerbaciones severas más de 2 veces por año. Clasifique el asma:"]]
-La respuesta es: Persistente moderado. ~ Persistente moderado ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "Paciente de 8 años con síntomas diurnos diarios, requerimiento de B2 agonista de acción corta diario, con limitación en su actividad normal y que precisa corticoides sistémicos por exacerbaciones severas más de 2 veces por año. Clasifique el asma:"]]
+La respuesta es: Persistente moderado. ~ Persistente moderado ~ Cursillo
 El cursillo lo explica así. Asma persistente moderada: síntomas diurnos diarios, β2-Agonista de acción corta para los síntomas diarios, alguna limitación en la actividad normal, FEV1 60-80% del predicho.
 
 # 🤕 | Cefalea

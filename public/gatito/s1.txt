@@ -190,8 +190,8 @@ Si está estable, primero maniobras vagales. ~ Estable: maniobras vagales
 Si no alcanza, adenosina intravenosa. ~ Sin respuesta: adenosina IV ~ Conarem 2020 y 2025
 Pero no la uses en trasplante cardíaco, y cuidado si hay broncoespasmo. ~ Adenosina: no en trasplante cardíaco; cuidado en broncoespasmo
 == Taquiarritmias supraventriculares: tratamiento de las TPSV | ["lectura", [["El tratamiento de las TPSV con QRS estrecho depende del cuadro clínico inicial.", ""], ["Si hay hipotensión, pérdida de conciencia o disnea, está justificada la cardioversión.", ""], ["En individuos estables el tratamiento inicial aprovecha el hecho de que la mayoría de las TPSV responden a maniobras vagales y fármacos simpaticolíticos y vagotónicos.", ""], ["Si no son eficaces las maniobras vagales, la adenosina IV interrumpirá la mayor parte de las TPSV.", "Conarem 2020"], ["Su uso está contraindicado en pacientes con trasplante cardiaco.", ""], ["Su uso puede agravar el broncoespasmo.", ""], ["También son eficaces los betabloqueantes IV y los calcioantagonistas.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "La taquicardia más común causada por una vía accesoria (AP) es la taquicardia paroxística supraventricular (PSTV) designada como:"]]
-La respuesta es: Reentrada AV ortodrómica. ~ Reentrada AV ortodrómica ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "La taquicardia más común causada por una vía accesoria (AP) es la taquicardia paroxística supraventricular (PSTV) designada como:"]]
+La respuesta es: Reentrada AV ortodrómica. ~ Reentrada AV ortodrómica ~ Cursillo
 El cursillo lo explica así. La taquicardia más común causada por una vía accesoria (AP) es la taquicardia supraventricular paroxística designada reentrada AV ortodrómica.
 
 # 🌀 | Fibrilación auricular
@@ -245,8 +245,8 @@ Pero con estenosis mitral reumática o válvula mecánica, solo warfarina. ~ EM 
 == F) Prevención de apoplejía | ["lectura", [["En la mayoría de los pacientes está justificada la anticoagulación crónica, pero la elección de la terapia debe personalizarse. La anticoagulación está justificada en pacientes con estenosis mitral, miocardiopatía hipertrófica o antecedente de ACV.", "FCM-UNA 2022"], ["Si la duración de la fibrilación auricular supera las 48 horas o se desconoce su fecha de inicio, existe una mayor preocupación por la tromboembolia después de la cardioversión, incluso en pacientes considerados de bajo riesgo de apoplejía.", ""]]]
 == F) Prevención de apoplejía (sigue) | ["lectura", [["Hay dos métodos para mitigar el riesgo relacionado con la cardioversión: (1) anticoagulación continua durante tres semanas antes y un mínimo de cuatro semanas después de la cardioversión;", ""], ["(2) iniciar la anticoagulación y realizar una ecocardiografía transesofágica o una CT cardíaca para detectar la presencia de trombos en la orejuela izquierda;", ""], ["si no hay trombo, se puede realizar la cardioversión y se continúa la anticoagulación durante un mínimo de cuatro semanas para dar tiempo a la recuperación de la función mecánica de la aurícula.", ""]]]
 == F) Prevención de apoplejía (sigue) | ["lectura", [["El mantenimiento a largo plazo de la anticoagulación se valora mediante la puntuación CHA2DS2-VASc, la cual asigna puntos según los siguientes criterios de riesgo:", "Conarem Sub 2022-2024"]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "¿Cuál es el anticoagulante que se recomienda para pacientes con fibrilación auricular y estenosis mitral reumática o válvulas cardíacas mecánicas?"]]
-La respuesta es: Warfarina. ~ Warfarina ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "¿Cuál es el anticoagulante que se recomienda para pacientes con fibrilación auricular y estenosis mitral reumática o válvulas cardíacas mecánicas?"]]
+La respuesta es: Warfarina. ~ Warfarina ~ Cursillo
 El cursillo lo explica así. La warfarina es el fármaco de elección en pacientes con estenosis mitral reumática o válvulas cardíacas mecánicas, ya que los nuevos anticoagulantes no se han probado en cardiopatía reumática y el dabigatrán no previene eventos tromboembólicos en presencia de válvulas mecánicas.
 
 # 🚨 | Arritmias ventriculares
@@ -289,8 +289,8 @@ El desfibrilador evita la muerte súbita pero no previene la arritmia, y se pone
 La clase uno bloquea el sodio, la dos son los betabloqueantes, la tres alarga el potencial de acción y la cuatro bloquea el calcio. ~ I sodio · II beta · III potencial de acción · IV calcio
 La que tomaron: propafenona y flecainida son uno C. ~ Propafenona y flecainida: IC ~ Conarem 2018
 == Arritmias ventriculares: clasificación de antiarrítmicos | ["lectura", [["Clase I: bloquean la corriente de sodio anterógrada, los de clase IA también prolongan la duración del potencial de acción (procainamida, disopiramida y quinidina son IA, mexiletina y lidocaína son IB, propafenona y flecainida son IC).", "Conarem 2018"], ["Clase II: productos anti simpáticos (acebutolol, atenolol, metoprolol, nadolol, esmolol).", ""], ["Clase III: fármacos que predominantemente prolongan la duración del potencial de acción (amiodarona, dofetilida, ibutilida, dronedarona, sotalol).", ""], ["Clase IV: antagonistas de los conductos del calcio (verapamilo,diltiazem).", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "El fármaco de elección contra arritmias ventriculares en personas cardiópatas que no son elegibles para que se les coloque desfibriladores cardioversores implantables es:"]]
-La respuesta es: Amiodarona. ~ Amiodarona ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "El fármaco de elección contra arritmias ventriculares en personas cardiópatas que no son elegibles para que se les coloque desfibriladores cardioversores implantables es:"]]
+La respuesta es: Amiodarona. ~ Amiodarona ~ Cursillo
 El cursillo lo explica así. La amiodarona es el fármaco antiarrítmico más eficaz para suprimir las arritmias ventriculares, de elección contra arritmias ventriculares en cardiópatas que no son elegibles para CDI.
 
 # 💧 | Insuficiencia cardíaca
@@ -407,8 +407,8 @@ Se trata con betabloqueantes o calcioantagonistas, y nada de deporte de competen
 Con dos o más factores de riesgo, desfibrilador. ~ ≥2 factores de riesgo: desfibrilador
 == Miocardiopatía hipertrófica | ["lectura", [["Consiste en hipertrofia ventricular izquierda que se desarrolla en ausencia de factores hemodinámicos causales como HTA, valvulopatía o enfermedades sistémicas.", ""], ["Es la principal causa de muerte súbita en jóvenes.", ""], ["La mutación sarcomérica está presente en casi 60% de los pacientes y es más común en aquellos con enfermedad familiar e hipertrofia asimétrica del tabique característico.", ""]]]
 == Miocardiopatía y miocarditis: tratamiento | ["lectura", [["Los betabloqueantes y los calcioantagonistas son los fármacos de primera línea.", ""], ["Los pacientes tienen mayor riesgo de muerte súbita por taquiarritmias ventriculares.", ""], ["Se recomienda la colocación de un cardioversor desfibrilador para pacientes con dos o más factores de riesgo.", ""], ["Las actividades físicas enérgicas y las actividades deportivas de competencia deben prohibirse.", ""], ["La fibrilación auricular es común y puede causar deterioro hemodinámico y apoplejía embólica.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "La miocardiopatía periparto se desarrolla principalmente:"]]
-La respuesta es: En el último trimestre hasta 6 meses después del parto. ~ En el último trimestre hasta 6 meses después del parto ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "La miocardiopatía periparto se desarrolla principalmente:"]]
+La respuesta es: En el último trimestre hasta 6 meses después del parto. ~ En el último trimestre hasta 6 meses después del parto ~ Cursillo
 El cursillo lo explica así. Miocardiopatía periparto: se desarrolla durante el último trimestre o dentro de los primeros seis meses después del embarazo.
 
 # 🚪 | Valvulopatías
@@ -464,8 +464,8 @@ Se opera cuando hay síntomas o el ventrículo empieza a fallar, y es mejor repa
 == Cardiopatía valvular múltiple y mixta (sigue) | ["lectura", [["Las personas con síndrome de Marfan pueden mostrar insuficiencia aórtica por dilatación de la base de la aorta e insuficiencia mitral por prolapso de la válvula mitral.", ""]]]
 == Síntomas | ["lectura", [["Los pacientes con valvulopatía múltiple o mixta, en comparación con los que tienen una sola lesión valvular aislada, pueden presentar síntomas en una etapa relativamente más temprana en una evolución natural de su enfermedad.", ""], ["Los síntomas como la disnea de esfuerzo y la fatiga por lo general provienen de incremento de las presiones del llenado, disminución de gasto cardiaco o combinación de ambas.", ""], ["Las palpitaciones pueden denotar la presencia de fibrilación auricular e identificar valvulopatía mitral como componente importante del cuadro inicial incluso si no se sospechaba con anterioridad.", ""]]]
 == Valvulopatías: tratamiento | ["lectura", [["El tratamiento de pacientes con valvulopatía múltiple o mixta puede ser muy difícil.", ""], ["Es útil identificar la lesión valvular dominante y sobre esa base proceder al tratamiento y a las recomendaciones de vigilancia y tener conciencia de las desviaciones a partir de la evolución prevista a causa de problemas provenientes de otra valvulopatía.", ""], ["Por ejemplo, la que aparece durante la evolución de una valvulopatía mitral puede precipitar insuficiencia cardiaca en pacientes con valvulopatía aórtica grave concomitante, que previamente era asintomática.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "¿Cuál es el síntoma clínico más frecuente en la estenosis aórtica grave que suele marcar el inicio de una reducción importante en la supervivencia?"]]
-La respuesta es: Disnea de esfuerzo. ~ Disnea de esfuerzo ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "¿Cuál es el síntoma clínico más frecuente en la estenosis aórtica grave que suele marcar el inicio de una reducción importante en la supervivencia?"]]
+La respuesta es: Disnea de esfuerzo. ~ Disnea de esfuerzo ~ Cursillo
 El cursillo lo explica así. Signos y síntomas: la EA rara vez tiene importancia clínica hasta que la estenosis alcanza 1 cm². Las manifestaciones fundamentales son tres: disnea de esfuerzo, angina y síncope.
 
 # 🎈 | Enfermedades del pericardio
@@ -720,8 +720,8 @@ En la hipertensión maligna hay daño agudo: retina, riñón, cerebro. Bajá la 
 Se usa nitroprusiato, labetalol o nicardipino. ~ Nitroprusiato, labetalol o nicardipino IV
 En el embarazo, labetalol o nifedipina. ~ Embarazo: labetalol ~ Conarem 2024
 == Hipertensión en el embarazo | ["lectura", [["El labetalol y la nifedipina son los fármacos de uso más frecuente en el tratamiento de la hipertensión arterial crónica en el embarazo.", "Conarem 2024"], ["La presión arterial sistólica deseada está entre 130 y 150 mmHg, la diastólica entre 80 y 100 mmHg.", ""], ["Para las mujeres con preeclampsia con manifestaciones graves, el tratamiento activo de las presiones arteriales >160/105 mmHg reduce el riesgo de apoplejías.", ""], ["El labetalol o la hidralazina intravenoso son los fármacos más usuales para el tratamiento de la preeclampsia; el labetalol se relaciona con menos episodios de hipotensión materna.", ""], ["El tratamiento definitivo de la preeclampsia es el parto del feto y la eliminación de la placenta.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "Se debe sospechar hipertensión renovascular en individuos mayores de 60 años con:"]]
-La respuesta es: Otras manifestaciones de vasculopatía aterosclerótica. ~ Otras manifestaciones de vasculopatía aterosclerótica ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "Se debe sospechar hipertensión renovascular en individuos mayores de 60 años con:"]]
+La respuesta es: Otras manifestaciones de vasculopatía aterosclerótica. ~ Otras manifestaciones de vasculopatía aterosclerótica ~ Cursillo
 El cursillo lo explica así. Se debe sospechar hipertensión renovascular en individuos con otras manifestaciones de vasculopatía aterosclerótica.
 
 # 🎋 | Enfermedades de la aorta

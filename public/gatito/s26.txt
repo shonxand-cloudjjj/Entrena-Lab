@@ -274,8 +274,8 @@ Mamá positiva: vacuna más inmunoglobulina en doce horas. ~ RN: vacuna + HBIG <
 == Hepatitis D | ["lectura", [["Se considera defectivo por su incapacidad para producir infección sin la concurrencia del VHB. El VHD puede producir infección simultánea con la primoinfección por VHB (coinfección) o bien el VHD puede infectar a una persona que ya estaba infectada por VHB (sobreinfección).", ""], ["La transmisión suele producirse por contacto entre familiares o por contacto íntimo en zonas de gran prevalencia, en zonas de prevalencia baja la vía parenteral es más frecuente.", ""], ["El periodo de incubación es de 2-8 semanas.", ""]]]
 == Hepatitis D (sigue) | ["lectura", [["En la coinfección es habitual la hepatitis aguda, mucho más grave que la infección exclusiva por VHB, pero el riesgo de evolución a hepatitis crónica es bajo.", ""], ["En la sobreinfección la enfermedad aguda es infrecuente, pero la hepatitis crónica es habitual.", ""], ["El riesgo de insuficiencia hepática aguda es máximo con la sobreinfección.", ""], ["Debe pensarse en hepatitis D en cualquier niño con insuficiencia hepática aguda.", ""], ["Se diagnostica por detección de anticuerpos IgM dirigidos contra el VHD.", ""]]]
 == Hepatitis E | ["lectura", [["La transmisión es fecal-oral y se asocia con la eliminación del virus en las heces.", ""], ["La enfermedad clínica que produce la infección por VHE es similar a la del VHA, pero suele ser más grave.", ""], ["No evoluciona a la cronicidad.", ""], ["Los anticuerpos IgM se hacen positivos alrededor de la primera semana de enfermedad.", ""], ["Puede detectarse ARN del virus en heces y suero mediante PCR.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "El periodo de incubación de la Hepatitis A es:"]]
-La respuesta es: 15 a 19 días. ~ 15 a 19 días ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "El periodo de incubación de la Hepatitis A es:"]]
+La respuesta es: 15 a 19 días. ~ 15 a 19 días ~ Cursillo
 El cursillo lo explica así. El periodo de incubación es de 15 a 19 días.
 
 # 🦟 | Dengue

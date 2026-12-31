@@ -262,8 +262,8 @@ Los estornudos no significan resfriado. ~ Estornudos: normales, no es un resfria
 Las mamas hinchadas y un sangradito vaginal en las nenas son por hormonas de la mamá. ~ Hipertrofia mamaria y pseudomenstruación: fisiológicas
 El control después del alta es a los dos o tres días. ~ Control: 48 a 72 h del alta ~ Conarem 2023
 == Recomendaciones sobre los cuidados del neonato en la casa | ["lectura", [["El hipo es normal y no requiere tratamiento.", ""], ["Los estornudos son normales y no indican necesariamente un resfriado.", "Conarem 2024"], ["El cólico en el RN es evidenciado por llanto súbito y cesa con la expulsión de gases y/o heces, no requiere tratamiento médico.", ""], ["Son manifestaciones fisiológicas: la hipertrofia mamaria, incluso a veces con secreción láctea llamada “leche de brujas” que desaparece lentamente, y en las niñas el sangrado genital o pseudomenstruación (sangrado escaso, rojo, debido a la deprivación de las hormonas maternas luego del nacimiento) o una secreción genital blanquecina.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "Se recomienda la vacunación contra la hepatitis B antes del alta de todos los recién nacidos con un peso:"]]
-La respuesta es: 2 kg independiente del estado de hepatitis materno. ~ 2 kg independiente del estado de hepatitis materno ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "Se recomienda la vacunación contra la hepatitis B antes del alta de todos los recién nacidos con un peso:"]]
+La respuesta es: 2 kg independiente del estado de hepatitis materno. ~ 2 kg independiente del estado de hepatitis materno ~ Cursillo
 El cursillo lo explica así. Se recomienda la vacunación contra la hepatitis B antes del alta a todos los RN con un peso >2 kg independientemente del estado de hepatitis materno.
 
 # 📏 | Crecimiento: los números
@@ -292,8 +292,8 @@ A los dos años ya tiene más del ochenta por ciento del tamaño adulto. ~ 2 añ
 A los tres años están los veinte dientes de leche. ~ 3 años: 20 dientes primarios ~ Conarem 2022
 Cuando empieza a caminar tiene las piernas en paréntesis, y en la edad preescolar se juntan las rodillas: genu valgo. ~ Preescolar: genu valgo y pie plano leve ~ Conarem Sub 2024 y 2026
 Ve veinte treinta a los cuatro años y veinte veinte en edad escolar. ~ 4 años: 20/30 · Escolar: 20/20
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "A qué edad el volumen cerebral del niño alcanza aproximadamente el 80% del volumen adulto:"]]
-La respuesta es: A los 2 años. ~ A los 2 años ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "A qué edad el volumen cerebral del niño alcanza aproximadamente el 80% del volumen adulto:"]]
+La respuesta es: A los 2 años. ~ A los 2 años ~ Cursillo
 El cursillo lo explica así. El volumen cerebral total al mes de edad es aproximadamente el 36% del volumen adulto, al año es del 72%, y el 83% a los 2 años.
 
 # 🚼 | Desarrollo: primer año
@@ -376,8 +376,8 @@ Y si hay retraso del lenguaje, pensá en audición, autismo, discapacidad intele
 == Infancia media | ["lectura", [["Es el periodo en el que los niños se separan cada vez más de sus padres y buscan la aceptación de los maestros, otros adultos y compañeros.", ""], ["La autoestima se convierte en un tema central.", ""], ["El crecimiento se produce de forma discontinua, crecen 3-3,5 kg y 6-7 cm anuales.", "Conarem 2021"], ["La mielinización continúa hasta entrar en la adolescencia, con un pico de materia gris a los 12-14 años.", ""], ["La pérdida de los dientes de leche inicia hacia los 6 años.", ""], ["Los premolares erupcionan a los 11-12 años.", ""]]]
 == Infancia media (sigue) | ["lectura", [["Los tejidos linfoides se hipertrofian y alcanzan su tamaño máximo, lo que da lugar a amígdalas y adenoides impresionantes.", ""], ["Se desarrollan las percepciones de la imagen corporal.", ""], ["El interés en las diferencias entre sexos y la conducta sexual aumenta progresivamente hasta la pubertad.", ""], ["La masturbación es frecuente, los niños pueden mostrarse interesados en las diferencias entre los sexos.", ""], ["Se producen cambios en tres esferas: hogar, colegio y vecindario.", ""], ["La toma de decisiones está guiada por el interés propio.", ""]]]
 == Infancia media (sigue) | ["lectura", [["Los primeros 2-3 años de escuela elemental se dedican a la adquisición de fundamentos: lectura, escritura y matemáticas básicas.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "Las frases combinadas de dos palabras no suelen aparecer hasta que el niño ha adquirido un léxico de:"]]
-La respuesta es: 50-100 palabras. ~ 50-100 palabras ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "Las frases combinadas de dos palabras no suelen aparecer hasta que el niño ha adquirido un léxico de:"]]
+La respuesta es: 50-100 palabras. ~ 50-100 palabras ~ Cursillo
 
 # 🧑 | Adolescencia y Tanner
 == De qué hablamos | ["steps", ["Entenderlo a fondo", "Dos motores", "Mujeres", "Varones"]]
@@ -554,8 +554,8 @@ Verduras de todos los colores, y sin pantallas en la mesa. ~ Verduras cocidas de
 == Vegetarianismo | ["lectura", [["Mientras que seguir una dieta vegetariana o vegana no parece incrementar el riesgo de trastornos alimentarios, algunos adolescentes con trastornos alimentarios pueden elegir estas dietas para limitar su ingesta calórica.", ""], ["El vegetarianismo es una dieta saludable y viable; una dieta vegetariana planificada adecuadamente y bien equilibrada puede satisfacer los objetivos nutricionales de todas las etapas de la vida.", ""]]]
 == Vegetarianismo (sigue) | ["lectura", [["Las dietas vegetarianas tienen aportes más bajos de grasa saturada, colesterol y proteínas animales y niveles relativamente superiores de hidratos de carbono complejos, fibra, magnesio, potasio, ácido fólico y vitaminas C y E y los fitoquímicos, en comparación con las dietas no vegetarianas.", ""], ["Los vegetarianos también tienen un menor índice de masa corporal, menores niveles de colesterol, de presión arterial y presentan menor riesgo de cáncer y de cardiopatía isquémica.", ""]]]
 == Vegetarianismo (sigue) | ["lectura", [["Los nutrientes específicos a los que se debe prestar atención en las dietas vegetarianas son los siguientes: hierro, vitamina B12, ácidos grasos, calcio, vitamina D y zinc.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "¿Cuál es la razón principal para iniciar la alimentación complementaria a los 6 meses?"]]
-La respuesta es: La leche materna ya no aporta todos los nutrientes necesarios. ~ La leche materna ya no aporta todos los nutrientes necesarios ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "¿Cuál es la razón principal para iniciar la alimentación complementaria a los 6 meses?"]]
+La respuesta es: La leche materna ya no aporta todos los nutrientes necesarios. ~ La leche materna ya no aporta todos los nutrientes necesarios ~ Cursillo
 El cursillo lo explica así. Alimentación complementaria: la alimentación complementaria es necesaria a partir del sexto mes del bebé porque la leche materna sola ya no aporta la totalidad de los nutrientes necesarios.
 Con esto cerramos la semana dos. ¡Muy bien, doc!
 

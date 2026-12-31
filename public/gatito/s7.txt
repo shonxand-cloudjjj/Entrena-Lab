@@ -231,8 +231,8 @@ Después el cerebro y los dientes siguen siendo sensibles. ~ Fetal: cerebro, cre
 == Energía y nutrición | ["lectura", [["El crecimiento embriofetal depende de los nutrientes maternos durante los primeros dos meses.", ""], ["Tres principales depósitos de almacenamiento materno son el hígado, el músculo y el tejido adiposo.", ""], ["El almacenamiento de grasa materna alcanza su máximo en el segundo trimestre, para después declinar conforme aumentan las demandas energéticas fetales en el tercer trimestre.", ""], ["A mitad del embarazo, la concentración fetal de glucosa es independiente de la materna y puede rebasarla.", ""], ["La glucosa es el principal nutriente para el crecimiento fetal y para obtener energía.", ""]]]
 == Energía y nutrición (sigue) | ["lectura", [["El transporte de glucosa a través de las membranas celulares se logra por un proceso de difusión facilitada, estereoespecífica y no concentrada, mediada por un transportador.", ""], ["GLUT-1, GLUT-3 y GLUT-4 facilitan la absorción de glucosa por la placenta.", ""], ["Las cifras fetales de leptina comienzan a aumentar alrededor de las 34 semanas y se correlacionan con el peso del feto.", ""], ["Esta hormona está involucrada en el desarrollo y maduración del corazón, el cerebro, los riñones y el páncreas.", ""], ["Sus niveles disminuyen con la restricción de crecimiento fetal.", ""]]]
 == Energía y nutrición (sigue) | ["lectura", [["Se han asociado niveles anormales con trastornos del crecimiento fetal, diabetes gestacional y preeclampsia, pero no con obesidad materna.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "La administración preconcepcional de Ácido fólico reduce los defectos del tubo neural en un porcentaje:"]]
-La respuesta es: 72%. ~ 72% ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "La administración preconcepcional de Ácido fólico reduce los defectos del tubo neural en un porcentaje:"]]
+La respuesta es: 72%. ~ 72% ~ Cursillo
 El cursillo lo explica así. El tratamiento preconcepcional con ácido fólico reduce el riesgo de defectos del tubo neural recurrente en 72%.
 
 # 👶 | El feto

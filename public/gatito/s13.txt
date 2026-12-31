@@ -56,8 +56,8 @@ El S I A D H viene del pulmón, del cerebro, de un tumor de células pequeñas o
 == Corregir | ["scale",[["bad","Aguda con síntomas","salino al 3 %"],["warn","Crónica","despacio: riesgo de desmielinización"],["warn","Sodio alto","en 48 h: riesgo de edema cerebral"]]]
 Si convulsiona, salino al tres por ciento. Si es crónica, despacio. ~ Aguda: salino 3 % · Crónica: lento
 == Trastornos hidroelectrolíticos: manifestaciones clínicas | ["lectura", [["Son predominantemente neurológicas, la más común es la alteración del estado mental, que va de confusión leve y letargo a coma profundo.", ""], ["Las personas con hipernatremia crónica tienen menos posibilidad de mostrar deterioro neurológico grave.", ""], ["La respuesta celular a la hipernatremia crónica predispone a los pacientes a edema cerebral y convulsiones durante la hidratación rápida.", ""], ["Es importante corregir la hipernatremia en forma lenta para no provocar edema cerebral, en general en un lapso de 48 h.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "La causa más común de la hiponatremia euvolémica es:"]]
-La respuesta es: Síndrome de secreción inapropiada de hormona antidiurética. ~ Síndrome de secreción inapropiada de hormona antidiurética ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "La causa más común de la hiponatremia euvolémica es:"]]
+La respuesta es: Síndrome de secreción inapropiada de hormona antidiurética. ~ Síndrome de secreción inapropiada de hormona antidiurética ~ Cursillo
 El cursillo lo explica así. El síndrome de secreción inapropiada de ADH (SIADH) es la causa más común de hiponatremia euvolémica, entre sus causas más frecuentes están las neumopatías y enfermedades del SNC. También se observa con neoplasias malignas y a menudo con el carcinoma microcítico pulmonar.
 
 # ⚡ | Potasio
@@ -211,8 +211,8 @@ Si la acidez es típica y no hay alarmas, se trata directamente, sin estudios. ~
 Si hay signos de alarma, primero se hace una endoscopia. ~ Alarma: endoscopia
 Mallory Weiss es un rasguño. Boerhaave es que se rompió todo: dolor y aire en el cuello. ~ Boerhaave: rotura completa, enfisema subcutáneo
 == Desgarro de Mallory-Weiss | ["lectura", [["El vómito, el arqueo o la tos vigorosa pueden propiciar un desgarro que no atraviese la pared del esófago en la unión gastroesofágica, el cual es causa frecuente de hemorragia del tubo digestivo proximal.", ""], ["La mayor parte de los pacientes se presenta con hematemesis.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "La anomalía esofágica congénita más común es:"]]
-La respuesta es: Atresia esofágica. ~ Atresia esofágica ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "La anomalía esofágica congénita más común es:"]]
+La respuesta es: Atresia esofágica. ~ Atresia esofágica ~ Cursillo
 El cursillo lo explica así. Anomalías congénitas: la anomalía esofágica congénita más común es la atresia esofágica y se vincula con fístula traqueoesofágica, de modo más frecuente con exclusión del segmento distal.
 
 # 🔥 | Úlcera y Helicobacter
@@ -256,7 +256,7 @@ Si tiene muchas úlceras y no se curan, pensá en un gastrinoma, que es un tumor
 == Síndrome de Zollinger-Ellison | ["lectura", [["Se define por diátesis grave de úlcera péptica secundaria a hipersecreción gástrica de ácido por liberación no regulada de gastrina a partir de gastrinomas.", "Conarem Sub 2024"], ["Los gastrinomas pueden ser esporádicos (80%) o estar en relación con MEN-1.", ""], ["La úlcera péptica es la manifestación clínica más frecuente.", ""], ["Los IBP son el tratamiento preferido, la curación definitiva se consigue mediante una intervención quirúrgica.", ""]]]
 == Gastritis | ["lectura", [["Es la inflamación histológicamente demostrada de la mucosa gástrica.", ""], ["Las causas más frecuentes de gastritis aguda son infecciosas.", ""], ["Los enfermos con sida pueden presentar gastritis por VHS o CMV. La gastritis crónica tipo A es la menos común, afecta el fondo y el cuerpo, se vincula a aclorhidria y anemia perniciosa, se denomina también gastritis autoinmunitaria.", ""], ["La gastritis crónica de tipo B o de predominio antrales la modalidad más frecuente, se debe a infección por H. pylori y se vincula con un riesgo de cáncer de estómago y de linfoma MALT gástrico.", ""], ["La metaplasia intestinal es un importante factor predisponente para el cáncer gástrico.", ""]]]
 == Pregunta de examen | ["caso", ["📝", "Paciente con dolor epigástrico urente postprandial, aliviado con antiácidos. Endoscopía muestra una úlcera duodenal.", "¿Cuál es la causa más probable?"]]
-La respuesta es: Helicobacter pylori. ~ Helicobacter pylori ~ Cursillo de Apo
+La respuesta es: Helicobacter pylori. ~ Helicobacter pylori ~ Cursillo
 El cursillo lo explica así. Los factores de riesgo más frecuentes incluyen Helicobacter pylori y AINES. Las úlceras gástricas son menos frecuentes que las duodenales.
 
 # 🌾 | Malabsorción
@@ -289,8 +289,8 @@ El hierro se absorbe en el duodeno. Si falta sin otra explicación, pensá en ce
 Bacterias de más: diarrea, esteatorrea y anemia macrocítica. ~ Sobrecrecimiento: anemia macrocítica ~ Conarem 2020
 Whipple: diarrea, dolor articular y macrófagos P A S positivos. ~ Whipple: PAS positivos
 == Enfermedad de Whipple | ["lectura", [["Es un trastorno multisistémico crónico que se relaciona con diarrea, esteatorrea, pérdida de peso, artralgias migratorias, problemas del SNC y cardíacos producidas por la bacteria Tropheryma whipplei.", ""], ["Se diagnostica por la presencia de macrófagos PAS positivos en intestino delgado u otros órganos afectados que contienen los característicos bacilos pequeños.", ""], ["El tratamiento consiste en la administración prolongada de antibióticos.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "El esprue colágeno es una complicación de:"]]
-La respuesta es: Enfermedad celíaca. ~ Enfermedad celíaca ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "El esprue colágeno es una complicación de:"]]
+La respuesta es: Enfermedad celíaca. ~ Enfermedad celíaca ~ Cursillo
 
 # 🌀 | Crohn, colitis ulcerosa e intestino irritable
 == De qué hablamos | ["steps", ["Entenderlo a fondo", "Colitis ulcerosa", "Crohn", "Fuera del intestino", "Y 3 temas más", "Una pregunta de examen"]]
@@ -337,8 +337,8 @@ Lo más constante es el cambio en el hábito intestinal. ~ Más constante: alter
 La calprotectina lo separa de la enfermedad inflamatoria. ~ Calprotectina normal
 == Síndrome de colon irritable | ["lectura", [["Es un trastorno digestivo caracterizado por alteración de los hábitos intestinales y dolor o malestar abdominales en ausencia de anomalías estructurales detectables.", ""], ["La mayoría de los pacientes inicia con síntomas antes de los 45 años de edad, es más frecuente en mujeres.", ""], ["Los síntomas fundamentales para el diagnóstico son dolor o molestias abdominales que mejoran con la defecación o pueden relacionarse con cambios de la frecuencia de las evacuaciones o la forma de las heces.", ""], ["Las mujeres señalan que sus síntomas empeoran durante las fases premenstrual y menstrual.", ""]]]
 == Síndrome de colon irritable (sigue) | ["lectura", [["La alteración de los hábitos intestinales es la manifestación clínica más constante, las características predominantes son el estreñimiento alternado con diarrea.", "Conarem 2021"], ["Los anticolinérgicos pueden proporcionar un alivio temporal de los síntomas.", ""], ["Los compuestos a base de opiáceos con acción periférica son los fármacos iniciales más indicados en el síndrome si predomina la diarrea.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "En la histopatología de la colitis ulcerosa, un hallazgo común es:"]]
-La respuesta es: Infiltrado de neutrófilos, macrófagos y linfocitos. ~ Infiltrado de neutrófilos, macrófagos y linfocitos ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "En la histopatología de la colitis ulcerosa, un hallazgo común es:"]]
+La respuesta es: Infiltrado de neutrófilos, macrófagos y linfocitos. ~ Infiltrado de neutrófilos, macrófagos y linfocitos ~ Cursillo
 El cursillo lo explica así. Pueden aparecer signos como congestión vascular de la mucosa con edema y hemorragia focal e infiltrado de células inflamatorias, como neutrófilos, linfocitos, plasmocitos y macrófagos.
 
 # 🦠 | Hepatitis virales
@@ -511,8 +511,8 @@ El Child B va de siete a nueve puntos. ~ Child B: 7–9 ~ Conarem Sub 2023
 Qué dispara la encefalopatía: sangrado, infección, constipación, sedantes o potasio bajo. ~ Buscar siempre el desencadenante
 == Cirrosis | ["lectura", [["Neurotoxinas derivadas del intestino que no son eliminadas por el hígado debido a los cortocircuitos vasculares y la disminución en la masa hepática llegan al encéfalo y ocasionan los síntomas que se conocen como encefalopatía hepática.", ""], ["Es típico observar un incremento de las concentraciones de amoniaco en pacientes con encefalopatía hepática.", ""], ["La parte fundamental del tratamiento de la encefalopatía, además de corregir los factores desencadenantes, es la administración de lactulosa, un disacárido no absorbible que produce acidificación del medio colónico.", ""]]]
 == Cirrosis (sigue) | ["lectura", [["Sobreviene catarsis, que contribuye a la eliminación de productos de nitrógeno en el intestino causantes del desarrollo de la encefalopatía.", ""], ["La rifaximina en dosis de 550 mg dos veces al día ha sido muy eficaz para prevenir la encefalopatía..", "Conarem 2025 - Conarem Sub 2024 y 2026"]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "En un paciente con ascitis por hipertensión portal, el diagnóstico de peritonitis bacteriana espontánea establece cuando el recuento de neutrófilos en líquido es:"]]
-La respuesta es: >250 células/ul. ~ >250 células/ul ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "En un paciente con ascitis por hipertensión portal, el diagnóstico de peritonitis bacteriana espontánea establece cuando el recuento de neutrófilos en líquido es:"]]
+La respuesta es: >250 células/ul. ~ >250 células/ul ~ Cursillo
 El cursillo lo explica así. El diagnóstico de PBE se establece con un recuento absoluto de neutrófilos >250 células/μL en el líquido.
 
 # 🔥 | Pancreatitis

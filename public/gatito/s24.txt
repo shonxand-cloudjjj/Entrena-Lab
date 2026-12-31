@@ -139,8 +139,8 @@ Si la quemadura es de grado tres, se hace una laparotomía para explorar. ~ Grad
 == Lesiones cáusticas (sigue) | ["lectura", [["Si la quemadura es de primer grado se observa durante 2448 horas.", ""], ["Si es una quemadura de segundo a tercer grado se realiza una laparotomía exploradora.", "Conarem Sub 2024"]]]
 == Grado de quemaduras esofágicas y gástricas por corrosión por endoscopi | ["lectura", [["Primer grado: hiperemia y edema de mucosa.", "Conarem 2019"], ["Segundo grado: hemorragia limitada, ulceración con exudado y formación de seudomembranas.", ""], ["Tercer grado: desprendimiento de la mucosa, úlceras profundas, hemorragia masiva, obstrucción completa de la luz del esófago por edema, carbonización y perforación.", ""]]]
 == Desgarro de Mallory-Weiss | ["lectura", [["Es un desgarro longitudinal de la mucosa de la unión gastroesofágica.", ""], ["Es causada por vómito, eructos forzados o ambos, con frecuencia se observa en alcohólicos.", ""], ["Se manifiesta con hemorragia del tubo digestivo alto con hematemesis.", ""], ["La endoscopia confirma el diagnóstico y podría ser útil para controlar el sangrado.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "Según la Clasificación de las lesiones esofágicas cáusticas, el GRADO 2 corresponde a:"]]
-La respuesta es: Hemorragia limitada, úlceras con exudado, pseudomembranas. ~ Hemorragia limitada, úlceras con exudado, pseudomembranas ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "Según la Clasificación de las lesiones esofágicas cáusticas, el GRADO 2 corresponde a:"]]
+La respuesta es: Hemorragia limitada, úlceras con exudado, pseudomembranas. ~ Hemorragia limitada, úlceras con exudado, pseudomembranas ~ Cursillo
 El cursillo lo explica así. Segundo grado: hemorragia limitada, ulceración con exudado y formación de seudomembranas.
 
 # 🎗️ | Cáncer de esófago
@@ -178,8 +178,8 @@ Si vuelve después de quimio y radio: esofagectomía de salvamento. ~ De salvame
 == Esófago y hernia diafragmática: tratamiento quirúrgico (sigue) | ["lectura", [["Con respecto a complicaciones y recuperación, ocupa un sitio intermedio entre la esofagectomía de mínima invasión y el procedimiento de Ivor Lewis.", ""], ["La esofagectomía de mínima invasión en dos y tres campos con disección torácica mediante videotoracoscopia se ha tornado de uso común.", ""], ["Esta intervención quirúrgica se efectúa con la formación de una anastomosis en el cuello (la de tres campos), pero bien puede hacerse con la anastomosis grapada en la parte alta del tórax (la de dos campos).", ""]]]
 == Esófago y hernia diafragmática: tratamiento quirúrgico (sigue) | ["lectura", [["La esofagectomía de salvamento es la nomenclatura aplicada a la esofagectomía que se realiza después de la falla de la radiación y la quimioterapia definitivas.", "Conarem 2024"]]]
 == Fístula adquirida | ["lectura", [["La mayoría de las fístulas esofágicas adquiridas corresponde al árbol traqueobronquial y son secundarias a neoplasias malignas esofágicas o pulmonares.", "Conarem Sub 2023"], ["Las fístulas traumáticas y las asociadas con divertículos esofágicos representan el resto.", ""], ["El cierre espontáneo es raro.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "Un paciente portador de cáncer de esófago y que es capaz de deglutir solo líquidos, presenta una disfagia grado:"]]
-La respuesta es: IV. ~ IV ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "Un paciente portador de cáncer de esófago y que es capaz de deglutir solo líquidos, presenta una disfagia grado:"]]
+La respuesta es: IV. ~ IV ~ Cursillo
 El cursillo lo explica así. Grado IV: capaz de deglutir sólo líquidos (el mayor porcentaje de pacientes con cáncer de esófago se encuentran en este estadio al diagnóstico).
 
 # 🕳️ | Úlcera

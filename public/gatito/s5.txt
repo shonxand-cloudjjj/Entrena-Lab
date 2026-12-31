@@ -241,8 +241,8 @@ Si no responde en una o dos horas, corticoide sistémico. ~ Sin respuesta: corti
 == Asma lábil | ["lectura", [["En el asma lábil tipo 1 los pacientes tienen un cuadro clínico persistente de variabilidad, a veces necesitan corticosteroides orales o goteo intravenoso de agonistas β. El asma lábil tipo 2 se da en pacientes con función pulmonar normal o casi normal, con disminuciones impredecibles y repentinas de la función de estos órganos, que puede culminar en fallecimiento.", ""], ["Éstos pacientes no reaccionan de manera satisfactoria a los corticosteroides y el empeoramiento no revierte con broncodilatadores inhalados.", ""], ["El fármaco más eficaz es la epinefrina subcutánea.", ""]]]
 == Asma sensible a AAS | ["lectura", [["Es un subtipo muy bien definido de la enfermedad que es antecedido por rinitis perenne y pólipos nasales en sujetos no atópicos, con la forma de enfermedad de comienzo tardío.", ""], ["El AAS suele desencadenar rinorrea, irritación conjuntival, hiperemia facial y sibilancias.", ""], ["Suele mejorar con la administración habitual de un corticosteroide inhalado.", ""], ["Los inhibidores selectivos de COX2 al parecer son inocuos cuando se necesita un analgésico antiinflamatorio.", ""]]]
 == Embarazo | ["lectura", [["Los fármacos utilizados para combatir el asma son inocuos y sin capacidad teratógena.", ""], ["Si se necesita usar un corticosteroide oral, será mejor utilizar prednisona y no prednisolona.", ""], ["No hay contraindicaciones para la lactancia.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "¿Cuáles son los fármacos de primera elección para mantenimiento en individuos con asma persistente?"]]
-La respuesta es: Corticoides inhalados. ~ Corticoides inhalados ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "¿Cuáles son los fármacos de primera elección para mantenimiento en individuos con asma persistente?"]]
+La respuesta es: Corticoides inhalados. ~ Corticoides inhalados ~ Cursillo
 El cursillo lo explica así. Los LABA mejoran el control del asma y atenúan las exacerbaciones cuando se combinan con corticosteroides inhalados.
 
 # 🧬 | Hipersensibilidad y eosinófilos
@@ -338,8 +338,8 @@ Y tiene más riesgo de tuberculosis. Buscala. ~ Más riesgo de tuberculosis
 == Las otras | ["scale",[["warn","Carbón","con artritis reumatoide: Caplan"],["warn","Berilio","igual a la sarcoidosis; prueba de linfocitos"]]]
 Neumoconiosis del carbón más artritis reumatoide es síndrome de Caplan. ~ Carbón + artritis reumatoide: Caplan
 == Neumoconiosis de los mineros del carbón | ["lectura", [["Además de la neumoconiosis, el polvo de carbón puede ocasionar bronquitis crónica y EPOC. La neumoconiosis complicada se manifiesta por la aparición de nódulos en las radiografías torácicas con diámetro >1 cm, por lo general circunscritos a la mitad superior de los pulmones.", ""], ["Este trastorno puede avanzar a fibrosis masiva progresiva.", ""], ["El síndrome de Caplan consiste en artritis reumatoide con nódulos neumoconiósicos característicos.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "La exposición laboral que puede ocasionar fibrosis pulmonar, cáncer de pulmón, mesotelioma o calcificación de la pleura parietal es:"]]
-La respuesta es: Asbesto. ~ Asbesto ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "La exposición laboral que puede ocasionar fibrosis pulmonar, cáncer de pulmón, mesotelioma o calcificación de la pleura parietal es:"]]
+La respuesta es: Asbesto. ~ Asbesto ~ Cursillo
 El cursillo lo explica así. Enfermedad por asbesto: los efectos principales de la exposición al asbesto son las fibrosis pleural y pulmonar, las neoplasias malignas del aparato respiratorio y los mesoteliomas pleural y peritoneal.
 
 # 🕳️ | Bronquiectasias
@@ -514,8 +514,8 @@ Hemotórax: el hematocrito del líquido pasa la mitad del de la sangre. ~ Hemot�
 Quilotórax: líquido lechoso, por rotura del conducto torácico, casi siempre por cirugía. ~ Quilotórax: triglicéridos >110
 Por cáncer: pulmón, mama y linfoma. En la mujer, pensá en mama. ~ Neoplásico en mujer: mama ~ Conarem 2020
 == Hemotórax | ["lectura", [["Si una toracocentesis revela líquido pleural sanguinolento, debe obtenerse hematocrito, si es >50% en comparación con el de la sangre periférica, se diagnostica hemotórax.", "Conarem 2020"], ["La mayor parte se debe a traumatismos, otras causas son rotura de vaso o tumor.", ""], ["Deben tratarse con un tubo de toracostomía.", ""], ["Si la hemorragia pleural es >200 mL/h se considera la toracoscopia o toracotomía.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "Cuando un derrame pleural satisface criterios de Light para exudado, pero la sospecha clínica es de un trasudado, la herramienta diagnóstica más útil para diferenciarlos es:"]]
-La respuesta es: Gradiente de albúmina suero-líquido pleural mayor a 3,1 g/100 ml. ~ Gradiente de albúmina suero-líquido pleural mayor a 3,1 g/100 ml ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "Cuando un derrame pleural satisface criterios de Light para exudado, pero la sospecha clínica es de un trasudado, la herramienta diagnóstica más útil para diferenciarlos es:"]]
+La respuesta es: Gradiente de albúmina suero-líquido pleural mayor a 3,1 g/100 ml. ~ Gradiente de albúmina suero-líquido pleural mayor a 3,1 g/100 ml ~ Cursillo
 
 # 🎈 | Neumotórax
 == De qué hablamos | ["steps", ["Entenderlo a fondo", "Espontáneo", "A tensión", "Chico o grande"]]

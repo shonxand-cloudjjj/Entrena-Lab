@@ -221,8 +221,8 @@ Parece cáncer y no lo es: páncreas, vía biliar, glándulas. ~ Lesiones tumefa
 La enfermedad por I g G cuatro mejora muchísimo con corticoides. ~ Glucocorticoides
 == Enfermedad relacionada con IgG4 (ER-IgG4) | ["lectura", [["Es una condición fibroinflamatoria que se caracteriza por tendencia a desarrollar lesiones tumefactas.", "Conarem 2023"], ["Los órganos que se ven afectados con mayor frecuencia son el árbol biliar, glándulas salivales, tejidos periorbitales, riñones, pulmones, ganglios linfáticos y retroperitoneo.", ""], ["La mayoría de los sujetos con ER-IgG4 tiene concentraciones séricas altas de IgG4.", ""], ["De forma típica, los pacientes son varones adultos o ancianos.", ""]]]
 == Manifestaciones clínicas | ["lectura", [["Dos características comunes son las enfermedades alérgicas y la tendencia a formar lesiones tumefactas que imitan procesos neoplásicos.", ""], ["Parece ser responsable de una proporción significativa de inflamaciones tumefactas (pseudotumores) en muchos sistemas.", ""], ["Los sitios frecuentes en los que aparecen pseudotumores son las glándulas salivales mayores, glándulas lagrimales, pulmones y riñones.", ""], ["A menudo se desarrolla fibrosis sustancial en regiones como el retroperitoneo.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "El hallazgo de la lesión llamada lupus pernio hace pensar en:"]]
-La respuesta es: Sarcoidosis. ~ Sarcoidosis ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "El hallazgo de la lesión llamada lupus pernio hace pensar en:"]]
+La respuesta es: Sarcoidosis. ~ Sarcoidosis ~ Cursillo
 El cursillo lo explica así. Se conoce como lupus pernio a un complejo específico que incluye anomalía del puente de la nariz, la zona retroorbitaria y los carrillos y corrobora la presencia de la modalidad crónica de la sarcoidosis.
 
 # 🎋 | Espondiloartritis
@@ -333,8 +333,8 @@ Una púrpura en alguien con hepatitis C hace pensar en crioglobulinas. ~ Hepatit
 == Vasculitis crioglobulinémica | ["lectura", [["Las crioglobulinas son inmunoglobulinas monoclonales o policlonales precipitables con el frío.", ""], ["La crioglobulinemia puede acompañar a la vasculitis sistémica caracterizada por púrpura palpable, artralgias, debilidad, neuropatía y glomerulonefritis.", ""], ["Se observa con trastornos como mieloma múltiple, trastornos linfoproliferativos, colagenopatías, infecciones y hepatopatías.", ""], ["Ante ausencia de una enfermedad primaria y presencia de un crioprecipitado, se ha conocido a esta enfermedad como crioglobulinemia mixta esencial.", ""]]]
 == Vasculitis crioglobulinémica (sigue) | ["lectura", [["Desde la identificación de la hepatitis C se pudo constatar que la mayor parte de los pacientes con crioglobulinemia mixta esencial en realidad tenía vasculitis crioglobulinémica vinculada con infección por hepatitis C. El vínculo entre la hepatitis C y la vasculitis crioglobulinémica ha sido reforzado por la elevada frecuencia de infección de hepatitis C corroborada.", ""], ["El dato fundamental de la vasculitis crioglobulinémica es la presencia de crioprecipitados circulantes.", ""], ["En 90% de los pacientes hay hipocomplementemia.", ""], ["La presencia de glomerulonefritis es un signo de mal pronóstico.", ""]]]
 == Vasculitis crioglobulinémica (sigue) | ["lectura", [["En la vasculitis vinculada con infección por virus de la hepatitis C es beneficiosa la administración de antivirales.", ""]]]
-== Pregunta de examen | ["caso", ["📝", "Es una pregunta del Cursillo de Apo.", "De los infiltrados pulmonares con eosinofilia, el que constituye un trastorno eosinofílico primario del pulmón es:"]]
-La respuesta es: Granulomatosis eosinofílica con poliangeítis. ~ Granulomatosis eosinofílica con poliangeítis ~ Cursillo de Apo
+== Pregunta de examen | ["caso", ["📝", "Es una pregunta del cursillo.", "De los infiltrados pulmonares con eosinofilia, el que constituye un trastorno eosinofílico primario del pulmón es:"]]
+La respuesta es: Granulomatosis eosinofílica con poliangeítis. ~ Granulomatosis eosinofílica con poliangeítis ~ Cursillo
 El cursillo lo explica así. Granulomatosis eosinófila con poliangitis (enfermedad de Churg-Strauss): se caracteriza por asma, eosinofilia, formación de granulomas extravasculares y vasculitis.
 
 # 💪 | Miopatías
