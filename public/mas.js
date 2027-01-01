@@ -381,7 +381,8 @@ if(EL.B.length)render();
 /* ---------- 📅 Evaluaciones de este año: todos los formularios del cursillo, para practicar acá ---------- */
 (()=>{
 const {esc}=EL,AN='2026-2027',MAT=[['Medicina Interna','🫀'],['Pediatría','👶'],['Ginecología y Obstetricia','🤰'],['Cirugía','🔪']],VER={};
-window.evNom=k=>k==='901'?'🔮 Examen pronóstico · Medicina Interna':(({sp1:'Salud Pública · Primer Cuestionario',sp2:'Salud Pública · Segundo Cuestionario',ci1:'Primer compendio intensivo',ci2:'Segundo compendio intensivo'})[k]||'Evaluación Semana '+k)+' · '+AN;
+const PRO=[['901','Medicina Interna','🫀'],['902','Cirugía','🔪'],['903','Ginecología y Obstetricia','🤰'],['904','Pediatría','👶'],['905','Salud Pública','🏥']];
+window.evNom=k=>PRO.some(x=>x[0]===k)?'🔮 Examen pronóstico · '+PRO.find(x=>x[0]===k)[1]:(({sp1:'Salud Pública · Primer Cuestionario',sp2:'Salud Pública · Segundo Cuestionario',ci1:'Primer compendio intensivo',ci2:'Segundo compendio intensivo'})[k]||'Evaluación Semana '+k)+' · '+AN;
 const de=k=>EL.B.filter(q=>q.ev===k).sort((a,b)=>a.n-b.n);
 const st=document.createElement('style');st.textContent='.evf>summary .tag{margin-left:4px}.evf .evb{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 12px}.evf .evq{margin:0 0 12px}.evf.ok{border-color:#10b981}';document.head.appendChild(st);
 const ult=k=>{const t=evNom(k),x=(EL.ST.sess||[]).filter(s=>s.title===t).slice(-1)[0];return x?` · tu último: ${x.ok}/${x.n}`:''};
@@ -395,10 +396,13 @@ const FO=()=>{const G='https://forms.gle/',W=(EL.RI||[]).filter(w=>EL.EVW(w.wk))
 // Los compendios de este año, también en Simulacros y en Para el examen
 const nuevo=(id,L,ti,q,mz)=>{if(!EL.B.length)return '';const n=L.reduce((a,f)=>a+de(f.k).length,0);return `<details class="card cpcfg" data-fk="ev:${id}" ${EL.peOpen('ev:'+id,0)?'open':''} style="margin:0 0 12px"><summary><b>${ti} ${AN}</b> <span class="tag hot">🆕 este año</span> <span class="mute small">· ${L.length} ${q} · ${n} preguntas</span></summary><div class="row" style="margin:4px 0 10px"><button class="chip small" data-evgo="${L.map(f=>f.k).join(',')}|practica||${mz}">🔀 Practicar los dos mezclados (${n})</button></div>${L.map(form).join('')}</details>`};
 /* Examen pronóstico: preguntas nuevas escritas según la estadística de los exámenes CONAREM */
-const pron=()=>{const L=de('901');if(!L.length)return '';const v=VER.pr;return `<details class="card cpcfg proncard" id="pron-sec" data-fk="ev:pron" ${EL.peOpen('ev:pron',0)?'open':''} style="margin:16px 0"><summary><b>🔮 Examen pronóstico · Medicina Interna</b> <span class="tag hot">🆕</span><br><span class="mute small">${L.length} preguntas nuevas de lo que podría salir${ult('901')}</span></summary>
- <p class="small" style="margin:4px 0 10px">Las escribí yo: no son de un examen real. Repartí los temas según lo que cayó en la CONAREM de 2018 a 2026. Cada respuesta te dice por qué puede salir y te abre la parte del cursillo. Es una estimación, no una garantía.</p>
- <div class="row" style="gap:8px;margin-bottom:10px"><button class="btn pri" data-evgo="901|simulacro">⏱️ Rendir como examen</button><button class="btn" data-evgo="901|practica">✍️ Practicar</button><button class="chip small" data-evver="pr">${v?'Ocultar preguntas y respuestas':'👁️ Ver preguntas y respuestas'}</button></div>
+const pron=()=>{const T=PRO.map(x=>[...x,de(x[0])]).filter(x=>x[3].length);if(!T.length)return '';const tot=T.reduce((a,x)=>a+x[3].length,0);
+ const una=([k,m,ic,L])=>{const v=VER[k];return `<details class="tst evf" data-fk="evp:${k}" ${EL.peOpen('evp:'+k,0)?'open':''}><summary><span><b>${ic} ${m}</b><br><span class="mute small">${L.length} preguntas nuevas${ult(k)}</span></span></summary>
+ <div class="evb"><button class="btn pri" data-evgo="${k}|simulacro">⏱️ Rendir como examen</button><button class="btn" data-evgo="${k}|practica">✍️ Practicar</button><button class="chip small" data-evver="${k}">${v?'Ocultar preguntas y respuestas':'👁️ Ver preguntas y respuestas'}</button></div>
  ${v?`<div class="evq">${L.map(q=>`<details class="tst"><summary><span>${q.n}. ${esc(q.q)}</span></summary>${reviewItem(q,-2)}</details>`).join('')}</div>`:''}</details>`};
+ return `<details class="card cpcfg proncard" id="pron-sec" data-fk="ev:pron" ${EL.peOpen('ev:pron',0)?'open':''} style="margin:16px 0"><summary><b>🔮 Exámenes pronóstico</b> <span class="tag hot">🆕</span><br><span class="mute small">${T.length} exámenes · ${tot} preguntas nuevas de lo que podría salir</span></summary>
+ <p class="small" style="margin:4px 0 10px">Las escribí yo: no son de un examen real. Repartí los temas según lo que cayó en la CONAREM de 2018 a 2026 (Salud Pública, de 2020 a 2026). Cada respuesta te dice por qué puede salir y te abre la parte del cursillo. Es una estimación, no una garantía.</p>
+ ${T.map(una).join('')}</details>`};
 {const an=window.masAfter;window.masAfter=function(h){an(h);const app=document.getElementById('app');if(!app||app.querySelector('.proncard'))return;const t=h==='simulacros'?app.querySelector('#blo-sec'):h==='inicio'?app.querySelector('.hpcard'):null;if(t)t.insertAdjacentHTML(h==='inicio'?'afterend':'beforebegin',pron())}}
 window.intNuevo=()=>nuevo('intn',FO().C,'🔥 Compendios intensivos','compendios','Compendios intensivos');
 window.spNuevo=()=>nuevo('spn',FO().S,'🏥 Cuestionarios de Salud Pública','cuestionarios','Salud Pública');
