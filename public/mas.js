@@ -409,7 +409,7 @@ window.spNuevo=()=>nuevo('spn',FO().S,'🏥 Cuestionarios de Salud Pública','cu
 document.addEventListener('click',e=>{const b=e.target.closest('[data-spw]');if(!b)return;const w=+b.dataset.spw;start(EL.B.filter(q=>q.wk===w&&EL.ans(q)>=0),'practica',72,'Salud Pública · cursillo '+(w===40?'2025-2026':AN),true)});
 window.evalPage=()=>{
   if(!EL.RI||!EL.B.length)return evaluaciones();
-  const {W,S,C}=FO(),T=[...W,...S,...C],dn=T.filter(f=>EL.EVD[f.m]).length,tq=EL.B.filter(q=>q.ev).length;
+  const {W,S,C}=FO(),T=[...W,...S,...C],dn=T.filter(f=>EL.EVD[f.m]).length,tq=EL.B.filter(q=>q.ev&&!PRO.some(x=>x[0]===q.ev)).length;
   const gr=(id,ti,L,ab)=>{const d=L.filter(f=>EL.EVD[f.m]).length,n=L.reduce((a,f)=>a+de(f.k).length,0);return `<details class="card cpcfg" data-fk="ev:${id}" ${EL.peOpen('ev:'+id,ab)?'open':''}><summary><b>${ti}</b> <span class="mute small">· ${L.length} formularios · ${n} preguntas · ${d}/${L.length} hechos${d===L.length?' ✅':''}</span></summary><div class="row" style="margin:4px 0 10px"><button class="chip small" data-evgo="${L.map(f=>f.k).join(',')}|practica||${esc(ti)}">🔀 Practicar todas mezcladas (${n})</button></div>${L.map(form).join('')}</details>`};
   return `<h1>📅 Evaluaciones de este año (${AN})</h1><p class="mute" style="max-width:64ch">Todos los formularios del cursillo de este año, con sus ${tq.toLocaleString('es')} preguntas para practicar acá, sin entrar a Google. Tocá una materia y después la semana.</p>
   <details class="card cpcfg" data-fk="ev:nota" ${EL.peOpen('ev:nota',0)?'open':''}><summary><b>📝 Sobre las respuestas</b></summary><p class="small" style="margin:4px 0 8px">Los formularios no muestran la respuesta oficial. Las respuestas las busqué en el material del cursillo: cuando está, te muestra la parte exacta. Las que no encontré escritas ahí llevan una nota 📝 y es la que creo correcta.</p></details>
@@ -1048,4 +1048,30 @@ const an=window.masAfter;window.masAfter=function(h){an(h);const app=document.ge
   if(q==='hitos'&&!app.querySelector('[data-fk="anc:bebe"]')){const p=app.querySelector('h1');if(p)p.insertAdjacentHTML('afterend',aniCat('bebe'))}
   if(q==='memorizar'&&!app.querySelector('.ancard')){const p=app.querySelector('h1+p')||app.querySelector('h1');if(p)p.insertAdjacentHTML('afterend','<a class="card daycard ancard" href="#animaciones"><span><b>🎬 Animaciones</b><br><span class="mute small">Signos, maniobras, microbios y más, en movimiento.</span></span><span class="btn" style="pointer-events:none">Abrir</span></a>')}};
 if(EL.B.length&&/^#(laminas|animaciones|estudio|apartados|repaso|hitos|memorizar)$/.test(location.hash))render();
+})();
+/* ================= ⭐ Sí o sí: lo que hay que saber antes de rendir ================= */
+(()=>{
+const {esc,peOpen}=EL,MT=[['Medicina Interna','🫀'],['Cirugía','🔪'],['Ginecología y Obstetricia','🤰'],['Pediatría','👶'],['Salud Pública','🏥']],GR=[['S','🩺 Signos y síndromes'],['D','📖 Definiciones'],['N','🔢 Números y criterios'],['C','🎯 Causas y lo más frecuente'],['T','💊 Tratamiento y conducta']],K='conarem-siosi';
+let D=null,pide=0,falta=false,S={};try{S=JSON.parse(localStorage.getItem(K)||'{}')||{}}catch(e){}
+const guarda=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const st=document.createElement('style');st.textContent='.sosq.si{border-color:#10b981}.sosq .sosr{font-weight:600}.sosg>summary{font-weight:700}.sosg{border-width:1.5px}';document.head.appendChild(st);
+const una=x=>{const s=S[x.i],fk='sos:q'+x.i,n=x.y.length;return `<details class="tst sosq ${s===1?'si':''}" data-sosi="${x.i}" data-fk="${fk}" ${peOpen(fk,0)?'open':''}><summary><span>${esc(x.q)}<i class="sosk" style="font-style:normal">${s===1?' ✅':s===0?' 🔁':''}</i></span></summary><p class="sosr">${esc(x.a)}</p>${n?`<p class="small mute">🔥 De esta parte del cursillo preguntaron en ${n} CONAREM: ${x.y.join(', ')}.</p>`:''}
+ <div class="row" style="gap:8px;margin:0 0 12px"><button class="chip small" data-sosm="${x.i}|1">✅ Lo sé</button><button class="chip small" data-sosm="${x.i}|0">🔁 Repasar otra vez</button><button class="chip small" data-src="${x.r.join('|')}">📖 Semana ${x.r[0]}: leer en el cursillo</button></div></details>`};
+const sab=L=>L.filter(x=>S[x.i]===1).length;
+const mat=([m,ic])=>{const T=D.filter(x=>x.m===m),L=falta?T.filter(x=>S[x.i]!==1):T,Q=new Set(T.flatMap(x=>x.k)),n=EL.B.filter(q=>Q.has(q.id)&&EL.ans(q)>=0).length,fk='sos:'+m;
+ return `<details class="tst" data-fk="${fk}" ${peOpen(fk,0)?'open':''}><summary><span><b>${ic} ${esc(m)}</b><br><span class="mute small" data-sosn="${esc(m)}">Sabés ${sab(T)} de ${T.length}</span></span></summary>
+ <div class="row" style="gap:8px;margin:0 0 12px"><button class="btn" data-sosp="${esc(m)}">✍️ Preguntas de examen sobre esto (${n})</button></div>
+ ${L.length?GR.map(([g,t])=>{const X=L.filter(x=>x.g===g).sort((a,b)=>b.y.length-a.y.length);return X.length?`<details class="tst sosg" data-fk="${fk}:${g}" ${peOpen(fk+':'+g,0)?'open':''}><summary><span>${t} <span class="mute small">(${X.length})</span></span></summary>${X.map(una).join('')}</details>`:''}).join(''):'<p class="small">Ya marcaste todas como sabidas. 🎉</p>'}</details>`};
+const carta=()=>`<details class="card cpcfg soscard" data-fk="sos:card" ${peOpen('sos:card',0)?'open':''} style="margin:16px 0"><summary><b>⭐ Sí o sí: lo que tenés que saber</b> <span class="tag hot">🆕</span><br><span class="mute small" data-sosn="">Sabés ${sab(D)} de ${D.length}</span></summary>
+ <p class="small" style="margin:4px 0 10px">Preguntas cortas con su respuesta, elegidas por lo que más se repitió en los exámenes. Contestá en voz alta, tocá la pregunta y mirá si acertaste. Lo que dice «dato general» no está en el cursillo.</p>
+ <div class="row" style="margin:0 0 10px"><button class="chip small" data-sosf aria-pressed="${falta}">${falta?'Ver todas':'🔁 Ver solo lo que me falta'}</button></div>${MT.map(mat).join('')}</details>`;
+const pone=h=>{const app=document.getElementById('app');if(!D||!EL.B.length||!app||app.querySelector('.soscard'))return;const t=h==='inicio'?app.querySelector('.proncard')||app.querySelector('.hpcard'):h==='estudio'||h==='apartados'?app.querySelector('.cuacard')||app.querySelector('h1'):null;if(t)t.insertAdjacentHTML(h==='inicio'||t.tagName==='H1'?'afterend':'beforebegin',carta())};
+const an=window.masAfter;window.masAfter=function(h){an(h);if(!['inicio','estudio','apartados'].includes(h))return;if(D){pone(h);return}
+ if(!pide){pide=1;fetch('siosi.json').then(r=>r.json()).then(d=>{D=d;pone(location.hash.slice(1)||'inicio')}).catch(()=>{}).finally(()=>{pide=0})}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-sosm],[data-sosp],[data-sosf]');if(!b||!D)return;const d=b.dataset;
+ if(d.sosp){const Q=new Set(D.filter(x=>x.m===d.sosp).flatMap(x=>x.k));start(EL.shuffle(EL.B.filter(q=>Q.has(q.id)&&EL.ans(q)>=0)),'practica',72,'⭐ Sí o sí · '+(EL.SHORT[d.sosp]||d.sosp),true);return}
+ if('sosf' in d){falta=!falta;const y=scrollY;render();scrollTo(0,y);return}
+ const [i,v]=d.sosm.split('|').map(Number);S[i]=v;guarda();const q=b.closest('.sosq');q.classList.toggle('si',v===1);q.querySelector('.sosk').textContent=v?' ✅':' 🔁';q.open=false;
+ document.querySelectorAll('[data-sosn]').forEach(n=>{const L=D.filter(x=>!n.dataset.sosn||x.m===n.dataset.sosn);n.textContent=`Sabés ${sab(L)} de ${L.length}`})});
+if(EL.B.length&&['','inicio','estudio','apartados'].includes(location.hash.slice(1)))render();
 })();
